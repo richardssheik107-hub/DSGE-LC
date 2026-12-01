@@ -1,0 +1,121 @@
+{
+  "model_id": "LC_DSGE_EQCHAIN_20261126",
+  "prepared_on": "2026-12-01",
+  "meeting_date": "2026-12-04",
+  "baseline_commit": "7e698b817a4214884aaeb3231eda345282cc2d36",
+  "scope": "12.4 baseline, steady-state and operating-cost-shock report with parameter provenance; revised 11.26 handout; repository integration",
+  "commands": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 python scripts/check_repository.py",
+      "exit_code": 0,
+      "executed_on": "2026-12-01",
+      "passed": true,
+      "summary": "40 equation groups, 40 source records, report/baseline fingerprints and 505 archived files verified",
+      "local_links_checked": 250,
+      "active_markdown_files": 28
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 python scripts/validate_equation_chain.py",
+      "exit_code": 0,
+      "executed_on": "2026-12-01",
+      "passed": true,
+      "summary": "Original conditions and 17 equation tests passed"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 python scripts/validate_shocks.py",
+      "exit_code": 0,
+      "executed_on": "2026-12-01",
+      "passed": true,
+      "summary": "Shock definitions, incidence, kernel and four tests passed"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 python scripts/validate_baseline.py",
+      "exit_code": 0,
+      "executed_on": "2026-12-01",
+      "passed": true,
+      "summary": "36 capital/cohort cases and original steady-state/account/investment checks passed",
+      "maximum_physical_identity_error": 2.842170943040401e-14,
+      "original_anchor_residual": 2.220446049250313e-16
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 python scripts/solve_stochastic.py",
+      "exit_code": 0,
+      "executed_on": "2026-12-01",
+      "passed": true,
+      "summary": "Existing selected-regime first-order solution reproduced; nonlinear projection not rerun",
+      "linear_equation_max_residual": 1.1108554194235766e-14,
+      "neutral_wealth_roots": 3
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "executed_on": "2026-12-01",
+      "passed": true,
+      "summary": "35 current tests passed",
+      "tests_run": 35
+    }
+  ],
+  "document_quality_assurance": {
+    "renderer": "render_docx.py / LibreOffice",
+    "visually_reviewed_all_pages": true,
+    "reviewed_on": "2026-12-01",
+    "reports": [
+      {
+        "document_manifest": "reports/2026-11-26_weekly_dsge/document_manifest_revised.json",
+        "pages": 4,
+        "body_pages": 3,
+        "reference_pages": 1,
+        "editable_office_math_count": 49,
+        "display_equations": 11,
+        "clickable_verified_source_links": 4
+      },
+      {
+        "document_manifest": "reports/2026-12-04_weekly_dsge/document_manifest.json",
+        "pages": 4,
+        "body_pages": 3,
+        "reference_pages": 1,
+        "editable_office_math_count": 29,
+        "display_equations": 7,
+        "clickable_verified_source_links": 6
+      }
+    ],
+    "checks": [
+      "No clipped or overlapping text or formulas",
+      "No orphaned section heading or equation introduction",
+      "Native Office Math retained",
+      "All paragraph styles resolve to defined styles",
+      "Bibliography links match verified full-text URLs"
+    ]
+  },
+  "report_downloads": {
+    "registry": "references/report_downloads_20261204.json",
+    "distinct_full_text_pdfs": 7,
+    "actual_http_downloads_verified": true,
+    "downloaded_versions_distinguished_from_publication_years": true,
+    "source_pdfs_republished": false
+  },
+  "research_status": {
+    "canonical_equation_groups": 40,
+    "legacy_E01_to_E31_mapping_retained": true,
+    "economic_core_modified": false,
+    "default_synthetic_parameters_modified": false,
+    "parameter_fields_catalogued": 33,
+    "industry_sources_catalogued": 9,
+    "project_events_catalogued": 11,
+    "industry_calibration_completed": false,
+    "real_data_estimation_completed": false,
+    "numerical_irfs_in_meeting_reports": false,
+    "existing_numerical_evidence_preserved": true,
+    "failed_nonlinear_projection_preserved": true,
+    "full_nonlinear_projection_rerun": false,
+    "full_nonlinear_projection_rerun_reason": "This delivery changes reporting, analytical baseline checks and parameter provenance; the economic core and its saved failure evidence are unchanged."
+  },
+  "archive": {
+    "files_verified": 505,
+    "bytes_verified": 5185051,
+    "excluded_metadata_records": 508
+  },
+  "private_cumulative_document_republished": false,
+  "repository_check_passed": true,
+  "all_executed_checks_passed": true
+}

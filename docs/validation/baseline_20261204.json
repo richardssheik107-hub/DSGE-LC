@@ -1,0 +1,919 @@
+{
+  "schema_version": 1,
+  "model_id": "LC_DSGE_EQCHAIN_20261126",
+  "prepared_on": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "meeting_date": "2026-12-04",
+  "scope": "analytic monthly baseline restrictions and reproduction of the existing deterministic anchor",
+  "synthetic_parameters": true,
+  "china_calibration_claimed": false,
+  "new_stochastic_solver_claimed": false,
+  "equation_chain_modified": false,
+  "original_anchor_reproduced": {
+    "passed": true,
+    "max_abs_original_residual": 2.220446049250313e-16,
+    "shock_scales": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "min_consumption": 0.0020000000000000018,
+    "capacity_slack": 0.4671074070186026,
+    "inventory_dual": 0.03107193364163252,
+    "minimum_debt_slack": 0.4,
+    "collateral_slack": 0.198,
+    "fixed_initial_bond_allocation": [
+      -0.05,
+      -0.1,
+      -0.05,
+      0.2
+    ]
+  },
+  "capital_stock_and_cohort_checks": {
+    "scope": "physical transition identities across L/R boundaries and depreciation values",
+    "cases": [
+      {
+        "L": 1,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 200.0,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 200.0,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 0.0,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 1,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 33.333333333333336,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 33.33333333333333,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 1.7763568394002505e-15,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 1,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 5.0,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 5.000000000000001,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 2.220446049250313e-16,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 1,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 199.6,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 199.6,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 0.0,
+        "stationary_capacity_ratio_error": 2.842170943040401e-14,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.998
+      },
+      {
+        "L": 1,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.93333333333334,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.93333333333332,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 1.4210854715202004e-14,
+        "stationary_capacity_ratio_error": 7.105427357601002e-15,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 1.7763568394002505e-15,
+        "delta_effective_capacity_over_starts": 0.9880000000000001
+      },
+      {
+        "L": 1,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 4.6,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 4.600000000000001,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 1.7763568394002505e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 8.881784197001252e-16,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9199999999999999
+      },
+      {
+        "L": 1,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 199.251,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 199.25099999999998,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 2.842170943040401e-14,
+        "stationary_capacity_ratio_error": 2.842170943040401e-14,
+        "stationary_installed_ratio_error": 2.842170943040401e-14,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.996255
+      },
+      {
+        "L": 1,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.589333333333336,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.58933333333333,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.97768
+      },
+      {
+        "L": 1,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 4.290000000000001,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 4.290000000000002,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 8.881784197001252e-16,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.8580000000000002
+      },
+      {
+        "L": 1,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 198.7032475,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 198.70324749999997,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 2.842170943040401e-14,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9935162375000001
+      },
+      {
+        "L": 1,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.05274333333333,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.052743333333325,
+        "cohort_path_max_error": 1.6653345369377348e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9615822999999999
+      },
+      {
+        "L": 1,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 3.8260000000000005,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 3.8260000000000014,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 4.440892098500626e-16,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 1.1102230246251565e-16,
+        "delta_effective_capacity_over_starts": 0.7652000000000001
+      },
+      {
+        "L": 3,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 200.0,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 200.0,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 0.0,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 3,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 33.333333333333336,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 33.33333333333333,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 1.7763568394002505e-15,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 3,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 5.0,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 5.000000000000001,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 2.220446049250313e-16,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 3,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 199.6,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 199.6,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 0.0,
+        "stationary_capacity_ratio_error": 2.842170943040401e-14,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.998
+      },
+      {
+        "L": 3,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.93333333333334,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.93333333333332,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 1.4210854715202004e-14,
+        "stationary_capacity_ratio_error": 7.105427357601002e-15,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 1.7763568394002505e-15,
+        "delta_effective_capacity_over_starts": 0.9880000000000001
+      },
+      {
+        "L": 3,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 4.6,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 4.600000000000001,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 1.7763568394002505e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 8.881784197001252e-16,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9199999999999999
+      },
+      {
+        "L": 3,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 199.251,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 199.25099999999998,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 2.842170943040401e-14,
+        "stationary_capacity_ratio_error": 2.842170943040401e-14,
+        "stationary_installed_ratio_error": 2.842170943040401e-14,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.996255
+      },
+      {
+        "L": 3,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.589333333333336,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.58933333333333,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.97768
+      },
+      {
+        "L": 3,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 4.290000000000001,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 4.290000000000002,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 8.881784197001252e-16,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.8580000000000002
+      },
+      {
+        "L": 3,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 198.7032475,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 198.70324749999997,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 2.842170943040401e-14,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9935162375000001
+      },
+      {
+        "L": 3,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.05274333333333,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.052743333333325,
+        "cohort_path_max_error": 1.6653345369377348e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9615822999999999
+      },
+      {
+        "L": 3,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 3.8260000000000005,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 3.8260000000000014,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 4.440892098500626e-16,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 1.1102230246251565e-16,
+        "delta_effective_capacity_over_starts": 0.7652000000000001
+      },
+      {
+        "L": 12,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 200.0,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 200.0,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 0.0,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 12,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 33.333333333333336,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 33.33333333333333,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 1.7763568394002505e-15,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 12,
+        "R": 0,
+        "ramp_weights": [],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 5.0,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 5.000000000000001,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 2.220446049250313e-16,
+        "delta_effective_capacity_over_starts": 1.0
+      },
+      {
+        "L": 12,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 199.6,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 199.6,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 0.0,
+        "stationary_capacity_ratio_error": 2.842170943040401e-14,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.998
+      },
+      {
+        "L": 12,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.93333333333334,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.93333333333332,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 1.4210854715202004e-14,
+        "stationary_capacity_ratio_error": 7.105427357601002e-15,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 1.7763568394002505e-15,
+        "delta_effective_capacity_over_starts": 0.9880000000000001
+      },
+      {
+        "L": 12,
+        "R": 1,
+        "ramp_weights": [
+          0.6
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 4.6,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 4.600000000000001,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 1.7763568394002505e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 8.881784197001252e-16,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9199999999999999
+      },
+      {
+        "L": 12,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 199.251,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 199.25099999999998,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 2.842170943040401e-14,
+        "stationary_capacity_ratio_error": 2.842170943040401e-14,
+        "stationary_installed_ratio_error": 2.842170943040401e-14,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.996255
+      },
+      {
+        "L": 12,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.589333333333336,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.58933333333333,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.97768
+      },
+      {
+        "L": 12,
+        "R": 2,
+        "ramp_weights": [
+          0.45,
+          0.8
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 4.290000000000001,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 4.290000000000002,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 8.881784197001252e-16,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.8580000000000002
+      },
+      {
+        "L": 12,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.005,
+        "effective_capacity_per_start": 198.7032475,
+        "nominal_installed_capacity_per_start": 200.0,
+        "lifetime_cohort_sum_with_exact_tail": 198.70324749999997,
+        "cohort_path_max_error": 1.1102230246251565e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 2.842170943040401e-14,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9935162375000001
+      },
+      {
+        "L": 12,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.03,
+        "effective_capacity_per_start": 32.05274333333333,
+        "nominal_installed_capacity_per_start": 33.333333333333336,
+        "lifetime_cohort_sum_with_exact_tail": 32.052743333333325,
+        "cohort_path_max_error": 1.6653345369377348e-16,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 7.105427357601002e-15,
+        "stationary_capacity_ratio_error": 0.0,
+        "stationary_installed_ratio_error": 7.105427357601002e-15,
+        "stationary_queue_max_drift": 0.0,
+        "delta_effective_capacity_over_starts": 0.9615822999999999
+      },
+      {
+        "L": 12,
+        "R": 3,
+        "ramp_weights": [
+          0.25,
+          0.55,
+          0.9
+        ],
+        "monthly_depreciation": 0.2,
+        "effective_capacity_per_start": 3.8260000000000005,
+        "nominal_installed_capacity_per_start": 5.0,
+        "lifetime_cohort_sum_with_exact_tail": 3.8260000000000014,
+        "cohort_path_max_error": 5.551115123125783e-17,
+        "installed_capital_account_max_error": 0.0,
+        "cohort_sum_absolute_error": 8.881784197001252e-16,
+        "stationary_capacity_ratio_error": 4.440892098500626e-16,
+        "stationary_installed_ratio_error": 0.0,
+        "stationary_queue_max_drift": 1.1102230246251565e-16,
+        "delta_effective_capacity_over_starts": 0.7652000000000001
+      }
+    ],
+    "case_count": 36,
+    "maximum_absolute_error": 2.842170943040401e-14,
+    "passed": true
+  },
+  "stationary_accounts": {
+    "owners": [
+      {
+        "owner": "W",
+        "bond_face_value": -0.05,
+        "operating_or_labor_income": 1.3766174318135767,
+        "net_interest_income": -0.0005000000000000004,
+        "consumption_from_income_identity": 1.3761174318135767,
+        "anchor_consumption": 1.3761174318135767,
+        "budget_residual": 0.0
+      },
+      {
+        "owner": "I",
+        "bond_face_value": -0.1,
+        "operating_or_labor_income": 0.003298513794051489,
+        "net_interest_income": -0.0010000000000000009,
+        "consumption_from_income_identity": 0.002298513794051488,
+        "anchor_consumption": 0.002298513794051488,
+        "budget_residual": 0.0
+      },
+      {
+        "owner": "D",
+        "bond_face_value": -0.05,
+        "operating_or_labor_income": 0.07284348221950836,
+        "net_interest_income": -0.0005000000000000004,
+        "consumption_from_income_identity": 0.07234348221950836,
+        "anchor_consumption": 0.07234348221950836,
+        "budget_residual": -5.551115123125783e-17
+      },
+      {
+        "owner": "F",
+        "bond_face_value": 0.2,
+        "operating_or_labor_income": 0.0,
+        "net_interest_income": 0.0020000000000000018,
+        "consumption_from_income_identity": 0.0020000000000000018,
+        "anchor_consumption": 0.0020000000000000018,
+        "budget_residual": 0.0
+      }
+    ],
+    "checks": {
+      "consumption_identity_max_error": 0.0,
+      "net_bond_face_value": 0.0,
+      "net_interest_income": 0.0,
+      "budget_max_residual": 5.551115123125783e-17,
+      "resource_residual": 7.632783294297951e-17,
+      "procurement_ratio_error": 1.1102230246251565e-16,
+      "flexible_use_share_error": -1.1102230246251565e-16,
+      "planned_use_share_error": 0.0,
+      "bond_price_minus_beta": 0.0,
+      "forward_minus_spot": 0.0
+    },
+    "consumption_identity_scope": "Stationary income decomposition cross-check; this algebra also appears in the anchor constructor and is not an independent proof.",
+    "original_equation_checks": "budget_max_residual uses economy.budgets(); resource_residual uses economy.diagnostics(); these evaluate the original accounts separately from the income decomposition.",
+    "downstream_revenue": 0.48562321479672244,
+    "downstream_fixed_factor_rent": 0.07284348221950836,
+    "financial_income_has_domestic_counterparties": true,
+    "passed": true
+  },
+  "stationary_inventory": {
+    "assumptions": [
+      "constant positive spot and consumption",
+      "beta in (0,1)",
+      "inventory survival in (0,1]",
+      "nonnegative storage coefficients",
+      "no convenience service in the current baseline"
+    ],
+    "scope": "KKT probes; positive-inventory choices are not claimed to be equilibria",
+    "rows": [
+      {
+        "inventory_probe": 0.0,
+        "analytic_inventory_dual": 0.031071933641632434,
+        "original_equation_inventory_dual": 0.03107193364163252,
+        "dual_absolute_error": 8.673617379884035e-17,
+        "analytic_complementarity_product": 0.0,
+        "original_complementarity_product": 0.0,
+        "complementarity_absolute_error": 0.0,
+        "positive_inventory_rejected_by_own_kkt": false
+      },
+      {
+        "inventory_probe": 0.01,
+        "analytic_inventory_dual": 0.03157193364163243,
+        "original_equation_inventory_dual": 0.031571933641632466,
+        "dual_absolute_error": 3.469446951953614e-17,
+        "analytic_complementarity_product": 0.0003157193364163243,
+        "original_complementarity_product": 0.00031571933641632465,
+        "complementarity_absolute_error": 3.2526065174565133e-19,
+        "positive_inventory_rejected_by_own_kkt": true
+      },
+      {
+        "inventory_probe": 0.2,
+        "analytic_inventory_dual": 0.04107193364163243,
+        "original_equation_inventory_dual": 0.04107193364163253,
+        "dual_absolute_error": 9.71445146547012e-17,
+        "analytic_complementarity_product": 0.008214386728326487,
+        "original_complementarity_product": 0.008214386728326506,
+        "complementarity_absolute_error": 1.9081958235744878e-17,
+        "positive_inventory_rejected_by_own_kkt": true
+      }
+    ],
+    "passed": true
+  },
+  "stationary_investment": {
+    "scope": "direct discounted cohort sum versus recursive shadows; actual anchor FOC",
+    "cases": [
+      {
+        "L": 1,
+        "R": 0,
+        "first_available_capacity_value": 1.0075566750629705,
+        "discounted_capacity_benefit": 0.9974811083123408,
+        "future_congestion_cost": 0.0,
+        "current_marginal_start_cost": 0.47400000000000003,
+        "net_continuation_value": 0.9974811083123408,
+        "recursive_continuation_value": 0.9974811083123408,
+        "first_available_value_absolute_error": 0.0,
+        "continuation_absolute_error": 0.0
+      },
+      {
+        "L": 1,
+        "R": 2,
+        "first_available_capacity_value": 0.9778742750629706,
+        "discounted_capacity_benefit": 0.9680955323123409,
+        "future_congestion_cost": 0.0,
+        "current_marginal_start_cost": 0.47400000000000003,
+        "net_continuation_value": 0.9680955323123409,
+        "recursive_continuation_value": 0.9680955323123408,
+        "first_available_value_absolute_error": 1.1102230246251565e-16,
+        "continuation_absolute_error": 1.1102230246251565e-16
+      },
+      {
+        "L": 3,
+        "R": 0,
+        "first_available_capacity_value": 1.0075566750629705,
+        "discounted_capacity_benefit": 0.9776312342569252,
+        "future_congestion_cost": 0.036446849999999996,
+        "current_marginal_start_cost": 0.511,
+        "net_continuation_value": 0.9411843842569252,
+        "recursive_continuation_value": 0.9411843842569253,
+        "first_available_value_absolute_error": 0.0,
+        "continuation_absolute_error": 1.1102230246251565e-16
+      },
+      {
+        "L": 3,
+        "R": 2,
+        "first_available_capacity_value": 0.9778742750629706,
+        "discounted_capacity_benefit": 0.9488304312193254,
+        "future_congestion_cost": 0.036446849999999996,
+        "current_marginal_start_cost": 0.511,
+        "net_continuation_value": 0.9123835812193254,
+        "recursive_continuation_value": 0.9123835812193253,
+        "first_available_value_absolute_error": 1.1102230246251565e-16,
+        "continuation_absolute_error": 1.1102230246251565e-16
+      },
+      {
+        "L": 12,
+        "R": 0,
+        "first_available_capacity_value": 1.0075566750629705,
+        "discounted_capacity_benefit": 0.8930829941724209,
+        "future_congestion_cost": 0.19168798732516082,
+        "current_marginal_start_cost": 0.6775,
+        "net_continuation_value": 0.7013950068472601,
+        "recursive_continuation_value": 0.7013950068472605,
+        "first_available_value_absolute_error": 0.0,
+        "continuation_absolute_error": 4.440892098500626e-16
+      },
+      {
+        "L": 12,
+        "R": 2,
+        "first_available_capacity_value": 0.9778742750629706,
+        "discounted_capacity_benefit": 0.8667729638561941,
+        "future_congestion_cost": 0.19168798732516082,
+        "current_marginal_start_cost": 0.6775,
+        "net_continuation_value": 0.6750849765310333,
+        "recursive_continuation_value": 0.6750849765310336,
+        "first_available_value_absolute_error": 1.1102230246251565e-16,
+        "continuation_absolute_error": 3.3306690738754696e-16
+      }
+    ],
+    "anchor_terms": {
+      "first_available_capacity_value": 0.420880658644792,
+      "discounted_capacity_benefit": 0.40838008220238303,
+      "future_congestion_cost": 0.0020714420078687835,
+      "current_marginal_start_cost": 0.40630864019451435,
+      "net_continuation_value": 0.40630864019451424
+    },
+    "anchor_investment_foc_gap": 1.1102230246251565e-16,
+    "passed": true
+  },
+  "monthly_frequency_diagnostics": {
+    "role": "unit conversion only; not an empirical calibration",
+    "beta_month": 0.99,
+    "beta_year_implied": 0.8863848717161292,
+    "annual_net_riskfree_return_at_interior_zero_risk_anchor": 0.1281780995019699,
+    "depreciation_month": 0.03,
+    "depreciation_year_implied": 0.3061576390045623,
+    "inventory_survival_month": 0.99,
+    "inventory_survival_year_implied": 0.8863848717161292
+  },
+  "source_sha256": {
+    "model/dsge/__init__.py": "01b7e48e2008200ca51cb4b4b7407fe55316c959d90c3c5f3deb03ac3ca26cfb",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/shock_audit.py": "e6c64ac9dc3710b6d316782f600cac43cd1a4d97b1b52885c668efb257f0576c",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "scripts/validate_baseline.py": "455ded7ff83127cfba888daafbfca48a3b8e9d742a43e691788185353b75a1ca",
+    "tests/test_baseline_validation.py": "bf4e1f7917540d60fada4757a7301243c1fb2dad5d05631fead445df5c9da74a"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python scripts/validate_baseline.py",
+    "OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -p test_baseline_validation.py -v"
+  ],
+  "passed": true
+}

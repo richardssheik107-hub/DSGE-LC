@@ -1,30 +1,50 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
-**本轮已求得新DSGE在选定分支上的局部一阶随机理性预期解，并计算四类冲击的0—36月局部响应。** 主要参考仍为组内生猪论文；原LC研究中的建设、爬坡、调产、库存、预定采购和期货风险分担继续保留。现行模型为 `LC_DSGE_EQCHAIN_20261126`，完整规范为E01—E40。
+**12月4日组会材料已整理为基准设定、稳态关系、经营成本冲击传导和参数依据。** 准备日期为2026年12月1日。主要参考仍为组内生猪论文；原LC研究中的建设、爬坡、调产、库存、预定采购和期货风险分担继续保留。现行模型为 `LC_DSGE_EQCHAIN_20261126`，完整规范为E01—E40。
 
-当前结果使用合成归一化参数，适用于零库存、产能与融资约束松弛的局部分支。一阶系统最大残差约1.11e-14。**完整非线性正风险政策尚未通过验收，真实数据校准和估计尚未完成。** 三个财富单位根也不支持在本轮报告遍历财富分布或平稳无条件方差分解。
+已有计算包括合成确定性锚和选定分支的局部一阶随机解。此次增加稳态解析复核、33项参数账本、产业项目事件和数据口径，经济核心与参数默认值保持原有版本。行业校准和真实数据估计仍未完成。
 
 ## 本周组会与阅读入口
 
-先读[本周组会汇报](reports/2026-11-26_weekly_dsge/meeting_report_20261126.md)，可下载[Word版](reports/2026-11-26_weekly_dsge/meeting_report_20261126.docx)。报告沿用之前组会从实际选择、关系式和经济含义展开的方式，重点说明随机冲击和新增一般均衡关系。
+先读[12月4日组会汇报](reports/2026-12-04_weekly_dsge/meeting_report_20261204.md)，可下载[Word版](reports/2026-12-04_weekly_dsge/meeting_report_20261204.docx)。正文沿用之前组会的语言，围绕谁生产、谁付款、今天的选择怎样影响以后展开，本次不展示数值IRF。
+
+[11月26日精简修订稿](reports/2026-11-26_weekly_dsge/meeting_report_20261126_revised.md)及其[Word版](reports/2026-11-26_weekly_dsge/meeting_report_20261126_revised.docx)同步保存，内容与用户提供的11.26版本衔接，补入可下载全文链接。原来含运算结果的11.26文档继续作为计算工作稿保留。日期、版本与生成入口见[报告目录](reports/README.md)。
 
 | 顺序 | 文档 | 内容 |
 |---|---|---|
-| 1 | [09 随机计算](docs/09_stochastic_computation.md) | 局部RE解、零阶头寸、冲击响应、精度和被拒绝的非线性候选 |
-| 2 | [07 冲击传导](docs/07_shock_transmission.md) | 生猪参考与LC入口、随机预期、局部结果与后续非线性实验 |
-| 3 | [11 冲击审计](docs/11_shock_audit.md) | 创新幅度、条件均值、抵押激活和零风险头寸退化 |
-| 4 | [06 完整方程链](docs/06_equation_chain.md) | 原E01—E31修订与E32—E40一般均衡连接 |
-| 5 | [08 原31组继承表](docs/08_legacy_equation_map.md) | 保留的产业时点、重新推导的需求与定价 |
-| 6 | [10 近年文献依据](docs/10_recent_literature.md) | 2021—2025年原始研究与新关系式的逐项对应 |
-| 7 | [03 结构选择](docs/03_dsge_blueprint.md) | 主体、所有权、市场、封闭基线和计算分支 |
-| 8 | [04 实现记录](docs/04_implementation_plan.md) | 模块、已运行结果和复算入口 |
-| 9 | [05 数据与验证](docs/05_validation_and_data.md) | 近似精度、后继可行性、真实应用和识别要求 |
+| 1 | [12 基准与稳态](docs/12_baseline_and_steady_state.md) | 四主体收支、投用时点、投资与能力关系、零库存的条件 |
+| 2 | [13 产业参数依据](docs/13_parameter_evidence.md) | 永兴、天齐等项目事件；建设、爬坡、折旧及投入单位 |
+| 3 | [14 数据与识别准备](docs/14_data_and_identification_plan.md) | 成本代理、月季频转换、数据字典和冲击识别顺序 |
+| 4 | [参数账本](model/calibration/README.md) | 全部33项代码字段的现值、证据状态、单位和校准目标 |
+| 5 | [06 完整方程链](docs/06_equation_chain.md) | 原E01—E31修订与E32—E40一般均衡连接 |
+| 6 | [07 冲击传导](docs/07_shock_transmission.md) | 生猪参考与LC入口、随机预期和传导关系 |
+| 7 | [08 原31组继承表](docs/08_legacy_equation_map.md) | 保留的产业时点、重新推导的需求与定价 |
+| 8 | [10 近年文献依据](docs/10_recent_literature.md) | 近期原始研究与新关系式的对应，以及公开全文版本 |
+| 9 | [09 随机计算](docs/09_stochastic_computation.md) | 已有局部RE、组合与响应记录；原条件误差及失败候选 |
+| 10 | [11 冲击审计](docs/11_shock_audit.md) | 创新幅度、条件均值、抵押激活和零风险头寸退化 |
+| 11 | [03 结构选择](docs/03_dsge_blueprint.md) | 所有权、市场边界和计算分支 |
+| 12 | [04 实现记录](docs/04_implementation_plan.md)与[05 数据与验证](docs/05_validation_and_data.md) | 实现历史、复算入口及验证要求 |
 
 [02组内文献对齐](docs/02_group_paper_alignment.md)和[01版本审计](docs/01_repository_audit.md)保存来源与迁移依据。机器入口为[项目状态](project.json)、[方程索引](model/dsge_specification.json)及[文献登记](references/library.json)。
 
-## 已得到哪些结果
+## 本次补齐的基准与参数工作
 
-| 对象 | 本轮结果及范围 |
+从原建设和爬坡递推得到
+
+$$
+\bar K^e=\left[\sum_{a=0}^{R-1}g_a(1-\delta)^a+
+\frac{(1-\delta)^R}{\delta}\right]\bar J.
+$$
+
+它区分了有效能力与投用后的名义能力；只有无爬坡损失时，才可直接使用相应的$\bar J=\delta\bar K^e$。新检查以36组建设、爬坡和折旧组合对照单项目能力路径与队列转移，同时复核稳态账户、投资价值、采购份额和库存条件。[本次证据](docs/validation/baseline_20261204.json)
+
+参数工作登记了9条产业原始来源、11项项目事件，并为每项现有参数明确单位、当前合成数值和将来拟匹配的观测。公司财报中的折旧费用、预算资本开支和会计转固日期分别处理；成本冲击持续性与幅度需要同口径成本资料，不能用现货价格的自相关直接替代。
+
+两份汇报引用的7份全文均在12月1日实际下载检查，正式发表版和作者稿分别标明。[可下载来源与核验记录](references/README.md)
+
+## 已有随机计算记录
+
+| 对象 | 已有结果及范围 |
 |---|---|
 | 确定性锚 | 全部原始条件最大残差约2.22e-16；检验会计、技术和时点 |
 | 局部随机RE解 | 17个有效状态、16个一阶控制；方程最大残差1.11e-14 |
@@ -37,7 +57,7 @@
 
 一阶随机政策和IRF是已完成的计算；它们不能作为非线性风险溢价、福利或中国市场预测。原条件误差检查用来量化这一近似的适用范围，而不是把一阶模型和精确非线性模型混为一谈。
 
-完整证据见[局部随机计算JSON](docs/validation/local_stochastic_20261126.json)、[确定性方程验证](docs/validation/equation_chain_20261126.json)及[冲击审计](docs/validation/shock_audit_20261126.json)。政策与响应数据在[results/local_stochastic](results/local_stochastic/)；新计算不调用归档PE政策或继承旧图的结论。
+完整证据见[局部随机计算JSON](docs/validation/local_stochastic_20261126.json)、[确定性方程验证](docs/validation/equation_chain_20261126.json)及[冲击审计](docs/validation/shock_audit_20261126.json)。政策与响应数据在[results/local_stochastic](results/local_stochastic/)。这些是此次基准整理前已存在的计算，不作为12月4日首次得到的结果。
 
 ## 复算
 
@@ -46,6 +66,7 @@ python scripts/check_repository.py
 python -m unittest discover -s tests -v
 python scripts/validate_equation_chain.py
 python scripts/validate_shocks.py
+python scripts/validate_baseline.py
 python scripts/solve_stochastic.py
 ```
 
@@ -53,6 +74,6 @@ python scripts/solve_stochastic.py
 
 ## 仓库组织与历史保留
 
-`docs/`保存现行模型与核验说明，`model/`和`scripts/`保存当前实现，`results/`保存本轮可复算结果，`reports/`保存组会文档，`references/`登记来源。
+`docs/`保存现行模型与核验说明，`model/dsge/`保存经济实现，`model/calibration/`保存参数账本，`scripts/`保存复算和文稿生成入口，`results/`保存已有计算，`reports/`保存按日期区分的组会文档，`references/`登记来源和下载核验。
 
 [archive/2026-11-26_pre_dsge](archive/2026-11-26_pre_dsge/README.md)仍为唯一历史入口：505个原文件保持字节不变，508项历史数据或含许可实值报告只保留元数据。归档不进入默认测试或当前结果。[历史归档验证](docs/validation/reorganization_20261126.json)与本轮随机计算证据分别保存。未发表组内Word、论文全文和许可原始数据不在仓库发布。

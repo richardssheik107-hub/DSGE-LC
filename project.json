@@ -1,7 +1,7 @@
 {
   "project": "DSGE-LC",
   "model_id": "LC_DSGE_EQCHAIN_20261126",
-  "updated_on": "2026-11-26",
+  "updated_on": "2026-12-01",
   "stage": "LOCAL_STOCHASTIC_SOLUTION_AND_VALIDATION",
   "user_direction": "Build a full DSGE, with the group hog manuscript as primary structural reference; archive obsolete work.",
   "primary_reference_id": "HOG-REF",
@@ -20,7 +20,15 @@
     "docs/09_stochastic_computation.md",
     "docs/10_recent_literature.md",
     "docs/11_shock_audit.md",
-    "reports/2026-11-26_weekly_dsge/meeting_report_20261126.md"
+    "reports/2026-11-26_weekly_dsge/meeting_report_20261126.md",
+    "docs/12_baseline_and_steady_state.md",
+    "docs/13_parameter_evidence.md",
+    "docs/14_data_and_identification_plan.md",
+    "model/calibration/README.md",
+    "reports/README.md",
+    "reports/2026-11-26_weekly_dsge/meeting_report_20261126_revised.md",
+    "reports/2026-12-04_weekly_dsge/README.md",
+    "reports/2026-12-04_weekly_dsge/meeting_report_20261204.md"
   ],
   "approved_by_supervisor": false,
   "full_dsge_solver_implemented": false,
@@ -38,6 +46,7 @@
     "python scripts/check_repository.py",
     "python scripts/validate_equation_chain.py",
     "python scripts/validate_shocks.py",
+    "python scripts/validate_baseline.py",
     "python scripts/solve_stochastic.py",
     "python -m unittest discover -s tests -v"
   ],
@@ -60,7 +69,10 @@
     "real_estimation": "NOT_STARTED",
     "local_first_order_stochastic_solution": "PASSED_LINEAR_EQUATIONS_LEADING_PORTFOLIO_AND_CONDITIONAL_MEAN_IRFS",
     "structural_shock_incidence": "DERIVATIVES_KERNEL_UNITS_AND_SLACK_CONSTRAINT_ACTIVATION_VERIFIED",
-    "stationary_wealth_distribution": "NOT_ESTABLISHED_THREE_NEUTRAL_MODES_EXCITED_IN_LINEAR_MODEL"
+    "stationary_wealth_distribution": "NOT_ESTABLISHED_THREE_NEUTRAL_MODES_EXCITED_IN_LINEAR_MODEL",
+    "monthly_baseline_and_steady_state": "ANALYTIC_RESTRICTIONS_AND_EXISTING_ANCHOR_REPRODUCED_36_CAPITAL_CASES",
+    "parameter_evidence": "33_DEFAULT_FIELDS_CLASSIFIED_INDUSTRY_EVENTS_AND_MEASUREMENT_SOURCES_CATALOGUED_NOT_CALIBRATED",
+    "dec04_meeting_report": "BASELINE_STEADY_STATE_OPERATING_COST_SHOCK_AND_PARAMETER_EVIDENCE_NO_NUMERICAL_IRFS"
   },
   "archive_validation_document": "docs/validation/reorganization_20261126.json",
   "equation_chain_reconstructed": true,
@@ -68,13 +80,10 @@
   "deterministic_stationary_kkt_anchor_solved": true,
   "steady_state_scope": "Synthetic stationary KKT candidate at fixed wealth; global optimality and uniqueness not proved",
   "current_artifacts": [
-    "reports/2026-11-26_weekly_dsge/meeting_report_20261126.docx"
+    "reports/2026-11-26_weekly_dsge/meeting_report_20261126.docx",
+    "reports/2026-11-26_weekly_dsge/meeting_report_20261126_revised.docx",
+    "reports/2026-12-04_weekly_dsge/meeting_report_20261204.docx"
   ],
-  "weekly_report": {
-    "markdown": "reports/2026-11-26_weekly_dsge/meeting_report_20261126.md",
-    "docx": "reports/2026-11-26_weekly_dsge/meeting_report_20261126.docx",
-    "figure_manifest": "reports/2026-11-26_weekly_dsge/figures/manifest.json"
-  },
   "local_first_order_policy_solved": true,
   "leading_risky_portfolio_selected": true,
   "local_conditional_mean_irfs_computed": true,
@@ -113,5 +122,31 @@
     "fitted_points": 35,
     "heldout_points": 64,
     "sampled_candidate_accepted": false
-  }
+  },
+  "computational_report": {
+    "markdown": "reports/2026-11-26_weekly_dsge/meeting_report_20261126.md",
+    "docx": "reports/2026-11-26_weekly_dsge/meeting_report_20261126.docx",
+    "figure_manifest": "reports/2026-11-26_weekly_dsge/figures/manifest.json",
+    "role": "Preserved numerical working report from 11.26; not the current meeting handout."
+  },
+  "weekly_report": {
+    "markdown": "reports/2026-12-04_weekly_dsge/meeting_report_20261204.md",
+    "docx": "reports/2026-12-04_weekly_dsge/meeting_report_20261204.docx",
+    "document_manifest": "reports/2026-12-04_weekly_dsge/document_manifest.json",
+    "prepared_on": "2026-12-01",
+    "meeting_date": "2026-12-04",
+    "numerical_results_included": false
+  },
+  "meeting_report_manifests": [
+    "reports/2026-11-26_weekly_dsge/document_manifest_revised.json",
+    "reports/2026-12-04_weekly_dsge/document_manifest.json"
+  ],
+  "baseline_validation_document": "docs/validation/baseline_20261204.json",
+  "parameter_ledger": "model/calibration/parameter_ledger_20261204.json",
+  "supplementary_source_registries": [
+    "references/parameter_sources_20261204.json",
+    "references/data_sources_20261204.json"
+  ],
+  "report_download_registry": "references/report_downloads_20261204.json",
+  "repository_delivery_document": "docs/validation/repository_delivery_20261204.json"
 }

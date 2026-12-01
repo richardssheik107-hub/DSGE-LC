@@ -2,6 +2,8 @@
 
 现行模型为 `LC_DSGE_EQCHAIN_20261126`，经济规范为[06方程链](06_equation_chain.md)。本轮已从确定性锚推进到局部一阶随机RE政策和0—36月冲击响应。完整非线性正风险政策未通过验收；本页分别记录实际完成与被拒绝的尝试。
 
+2026年12月1日补充的工作见[12基准与稳态](12_baseline_and_steady_state.md)、[13产业参数依据](13_parameter_evidence.md)、[14月度观测与识别](14_data_and_identification_plan.md)及[全参数账本](../model/calibration/parameter_ledger_20261204.json)。[12月4日组会汇报](../reports/2026-12-04_weekly_dsge/meeting_report_20261204.md)集中展示基准设定、稳态关系、参数证据和经营成本冲击的方程传导，不展示数值IRF；下列11月26日计算及失败候选记录继续保留。
+
 ## 1 已完成的计算层
 
 | 层次 | 实际内容 | 证据 |
@@ -31,6 +33,8 @@
 | [linear_re.py](../model/dsge/linear_re.py) | 局部RE、Schur分支、期货切线、领先组合和局部IRF |
 | [test_projection_equivalence.py](../tests/test_projection_equivalence.py) | 离均衡对照原方程，覆盖L=1/R=0等边界及全部后继 |
 | [test_stochastic_linear.py](../tests/test_stochastic_linear.py) | 局部解、头寸选择、幅度误差、抵押零响应与建设时点 |
+| [validate_baseline.py](../scripts/validate_baseline.py) | 对队列、投用能力账、稳态投资价值与主体收支作配套复核 |
+| [参数账本](../model/calibration/parameter_ledger_20261204.json) | 逐项对应默认值、单位、来源用途及后续校准目标，不覆盖核心参数 |
 
 独立消元检查在四种L/R组合、离均衡候选上对照原评估器，保留条件最大差约4.44e-16。它证明实现的代数和时点一致，不证明随机政策收敛。其他测试覆盖预算、影子价值、核、可行性、次梯度和错误政策拒绝；完整测试数以最终运行记录为准。
 
@@ -43,6 +47,7 @@ python scripts/check_repository.py
 python -m unittest discover -s tests -v
 python scripts/validate_equation_chain.py
 python scripts/validate_shocks.py
+python scripts/validate_baseline.py
 python scripts/solve_stochastic.py
 ```
 
@@ -73,4 +78,4 @@ L=3、R=2主锚的产量约0.21820719、开工0.02102880、有效能力0.6853145
 
 下一步保留已通过的一阶解作局部基准，处理财富动态、持仓状态依赖与约束切换，再寻求正风险非线性政策。每个候选须同时核验原始预算/FOC、全部正概率后继、域外表现、风险定价分解及尾项，不通过删路径或重置财富获得表面成功。
 
-只有在相应政策验收后，才能报告非线性风险溢价、跨库存/财富状态GIRF、重新求解的机制反事实与福利。中国市场应用还需要开放经济支付、合约结算和数据桥，随后做模拟识别和真实估计。近期理论和数值依据见[10](10_recent_literature.md)，本周汇报见[组会文档](../reports/2026-11-26_weekly_dsge/meeting_report_20261126.md)。
+只有在相应政策验收后，才能报告非线性风险溢价、跨库存/财富状态GIRF、重新求解的机制反事实与福利。中国市场应用还需要开放经济支付、合约结算和数据桥，随后做模拟识别和真实估计。近期理论和数值依据见[10](10_recent_literature.md)，原计算汇报见[11月26日存档文档](../reports/2026-11-26_weekly_dsge/meeting_report_20261126.md)。

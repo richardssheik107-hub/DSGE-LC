@@ -1,0 +1,724 @@
+{
+  "schema_version": 1,
+  "model_id": "LC_DSGE_EQCHAIN_20261126",
+  "checked_on": "2026-12-01",
+  "meeting_date": "2026-12-04",
+  "parameter_source": "model/dsge/parameters.py",
+  "scope": "33 current dataclass fields; source evidence guides future calibration and does not validate the current synthetic values.",
+  "current_numeric_values_empirically_calibrated": false,
+  "core_defaults_modified": false,
+  "value_policy": "All current numerical values are synthetic choices or an explicit normalization. Source IDs support mechanisms, measurement or candidate calibration targets, never an unverified transfer of these values.",
+  "parameter_count": 33,
+  "parameters": [
+    {
+      "code_name": "beta",
+      "symbol": "β",
+      "current_value": 0.99,
+      "unit": "每月折现因子，无量纲",
+      "classification": "preference_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "期限一致的年度实际有效无风险回报；按 β_m=(1+r_A)^(-1/12) 设定稳态目标。",
+      "notes": "当前0.99为合成值。共同β是当前资产内点锚的选择；随机经济中债券价格由含约束楔子的Euler决定。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "gamma",
+      "symbol": "(γ_W,γ_I,γ_D,γ_F)",
+      "current_value": [
+        1.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "unit": "CRRA系数，无量纲；顺序W/I/D/F",
+      "classification": "preference_parameter",
+      "evidence_status": "mechanism_documented_value_unidentified",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "KL22",
+        "AGS22"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "消费风险、收入和资产持仓的联合资料，或明确的外部偏好限制和敏感性区间。",
+      "notes": "四个值均为合成选择。KL22使用Epstein–Zin而非本文CRRA，不能把其偏好参数直接填入本向量。",
+      "supporting_documents": [
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "labor_weight",
+      "symbol": "χ_N",
+      "current_value": 1.0,
+      "unit": "归一化劳动不效用权重；随劳动和消费单位变化",
+      "classification": "preference_scale",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "在消费与劳动单位确定后，匹配劳动供给、实际工资和工作时数目标。",
+      "notes": "当前1.0是合成权重，不把单位归一化和劳动供给经验限制混为一项已校准事实。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "labor_elasticity_power",
+      "symbol": "ν_N",
+      "current_value": 1.0,
+      "unit": "劳动不效用幂次，无量纲",
+      "classification": "preference_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "给定消费边际效用时的劳动供给Frisch弹性目标，当前形式对应1/ν_N。",
+      "notes": "不能将总劳动对工资的均衡变化直接当成这一偏导弹性；当前值为合成选择。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "a0",
+      "symbol": "A^0",
+      "current_value": 1.5,
+      "unit": "非LC产品数量/劳动单位",
+      "classification": "technology_scale",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "统一非LC产出与劳动的计量单位后，匹配该部门产出/劳动。",
+      "notes": "当前1.5为合成尺度；最终品计价归一与部门实物单位应同时登记。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "ab",
+      "symbol": "A^B",
+      "current_value": 1.8,
+      "unit": "Y^B/[H_D^φ(N^D)^α_n(D^s)^α_s(C_-)^α_c]",
+      "classification": "technology_scale",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "给定投入份额、固定要素单位和各类投入量后，匹配同口径下游产出水平。",
+      "notes": "具体双LC投入技术是项目设定；当前1.8不是文献移植的行业TFP。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "al",
+      "symbol": "A^L",
+      "current_value": 5.0,
+      "unit": "LC数量/产业劳动单位",
+      "classification": "technology_scale",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "同一工艺和生产范围内的LC产量与劳动投入；区分自产与贸易量。",
+      "notes": "工资另以wQ/A^L计入产业预算，非工资经营成本m不得再次包含同一劳动。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "fixed_factor",
+      "symbol": "H̄_D",
+      "current_value": 1.0,
+      "unit": "固定经营要素的归一化数量",
+      "classification": "structural_normalization",
+      "evidence_status": "normalization_chosen",
+      "current_value_origin": "normalization",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "固定要素单位取1；相应产出尺度由A^B配合设定，另识别租金份额φ。",
+      "notes": "这是单位约定，不是测得该部门只有一单位实物资本。固定要素供给不变且不可交易。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md"
+      ]
+    },
+    {
+      "code_name": "alpha_s",
+      "symbol": "α_s",
+      "current_value": 0.15,
+      "unit": "灵活LC投入产出弹性，无量纲",
+      "classification": "technology_share",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "同口径灵活LC投入支出占下游收入份额，并结合提前采购份额核验。",
+      "notes": "稳态零库存下D^s/Q=α_s/(α_s+α_c)；原外生需求弹性不能直接当这一技术份额。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "alpha_c",
+      "symbol": "α_c",
+      "current_value": 0.1,
+      "unit": "提前安排LC投入产出弹性，无量纲",
+      "classification": "technology_share",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "提前排产或采购投入的数量与支出，识别其和灵活投入的不同生产环节。",
+      "notes": "稳态C/D^s=α_c/α_s；当期耗用为C_{t-1}，当期C_t不计入本期消耗。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "phi",
+      "symbol": "φ",
+      "current_value": 0.15,
+      "unit": "下游固定经营要素份额，无量纲",
+      "classification": "technology_share",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "下游销售收入扣除工资与两类LC投入后的经营租金，需核对合并范围与其他成本。",
+      "notes": "φ>0使固定要素所有者取得收入；α_n=1−α_s−α_c−φ须为正。当前0.15为合成值。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "epsilon",
+      "symbol": "ε",
+      "current_value": 1.5,
+      "unit": "最终组合器部门替代弹性，无量纲",
+      "classification": "aggregation_parameter",
+      "evidence_status": "mechanism_documented_value_unidentified",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "BF22"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "两类部门产品相对数量对相对价格的变化，控制组合权重变化与部门划分。",
+      "notes": "文献支持部门投入与需求构成的机制，未给出本文ε=1.5。当前代码域ε>0且ε≠1。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "omega_bar",
+      "symbol": "ω̄",
+      "current_value": 0.35,
+      "unit": "最终组合权重，0到1之间",
+      "classification": "aggregation_parameter",
+      "evidence_status": "mechanism_documented_value_unidentified",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "BF22"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "两部门产品数量、相对价格和支出，并据CES关系恢复参考权重。",
+      "notes": "0.35为合成权重；一般相对价格下不等于LC行业销售额占比，也不是直接的家庭偏好估计。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "m_bar",
+      "symbol": "m̄",
+      "current_value": 0.2,
+      "unit": "最终品数量/LC数量",
+      "classification": "resource_cost_level",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "NBS-PPI25",
+        "NBS-DATA"
+      ],
+      "source_role": "measurement_framework_only",
+      "calibration_target": "同口径单位非工资生产投入；与工资、负荷和调产成本分开，平减后映射到最终品单位。",
+      "notes": "统计价格指数仅帮助建立实值口径，不能提供m̄=0.20。成本代理为负应检查口径，不能截断后取对数。",
+      "supporting_documents": [
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "pj_bar",
+      "symbol": "p̄^J",
+      "current_value": 0.4,
+      "unit": "最终品数量/新增月产能单位",
+      "classification": "resource_cost_level",
+      "evidence_status": "project_evidence_available_mapping_pending",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "YX-PLAN21"
+      ],
+      "source_role": "industry_evidence_for_future_calibration",
+      "calibration_target": "可归属产线的真实工程投入/新能力，剔除流动资金和无关配套并统一支出时点及价格单位。",
+      "notes": "投资额/新增能力约束p^J+χ_JJ/2+ω_BX^B的整体平均成本；不能单独识别线性系数。当前0.40仍为合成值。",
+      "supporting_documents": [
+        "docs/13_parameter_evidence.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "collateral_bar",
+      "symbol": "κ̄",
+      "current_value": 0.2,
+      "unit": "q b′^F/[P|h^F|]中的要求系数，无量纲",
+      "classification": "financial_constraint_parameter",
+      "evidence_status": "mechanism_documented_value_unidentified",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "AGS22",
+        "GFEX-LC23"
+      ],
+      "source_role": "mechanism_and_institutional_background",
+      "calibration_target": "金融参与者的实际抵押资产、持仓和合约规则生效记录；先解决一期净结算与现实交易制度的映射。",
+      "notes": "0.20为合成值；官方合约最低保证金比例不是本文自有安全资产约束的直接估计，AGS22也不使用本项目的绝对期货头寸形式。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "alpha_q",
+      "symbol": "α_Q",
+      "current_value": 0.8,
+      "unit": "最终品数量/LC数量",
+      "classification": "load_cost_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "在产量、技术有效能力和非工资投入可比时，匹配边际或平均成本随负荷率的变化。",
+      "notes": "与ν_Q联合决定负荷成本；不能仅凭一个稳态产量或单位总成本分开识别。当前0.80为合成值。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "nu_q",
+      "symbol": "ν_Q",
+      "current_value": 2.0,
+      "unit": "负荷成本曲率，无量纲",
+      "classification": "load_cost_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "多种负荷率下的成本和产量资料；检验幂次形式与曲率敏感性。",
+      "notes": "成本随产量的幂次为ν_Q+1，边际成本负荷项幂次为ν_Q；当前2.0为合成值。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "adjustment_q",
+      "symbol": "κ_Q",
+      "current_value": 0.15,
+      "unit": "最终品数量/(LC月产量单位)^2",
+      "classification": "adjustment_cost_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "成本或价格变化后的排产速度、月度产量变化及生产调整支出；与负荷成本共同识别。",
+      "notes": "恒定稳态Q_t=Q_{t-1}时这一成本为0，不能只匹配稳态水平识别；当前0.15为合成值。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "adjustment_c",
+      "symbol": "κ_C",
+      "current_value": 0.15,
+      "unit": "最终品数量/(LC采购计划单位)^2",
+      "classification": "adjustment_cost_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "采购计划修订、提前排产及下月实际耗用资料，识别计划调整的速度和支出。",
+      "notes": "恒定稳态C_t=C_{t-1}时成本为0。该机制与κ_Q不同，不能因当前值相同而合为一项参数。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "chi_j",
+      "symbol": "χ_J",
+      "current_value": 0.2,
+      "unit": "最终品数量/(新增月产能单位)^2",
+      "classification": "adjustment_cost_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "YX-PLAN21"
+      ],
+      "source_role": "industry_evidence_for_joint_cost_calibration",
+      "calibration_target": "不同项目规模与启动规模的真实成本；与p^J及同时在建项目共同校准。",
+      "notes": "成本是χ_JJ_t^2/2，不是投资变动率成本；正投资稳态仍有该成本及边际项χ_JJ。公开预算不单独识别χ_J=0.20。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/13_parameter_evidence.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "congestion",
+      "symbol": "ω_B",
+      "current_value": 0.05,
+      "unit": "最终品数量/(新增月产能单位×在建能力单位)",
+      "classification": "adjustment_cost_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "YX-PLAN21"
+      ],
+      "source_role": "industry_evidence_for_joint_cost_calibration",
+      "calibration_target": "同期新开工、在建规模与工程投入；区分自身在建拥挤和外部停缓建原因。",
+      "notes": "正投资且L>1的稳态成本仍为ω_B(L−1)J^2；投资FOC还包含未来自身拥挤，不得因Q/C调整成本为0一并删去。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/13_parameter_evidence.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "inventory_survival",
+      "symbol": "α_I",
+      "current_value": 0.99,
+      "unit": "一个月后的实物存续比例，无量纲",
+      "classification": "storage_parameter",
+      "evidence_status": "mechanism_documented_value_unidentified",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "GMS24"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "同货权同品级LC仓储前后实物数量，区分真实损耗、计量差异和出入库流量。",
+      "notes": "0.99为合成月度比例；文献提供库存存续的机制，未提供LC的这一数值。年度存续须按相同过程复合。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "storage_linear",
+      "symbol": "s_I",
+      "current_value": 0.02,
+      "unit": "每月最终品数量/库存LC数量",
+      "classification": "storage_parameter",
+      "evidence_status": "mechanism_documented_value_unidentified",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "GMS24"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "同口径仓储、保管等真实服务费用，并按最终品计价；金融融资机会成本另处理。",
+      "notes": "当前0.02为合成值；现行仓储函数不含便利收益，费用不能包含已单列的金融资产支付。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "storage_quadratic",
+      "symbol": "χ_I",
+      "current_value": 0.05,
+      "unit": "每月最终品数量/(库存LC数量)^2",
+      "classification": "storage_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "不同库存规模下真实仓储支出和容量拥挤情况，检验二次成本的适用范围。",
+      "notes": "0.05为合成曲率；不能把库存收益或价格升值当成负的真实仓储资源耗用。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "depreciation",
+      "symbol": "δ",
+      "current_value": 0.03,
+      "unit": "投用能力每月几何衰减比例，无量纲",
+      "classification": "capacity_parameter",
+      "evidence_status": "project_evidence_available_mapping_pending",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "YX-AR24",
+        "TQ-AR24"
+      ],
+      "source_role": "industry_evidence_for_future_calibration",
+      "calibration_target": "投用设备按龄期的可用能力、退出更新和维护恢复；资产寿命披露用于分组与外部限制。",
+      "notes": "年报的直线或加速会计折旧不直接等于能力衰减。0.03月率为合成值，对应年有效折旧约30.62%。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/13_parameter_evidence.md"
+      ]
+    },
+    {
+      "code_name": "construction_lag",
+      "symbol": "L",
+      "current_value": 3,
+      "unit": "从本期开工到首次可用的整数月数",
+      "classification": "timing_parameter",
+      "evidence_status": "project_evidence_available_mapping_pending",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "YX-PLAN21",
+        "YX-IR2103",
+        "YX-START21",
+        "YX-PROFILE",
+        "YX-AR22",
+        "TQ-AR21",
+        "TQ-AR24"
+      ],
+      "source_role": "industry_evidence_for_future_calibration",
+      "calibration_target": "逐生产线实际施工投入到首个可用月份的间隔，保留季度区间和停缓建，按工艺及新增能力汇总。",
+      "notes": "当前L=3为合成设定；规划工期、董事会日期和竣工转固日期分别记录。现行技术固定L，不把融资导致的停工自动解释为工程滞后。",
+      "supporting_documents": [
+        "docs/13_parameter_evidence.md"
+      ]
+    },
+    {
+      "code_name": "ramp_weights",
+      "symbol": "(g_0,…,g_{R−1})，R=len(ramp_weights)",
+      "current_value": [
+        0.45,
+        0.8
+      ],
+      "unit": "首次可用后的逐月技术能力权重，无量纲",
+      "classification": "timing_and_capacity_profile",
+      "evidence_status": "project_evidence_available_mapping_pending",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "YX-AR22",
+        "TQ-AR24",
+        "YH-TRIAL25"
+      ],
+      "source_role": "industry_evidence_for_future_calibration",
+      "calibration_target": "逐线试车、合格产品和成熟运行事件，以及各月技术有效能力与经济排产负荷。",
+      "notes": "现有(0.45,0.80)及R=2都是合成选择；达产日期只约束阶段，Q/名义产能同时含经济负荷、爬坡和折旧。R=0可用空向量表示。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/13_parameter_evidence.md"
+      ]
+    },
+    {
+      "code_name": "debt_floors",
+      "symbol": "(b̲_W,b̲_I,b̲_D)",
+      "current_value": [
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "unit": "最终品债券面值；顺序W/I/D",
+      "classification": "financial_constraint_parameter",
+      "evidence_status": "mechanism_documented_value_unidentified",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "AGS22"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "主体融资边界、可抵押资产与偿付信息；与本模型企业合并所有权口径对应。",
+      "notes": "三项−0.50为合成下界。F不加入该向量，其债券限制由现有抵押式给出；有限债务下界本身不保证所有后继正消费。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "anchor_bonds",
+      "symbol": "(b̄_W,b̄_I,b̄_D,b̄_F)",
+      "current_value": [
+        -0.05,
+        -0.1,
+        -0.05,
+        0.2
+      ],
+      "unit": "最终品债券面值；顺序W/I/D/F",
+      "classification": "initial_condition",
+      "evidence_status": "synthetic_initial_condition",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "KL22"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "初始净资产分配与企业所有权口径；缺少资料时明确固定财富情景并做敏感性。",
+      "notes": "当前净额为0，F正债权有其他主体负债对手。共同β的内点稳态Euler不唯一识别这组财富；不每期重置该分配。",
+      "supporting_documents": [
+        "docs/12_baseline_and_steady_state.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "shock_persistence",
+      "symbol": "(ρ_ω,ρ_m,ρ_J,ρ_κ)",
+      "current_value": [
+        0.8,
+        0.75,
+        0.7,
+        0.8
+      ],
+      "unit": "月度AR(1)系数，无量纲；顺序与shock_names一致",
+      "classification": "shock_process_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "GL25"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "分别构造基本面与观测方程，先从非工资经营成本状态开始；测量误差显著时联合估计。",
+      "notes": "当前(0.80,0.75,0.70,0.80)均未估计。文献支持基本面持久过程，价格自相关不是这些结构持续性；跨频转换需区分末值和期间平均。",
+      "supporting_documents": [
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "shock_scales",
+      "symbol": "(σ_ω,σ_m,σ_J,σ_κ)",
+      "current_value": [
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "unit": "单月单位方差创新载荷；ω为logit尺度，其余为对数尺度",
+      "classification": "shock_process_parameter",
+      "evidence_status": "needs_data",
+      "current_value_origin": "synthetic_example",
+      "source_ids": [
+        "GL25"
+      ],
+      "source_role": "mechanism_only",
+      "calibration_target": "在趋势、季节性、工艺构成和观测误差明确后，识别各基本面状态的一步创新标准差。",
+      "notes": "代码默认四项0.01为合成尺度；现有主局部IRF将四项覆盖为0.001，确定性锚覆盖为0。σ不是状态无条件标准差，也不是价格或产量的统一变动幅度。",
+      "supporting_documents": [
+        "docs/11_shock_audit.md",
+        "docs/14_data_and_identification_plan.md"
+      ]
+    },
+    {
+      "code_name": "shock_names",
+      "symbol": "(z^ω,z^m,z^J,z^κ)的代码标签",
+      "current_value": [
+        "z_omega",
+        "z_m",
+        "z_pj",
+        "z_kappa"
+      ],
+      "unit": "字符串标签，无数值单位",
+      "classification": "structural_labels",
+      "evidence_status": "structural_definition",
+      "current_value_origin": "structural_definition",
+      "source_ids": [],
+      "source_role": "none",
+      "calibration_target": "保持创新、持续状态、参数向量和结果列的次序一致；名称不是可估计参数。",
+      "notes": "四个入口分别是组合权重、经营成本、开工资源和抵押要求。两点核及独立性属于当前结构设定，未因采用标签而得到数据识别。",
+      "supporting_documents": [
+        "docs/06_equation_chain.md",
+        "docs/07_shock_transmission.md"
+      ]
+    }
+  ],
+  "derived_quantities": [
+    {
+      "name": "ramp_length",
+      "symbol": "R",
+      "current_value": 2,
+      "formula": "len(ramp_weights)",
+      "unit": "months",
+      "notes": "Not an independent dataclass field; changing R requires changing the ramp vector."
+    },
+    {
+      "name": "labor_share",
+      "symbol": "α_n",
+      "current_value": 0.6,
+      "formula": "1-alpha_s-alpha_c-phi",
+      "unit": "dimensionless",
+      "notes": "Must remain strictly positive."
+    },
+    {
+      "name": "state_dimension",
+      "symbol": "dim(S)",
+      "current_value": 18,
+      "formula": "4+construction_lag+ramp_length+9",
+      "unit": "independent canonical state coordinates",
+      "notes": "The selected zero-inventory local branch drops one inherited inventory coordinate; the canonical count remains 18 at current defaults."
+    }
+  ],
+  "runtime_overrides": [
+    {
+      "context": "deterministic_stationary_anchor",
+      "code_name": "shock_scales",
+      "override_value": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_path": "model/dsge/steady_state.py",
+      "purpose": "Zero-risk restriction used only for the deterministic anchor; not a change in configured parameters."
+    },
+    {
+      "context": "main_local_conditional_mean_irfs",
+      "code_name": "shock_scales",
+      "override_value": [
+        0.001,
+        0.001,
+        0.001,
+        0.001
+      ],
+      "source_path": "results/local_stochastic/irf_sigma_0p001.csv",
+      "purpose": "Small-amplitude synthetic local illustration already computed; no empirical scale estimate."
+    },
+    {
+      "context": "local_irf_amplitude_comparison",
+      "code_name": "shock_scales",
+      "override_value": [
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "source_path": "results/local_stochastic/irf_sigma_0p01.csv",
+      "purpose": "Amplitude comparison at the default scale, not the main report result."
+    }
+  ],
+  "reference_registries": [
+    "references/library.json",
+    "references/parameter_sources_20261204.json",
+    "references/data_sources_20261204.json"
+  ],
+  "documentation": [
+    "docs/12_baseline_and_steady_state.md",
+    "docs/13_parameter_evidence.md",
+    "docs/14_data_and_identification_plan.md"
+  ]
+}

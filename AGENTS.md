@@ -1,6 +1,6 @@
 # 当前任务：建设完整 DSGE
 
-用户在 2026-11-26 明确选择完整 DSGE，并要求旧实验、旧文档集中归档。此决定取代前一轮优先部分均衡的建议，也取代冻结版本的“唯一现行 E01—E31”约束。先读 README.md、project.json、docs/01_repository_audit.md、docs/02_group_paper_alignment.md、docs/03_dsge_blueprint.md、docs/04_implementation_plan.md、docs/05_validation_and_data.md、现行规范docs/06_equation_chain.md、冲击docs/07_shock_transmission.md、逐组迁移docs/08_legacy_equation_map.md、本轮计算docs/09_stochastic_computation.md、近期来源docs/10_recent_literature.md、冲击审计docs/11_shock_audit.md及reports/2026-11-26_weekly_dsge/meeting_report_20261126.md。
+用户在 2026-11-26 明确选择完整 DSGE，并要求旧实验、旧文档集中归档。此决定取代前一轮优先部分均衡的建议，也取代冻结版本的“唯一现行 E01—E31”约束。先读 README.md、project.json、docs/01_repository_audit.md、docs/02_group_paper_alignment.md、docs/03_dsge_blueprint.md、docs/04_implementation_plan.md、docs/05_validation_and_data.md、现行规范docs/06_equation_chain.md、冲击docs/07_shock_transmission.md、逐组迁移docs/08_legacy_equation_map.md、本轮计算docs/09_stochastic_computation.md、近期来源docs/10_recent_literature.md、冲击审计docs/11_shock_audit.md、基准与稳态docs/12_baseline_and_steady_state.md、参数证据docs/13_parameter_evidence.md、观测与识别docs/14_data_and_identification_plan.md、model/calibration/parameter_ledger_20261204.json，以及当前汇报reports/2026-12-04_weekly_dsge/meeting_report_20261204.md。11.26精简修订稿与计算工作稿的入口分别见reports/README.md。
 
 ## 当前模型与研究纪律
 
@@ -18,6 +18,9 @@
 - 当前局部解有3个受冲击激发的财富单位根；不得宣称已验证平稳财富分布、平稳无条件方差或FEVD。仅在本局部全程松弛分支，抵押创新响应为零；不能将此推广为所有未来约束概率下均无金融效应。
 - results/local_stochastic是当前局部解和条件均值响应，不是行业校准、预测或非线性GIRF。350步非线性投影被原条件、转移稳定性和可达后继抵押检查拒绝；失败证据必须保留，不得混作成功政策。
 
+- 12.4汇报按月度基准、主体收支、稳态关系、经营成本冲击传导和参数依据组织，不展示数值IRF。33个默认字段已有参数台账；公开项目事件与年报支持后续校准，不代表当前合成值已经识别。原数值结果和失败投影记录继续保留。
+- 稳态须区分名义安装能力与爬坡加权有效能力；不能无条件把J=δK写到有效能力上。无便利收益、价格固定、边际仓储成本非负的确定性基准选择零库存，不将其推成随机经济永不持有库存。
+
 ## 归档与数据
 
 - archive/2026-11-26_pre_dsge 是唯一历史归档入口；默认不读作当前规范，不自动运行其中脚本。显式核验/迁移时应标明源提交和用途。
@@ -28,6 +31,6 @@
 
 ## 验证与发布
 
-默认检查在project.json的checks：check_repository.py只读核对规范、数值证据、IRF/快照、图表指纹和归档；validate_equation_chain.py复算锚与原17项测试；validate_shocks.py复算冲击审计；solve_stochastic.py复算局部随机解；unittest发现当前全部测试。修改经济代码后重建相应证据，旧门槛不继承。完整随机证据生成命令为 OPENBLAS_NUM_THREADS=1 python scripts/solve_stochastic.py --fit-projection --max-nfev 350 --write-report；已有失败投影记录时，普通--write-report被保护性拒绝，不能静默抹去失败证据。方程唯一规范为docs/06_equation_chain.md，E01—E31保留编号不意味着原式不变；不得将36+L+R计数当独立秩证明。共同β、0<δ<1及选定稳态分支是当前数值子域。单点评估不能声明已解随机政策。
+默认检查在project.json的checks：check_repository.py只读核对规范、数值证据、IRF/快照、图表/汇报指纹、参数台账、已存基准证据和归档；validate_equation_chain.py复算锚与原17项测试；validate_shocks.py复算冲击审计；validate_baseline.py复算月度稳态、主体收支及建设/爬坡边界；solve_stochastic.py复算局部随机解；unittest发现当前全部测试。修改经济代码后重建相应证据，旧门槛不继承。完整随机证据生成命令为 OPENBLAS_NUM_THREADS=1 python scripts/solve_stochastic.py --fit-projection --max-nfev 350 --write-report；已有失败投影记录时，普通--write-report被保护性拒绝，不能静默抹去失败证据。方程唯一规范为docs/06_equation_chain.md，E01—E31保留编号不意味着原式不变；不得将36+L+R计数当独立秩证明。共同β、0<δ<1及选定稳态分支是当前数值子域。单点评估不能声明已解随机政策。
 
 禁止force push、删除历史分支、git reset --hard、git clean或清理未知用户文件。明确路径写入，审查差异，读取远端头，以预期SHA作非强制快进。没有实际执行，不报告已提交、已运行、已复现或已通过。

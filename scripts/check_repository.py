@@ -6,9 +6,11 @@ import json
 import re
 import sys
 import zipfile
+import xml.etree.ElementTree as ET
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 
 def read_json(path):
@@ -312,7 +314,7 @@ def check_shock_evidence(status, spec, errors):
 def check_report_artifacts(status, errors):
     start = len(errors)
     try:
-        plot = read_json(status['weekly_report']['figure_manifest'])
+        plot = read_json(status['computational_report']['figure_manifest'])
         if plot['model_id'] != status['model_id'] or plot['result_kind'] != 'LOCAL_FIRST_ORDER_RE_WITH_LEADING_RISKY_PORTFOLIO':
             errors.append('Figure manifest identifies a different model/result.')
         if not (plot['synthetic_parameters'] is True and plot['nonlinear_girf'] is False
@@ -332,8 +334,110 @@ def check_report_artifacts(status, errors):
                 with zipfile.ZipFile(path) as document:
                     if 'word/document.xml' not in document.namelist():
                         errors.append('Current Word deliverable lacks main document XML: ' + artifact)
+        downloads = read_json(status['report_download_registry'])
+        sources = {row['id']: row for row in downloads['items']}
+        if len(sources) != 7 or downloads['pdf_full_texts_committed'] is not False:
+            errors.append('Report full-text download scope changed.')
+        for row in sources.values():
+            if not (row['http_status'] == 200 and row['pdf_header_valid'] is True
+                    and row['pdf_pages'] > 0 and row['size_bytes'] > 0
+                    and re.fullmatch(r'[0-9a-f]{64}', row['sha256'])
+                    and row['full_source_committed'] is False and row['version']):
+                errors.append('Incomplete report PDF download evidence: ' + row['id'])
+        ns = {'w': 'http://schemas.openxmlformats.org/wordprocessingml/2006/main',
+              'm': 'http://schemas.openxmlformats.org/officeDocument/2006/math'}
+        for manifest_path in status['meeting_report_manifests']:
+            report = read_json(manifest_path)
+            check_hashes({report['source']: report['source_sha256'],
+                          report['builder']: report['builder_sha256'],
+                          report['docx']: report['docx_sha256']}, errors, 'Meeting report')
+            if not (report['model_id'] == status['model_id']
+                    and report['numerical_results_included'] is False
+                    and report['industry_calibration_completed'] is False
+                    and report['private_cumulative_document_republished'] is False
+                    and report['paragraph_styles_resolved'] is True):
+                errors.append('Meeting report scope differs: ' + manifest_path)
+            with zipfile.ZipFile(ROOT / report['docx']) as document:
+                xml = ET.fromstring(document.read('word/document.xml'))
+                styles = ET.fromstring(document.read('word/styles.xml'))
+                rels = ET.fromstring(document.read('word/_rels/document.xml.rels'))
+                actual = {'editable_office_math_count': len(xml.findall('.//m:oMath', ns)),
+                          'display_equation_count': len(xml.findall('.//m:oMathPara', ns)),
+                          'tables': len(xml.findall('.//w:tbl', ns)),
+                          'figures': len(xml.findall('.//w:drawing', ns)),
+                          'source_download_links': len(xml.findall('.//w:hyperlink', ns))}
+                for key, value in actual.items():
+                    if value != report[key]:
+                        errors.append(f'Meeting report {key} differs: {manifest_path}')
+                if actual['figures'] != 0:
+                    errors.append('Unexpected figure in the scoped meeting report.')
+                defined = {s.attrib.get('{' + ns['w'] + '}styleId') for s in styles}
+                used = {s.attrib.get('{' + ns['w'] + '}val')
+                        for s in xml.findall('.//w:pStyle', ns)}
+                if not used <= defined:
+                    errors.append('Undefined Word paragraph styles: ' + manifest_path)
+                hyperlink_targets = {r.attrib['Target'] for r in rels
+                                     if r.attrib.get('Type', '').endswith('/hyperlink')}
+                expected_ids = downloads['report_sources'][report['source']]
+                expected_urls = {sources[source_id]['url'] for source_id in expected_ids}
+                if hyperlink_targets != expected_urls:
+                    errors.append('Word download links differ from verified sources: ' + manifest_path)
+                markdown = (ROOT / report['source']).read_text(encoding='utf-8')
+                if not all(url in markdown for url in expected_urls):
+                    errors.append('Markdown download links differ from verified sources: ' + manifest_path)
     except (OSError, KeyError, TypeError, ValueError, zipfile.BadZipFile) as error:
         errors.append('Report artifacts could not be verified: ' + str(error))
+    return len(errors) == start
+
+
+def check_baseline_and_parameters(status, refs, errors):
+    """Check saved baseline evidence and parameter provenance, without solving."""
+    start = len(errors)
+    try:
+        from model.dsge.parameters import Parameters
+        baseline = read_json(status['baseline_validation_document'])
+        ledger = read_json(status['parameter_ledger'])
+        if baseline['model_id'] != status['model_id'] or ledger['model_id'] != status['model_id']:
+            errors.append('Baseline/parameter model identifiers disagree.')
+        if not (baseline['passed'] is True and baseline['synthetic_parameters'] is True
+                and baseline['china_calibration_claimed'] is False
+                and baseline['new_stochastic_solver_claimed'] is False
+                and baseline['equation_chain_modified'] is False):
+            errors.append('Baseline evidence scope differs.')
+        check_hashes(baseline['source_sha256'], errors, 'Monthly baseline')
+        anchor = baseline['original_anchor_reproduced']
+        capital = baseline['capital_stock_and_cohort_checks']
+        if not (anchor['passed'] and 0 <= anchor['max_abs_original_residual'] < 1e-8
+                and capital['passed'] and capital['case_count'] == len(capital['cases']) == 36
+                and 0 <= capital['maximum_absolute_error'] < 1e-8
+                and all(baseline[key]['passed'] is True for key in
+                        ('stationary_accounts', 'stationary_inventory', 'stationary_investment'))):
+            errors.append('Saved monthly baseline checks fail their gates.')
+        defaults = json.loads(json.dumps(Parameters().to_dict()))
+        rows = ledger['parameters']
+        listed = {row['code_name']: row['current_value'] for row in rows}
+        if not (len(listed) == len(rows) == ledger['parameter_count'] == len(defaults)
+                and listed == defaults and ledger['core_defaults_modified'] is False
+                and ledger['current_numeric_values_empirically_calibrated'] is False):
+            errors.append('Parameter ledger no longer matches the synthetic defaults.')
+        source_ids = {row['id'] for row in refs['items']}
+        for path in status['supplementary_source_registries']:
+            registry = read_json(path)
+            if registry['model_id'] != status['model_id']:
+                errors.append('Supplementary registry model differs: ' + path)
+            if not {row['id'] for row in registry['items']} <= source_ids:
+                errors.append('Supplementary registry has unregistered sources: ' + path)
+        for row in rows:
+            if not set(row['source_ids']) <= source_ids:
+                errors.append('Parameter uses unknown sources: ' + row['code_name'])
+            for path in row['supporting_documents']:
+                if not (ROOT / path).is_file():
+                    errors.append('Parameter supporting document missing: ' + path)
+            if not all(row.get(key) for key in ('unit', 'classification', 'evidence_status',
+                                               'current_value_origin', 'source_role', 'calibration_target')):
+                errors.append('Parameter provenance is incomplete: ' + row['code_name'])
+    except (OSError, KeyError, TypeError, ValueError) as error:
+        errors.append('Baseline/parameter evidence could not be verified: ' + str(error))
     return len(errors) == start
 
 
@@ -391,7 +495,8 @@ def main():
     if spec['shock_states'] != ['z_omega', 'z_m', 'z_pj', 'z_kappa']:
         errors.append('Active shock definitions differ.')
     if status['checks'] != ['python scripts/check_repository.py', 'python scripts/validate_equation_chain.py',
-                           'python scripts/validate_shocks.py', 'python scripts/solve_stochastic.py',
+                           'python scripts/validate_shocks.py', 'python scripts/validate_baseline.py',
+                           'python scripts/solve_stochastic.py',
                            'python -m unittest discover -s tests -v']:
         errors.append('Default checks differ from current-only gates.')
     anchor_check_start = len(errors)
@@ -420,6 +525,7 @@ def main():
     local_metrics = check_local_stochastic(status, spec, validation, errors)
     shock_verified = check_shock_evidence(status, spec, errors)
     report_artifacts_verified = check_report_artifacts(status, errors)
+    baseline_and_parameters_verified = check_baseline_and_parameters(status, refs, errors)
 
     canonical = (ROOT / spec['canonical_document']).read_text(encoding='utf-8')
     headings = re.findall(r'^### (E\d{2})｜(.+)$', canonical, re.M)
@@ -434,7 +540,9 @@ def main():
     if status['primary_reference_id'] != 'HOG-REF' or spec['primary_structure_source'] != 'HOG-REF':
         errors.append('The main group reference was displaced.')
     for item in refs['items']:
-        for field in ('authors', 'year', 'title', 'publication', 'url', 'verification',
+        if not item.get('year') and item.get('publication_date_status') != 'not_stated_on_live_page':
+            errors.append(f'Missing source year or explicit undated status: {item["id"]}')
+        for field in ('authors', 'title', 'publication', 'url', 'verification',
                       'locator', 'supports', 'does_not_support', 'checked_on'):
             if not item.get(field):
                 errors.append(f'Missing source field {item["id"]}: {field}')
@@ -534,6 +642,7 @@ def main():
         'local_stochastic_result_scope': 'selected-regime first-order RE, leading portfolio and conditional-mean IRF; not global/nonlinear equilibrium',
         **local_metrics, 'shock_evidence_verified': shock_verified,
         'report_artifacts_verified': report_artifacts_verified,
+        'baseline_and_parameter_evidence_verified': baseline_and_parameters_verified,
         'full_nonlinear_stochastic_equilibrium_solved': False,
         'stationary_kkt_evidence_verified': anchor_verified,
         'errors': errors, 'passed': not errors,

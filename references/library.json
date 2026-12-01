@@ -1,6 +1,6 @@
 {
   "scope": "Current DSGE design. Group hog manuscript is the primary structural reference; published sources check individual mechanisms and methods, not LC parameter values or completed results.",
-  "checked_on": "2026-11-26",
+  "checked_on": "2026-12-01",
   "policy": "Verification levels are source specific. Working-paper and published versions have separate locators. Project-specific algebra is identified as a derivation, not attributed verbatim to a paper.",
   "items": [
     {
@@ -272,7 +272,16 @@
       "locator": "Author manuscript section2.1, pp.6-7, equations(1)-(6); section2.2 equation(8) and Assumption2.1.",
       "supports": "Storage nonnegativity and expected discounted future price in inventory optimality; state-dependent discounting and conditions for a well-defined storage equilibrium.",
       "does_not_support": "Their discount-factor and production processes are exogenous. Their existence/uniqueness theorem does not prove the present endogenous-SDF four-owner GE or justify an extra exogenous policy rate in our closed real model.",
-      "checked_on": "2026-11-26"
+      "checked_on": "2026-12-01",
+      "download_verification": {
+        "checked_on": "2026-12-01",
+        "http_status": 200,
+        "pdf_header_valid": true,
+        "pdf_pages": 40,
+        "size_bytes": 1185882,
+        "sha256": "e646c44d6fa8ed93e91d89fd362dc01523b219d9b8f1e708e7985dac58451f51",
+        "full_source_committed": false
+      }
     },
     {
       "id": "GL25",
@@ -292,7 +301,16 @@
       "locator": "2023 manuscript pp.5-8 equations(1)-(6): observed cost/planting shocks, future harvest shock, inventory inequality, persistent demand; section2.4 pp.10-11 policy system.",
       "supports": "Shocks enter primitive costs/demand and respect information timing; demand AR(1), supply shocks, storage complementarity and common-policy rational expectations. Prices plus quantities assist identification.",
       "does_not_support": "Their four shocks are not our four shocks; Gaussian innovations do not validate our two-point kernel; their grain estimates do not calibrate lithium. Do not mix 2023 equation numbers with 2025 journal pages.",
-      "checked_on": "2026-11-26"
+      "checked_on": "2026-12-01",
+      "download_verification": {
+        "checked_on": "2026-12-01",
+        "http_status": 200,
+        "pdf_header_valid": true,
+        "pdf_pages": 62,
+        "size_bytes": 419946,
+        "sha256": "1f9428c0a5e3198ad9e96ff934ab8f01730c49fa1be7a1a56577b67adacb17a0",
+        "full_source_committed": false
+      }
     },
     {
       "id": "KL22",
@@ -312,7 +330,16 @@
       "locator": "Printed pp.2253-2256, budgets(2)-(3), clearing(9)-(12), portfolio FOC(13), Proposition1; p.2267 section3.2.5 wealth state(39) and global solution.",
       "supports": "Heterogeneous risk bearing and wealth redistribution affect equilibrium premia; portfolio decisions require marginal-utility-weighted expected excess payoffs; wealth shares belong in the state.",
       "does_not_support": "It uses Epstein-Zin preferences, nominal policy and mortality/newborn redistribution. These are not part of our current CRRA real model; its wealth stabilization and calibration cannot be silently imported.",
-      "checked_on": "2026-11-26"
+      "checked_on": "2026-12-01",
+      "download_verification": {
+        "checked_on": "2026-12-01",
+        "http_status": 200,
+        "pdf_header_valid": true,
+        "pdf_pages": 34,
+        "size_bytes": 412738,
+        "sha256": "57e8a3a05673ee392dedab13ad544c28acdc4b2ca0b9a245278fb4ce7df49f66",
+        "full_source_committed": false
+      }
     },
     {
       "id": "CKKT24",
@@ -324,11 +351,24 @@
       "pages": "103779",
       "doi": "10.1016/j.jfineco.2024.103779",
       "url": "https://www.sciencedirect.com/science/article/pii/S0304405X24000023",
-      "verification": "Publisher bibliographic record, abstract and introduction inspected; full article equations not certified",
-      "locator": "Publisher Abstract and Introduction; no journal equation locator claimed.",
+      "verification": "2024 publisher metadata plus full public 2022-04-08 author manuscript download; sections 2.1 and 2.2 read",
+      "locator": "2022-04-08 author manuscript printed pp.8-12 (PDF pp.10-14), sections2.1-2.2: information arrival, capital budgeting and costly plan deviations; journal equation numbering not claimed.",
       "supports": "Investment plans precede production and interact with uncertainty and later information; recent motivation for retaining time-to-build and procurement/investment timing.",
       "does_not_support": "Does not derive our exact B/Z queues, ramp coefficients, internal-congestion cost, quadratic procurement adjustment or lithium project duration. Those remain explicit project assumptions with independently derived FOCs.",
-      "checked_on": "2026-11-26"
+      "checked_on": "2026-12-01",
+      "open_version": {
+        "version": "2022-04-08 author manuscript hosted by Keio University; not final journal pagination",
+        "url": "https://ies.keio.ac.jp/upload/20220614macro_kimura_wp.pdf"
+      },
+      "download_verification": {
+        "checked_on": "2026-12-01",
+        "http_status": 200,
+        "pdf_header_valid": true,
+        "pdf_pages": 90,
+        "size_bytes": 980864,
+        "sha256": "5dbbf56fcb91d5ee14f9b8bd4cc03e6fecb9d351f6d40f5a3cb8fd76f2ead0ce",
+        "full_source_committed": false
+      }
     },
     {
       "id": "MMW21",
@@ -356,11 +396,24 @@
       "pages": "1471-1525",
       "doi": "10.1111/iere.12575",
       "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/iere.12575",
-      "verification": "Publisher full text, native displayed equations and methodological sections inspected",
+      "verification": "Published PDF from author course repository downloaded and parsed; current source pages and previous section/equation locators retained.",
       "locator": "Section3: equations(7),(9),(15)-(22); section4.1 Definition2 and equations(23)-(32); section4.2.2 equations(40)-(48), section4.2.5 validation.",
       "supports": "Finite-state stochastic GE; endogenous asset distributions; collateral KKT wedges in asset Euler equations; common state-transition/policy expectations; budgets, market clearing and out-of-sample residual checks.",
       "does_not_support": "Its collateral is capital backing a short bond, not our cash backing absolute futures exposure. Our exact constraint and subgradient follow our own budget/Lagrangian. The method does not guarantee global optimality or equilibrium uniqueness here.",
-      "checked_on": "2026-11-26"
+      "checked_on": "2026-12-01",
+      "open_version": {
+        "version": "Published article in author course repository",
+        "url": "https://raw.githubusercontent.com/sischei/cemracs2026_DEQN/main/lectures/lecture_1/readings/Azinovic_Gaegauf_Scheidegger_2022_DEQN.pdf"
+      },
+      "download_verification": {
+        "checked_on": "2026-12-01",
+        "http_status": 200,
+        "pdf_header_valid": true,
+        "pdf_pages": 55,
+        "size_bytes": 4756438,
+        "sha256": "c7a28c2f24fdaa27245347f0db9355656bf10ed7f5cff765674d4894d896215d",
+        "full_source_committed": false
+      }
     },
     {
       "id": "DNH25",
@@ -440,6 +493,332 @@
       "supports": "Jointly determine zero-order portfolio differences and first-order other variables using second-order portfolio Euler differentials; one-order changing portfolios require third-order portfolio conditions and second-order other equations.",
       "does_not_support": "Neither its country equity portfolios nor its trading frictions are our cash-collateralized lithium contract. No claim of replicating its full solution algorithm or journal-version equation numbering.",
       "checked_on": "2026-11-26"
+    },
+    {
+      "id": "YX-PLAN21",
+      "authors": "永兴特种材料科技股份有限公司",
+      "year": 2021,
+      "title": "2021年度非公开发行A股股票预案（修订稿）",
+      "publication": "公司正式披露原文",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-11-23/1211672730.PDF",
+      "verification": "HTTP200完整下载；PDF文件头与pdfinfo页数校验；pdftotext定位；重要投资及折旧表经页面渲染检查",
+      "locator": "PDF及印刷页码 28, 29",
+      "supports": "碳酸锂项目计划建设12个月，固定资产投资49,661万元、铺底流动资金3,555万元；选矿项目另列。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "预算与规划，并非已实现工期或最终竣工成本。",
+      "published_on": "2021-11-23",
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "size_bytes": 571810,
+        "sha256": "9f4af1d0251fa4d45e76838a7f37f02198d7d3f8884120c3308665bb207ef3e5",
+        "pdf_header_valid": true,
+        "pdf_pages": 54,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json"
+    },
+    {
+      "id": "YX-IR2103",
+      "authors": "永兴特种材料科技股份有限公司",
+      "year": 2021,
+      "title": "投资者关系活动记录表 第75号",
+      "publication": "公司正式披露原文",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-25/1209452895.PDF",
+      "verification": "HTTP200完整下载；PDF文件头与pdfinfo页数校验；pdftotext定位；重要投资及折旧表经页面渲染检查",
+      "locator": "PDF及印刷页码 1, 2",
+      "supports": "2021-03-24活动记录确认二期碳酸锂项目已举行开工仪式；配置两条各1万吨/年产线。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "开工仪式不等于逐月实际工程投入；一期与二期公辅设施共用影响资本强度。",
+      "published_on": "2021-03-25",
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "size_bytes": 122226,
+        "sha256": "3c6a24228a0b929a6706f1c3ebdd985bb8ed27ed49d47106560e406c5d550772",
+        "pdf_header_valid": true,
+        "pdf_pages": 2,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json"
+    },
+    {
+      "id": "YX-START21",
+      "authors": "永兴特种材料科技股份有限公司",
+      "year": 2021,
+      "title": "永兴新能源举行年产2万吨电池级碳酸锂项目开工仪式",
+      "publication": "公司官方网站原文",
+      "url": "https://www.yongxingbxg.com/index.php?c=show&id=230",
+      "verification": "HTTP200获取原始HTML，检索工具与正文交叉核对",
+      "locator": "正文项目进度段落",
+      "supports": "公司报道2021-03-04举行项目开工仪式。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "包含配套采矿、选矿的一揽子投资额不直接用于碳酸锂厂pJ。",
+      "published_on": "2021-03-05",
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "size_bytes": 36666,
+        "sha256": "8257c217d9b68051a19e506cf012af9636a288b927ee04761bb703a7e50f1a6f",
+        "pdf_header_valid": null,
+        "pdf_pages": null,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json"
+    },
+    {
+      "id": "YX-PROFILE",
+      "authors": "江西永兴特钢新能源科技有限公司",
+      "year": null,
+      "title": "公司简介",
+      "publication": "公司官方网站原文",
+      "url": "https://www.yongxingnewenergy.cn/index.php?ac=Article&at=Read&did=4",
+      "verification": "HTTP200获取原始HTML，检索工具与正文交叉核对",
+      "locator": "正文项目进度段落",
+      "supports": "二期第一条线于2022年一季度建成投产，第二条线于二季度建成投产。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "网页没有发布日期；季度数据不确定具体投用月份，不能细化为精确L。",
+      "published_on": null,
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "size_bytes": 12746,
+        "sha256": "9467aa60762a1bd46cefa58b4fe19bc19fb5cb02549abdf39a4e13f0e5868f0d",
+        "pdf_header_valid": null,
+        "pdf_pages": null,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json",
+      "publication_date_status": "not_stated_on_live_page"
+    },
+    {
+      "id": "YX-AR22",
+      "authors": "永兴特种材料科技股份有限公司",
+      "year": 2022,
+      "title": "2022年年度报告",
+      "publication": "公司正式披露原文",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-21/1216166951.PDF",
+      "verification": "HTTP200完整下载；PDF文件头与pdfinfo页数校验；pdftotext定位；重要投资及折旧表经页面渲染检查",
+      "locator": "PDF及印刷页码 17, 81",
+      "supports": "项目达产，年报定位到2022-10-15发布的2022-077号公告。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "年报未提供分线逐月爬坡负荷。",
+      "published_on": "2023-03-21",
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "size_bytes": 4251793,
+        "sha256": "4328ce36b9b50b1534d0ad151cb5ceba8191bae572158fb990a2af698b377a13",
+        "pdf_header_valid": true,
+        "pdf_pages": 195,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json"
+    },
+    {
+      "id": "YX-AR24",
+      "authors": "永兴特种材料科技股份有限公司",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "publication": "公司正式披露原文",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-25/1222881556.PDF",
+      "verification": "HTTP200完整下载；PDF文件头与pdfinfo页数校验；pdftotext定位；重要投资及折旧表经页面渲染检查",
+      "locator": "PDF及印刷页码 124",
+      "supports": "集团机器设备直线折旧5至10年，残值率3%，年折旧率19.40%至9.70%。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "合并报表含特钢等业务；会计分类折旧不等于LC实物能力衰减。",
+      "published_on": "2025-03-25",
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "size_bytes": 2717542,
+        "sha256": "a97c4d92f6d5ff6faa26b7302005d3fddb944699823dea812f15f94c3f3c9df3",
+        "pdf_header_valid": true,
+        "pdf_pages": 193,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json"
+    },
+    {
+      "id": "TQ-AR21",
+      "authors": "天齐锂业股份有限公司",
+      "year": 2021,
+      "title": "2021年年度报告",
+      "publication": "公司正式披露原文",
+      "url": "https://www.tianqilithium.com/Upload/File/202205/20220506123036_6010.PDF",
+      "verification": "HTTP200完整下载；PDF文件头与pdfinfo页数校验；pdftotext定位；重要投资及折旧表经页面渲染检查",
+      "locator": "PDF及印刷页码 126, 127, 265",
+      "supports": "安居建设曾因资金压力调整投入和工程进度，后逐步恢复。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "最初批准日至竣工日含融资导致的放缓，不能纯粹识别技术建设期。",
+      "published_on": "2022-04-30",
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "size_bytes": 8732732,
+        "sha256": "aaaf1cd82e7d91e9df1b7535a06b078c5d0e526c80ca3bdd3833ef7abf878cec",
+        "pdf_header_valid": true,
+        "pdf_pages": 275,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json"
+    },
+    {
+      "id": "TQ-AR24",
+      "authors": "天齐锂业股份有限公司",
+      "year": 2024,
+      "title": "2024年年度报告",
+      "publication": "公司正式披露原文",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-27/1222913103.PDF",
+      "verification": "HTTP200完整下载；PDF文件头与pdfinfo页数校验；pdftotext定位；重要投资及折旧表经页面渲染检查",
+      "locator": "PDF及印刷页码 33, 64, 130, 176",
+      "supports": "安居2023-10-27竣工试车，2023-12-21首袋产品达标，2024年中完成爬坡，2024年8月预转固；机器设备分类年限与折旧方法另列。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "年中不是精确月份；转固不等于首次投用；集团折旧并非单一锂盐厂的技术损耗。",
+      "published_on": "2025-03-27",
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "size_bytes": 8129661,
+        "sha256": "4556bfa3190eb67ac2ea1447b24d5e213f683712c2bf540c95cf5d8aa03af9c8",
+        "pdf_header_valid": true,
+        "pdf_pages": 253,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json"
+    },
+    {
+      "id": "YH-TRIAL25",
+      "authors": "青海盐湖工业股份有限公司",
+      "year": 2025,
+      "title": "关于4万吨/年基础锂盐一体化项目投料试车的公告（2025-055）",
+      "publication": "公司正式披露原文",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-09-29/1224684751.PDF",
+      "verification": "HTTP200完整下载；PDF文件头与pdfinfo页数校验；pdftotext定位；重要投资及折旧表经页面渲染检查",
+      "locator": "PDF及印刷页码 1",
+      "supports": "披露时项目基本建成，已进入投料试车并产出合格电池级碳酸锂产品。",
+      "checked_on": "2026-12-01",
+      "does_not_support": "公告没有达产日或月度有效能力，不能将设计能力当作当月有效能力。",
+      "published_on": "2025-09-29",
+      "download_verification": {
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "size_bytes": 81748,
+        "sha256": "cfef63149c5facf2bc4f1f73ad6e6b0bfc803ab6f48cee213258721f93bf1c7d",
+        "pdf_header_valid": true,
+        "pdf_pages": 1,
+        "full_source_committed": false
+      },
+      "source_registry": "references/parameter_sources_20261204.json"
+    },
+    {
+      "id": "GFEX-LC23",
+      "authors": "广州期货交易所",
+      "year": 2023,
+      "title": "碳酸锂期货合约",
+      "url": "https://www.gfex.com.cn/gfex/sytslqhhy/202307/9ad927b8ec4c458594e172fd1ada2a9b.shtml",
+      "verification": "Official contract page content read through web search index; not a downloaded PDF or actual daily historical parameter panel",
+      "supports": "1 tonne per contract; RMB per tonne quotation; physical delivery; exchange may adjust margins.",
+      "checked_on": "2026-12-01",
+      "publication": "广州期货交易所",
+      "locator": "Contract table and note1",
+      "does_not_support": "The page’s stated minimum margin is not the current effective margin for all contracts and is not an estimate of model kappa.",
+      "source_registry": "references/data_sources_20261204.json",
+      "publication_date": "2023-07-18"
+    },
+    {
+      "id": "GFEX-DATA",
+      "authors": "广州期货交易所",
+      "year": null,
+      "title": "行情数据与统计数据入口",
+      "url": "https://www.gfex.com.cn/",
+      "verification": "Official site indexed navigation inspected for historical quotes, daily quotes, position rankings and warehouse receipts; no time series extracted",
+      "supports": "Public entry points for contract-level daily observations and parameter announcements.",
+      "checked_on": "2026-12-01",
+      "publication": "广州期货交易所",
+      "locator": "行情数据、统计数据、业务参数 navigation",
+      "does_not_support": "Aggregate exchange rankings do not uniquely map to model I/D/F classes; registered warrants do not equal economy-wide inventories.",
+      "source_registry": "references/data_sources_20261204.json",
+      "publication_date": null,
+      "publication_date_status": "not_stated_on_live_page"
+    },
+    {
+      "id": "CUSTOMS-SERVICE",
+      "authors": "海关总署",
+      "year": null,
+      "title": "对外提供海关统计服务办事指南",
+      "url": "https://online.customs.gov.cn/static/pages/guides/002029004002/002029004002.html",
+      "verification": "Official HTML read; service and public query route verified, no requested data table downloaded",
+      "supports": "Public customs statistical queries and request route.",
+      "checked_on": "2026-12-01",
+      "publication": "海关总署",
+      "locator": "基本信息、办理地点、办理流程、收费标准",
+      "does_not_support": "No monthly LC import or export series was extracted in this task.",
+      "source_registry": "references/data_sources_20261204.json",
+      "publication_date": null,
+      "publication_date_status": "not_stated_on_live_page"
+    },
+    {
+      "id": "MOF26",
+      "authors": "国务院关税税则委员会",
+      "year": 2026,
+      "title": "2026年关税调整方案 附1 进口商品暂定税率表",
+      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/t20251229_3980625.htm",
+      "verification": "Official attachment downloaded and text extracted",
+      "supports": "Commodity heading for the proposed customs data query.",
+      "checked_on": "2026-12-01",
+      "publication": "国务院关税税则委员会",
+      "locator": "PDF p.5, row170, tariff heading28369100, 锂的碳酸盐",
+      "does_not_support": "Not trade quantities or a grade-specific domestic spot price series; final statistical code and unit are to be checked per export.",
+      "source_registry": "references/data_sources_20261204.json",
+      "publication_date": "2025-12-29",
+      "download_verification": {
+        "id": "MOF26",
+        "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/P020251229510521217364.pdf",
+        "final_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/P020251229510521217364.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "bytes": 517981,
+        "pdf_magic": true,
+        "sha256": "0600b251820fe1f2c838dc4bad38dbb261f144ecd9417b927308ca5f86f02e20",
+        "pages": 28
+      }
+    },
+    {
+      "id": "NBS-PPI25",
+      "authors": "国家统计局",
+      "year": 2025,
+      "title": "工业生产者出厂价格指数（PPI）是如何编制的",
+      "url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903637.html",
+      "verification": "Official HTML body and displayed publication date read; date follows page content, not URL path",
+      "supports": "Distinction between producer output and purchase prices and construction of monthly indices.",
+      "checked_on": "2026-12-01",
+      "publication": "国家统计局",
+      "locator": "一 基本概念; 三 编制方法; monthly submission and index aggregation sections",
+      "does_not_support": "No official index is asserted to equal the project final CES price index; no LC monthly cost series is supplied.",
+      "source_registry": "references/data_sources_20261204.json",
+      "publication_date": "2025-02-28"
+    },
+    {
+      "id": "NBS-DATA",
+      "authors": "国家统计局",
+      "year": null,
+      "title": "国家数据",
+      "url": "https://data.stats.gov.cn/",
+      "verification": "Official data portal identified; no numerical series downloaded",
+      "supports": "Source entry for official price indices and sectoral statistics after choosing exact series.",
+      "checked_on": "2026-12-01",
+      "publication": "国家统计局",
+      "locator": "Official data portal navigation and metadata; historical economic series not downloaded",
+      "does_not_support": "No proprietary LC data access, completed data panel or final numeraire deflator choice is claimed.",
+      "source_registry": "references/data_sources_20261204.json",
+      "publication_date": null,
+      "publication_date_status": "not_stated_on_live_page"
     }
+  ],
+  "supplementary_registries": [
+    "references/parameter_sources_20261204.json",
+    "references/data_sources_20261204.json",
+    "references/report_downloads_20261204.json"
   ]
 }
