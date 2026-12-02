@@ -1,6 +1,6 @@
 # 12月4日组会材料说明
 
-准备日期为2026年12月1日，组会日期为12月4日。正文为[DSGE模型的基准设定与经营成本冲击传导](meeting_report_20261204.md)，对应[可编辑Word](meeting_report_20261204.docx)。
+初稿完成于2026年12月1日，12月2日依照11月26日组会稿修订，供12月4日组会使用。正文为[DSGE模型的基准设定与经营成本冲击传导](meeting_report_20261204.md)，对应[可编辑Word](meeting_report_20261204.docx)。
 
 ## 本次完成的工作
 
@@ -19,4 +19,4 @@
 
 正文中的资本稳态比率来自原队列递推，生产最优条件来自现行E09；它们不是从公司报告抄入的关系式。近期论文用于核对随机决策、所有者风险承担和储存机制，企业资料用于核对建设、爬坡及投入时点。
 
-[document_manifest.json](document_manifest.json)记录Markdown、生成脚本和Word的指纹；[repository_delivery_20261204.json](../../docs/validation/repository_delivery_20261204.json)记录本次最终执行的检查及页面核验。原始论文、公司年报和累积组会源Word不在本目录发布。
+[document_manifest.json](document_manifest.json)记录Markdown、生成脚本和Word的指纹；[repository_delivery_20261204.json](../../docs/validation/repository_delivery_20261204.json)分别记录12月1日的模型检查和12月2日修订稿的逐页审阅及六份公开全文核验。原始论文、公司年报和累积组会源Word不在本目录发布。
