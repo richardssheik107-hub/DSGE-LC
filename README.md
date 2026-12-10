@@ -16,7 +16,9 @@
 
 ## 本周组会与阅读入口
 
-先读[12月4日组会汇报](reports/2026-12-04_weekly_dsge/meeting_report_20261204.md)，可下载[Word版](reports/2026-12-04_weekly_dsge/meeting_report_20261204.docx)。正文沿用之前组会的语言，围绕谁生产、谁付款、今天的选择怎样影响以后展开，本次不展示数值IRF。
+当前组会稿为[12月11日汇报](reports/2026-12-11_weekly_dsge/meeting_report_20261211.md)，可下载[Word版](reports/2026-12-11_weekly_dsge/meeting_report_20261211.docx)。正文延续12月4日的写法，重点说明69个月历史核心数据恢复、权威公开数据补充及其用途，资料整理截至12月10日。
+
+[12月4日组会汇报](reports/2026-12-04_weekly_dsge/meeting_report_20261204.md)及其[Word版](reports/2026-12-04_weekly_dsge/meeting_report_20261204.docx)保留为上一周记录，内容围绕月度基准、稳态关系与经营成本冲击展开。
 
 [11月26日精简修订稿](reports/2026-11-26_weekly_dsge/meeting_report_20261126_revised.md)及其[Word版](reports/2026-11-26_weekly_dsge/meeting_report_20261126_revised.docx)同步保存，内容与用户提供的11.26版本衔接，补入可下载全文链接。原来含运算结果的11.26文档继续作为计算工作稿保留。日期、版本与生成入口见[报告目录](reports/README.md)。
 

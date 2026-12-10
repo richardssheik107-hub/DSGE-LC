@@ -450,8 +450,15 @@ def check_report_artifacts(status, errors):
                     errors.append('Undefined Word paragraph styles: ' + manifest_path)
                 hyperlink_targets = {r.attrib['Target'] for r in rels
                                      if r.attrib.get('Type', '').endswith('/hyperlink')}
-                expected_ids = downloads['report_sources'][report['source']]
-                expected_urls = {sources[source_id]['url'] for source_id in expected_ids}
+                if report.get('source_kind') == 'data_preparation_report':
+                    check_hashes(report['supporting_evidence_sha256'], errors,
+                                 'Data meeting report evidence')
+                    expected_urls = set(report['source_urls'])
+                    if not expected_urls or actual['editable_office_math_count'] != 0:
+                        errors.append('Data meeting report source/scope differs: ' + manifest_path)
+                else:
+                    expected_ids = downloads['report_sources'][report['source']]
+                    expected_urls = {sources[source_id]['url'] for source_id in expected_ids}
                 if hyperlink_targets != expected_urls:
                     errors.append('Word download links differ from verified sources: ' + manifest_path)
                 markdown = (ROOT / report['source']).read_text(encoding='utf-8')
