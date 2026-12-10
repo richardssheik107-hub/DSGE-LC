@@ -114,3 +114,8 @@ python scripts/solve_stochastic.py
 
 - [单独汇率序列](data/recovered/usd_cny_fred_exchus_2020-01_2025-09.csv)
 - [更新后的核心面板](data/recovered/core_monthly_panel_2020-01_2025-09.csv)
+
+
+## Reproducible extraction of the user-supplied SMM workbook
+
+The seven supplementary series can be reproduced locally with `scripts/extract_smm_workbook.py`. The 2026-12-10 run on the supplied workbook passed and produced 7 CSVs; row counts and SHA-256 fingerprints are recorded in [the extraction manifest](references/smm_extraction_manifest_20261210.json). The CSV bundle is provided separately to the user because it contains licensed commercial data; it is not committed as raw vendor data.
