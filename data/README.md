@@ -31,7 +31,7 @@ python scripts/validate_data_intake.py --input data/intake/firm_costs.csv --kind
 python scripts/validate_data_intake.py --input data/intake/project_events.csv --kind project_events
 python scripts/validate_data_intake.py --input data/intake/futures_daily.csv --kind futures_daily
 python scripts/validate_data_intake.py --input data/intake/inventory.csv --kind inventory
-python -m unittest tests.test_data_intake -v
+python -m unittest discover -s tests -p "test_data_intake.py" -v
 ```
 
 脚本只做结构与基本逻辑检查，不插值、不填充、不自动转换频率、不推断缺失值。付费或授权原始数据留在本地；GitHub仅提交经许可的公开数据、模板和元数据。
