@@ -132,3 +132,7 @@ The seven supplementary series can be reproduced locally with `scripts/extract_s
 
 ## 本地Codex公开数据下载任务
 已新增可直接交给本地Codex执行的详细任务书：[docs/20_codex_public_data_download_task_20261210.md](docs/20_codex_public_data_download_task_20261210.md)。任务覆盖国家统计局月度价格指数、海关/UN Comtrade贸易、中债3M/6M/1Y收益率，以及CFETS/PBOC汇率对照。任务书要求保留原始响应、口径和哈希，区分已下载与仅定位来源的数据，并禁止插值或冒充完整数据。
+
+## 2026-12-10 公开数据下载结果
+
+[执行与验收审计](docs/20_public_data_download_audit_20261210.md)记录实际覆盖及失败原因。国家统计局总指数和购进价格分项覆盖 2020-01 至 2026-11。财政部国债曲线、外汇局中间价和 UN Comtrade 世界伙伴月度交叉核验数据按保留权限存放本地。海关官方分伙伴导出仍待取得。

@@ -74,3 +74,7 @@ The extraction manifest for the verified run is [here](../references/smm_extract
 
 
 本地Codex公开数据下载任务见[任务书](../docs/20_codex_public_data_download_task_20261210.md)。
+
+## 2026-12-10 公开数据下载结果
+
+[执行与验收审计](../docs/20_public_data_download_audit_20261210.md)记录实际覆盖及失败原因。国家统计局总指数和购进价格分项覆盖 2020-01 至 2026-11。财政部国债曲线、外汇局中间价和 UN Comtrade 世界伙伴月度交叉核验数据按保留权限存放本地。海关官方分伙伴导出仍待取得。

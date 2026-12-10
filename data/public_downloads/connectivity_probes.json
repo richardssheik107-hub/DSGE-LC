@@ -1,0 +1,166 @@
+{
+  "nbs_ui": {
+    "method": "GET",
+    "url": "https://data.stats.gov.cn/",
+    "final_url": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/home",
+    "params": {},
+    "time": "2026-12-10T11:04:23.733847+08:00",
+    "status": 200,
+    "size": 3198,
+    "raw_sha256": "dec89fef35b14a89188374ba1af4856027ad47413ca424e56795466b689e62d4"
+  },
+  "nbs_api": {
+    "method": "GET",
+    "url": "https://data.stats.gov.cn/easyquery.htm",
+    "final_url": "https://data.stats.gov.cn/easyquery.htm?m=QueryData&dbcode=hgyd&rowcode=zb&colcode=sj&wds=%5B%5D&dfwds=%5B%5D",
+    "params": {
+      "m": "QueryData",
+      "dbcode": "hgyd",
+      "rowcode": "zb",
+      "colcode": "sj",
+      "wds": "[]",
+      "dfwds": "[]"
+    },
+    "time": "2026-12-10T11:04:23.435459+08:00",
+    "status": 403,
+    "size": 294,
+    "raw_sha256": "a2d4feb0d1689ab2aed4fe785ce3df2157cb31b4ac05ecb980e0dd57a7417e28",
+    "outcome": "forbidden or gateway block"
+  },
+  "nbs_search": {
+    "method": "POST",
+    "url": "https://api.so-gov.cn/query/s",
+    "final_url": "https://api.so-gov.cn/query/s",
+    "params": {
+      "siteCode": "bm36000002",
+      "qt": "2020年1月份工业生产者出厂价格同比",
+      "page": 1,
+      "pageSize": 20
+    },
+    "time": "2026-12-10T11:04:24.666680+08:00",
+    "status": 200,
+    "size": 193976,
+    "raw_sha256": "c19fe3ceeb66a282dcd8a85d43731ce5d281f52c7072204998f584d2a88d9bd5"
+  },
+  "nbs_cpi": {
+    "method": "GET",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+    "final_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+    "params": {},
+    "time": "2026-12-10T11:04:23.964821+08:00",
+    "status": 200,
+    "size": 244563,
+    "raw_sha256": "4e7e09b3a19f44806d019af72bb90b1360cc59df8a5aaff1a6887405e6d8fad8"
+  },
+  "nbs_ppi": {
+    "method": "GET",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+    "final_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+    "params": {},
+    "time": "2026-12-10T11:04:24.193458+08:00",
+    "status": 200,
+    "size": 265441,
+    "raw_sha256": "e2288949b5ca15bfe8fa2543af0c55201007048a58eda143fd1d7800725f6296"
+  },
+  "customs": {
+    "method": "GET",
+    "url": "https://stats.customs.gov.cn/",
+    "params": {},
+    "time": "2026-12-10T11:04:23.372787+08:00",
+    "status": null,
+    "error": "HTTPSConnectionPool(host='stats.customs.gov.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1006)')))"
+  },
+  "customs_http": {
+    "method": "GET",
+    "url": "http://stats.customs.gov.cn/",
+    "final_url": "http://stats.customs.gov.cn/",
+    "params": {},
+    "time": "2026-12-10T11:04:22.961947+08:00",
+    "status": 403,
+    "size": 2472,
+    "raw_sha256": "151bae3a435a794f31e5f5b97f81187959ebef6e8172ad35c56b6b3b1659a431",
+    "outcome": "forbidden or gateway block"
+  },
+  "customs_online": {
+    "method": "GET",
+    "url": "https://online.customs.gov.cn/",
+    "final_url": "https://online.customs.gov.cn/",
+    "params": {},
+    "time": "2026-12-10T11:04:23.659838+08:00",
+    "status": 200,
+    "size": 590245,
+    "raw_sha256": "149edd5a171326a0c9954b17bb7b00e721413e5d458782602da6cad975d20e03"
+  },
+  "mof": {
+    "method": "GET",
+    "url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/showHistory",
+    "final_url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/showHistory?locale=en_US",
+    "params": {
+      "locale": "en_US"
+    },
+    "time": "2026-12-10T11:04:23.608662+08:00",
+    "status": 200,
+    "size": 12435,
+    "raw_sha256": "4c5ddb9cde58450fb5b0e1b0c6305411557a636db433ebfec771690056d3b72f"
+  },
+  "bond_gov": {
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/yc/queryXyz",
+    "final_url": "https://yield.chinabond.com.cn/cbweb-mn/yc/queryXyz?startTime=2026-11-01&endTime=2026-11-30&qxlx=0%2C&yqqxN=N&yqqxK=K&ycDefIds=2c9081e50a2f9606010a3068cae70001%2C&locale=zh_CN",
+    "params": {
+      "startTime": "2026-11-01",
+      "endTime": "2026-11-30",
+      "qxlx": "0,",
+      "yqqxN": "N",
+      "yqqxK": "K",
+      "ycDefIds": "2c9081e50a2f9606010a3068cae70001,",
+      "locale": "zh_CN"
+    },
+    "time": "2026-12-10T11:04:27.087912+08:00",
+    "status": 200,
+    "size": 124995,
+    "raw_sha256": "b8e7b130846473fb1791e6cc27273e149c52159130d67b97b9c6ff2e01fb6627"
+  },
+  "un": {
+    "method": "GET",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS",
+    "final_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202609&reporterCode=156&flowCode=M&partnerCode=0&cmdCode=283691&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+    "params": {
+      "period": "202609",
+      "reporterCode": "156",
+      "flowCode": "M",
+      "partnerCode": "0",
+      "cmdCode": "283691",
+      "partner2Code": "0",
+      "customsCode": "C00",
+      "motCode": "0",
+      "maxRecords": "500"
+    },
+    "time": "2026-12-10T11:04:34.000176+08:00",
+    "status": 200,
+    "size": 58,
+    "raw_sha256": "d28761e01e933cf9f2639c2ad82e4832825f5bdf2371928d13bd22a83fe1ead4"
+  },
+  "cfets": {
+    "method": "GET",
+    "url": "https://www.chinamoney.com.cn/english/bmkcpr/index.html",
+    "final_url": "https://www.chinamoney.com.cn/english/bmkcpr/index.html?tab=2",
+    "params": {
+      "tab": "2"
+    },
+    "time": "2026-12-10T11:04:24.015068+08:00",
+    "status": 200,
+    "size": 21006,
+    "raw_sha256": "25e3d4042cec6ae2681961e23c80f8b7aba5b30a04c562e0988e7b56b9fa12c8"
+  },
+  "safe": {
+    "method": "GET",
+    "url": "https://www.safe.gov.cn/safe/rmbhlzjj/index.html",
+    "final_url": "https://www.safe.gov.cn/safe/rmbhlzjj/index.html",
+    "params": {},
+    "time": "2026-12-10T11:04:23.989782+08:00",
+    "status": 200,
+    "size": 16020,
+    "raw_sha256": "5badfb5c6ea885f942e57019c586fecffe1ecc73789e9d7e7eb64f80a2a5ca5f"
+  }
+}
