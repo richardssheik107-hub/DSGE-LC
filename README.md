@@ -77,3 +77,16 @@ python scripts/solve_stochastic.py
 `docs/`保存现行模型与核验说明，`model/dsge/`保存经济实现，`model/calibration/`保存参数账本，`scripts/`保存复算和文稿生成入口，`results/`保存已有计算，`reports/`保存按日期区分的组会文档，`references/`登记来源和下载核验。
 
 [archive/2026-11-26_pre_dsge](archive/2026-11-26_pre_dsge/README.md)仍为唯一历史入口：505个原文件保持字节不变，508项历史数据或含许可实值报告只保留元数据。归档不进入默认测试或当前结果。[历史归档验证](docs/validation/reorganization_20261126.json)与本轮随机计算证据分别保存。未发表组内Word、论文全文和许可原始数据不在仓库发布。
+
+
+## 2026-12-10 数据补充与校准准备
+
+本轮新增[数据补充与校准计划](docs/15_data_acquisition_and_calibration_20261210.md)，补入公开公司年报中的年度产销存、成本结构和基地名义产能观察，并建立五类数据模板及入库校验脚本。
+
+请注意：历史归档的数据字典曾记录2020-01至2025-09的69个月Data Freeze v1，但原始工作簿不在当前主分支的数据目录。本轮没有重新取得SMM授权月度序列、逐合约期货原始面板或企业月度成本面板；新增公开年报数据只用于低频事实核对，不代表行业参数已经校准。所有合成参数保持不变。
+
+- [数据补充与校准计划](docs/15_data_acquisition_and_calibration_20261210.md)
+- [公开年度观察](data/public/company_observations_2025_2026H1.csv)
+- [数据模板](data/templates/)
+- [数据入库校验脚本](scripts/validate_data_intake.py)
+- [新增来源登记](references/data_sources_20261210.json)

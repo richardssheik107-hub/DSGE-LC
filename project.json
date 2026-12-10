@@ -1,8 +1,8 @@
 {
   "project": "DSGE-LC",
   "model_id": "LC_DSGE_EQCHAIN_20261126",
-  "updated_on": "2026-12-02",
-  "stage": "LOCAL_STOCHASTIC_SOLUTION_AND_VALIDATION",
+  "updated_on": "2026-12-10",
+  "stage": "DATA_RECONCILIATION_AND_CALIBRATION_PREPARATION",
   "user_direction": "Build a full DSGE, with the group hog manuscript as primary structural reference; archive obsolete work.",
   "primary_reference_id": "HOG-REF",
   "reference_registry": "references/library.json",
@@ -28,7 +28,8 @@
     "reports/README.md",
     "reports/2026-11-26_weekly_dsge/meeting_report_20261126_revised.md",
     "reports/2026-12-04_weekly_dsge/README.md",
-    "reports/2026-12-04_weekly_dsge/meeting_report_20261204.md"
+    "reports/2026-12-04_weekly_dsge/meeting_report_20261204.md",
+    "docs/15_data_acquisition_and_calibration_20261210.md"
   ],
   "approved_by_supervisor": false,
   "full_dsge_solver_implemented": false,
@@ -48,7 +49,8 @@
     "python scripts/validate_shocks.py",
     "python scripts/validate_baseline.py",
     "python scripts/solve_stochastic.py",
-    "python -m unittest discover -s tests -v"
+    "python -m unittest discover -s tests -v",
+    "python -m unittest tests.test_data_intake -v"
   ],
   "validation_document": "docs/validation/equation_chain_20261126.json",
   "baseline_commits": {
@@ -149,5 +151,15 @@
     "references/data_sources_20261204.json"
   ],
   "report_download_registry": "references/report_downloads_20261204.json",
-  "repository_delivery_document": "docs/validation/repository_delivery_20261204.json"
+  "repository_delivery_document": "docs/validation/repository_delivery_20261204.json",
+  "data_intake": {
+    "public_low_frequency_observations_added": "data/public/company_observations_2025_2026H1.csv",
+    "templates": "data/templates/",
+    "validator": "scripts/validate_data_intake.py",
+    "licensed_monthly_smm_data_reacquired": false,
+    "historical_data_freeze_v1_restored_to_current_main": false,
+    "industry_parameters_calibrated": false,
+    "real_data_estimation_started": false,
+    "notes": "Historical 69-month Data Freeze v1 is documented in archive metadata; raw workbook files are not present in the current main-branch data directory. Public annual observations are low-frequency evidence only."
+  }
 }

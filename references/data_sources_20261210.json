@@ -1,0 +1,92 @@
+{
+  "model_id": "LC_DSGE_EQCHAIN_20261126",
+  "checked_on": "2026-12-10",
+  "scope": "Data acquisition update. Public annual/half-year observations are included as low-frequency evidence; no licensed monthly SMM series, raw futures panel, or full firm-level monthly cost panel was downloaded in this update.",
+  "raw_monthly_economic_panel_acquired": false,
+  "industry_parameters_calibrated": false,
+  "real_data_estimation_started": false,
+  "items": [
+    {
+      "id": "YX-AR25",
+      "kind": "primary_company_annual_report",
+      "authors": "永兴特种材料科技股份有限公司",
+      "year": 2025,
+      "title": "2025年年度报告全文",
+      "publication_date": "2026-04-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225207010.PDF",
+      "locators": ["印刷页20：锂电新能源业务收入、碳酸锂产品收入", "印刷页21：产量、销量、库存及锂电新能源业务成本构成"],
+      "supports": "年度低频产销存数量核对、分部成本结构与产品收入。",
+      "does_not_identify": "不提供月度单位非工资成本；分部成本与产品收入统计层级不同，不能直接计算结构参数m。",
+      "raw_series_downloaded": false,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "TQ-AR25",
+      "kind": "primary_company_annual_report",
+      "authors": "天齐锂业股份有限公司",
+      "year": 2025,
+      "title": "2025年年度报告全文",
+      "publication_date": "2026-03-28",
+      "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-28/5a5e119f-0524-42d5-8d49-fa7186f9aca7.PDF",
+      "locators": ["印刷页17：各生产基地产品和建成产能", "印刷页20—21：生产工艺及月度生产计划说明"],
+      "supports": "基地级产品范围、名义产能、柔性产线和工艺描述。",
+      "does_not_identify": "名义产能不是实际产量；混合产品与柔性产线不能简单累加为LC产能。",
+      "raw_series_downloaded": false,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "BATTERY-H1-2026",
+      "kind": "industry_association_statistic_quoted_in_public_report",
+      "authors": "中国汽车动力电池产业创新联盟（经上市公司报告引用）",
+      "year": 2026,
+      "title": "2026年上半年动力和储能电池统计",
+      "publication_date": "2026-08-29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225528829.PDF",
+      "locator": "PDF第17页",
+      "supports": "2026H1动力和储能电池产量、销量及动力电池装车量的半年度辅助指标。",
+      "does_not_identify": "GWh指标不是LC吨数；需电池体系、材料强度、生产与装车时滞才能映射。",
+      "raw_series_downloaded": false,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "SMM-MONTHLY-INVENTORY-2026",
+      "kind": "provider_methodology_notice",
+      "authors": "上海有色网",
+      "year": 2026,
+      "title": "月度碳酸锂库存指标更名和新增指标的通知",
+      "publication_date": "2026-06-11",
+      "url": "https://news.smm.cn/gonggao/103950943",
+      "supports": "2026年5月起区分上下游总计与全环节总计，后者新增其他环节。",
+      "does_not_identify": "不提供可直接拼接的统一历史库存实值。",
+      "raw_series_downloaded": false,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "SMM-WEEKLY-INVENTORY-2026",
+      "kind": "provider_methodology_notice",
+      "authors": "上海有色网",
+      "year": 2026,
+      "title": "SMM碳酸锂周度库存数据体系修正及优化公告",
+      "publication_date": "2026-09-03",
+      "url": "https://news.smm.cn/news/104096214",
+      "supports": "2026-09-04起按中国境内关内和实际货权原则优化周度库存样本，并回溯至2026-04-30。",
+      "does_not_identify": "方法变更前后不应不加标记地拼接为同口径序列。",
+      "raw_series_downloaded": false,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "GFEX-LC-CONTRACT-2026",
+      "kind": "official_contract_specification",
+      "authors": "广州期货交易所",
+      "year": 2026,
+      "title": "广州期货交易所碳酸锂期货合约",
+      "publication_date": "2026-08",
+      "url": "https://www.gfex.com.cn/gfex/tslcpjt/202608/8ac6f2a81b754582876d921cafa64e20/files/af7181a46b4f4d91a50abe2c306151e9.pdf",
+      "locator": "合约基本信息表",
+      "supports": "1吨/手、人民币元/吨报价、交割月份、最后交易日、实物交割及保证金可调整规则。",
+      "does_not_identify": "最低保证金不是所有日期、合约和账户的实际有效保证金，也不是模型kappa的估计。",
+      "raw_series_downloaded": false,
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

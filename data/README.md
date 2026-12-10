@@ -1,15 +1,37 @@
-# 月度数据接口与来源
+# 月度数据接口与本轮数据补充
 
-2026年12月1日已整理现行DSGE的月度数据定义、来源入口和识别顺序，当前目录保存接口说明。产业月度成本样本、同口径现货与贸易时间序列及账户资料仍待采集。
+当前DSGE按月建模。现行模型、参数和数据计划见：
+- [基准与稳态](../docs/12_baseline_and_steady_state.md)
+- [产业参数依据](../docs/13_parameter_evidence.md)
+- [月度观测与识别](../docs/14_data_and_identification_plan.md)
+- [2026-12-10数据补充与校准计划](../docs/15_data_acquisition_and_calibration_20261210.md)
+- [33项参数账本](../model/calibration/parameter_ledger_20261204.json)
 
-| 入口 | 内容 |
-|---|---|
-| [12 基准与稳态](../docs/12_baseline_and_steady_state.md) | 月度计价、主体收支和稳态目标 |
-| [13 产业参数依据](../docs/13_parameter_evidence.md) | 项目建设、爬坡、折旧和投入的公开证据 |
-| [14 月度观测与识别](../docs/14_data_and_identification_plan.md) | 成本代理、混频聚合、数据字典和冲击识别顺序 |
-| [全参数账本](../model/calibration/parameter_ledger_20261204.json) | 当前值、单位、来源用途和后续校准目标 |
-| [数据来源登记](../references/data_sources_20261204.json) | 官方入口、方法全文及获取状态 |
+## 当前数据状态
 
-数据应记录单位、品级、期间、发布时间、修订版本和使用权限，验证要求见[05数据与验证](../docs/05_validation_and_data.md)。当前参数继续作为合成算例；原始逐期资料取得并核对后，再建立清洗数据和观测文件。
+历史归档曾登记2020-01至2025-09的69个月Data Freeze v1，但原始工作簿不在当前主分支的数据目录。恢复时需使用原始授权导出和原始转换代码重新核验。本仓库不把旧版冻结摘要视为已接入现行DSGE。
 
-[12月4日组会汇报](../reports/2026-12-04_weekly_dsge/meeting_report_20261204.md)展示基准、稳态、参数证据与经营成本冲击的方程传导，不展示数值IRF。既有计算记录保留，旧实验的数据覆盖、后验和预测指标不转记为当前模型的估计结果。许可工作簿、未发表组内稿和原始论文全文不在这里发布。
+本轮新增公开观察位于 `data/public/company_observations_2025_2026H1.csv`，包括永兴材料2025年产销存和成本结构、天齐锂业2025年基地产品与名义产能、2026年上半年电池行业辅助指标。它们用于项目/年度口径核对，不替代月度结构样本，也不构成行业参数估计。
+
+## 数据模板
+
+- `templates/observations_long_template.csv`：长表观测，适合价格、产量、宏观、贸易等序列。
+- `templates/firm_costs_template.csv`：企业/工艺成本与产量。
+- `templates/project_events_template.csv`：逐产线建设、试车、首次合格产品和爬坡事件。
+- `templates/futures_daily_template.csv`：逐合约行情、到期日和规则。
+- `templates/inventory_template.csv`：分环节实物库存和统计口径。
+
+## 校验
+
+把填好的文件复制为对应的 `data/intake/` 文件名，再运行：
+
+```bash
+python scripts/validate_data_intake.py --input data/intake/observations_long.csv --kind observations
+python scripts/validate_data_intake.py --input data/intake/firm_costs.csv --kind firm_costs
+python scripts/validate_data_intake.py --input data/intake/project_events.csv --kind project_events
+python scripts/validate_data_intake.py --input data/intake/futures_daily.csv --kind futures_daily
+python scripts/validate_data_intake.py --input data/intake/inventory.csv --kind inventory
+python -m unittest tests.test_data_intake -v
+```
+
+脚本只做结构与基本逻辑检查，不插值、不填充、不自动转换频率、不推断缺失值。付费或授权原始数据留在本地；GitHub仅提交经许可的公开数据、模板和元数据。
