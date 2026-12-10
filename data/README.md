@@ -38,3 +38,13 @@ python -m unittest discover -s tests -p "test_data_intake.py" -v
 
 
 本轮数据包的校验摘要见[验证记录](../docs/validation/data_intake_20261210.json)。
+
+
+## 用户上传原始工作簿后的恢复结果（2026-12-10）
+
+已从用户提供的SMM锂钴行业工作簿和动力电池联盟工作簿提取69个月（2020-01至2025-09）的四变量月度产业面板。数据与口径说明见[恢复审计](../docs/17_core_data_recovery_20261210.md)。
+
+- [69个月恢复面板](recovered/core_monthly_panel_2020-01_2025-09.csv)
+- [恢复审计](../docs/17_core_data_recovery_20261210.md)
+
+注意：旧版Data Freeze v1还包含USD/CNY月均。本轮附件没有汇率原始序列，因此当前恢复的是69个月四变量产业面板，不是原样恢复完整五变量冻结版。原始XLSX保留在对话附件中；本次GitHub提交的是提取后的CSV与审计，不是XLSX二进制。
