@@ -1,80 +1,45 @@
-# 月度数据接口与本轮数据补充
+# 月度数据与复现入口
 
-当前DSGE按月建模。现行模型、参数和数据计划见：
-- [基准与稳态](../docs/12_baseline_and_steady_state.md)
-- [产业参数依据](../docs/13_parameter_evidence.md)
-- [月度观测与识别](../docs/14_data_and_identification_plan.md)
-- [2026-12-10数据补充与校准计划](../docs/15_data_acquisition_and_calibration_20261210.md)
-- [33项参数账本](../model/calibration/parameter_ledger_20261204.json)
+截至2026年12月10日，核心69个月样本已由原工作簿复算，已与NBS、CFETS、中债月表连接；35个月含两条路线成本代理。完整研究说明见[本轮进度](../docs/23_data_integration_progress_20261210.md)。
 
-## 当前数据状态
+## 目录与用途
 
-历史归档曾登记2020-01至2025-09的69个月Data Freeze v1，但原始工作簿不在当前主分支的数据目录。恢复时需使用原始授权导出和原始转换代码重新核验。本仓库不把旧版冻结摘要视为已接入现行DSGE。
+| 路径 | 内容与状态 |
+|---|---|
+| `recovered/core_monthly_panel_2020-01_2025-09.csv` | 已有69个月、15字段核心表。原件复算确认提取一致，保留原有口径差异 |
+| `recovered/usd_cny_fred_exchus_2020-01_2025-09.csv` | FRED69个月，与官方数据表逐月一致；与CFETS中间价分别保留 |
+| `public_downloads/nbs_monthly_price_indices.csv` | 83个月、12指标、环比/同比共1992行，含发布日与来源 |
+| `derived/nbs_monthly_chain_2020-01_2026-11.csv` | 由官方环比构造的83个月分析链指数，2020-01=1，保留同比与换基标记 |
+| `public/` | 企业年报与MIIT半年度观察，维持原频率 |
+| `processed/` | 本地月度合并表、成本代理和贸易库存转换；含供应商逐期值，不进入Git |
+| `public_downloads/local_only/` | 用户本地已下载的官方原件及规范表；本轮另在 `local/integration_20261210/verified/local_only/` 独立重放 |
+| `templates/` | 新资料的字段模板：企业成本、项目事件、逐合约期货日表、库存和通用长表 |
 
-本轮新增公开观察位于 `data/public/company_observations_2025_2026H1.csv`，包括永兴材料2025年产销存和成本结构、天齐锂业2025年基地产品与名义产能、2026年上半年电池行业辅助指标。它们用于项目/年度口径核对，不替代月度结构样本，也不构成行业参数估计。
+本轮原始工作簿仍保存在用户附件，工作副本不进入Git。公开下载的来源、覆盖与保存方式见[数据字典](public_downloads/data_dictionary.md)。SMM补充贸易有2020-01、2020-02的内部缺口，库存保留分环节和实际周观测日期，正极材料库存与LC库存分别处理。[贸易库存核验](../references/trade_inventory_bridge_20261210.json)。
 
-## 数据模板
+## 处理程序
 
-- `templates/observations_long_template.csv`：长表观测，适合价格、产量、宏观、贸易等序列。
-- `templates/firm_costs_template.csv`：企业/工艺成本与产量。
-- `templates/project_events_template.csv`：逐产线建设、试车、首次合格产品和爬坡事件。
-- `templates/futures_daily_template.csv`：逐合约行情、到期日和规则。
-- `templates/inventory_template.csv`：分环节实物库存和统计口径。
+| 程序 | 作用 |
+|---|---|
+| `scripts/verify_core_workbooks.py` | 从三份原件独立重算核心列，核对月均、报价天数、产量和电池装车量 |
+| `scripts/extract_smm_workbook.py` | 提取7份原有补充表；输出指定到本地 `data/processed/` |
+| `scripts/prepare_cost_proxy.py` | 两路线日度成本转月均/月末、CPI平减、32规格诊断 |
+| `scripts/prepare_trade_inventory.py` | 贸易数量、分环节LC库存和正极材料库存的月度背景表 |
+| `scripts/build_monthly_observations.py` | 按月份连接，记录有效范围，保留缺失及口径 |
+| `scripts/validate_data_intake.py` | 对新收到的模板资料作字段和逻辑检查 |
 
-## 校验
-
-把填好的文件复制为对应的 `data/intake/` 文件名，再运行：
-
-```bash
-python scripts/validate_data_intake.py --input data/intake/observations_long.csv --kind observations
-python scripts/validate_data_intake.py --input data/intake/firm_costs.csv --kind firm_costs
-python scripts/validate_data_intake.py --input data/intake/project_events.csv --kind project_events
-python scripts/validate_data_intake.py --input data/intake/futures_daily.csv --kind futures_daily
-python scripts/validate_data_intake.py --input data/intake/inventory.csv --kind inventory
-python -m unittest discover -s tests -p "test_data_intake.py" -v
-```
-
-脚本只做结构与基本逻辑检查，不插值、不填充、不自动转换频率、不推断缺失值。付费或授权原始数据留在本地；GitHub仅提交经许可的公开数据、模板和元数据。
-
-
-本轮数据包的校验摘要见[验证记录](../docs/validation/data_intake_20261210.json)。
-
-
-## 用户上传原始工作簿后的恢复结果（2026-12-10）
-
-已从用户提供的SMM锂钴行业工作簿和动力电池联盟工作簿提取69个月（2020-01至2025-09）的四变量月度产业面板。数据与口径说明见[恢复审计](../docs/17_core_data_recovery_20261210.md)。
-
-- [69个月恢复面板](recovered/core_monthly_panel_2020-01_2025-09.csv)
-- [恢复审计](../docs/17_core_data_recovery_20261210.md)
-
-注意：旧版Data Freeze v1还包含USD/CNY月均。本轮附件没有汇率原始序列，因此当前恢复的是69个月四变量产业面板，不是原样恢复完整五变量冻结版。原始XLSX保留在对话附件中；本次GitHub提交的是提取后的CSV与审计，不是XLSX二进制。
-
-
-### 2026-12-10汇率补充
-
-已从FRED EXCHUS月度数据补入2020-01至2025-09的69期汇率，单独文件和合并面板均已提交。FRED EXCHUS是美国联储G.5日度汇率月均，不是CFETS/PBOC中间价，使用前需与历史Data Freeze v1汇率定义核对。
-
-
-## Re-extract supplementary SMM sheets
-
-Run locally against the supplied licensed workbook:
+数据依赖独立列在 `requirements-data.txt`。经济求解依赖仍为 `requirements.txt`。未提供的可选输入留空；显式给错路径会报错，不用零值凑完整面板。
 
 ```bash
-pip install pandas openpyxl
-python scripts/extract_smm_workbook.py --input "钴锂小金属行业周度数据库-20251016.xlsx" --out data/recovered/smm_supplement
+python -m pip install -r requirements.txt -r requirements-data.txt
+python scripts/extract_smm_workbook.py --input /path/to/workbook.xlsx --out data/processed/smm_supplement
+python scripts/prepare_cost_proxy.py --daily-csv data/processed/smm_supplement/smm_lithium_smelt_cost_margin_daily.csv
+python scripts/build_monthly_observations.py --check
+python -m unittest discover -s tests -v
 ```
 
-The extraction manifest for the verified run is [here](../references/smm_extraction_manifest_20261210.json). It records the source workbook SHA-256 and per-output fingerprints. Do not commit licensed raw vendor workbooks or redistribute them outside the permitted license.
+带官方月表的连接命令见[23进度说明](../docs/23_data_integration_progress_20261210.md)。`--check`只读复算公共部分；需要检查实际本地成本和官方原件时，使用各自明确输入路径重跑提取与连接。
 
+## 观测映射
 
-## 2026-12-10 免费官方数据补充
-
-- [工信部2026H1行业观察](public/miit_industry_2026H1.csv)：半年度官方数据，不替代月度观测。
-- [免费权威数据获取指南](../docs/19_free_public_data_acquisition_guide_20261210.md)：NBS、海关、UN Comtrade、中债、GFEX、工信部、联盟及FRED入口。
-
-
-本地Codex公开数据下载任务见[任务书](../docs/20_codex_public_data_download_task_20261210.md)。
-
-## 2026-12-10 公开数据下载结果
-
-[执行与验收审计](../docs/20_public_data_download_audit_20261210.md)记录实际覆盖及失败原因。国家统计局总指数和购进价格分项覆盖 2020-01 至 2026-11。财政部国债曲线、外汇局中间价和 UN Comtrade 世界伙伴月度交叉核验数据按保留权限存放本地。海关官方分伙伴导出仍待取得。
+实际吨、人民币金额和GWh保留原单位。CPI/PPI平减是观测代理的选择，SC6精矿吨数与碳酸锂吨数分开。国债年化名义收益率不直接等于月度实际回报或模型偏好参数，成本回归残差不自动归为外生冲击。单位转换、测量误差和后续少量参数识别见[22观测映射](../docs/22_calibration_observation_map_20261210.md)。

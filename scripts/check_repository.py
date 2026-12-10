@@ -4,6 +4,7 @@ import csv
 import hashlib
 import json
 import re
+import shlex
 import sys
 import zipfile
 import xml.etree.ElementTree as ET
@@ -11,6 +12,77 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+
+REQUIRED_CHECKS = (
+    'python scripts/check_repository.py',
+    'python scripts/validate_equation_chain.py',
+    'python scripts/validate_shocks.py',
+    'python scripts/validate_baseline.py',
+    'python scripts/solve_stochastic.py',
+    'python -m unittest discover -s tests -v',
+)
+SUPPORTED_STAGES = {
+    'LOCAL_STOCHASTIC_SOLUTION_AND_VALIDATION',
+    'DATA_RECONCILIATION_AND_CALIBRATION_PREPARATION',
+}
+
+
+def check_default_checks(checks, errors):
+    """Keep economic gates mandatory while allowing active data checks.
+
+    This validates registrations only; it never executes their command text.
+    New data preparation does not replace the saved economic evidence checks.
+    """
+    start = len(errors)
+    if not isinstance(checks, list) or not all(isinstance(c, str) for c in checks):
+        errors.append('Default checks must be a list of command strings.')
+        return False
+    if len(checks) != len(set(checks)):
+        errors.append('Default checks contain duplicate commands.')
+    if tuple(c for c in checks if c in REQUIRED_CHECKS) != REQUIRED_CHECKS:
+        errors.append('Required current economic checks are missing or reordered.')
+
+    def active_python_file(value):
+        path = Path(value)
+        resolved = (ROOT / path).resolve()
+        return (not path.is_absolute() and '..' not in path.parts
+                and path.parts and path.parts[0] in {'scripts', 'model', 'tests'}
+                and resolved.is_relative_to(ROOT) and resolved.is_file()
+                and path.suffix == '.py'
+                and not resolved.is_relative_to(ROOT / 'archive'))
+
+    for command in checks:
+        if command in REQUIRED_CHECKS:
+            continue
+        try:
+            args = shlex.split(command)
+        except ValueError:
+            errors.append('Invalid supplementary check syntax: ' + command)
+            continue
+        # Only plain Python invocations are registered. Shell pipelines and
+        # archived scripts must not enter the active default validation set.
+        valid = bool(args) and args[0] == 'python' and not re.search(r'[;&|<>`\n\r]|\$\(', command)
+        if valid and len(args) >= 2 and active_python_file(args[1]):
+            valid = not any('archive' in Path(arg).parts or '..' in Path(arg).parts
+                            for arg in args[2:])
+        elif valid and args[1:3] == ['-m', 'py_compile']:
+            valid = len(args) > 3 and all(active_python_file(arg) for arg in args[3:])
+        elif valid and args[1:6] == ['-m', 'unittest', 'discover', '-s', 'tests']:
+            tail = args[6:]
+            while tail and valid:
+                flag = tail.pop(0)
+                if flag in {'-v', '-q'}:
+                    continue
+                if flag == '-p' and tail:
+                    pattern = tail.pop(0)
+                    valid = '/' not in pattern and '\\' not in pattern and pattern.endswith('.py')
+                else:
+                    valid = False
+        else:
+            valid = False
+        if not valid:
+            errors.append('Supplementary check is not an active Python validation: ' + command)
+    return len(errors) == start
 
 
 def read_json(path):
@@ -454,7 +526,7 @@ def main():
         errors.append('Active model identifiers disagree.')
     if status['canonical_equations'] != spec['canonical_document']:
         errors.append('Active canonical equation paths disagree.')
-    if status['stage'] != 'LOCAL_STOCHASTIC_SOLUTION_AND_VALIDATION':
+    if status['stage'] not in SUPPORTED_STAGES:
         errors.append('Model stage changed without revising this gate and evidence.')
     if spec['status'] != 'LOCAL_FIRST_ORDER_STOCHASTIC_RE_VERIFIED_NONLINEAR_PROJECTION_REJECTED':
         errors.append('Specification implementation scope disagrees.')
@@ -494,11 +566,7 @@ def main():
         errors.append('Documented necessary KKT count differs.')
     if spec['shock_states'] != ['z_omega', 'z_m', 'z_pj', 'z_kappa']:
         errors.append('Active shock definitions differ.')
-    if status['checks'] != ['python scripts/check_repository.py', 'python scripts/validate_equation_chain.py',
-                           'python scripts/validate_shocks.py', 'python scripts/validate_baseline.py',
-                           'python scripts/solve_stochastic.py',
-                           'python -m unittest discover -s tests -v']:
-        errors.append('Default checks differ from current-only gates.')
+    check_default_checks(status['checks'], errors)
     anchor_check_start = len(errors)
     for key in ('dsge_results_inherited', 'full_dsge_equilibrium_solved', 'full_dsge_solver_implemented', 'real_data_estimated'):
         if validation.get(key) is not False:

@@ -1,0 +1,392 @@
+{
+  "model_id": "LC_DSGE_EQCHAIN_20261126",
+  "checked_on": "2026-12-10",
+  "status": "VERIFIED_AGAINST_ALL_THREE_ORIGINAL_WORKBOOKS",
+  "passed": true,
+  "core_file": "data/recovered/core_monthly_panel_2020-01_2025-09.csv",
+  "core_sha256": "c32138d77bfe7f0785c62792a0ddb3df126fd6254d0017037685b3607cdaf10c",
+  "core_months": 69,
+  "core_column_count_including_month": 15,
+  "verified_non_fx_columns": [
+    "battery_install_gwh",
+    "battery_install_lfp_gwh",
+    "battery_install_ncm_gwh",
+    "lc_output_battery_grade_t",
+    "lc_output_brine_t",
+    "lc_output_industrial_grade_t",
+    "lc_output_lepidolite_t",
+    "lc_output_spodumene_t",
+    "lc_output_total_t",
+    "lc_spot_cny_t",
+    "lc_spot_quote_days",
+    "sc6_cif_usd_t",
+    "sc6_quote_days"
+  ],
+  "verified_distinct_core_cells": 897,
+  "sources": {
+    "smm": {
+      "file_name": "钴锂小金属行业周度数据库-20251016.xlsx",
+      "sha256": "bba3670d63e55cc89c5980f47d8ffcfcffc61c01d487b6165debf9ad86b37dad",
+      "source_role": "smm"
+    },
+    "battery_new": {
+      "file_name": "动力电池行业数据库-20260819.xlsx",
+      "sha256": "e00614c96c88d3426ffe89fe75de60124d3efcec8430de06ed8d011a62c7aff9",
+      "source_role": "battery_new"
+    },
+    "battery_old": {
+      "file_name": "动力电池行业数据库-20260323.xlsx",
+      "sha256": "e5a5f9770721e2ac32c3fbbc1ed0e7847323dbc9d7f8ef2469db8e960785c325",
+      "source_role": "battery_old"
+    }
+  },
+  "daily_prices": {
+    "sheet": "SMM钴锂新能源价格",
+    "source_label_cell": "D1",
+    "source_label": "数据来源：SMM",
+    "date_column": "B",
+    "header_row_excel": 3,
+    "daily_data_first_row_excel": 4,
+    "columns": {
+      "C3": "碳酸锂（99.5%电池级/国产,元/吨）",
+      "F3": "锂辉石精矿（6%,CIF中国,美元/吨）"
+    },
+    "iso_text_dates_in_target_sample": [
+      {
+        "cell": "B747",
+        "value": "2020-01-10"
+      },
+      {
+        "cell": "B795",
+        "value": "2020-03-26"
+      }
+    ],
+    "aggregation": "Natural-month simple arithmetic mean of every valid original daily quote; count separately per series; no interpolation or carry-forward",
+    "summary_rows_used": false,
+    "target_daily_dates": 1396,
+    "formula_cells_used": 0
+  },
+  "production": {
+    "sheet": "SMM月度新能源金属材料产量",
+    "source_label_cell": "D1",
+    "source_label": "数据来源：SMM",
+    "unit_row_excel": 3,
+    "header_row_excel": 4,
+    "data_first_row_excel": 8,
+    "date_column": "B",
+    "columns": {
+      "lc_output_industrial_grade_t": {
+        "column": "C",
+        "label": "工业级碳酸锂（吨）"
+      },
+      "lc_output_battery_grade_t": {
+        "column": "D",
+        "label": "电池级碳酸锂"
+      },
+      "lc_output_brine_t": {
+        "column": "E",
+        "label": "盐湖碳酸锂"
+      },
+      "lc_output_lepidolite_t": {
+        "column": "F",
+        "label": "锂云母碳酸锂"
+      },
+      "lc_output_spodumene_t": {
+        "column": "G",
+        "label": "锂辉石碳酸锂"
+      },
+      "lc_output_total_t": {
+        "column": "H",
+        "label": "碳酸锂 （吨）"
+      }
+    },
+    "source_period": [
+      "2018-08",
+      "2025-09"
+    ],
+    "source_months": 86,
+    "aggregation": "Original monthly physical flow; no monthly averaging and no YTD differencing",
+    "formula_cells_used": 0,
+    "grade_sum_differences_retained": [
+      {
+        "month": "2021-12",
+        "total_minus_grade_sum_t": -1.0
+      },
+      {
+        "month": "2022-12",
+        "total_minus_grade_sum_t": 1.0
+      },
+      {
+        "month": "2023-04",
+        "total_minus_grade_sum_t": 1.0
+      },
+      {
+        "month": "2023-10",
+        "total_minus_grade_sum_t": 1.0
+      }
+    ],
+    "route_sum_difference": {
+      "positive_months": 46,
+      "zero_months": 22,
+      "negative_months": 1,
+      "minimum_t": -1.0,
+      "maximum_t": 9696.0
+    },
+    "interpretation": "Grade and process route are different classifications. The three route columns do not exhaust the published total in every month. The residual is not automatically assigned to recycling or any other route. Four one-tonne grade/total differences already exist in the source and were retained."
+  },
+  "battery_workbooks": {
+    "battery_new": {
+      "sheet": "全球&中国动力电池行业装机规模-月度",
+      "source_label_cell": "B53",
+      "source_label": "数据来源：动力电池联盟",
+      "section_header_cells": {
+        "battery_install_gwh": "B14",
+        "battery_install_ncm_gwh": "B27",
+        "battery_install_lfp_gwh": "B40"
+      },
+      "year_column": "B",
+      "month_columns": "C:N",
+      "annual_total_column_excluded": "O",
+      "coverage": {
+        "battery_install_gwh": {
+          "start": "2020-01",
+          "end": "2026-07",
+          "months": 79
+        },
+        "battery_install_ncm_gwh": {
+          "start": "2020-01",
+          "end": "2026-07",
+          "months": 79
+        },
+        "battery_install_lfp_gwh": {
+          "start": "2020-01",
+          "end": "2026-07",
+          "months": 79
+        }
+      },
+      "formula_cells_used_in_core_sample": 0,
+      "interpretation": "Chinese domestic monthly power-battery installation, GWh; distinct from battery production, lithium consumption and the SNE global section in the same sheet."
+    },
+    "battery_old": {
+      "sheet": "全球&中国动力电池行业装机规模-月度",
+      "source_label_cell": "B53",
+      "source_label": "数据来源：动力电池联盟",
+      "section_header_cells": {
+        "battery_install_gwh": "B14",
+        "battery_install_ncm_gwh": "B27",
+        "battery_install_lfp_gwh": "B40"
+      },
+      "year_column": "B",
+      "month_columns": "C:N",
+      "annual_total_column_excluded": "O",
+      "coverage": {
+        "battery_install_gwh": {
+          "start": "2020-01",
+          "end": "2026-02",
+          "months": 74
+        },
+        "battery_install_ncm_gwh": {
+          "start": "2020-01",
+          "end": "2026-02",
+          "months": 74
+        },
+        "battery_install_lfp_gwh": {
+          "start": "2020-01",
+          "end": "2026-02",
+          "months": 74
+        }
+      },
+      "formula_cells_used_in_core_sample": 0,
+      "interpretation": "Chinese domestic monthly power-battery installation, GWh; distinct from battery production, lithium consumption and the SNE global section in the same sheet."
+    }
+  },
+  "battery_common_vintage_comparison": {
+    "battery_install_gwh": {
+      "common_start": "2020-01",
+      "common_end": "2026-02",
+      "common_months": 74,
+      "maximum_absolute_difference": 3.552713678800501e-15,
+      "equal_within_1e_12_GWh": true
+    },
+    "battery_install_ncm_gwh": {
+      "common_start": "2020-01",
+      "common_end": "2026-02",
+      "common_months": 74,
+      "maximum_absolute_difference": 1.7763568394002505e-15,
+      "equal_within_1e_12_GWh": true
+    },
+    "battery_install_lfp_gwh": {
+      "common_start": "2020-01",
+      "common_end": "2026-02",
+      "common_months": 74,
+      "maximum_absolute_difference": 3.552713678800501e-15,
+      "equal_within_1e_12_GWh": true
+    }
+  },
+  "column_checks": [
+    {
+      "field": "lc_spot_cny_t",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 4.5460183173418045e-07,
+      "comparison": "Equality after the existing CSV six-decimal presentation",
+      "passed": true,
+      "source_daily_observations_in_target_period": 1396
+    },
+    {
+      "field": "lc_spot_quote_days",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Exact numeric equality",
+      "passed": true
+    },
+    {
+      "field": "sc6_cif_usd_t",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 4.782608584719128e-07,
+      "comparison": "Equality after the existing CSV six-decimal presentation",
+      "passed": true,
+      "source_daily_observations_in_target_period": 1396
+    },
+    {
+      "field": "sc6_quote_days",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Exact numeric equality",
+      "passed": true
+    },
+    {
+      "field": "lc_output_industrial_grade_t",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Exact numeric equality",
+      "passed": true
+    },
+    {
+      "field": "lc_output_battery_grade_t",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Exact numeric equality",
+      "passed": true
+    },
+    {
+      "field": "lc_output_brine_t",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Exact numeric equality",
+      "passed": true
+    },
+    {
+      "field": "lc_output_lepidolite_t",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Exact numeric equality",
+      "passed": true
+    },
+    {
+      "field": "lc_output_spodumene_t",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Exact numeric equality",
+      "passed": true
+    },
+    {
+      "field": "lc_output_total_t",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Exact numeric equality",
+      "passed": true
+    },
+    {
+      "field": "battery_install_gwh",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Equality after the existing CSV six-decimal presentation",
+      "passed": true,
+      "workbook_role": "battery_new"
+    },
+    {
+      "field": "battery_install_ncm_gwh",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Equality after the existing CSV six-decimal presentation",
+      "passed": true,
+      "workbook_role": "battery_new"
+    },
+    {
+      "field": "battery_install_lfp_gwh",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 0.0,
+      "comparison": "Equality after the existing CSV six-decimal presentation",
+      "passed": true,
+      "workbook_role": "battery_new"
+    },
+    {
+      "field": "battery_install_gwh",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 3.552713678800501e-15,
+      "comparison": "Equality after the existing CSV six-decimal presentation",
+      "passed": true,
+      "workbook_role": "battery_old"
+    },
+    {
+      "field": "battery_install_ncm_gwh",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 1.7763568394002505e-15,
+      "comparison": "Equality after the existing CSV six-decimal presentation",
+      "passed": true,
+      "workbook_role": "battery_old"
+    },
+    {
+      "field": "battery_install_lfp_gwh",
+      "compared_months": 69,
+      "missing_months": [],
+      "mismatches": [],
+      "maximum_absolute_difference_before_csv_rounding": 3.552713678800501e-15,
+      "comparison": "Equality after the existing CSV six-decimal presentation",
+      "passed": true,
+      "workbook_role": "battery_old"
+    }
+  ],
+  "replay_script": "scripts/verify_core_workbooks.py",
+  "replay_script_sha256": "1abc09e837b5d2b055da94034a707bc911f53a0910551148d4515aa7397fab21",
+  "limits": [
+    "This verifies extraction from the user-supplied workbooks, not the vendors original collection process or historical revisions.",
+    "Original workbooks were opened read-only; no source values, formulas, core values or archive files were modified.",
+    "The current panel has 15 columns including month, not the 14 stated in an earlier recovery note.",
+    "Nominal battery-grade spot and all-grade LC production have different product scopes; a structural price/quantity observation map must retain this distinction.",
+    "The full supplied battery workbooks have later months, but the shared core ends in September 2025 because the SMM monthly production source ends there.",
+    "The source grade-sum discrepancies are retained, not forcibly reconciled. Route totals are not a second sum to add to grade totals.",
+    "The FRED column is verified separately in references/fred_verification_20261210.json. This audit does not equate FRED exchange rates to CFETS central parity.",
+    "Workbook extraction validation does not identify DSGE parameters, structural shocks or the household/financial observation equations."
+  ]
+}

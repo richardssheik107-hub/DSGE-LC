@@ -1,0 +1,133 @@
+{
+  "checked_on": "2026-12-10",
+  "base_commit": "5a46e6560b2610180a8085b7b3e16df06e179026",
+  "checks": [
+    {
+      "command": "python scripts/check_repository.py",
+      "exit_code": 0,
+      "seconds": 0.672,
+      "log_sha256": "5a9b1f6596c9368bd2b0ac048f237aa438058f219df5714c711f8ec82e247f44"
+    },
+    {
+      "command": "python scripts/validate_equation_chain.py",
+      "exit_code": 0,
+      "seconds": 0.628,
+      "log_sha256": "e6452160bde6e3194768d7ae5c99044f9d2f955aeea50d7d662cff929697cd6c"
+    },
+    {
+      "command": "python scripts/validate_shocks.py",
+      "exit_code": 0,
+      "seconds": 0.502,
+      "log_sha256": "55f857d89fa1b1cda2403df57d11f97dc7cfb6e3e0935fa951d5982d2d378655"
+    },
+    {
+      "command": "python scripts/validate_baseline.py",
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log_sha256": "06b8f4aa7d488595fe45f73f6b5df95082e29c68c675747b330abab92b44f855"
+    },
+    {
+      "command": "python scripts/solve_stochastic.py",
+      "exit_code": 0,
+      "seconds": 4.959,
+      "log_sha256": "4138ccfffbbca9a588e3e165b99c9b8b09084961a0256fe2382db5c9232518cc"
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "seconds": 3.51,
+      "log_sha256": "80531541f38466e473fc372064b091d64e6084439794dd0281fb86d3b7d10a57",
+      "tests_run": 61
+    },
+    {
+      "command": "python -m unittest discover -s tests -p \"test_data_intake.py\" -v",
+      "exit_code": 0,
+      "seconds": 0.042,
+      "log_sha256": "6b102e6659787c16e724884a82d945ecce3f538402a593bf752e9a26b054c312"
+    },
+    {
+      "command": "python -m py_compile scripts/validate_data_intake.py",
+      "exit_code": 0,
+      "seconds": 0.031,
+      "log_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "command": "python scripts/build_monthly_observations.py --check",
+      "exit_code": 0,
+      "seconds": 0.062,
+      "log_sha256": "d58b8e28ec12733fa29550f613545bd4d9e4ad0be5cffa8cb82d48e16adaed82"
+    },
+    {
+      "command": "python scripts/run_cost_persistence_sensitivity.py",
+      "exit_code": 0,
+      "seconds": 5.848,
+      "log_sha256": "613675c69135e837ed668f0fc5bc0827e08c8055679a781f23823092a188aa42"
+    },
+    {
+      "command": "python -m py_compile scripts/build_monthly_observations.py scripts/prepare_cost_proxy.py scripts/prepare_trade_inventory.py scripts/verify_core_workbooks.py scripts/run_cost_persistence_sensitivity.py scripts/download_official_history_20261210.py scripts/audit_official_history_20261210.py",
+      "exit_code": 0,
+      "seconds": 0.048,
+      "log_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    }
+  ],
+  "all_registered_checks_passed": true,
+  "current_unit_tests_run": 61,
+  "current_unit_tests_passed": 61,
+  "archive_files_verified": 505,
+  "archive_bytes_verified": 5185051,
+  "protected_paths_changed": [],
+  "archive_scripts_executed": false,
+  "model_default_parameters_changed": false,
+  "new_results_classification": "synthetic_anchor_parameter_sensitivity",
+  "strict_nonlinear_conditions_passed": false,
+  "new_cost_experiment_strict_nonlinear_failed_points": 370,
+  "industry_structural_estimation_completed": false,
+  "source_sha256": {
+    "requirements-data.txt": "1a6aac3a880aa5c26029c2f55455a6984f543932c71296cca18dc910418719c9",
+    "scripts/audit_official_history_20261210.py": "b8b50e3e2311adff164b3c3795f69117db44264a5317d3fa02b317efbab6407a",
+    "scripts/build_meeting_reports.py": "85dad0a46872406e2af784f0ac0f5f92b5e1b38b7fde1709a717b63d218790b7",
+    "scripts/build_monthly_observations.py": "53a76ac184a8561d3d7d2c5c8ecf73697bc06aa2ccf4080489129f17f31a462e",
+    "scripts/build_weekly_report.py": "24bf8f0e3ed59b54ab0d5f2e331146bb63984ba36ff3969925f71acade92e7c2",
+    "scripts/check_repository.py": "bed3a2c074c57f524cc112fa2808d4e4660d41c90599a2b100dca7aa0e115ea2",
+    "scripts/download_official_history_20261210.py": "b071b05ca906c017ecec842bc5a56efbf89ea0a32b2027bbe00d430df8e96765",
+    "scripts/download_public_series.py": "e5d4d330e10d7dc9ba6415e086628b5b291120d383d17fc38597e70624cb88b6",
+    "scripts/extract_smm_workbook.py": "5803648b43097dceb3c7b88654347c3054c9ec317949eb3f1cb497e1f4cbc2fa",
+    "scripts/plot_stochastic_results.py": "e2e3cc07c6d5cc4091b00a8c8318986a872372c75a9a62fffe7dcbe6519ee761",
+    "scripts/prepare_cost_proxy.py": "62a92f54baff113ad16b3ca35e8d43f9040868be304d0e797b47d3a36410013b",
+    "scripts/prepare_trade_inventory.py": "65d6ad64808217a08c88fa1aa999ea7652e444c71ecc743c128547aa5c86a683",
+    "scripts/run_cost_persistence_sensitivity.py": "44eefb1da4302055298541f31d88be9f8de3c38d2937ebcf9f83c94eaebe10c8",
+    "scripts/solve_stochastic.py": "632ff90b3dc60f4712698bde71128cf018e0a681385e891914b26c4aaddb6064",
+    "scripts/validate_baseline.py": "455ded7ff83127cfba888daafbfca48a3b8e9d742a43e691788185353b75a1ca",
+    "scripts/validate_data_intake.py": "5e4483c04f674de6e45ff0413ef5d46a5d33bb2304f2f0b0c8f1d01329fa9571",
+    "scripts/validate_equation_chain.py": "5fcd6213572e3d2bedcc86cf12efd62293ca25f0890e366039a115c1e2d160ae",
+    "scripts/validate_shocks.py": "69703243e48a4786e9d5e5041143dd9597b1618095e6507a25e28797c38e4669",
+    "scripts/verify_core_workbooks.py": "1abc09e837b5d2b055da94034a707bc911f53a0910551148d4515aa7397fab21",
+    "tests/test_baseline_validation.py": "bf4e1f7917540d60fada4757a7301243c1fb2dad5d05631fead445df5c9da74a",
+    "tests/test_cost_proxy.py": "d3c7420f2a78b6c662889c8bd7d8e9af610f31d73913ab32e57777e45644509d",
+    "tests/test_cost_sensitivity.py": "db160fe42b0f1e4352ba370e97c6f912430ad2a7a406a6f8fff89440413d7f65",
+    "tests/test_data_intake.py": "a473fba34283f5d46853ea5b3f85349621ecde8da9f3dcbe2df41f7b0cb88a79",
+    "tests/test_equation_chain.py": "5a9f6d9cbec640faf8d5f7cbe10b6edc8b4a645bae3071fed614f5ed9702a4b4",
+    "tests/test_monthly_observations.py": "931773bbced7d338a0840ec585f81dfe9fa128ed72a77e9409b088e4dfea0fca",
+    "tests/test_projection_equivalence.py": "a4bffc6727e42c8aa2ae9cef0aca0697a1e680ec4a8ebe607cc639a51b228baf",
+    "tests/test_repository_registration.py": "977082311a710eb30a28035b2a6559bb3a20fb7b796e20302163cc8b58a8acc4",
+    "tests/test_shock_audit.py": "92082dfcded4878abd19e026e198123e13cc8f8a89274032989639c3f7be799a",
+    "tests/test_stochastic_linear.py": "e6b77f01a75a1c526fe7f44cfd222da5dfee8faeac83c2568e627e53ea9fcb49",
+    "tests/test_trade_inventory.py": "c89d9da655eaf89590c3836b7a4bc514651d13ed56bf85f022cbe160273d2e2a"
+  },
+  "data_execution_evidence": [
+    "references/core_panel_verification_20261210.json",
+    "references/fred_verification_20261210.json",
+    "references/cost_proxy_audit_20261210.json",
+    "references/trade_inventory_bridge_20261210.json",
+    "docs/validation/monthly_observations_20261210.json",
+    "docs/validation/official_auxiliary_replay_20261210.json"
+  ],
+  "notes": "Test and command success concerns their stated data/local-linear scopes. It does not promote the retained strict nonlinear failures or proxy regressions to a structural estimation result.",
+  "post_suite_serialization_update": {
+    "change": "Write the new IRF CSV with LF line endings for stable Git whitespace and cross-platform fingerprints",
+    "economic_calculation_changed": false,
+    "cost_sensitivity_report_regenerated": true,
+    "cost_sensitivity_tests_rerun": 3,
+    "cost_sensitivity_tests_passed": 3
+  }
+}

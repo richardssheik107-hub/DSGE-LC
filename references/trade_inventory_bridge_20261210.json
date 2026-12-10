@@ -1,0 +1,595 @@
+{
+  "checked_on": "2026-12-10",
+  "status": "TRADE_INVENTORY_CONTEXT_PREPARED",
+  "source_workbook_vintage": "2025-10-16",
+  "source_workbook_sha256": "bba3670d63e55cc89c5980f47d8ffcfcffc61c01d487b6165debf9ad86b37dad",
+  "sources": [
+    {
+      "dataset": "trade",
+      "file": "smm_lithium_carbonate_trade_monthly.csv",
+      "sha256": "67c01c59b5e2e28c79be009f88d60c04d46b7bc1e40075de77be053658986077"
+    },
+    {
+      "dataset": "lc_inventory",
+      "file": "smm_lithium_carbonate_weekly_inventory.csv",
+      "sha256": "0148d41fa99b3aeee59e8bfc0c2f3bf079c1142072e90692fb29124049195bb8"
+    },
+    {
+      "dataset": "materials_inventory",
+      "file": "smm_downstream_materials_weekly_inventory.csv",
+      "sha256": "ac4a96685366cf9c186748785ed1e0393ed70bfa4268287794ed3f2f783dd0fa"
+    }
+  ],
+  "source_verification": {
+    "extraction_manifest_present": true,
+    "extraction_manifest_sha256": "b37ada3a9db2c04d1ac5971306029fe70fde8ee0d862fdeabc374ee347d62c4e",
+    "export_checks": [
+      {
+        "file": "smm_lithium_carbonate_trade_monthly.csv",
+        "present": true,
+        "matches_extraction_manifest": true,
+        "matches_prior_registry": true
+      },
+      {
+        "file": "smm_lithium_ore_imports_by_origin_monthly.csv",
+        "present": true,
+        "matches_extraction_manifest": true,
+        "matches_prior_registry": true
+      },
+      {
+        "file": "smm_lithium_carbonate_imports_by_origin_monthly.csv",
+        "present": true,
+        "matches_extraction_manifest": true,
+        "matches_prior_registry": true
+      },
+      {
+        "file": "smm_lithium_carbonate_weekly_inventory.csv",
+        "present": true,
+        "matches_extraction_manifest": true,
+        "matches_prior_registry": true
+      },
+      {
+        "file": "smm_downstream_materials_weekly_inventory.csv",
+        "present": true,
+        "matches_extraction_manifest": true,
+        "matches_prior_registry": true
+      },
+      {
+        "file": "smm_lithium_smelt_cost_margin_daily.csv",
+        "present": true,
+        "matches_extraction_manifest": true,
+        "matches_prior_registry": true
+      },
+      {
+        "file": "wind_lithium_carbonate_continuous_close_daily.csv",
+        "present": true,
+        "matches_extraction_manifest": true,
+        "matches_prior_registry": true
+      }
+    ],
+    "all_seven_exports_match_prior_registry": true
+  },
+  "trade": {
+    "source_rows": 102,
+    "monthly_rows": 102,
+    "first_month": "2017-01",
+    "last_month": "2025-08",
+    "missing_months_unfilled": [
+      "2020-01",
+      "2020-02"
+    ],
+    "identity_tolerance_t": 1e-06,
+    "identity_mismatches": [
+      {
+        "month": "2022-10",
+        "calculated_minus_reported_t": -0.21200000000044383
+      }
+    ],
+    "value_policy": "Retain reported net and independently calculated imports minus exports; do not repair source values.",
+    "money_fields_used": false,
+    "money_unit_currency": "not_verified_not_converted"
+  },
+  "lc_inventory": {
+    "source_rows": 119,
+    "source_months": 29,
+    "monthly_rows": 28,
+    "first_source_date": "2023-06-01",
+    "last_source_date": "2025-10-09",
+    "first_selected_month": "2023-06",
+    "last_selected_month": "2025-09",
+    "missing_source_months_unfilled": [],
+    "excluded_terminal_month": "2025-10",
+    "terminal_month_policy": "Conservatively exclude last month of source vintage, even if its last date appears recent.",
+    "aggregation": "Last reported observation within each retained month; actual date and days to calendar month end remain explicit.",
+    "selected_dates": [
+      {
+        "month": "2023-06",
+        "actual_observation_date": "2023-06-29",
+        "days_to_month_end": 1
+      },
+      {
+        "month": "2023-07",
+        "actual_observation_date": "2023-07-27",
+        "days_to_month_end": 4
+      },
+      {
+        "month": "2023-08",
+        "actual_observation_date": "2023-08-31",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2023-09",
+        "actual_observation_date": "2023-09-28",
+        "days_to_month_end": 2
+      },
+      {
+        "month": "2023-10",
+        "actual_observation_date": "2023-10-26",
+        "days_to_month_end": 5
+      },
+      {
+        "month": "2023-11",
+        "actual_observation_date": "2023-11-30",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2023-12",
+        "actual_observation_date": "2023-12-29",
+        "days_to_month_end": 2
+      },
+      {
+        "month": "2024-01",
+        "actual_observation_date": "2024-01-25",
+        "days_to_month_end": 6
+      },
+      {
+        "month": "2024-02",
+        "actual_observation_date": "2024-02-29",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2024-03",
+        "actual_observation_date": "2024-03-28",
+        "days_to_month_end": 3
+      },
+      {
+        "month": "2024-04",
+        "actual_observation_date": "2024-04-25",
+        "days_to_month_end": 5
+      },
+      {
+        "month": "2024-05",
+        "actual_observation_date": "2024-05-30",
+        "days_to_month_end": 1
+      },
+      {
+        "month": "2024-06",
+        "actual_observation_date": "2024-06-27",
+        "days_to_month_end": 3
+      },
+      {
+        "month": "2024-07",
+        "actual_observation_date": "2024-07-25",
+        "days_to_month_end": 6
+      },
+      {
+        "month": "2024-08",
+        "actual_observation_date": "2024-08-29",
+        "days_to_month_end": 2
+      },
+      {
+        "month": "2024-09",
+        "actual_observation_date": "2024-09-26",
+        "days_to_month_end": 4
+      },
+      {
+        "month": "2024-10",
+        "actual_observation_date": "2024-10-31",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2024-11",
+        "actual_observation_date": "2024-11-28",
+        "days_to_month_end": 2
+      },
+      {
+        "month": "2024-12",
+        "actual_observation_date": "2024-12-26",
+        "days_to_month_end": 5
+      },
+      {
+        "month": "2025-01",
+        "actual_observation_date": "2025-01-23",
+        "days_to_month_end": 8
+      },
+      {
+        "month": "2025-02",
+        "actual_observation_date": "2025-02-27",
+        "days_to_month_end": 1
+      },
+      {
+        "month": "2025-03",
+        "actual_observation_date": "2025-03-27",
+        "days_to_month_end": 4
+      },
+      {
+        "month": "2025-04",
+        "actual_observation_date": "2025-04-30",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2025-05",
+        "actual_observation_date": "2025-05-29",
+        "days_to_month_end": 2
+      },
+      {
+        "month": "2025-06",
+        "actual_observation_date": "2025-06-26",
+        "days_to_month_end": 4
+      },
+      {
+        "month": "2025-07",
+        "actual_observation_date": "2025-07-31",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2025-08",
+        "actual_observation_date": "2025-08-28",
+        "days_to_month_end": 3
+      },
+      {
+        "month": "2025-09",
+        "actual_observation_date": "2025-09-25",
+        "days_to_month_end": 5
+      }
+    ],
+    "date_column_used": "date",
+    "independent_date_blocks_used": false,
+    "stock_sum_discrepancies": [
+      {
+        "date": "2023-06-08",
+        "components_minus_reported_total_t": 1.0
+      },
+      {
+        "date": "2023-06-22",
+        "components_minus_reported_total_t": -1.0
+      },
+      {
+        "date": "2024-07-11",
+        "components_minus_reported_total_t": 1.0
+      },
+      {
+        "date": "2024-07-18",
+        "components_minus_reported_total_t": 1.0
+      },
+      {
+        "date": "2024-09-19",
+        "components_minus_reported_total_t": 1.0
+      },
+      {
+        "date": "2024-11-07",
+        "components_minus_reported_total_t": 1.0
+      },
+      {
+        "date": "2024-12-12",
+        "components_minus_reported_total_t": 1.0
+      },
+      {
+        "date": "2025-10-09",
+        "components_minus_reported_total_t": 1.0
+      }
+    ],
+    "sum_policy": "Retain provider total and component sum separately; small differences may reflect rounding but are not silently repaired.",
+    "structural_mapping_allowed": false,
+    "measurement_unit": "tonnes_of_lithium_carbonate",
+    "methodology_status": "Workbook vintage preserved; 2025 sample/ownership revisions require separate review before any structural interpretation."
+  },
+  "materials_inventory": {
+    "source_rows": 89,
+    "source_months": 22,
+    "monthly_rows": 21,
+    "first_source_date": "2024-01-04",
+    "last_source_date": "2025-10-09",
+    "first_selected_month": "2024-01",
+    "last_selected_month": "2025-09",
+    "missing_source_months_unfilled": [],
+    "excluded_terminal_month": "2025-10",
+    "terminal_month_policy": "Conservatively exclude last month of source vintage, even if its last date appears recent.",
+    "aggregation": "Last reported observation within each retained month; actual date and days to calendar month end remain explicit.",
+    "selected_dates": [
+      {
+        "month": "2024-01",
+        "actual_observation_date": "2024-01-25",
+        "days_to_month_end": 6
+      },
+      {
+        "month": "2024-02",
+        "actual_observation_date": "2024-02-29",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2024-03",
+        "actual_observation_date": "2024-03-28",
+        "days_to_month_end": 3
+      },
+      {
+        "month": "2024-04",
+        "actual_observation_date": "2024-04-25",
+        "days_to_month_end": 5
+      },
+      {
+        "month": "2024-05",
+        "actual_observation_date": "2024-05-30",
+        "days_to_month_end": 1
+      },
+      {
+        "month": "2024-06",
+        "actual_observation_date": "2024-06-27",
+        "days_to_month_end": 3
+      },
+      {
+        "month": "2024-07",
+        "actual_observation_date": "2024-07-25",
+        "days_to_month_end": 6
+      },
+      {
+        "month": "2024-08",
+        "actual_observation_date": "2024-08-29",
+        "days_to_month_end": 2
+      },
+      {
+        "month": "2024-09",
+        "actual_observation_date": "2024-09-26",
+        "days_to_month_end": 4
+      },
+      {
+        "month": "2024-10",
+        "actual_observation_date": "2024-10-31",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2024-11",
+        "actual_observation_date": "2024-11-28",
+        "days_to_month_end": 2
+      },
+      {
+        "month": "2024-12",
+        "actual_observation_date": "2024-12-26",
+        "days_to_month_end": 5
+      },
+      {
+        "month": "2025-01",
+        "actual_observation_date": "2025-01-23",
+        "days_to_month_end": 8
+      },
+      {
+        "month": "2025-02",
+        "actual_observation_date": "2025-02-27",
+        "days_to_month_end": 1
+      },
+      {
+        "month": "2025-03",
+        "actual_observation_date": "2025-03-27",
+        "days_to_month_end": 4
+      },
+      {
+        "month": "2025-04",
+        "actual_observation_date": "2025-04-30",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2025-05",
+        "actual_observation_date": "2025-05-29",
+        "days_to_month_end": 2
+      },
+      {
+        "month": "2025-06",
+        "actual_observation_date": "2025-06-26",
+        "days_to_month_end": 4
+      },
+      {
+        "month": "2025-07",
+        "actual_observation_date": "2025-07-31",
+        "days_to_month_end": 0
+      },
+      {
+        "month": "2025-08",
+        "actual_observation_date": "2025-08-28",
+        "days_to_month_end": 3
+      },
+      {
+        "month": "2025-09",
+        "actual_observation_date": "2025-09-25",
+        "days_to_month_end": 5
+      }
+    ],
+    "date_column_used": "date",
+    "independent_date_blocks_used": false,
+    "stock_sum_discrepancies": [],
+    "sum_policy": "Retain provider total and component sum separately; small differences may reflect rounding but are not silently repaired.",
+    "structural_mapping_allowed": false,
+    "measurement_unit": "tonnes_of_cathode_material",
+    "methodology_status": "Workbook vintage preserved; 2025 sample/ownership revisions require separate review before any structural interpretation."
+  },
+  "core": {
+    "file": "core_monthly_panel_2020-01_2025-09.csv",
+    "sha256": "c32138d77bfe7f0785c62792a0ddb3df126fd6254d0017037685b3607cdaf10c",
+    "months": 69
+  },
+  "coverage_against_core": {
+    "trade": {
+      "months_intersecting_core": 66,
+      "core_months_without_this_source": [
+        "2020-01",
+        "2020-02",
+        "2025-09"
+      ]
+    },
+    "lc_inventory": {
+      "months_intersecting_core": 28,
+      "core_months_without_this_source": [
+        "2020-01",
+        "2020-02",
+        "2020-03",
+        "2020-04",
+        "2020-05",
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09",
+        "2021-10",
+        "2021-11",
+        "2021-12",
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05"
+      ]
+    },
+    "materials_inventory": {
+      "months_intersecting_core": 21,
+      "core_months_without_this_source": [
+        "2020-01",
+        "2020-02",
+        "2020-03",
+        "2020-04",
+        "2020-05",
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09",
+        "2021-10",
+        "2021-11",
+        "2021-12",
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12"
+      ]
+    }
+  },
+  "combined": {
+    "rows": 103,
+    "first_month": "2017-01",
+    "last_month": "2025-09",
+    "columns": [
+      "month",
+      "smm_trade_source_date",
+      "smm_lc_imports_t",
+      "smm_lc_exports_t",
+      "smm_lc_net_imports_reported_t",
+      "smm_lc_net_imports_calculated_t",
+      "smm_lc_net_imports_discrepancy_t",
+      "smm_trade_quantity_identity_ok",
+      "smm_source_workbook_vintage",
+      "smm_use_layer",
+      "smm_lc_inventory_smelters_t",
+      "smm_lc_inventory_downstream_t",
+      "smm_lc_inventory_other_t",
+      "smm_lc_inventory_reported_total_t",
+      "smm_lc_inventory_component_sum_t",
+      "smm_lc_inventory_sum_discrepancy_t",
+      "smm_lc_inventory_observation_date",
+      "smm_lc_inventory_days_to_month_end",
+      "smm_lc_inventory_source_observations_in_month",
+      "smm_lc_inventory_method_version",
+      "smm_lc_inventory_structural_mapping_allowed",
+      "smm_lfp_material_inventory_t",
+      "smm_ncm_material_inventory_t",
+      "smm_materials_inventory_observation_date",
+      "smm_materials_inventory_days_to_month_end",
+      "smm_materials_inventory_source_observations_in_month",
+      "smm_materials_inventory_method_version",
+      "smm_materials_inventory_structural_mapping_allowed",
+      "smm_materials_inventory_unit"
+    ],
+    "missing_months_unfilled": [
+      "2020-01",
+      "2020-02"
+    ],
+    "output_file": "trade_inventory_monthly_20261210.csv",
+    "output_sha256": "129b98f1e8ebc05f3abdfe6e8ed4227161970f27609a0339d1254e2e169a4916",
+    "publication": "private_transformed_vendor_observations"
+  },
+  "source_column_mapping": {
+    "trade": {
+      "smm_lc_imports_t": "碳酸锂进口量（吨）",
+      "smm_lc_exports_t": "碳酸锂出口量（吨）",
+      "smm_lc_net_imports_reported_t": "碳酸锂净进口量（吨）"
+    },
+    "lc_inventory": {
+      "smm_lc_inventory_smelters_t": "冶炼厂碳酸锂库存(吨)",
+      "smm_lc_inventory_downstream_t": "下游碳酸锂库存(吨)",
+      "smm_lc_inventory_other_t": "其他碳酸锂库存(吨)",
+      "smm_lc_inventory_reported_total_t": "总计(右轴)"
+    },
+    "materials_inventory": {
+      "smm_lfp_material_inventory_t": "磷酸铁锂周度库存(吨)",
+      "smm_ncm_material_inventory_t": "三元材料周度库存(吨)"
+    }
+  },
+  "interpretation": [
+    "Trade quantities provide context for a future open-economy physical balance; no external-payment equations have been added.",
+    "LC whole-chain inventory includes different ownership stages and is not the model's upstream-owned I_t.",
+    "Cathode-material inventory is product tonnes, not LC tonnes, and is not added to LC stock.",
+    "No forward filling, zero filling, interpolation, conversion of unverified monetary fields, or retrospective methodology harmonization.",
+    "The core monthly panel should be left joined without dropping its missing-source months."
+  ]
+}

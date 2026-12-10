@@ -1,0 +1,549 @@
+{
+  "model_id": "LC_DSGE_EQCHAIN_20261126",
+  "checked_on": "2026-12-10",
+  "status": "ALL_69_EXISTING_VALUES_VERIFIED_AGAINST_OFFICIAL_FRED_TABLE",
+  "source": {
+    "institution": "Federal Reserve Bank of St. Louis; source agency Board of Governors of the Federal Reserve System",
+    "series_id": "EXCHUS",
+    "table_url": "https://fred.stlouisfed.org/data/EXCHUS",
+    "requested_url": "https://fred.stlouisfed.org/data/EXCHUS.txt",
+    "http_status": 200,
+    "retrieval": "Direct HTTPS GET; official HTML table parsed using table id data-table-observations; no login or access-control bypass",
+    "retrieved_on": "2026-12-10",
+    "metadata": {
+      "Title": "Chinese Yuan Renminbi to U.S. Dollar Spot Exchange Rate",
+      "Series ID": "EXCHUS",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.5 Foreign Exchange Rates",
+      "Seasonal Adjustment": "Not Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Chinese Yuan Renminbi to One U.S. Dollar",
+      "Date Range": "1981-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-01 3:16 PM CST",
+      "Notes": "Averages of daily figures. Noon buying rates in New York City for cable transfers payable in foreign currencies. Monthly values are averages of the daily data available. Preliminary value for the current month is provided by the source even if not all daily values are available for the entire month. For questions on the data, please contact the data source . For questions on FRED functionality, please contact us here ."
+    },
+    "raw_bytes": 107439,
+    "raw_sha256": "4baec081806ca24efd681959ef3098f638013e49960eb2c63ed7356d970f29cd",
+    "raw_snapshot_local_path": "local/fred_verification_20261210/fred_txt.raw",
+    "raw_snapshot_published": false,
+    "observations_in_official_table": 551,
+    "license_basis": "FRED series EXCHUS is tagged Public Domain: Citation Requested; source attribution preserved",
+    "series_page": "https://fred.stlouisfed.org/series/EXCHUS"
+  },
+  "verification": {
+    "target_file": "data/recovered/usd_cny_fred_exchus_2020-01_2025-09.csv",
+    "target_sha256": "926821c98d738a1f15c3bcfb97d7503fa0a72b8a4c5628d6714d5a2a95020665",
+    "period_start": "2020-01",
+    "period_end": "2025-09",
+    "expected_months": 69,
+    "matched_months": 69,
+    "missing_months": 0,
+    "mismatches": 0,
+    "maximum_absolute_difference": 0,
+    "comparison": "Exact Decimal equality at four published decimal places; no interpolation, aggregation, rounding adjustment or source substitution",
+    "normalized_official_target_sha256": "baec8dd1f15c1a7746bddacf00ee77b8a31638c14155c137832a5aeeb2ef9976",
+    "normalized_official_target_format": "UTF-8 LF; header month,usd_cny; ascending month; original official four-decimal value",
+    "core_panel_file": "data/recovered/core_monthly_panel_2020-01_2025-09.csv",
+    "core_panel_sha256": "c32138d77bfe7f0785c62792a0ddb3df126fd6254d0017037685b3607cdaf10c",
+    "core_panel_fx_column": "usd_cny_fred_exchus_monthly_avg",
+    "core_panel_matched_months": 69
+  },
+  "earlier_download_failure": {
+    "source_url": "https://fred.stlouisfed.org/graph/graph.csv?id=EXCHUS&cosd=2020-01-01&coed=2026-11-30",
+    "retrieved_utc": "2026-12-10T03:51:53.855800+00:00",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  "scope_notes": [
+    "This is a new independent numerical verification of the existing values. It does not retrospectively establish how the earlier CSV was originally downloaded.",
+    "EXCHUS is a monthly average of available New York noon buying rates. It is not the SAFE/CFETS RMB central parity and does not reproduce the earlier CFETS definition.",
+    "No existing data file was changed. This verification does not validate other columns in the core panel.",
+    "Do not use a monthly average exchange rate multiplied by a monthly average ore price as an exact average of matched daily converted prices.",
+    "The Board announcement dated 2026-12-08 corrects November 2026 G.5 entries and specified H.10 files. The current target ends in September 2025; newer 2026 observations were not added or validated by this exercise."
+  ],
+  "latest_revision_notice_url": "https://www.federalreserve.gov/datadownload/Download.aspx?rel=H10",
+  "comparisons": [
+    {
+      "month": "2020-01",
+      "existing_value": "6.9184",
+      "official_value": "6.9184",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-02",
+      "existing_value": "6.9967",
+      "official_value": "6.9967",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-03",
+      "existing_value": "7.0205",
+      "official_value": "7.0205",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-04",
+      "existing_value": "7.0708",
+      "official_value": "7.0708",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-05",
+      "existing_value": "7.1016",
+      "official_value": "7.1016",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-06",
+      "existing_value": "7.0816",
+      "official_value": "7.0816",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-07",
+      "existing_value": "7.0041",
+      "official_value": "7.0041",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-08",
+      "existing_value": "6.9270",
+      "official_value": "6.9270",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-09",
+      "existing_value": "6.8106",
+      "official_value": "6.8106",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-10",
+      "existing_value": "6.7254",
+      "official_value": "6.7254",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-11",
+      "existing_value": "6.6029",
+      "official_value": "6.6029",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2020-12",
+      "existing_value": "6.5393",
+      "official_value": "6.5393",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-01",
+      "existing_value": "6.4672",
+      "official_value": "6.4672",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-02",
+      "existing_value": "6.4601",
+      "official_value": "6.4601",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-03",
+      "existing_value": "6.5109",
+      "official_value": "6.5109",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-04",
+      "existing_value": "6.5186",
+      "official_value": "6.5186",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-05",
+      "existing_value": "6.4321",
+      "official_value": "6.4321",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-06",
+      "existing_value": "6.4250",
+      "official_value": "6.4250",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-07",
+      "existing_value": "6.4763",
+      "official_value": "6.4763",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-08",
+      "existing_value": "6.4768",
+      "official_value": "6.4768",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-09",
+      "existing_value": "6.4563",
+      "official_value": "6.4563",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-10",
+      "existing_value": "6.4172",
+      "official_value": "6.4172",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-11",
+      "existing_value": "6.3889",
+      "official_value": "6.3889",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2021-12",
+      "existing_value": "6.3693",
+      "official_value": "6.3693",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-01",
+      "existing_value": "6.3556",
+      "official_value": "6.3556",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-02",
+      "existing_value": "6.3436",
+      "official_value": "6.3436",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-03",
+      "existing_value": "6.3446",
+      "official_value": "6.3446",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-04",
+      "existing_value": "6.4310",
+      "official_value": "6.4310",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-05",
+      "existing_value": "6.6990",
+      "official_value": "6.6990",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-06",
+      "existing_value": "6.6952",
+      "official_value": "6.6952",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-07",
+      "existing_value": "6.7352",
+      "official_value": "6.7352",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-08",
+      "existing_value": "6.8007",
+      "official_value": "6.8007",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-09",
+      "existing_value": "7.0195",
+      "official_value": "7.0195",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-10",
+      "existing_value": "7.1902",
+      "official_value": "7.1902",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-11",
+      "existing_value": "7.1812",
+      "official_value": "7.1812",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2022-12",
+      "existing_value": "6.9717",
+      "official_value": "6.9717",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-01",
+      "existing_value": "6.7904",
+      "official_value": "6.7904",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-02",
+      "existing_value": "6.8380",
+      "official_value": "6.8380",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-03",
+      "existing_value": "6.8909",
+      "official_value": "6.8909",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-04",
+      "existing_value": "6.8876",
+      "official_value": "6.8876",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-05",
+      "existing_value": "6.9854",
+      "official_value": "6.9854",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-06",
+      "existing_value": "7.1614",
+      "official_value": "7.1614",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-07",
+      "existing_value": "7.1863",
+      "official_value": "7.1863",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-08",
+      "existing_value": "7.2486",
+      "official_value": "7.2486",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-09",
+      "existing_value": "7.2979",
+      "official_value": "7.2979",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-10",
+      "existing_value": "7.3071",
+      "official_value": "7.3071",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-11",
+      "existing_value": "7.2226",
+      "official_value": "7.2226",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2023-12",
+      "existing_value": "7.1402",
+      "official_value": "7.1402",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-01",
+      "existing_value": "7.1707",
+      "official_value": "7.1707",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-02",
+      "existing_value": "7.1935",
+      "official_value": "7.1935",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-03",
+      "existing_value": "7.2015",
+      "official_value": "7.2015",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-04",
+      "existing_value": "7.2374",
+      "official_value": "7.2374",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-05",
+      "existing_value": "7.2327",
+      "official_value": "7.2327",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-06",
+      "existing_value": "7.2547",
+      "official_value": "7.2547",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-07",
+      "existing_value": "7.2609",
+      "official_value": "7.2609",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-08",
+      "existing_value": "7.1475",
+      "official_value": "7.1475",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-09",
+      "existing_value": "7.0760",
+      "official_value": "7.0760",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-10",
+      "existing_value": "7.0881",
+      "official_value": "7.0881",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-11",
+      "existing_value": "7.2063",
+      "official_value": "7.2063",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2024-12",
+      "existing_value": "7.2807",
+      "official_value": "7.2807",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-01",
+      "existing_value": "7.2957",
+      "official_value": "7.2957",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-02",
+      "existing_value": "7.2734",
+      "official_value": "7.2734",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-03",
+      "existing_value": "7.2493",
+      "official_value": "7.2493",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-04",
+      "existing_value": "7.2968",
+      "official_value": "7.2968",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-05",
+      "existing_value": "7.2166",
+      "official_value": "7.2166",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-06",
+      "existing_value": "7.1804",
+      "official_value": "7.1804",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-07",
+      "existing_value": "7.1741",
+      "official_value": "7.1741",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-08",
+      "existing_value": "7.1727",
+      "official_value": "7.1727",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    },
+    {
+      "month": "2025-09",
+      "existing_value": "7.1235",
+      "official_value": "7.1235",
+      "difference_existing_minus_official": "0.0000",
+      "match": true
+    }
+  ]
+}

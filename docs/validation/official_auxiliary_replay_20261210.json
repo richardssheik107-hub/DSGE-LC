@@ -1,0 +1,197 @@
+{
+  "checked_on": "2026-12-10",
+  "purpose": "Independent re-download and normalization of SAFE/CFETS and ChinaBond for observation integration",
+  "quality": {
+    "fx": {
+      "rows": 1683,
+      "dates": 1683,
+      "start": "2020-01-02",
+      "end": "2026-12-10",
+      "duplicate_keys": 0,
+      "missing_cells": 0,
+      "unusual_values": [],
+      "monthly_rows": 84,
+      "missing_months": [],
+      "max_gap_calendar_days": 11,
+      "fred_comparison_n": 69,
+      "fred_comparison_mean_difference": -0.028322405954172524,
+      "fred_comparison_max_abs_difference": 0.13850526315789402
+    },
+    "bond": {
+      "rows": 5190,
+      "dates": 1730,
+      "start": "2020-01-02",
+      "end": "2026-12-09",
+      "duplicate_keys": 0,
+      "missing_cells": 0,
+      "unusual_values": [],
+      "monthly_rows": 252,
+      "missing_months": [],
+      "max_gap_calendar_days": 11,
+      "invalid_responses": [],
+      "years_without_payload": [],
+      "weekend_dates_returned": [
+        "2020-01-19",
+        "2020-04-26",
+        "2020-05-09",
+        "2020-06-28",
+        "2020-09-27",
+        "2020-10-10",
+        "2021-02-07",
+        "2021-02-20",
+        "2021-04-25",
+        "2021-05-08",
+        "2021-09-18",
+        "2021-09-26",
+        "2021-10-09",
+        "2022-01-29",
+        "2022-01-30",
+        "2022-04-02",
+        "2022-04-24",
+        "2022-05-07",
+        "2022-10-08",
+        "2022-10-09",
+        "2022-12-31",
+        "2023-01-28",
+        "2023-01-29",
+        "2023-04-23",
+        "2023-05-06",
+        "2023-06-25",
+        "2023-10-07",
+        "2023-10-08",
+        "2023-12-31",
+        "2024-02-04",
+        "2024-02-18",
+        "2024-04-07",
+        "2024-04-28",
+        "2024-05-11",
+        "2024-09-14",
+        "2024-09-29",
+        "2024-10-12",
+        "2025-01-26",
+        "2025-02-08",
+        "2025-04-27",
+        "2025-09-28",
+        "2025-10-11",
+        "2026-01-04",
+        "2026-02-14",
+        "2026-02-28",
+        "2026-05-09",
+        "2026-09-20",
+        "2026-10-10"
+      ]
+    }
+  },
+  "raw_checks": [
+    {
+      "raw_file": "local_only/safe_fx_raw/rmb_parity_1994_2025.xlsx",
+      "bytes": 1245071,
+      "sha256": "fe54b082d65ae5acc5e244f4ffb1402f4593102d1fdacbd7e7a9d3fbc50d4872",
+      "previous_sha256": "fe54b082d65ae5acc5e244f4ffb1402f4593102d1fdacbd7e7a9d3fbc50d4872",
+      "matches_user_previous_raw": true,
+      "source_url": "https://www.safe.gov.cn/safe/file/file/20260106/0f147e5357eb4c12a6406fc575cc21e8.xlsx",
+      "http_status": 200
+    },
+    {
+      "raw_file": "local_only/safe_fx_raw/rmb_parity_2026.html",
+      "bytes": 586260,
+      "sha256": "af056e23729636d74d849c152c7482b731a1c3b0d686fcdeab083ec0836b3361",
+      "previous_sha256": "af056e23729636d74d849c152c7482b731a1c3b0d686fcdeab083ec0836b3361",
+      "matches_user_previous_raw": true,
+      "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
+      "http_status": 200
+    },
+    {
+      "raw_file": "local_only/chinabond_mof_raw/mof_2020.json",
+      "bytes": 62522,
+      "sha256": "2c3a2c336055971278b5f04ad19d9386a30603303db5c2727a58d97346489afc",
+      "previous_sha256": "2c3a2c336055971278b5f04ad19d9386a30603303db5c2727a58d97346489afc",
+      "matches_user_previous_raw": true,
+      "source_url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/historyQuery",
+      "http_status": 200
+    },
+    {
+      "raw_file": "local_only/chinabond_mof_raw/mof_2021.json",
+      "bytes": 62773,
+      "sha256": "e0047839b7cf36ca3698ae27310d371bcc763ee83270f5f1a209185627d2b12e",
+      "previous_sha256": "e0047839b7cf36ca3698ae27310d371bcc763ee83270f5f1a209185627d2b12e",
+      "matches_user_previous_raw": true,
+      "source_url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/historyQuery",
+      "http_status": 200
+    },
+    {
+      "raw_file": "local_only/chinabond_mof_raw/mof_2022.json",
+      "bytes": 62773,
+      "sha256": "8b7a234ea8cbf37fcf37f7cf041935af359e41aad8a8876748d0800dc4868734",
+      "previous_sha256": "8b7a234ea8cbf37fcf37f7cf041935af359e41aad8a8876748d0800dc4868734",
+      "matches_user_previous_raw": true,
+      "source_url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/historyQuery",
+      "http_status": 200
+    },
+    {
+      "raw_file": "local_only/chinabond_mof_raw/mof_2023.json",
+      "bytes": 62773,
+      "sha256": "253c607589b95ab9d435b7975d08c8dc21bc36f74a6a893b6eae6ea6aec0069c",
+      "previous_sha256": "253c607589b95ab9d435b7975d08c8dc21bc36f74a6a893b6eae6ea6aec0069c",
+      "matches_user_previous_raw": true,
+      "source_url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/historyQuery",
+      "http_status": 200
+    },
+    {
+      "raw_file": "local_only/chinabond_mof_raw/mof_2024.json",
+      "bytes": 63024,
+      "sha256": "0920af663cf257659bde4eb30fd03fa58ff3d45093ad6365ec0460a779d59840",
+      "previous_sha256": "0920af663cf257659bde4eb30fd03fa58ff3d45093ad6365ec0460a779d59840",
+      "matches_user_previous_raw": true,
+      "source_url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/historyQuery",
+      "http_status": 200
+    },
+    {
+      "raw_file": "local_only/chinabond_mof_raw/mof_2025.json",
+      "bytes": 62271,
+      "sha256": "ca781a3ef021268a16581894867204ea8bd65fb4deccebeca995e8c2de815285",
+      "previous_sha256": "ca781a3ef021268a16581894867204ea8bd65fb4deccebeca995e8c2de815285",
+      "matches_user_previous_raw": true,
+      "source_url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/historyQuery",
+      "http_status": 200
+    },
+    {
+      "raw_file": "local_only/chinabond_mof_raw/mof_2026.json",
+      "bytes": 58255,
+      "sha256": "c07ac035b052abb5ab63a8f88f851eab3b14b473f5d18bcf510389b4eea87c2f",
+      "previous_sha256": "c07ac035b052abb5ab63a8f88f851eab3b14b473f5d18bcf510389b4eea87c2f",
+      "matches_user_previous_raw": true,
+      "source_url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/historyQuery",
+      "http_status": 200
+    }
+  ],
+  "all_prior_raw_hashes_match": true,
+  "value_storage": "local/integration_20261210/verified/local_only; private analysis, not committed",
+  "normalized_files": [
+    {
+      "path": "verified/local_only/chinabond_govt_yield_monthly.csv",
+      "sha256": "0110512f3c86b9be36599237254ed4f202e314bc03cac52c0cd7730c917e6193",
+      "bytes": 14310
+    },
+    {
+      "path": "verified/local_only/chinabond_mof_govt_yield_daily.csv",
+      "sha256": "2701f862f1cc08d3f668927a194bf6ce9ac205e4ce4dfdd02c63a0db45065e41",
+      "bytes": 1504540
+    },
+    {
+      "path": "verified/local_only/usd_cny_cfets_pbc_daily.csv",
+      "sha256": "ba75af0ee81db2d3322ed53168476cc7c497a4731c3bfa6562500eb7fa5cfd16",
+      "bytes": 409736
+    },
+    {
+      "path": "verified/local_only/usd_cny_cfets_pbc_monthly.csv",
+      "sha256": "2955f1845bf19722787f431bf280db88b6e1499424d297885121722e6dbca075",
+      "bytes": 5114
+    },
+    {
+      "path": "verified/local_only/usd_cny_cfets_vs_fred.csv",
+      "sha256": "d7d9bd4c145f73008fca2e0882ebc4e541682b5506b36f9f06c87afc63b9f306",
+      "bytes": 3713
+    }
+  ]
+}

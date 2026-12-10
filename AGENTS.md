@@ -4,7 +4,7 @@
 
 ## 当前模型与研究纪律
 
-- 当前 LC_DSGE_EQCHAIN_20261126 阶段为 LOCAL_STOCHASTIC_SOLUTION_AND_VALIDATION。已完成E01—E40、原条件评估器、合成确定性锚、选定松弛分支的一阶随机理性预期解、二阶协方差条件选择的零阶期货组合和局部条件均值IRF。完整正风险非线性政策、全局存在/最优、真实估计和导师通过结论仍未完成。不得以旧测试或旧PE图替代本模型证据。
+- 当前 LC_DSGE_EQCHAIN_20261126 研究阶段为 DATA_RECONCILIATION_AND_CALIBRATION_PREPARATION，已有计算仍为 LOCAL_STOCHASTIC_SOLUTION_AND_VALIDATION。已完成E01—E40、原条件评估器、合成确定性锚、选定松弛分支的一阶随机理性预期解、二阶协方差条件选择的零阶期货组合和局部条件均值IRF。完整正风险非线性政策、全局存在/最优、真实估计和导师通过结论仍未完成。不得以旧测试或旧PE图替代本模型证据。
 - 组内生猪稿是主体组织与研究问题的主要参考；经典文献用于核查期望、预算、资源与资产定价。必须区分原稿记载、本文修正与新假设。
 - 先主体/信息/时点，后原始目标与预算、最优条件、实物及资产市场、状态与观测、求解与识别。先做可闭合的基线，再逐项扩展。
 - 碳酸锂是中间品，最终消费与采购承诺使用不同符号；Q、实际耗用、I、下一期承诺C和期货头寸不得混账。
@@ -34,3 +34,9 @@
 默认检查在project.json的checks：check_repository.py只读核对规范、数值证据、IRF/快照、图表/汇报指纹、参数台账、已存基准证据和归档；validate_equation_chain.py复算锚与原17项测试；validate_shocks.py复算冲击审计；validate_baseline.py复算月度稳态、主体收支及建设/爬坡边界；solve_stochastic.py复算局部随机解；unittest发现当前全部测试。修改经济代码后重建相应证据，旧门槛不继承。完整随机证据生成命令为 OPENBLAS_NUM_THREADS=1 python scripts/solve_stochastic.py --fit-projection --max-nfev 350 --write-report；已有失败投影记录时，普通--write-report被保护性拒绝，不能静默抹去失败证据。方程唯一规范为docs/06_equation_chain.md，E01—E31保留编号不意味着原式不变；不得将36+L+R计数当独立秩证明。共同β、0<δ<1及选定稳态分支是当前数值子域。单点评估不能声明已解随机政策。
 
 禁止force push、删除历史分支、git reset --hard、git clean或清理未知用户文件。明确路径写入，审查差异，读取远端头，以预期SHA作非强制快进。没有实际执行，不报告已提交、已运行、已复现或已通过。
+
+## 2026-12-10 数据连接与成本敏感性
+
+继续工作先读 docs/23_data_integration_progress_20261210.md、docs/21_cost_proxy_preparation_20261210.md 和 docs/22_calibration_observation_map_20261210.md。核心69个月已由三份原工作簿独立复算；NBS、CFETS、中债已经连接，成本主样本35个月。描述性成本代理与结构m及其创新分别登记，矿盐价格联动和测量误差尚需处理。data/processed和local下的供应商及辅助原件保持本地。
+
+results/cost_sensitivity_20261210是独立的合成参数敏感性，五种持续性/两种小幅度/36月期限。线性条件、抽样可行性和残差阶检查通过，严格原非线性1e-8门槛的370个失败点完整保存。模型默认值未改，行业参数仍未联合识别。新增实验、数据转换及其源码指纹分别登记，不覆盖11月旧证据。

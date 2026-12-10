@@ -1,0 +1,81 @@
+{
+  "model_id": "LC_DSGE_EQCHAIN_20261126",
+  "classification": "synthetic_anchor_parameter_sensitivity",
+  "configuration": {
+    "rho_values": [
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.98
+    ],
+    "uniform_sigma": 0.001,
+    "comparison_sigma": 0.0005,
+    "horizon_months": 36,
+    "strict_original_nonlinear_tolerance": 1e-08
+  },
+  "industry_structural_parameters_estimated": false,
+  "all_linear_solution_checks_passed": true,
+  "all_sampled_local_domain_checks_passed": true,
+  "all_quadratic_scaling_checks_passed": true,
+  "strict_original_nonlinear_failed_points": 370,
+  "csv_sha256": "8495dc19459b1beab3ac77eb47b38eacf21ac981b444b1e4622aa01e1fd9cdfe",
+  "evidence_sha256": "b342e41a3a00f5e457f47655c507990a41f1fff087e7e8932bb8d2a3ec9758ab",
+  "amplitude_checks": [
+    {
+      "rho_m": 0.25,
+      "large_scale": 0.001,
+      "small_scale": 0.0005,
+      "max_original_residual_large_to_small_ratio": 4.000016692029429,
+      "observed_residual_order": 2.0000060203644585,
+      "quadratic_residual_scaling_observed": true,
+      "linear_response_doubling_max_abs_error": 1.9698243036714302e-11,
+      "leading_portfolio_amplitude_difference_max": 5.3908474906272374e-12,
+      "interpretation": "Uniform risk scaling should leave the leading portfolio and first-order slopes unchanged; nonlinear residuals are expected at second order."
+    },
+    {
+      "rho_m": 0.5,
+      "large_scale": 0.001,
+      "small_scale": 0.0005,
+      "max_original_residual_large_to_small_ratio": 4.000025583085026,
+      "observed_residual_order": 2.0000092271179675,
+      "quadratic_residual_scaling_observed": true,
+      "linear_response_doubling_max_abs_error": 4.2730444183014527e-11,
+      "leading_portfolio_amplitude_difference_max": 2.0898421881909712e-12,
+      "interpretation": "Uniform risk scaling should leave the leading portfolio and first-order slopes unchanged; nonlinear residuals are expected at second order."
+    },
+    {
+      "rho_m": 0.75,
+      "large_scale": 0.001,
+      "small_scale": 0.0005,
+      "max_original_residual_large_to_small_ratio": 4.000022410039868,
+      "observed_residual_order": 2.0000080826907043,
+      "quadratic_residual_scaling_observed": true,
+      "linear_response_doubling_max_abs_error": 3.6280256576759484e-11,
+      "leading_portfolio_amplitude_difference_max": 2.3758744971402734e-11,
+      "interpretation": "Uniform risk scaling should leave the leading portfolio and first-order slopes unchanged; nonlinear residuals are expected at second order."
+    },
+    {
+      "rho_m": 0.9,
+      "large_scale": 0.001,
+      "small_scale": 0.0005,
+      "max_original_residual_large_to_small_ratio": 3.999945569902388,
+      "observed_residual_order": 1.9999803683584556,
+      "quadratic_residual_scaling_observed": true,
+      "linear_response_doubling_max_abs_error": 2.1538125449804824e-11,
+      "leading_portfolio_amplitude_difference_max": 9.003719991795833e-11,
+      "interpretation": "Uniform risk scaling should leave the leading portfolio and first-order slopes unchanged; nonlinear residuals are expected at second order."
+    },
+    {
+      "rho_m": 0.98,
+      "large_scale": 0.001,
+      "small_scale": 0.0005,
+      "max_original_residual_large_to_small_ratio": 3.999745453509582,
+      "observed_residual_order": 1.9999081888388426,
+      "quadratic_residual_scaling_observed": true,
+      "linear_response_doubling_max_abs_error": 3.578720653152345e-11,
+      "leading_portfolio_amplitude_difference_max": 6.896258564204061e-10,
+      "interpretation": "Uniform risk scaling should leave the leading portfolio and first-order slopes unchanged; nonlinear residuals are expected at second order."
+    }
+  ]
+}

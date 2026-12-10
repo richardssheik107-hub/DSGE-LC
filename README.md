@@ -1,8 +1,18 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
-**12月4日组会材料已整理为基准设定、稳态关系、经营成本冲击传导和参数依据。** 初稿于12月1日完成，12月2日依照上周组会稿修订。主要参考仍为组内生猪论文；原LC研究中的建设、爬坡、调产、库存、预定采购和期货风险分担继续保留。现行模型为 `LC_DSGE_EQCHAIN_20261126`，完整规范为E01—E40。
+**截至2026年12月10日，已完成月度观测整理、分工艺成本代理诊断和成本持续性的局部均衡实验。** 现行规范仍为 E01—E40，组内生猪论文仍为主要结构参考。数据准备与局部机制实验分别保存，行业结构参数的联合估计是下一阶段的工作。
 
-已有计算包括合成确定性锚和选定分支的局部一阶随机解。此次增加稳态解析复核、33项参数账本、产业项目事件和数据口径，经济核心与参数默认值保持原有版本。行业校准和真实数据估计仍未完成。
+先读[本轮进度与下一步](docs/23_data_integration_progress_20261210.md)。其中解释数据怎样进入研究、成本代理提供了什么信息，以及下一步如何确定观测式、行业量纲和期货期限。
+
+| 当前工作 | 已完成的结果 | 入口 |
+|---|---|---|
+| 月度数据 | 核心69个月与统计局、汇率和三个期限的国债月表匹配；成本共同样本35个月 | [观测核验](docs/validation/monthly_observations_20261210.json) |
+| 原始数据复算 | 13个非汇率列共897个单元格从三份原件重算；FRED69期逐月匹配官网 | [核心核验](references/core_panel_verification_20261210.json)、[汇率核验](references/fred_verification_20261210.json) |
+| 成本代理 | 两条工艺路线、32种持续性诊断规格；工资税费与矿盐价格反馈单独列明 | [21成本代理](docs/21_cost_proxy_preparation_20261210.md) |
+| 机制实验 | 五种成本持续性、两种幅度、36个月期限，共370行局部响应 | [22观测与实验](docs/22_calibration_observation_map_20261210.md)、[结果](results/cost_sensitivity_20261210/README.md) |
+| 公开数据 | NBS1992行；CFETS与中债9份原件重取后与此前哈希一致 | [公开下载审计](docs/20_public_data_download_audit_20261210.md)、[本轮重放](docs/validation/official_auxiliary_replay_20261210.json) |
+
+本轮实验使用原合成基准和小幅创新，逐情景检查线性条件、约束范围及近似误差。真实成本代理与结构成本创新之间的观测关系仍需确认；默认参数和原方程没有由一条代理回归直接替换。
 
 ## 本周组会与阅读入口
 
@@ -79,60 +89,16 @@ python scripts/solve_stochastic.py
 [archive/2026-11-26_pre_dsge](archive/2026-11-26_pre_dsge/README.md)仍为唯一历史入口：505个原文件保持字节不变，508项历史数据或含许可实值报告只保留元数据。归档不进入默认测试或当前结果。[历史归档验证](docs/validation/reorganization_20261126.json)与本轮随机计算证据分别保存。未发表组内Word、论文全文和许可原始数据不在仓库发布。
 
 
-## 2026-12-10 数据补充与校准准备
+## 当前数据入口与复现
 
-本轮新增[数据补充与校准计划](docs/15_data_acquisition_and_calibration_20261210.md)，补入公开公司年报中的年度产销存、成本结构和基地名义产能观察，并建立五类数据模板及入库校验脚本。
+[数据目录说明](data/README.md)区分公开衍生表、已有核心面板、本地供应商原件和本地处理结果。已有核心面板为69个月、15个字段（含月份），并已完成原工作簿独立复算；历史 Data Freeze v1 的旧哈希与本轮面板分别登记。
 
-请注意：历史归档的数据字典曾记录2020-01至2025-09的69个月Data Freeze v1，但原始工作簿不在当前主分支的数据目录。本轮没有重新取得SMM授权月度序列、逐合约期货原始面板或企业月度成本面板；新增公开年报数据只用于低频事实核对，不代表行业参数已经校准。所有合成参数保持不变。
+NBS链指数保留2021与2026换基标记，CPI、PPI和购进价格分项分别解释。期货逐合约日度与tick资料已由用户本地持有；下一步优先连接日度结算价、合约和到期日。贸易、库存仅作按原口径保存的物量背景，尚未将它们强行匹配封闭基准的资源式。
 
-- [数据补充与校准计划](docs/15_data_acquisition_and_calibration_20261210.md)
-- [公开年度观察](data/public/company_observations_2025_2026H1.csv)
-- [数据模板](data/templates/)
-- [数据入库校验脚本](scripts/validate_data_intake.py)
-- [新增来源登记](references/data_sources_20261210.json)
+```bash
+python -m pip install -r requirements.txt -r requirements-data.txt
+python scripts/build_monthly_observations.py --check
+OPENBLAS_NUM_THREADS=1 python scripts/run_cost_persistence_sensitivity.py
+```
 
-
-本轮新增数据包的校验记录见[数据入库验证](docs/validation/data_intake_20261210.json)。新增校验器已通过语法编译和3项单元测试；22条公开低频观察CSV均为12列。此记录不表示完整仓库测试套件已在本轮重跑，也不表示已恢复69个月付费原始数据或完成参数估计。
-
-
-## 核心数据恢复状态（2026-12-10）
-
-用户已允许恢复历史核心数据。已检查Git历史归档、旧版Data Freeze v1数据字典、原始转换脚本及可访问Library。历史目标为2020-01至2025-09的69个月，但两份商业原始Excel及已处理核心CSV均未在当前Git树或可访问Library中找到。当前没有从摘要、图表或零散公开数据伪造恢复核心数值。
-
-准确的恢复文件名、历史转换路径、缺失原因及下一步流程见[核心数据恢复审计](docs/16_core_data_recovery_audit_20261210.md)。恢复需要用户提供 `钴锂小金属行业周度数据库-20251016.xlsx`、`动力电池行业数据库-20260323.xlsx`，或旧版核心CSV及其来源/哈希记录。公开辅助数据可独立重建，但不能替代SMM核心序列。
-
- 
-## 2026-12-10 权威来源补充
-- [权威数据来源与缺口清单](docs/18_authoritative_data_sources_20261210.md)
-- [公开宏观/贸易数据下载脚本](scripts/download_public_series.py)
-- 用户提供的SMM工作簿已提取补充贸易、库存、锂矿进口、冶炼利润及Wind连续期货数据；这些是授权商业源数据，不是免费公开数据。其范围和限制见第18号文档。
-
-
-## 2026-12-10：核心面板补入FRED汇率
-
-从FRED的EXCHUS月度表补入2020-01至2025-09共69期USD/CNY月均，更新后的核心面板为14列。注意该指标是美国联储G.5日度观测月平均，不是CFETS/PBOC中间价；因此称为“FRED口径五变量扩展面板”，不称为原样恢复的历史Data Freeze v1。
-
-- [单独汇率序列](data/recovered/usd_cny_fred_exchus_2020-01_2025-09.csv)
-- [更新后的核心面板](data/recovered/core_monthly_panel_2020-01_2025-09.csv)
-
-
-## Reproducible extraction of the user-supplied SMM workbook
-
-The seven supplementary series can be reproduced locally with `scripts/extract_smm_workbook.py`. The 2026-12-10 run on the supplied workbook passed and produced 7 CSVs; row counts and SHA-256 fingerprints are recorded in [the extraction manifest](references/smm_extraction_manifest_20261210.json). The CSV bundle is provided separately to the user because it contains licensed commercial data; it is not committed as raw vendor data.
-
-
-## 免费权威公开数据补充（2026-12-10）
-
-已补入工信部2026年上半年锂电池行业运行数据，见[MIIT半年度观察](data/public/miit_industry_2026H1.csv)。该数据保留半年度频率，不向月度插值。
-
-新增[免费公开数据获取指南](docs/19_free_public_data_acquisition_guide_20261210.md)，逐项列出国家统计局、海关总署、UN Comtrade、中债、广期所、工信部、动力电池联盟和FRED的数据入口、字段、频率和使用限制。并登记哪些来源可免费获取、哪些需商业授权或企业合作。
-
-注意：本轮未下载完整NBS月度价格面板、Comtrade全月度贸易面板、中债历史收益率或广期所逐合约历史面板；仅提供官方入口和复现规则，不将其标为已入库。
-
-
-## 本地Codex公开数据下载任务
-已新增可直接交给本地Codex执行的详细任务书：[docs/20_codex_public_data_download_task_20261210.md](docs/20_codex_public_data_download_task_20261210.md)。任务覆盖国家统计局月度价格指数、海关/UN Comtrade贸易、中债3M/6M/1Y收益率，以及CFETS/PBOC汇率对照。任务书要求保留原始响应、口径和哈希，区分已下载与仅定位来源的数据，并禁止插值或冒充完整数据。
-
-## 2026-12-10 公开数据下载结果
-
-[执行与验收审计](docs/20_public_data_download_audit_20261210.md)记录实际覆盖及失败原因。国家统计局总指数和购进价格分项覆盖 2020-01 至 2026-11。财政部国债曲线、外汇局中间价和 UN Comtrade 世界伙伴月度交叉核验数据按保留权限存放本地。海关官方分伙伴导出仍待取得。
+完整数据处理命令及下一轮最小导出字段见[23进度说明](docs/23_data_integration_progress_20261210.md)。公开来源入口、旧下载任务和中途恢复记录继续保留作过程追溯，当前数据状态以本页和第23号说明为准。
