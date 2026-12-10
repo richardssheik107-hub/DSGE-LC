@@ -179,7 +179,7 @@
     }
   },
   "data_recovery": {
-    "status": "FOUR_VARIABLE_CORE_PANEL_RECOVERED_69_MONTHS",
+    "status": "FIVE_VARIABLE_FRED_EXTENDED_PANEL_AVAILABLE; HISTORICAL_FREEZE_V1_NOT_EXACTLY_REPRODUCED",
     "period": "2020-01_to_2025-09",
     "observations": 69,
     "core_series": [
@@ -194,6 +194,15 @@
     "raw_xlsx_binary_uploaded_to_github": false,
     "raw_xlsx_available_as_conversation_attachments": true,
     "recovered_panel": "data/recovered/core_monthly_panel_2020-01_2025-09.csv",
-    "audit": "docs/17_core_data_recovery_20261210.md"
+    "audit": "docs/17_core_data_recovery_20261210.md",
+    "usd_cny": {
+      "series": "FRED EXCHUS",
+      "period": "2020-01_to_2025-09",
+      "observations": 69,
+      "status": "ADDED_TO_CORE_PANEL",
+      "definition": "Monthly average of available daily G.5 observations; noon buying rate in New York",
+      "not_equivalent_to": "CFETS/PBOC RMB central parity",
+      "historical_freeze_v1_exact_reproduction": false
+    }
   }
 }
