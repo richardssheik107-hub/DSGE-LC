@@ -65,3 +65,9 @@ python scripts/extract_smm_workbook.py --input "钴锂小金属行业周度数�
 ```
 
 The extraction manifest for the verified run is [here](../references/smm_extraction_manifest_20261210.json). It records the source workbook SHA-256 and per-output fingerprints. Do not commit licensed raw vendor workbooks or redistribute them outside the permitted license.
+
+
+## 2026-12-10 免费官方数据补充
+
+- [工信部2026H1行业观察](public/miit_industry_2026H1.csv)：半年度官方数据，不替代月度观测。
+- [免费权威数据获取指南](../docs/19_free_public_data_acquisition_guide_20261210.md)：NBS、海关、UN Comtrade、中债、GFEX、工信部、联盟及FRED入口。

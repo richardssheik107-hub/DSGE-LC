@@ -119,3 +119,12 @@ python scripts/solve_stochastic.py
 ## Reproducible extraction of the user-supplied SMM workbook
 
 The seven supplementary series can be reproduced locally with `scripts/extract_smm_workbook.py`. The 2026-12-10 run on the supplied workbook passed and produced 7 CSVs; row counts and SHA-256 fingerprints are recorded in [the extraction manifest](references/smm_extraction_manifest_20261210.json). The CSV bundle is provided separately to the user because it contains licensed commercial data; it is not committed as raw vendor data.
+
+
+## 免费权威公开数据补充（2026-12-10）
+
+已补入工信部2026年上半年锂电池行业运行数据，见[MIIT半年度观察](data/public/miit_industry_2026H1.csv)。该数据保留半年度频率，不向月度插值。
+
+新增[免费公开数据获取指南](docs/19_free_public_data_acquisition_guide_20261210.md)，逐项列出国家统计局、海关总署、UN Comtrade、中债、广期所、工信部、动力电池联盟和FRED的数据入口、字段、频率和使用限制。并登记哪些来源可免费获取、哪些需商业授权或企业合作。
+
+注意：本轮未下载完整NBS月度价格面板、Comtrade全月度贸易面板、中债历史收益率或广期所逐合约历史面板；仅提供官方入口和复现规则，不将其标为已入库。

@@ -1,0 +1,92 @@
+{
+  "checked_on": "2026-12-10",
+  "sources": [
+    {
+      "id": "MIIT-H1-2026",
+      "institution": "工信部电子信息司",
+      "access": "free_public",
+      "url": "https://wap.miit.gov.cn/gxsj/tjfx/dzxx/art/2026/art_09763880ab3b4f3da2dcd747b0a4058d.html",
+      "downloaded_observations": "data/public/miit_industry_2026H1.csv",
+      "frequency": "half_year",
+      "scope": "2026H1"
+    },
+    {
+      "id": "NBS-MONTHLY",
+      "institution": "国家统计局",
+      "access": "free_public",
+      "url": "https://www.stats.gov.cn/sj/; https://data.stats.gov.cn/",
+      "data": "CPI, PPI, industrial producer purchase price indices, industry indicators",
+      "download_status": "official portal identified; full history not batch downloaded"
+    },
+    {
+      "id": "CUSTOMS",
+      "institution": "中国海关总署",
+      "access": "free_public",
+      "url": "https://stats.customs.gov.cn/; https://online.customs.gov.cn/static/pages/guides/002029004002/002029004002.html",
+      "data": "monthly commodity trade by HS, partner, flow, quantity, value",
+      "download_status": "official query/export portal identified; not downloaded in this update"
+    },
+    {
+      "id": "UN-COMTRADE",
+      "institution": "United Nations Statistics Division",
+      "access": "free_public_preview",
+      "url": "https://comtrade.un.org/en/api-docs",
+      "api": "https://comtradeapi.un.org/public/v1/preview/C/M/HS",
+      "data": "China reporter 156, HS 283691, monthly import/export; preview limited"
+    },
+    {
+      "id": "CHINABOND",
+      "institution": "中央国债登记结算有限责任公司",
+      "access": "free_public_query",
+      "url": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/showHistory?locale=en_US",
+      "data": "3M,6M,1Y government bond yields",
+      "download_status": "interactive history page identified; bulk export not obtained"
+    },
+    {
+      "id": "GFEX",
+      "institution": "广州期货交易所",
+      "access": "free_public_rules_and_market_bulletins",
+      "url": "https://www.gfex.com.cn/",
+      "data": "contract specs, daily market bulletins, settlement, open interest, warrants, margin notices",
+      "download_status": "official source identified; full historical contract panel not downloaded"
+    },
+    {
+      "id": "CABIA-CIAPS",
+      "institution": "中国汽车动力电池产业创新联盟/中国化学与物理电源行业协会",
+      "access": "free_public_release",
+      "url": "https://www.ciaps.org.cn/",
+      "data": "monthly battery output, sales, installation and chemistry splits where released",
+      "download_status": "existing user workbook already supplies historical installation series; future releases to append"
+    },
+    {
+      "id": "FRED-EXCHUS",
+      "institution": "Federal Reserve Board via FRED",
+      "access": "free_public",
+      "url": "https://fred.stlouisfed.org/series/EXCHUS",
+      "data": "monthly USD/CNY average",
+      "downloaded_observations": "data/recovered/usd_cny_fred_exchus_2020-01_2025-09.csv",
+      "frequency": "monthly"
+    },
+    {
+      "id": "SMM",
+      "institution": "上海有色网",
+      "access": "commercial_license",
+      "url": "https://www.smm.cn/",
+      "data": "spot, production, SC6, inventory, smelting margin",
+      "download_status": "user-supplied workbook snapshot only"
+    },
+    {
+      "id": "MYSTEEL",
+      "institution": "上海钢联Mysteel",
+      "access": "commercial_or_trial",
+      "url": "https://www.mysteel.com/",
+      "data": "sample inventories, operating rates and industry surveys"
+    },
+    {
+      "id": "FIRM-MICRO",
+      "institution": "企业公告/合作",
+      "access": "not_generally_public",
+      "data": "line-level monthly cost, input consumption, utilization, procurement and hedge accounts"
+    }
+  ]
+}
