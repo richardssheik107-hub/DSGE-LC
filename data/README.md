@@ -48,3 +48,8 @@ python -m unittest discover -s tests -p "test_data_intake.py" -v
 - [恢复审计](../docs/17_core_data_recovery_20261210.md)
 
 注意：旧版Data Freeze v1还包含USD/CNY月均。本轮附件没有汇率原始序列，因此当前恢复的是69个月四变量产业面板，不是原样恢复完整五变量冻结版。原始XLSX保留在对话附件中；本次GitHub提交的是提取后的CSV与审计，不是XLSX二进制。
+
+
+### 2026-12-10汇率补充
+
+已从FRED EXCHUS月度数据补入2020-01至2025-09的69期汇率，单独文件和合并面板均已提交。FRED EXCHUS是美国联储G.5日度汇率月均，不是CFETS/PBOC中间价，使用前需与历史Data Freeze v1汇率定义核对。
