@@ -1,0 +1,72 @@
+{
+  "checked_on": "2026-12-10",
+  "source_workbook": "钴锂小金属行业周度数据库-20251016.xlsx",
+  "source_sha256": "bba3670d63e55cc89c5980f47d8ffcfcffc61c01d487b6165debf9ad86b37dad",
+  "extraction_script": "scripts/extract_smm_workbook.py",
+  "execution_status": "PASSED_ON_USER_SUPPLIED_WORKBOOK",
+  "datasets": [
+    {
+      "file": "smm_lithium_carbonate_trade_monthly.csv",
+      "rows": 102,
+      "columns": 14,
+      "start": "2017-01",
+      "end": "2025-08",
+      "sha256": "67c01c59b5e2e28c79be009f88d60c04d46b7bc1e40075de77be053658986077"
+    },
+    {
+      "file": "smm_lithium_ore_imports_by_origin_monthly.csv",
+      "rows": 49,
+      "columns": 19,
+      "start": "2021-08",
+      "end": "2025-08",
+      "sha256": "882bc838883f5bf60a605b592a1a6bb1211752fa6778ea5c2014a1695323473d"
+    },
+    {
+      "file": "smm_lithium_carbonate_imports_by_origin_monthly.csv",
+      "rows": 49,
+      "columns": 26,
+      "start": "2021-08",
+      "end": "2025-08",
+      "sha256": "1a5c7e657f237b717ae466e8e65db96a52591fb2df427bc6770425a790529b19"
+    },
+    {
+      "file": "smm_lithium_carbonate_weekly_inventory.csv",
+      "rows": 119,
+      "columns": 46,
+      "start": "2023-06",
+      "end": "2025-10-09",
+      "sha256": "0148d41fa99b3aeee59e8bfc0c2f3bf079c1142072e90692fb29124049195bb8"
+    },
+    {
+      "file": "smm_downstream_materials_weekly_inventory.csv",
+      "rows": 89,
+      "columns": 9,
+      "start": "2024-01-04",
+      "end": "2025-10-09",
+      "sha256": "ac4a96685366cf9c186748785ed1e0393ed70bfa4268287794ed3f2f783dd0fa"
+    },
+    {
+      "file": "smm_lithium_smelt_cost_margin_daily.csv",
+      "rows": 730,
+      "columns": 16,
+      "start": "2022-10-10",
+      "end": "2025-10-10",
+      "sha256": "53dce1736abddfecaed11091463bde24b19a80ccbb595b67a3cc5093941c5497"
+    },
+    {
+      "file": "wind_lithium_carbonate_continuous_close_daily.csv",
+      "rows": 415,
+      "columns": 2,
+      "start": "2023-07-21",
+      "end": "2025-04-09",
+      "sha256": "e11a769e2ff680ad40fed8ff5fbca65ddee3768741a8b748a0bd8ddc8a0199ed"
+    }
+  ],
+  "limits": [
+    "The seven extracted CSVs and manifest are in the user-downloadable supplement archive, not stored as raw licensed vendor data in GitHub.",
+    "SMM-derived data are user-supplied licensed commercial data.",
+    "SMM smelting cost/margin is provider estimate/proxy, not firm accounting cost.",
+    "Wind continuous futures series is not contract-level settlement or open interest.",
+    "Inventory provider methodology must be retained by vintage."
+  ]
+}
