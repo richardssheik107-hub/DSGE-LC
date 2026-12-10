@@ -128,3 +128,7 @@ The seven supplementary series can be reproduced locally with `scripts/extract_s
 新增[免费公开数据获取指南](docs/19_free_public_data_acquisition_guide_20261210.md)，逐项列出国家统计局、海关总署、UN Comtrade、中债、广期所、工信部、动力电池联盟和FRED的数据入口、字段、频率和使用限制。并登记哪些来源可免费获取、哪些需商业授权或企业合作。
 
 注意：本轮未下载完整NBS月度价格面板、Comtrade全月度贸易面板、中债历史收益率或广期所逐合约历史面板；仅提供官方入口和复现规则，不将其标为已入库。
+
+
+## 本地Codex公开数据下载任务
+已新增可直接交给本地Codex执行的详细任务书：[docs/20_codex_public_data_download_task_20261210.md](docs/20_codex_public_data_download_task_20261210.md)。任务覆盖国家统计局月度价格指数、海关/UN Comtrade贸易、中债3M/6M/1Y收益率，以及CFETS/PBOC汇率对照。任务书要求保留原始响应、口径和哈希，区分已下载与仅定位来源的数据，并禁止插值或冒充完整数据。

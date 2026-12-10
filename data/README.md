@@ -71,3 +71,6 @@ The extraction manifest for the verified run is [here](../references/smm_extract
 
 - [工信部2026H1行业观察](public/miit_industry_2026H1.csv)：半年度官方数据，不替代月度观测。
 - [免费权威数据获取指南](../docs/19_free_public_data_acquisition_guide_20261210.md)：NBS、海关、UN Comtrade、中债、GFEX、工信部、联盟及FRED入口。
+
+
+本地Codex公开数据下载任务见[任务书](../docs/20_codex_public_data_download_task_20261210.md)。
