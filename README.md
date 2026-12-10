@@ -90,3 +90,6 @@ python scripts/solve_stochastic.py
 - [数据模板](data/templates/)
 - [数据入库校验脚本](scripts/validate_data_intake.py)
 - [新增来源登记](references/data_sources_20261210.json)
+
+
+本轮新增数据包的校验记录见[数据入库验证](docs/validation/data_intake_20261210.json)。新增校验器已通过语法编译和3项单元测试；22条公开低频观察CSV均为12列。此记录不表示完整仓库测试套件已在本轮重跑，也不表示已恢复69个月付费原始数据或完成参数估计。

@@ -29,7 +29,8 @@
     "reports/2026-11-26_weekly_dsge/meeting_report_20261126_revised.md",
     "reports/2026-12-04_weekly_dsge/README.md",
     "reports/2026-12-04_weekly_dsge/meeting_report_20261204.md",
-    "docs/15_data_acquisition_and_calibration_20261210.md"
+    "docs/15_data_acquisition_and_calibration_20261210.md",
+    "docs/validation/data_intake_20261210.json"
   ],
   "approved_by_supervisor": false,
   "full_dsge_solver_implemented": false,
@@ -50,7 +51,8 @@
     "python scripts/validate_baseline.py",
     "python scripts/solve_stochastic.py",
     "python -m unittest discover -s tests -v",
-    "python -m unittest discover -s tests -p \"test_data_intake.py\" -v"
+    "python -m unittest discover -s tests -p \"test_data_intake.py\" -v",
+    "python -m py_compile scripts/validate_data_intake.py"
   ],
   "validation_document": "docs/validation/equation_chain_20261126.json",
   "baseline_commits": {
@@ -74,7 +76,9 @@
     "stationary_wealth_distribution": "NOT_ESTABLISHED_THREE_NEUTRAL_MODES_EXCITED_IN_LINEAR_MODEL",
     "monthly_baseline_and_steady_state": "ANALYTIC_RESTRICTIONS_AND_EXISTING_ANCHOR_REPRODUCED_36_CAPITAL_CASES",
     "parameter_evidence": "33_DEFAULT_FIELDS_CLASSIFIED_INDUSTRY_EVENTS_AND_MEASUREMENT_SOURCES_CATALOGUED_NOT_CALIBRATED",
-    "dec04_meeting_report": "BASELINE_STEADY_STATE_OPERATING_COST_SHOCK_AND_PARAMETER_EVIDENCE_NO_NUMERICAL_IRFS"
+    "dec04_meeting_report": "BASELINE_STEADY_STATE_OPERATING_COST_SHOCK_AND_PARAMETER_EVIDENCE_NO_NUMERICAL_IRFS",
+    "data_intake": "PASSED_PY_COMPILE_AND_3_UNIT_TESTS_AND_PUBLIC_CSV_SCHEMA_AUDIT",
+    "public_data_update": "22_REPORTED_LOW_FREQUENCY_ROWS; NOT_MONTHLY_PANEL; NOT_PARAMETER_CALIBRATION"
   },
   "archive_validation_document": "docs/validation/reorganization_20261126.json",
   "equation_chain_reconstructed": true,
@@ -160,6 +164,16 @@
     "historical_data_freeze_v1_restored_to_current_main": false,
     "industry_parameters_calibrated": false,
     "real_data_estimation_started": false,
-    "notes": "Historical 69-month Data Freeze v1 is documented in archive metadata; raw workbook files are not present in the current main-branch data directory. Public annual observations are low-frequency evidence only."
+    "notes": "Historical 69-month Data Freeze v1 is documented in archive metadata; raw workbook files are not present in the current main-branch data directory. Public annual observations are low-frequency evidence only.",
+    "local_validation": {
+      "validator_py_compile": "passed",
+      "unit_tests": 3,
+      "unit_tests_passed": 3,
+      "public_csv_rows": 22,
+      "public_csv_column_count": 12,
+      "reported_annual_inventory_roll_forward": "453 + 24823 - 25051 = 225",
+      "reported_cost_component_sum_cny": "1309043425.04",
+      "full_repository_test_suite_run": false
+    }
   }
 }

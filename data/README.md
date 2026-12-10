@@ -35,3 +35,6 @@ python -m unittest discover -s tests -p "test_data_intake.py" -v
 ```
 
 脚本只做结构与基本逻辑检查，不插值、不填充、不自动转换频率、不推断缺失值。付费或授权原始数据留在本地；GitHub仅提交经许可的公开数据、模板和元数据。
+
+
+本轮数据包的校验摘要见[验证记录](../docs/validation/data_intake_20261210.json)。

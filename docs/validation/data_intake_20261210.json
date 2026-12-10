@@ -1,0 +1,54 @@
+{
+  "checked_on": "2026-12-10",
+  "commit_scope": "Data acquisition package added to current DSGE-LC main branch",
+  "validator": {
+    "file": "scripts/validate_data_intake.py",
+    "py_compile": "passed",
+    "unit_tests": {
+      "count": 3,
+      "passed": 3,
+      "failed": 0
+    }
+  },
+  "public_observations": {
+    "file": "data/public/company_observations_2025_2026H1.csv",
+    "rows": 22,
+    "columns_per_row": 12,
+    "row_width_check": "passed"
+  },
+  "arithmetic_checks": {
+    "yongxing_2025_segment_inventory_roll_forward": {
+      "formula": "453 + 24,823 - 25,051",
+      "reported_result": 225,
+      "reported_ending_inventory": 225,
+      "status": "matches"
+    },
+    "yongxing_2025_lithium_segment_cost_components_cny": {
+      "components": [
+        389616906.07,
+        81206952.83,
+        409640187.52,
+        428579378.62
+      ],
+      "sum": 1309043425.04,
+      "reported_segment_cost": 1309043425.04,
+      "status": "matches"
+    }
+  },
+  "source_scope": {
+    "primary_reports": "Yongxing Materials 2025 annual report; Tianqi Lithium 2025 annual report",
+    "downstream_auxiliary": "2026H1 battery production/sales/installation figures cited in Shengxin Lithium 2026H1 report as China Automotive Power Battery Industry Innovation Alliance data",
+    "inventory_methodology": "SMM June 2026 monthly indicator notice and September 2026 weekly methodology notices",
+    "raw_monthly_smm_series_downloaded": false,
+    "contract_level_gfex_panel_downloaded": false,
+    "firm_level_monthly_cost_panel_downloaded": false
+  },
+  "limits": [
+    "Annual/half-year observations are low-frequency facts and cannot identify monthly structural shock parameters.",
+    "Yongxing lithium-business cost segment and product-level lithium carbonate revenue are not identical scopes.",
+    "Tianqi reported nameplate capacity includes mixed products and flexible lines; do not sum all entries as lithium carbonate capacity.",
+    "Historical 69-month Data Freeze v1 is documented in archive metadata, but raw workbooks are not present in current main data directory.",
+    "No industry parameters were calibrated and no real-data estimator was run in this update.",
+    "The full existing repository test suite was not rerun; only the new intake validator syntax and its three focused unit tests were run."
+  ]
+}
