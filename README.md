@@ -106,3 +106,11 @@ python scripts/solve_stochastic.py
 - [权威数据来源与缺口清单](docs/18_authoritative_data_sources_20261210.md)
 - [公开宏观/贸易数据下载脚本](scripts/download_public_series.py)
 - 用户提供的SMM工作簿已提取补充贸易、库存、锂矿进口、冶炼利润及Wind连续期货数据；这些是授权商业源数据，不是免费公开数据。其范围和限制见第18号文档。
+
+
+## 2026-12-10：核心面板补入FRED汇率
+
+从FRED的EXCHUS月度表补入2020-01至2025-09共69期USD/CNY月均，更新后的核心面板为14列。注意该指标是美国联储G.5日度观测月平均，不是CFETS/PBOC中间价；因此称为“FRED口径五变量扩展面板”，不称为原样恢复的历史Data Freeze v1。
+
+- [单独汇率序列](data/recovered/usd_cny_fred_exchus_2020-01_2025-09.csv)
+- [更新后的核心面板](data/recovered/core_monthly_panel_2020-01_2025-09.csv)
