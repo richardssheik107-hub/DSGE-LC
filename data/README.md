@@ -53,3 +53,15 @@ python -m unittest discover -s tests -p "test_data_intake.py" -v
 ### 2026-12-10汇率补充
 
 已从FRED EXCHUS月度数据补入2020-01至2025-09的69期汇率，单独文件和合并面板均已提交。FRED EXCHUS是美国联储G.5日度汇率月均，不是CFETS/PBOC中间价，使用前需与历史Data Freeze v1汇率定义核对。
+
+
+## Re-extract supplementary SMM sheets
+
+Run locally against the supplied licensed workbook:
+
+```bash
+pip install pandas openpyxl
+python scripts/extract_smm_workbook.py --input "钴锂小金属行业周度数据库-20251016.xlsx" --out data/recovered/smm_supplement
+```
+
+The extraction manifest for the verified run is [here](../references/smm_extraction_manifest_20261210.json). It records the source workbook SHA-256 and per-output fingerprints. Do not commit licensed raw vendor workbooks or redistribute them outside the permitted license.
