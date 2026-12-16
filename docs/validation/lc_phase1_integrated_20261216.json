@@ -1,0 +1,100 @@
+{
+  "public_run": {
+    "modes": [
+      14,
+      22
+    ],
+    "covariance_tail_bounds": [
+      2.8107797172993195e-22,
+      1.5903058323268847e-48
+    ],
+    "max_raw_mode_gap": 2.964615315390051e-21,
+    "max_score_mode_gap": 3.3306690738754696e-16,
+    "minimum_standardized_eigenvalue": -1.6483314193832017e-15,
+    "marginal_crosscheck": [
+      {
+        "decimals": 0,
+        "t": 1,
+        "second_moment": 6.080971596308673e-08,
+        "by_tail_probability": 6.080971596310603e-08,
+        "absolute_gap": 1.929646932963703e-20
+      },
+      {
+        "decimals": 1,
+        "t": 12,
+        "second_moment": 2.2626739213545317e-06,
+        "by_tail_probability": 2.2626739213545626e-06,
+        "absolute_gap": 3.091670257478196e-20
+      },
+      {
+        "decimals": 2,
+        "t": 13,
+        "second_moment": 2.180499821050525e-06,
+        "by_tail_probability": 2.1804998210505435e-06,
+        "absolute_gap": 1.8634724839594607e-20
+      }
+    ],
+    "max_normal_equation_gap": 3.323296499102568e-15,
+    "prior_study_commit": "284534266c31c7ea7f9f7c08ccd50a18d9aed283",
+    "designed_after_negative_results": true,
+    "seeds": [
+      20261222,
+      20261223
+    ],
+    "validation_paths_each": 48000,
+    "signed_shocks_per_month": 4,
+    "measurement_errors_per_month": 3,
+    "reference_hashes": {
+      "centers/irf_mean.csv": "a40385e7f600d40ce1ff95842349cb555a35bd3a472a4ecac1f27595d1291883",
+      "diagnostics/局部扰动配置.csv": "d0b2c6675f4ed45f041309bc35baf043e423a9daaafb20139467c534a9ff25fb",
+      "diagnostics/成本冲击分离.csv": "ec8a378c0ba6e117d736149c5959f136e3b8b613af10c18245179a5af39e6254",
+      "diagnostics/synthetic_audit.json": "f917a3c4f020d165b6620810d16e345408318a8b724601aea72e545c402e5238"
+    },
+    "comparisons": 200,
+    "tested_scores": 264,
+    "mc_checks": 528,
+    "max_mc_z": 3.0078460544919814,
+    "earlier_negative_cells": [
+      {
+        "cutoff": "5",
+        "plan": "PQ_round",
+        "target": "e_m",
+        "original_mc": -0.0001507827123203,
+        "integrated_score": 2.335838550393543e-05,
+        "original_weights_expected_score": -0.00018324256912460868,
+        "excess_error": 0.0002066009546284149
+      },
+      {
+        "cutoff": "5",
+        "plan": "PQM_round",
+        "target": "e_m",
+        "original_mc": -0.0002320255718435,
+        "integrated_score": 2.3358513055460328e-05,
+        "original_weights_expected_score": -0.0002745302334314914,
+        "excess_error": 0.0002978887464872718
+      }
+    ],
+    "score_type": "Linear projection over 34 dated changes in the local synthetic model",
+    "structural_parameters_estimated": false,
+    "changed_equations": false,
+    "nonlinear_gate_passed": false
+  },
+  "prerequisite": "python scripts/lc_phase1/run_synthetic.py --out local/phase1_synthetic",
+  "replay": "python scripts/lc_phase1/rounding_projection.py --synthetic local/phase1_synthetic --out local/phase1_integrated",
+  "scope": "Finite-history linear prediction using synthetic signs and Gaussian measurement errors. Rate rounding applied to first-order monthly changes. Only the supplied release calendar and synthetic scenario are used.",
+  "information": "P,M deflated log changes. Before CPI, the R comparison allows observing their log difference when published. Q uses direct month-on-month rates announced strictly after the month or the indicated level sources.",
+  "interpretation": "One minus expected squared prediction loss divided by expected squared target, all 34 changes. Printed rates use numerical integration of cross moments. This is not a nonlinear policy check, a variance share or a real-data parameter estimate.",
+  "numerical_note": "The Fourier remainder bound excludes floating-point errors. Check the change in scores, direct threshold-probability quadrature and the independent validation errors.",
+  "historical_simulation": "Original scores are retained in column original_mc. Excess error compares their frozen coefficients to the integrated population minimizer. Evaluation noise and coefficient error are distinct.",
+  "repeat_identical_outputs": 3,
+  "sha256_lf": {
+    "scripts/lc_phase1/rounding_projection.py": "653ee9b20bbbae283ae09a450d3f3fe0e20232d94f42d8338942e9fdafadd5e5",
+    "docs/validation/lc_phase1_integrated_scores_20261216.csv": "17045b5893a11f79f0b67c03aec7093136c292422ff5fda46476697cb63283f7",
+    "docs/validation/lc_phase1_integrated_pairs_20261216.csv": "92305c3f24f1ea81791d6f01f0e0f8b749825cb433fa91c039ae84c9d565821f",
+    "scripts/lc_phase1/release_signal.py": "81b2fa32aed3224a6705203028c9c9bf4530216caeeedf76260585fd2588354d",
+    "scripts/lc_phase1/release_signal_design.json": "bfc3d62e10626fba4a56cada93fc785f450a6ed3cc48ffef1c17f1d9107c22cf",
+    "scripts/lc_phase1/release_clock.py": "38d155febdc29005d2586722783145b06e5687f8d29d0f4497dfa470dbc06f96",
+    "references/lc_phase1_calendar_20261216.json": "3113c43059673e8cdfd629c4cc9ed32a62531d77de2f188f7da92ab5b349d58d",
+    "docs/validation/lc_phase1_signal_scores_20261216.csv": "d7ce5dabf387a5dab8639ce46a44dd15b33c05fb58e3bb58d73d6c8e6b8a2759"
+  }
+}
