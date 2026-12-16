@@ -1,0 +1,41 @@
+{
+  "input_commit": "b553e77e51a3633c7137e092eee137addccce042",
+  "policy": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+  "tolerance": 1e-8,
+  "settlement": 1e-12,
+  "scale": 0.01,
+  "iid": {
+    "seeds": [
+      2026121631,
+      2026121632
+    ],
+    "count_per_seed": 256,
+    "horizon": 35,
+    "initial": "Fixed pre-sample stocks, leading portfolio. Independent signs at h=0..34. No burn-in or stationary initialization.",
+    "errors_seeds": [
+      2026121641,
+      2026121642
+    ]
+  },
+  "paired": {
+    "seeds": {
+      "demand": 2026121633,
+      "cost": 2026121634
+    },
+    "targets": {
+      "demand": "z_omega",
+      "cost": "z_m"
+    },
+    "horizon": 69,
+    "groups": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "pairs_per_group": 8,
+    "assignment": "Anticipate the same 16 sign outcomes for every decision. Each group crosses all eight combinations of other signs at h=0. Plus and minus use identical iid future draws including the target. Independent random streams across groups. Group means are the Monte Carlo replication units."
+  },
+  "checks": "Re-evaluate all original residuals on all 16 children at every current state, with the same frozen policy. Extra independent direct policy comparison every 211th planned point. Keep all admissible paths including numerical failures. Domain failure stops the trajectory, records the planned remaining signs and disallows pooled results.",
+  "projection": "The h=0 observation follows contemporaneous innovations. One-period F. Inventory zero with strictly positive gap required, no new regime. No estimation, no unconditional stability inference, no sample extension."
+}

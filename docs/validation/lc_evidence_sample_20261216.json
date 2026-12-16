@@ -1,0 +1,274 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406"
+  },
+  "design": {
+    "input_commit": "b553e77e51a3633c7137e092eee137addccce042",
+    "policy": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+    "tolerance": 1e-08,
+    "settlement": 1e-12,
+    "scale": 0.01,
+    "iid": {
+      "seeds": [
+        2026121631,
+        2026121632
+      ],
+      "count_per_seed": 256,
+      "horizon": 35,
+      "initial": "Fixed pre-sample stocks, leading portfolio. Independent signs at h=0..34. No burn-in or stationary initialization.",
+      "errors_seeds": [
+        2026121641,
+        2026121642
+      ]
+    },
+    "paired": {
+      "seeds": {
+        "demand": 2026121633,
+        "cost": 2026121634
+      },
+      "targets": {
+        "demand": "z_omega",
+        "cost": "z_m"
+      },
+      "horizon": 69,
+      "groups": [
+        1,
+        4,
+        8,
+        16
+      ],
+      "pairs_per_group": 8,
+      "assignment": "Anticipate the same 16 sign outcomes for every decision. Each group crosses all eight combinations of other signs at h=0. Plus and minus use identical iid future draws including the target. Independent random streams across groups. Group means are the Monte Carlo replication units."
+    },
+    "checks": "Re-evaluate all original residuals on all 16 children at every current state, with the same frozen policy. Extra independent direct policy comparison every 211th planned point. Keep all admissible paths including numerical failures. Domain failure stops the trajectory, records the planned remaining signs and disallows pooled results.",
+    "projection": "The h=0 observation follows contemporaneous innovations. One-period F. Inventory zero with strictly positive gap required, no new regime. No estimation, no unconditional stability inference, no sample extension."
+  },
+  "parts": {
+    "iid": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406"
+      },
+      "policy": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+      "kind": "iid",
+      "trajectories": 512,
+      "outcomes_per_state": 16,
+      "tolerance": 1e-08,
+      "code_inputs": {
+        "model/dsge/__init__.py": "01b7e48e2008200ca51cb4b4b7407fe55316c959d90c3c5f3deb03ac3ca26cfb",
+        "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+        "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+        "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+        "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+        "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+        "model/dsge/shock_audit.py": "e6c64ac9dc3710b6d316782f600cac43cd1a4d97b1b52885c668efb257f0576c",
+        "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+        "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+        "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+        "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+        "scripts/lc_phase1/higher_order.py": "1920f8ae24edac69ce67e38f7631fd1988ea7cc501369a872060f8cf74a23ed1",
+        "scripts/lc_phase1/higher_order_design.json": "2722425f70accc142fd753fd6586abfca655882297577e98322682774ae5ce9d",
+        "scripts/lc_phase1/check_higher_order.py": "06d56e8d8433927f10908f44a9a453fe7901800007ffc5460dbe44f7543ef020",
+        "scripts/lc_phase1/settled_design.json": "3e2231932f5b831182b3ab2776bccf6812dae7b2f619fb27f15e9cb9d2254aae",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d"
+      },
+      "failures_sha256": "dc9b8cbc817652da558086a55fd7cf43935f6e687fcb2177b2b776aba2b734d4",
+      "visited": 17920,
+      "planned": 17920,
+      "domain": 0,
+      "failures": 4,
+      "failed_histories": 1,
+      "earliest_h": 28,
+      "by_worst": {
+        "E35.bond_euler_WID[1]": 4
+      },
+      "max_raw": 1.903638058298185e-08,
+      "max_settlement": 4.3333392429900645e-18,
+      "checks": 85,
+      "max_independent": 3.3306690738754696e-16,
+      "minima": {
+        "inventory_gap": 0.0267219461855015,
+        "capacity": 0.4233178252457487,
+        "collateral": 0.1893124542458225,
+        "wealth": 0.19564314356029322,
+        "next_wealth": 0.19562290655744333,
+        "debt": 0.3562021290763265,
+        "consumption": 0.0019568112527395937,
+        "J": 0.006745344827392001
+      },
+      "range_cI_rel": [
+        -0.1450996735353809,
+        0.1446998841939504
+      ],
+      "finite_gate": false,
+      "estimated": false,
+      "global_claim": false,
+      "local_sha256": {
+        "history.csv": "716533c44579a201074d02c2d60c7562d20d292e817cc06f696051feb3e64c3a"
+      }
+    },
+    "demand": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406"
+      },
+      "policy": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+      "kind": "demand",
+      "trajectories": 256,
+      "outcomes_per_state": 16,
+      "tolerance": 1e-08,
+      "code_inputs": {
+        "model/dsge/__init__.py": "01b7e48e2008200ca51cb4b4b7407fe55316c959d90c3c5f3deb03ac3ca26cfb",
+        "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+        "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+        "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+        "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+        "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+        "model/dsge/shock_audit.py": "e6c64ac9dc3710b6d316782f600cac43cd1a4d97b1b52885c668efb257f0576c",
+        "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+        "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+        "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+        "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+        "scripts/lc_phase1/higher_order.py": "1920f8ae24edac69ce67e38f7631fd1988ea7cc501369a872060f8cf74a23ed1",
+        "scripts/lc_phase1/higher_order_design.json": "2722425f70accc142fd753fd6586abfca655882297577e98322682774ae5ce9d",
+        "scripts/lc_phase1/check_higher_order.py": "06d56e8d8433927f10908f44a9a453fe7901800007ffc5460dbe44f7543ef020",
+        "scripts/lc_phase1/settled_design.json": "3e2231932f5b831182b3ab2776bccf6812dae7b2f619fb27f15e9cb9d2254aae",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d"
+      },
+      "failures_sha256": "fac9952cfc04f10aabd3ed0e0e24208234dda99fe5cb9b1f33977d90f2dd221a",
+      "visited": 17664,
+      "planned": 17664,
+      "domain": 0,
+      "failures": 31,
+      "failed_histories": 8,
+      "earliest_h": 47,
+      "by_worst": {
+        "E35.bond_euler_WID[1]": 31
+      },
+      "max_raw": 2.3717381503196577e-08,
+      "max_settlement": 5.630912403020716e-18,
+      "checks": 84,
+      "max_independent": 3.3306690738754696e-16,
+      "minima": {
+        "inventory_gap": 0.027002151134727925,
+        "capacity": 0.4243938896078022,
+        "collateral": 0.1883339381593721,
+        "wealth": 0.19487879325478016,
+        "next_wealth": 0.19483797106298376,
+        "debt": 0.3610363251904403,
+        "consumption": 0.0019498526161960126,
+        "J": 0.006653094512192061
+      },
+      "range_cI_rel": [
+        -0.1483690175214767,
+        0.18768441421440207
+      ],
+      "finite_gate": false,
+      "estimated": false,
+      "global_claim": false,
+      "local_sha256": {
+        "history.csv": "bca98b9f31781f35b3b51a1e0acfa7e6ef862579ab5700a4cf1c1444cd91f8ce"
+      }
+    },
+    "cost": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406"
+      },
+      "policy": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+      "kind": "cost",
+      "trajectories": 256,
+      "outcomes_per_state": 16,
+      "tolerance": 1e-08,
+      "code_inputs": {
+        "model/dsge/__init__.py": "01b7e48e2008200ca51cb4b4b7407fe55316c959d90c3c5f3deb03ac3ca26cfb",
+        "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+        "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+        "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+        "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+        "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+        "model/dsge/shock_audit.py": "e6c64ac9dc3710b6d316782f600cac43cd1a4d97b1b52885c668efb257f0576c",
+        "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+        "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+        "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+        "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+        "scripts/lc_phase1/higher_order.py": "1920f8ae24edac69ce67e38f7631fd1988ea7cc501369a872060f8cf74a23ed1",
+        "scripts/lc_phase1/higher_order_design.json": "2722425f70accc142fd753fd6586abfca655882297577e98322682774ae5ce9d",
+        "scripts/lc_phase1/check_higher_order.py": "06d56e8d8433927f10908f44a9a453fe7901800007ffc5460dbe44f7543ef020",
+        "scripts/lc_phase1/settled_design.json": "3e2231932f5b831182b3ab2776bccf6812dae7b2f619fb27f15e9cb9d2254aae",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d"
+      },
+      "failures_sha256": "78e78beae8a8142fae72ddaedb4be986e85d3f7b3bca7f146077341c435bf225",
+      "visited": 17664,
+      "planned": 17664,
+      "domain": 0,
+      "failures": 74,
+      "failed_histories": 12,
+      "earliest_h": 46,
+      "by_worst": {
+        "E35.bond_euler_WID[1]": 74
+      },
+      "max_raw": 3.497259426499255e-08,
+      "max_settlement": 5.067127273328254e-18,
+      "checks": 84,
+      "max_independent": 2.220446049250313e-16,
+      "minima": {
+        "inventory_gap": 0.02697537548669038,
+        "capacity": 0.4206544878919704,
+        "collateral": 0.18819286673692878,
+        "wealth": 0.194796940406134,
+        "next_wealth": 0.19470391634379502,
+        "debt": 0.3528581823955065,
+        "consumption": 0.0019208726138261647,
+        "J": 0.0073152983819175866
+      },
+      "range_cI_rel": [
+        -0.16429798298477194,
+        0.20560804452177361
+      ],
+      "finite_gate": false,
+      "estimated": false,
+      "global_claim": false,
+      "local_sha256": {
+        "history.csv": "1c057bc0073060ebe7bbfd37907cd09e2010f9e88c11087fce1f93cd0b7fcf74"
+      }
+    }
+  },
+  "allow_failed_path_deletion": false,
+  "global_solution": false
+}
