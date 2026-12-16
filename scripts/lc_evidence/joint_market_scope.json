@@ -1,0 +1,44 @@
+{
+  "basis": "Retrospective E22 E24 E25 E35 necessary conditions. The separate tests and endpoint date ranges have been inspected. Require one possible inventory sequence to pass all quantity and price screens at the same time. This is not a fit.",
+  "start": "2023-06",
+  "end": "2025-08",
+  "windows": [
+    "book",
+    "un_overlap",
+    "plus_rounded"
+  ],
+  "production": [
+    "book",
+    "case"
+  ],
+  "stock_caps": [
+    "total",
+    "smelter"
+  ],
+  "dates": {
+    "survey": "Use the exact date of the last weekly survey in each month, unavailable if there is no joint price on that date. Target the next survey endpoint.",
+    "end": "Last common spot and futures date in a month. Target the next last common date. Keep the original weekly survey as an explicit month-end proxy."
+  },
+  "selection": "Only make price tests July 2023 through August 2025 at most. For the quantity exercise going through September 2025 leave September unrestrained by prices. In shorter panels keep the same published calendar convention for the last test. Use the two nearest distinct maturity proxies bracketing the next endpoint, or its exact maturity if present. Use days to expiry > 0. Require positive volume on all selected bars, positive prices and an in-range settlement field. Keep all rejected pairs visible, with no substitution.",
+  "upper": "The real next-period quote in spot units is assumed no higher than a specified multiplicative allowance above the maximum close or settlement price across both maturities. No interpolation. Positive discretionary I requires P+g'(I)=a*F*(q-eta), with g' and eta nonnegative. Put q<=b and favor positive inventory everywhere by ignoring carrying costs and wedges. Then P*(1-e) > a*b*Fmax*(1+e) forces I=0. Equality is left free. There is no implication for observed inventory absent all timing, price, ownership, q and maturity assumptions. No estimates of a convenience yield or a real term structure.",
+  "q_upper": [
+    1,
+    1.005
+  ],
+  "decay": [
+    "lossless",
+    "reported",
+    "same_survival"
+  ],
+  "error_bp": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    500
+  ],
+  "scope": "The symmetric e budget on each price includes unit, date, tenor, delivery, tax and other mapping effects. Recompute every breakpoint exactly. Report minimum e permitting a constant fraction of constructed use under the combined necessary restrictions. Missing and flagged dates impose no extra restriction. An impossible bridge even absent price restrictions is reported separately. Nonnegative unrestricted survey stocks and a feasible fraction are never sufficient for equilibrium.",
+  "checks": "Use material.bounds for each segment and separately check every distinct set of tight dates against levels-based LPs for full, constant and variable coverage. No trade added to the model. No coefficients selected.",
+  "single_dates": "Additional robustness after inspecting the first price thresholds. Each stock cap affects weighted upper constraints starting there and lower constraints ending there. Intersect all the single-date intervals. The smallest set of price constraints whose relaxation would permit a constant fraction equals their number minus the greatest overlap. Verify separately with one binary variable per binding price rule. No quote, month or observation is removed from the base panel."
+}
