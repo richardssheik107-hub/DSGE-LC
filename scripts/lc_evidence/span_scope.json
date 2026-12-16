@@ -1,0 +1,38 @@
+{
+  "base": "cadd38df0cc1a79cad16d6bae1a9001a518c3830",
+  "panel": "In the same 35-month window, test the column space of the fixed finite linear map. All same-day basis records are secondary paired quotes. Do not splice maturities or infer an observed premium. Spot and quantity are monthly proxies. The cost proxy is a partial basket.",
+  "orders": [
+    "PQ",
+    "PQB",
+    "PQM",
+    "PBM",
+    "QBM",
+    "PQBM"
+  ],
+  "treatments": [
+    "10th_close",
+    "10th_settle",
+    "10th_25_35_close",
+    "10th_25_35_settle",
+    "30d_close",
+    "30d_settle"
+  ],
+  "reference": "10th_close",
+  "operators": [
+    "fixed",
+    "free_start",
+    "free_start_means"
+  ],
+  "scope": "A span is an algebraic outer set. No estimated shocks or new economic support. It contains all first-order histories under the signs and arbitrary common or separate innovation amplitude rescaling that preserves directions. A parameter change can alter these directions. A zero gap after dropping an observable means that this diagnostic is silent, not that the data agree.",
+  "argument": "Write the finite vector as y=A u+R e. Let L L'=R R'. A projection onto the orthogonal complement of L^-1 A annihilates the full linear signal regardless of u. If e has mean zero and identity covariance and the selection is fixed, expected squared norm in this complement equals its dimension. Report the square root of energy per residual dimension, without p values, parameter inference or specification selection. An alternative direct formula uses a left-null basis Z of A and the noise covariance of Z' y.",
+  "assumptions": "Current synthetic P,Q,B,M noise, lambda and g are scenarios. The free-start case also projects out directions from the initial state. Free means add one unrestricted shift per channel. Dated selection is retrospective. Differences in ownership, averaging, pass-through or deflation can generate nonzero distances.",
+  "rank_cutoffs": [
+    1e-8,
+    1e-10,
+    1e-12
+  ],
+  "zero_norm": 1e-10,
+  "numerical_agreement": 0.000002,
+  "selection": "Include all already declared grid pairs and observation links. Keep ranges only. No real-data parameter selection. Fixed-map results were inspected before designing this screen. Also compare the two contract-date rules on their common months, changes of deflator or output series, and all one-level omissions. No rows reclassified after seeing their scores.",
+  "publishing": "Distribute aggregate dimensions and ranges. No raw records, price paths, extracted histories or monthly residuals."
+}
