@@ -281,6 +281,14 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "operating_cost_phase1": {
+    "power_supply": {
+      "registry": "references/lc_phase1_power_supply_20261216.json",
+      "audit": "docs/validation/lc_phase1_power_supply_20261216.json",
+      "public_check": "python scripts/lc_phase1/power_supply.py",
+      "local_replay": "python scripts/lc_phase1/power_supply.py --home ARCHIVE/原件 --out NEW_DIR",
+      "scope": "35 kV two-part proxy tariffs by grid. Sichuan local grid 34/35 months, 2024-01 duplicate excluded. Dazhou shown separately. No firm bill inferred.",
+      "dependencies": "pdfplumber 0.11.10 for local replay"
+    },
     "measurement": "docs/validation/lc_phase1_measurement_20261216.json",
     "synthetic": "docs/validation/lc_phase1_synthetic_20261216.json",
     "archive_index": "references/lc_phase1_sources_20261216.csv",

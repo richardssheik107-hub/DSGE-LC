@@ -1,0 +1,1146 @@
+{
+  "scope": "四川省水电投资经营集团有限公司省属地方电网、达州电力集团有限公司工商业代理购电价格公告。月度执行期，表1普通代理、表2执行1.5倍代理，均取两部制35千伏。达州表3为四川省级代理购电信息，存档供对照。",
+  "units": "电量分项及峰平谷、尖峰为元/千瓦时。最大需量为元/千瓦·月，变压器容量为元/千伏安·月。价表未统一注明增值税处理，沿用原列，未换算含税或不含税。",
+  "limitations": "月度对照使用平段电度电价，含电度输配及政府性基金附加。2023年6月起线损与系统运行费用另列，早期未单列时留空。跨月执行按覆盖日数加权，非按实际用量。尖峰未列则留空。容需量费用另计。表2直接读数，不对总价乘1.5。未确认安居供电主体、市场化合同、用电类别、峰谷负荷及结算，不进成本主表。",
+  "exceptions": [
+    "2023-11 省属公告的第一张图是表2，第二张图是表1。",
+    "2024-01 省属网页标题与两张图片冲突，两图与上月逐字节相同，全部剔除。达州单列为相邻月可核对的同省参照，未冒充省属电价。",
+    "2025-07 省属网站收费目录 PDF 有执行期，无对应发布页日期。公告标注日期不保证实时可见。"
+  ],
+  "replay": "python -B scripts/lc_phase1/power_supply.py [--home ARCHIVE --out NEW_DIR]  本地复算需 pdfplumber==0.11.10、原始文件与原图逐行摘录.csv。纯离线元数据检查不传参数。",
+  "transcription_sha256": "58b4319e93996b72d25013139ab32f624fcf1612daccf1cf0f6f518f5285848d",
+  "indexes": [
+    {
+      "file": "site.html",
+      "url": "https://www.scsdjt.com/xxgk/xxgk3/4150.html",
+      "status": 200,
+      "bytes": 17936,
+      "sha256": "15b1f4718b258af7d70f34d4df398875f2e66ca62ba2b2736d38d6e5c268dde5",
+      "saved_utc": "2026-12-16T06:32:14.208452+00:00"
+    },
+    {
+      "file": "dz22_4.html",
+      "url": "https://www.dzepc.com.cn/Article/List?id=22",
+      "status": 200,
+      "bytes": 4180,
+      "sha256": "55949f7811f82db52266444a7c56487417159fbf1da6c35e4454c607bde573c9",
+      "saved_utc": "2026-12-16T06:37:21.425334+00:00",
+      "post": {
+        "page": 4
+      }
+    }
+  ],
+  "periods": [
+    {
+      "grid": "SC",
+      "month": "2022-11",
+      "first": "2022-10-26",
+      "last": "2022-11-25",
+      "notice_date": "2022-10-24",
+      "notice": {
+        "file": "2022-11.html",
+        "url": "https://www.scsdjt.com/news/notice/3883.html",
+        "status": 200,
+        "sha256": "6d2326363a064411e1b8605db7972f3aaa1c607dc2bce9ca702a893c2643c6ab",
+        "bytes": 12008,
+        "saved_utc": "2026-12-16T06:34:20.274035+00:00"
+      },
+      "tables": [
+        {
+          "file": "2022-11_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2022/1104/20221104035824649.jpg",
+          "status": 200,
+          "sha256": "14d6705b63bf2391292cf12fb88f59f72db3c4296acd4aec80626fb9353abf05",
+          "bytes": 1225161,
+          "saved_utc": "2026-12-16T06:34:33.298877+00:00"
+        },
+        {
+          "file": "2022-11_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2022/1104/20221104035833166.jpg",
+          "status": 200,
+          "sha256": "a3372a9822ac2f3ccb1271fe8602e7b0d70b836d067a8e03cae0527ae09e5c5f",
+          "bytes": 1193322,
+          "saved_utc": "2026-12-16T06:34:34.527350+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2022-12",
+      "first": "2022-11-26",
+      "last": "2022-12-25",
+      "notice_date": "2022-11-24",
+      "notice": {
+        "file": "2022-12.html",
+        "url": "https://www.scsdjt.com/news/notice/3895.html",
+        "status": 200,
+        "sha256": "428a8bc2ebe2422ddff030201e425014934790d144c2b8baa8df3156eeab3639",
+        "bytes": 11982,
+        "saved_utc": "2026-12-16T06:34:19.219405+00:00"
+      },
+      "tables": [
+        {
+          "file": "2022-12_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2022/1128/20221128100639755.jpg",
+          "status": 200,
+          "sha256": "928ee0cc318fcc3fb081ce31e50b4f10e7323ec5331714c5a7f47b94a4d14960",
+          "bytes": 1223919,
+          "saved_utc": "2026-12-16T06:34:35.740664+00:00"
+        },
+        {
+          "file": "2022-12_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2022/1128/20221128100647962.jpg",
+          "status": 200,
+          "sha256": "5e2600f5b96b137bd959b8efa6c2a3fbaf323bf44e6fd73982a280dd59d8373b",
+          "bytes": 1193611,
+          "saved_utc": "2026-12-16T06:34:37.017354+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-01",
+      "first": "2022-12-26",
+      "last": "2023-01-25",
+      "notice_date": "2022-12-23",
+      "notice": {
+        "file": "2023-01.html",
+        "url": "https://www.scsdjt.com/news/notice/3921.html",
+        "status": 200,
+        "sha256": "69c24cd2832342a427bd04d642a72c18b13603a11ea82cbfcfa572b591f62b17",
+        "bytes": 12018,
+        "saved_utc": "2026-12-16T06:34:18.236148+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-01_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2022/1229/20221229025007147.jpg",
+          "status": 200,
+          "sha256": "efe88716a19d062c33c383f71e311b15b5374c54d49981d56935b0b6b60c83a4",
+          "bytes": 666822,
+          "saved_utc": "2026-12-16T06:34:38.128059+00:00"
+        },
+        {
+          "file": "2023-01_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2022/1229/20221229025014482.jpg",
+          "status": 200,
+          "sha256": "860b3ed61de6dffe5f94b245959ec4a1eefb89977ae072c62c9126994186b90b",
+          "bytes": 653717,
+          "saved_utc": "2026-12-16T06:34:39.220488+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-02",
+      "first": "2023-01-26",
+      "last": "2023-02-25",
+      "notice_date": "2023-01-29",
+      "notice": {
+        "file": "2023-02.html",
+        "url": "https://www.scsdjt.com/news/notice/3941.html",
+        "status": 200,
+        "sha256": "e441376bc33e1c402b7b2fce8f86c6af98609fc8af60ffcdeccceab1ec89d3fb",
+        "bytes": 11975,
+        "saved_utc": "2026-12-16T06:34:17.250147+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-02_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0129/20230129022526598.jpg",
+          "status": 200,
+          "sha256": "329868f9f6069d8f0d1c534923a9e6df26d8dbec31a0db3ac116447c43246f03",
+          "bytes": 677102,
+          "saved_utc": "2026-12-16T06:34:40.282040+00:00"
+        },
+        {
+          "file": "2023-02_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0129/20230129022535736.jpg",
+          "status": 200,
+          "sha256": "a27eccf81be875cb05b4abcdeb34258e62390d676488d2fec1ca3407390d7d80",
+          "bytes": 670454,
+          "saved_utc": "2026-12-16T06:34:41.260918+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-03",
+      "first": "2023-02-26",
+      "last": "2023-03-25",
+      "notice_date": "2023-02-25",
+      "notice": {
+        "file": "2023-03.html",
+        "url": "https://www.scsdjt.com/news/notice/3950.html",
+        "status": 200,
+        "sha256": "dc1601f81c7ace898978fb4ed73d2be97291b8a9a7b7b672511f240377313746",
+        "bytes": 11985,
+        "saved_utc": "2026-12-16T06:34:16.346137+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-03_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0227/20230227051449599.jpg",
+          "status": 200,
+          "sha256": "a7294a470df08cf4ef65a1eb384322314e829dea126342a31807299270861b3b",
+          "bytes": 675979,
+          "saved_utc": "2026-12-16T06:34:42.339590+00:00"
+        },
+        {
+          "file": "2023-03_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0227/20230227051456883.jpg",
+          "status": 200,
+          "sha256": "f97ef2b931078ce84a127911c3fbc3e5f3dd9eea3eb10d248e35089bf21635c6",
+          "bytes": 669536,
+          "saved_utc": "2026-12-16T06:34:43.366420+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-04",
+      "first": "2023-03-26",
+      "last": "2023-04-25",
+      "notice_date": "2023-03-24",
+      "notice": {
+        "file": "2023-04.html",
+        "url": "https://www.scsdjt.com/news/notice/3966.html",
+        "status": 200,
+        "sha256": "e2dd4e00fc7b817dd469821897914430d9ee0b3138891fa37125838f9c4c0195",
+        "bytes": 11970,
+        "saved_utc": "2026-12-16T06:34:15.326638+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-04_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0329/20230329093503971.jpg",
+          "status": 200,
+          "sha256": "1fe6eebb51a2811a4b0cf2f9f4787021c7cd4cabe645906a8033d14631805888",
+          "bytes": 676580,
+          "saved_utc": "2026-12-16T06:34:44.356240+00:00"
+        },
+        {
+          "file": "2023-04_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0329/20230329093510772.jpg",
+          "status": 200,
+          "sha256": "fdef44e396e821f60917cb55d38bd3acb6930a045a7193cb14ae2e99a22e35b8",
+          "bytes": 669797,
+          "saved_utc": "2026-12-16T06:34:45.339719+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-05",
+      "first": "2023-04-26",
+      "last": "2023-05-31",
+      "notice_date": "2023-04-25",
+      "notice": {
+        "file": "2023-05.html",
+        "url": "https://www.scsdjt.com/news/notice/4001.html",
+        "status": 200,
+        "sha256": "73b605fa89f2795f3f72068b8d58d6634e1a47ea0c9aca6203974542ded4c64d",
+        "bytes": 11918,
+        "saved_utc": "2026-12-16T06:34:14.440523+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-05_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0428/20230428095053172.jpg",
+          "status": 200,
+          "sha256": "c0b10a24479ddb1a94a80449b69cd791029cbc24762b812d9c57dc0708c41f7c",
+          "bytes": 677079,
+          "saved_utc": "2026-12-16T06:34:46.468931+00:00"
+        },
+        {
+          "file": "2023-05_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0428/20230428095101519.jpg",
+          "status": 200,
+          "sha256": "2bfd7827c00ace3a4f46c80b93731e0de1e2600c0e8d84e1620b0cc842634f87",
+          "bytes": 670983,
+          "saved_utc": "2026-12-16T06:34:47.573801+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-06",
+      "first": "2023-06-01",
+      "last": "2023-06-30",
+      "notice_date": "2023-05-29",
+      "notice": {
+        "file": "2023-06.html",
+        "url": "https://www.scsdjt.com/news/notice/4063.html",
+        "status": 200,
+        "sha256": "5107bb7e9ce5ba7fac0bfb76ebbbed7d927da98cc4cda8df5e08fc96b1cc03ef",
+        "bytes": 11943,
+        "saved_utc": "2026-12-16T06:34:13.410610+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-06_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0529/20230529022845539.jpg",
+          "status": 200,
+          "sha256": "769797f964c3c96af2bb5b0b167f6a9be09df4a5614a44bb718c526a796f8f05",
+          "bytes": 699965,
+          "saved_utc": "2026-12-16T06:34:48.765498+00:00"
+        },
+        {
+          "file": "2023-06_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0529/20230529022853850.jpg",
+          "status": 200,
+          "sha256": "f27b6c386b932a8a2969534fbdead14461f7ebb24d7a8aa969139d211ff2c019",
+          "bytes": 691598,
+          "saved_utc": "2026-12-16T06:34:49.770322+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-07",
+      "first": "2023-07-01",
+      "last": "2023-07-31",
+      "notice_date": "2023-06-28",
+      "notice": {
+        "file": "2023-07.html",
+        "url": "https://www.scsdjt.com/news/notice/4098.html",
+        "status": 200,
+        "sha256": "e1593819319fba392cf7d64b50486225c74eaafedc075318f91fcc30f5bcb835",
+        "bytes": 11993,
+        "saved_utc": "2026-12-16T06:34:12.353757+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-07_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0628/20230628083957472.jpg",
+          "status": 200,
+          "sha256": "25f847d444690b6fce8ceed1267353888a162f9950e71467c44abd9aea31116c",
+          "bytes": 715855,
+          "saved_utc": "2026-12-16T06:34:50.752976+00:00"
+        },
+        {
+          "file": "2023-07_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0628/20230628084006502.jpg",
+          "status": 200,
+          "sha256": "0f208f8000acb191a75095d15a7b691e66a4262c03c4fb182d54491d0b565c10",
+          "bytes": 697795,
+          "saved_utc": "2026-12-16T06:34:51.832830+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-08",
+      "first": "2023-08-01",
+      "last": "2023-08-31",
+      "notice_date": "2023-07-30",
+      "notice": {
+        "file": "2023-08.html",
+        "url": "https://www.scsdjt.com/news/notice/4122.html",
+        "status": 200,
+        "sha256": "3cf638c97c0a3abb140c626fff8cf2cc415ea5d382f2656d585d135139aa065d",
+        "bytes": 11921,
+        "saved_utc": "2026-12-16T06:34:11.366587+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-08_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0730/20230730023250928.jpg",
+          "status": 200,
+          "sha256": "a92a2b041468cce39f73ba0d70bd1f6111ace5a1af74a6bb6288ca50ea8bedd6",
+          "bytes": 383961,
+          "saved_utc": "2026-12-16T06:34:52.870071+00:00"
+        },
+        {
+          "file": "2023-08_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0730/20230730023258448.jpg",
+          "status": 200,
+          "sha256": "7e0410f0ddcd1cfd62a9bfd233c1b81ac1db9cf86aa44aba1f26846b3c6b2d2e",
+          "bytes": 378548,
+          "saved_utc": "2026-12-16T06:34:53.806190+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-09",
+      "first": "2023-09-01",
+      "last": "2023-09-30",
+      "notice_date": "2023-08-29",
+      "notice": {
+        "file": "2023-09.html",
+        "url": "https://www.scsdjt.com/news/notice/4136.html",
+        "status": 200,
+        "sha256": "965a0d9bee84d8fe9d54ae45312b4162aa03651231085fdf1c90678c5e0a09b0",
+        "bytes": 11967,
+        "saved_utc": "2026-12-16T06:34:10.409582+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-09_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0829/20230829033903437.jpg",
+          "status": 200,
+          "sha256": "1b39116ab30fa65bcfb85cf429b9541751e9a376618524f1b8053904aa3a59b8",
+          "bytes": 716099,
+          "saved_utc": "2026-12-16T06:34:54.847101+00:00"
+        },
+        {
+          "file": "2023-09_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0829/20230829033912838.jpg",
+          "status": 200,
+          "sha256": "4affb8d175394dc2e9af782fe8dc6585a083aea0ec544bb885f9c0b8affd772e",
+          "bytes": 705882,
+          "saved_utc": "2026-12-16T06:34:55.868507+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-10",
+      "first": "2023-10-01",
+      "last": "2023-10-31",
+      "notice_date": "2023-09-28",
+      "notice": {
+        "file": "2023-10.html",
+        "url": "https://www.scsdjt.com/news/notice/4162.html",
+        "status": 200,
+        "sha256": "806d4d1608c2785758a2c3552f70d5bf7c621e0a1ef576e4a586ae41f2bb545d",
+        "bytes": 11971,
+        "saved_utc": "2026-12-16T06:34:09.497518+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-10_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0928/20230928075014519.jpg",
+          "status": 200,
+          "sha256": "c70b895c34daa77ba59cbeafbaeaec08f2eb5a6eb886e1a44adce8489bf8a0d6",
+          "bytes": 716722,
+          "saved_utc": "2026-12-16T06:34:56.928609+00:00"
+        },
+        {
+          "file": "2023-10_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/0928/20230928075023506.jpg",
+          "status": 200,
+          "sha256": "d0ddc2a58edb4d6ba90167f6b09d7d8a8ee49d9906328e8d68a137eab48fc5e9",
+          "bytes": 705533,
+          "saved_utc": "2026-12-16T06:34:57.918868+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-11",
+      "first": "2023-11-01",
+      "last": "2023-11-30",
+      "notice_date": "2023-10-30",
+      "notice": {
+        "file": "2023-11.html",
+        "url": "https://www.scsdjt.com/news/notice/4175.html",
+        "status": 200,
+        "sha256": "6bff7e7b51a429f35d49e9b0655200ad01d308f48aebaa788b781dba2f30f7bc",
+        "bytes": 11974,
+        "saved_utc": "2026-12-16T06:34:08.509746+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-11_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/1030/20231030100831509.jpg",
+          "status": 200,
+          "sha256": "7e1491a7b80035deb996b491562d8c6928200e64fe2b6eacf59cc142e78693ec",
+          "bytes": 705177,
+          "saved_utc": "2026-12-16T06:34:58.937880+00:00"
+        },
+        {
+          "file": "2023-11_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/1030/20231030100821243.jpg",
+          "status": 200,
+          "sha256": "7579489a5064e517f04c73690fc21fba089c1233794e337f859389ad32e1f63a",
+          "bytes": 715929,
+          "saved_utc": "2026-12-16T06:34:59.953374+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2023-12",
+      "first": "2023-12-01",
+      "last": "2023-12-31",
+      "notice_date": "2023-11-28",
+      "notice": {
+        "file": "2023-12.html",
+        "url": "https://www.scsdjt.com/news/notice/4189.html",
+        "status": 200,
+        "sha256": "2007a815caabf6a4a41e48c483aef1872ab263150353984bde32e4fc44ed4db4",
+        "bytes": 12013,
+        "saved_utc": "2026-12-16T06:34:07.579466+00:00"
+      },
+      "tables": [
+        {
+          "file": "2023-12_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/1128/20231128094254801.jpg",
+          "status": 200,
+          "sha256": "a9868c3ead4335af9f46b35792f41872f97cb8eaa44f632d8eca7586b1bca7eb",
+          "bytes": 684539,
+          "saved_utc": "2026-12-16T06:35:00.950469+00:00"
+        },
+        {
+          "file": "2023-12_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/1128/20231128094303117.jpg",
+          "status": 200,
+          "sha256": "d5df3697ccdb9f365a0f06c497e5b970e0ca989d2cb5ddfe22345561775f4b6e",
+          "bytes": 673575,
+          "saved_utc": "2026-12-16T06:35:02.014286+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-01",
+      "first": "2024-01-01",
+      "last": "2024-01-31",
+      "notice_date": "2023-12-29",
+      "notice": {
+        "file": "2024-01.html",
+        "url": "https://www.scsdjt.com/news/notice/4208.html",
+        "status": 200,
+        "sha256": "f6252219ff6c9eb20356e467e6dab7f6dbc6f9446671e277550ae71008b05ecf",
+        "bytes": 11966,
+        "saved_utc": "2026-12-16T06:34:06.644112+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-01_1.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/1229/20231229095239529.jpg",
+          "status": 200,
+          "sha256": "a9868c3ead4335af9f46b35792f41872f97cb8eaa44f632d8eca7586b1bca7eb",
+          "bytes": 684539,
+          "saved_utc": "2026-12-16T06:35:03.020184+00:00"
+        },
+        {
+          "file": "2024-01_2.jpg",
+          "url": "https://www.scsdjt.com/Public/Upload/image/2023/1229/20231229095258456.jpg",
+          "status": 200,
+          "sha256": "d5df3697ccdb9f365a0f06c497e5b970e0ca989d2cb5ddfe22345561775f4b6e",
+          "bytes": 673575,
+          "saved_utc": "2026-12-16T06:35:03.976869+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-02",
+      "first": "2024-02-01",
+      "last": "2024-02-29",
+      "notice_date": "2024-01-29",
+      "notice": {
+        "file": "2024-02.html",
+        "url": "https://www.scsdjt.com/news/notice/4224.html",
+        "status": 200,
+        "sha256": "5ca3af17253f2bf9a26c389fc3c48fe8a3bdc12a3eed71b26b7029b9779e3a35",
+        "bytes": 11965,
+        "saved_utc": "2026-12-16T06:34:05.735821+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-02.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302789.pdf",
+          "status": 200,
+          "sha256": "c160519954c640b899726252a9f83df40f16c4048df2f64792d99d5d76af7814",
+          "bytes": 247934,
+          "saved_utc": "2026-12-16T06:32:24.812687+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-03",
+      "first": "2024-03-01",
+      "last": "2024-03-31",
+      "notice_date": "2024-02-27",
+      "notice": {
+        "file": "2024-03.html",
+        "url": "https://www.scsdjt.com/news/notice/4239.html",
+        "status": 200,
+        "sha256": "dc5c269a57f4d26a0e387e0271344081890438bd346a288650b947ea97ded66f",
+        "bytes": 11985,
+        "saved_utc": "2026-12-16T06:34:04.734494+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-03.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302613.pdf",
+          "status": 200,
+          "sha256": "2142f4f2286abf103136b2ea51c100dd46b67cb80be7070abb4c395185492f57",
+          "bytes": 247713,
+          "saved_utc": "2026-12-16T06:32:25.779534+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-04",
+      "first": "2024-04-01",
+      "last": "2024-04-30",
+      "notice_date": "2024-03-29",
+      "notice": {
+        "file": "2024-04.html",
+        "url": "https://www.scsdjt.com/news/notice/4263.html",
+        "status": 200,
+        "sha256": "8088d78a643844aef15d3bf018599a8c14860866b82876ff8c2d59b50f169327",
+        "bytes": 11987,
+        "saved_utc": "2026-12-16T06:34:03.684305+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-04.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302823.pdf",
+          "status": 200,
+          "sha256": "3ac18e837e9caabacae6752a976f98e8b55a939464f4d2893fddfa56eecbe6af",
+          "bytes": 247763,
+          "saved_utc": "2026-12-16T06:32:26.820120+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-05",
+      "first": "2024-05-01",
+      "last": "2024-05-31",
+      "notice_date": "2024-04-28",
+      "notice": {
+        "file": "2024-05.html",
+        "url": "https://www.scsdjt.com/news/notice/4280.html",
+        "status": 200,
+        "sha256": "560a237970c291460caa2569dd91c4da664b56aaac990493a31881abd0f21019",
+        "bytes": 11971,
+        "saved_utc": "2026-12-16T06:34:02.771070+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-05.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302691.pdf",
+          "status": 200,
+          "sha256": "4340ddf6a18a35194b48cd3b24b8612ccf79403b8e3bd73660531644706aba75",
+          "bytes": 245317,
+          "saved_utc": "2026-12-16T06:32:27.747687+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-06",
+      "first": "2024-06-01",
+      "last": "2024-06-30",
+      "notice_date": "2024-05-29",
+      "notice": {
+        "file": "2024-06.html",
+        "url": "https://www.scsdjt.com/news/notice/4350.html",
+        "status": 200,
+        "sha256": "769259eaf910cf6b49662f5d364bc3bfc82ac16147c97eec8e25dd8964b93b85",
+        "bytes": 11980,
+        "saved_utc": "2026-12-16T06:34:01.054447+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-06.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302103.pdf",
+          "status": 200,
+          "sha256": "00299a5ade8b6c1cd07d0eb92f283041e5c5b3666c081c6d4034f2b7c2daf893",
+          "bytes": 218580,
+          "saved_utc": "2026-12-16T06:32:28.629962+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-07",
+      "first": "2024-07-01",
+      "last": "2024-07-31",
+      "notice_date": "2024-06-28",
+      "notice": {
+        "file": "2024-07.html",
+        "url": "https://www.scsdjt.com/news/notice/4416.html",
+        "status": 200,
+        "sha256": "dbd7adf2e139342071a32c79b5ee4dce27a405654e5c20ecf57f65b333afcd4f",
+        "bytes": 12028,
+        "saved_utc": "2026-12-16T06:34:00.178384+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-07.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302731.pdf",
+          "status": 200,
+          "sha256": "233b49e2b6e06167c3ff1bedb189ce4bb4ba7f584d8c28acce5b928d0da8b63e",
+          "bytes": 248885,
+          "saved_utc": "2026-12-16T06:32:29.559429+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-08",
+      "first": "2024-08-01",
+      "last": "2024-08-31",
+      "notice_date": "2024-07-29",
+      "notice": {
+        "file": "2024-08.html",
+        "url": "https://www.scsdjt.com/news/notice/4463.html",
+        "status": 200,
+        "sha256": "2f32e83b5a37b7180e6a009c988bb04c7d1c269682955d1823756b65e42f8c74",
+        "bytes": 11975,
+        "saved_utc": "2026-12-16T06:33:59.238254+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-08.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302146.pdf",
+          "status": 200,
+          "sha256": "fbc94fa9d99eed98420a357b209448da719c850685560f680f73f1b65597b4fb",
+          "bytes": 222050,
+          "saved_utc": "2026-12-16T06:32:30.497694+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-09",
+      "first": "2024-09-01",
+      "last": "2024-09-30",
+      "notice_date": "2024-08-30",
+      "notice": {
+        "file": "2024-09.html",
+        "url": "https://www.scsdjt.com/news/notice/4502.html",
+        "status": 200,
+        "sha256": "e3045628433b1383baba3cc81abd27b04e876acc8f4014f62be1d0850657a4fe",
+        "bytes": 11952,
+        "saved_utc": "2026-12-16T06:33:58.120633+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-09.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302427.pdf",
+          "status": 200,
+          "sha256": "42c5993eac3f4f95323724ccc3545a4e051ae6389d8c463f66957625d63c93e3",
+          "bytes": 250014,
+          "saved_utc": "2026-12-16T06:32:31.433850+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-10",
+      "first": "2024-10-01",
+      "last": "2024-10-31",
+      "notice_date": "2024-09-28",
+      "notice": {
+        "file": "2024-10.html",
+        "url": "https://www.scsdjt.com/news/notice/4540.html",
+        "status": 200,
+        "sha256": "ace30e117b7ddc81a71f8cf83461db4f53c2378b7e4944a8d7610e69b9c85715",
+        "bytes": 11940,
+        "saved_utc": "2026-12-16T06:33:57.150460+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-10.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302306.pdf",
+          "status": 200,
+          "sha256": "6d2a9c46de8233f16ac5f34acb1859d711eab1ce01922a0a6417539fa5c256b4",
+          "bytes": 249763,
+          "saved_utc": "2026-12-16T06:32:32.358144+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-11",
+      "first": "2024-11-01",
+      "last": "2024-11-30",
+      "notice_date": "2024-10-29",
+      "notice": {
+        "file": "2024-11.html",
+        "url": "https://www.scsdjt.com/news/notice/4550.html",
+        "status": 200,
+        "sha256": "c727042c2307a386ecda1bcc930a74ef1cc8a86deb226f43c42f8a677ce234de",
+        "bytes": 11961,
+        "saved_utc": "2026-12-16T06:33:56.242023+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-11.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302705.pdf",
+          "status": 200,
+          "sha256": "d095abe90b6925a83a8a1492c9274ce436d653051b52f7aa097d5e74600c4667",
+          "bytes": 249808,
+          "saved_utc": "2026-12-16T06:32:33.302357+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2024-12",
+      "first": "2024-12-01",
+      "last": "2024-12-31",
+      "notice_date": "2024-11-29",
+      "notice": {
+        "file": "2024-12.html",
+        "url": "https://www.scsdjt.com/news/notice/4564.html",
+        "status": 200,
+        "sha256": "ca8634cb34b0bf80d50e9310fd48744a6a7dd474832c3a37e84621ba43f428f7",
+        "bytes": 11971,
+        "saved_utc": "2026-12-16T06:33:55.346000+00:00"
+      },
+      "tables": [
+        {
+          "file": "2024-12.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023302588.pdf",
+          "status": 200,
+          "sha256": "92aae0922ae7c738cf8d45fc36e081d7b1c5f734016bfc400b96f2ad7438b2fc",
+          "bytes": 251305,
+          "saved_utc": "2026-12-16T06:32:34.250073+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-01",
+      "first": "2025-01-01",
+      "last": "2025-01-31",
+      "notice_date": "2024-12-29",
+      "notice": {
+        "file": "2025-01.html",
+        "url": "https://www.scsdjt.com/news/notice/4605.html",
+        "status": 200,
+        "sha256": "185938679e0564229aa0310b3fe8ff86d5285056e563d90278f05dbe3347f0a6",
+        "bytes": 11967,
+        "saved_utc": "2026-12-16T06:33:54.471259+00:00"
+      },
+      "tables": [
+        {
+          "file": "2025-01.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301529.pdf",
+          "status": 200,
+          "sha256": "0bcf64478dd18174dfae76a27eb00bacc806d244f320a5ed3e6a2e4cf2000662",
+          "bytes": 256106,
+          "saved_utc": "2026-12-16T06:32:35.353171+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-02",
+      "first": "2025-02-01",
+      "last": "2025-02-28",
+      "notice_date": "2025-01-28",
+      "notice": {
+        "file": "2025-02.html",
+        "url": "https://www.scsdjt.com/news/notice/4617.html",
+        "status": 200,
+        "sha256": "fabf8d47e5651ea0ed54b8492236de0ad559fc5b6ab03fe29cf3182ad38f5c99",
+        "bytes": 11965,
+        "saved_utc": "2026-12-16T06:33:53.555634+00:00"
+      },
+      "tables": [
+        {
+          "file": "2025-02.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301204.pdf",
+          "status": 200,
+          "sha256": "e4e5155686961044b0f0f19b9b48bcda5faf51af608ee1e57fb67ed7e75a1cad",
+          "bytes": 254319,
+          "saved_utc": "2026-12-16T06:32:36.234853+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-03",
+      "first": "2025-03-01",
+      "last": "2025-03-31",
+      "notice_date": "2025-02-27",
+      "notice": {
+        "file": "2025-03.html",
+        "url": "https://www.scsdjt.com/news/notice/4622.html",
+        "status": 200,
+        "sha256": "0e5f9a284e3a9690911fcebbb71521a1a8c92d6a5258bb33f5d380c993008d8f",
+        "bytes": 11963,
+        "saved_utc": "2026-12-16T06:33:52.686681+00:00"
+      },
+      "tables": [
+        {
+          "file": "2025-03.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301166.pdf",
+          "status": 200,
+          "sha256": "6e47aedac7055109d70bbeb57614ca400b6775e00d005535cdd6f3bfe2dedddb",
+          "bytes": 254026,
+          "saved_utc": "2026-12-16T06:32:37.142134+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-04",
+      "first": "2025-04-01",
+      "last": "2025-04-30",
+      "notice_date": "2025-03-29",
+      "notice": {
+        "file": "2025-04.html",
+        "url": "https://www.scsdjt.com/news/notice/4636.html",
+        "status": 200,
+        "sha256": "ecba86b4056a6577e462ce37136ab997453c638327a2c5c42e85fa217d935a24",
+        "bytes": 11963,
+        "saved_utc": "2026-12-16T06:33:51.782227+00:00"
+      },
+      "tables": [
+        {
+          "file": "2025-04.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301555.pdf",
+          "status": 200,
+          "sha256": "d02de8b2b311f5a8e28c857fa6c8883e513f266267e505906584efd8953e1f7a",
+          "bytes": 254163,
+          "saved_utc": "2026-12-16T06:32:38.091344+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-05",
+      "first": "2025-05-01",
+      "last": "2025-05-31",
+      "notice_date": "2025-04-28",
+      "notice": {
+        "file": "2025-05.html",
+        "url": "https://www.scsdjt.com/news/notice/4638.html",
+        "status": 200,
+        "sha256": "966d8cd57a03145b078c18a3fb76b19eecb2dd52ec3f7a639908c603a8c0c265",
+        "bytes": 12014,
+        "saved_utc": "2026-12-16T06:33:50.936786+00:00"
+      },
+      "tables": [
+        {
+          "file": "2025-05.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301455.pdf",
+          "status": 200,
+          "sha256": "d44d88a7f6904793f3e25978cfa08543d1956d3f345565a437f90cebc34171e7",
+          "bytes": 262233,
+          "saved_utc": "2026-12-16T06:32:39.041270+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-06",
+      "first": "2025-06-01",
+      "last": "2025-06-30",
+      "notice_date": "2025-05-29",
+      "notice": {
+        "file": "2025-06.html",
+        "url": "https://www.scsdjt.com/news/notice/4655.html",
+        "status": 200,
+        "sha256": "5c41d5861c2e9f3fd41ccff9ed50b9bc78cc89399bab57a2378ecde7c38f53cd",
+        "bytes": 11965,
+        "saved_utc": "2026-12-16T06:33:50.074237+00:00"
+      },
+      "tables": [
+        {
+          "file": "2025-06.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301234.pdf",
+          "status": 200,
+          "sha256": "4a5c3ef7701919904bfd49eb30286272dd8ecd9429765363102967ad2052dc34",
+          "bytes": 262597,
+          "saved_utc": "2026-12-16T06:32:39.993807+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-07",
+      "first": "2025-07-01",
+      "last": "2025-07-31",
+      "notice_date": null,
+      "notice": null,
+      "tables": [
+        {
+          "file": "2025-07.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301543.pdf",
+          "status": 200,
+          "sha256": "3af63aef6ec35b3ed56c62e1e5d82ce6e61521bc84ba40576575705782a9ca10",
+          "bytes": 234968,
+          "saved_utc": "2026-12-16T06:32:40.914658+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-08",
+      "first": "2025-08-01",
+      "last": "2025-08-31",
+      "notice_date": "2025-07-29",
+      "notice": {
+        "file": "2025-08.html",
+        "url": "https://www.scsdjt.com/news/notice/4689.html",
+        "status": 200,
+        "sha256": "d8508d9d040062bfe2884b2accbd0b9643ea78927620f0b80b23e04838312f4f",
+        "bytes": 11965,
+        "saved_utc": "2026-12-16T06:33:48.829989+00:00"
+      },
+      "tables": [
+        {
+          "file": "2025-08.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301436.pdf",
+          "status": 200,
+          "sha256": "7187156044df8ec229e1833ce8cf072f5a0d2d8d4f123a9036f0fa9b893246d3",
+          "bytes": 262716,
+          "saved_utc": "2026-12-16T06:32:42.224927+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "SC",
+      "month": "2025-09",
+      "first": "2025-09-01",
+      "last": "2025-09-30",
+      "notice_date": "2025-08-29",
+      "notice": {
+        "file": "2025-09.html",
+        "url": "https://www.scsdjt.com/news/notice/4725.html",
+        "status": 200,
+        "sha256": "384421059a4aa9de2ad6751540bb7e97d63fd52b07a48662a36410721540d8c2",
+        "bytes": 11967,
+        "saved_utc": "2026-12-16T06:33:47.946697+00:00"
+      },
+      "tables": [
+        {
+          "file": "2025-09.pdf",
+          "url": "https://www.scsdjt.com/Public/Upload/file/2026/0723/20260723023301938.pdf",
+          "status": 200,
+          "sha256": "e69ba727ef6e432dcb85c6bb48e840385867b37ae729b2fc2cf801362047763c",
+          "bytes": 234882,
+          "saved_utc": "2026-12-16T06:32:43.133432+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "DZ",
+      "month": "2023-12",
+      "first": "2023-12-01",
+      "last": "2023-12-31",
+      "notice_date": "2023-11-29",
+      "notice": {
+        "file": "dz2023-12.html",
+        "url": "https://www.dzepc.com.cn/Article/View?id=3775",
+        "status": 200,
+        "sha256": "ec4db5346b1153f104fca16fb0ebf3ecc21e1d59c16d58db3ca900665a09bc4c",
+        "bytes": 15848,
+        "saved_utc": "2026-12-16T06:38:14.084732+00:00"
+      },
+      "tables": [
+        {
+          "file": "dz2023-12_1.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20231129/20231129100539_4822.png",
+          "status": 200,
+          "sha256": "db778980996a33dbf9085a7867cbc855120e4cfd3ffef824ef7c912998f069c0",
+          "bytes": 289619,
+          "saved_utc": "2026-12-16T06:38:15.841823+00:00"
+        },
+        {
+          "file": "dz2023-12_2.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20231129/20231129100808_8797.png",
+          "status": 200,
+          "sha256": "8edca03c3f6961283d808c21bff9ed787382e6a9fb51a27fbc1faf7748f771d7",
+          "bytes": 248110,
+          "saved_utc": "2026-12-16T06:38:17.698061+00:00"
+        },
+        {
+          "file": "dz2023-12_3.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20231129/20231129100830_1815.png",
+          "status": 200,
+          "sha256": "ad28a56618a8c1a4540ca8ad3cd196005829fa9c9677ee3e65b62f44323c261c",
+          "bytes": 144085,
+          "saved_utc": "2026-12-16T06:38:19.150448+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "DZ",
+      "month": "2024-01",
+      "first": "2024-01-01",
+      "last": "2024-01-31",
+      "notice_date": "2023-12-29",
+      "notice": {
+        "file": "dz2024-01.html",
+        "url": "https://www.dzepc.com.cn/Article/View?id=3802",
+        "status": 200,
+        "sha256": "16e00092380b4b07b655e2cb16e17ec919833ead043d6bb84884d3ebbc17a6f1",
+        "bytes": 15840,
+        "saved_utc": "2026-12-16T06:37:49.006765+00:00"
+      },
+      "tables": [
+        {
+          "file": "dz2024-01_1.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20231229/20231229113443_1606.png",
+          "status": 200,
+          "sha256": "90a6859dedc01e087e7e84b43a408e81b0e5a2e3283f0d72ed4ce21c12c5f99a",
+          "bytes": 309669,
+          "saved_utc": "2026-12-16T06:38:07.973068+00:00"
+        },
+        {
+          "file": "dz2024-01_2.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20231229/20231229113516_2260.png",
+          "status": 200,
+          "sha256": "2093ea171ba1c414d467ab9c1ddead3fcbe16c45c87275760eabdfb3761f1a17",
+          "bytes": 266102,
+          "saved_utc": "2026-12-16T06:38:09.726249+00:00"
+        },
+        {
+          "file": "dz2024-01_3.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20231229/20231229113559_8539.png",
+          "status": 200,
+          "sha256": "c4a11aba3f57bd62a6d71f5f60c6a11b41d3a0019a5f09a4cdeb704316d33f59",
+          "bytes": 157329,
+          "saved_utc": "2026-12-16T06:38:11.319403+00:00"
+        }
+      ]
+    },
+    {
+      "grid": "DZ",
+      "month": "2024-02",
+      "first": "2024-02-01",
+      "last": "2024-02-29",
+      "notice_date": "2024-01-31",
+      "notice": {
+        "file": "dz2024-02.html",
+        "url": "https://www.dzepc.com.cn/Article/View?id=3830",
+        "status": 200,
+        "sha256": "46737957ae67619d65388fef3b0569941ed9a52584d5bfb8ac5deea1e5ab49dd",
+        "bytes": 15838,
+        "saved_utc": "2026-12-16T06:38:20.561540+00:00"
+      },
+      "tables": [
+        {
+          "file": "dz2024-02_1.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20240131/20240131143112_8515.png",
+          "status": 200,
+          "sha256": "3e6d5754ff6132af2c99382ef761074f5f1b1dbc242681e3ca059e042c09b058",
+          "bytes": 217223,
+          "saved_utc": "2026-12-16T06:38:22.458474+00:00"
+        },
+        {
+          "file": "dz2024-02_2.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20240131/20240131143132_3515.png",
+          "status": 200,
+          "sha256": "d2236b172559f025e03ce3010be9017330fc779b5c3807f5485306f79bf2fe70",
+          "bytes": 204236,
+          "saved_utc": "2026-12-16T06:38:24.130475+00:00"
+        },
+        {
+          "file": "dz2024-02_3.png",
+          "url": "https://www.dzepc.com.cn/Files/Editor/image/20240131/20240131143203_7334.png",
+          "status": 200,
+          "sha256": "d3564d1297f193d66802f749a07079e3e41d66c7061c102194d1093e7f28985e",
+          "bytes": 120668,
+          "saved_utc": "2026-12-16T06:38:25.568279+00:00"
+        }
+      ]
+    }
+  ]
+}
