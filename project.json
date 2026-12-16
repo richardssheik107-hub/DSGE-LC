@@ -297,6 +297,13 @@
     "firm_lot_check": "python scripts/lc_phase1/firm_lots.py",
     "proxy_link_sensitivity": "docs/validation/lc_phase1_link_20261216.json",
     "proxy_link_replay": "python scripts/lc_phase1/price_link.py --synthetic local/phase1_synthetic --out local/phase1_link",
+    "exact_cost_response": {
+      "source": "docs/validation/lc_phase1_tree_20261216.json",
+      "levels": "docs/validation/lc_phase1_tree_responses_20261216.csv",
+      "conditional_average": "All signs, given the initial cost sign at h=0 through first ramp month h=3",
+      "industry_estimate": false,
+      "original_equations_checked": true
+    },
     "default_positive_risk_recheck": {
       "record": "docs/validation/lc_phase1_settled_20261216.json",
       "public_check": "python scripts/lc_phase1/verify_settled.py",

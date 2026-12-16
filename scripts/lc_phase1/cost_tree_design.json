@@ -1,0 +1,28 @@
+{
+  "input_commit": "0d278d210e287d001052e4bcf2b009ae48e0d64d",
+  "start": "deterministic stocks, bonds, old forward and leading risky holdings, before first sign draw",
+  "scale": 0.01,
+  "shock": "z_m",
+  "horizon": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "horizon_basis": "Three months of construction. First ramp stage enters effective capacity at h=3.",
+  "precision": 1e-8,
+  "averaging": "Uniform joint innovation law. Condition only on the sign of the first cost innovation. All subsequent cost innovations and all other signs retain their probabilities.",
+  "price_id": "E09",
+  "quantity_id": "E25",
+  "asset_price_id": "E27",
+  "cost_id": "E06",
+  "inventory_regime": "zero inventory, strict positive inventory gap required",
+  "no_parameter_edits": true,
+  "market_data_used": false,
+  "branch_check": "The collateral process only changes a slack inequality in the selected policy. At each stage retain the largest possible exposure requirement, verify direct sign invariance, and audit the full 16-branch continuation.",
+  "numerical_consistency": 2e-12,
+  "step_matching": 2e-12,
+  "settlement_limit": 1e-12,
+  "realized_mc_draws": 0,
+  "reporting": "No Monte Carlo. Report levels and the plus-minus half-difference. Positive mean ratios only for P,F,Q,J,K_e,C,m. Decompositions are signed identities, not isolated counterfactuals."
+}
