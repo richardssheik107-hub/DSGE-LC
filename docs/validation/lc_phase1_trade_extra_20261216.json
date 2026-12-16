@@ -1,0 +1,51 @@
+{
+  "registry_sha256": "1215755823b6f09bea7fac85a9e1e0f72e661de914c2d071535910b6a28293f0",
+  "inputs": [
+    "references/trade_inventory_bridge_20261210.json"
+  ],
+  "frequency": "monthly",
+  "scope": "China HS 283691, all customs and transport modes. UN netWgt/qty/altQty in kg, primaryValue in USD. M imports, X exports. Never add world to partner rows.",
+  "observations": 1371,
+  "partners_only": 1251,
+  "distinct_partners": 65,
+  "world_estimated": 68,
+  "partner_estimated": 104,
+  "partner_sums_checked": 120,
+  "tolerance": "0.01 kg and 1 USD for each flow/month. Keep all differences.",
+  "un_months": [
+    "2020-01",
+    "2024-12"
+  ],
+  "empty_responses": [
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09"
+  ],
+  "supplemented": {
+    "2020-01": "UN_world",
+    "2020-02": "UN_world",
+    "2025-09": "SMM_20251020_rounded_t"
+  },
+  "comparison_months": 58,
+  "book_identity_exceptions": [
+    "2022-10"
+  ],
+  "M_diff_gt_1_t": 6,
+  "X_diff_gt_1_t": 5,
+  "caveats": [
+    "Estimates remain flagged. Net weights can differ from supplementary quantities. Empty API responses are not zeros.",
+    "2025-09: SMM whole tonnes checked against its second article and Mysteel (imports rounded to 100 t, exports to tonnes). Same underlying customs statistics. No claim of a direct customs download.",
+    "Auxiliary 69-month comparison with a source flag. No overwrite or inferred domestic consumption. Retain provider values and raw responses locally."
+  ],
+  "local_sha256": {
+    "分国别与世界合计.csv": "45f73315f86ee45803a9d86468ea4acd7cadeb074fb6ff3a4a5483f15e6e6461",
+    "加总检验.csv": "7e1d5ebf1b7e86a283b269c6d473a3a1c9185b2e7dfe174adae0720b96f99862",
+    "月度贸易对照.csv": "f347c004bfa49dc15b7036bfe0bbec90cb4a75ccf2c991a6cb4b6840771249b0"
+  }
+}

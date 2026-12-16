@@ -281,6 +281,14 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "operating_cost_phase1": {
+    "trade_extra": {
+      "registry": "references/lc_phase1_trade_extra_20261216.json",
+      "audit": "docs/validation/lc_phase1_trade_extra_20261216.json",
+      "public_check": "python scripts/lc_phase1/trade_extra.py",
+      "local_replay": "python scripts/lc_phase1/trade_extra.py --raw ARCHIVE/原件 --workbook LICENSED_WORKBOOK --out NEW_DIR",
+      "scope": "60 monthly UN Comtrade partner breakdowns plus a source-labeled comparison of imports and exports across 69 months. No replacement of the original panel.",
+      "dependencies": "requirements-data.txt"
+    },
     "firm_cost_extra": {
       "registry": "references/lc_phase1_firm_cost_extra_20261216.json",
       "audit": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
