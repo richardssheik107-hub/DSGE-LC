@@ -292,6 +292,15 @@
     "build_interactive_review": "python scripts/lc_phase1/review.py --out local/phase1_review.html",
     "release_calendar": "docs/validation/lc_phase1_calendar_20261216.json",
     "public_cutoff_check": "python scripts/lc_phase1/release_clock.py",
+    "spring_festival_sensitivity": {
+      "check": "python scripts/lc_phase1/spring_calendar.py",
+      "source": "references/lc_phase1_spring_20261216.json",
+      "record": "docs/validation/lc_phase1_spring_20261216.json",
+      "new_direct_observations": 0,
+      "joint_changes_direct_and_supplemented": [27, 32],
+      "joint_visible_by_next_month_end": [4, 4],
+      "default_changed": false
+    },
     "dated_signal_recovery": "docs/validation/lc_phase1_signal_20261216.json",
     "dated_signal_replay": "python scripts/lc_phase1/release_signal.py --synthetic local/phase1_synthetic --out local/phase1_signal",
     "integrated_signal_check": "docs/validation/lc_phase1_integrated_20261216.json",
