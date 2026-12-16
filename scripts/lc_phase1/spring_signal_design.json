@@ -1,0 +1,28 @@
+{
+  "base_commit": "2d309c46e6ab6ea2d4d3be162acb79586ed7d80b",
+  "experiment": "Change only the dates on which previously unreported two-chemical inputs enter the 35-month synthetic local projection. Preserve all 34 evaluation months.",
+  "classification": "Calendar sensitivity after verifying holiday cancellations. No new direct prices. No market fit.",
+  "fixed_designs": [
+    "release_signal_design.json",
+    "price_link_design.json"
+  ],
+  "signal": "All 65 inherited release-aware schedules at four targets. Legacy ignores release dates and is outside this comparison.",
+  "assumed_observation": "Same proxy error variance after inferred prices become available. An information-only sensitivity conditional on that assumption.",
+  "price_link": "Same noisy quote, benchmark log level error sd 0.001, both price lags, both measurement mappings and the five frozen weights. At days 5 and 10 allow the relative price if the CPI has not yet arrived.",
+  "independent_check": {
+    "n": 48000,
+    "seed": 20261225,
+    "lag": 0,
+    "form": "substitution",
+    "gamma": [
+      0,
+      0.75,
+      1
+    ],
+    "plan": "PQM_round",
+    "cutoff": "15",
+    "abs_z": 7
+  },
+  "expected_score_tolerance": 1e-9,
+  "changes_to_model": false
+}
