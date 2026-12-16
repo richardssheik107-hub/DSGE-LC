@@ -1,0 +1,44 @@
+{
+  "input_commit": "eda63718726e6c1f0f6ba46fd04aec158b2cd3fe",
+  "window": [
+    "2022-11",
+    "2025-09"
+  ],
+  "target": "Retrospective real partial inputs per tonne at Anju design intensities. No assertion on actual industrial electricity, gas, procurement, productivity or latent m.",
+  "acid": "NBS national three-dekad acid vs Sichuan 98% single reported date. Flag both endpoints touching disputed printed month. No NBS substitute.",
+  "power": "Apply published SC 35kV two-part flat energy rate only. Separate normal and 1.5 schedule, omit demand fees, time mix and unidentified plant tariff. Never pool DZ.",
+  "missing": "No filling or smoothing. All comparisons use identical adjacent months with complete NBS basket and both SC schedules. Distinguish longer endpoint gaps.",
+  "release": "Descriptive ex post only. MOFCOM weekly release dates and several notice dates not verified.",
+  "contrasts": [
+    "national4",
+    "sichuan4",
+    "national5",
+    "sichuan5",
+    "alternative5",
+    "last_friday5"
+  ],
+  "oil_and_gas": "Do not multiply the LNG price in yuan/t by m3. Report the break-even real change in yuan/m3 expressed at the final month CPI, holding other omitted real inputs constant.",
+  "separate_ore_check": {
+    "end_year": 2024,
+    "unit": "Nominal CNY per tonne Li2O equivalent, not CNY/t concentrate or CNY/t LC.",
+    "SC6_grade": 0.06,
+    "lag_months": [
+      0,
+      1,
+      3
+    ],
+    "aggregation": [
+      "month_equal",
+      "day_equal"
+    ],
+    "comparison": "Full six-month windows only. Moving the reference quote window earlier does not identify the firm's lag. Compare on common half-years and their common adjacent changes. No fit, tax correction, monthly disaggregation, or use of uncertain 2025H1 denominator."
+  },
+  "price_steps": [
+    0.1,
+    0.5,
+    1
+  ],
+  "link_diagnostic": "Supplementary after first inspection. If actual/quote is bounded within [a/B,a*B] for one positive scale a, then B >= sqrt(max(ratio)/min(ratio)). Also report best possible bound deleting any single half. No data dropped from main tables.",
+  "numerical_zero": 1e-8,
+  "late_breakdown": "Compare deviations from the parallel earlier 4-input calculation. All same-sample changes kept irrespective of sign or magnitude."
+}
