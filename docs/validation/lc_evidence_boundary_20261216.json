@@ -1,0 +1,877 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "scripts/lc_evidence/boundary_scope.json": "16fbe54fca14e7965347620147efdef180f60fa1c48ded1e5ee66f8fb3403b2d",
+    "scripts/lc_evidence/boundary.py": "39d25be8add3d422f21ce38f0eb92e7eb8111851cc0c26c9d19b4aa77e701ab3"
+  },
+  "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "plan": {
+    "basis": "Retrospective diagnosis of every R7C constant-sign history in domains, after seeing the failed h and main equations. Compare one additional period under the actual innovation law at fixed prefix lengths. Keep the original numerical result. No change of economic inputs, coefficients, decisions or validity criteria.",
+    "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+    "lengths": [
+      1,
+      12,
+      24,
+      28,
+      29,
+      30,
+      35,
+      48,
+      60,
+      68
+    ],
+    "draws": 16,
+    "months": 69,
+    "tolerance": 1e-08,
+    "settlement": 1e-12,
+    "decimal_digits": 60,
+    "counting": "The first k decisions follow one fixed four-dimensional sign vector. The next h=k decision is conditioned on each of the original 16 innovations. Evaluate all 16 subsequent branches from there. This gives exact immediate exposure under the specified conditional law at that point. It is not a recovery probability after many more periods. A path with previous failures is ever-failed even if its next decision passes.",
+    "conditioning": "For slack borrowing and collateral, gap_j=q-E[M_j] where M=beta*(c/c_next)^gamma. Compute gap with binary64 and again at high precision from the same represented inputs. Attribute drift and convexity using q-beta+beta*gamma*E[z]-beta*E[(1+z)^(-gamma)-1+gamma*z], z=c_next/c-1. The current consumption variation that would annul this scalar gap holding q and all future consumptions fixed is c*((q/E[M])^(1/gamma)-1). It is diagnostic only and never used as a policy.",
+    "hybrid": "Replace coordinates only in separate diagnostic inputs at h=11,28,29,47,68 for each of the 16 histories. Eight subsets of exogenous (0:4), productive and contractual (4:11) and inherited financial (11:17) coordinates copied from the history. All others equal the common pre-innovation anchor. Recover the fourth inherited bond and third position by clearing. These mixtures need not be reachable. Even a valid mixed state cannot certify the original history or identify a channel effect.",
+    "hybrid_h": [
+      11,
+      28,
+      29,
+      47,
+      68
+    ],
+    "precision": "Recompute all E35 aggregations from given current and next controls at 60 decimal digits. At the first observed failure and terminal observation for each failing sign pair, evaluate the frozen polynomials entering E35 with 60 digit arithmetic. Fixed binary64 states including each successor and coefficients are treated as given inputs, not refitted. This isolates arithmetic error and does not test solution or state uncertainty. The local default produces binary64 for long double on Windows.",
+    "decimal_points": [
+      [
+        0,
+        34
+      ],
+      [
+        0,
+        68
+      ],
+      [
+        4,
+        29
+      ],
+      [
+        4,
+        68
+      ],
+      [
+        12,
+        62
+      ],
+      [
+        12,
+        68
+      ]
+    ]
+  },
+  "parent_history": "b2450849b13965ee8ef5e1e64b2166125059f3cf4222137473b4df5763e9a536",
+  "parent_failures": "aa359e3e88482cd58a9ffb7c653cf3d92ddf6dab4f00e38123f9354b4e816a85",
+  "kernel": [
+    "z_omega",
+    "z_m",
+    "z_pj",
+    "z_kappa"
+  ],
+  "original": {
+    "n": 1104,
+    "domain_by_distinct_row": {},
+    "failed": 164,
+    "domain": 0,
+    "max_raw": 7.629945580345243e-06,
+    "worst": "E35.bond_euler_WID[1]",
+    "max_settlement": 4.27456681162397e-16,
+    "scalar_checks": 6,
+    "min_cI_rel": -0.6779425802802308
+  },
+  "histories": [
+    {
+      "j": 0,
+      "signs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "first_h": 34,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 35,
+      "domain": 0,
+      "max_raw": 7.629945580345243e-06,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 4.27456681162397e-16,
+      "scalar_checks": 1,
+      "min_cI_rel": -0.6779425802802308,
+      "ever_failed_dates": 35
+    },
+    {
+      "j": 1,
+      "signs": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "first_h": 34,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 35,
+      "domain": 0,
+      "max_raw": 7.629945580345243e-06,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 4.27456681162397e-16,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.6779425802802308,
+      "ever_failed_dates": 35
+    },
+    {
+      "j": 2,
+      "signs": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 1.6223170584694913e-09,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.1150802503578916e-17,
+      "scalar_checks": 0,
+      "min_cI_rel": 0.011588353149722064,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 3,
+      "signs": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 1.6223170584694913e-09,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.1150802503578916e-17,
+      "scalar_checks": 1,
+      "min_cI_rel": 0.011588353149722064,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 4,
+      "signs": [
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "first_h": 29,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 40,
+      "domain": 0,
+      "max_raw": 3.6388304215373424e-06,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.5323853297388723e-16,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.6773609659812722,
+      "ever_failed_dates": 40
+    },
+    {
+      "j": 5,
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "first_h": 29,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 40,
+      "domain": 0,
+      "max_raw": 3.6388304215373424e-06,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.5323853297388723e-16,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.6773609659812722,
+      "ever_failed_dates": 40
+    },
+    {
+      "j": 6,
+      "signs": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 1.7430650256500257e-09,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.6056600493641327e-17,
+      "scalar_checks": 1,
+      "min_cI_rel": 0.011137418995883053,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 7,
+      "signs": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 1.7430650256500257e-09,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.6056600493641327e-17,
+      "scalar_checks": 0,
+      "min_cI_rel": 0.011137418995883053,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 8,
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 9.471893935852904e-09,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 3.4985903063500244e-17,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.3357649530409943,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 9,
+      "signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 9.471893935852904e-09,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 3.4985903063500244e-17,
+      "scalar_checks": 1,
+      "min_cI_rel": -0.3357649530409943,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 10,
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 4.863747182781708e-10,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.7381929229287606e-17,
+      "scalar_checks": 0,
+      "min_cI_rel": 0.016426351795394867,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 11,
+      "signs": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 4.863747182781708e-10,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.7381929229287606e-17,
+      "scalar_checks": 0,
+      "min_cI_rel": 0.016426351795394867,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 12,
+      "signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "first_h": 62,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 7,
+      "domain": 0,
+      "max_raw": 1.3026309475527853e-08,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 2.253752739989068e-17,
+      "scalar_checks": 1,
+      "min_cI_rel": -0.3476981701402909,
+      "ever_failed_dates": 7
+    },
+    {
+      "j": 13,
+      "signs": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "first_h": 62,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 7,
+      "domain": 0,
+      "max_raw": 1.3026309475527853e-08,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 2.253752739989068e-17,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.3476981701402909,
+      "ever_failed_dates": 7
+    },
+    {
+      "j": 14,
+      "signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 3.6340885856134264e-10,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 2.0261570199409106e-17,
+      "scalar_checks": 0,
+      "min_cI_rel": 0.015936527839945036,
+      "ever_failed_dates": 0
+    },
+    {
+      "j": 15,
+      "signs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_h": null,
+      "n": 69,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 3.6340885856134264e-10,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 2.0261570199409106e-17,
+      "scalar_checks": 1,
+      "min_cI_rel": 0.015936527839945036,
+      "ever_failed_dates": 0
+    }
+  ],
+  "excess": {
+    "entries": 1096,
+    "by_label": {
+      "E35.bond_euler_WID[1]": 144,
+      "E35.bond_euler_F": 146,
+      "E14.mature_envelope": 104,
+      "E14.ramp_envelope_1": 104,
+      "E14.ramp_envelope_0": 102,
+      "E15.construction_envelope_0": 102,
+      "E15.construction_envelope_1": 102,
+      "E33.budget_F": 70,
+      "E38.final_resources_redundant_audit": 70,
+      "E35.bond_euler_WID[0]": 44,
+      "E35.bond_euler_WID[2]": 44,
+      "E16.investment.complementarity": 26,
+      "E23.procurement_foc": 16,
+      "E34.labor_supply": 20,
+      "E09.production_foc": 2
+    },
+    "by_block_distinct_states": {
+      "E09": 2,
+      "E14": 104,
+      "E15": 102,
+      "E16": 26,
+      "E23": 16,
+      "E33": 70,
+      "E34": 20,
+      "E35": 164,
+      "E38": 70
+    },
+    "by_largest_absolute_residual": {
+      "E35.bond_euler_WID[1]": 94,
+      "E35.bond_euler_F": 70
+    }
+  },
+  "continuations": {
+    "n": 2560,
+    "domain_by_distinct_row": {},
+    "failed": 304,
+    "domain": 0,
+    "max_raw": 7.629945580345243e-06,
+    "worst": "E35.bond_euler_WID[1]",
+    "max_settlement": 5.443978601249455e-16,
+    "scalar_checks": 160,
+    "min_cI_rel": -0.6779787045175657
+  },
+  "by_length": [
+    {
+      "k": 1,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 3.6107461465206825e-10,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 4.440892098500626e-19,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.014782665851969523,
+      "prior_pass": 256,
+      "first_hits": 0,
+      "prior_failed": 0,
+      "still_failed": 0,
+      "passes_after_failure": 0,
+      "ever_failed": 0
+    },
+    {
+      "k": 12,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 1.2523309056433618e-09,
+      "worst": "E35.bond_euler_F",
+      "max_settlement": 3.719247132494275e-18,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.1243003735027669,
+      "prior_pass": 256,
+      "first_hits": 0,
+      "prior_failed": 0,
+      "still_failed": 0,
+      "passes_after_failure": 0,
+      "ever_failed": 0
+    },
+    {
+      "k": 24,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 5.8333218255768315e-09,
+      "worst": "E35.bond_euler_F",
+      "max_settlement": 7.972789095589406e-18,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.24438354302525045,
+      "prior_pass": 256,
+      "first_hits": 0,
+      "prior_failed": 0,
+      "still_failed": 0,
+      "passes_after_failure": 0,
+      "ever_failed": 0
+    },
+    {
+      "k": 28,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 9.195992189958702e-09,
+      "worst": "E35.bond_euler_F",
+      "max_settlement": 8.874845303097346e-18,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.28434552038272665,
+      "prior_pass": 256,
+      "first_hits": 0,
+      "prior_failed": 0,
+      "still_failed": 0,
+      "passes_after_failure": 0,
+      "ever_failed": 0
+    },
+    {
+      "k": 29,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 4,
+      "domain": 0,
+      "max_raw": 1.0289484375647362e-08,
+      "worst": "E35.bond_euler_F",
+      "max_settlement": 9.46465128492946e-18,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.2943264572161173,
+      "prior_pass": 256,
+      "first_hits": 4,
+      "prior_failed": 0,
+      "still_failed": 0,
+      "passes_after_failure": 0,
+      "ever_failed": 4
+    },
+    {
+      "k": 30,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 8,
+      "domain": 0,
+      "max_raw": 1.151000317278772e-08,
+      "worst": "E35.bond_euler_F",
+      "max_settlement": 9.93649607039515e-18,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.3043032017803621,
+      "prior_pass": 224,
+      "first_hits": 0,
+      "prior_failed": 32,
+      "still_failed": 8,
+      "passes_after_failure": 24,
+      "ever_failed": 32
+    },
+    {
+      "k": 35,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 36,
+      "domain": 0,
+      "max_raw": 2.0172966408438242e-08,
+      "worst": "E35.bond_euler_F",
+      "max_settlement": 1.3721662694976544e-17,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.3541177351935594,
+      "prior_pass": 192,
+      "first_hits": 0,
+      "prior_failed": 64,
+      "still_failed": 36,
+      "passes_after_failure": 28,
+      "ever_failed": 64
+    },
+    {
+      "k": 48,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 64,
+      "domain": 0,
+      "max_raw": 9.772162246068916e-08,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 4.0419056990259607e-17,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.4829354757632116,
+      "prior_pass": 192,
+      "first_hits": 0,
+      "prior_failed": 64,
+      "still_failed": 64,
+      "passes_after_failure": 0,
+      "ever_failed": 64
+    },
+    {
+      "k": 60,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 88,
+      "domain": 0,
+      "max_raw": 1.0038518383215234e-06,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.936159566007234e-16,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.600424826300927,
+      "prior_pass": 192,
+      "first_hits": 24,
+      "prior_failed": 64,
+      "still_failed": 64,
+      "passes_after_failure": 0,
+      "ever_failed": 88
+    },
+    {
+      "k": 68,
+      "n": 256,
+      "domain_by_distinct_row": {},
+      "failed": 104,
+      "domain": 0,
+      "max_raw": 7.629945580345243e-06,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 5.443978601249455e-16,
+      "scalar_checks": 16,
+      "min_cI_rel": -0.6779787045175657,
+      "prior_pass": 160,
+      "first_hits": 16,
+      "prior_failed": 96,
+      "still_failed": 88,
+      "passes_after_failure": 8,
+      "ever_failed": 112
+    }
+  ],
+  "diagnostic_states": {
+    "n": 640,
+    "domain_by_distinct_row": {
+      "Negative capacity queue": 68
+    },
+    "failed": 126,
+    "domain": 68,
+    "max_raw": 2.9713638174277968e-05,
+    "worst": "E35.bond_euler_WID[1]",
+    "max_settlement": 4.4638182039591355e-15,
+    "scalar_checks": 80,
+    "min_cI_rel": -0.7307440577772989
+  },
+  "by_subset": [
+    {
+      "mask": "-",
+      "n": 80,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 5.773159728050814e-15,
+      "worst": "E35.bond_euler_F",
+      "max_settlement": 6.454391058077769e-21,
+      "scalar_checks": 0,
+      "min_cI_rel": 0.005771847132570063
+    },
+    {
+      "mask": "Z",
+      "n": 80,
+      "domain_by_distinct_row": {
+        "Negative capacity queue": 20
+      },
+      "failed": 20,
+      "domain": 20,
+      "max_raw": 1.107468672323364e-09,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 1.6254358969902683e-18,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.0321294104328097
+    },
+    {
+      "mask": "K",
+      "n": 80,
+      "domain_by_distinct_row": {
+        "Negative capacity queue": 12
+      },
+      "failed": 12,
+      "domain": 12,
+      "max_raw": 1.972116914217281e-09,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 4.44956571588051e-19,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.052935734308257376
+    },
+    {
+      "mask": "B",
+      "n": 80,
+      "domain_by_distinct_row": {},
+      "failed": 16,
+      "domain": 0,
+      "max_raw": 1.0560680160809355e-05,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 4.4638182039591355e-15,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.695852536785577
+    },
+    {
+      "mask": "ZK",
+      "n": 80,
+      "domain_by_distinct_row": {},
+      "failed": 0,
+      "domain": 0,
+      "max_raw": 1.1141941813619383e-09,
+      "worst": "E35.bond_euler_F",
+      "max_settlement": 1.0044048925905712e-18,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.04117926738075972
+    },
+    {
+      "mask": "ZB",
+      "n": 80,
+      "domain_by_distinct_row": {
+        "Negative capacity queue": 20
+      },
+      "failed": 44,
+      "domain": 20,
+      "max_raw": 2.9713638174277968e-05,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 2.6961766153021927e-15,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.7307440577772989
+    },
+    {
+      "mask": "KB",
+      "n": 80,
+      "domain_by_distinct_row": {
+        "Negative capacity queue": 16
+      },
+      "failed": 22,
+      "domain": 16,
+      "max_raw": 1.5510201875068574e-06,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 3.7932157415099257e-16,
+      "scalar_checks": 0,
+      "min_cI_rel": -0.6406071548589949
+    },
+    {
+      "mask": "ZKB",
+      "n": 80,
+      "domain_by_distinct_row": {},
+      "failed": 12,
+      "domain": 0,
+      "max_raw": 7.629945580345243e-06,
+      "worst": "E35.bond_euler_WID[1]",
+      "max_settlement": 4.27456681162397e-16,
+      "scalar_checks": 80,
+      "min_cI_rel": -0.6779425802802308
+    }
+  ],
+  "subsets": {
+    "Z": "four exogenous states",
+    "K": "real pipeline, output and commitments",
+    "B": "bonds, futures exposures and inherited forward",
+    "-": "deterministic pre-shock anchor"
+  },
+  "failure_rows": 594,
+  "euler": {
+    "count": 4416,
+    "max_aggregation_diff": 2.4414636667739724e-16,
+    "largest_gap": {
+      "j": 0,
+      "h": 68,
+      "owner": "I",
+      "gap": 7.629945580345243e-06,
+      "decimal": 7.629945580246201e-06,
+      "diff": 9.904186845655083e-17,
+      "consumption": 0.0007402534217025237,
+      "bond": 8.781698227078305e-05,
+      "drift": 0.0018887186849492609,
+      "convexity": -0.001968905721639801,
+      "elasticity": -1.980160374073381,
+      "partial_slope": -2674.9763202974063,
+      "isolated_relative_change": 3.853188347922488e-06,
+      "isolated_level_change": 2.852335859013916e-09
+    },
+    "coefficient_checks": 24,
+    "deep_max_diff": 1.0796968042390588e-15,
+    "deep_max_price_consumption_diff": 2.220446049250313e-16,
+    "deep_flag_differences": 0,
+    "recomputed": [
+      {
+        "j": 0,
+        "h": 34,
+        "owner": "I",
+        "binary": 1.0228490499031295e-08,
+        "precise": 1.022848993658944e-08,
+        "difference": 5.624418545521252e-16,
+        "maximum_price_or_consumption_difference": 2.220446049250313e-16
+      },
+      {
+        "j": 0,
+        "h": 68,
+        "owner": "I",
+        "binary": 7.629945580345243e-06,
+        "precise": 7.629945579706641e-06,
+        "difference": 6.386018558575401e-16,
+        "maximum_price_or_consumption_difference": 2.220446049250313e-16
+      },
+      {
+        "j": 4,
+        "h": 29,
+        "owner": "F",
+        "binary": -1.0289484375647362e-08,
+        "precise": -1.02894845970093e-08,
+        "difference": 2.2136193772857497e-16,
+        "maximum_price_or_consumption_difference": 2.220446049250313e-16
+      },
+      {
+        "j": 4,
+        "h": 68,
+        "owner": "I",
+        "binary": 3.6388304215373424e-06,
+        "precise": 3.6388304207910504e-06,
+        "difference": 7.462919307055574e-16,
+        "maximum_price_or_consumption_difference": 2.220446049250313e-16
+      },
+      {
+        "j": 12,
+        "h": 62,
+        "owner": "I",
+        "binary": -1.0332271593860298e-08,
+        "precise": -1.0332271443190544e-08,
+        "difference": 1.5066975412772946e-16,
+        "maximum_price_or_consumption_difference": 2.220446049250313e-16
+      },
+      {
+        "j": 12,
+        "h": 68,
+        "owner": "I",
+        "binary": -1.3026309475527853e-08,
+        "precise": -1.3026309363283433e-08,
+        "difference": 1.1224442045853212e-16,
+        "maximum_price_or_consumption_difference": 1.1102230246251565e-16
+      }
+    ]
+  },
+  "counterfactual_policies": false,
+  "formal_estimation": false,
+  "global": false,
+  "valid_after_prior_failure": false,
+  "interpretation": "Failures of this numerical policy at fixed synthetic inputs. Immediate continuation includes failed prefixes and does not restore a certified equilibrium history. Residual labels overlap. Hybrid states are separate conditioning diagnostics without probabilities or causal interpretation.",
+  "failures_sha256": "ace1a643bbbecfd94a05c8bb651f13622489de606b8a02d221bd7d9c659a6fd3",
+  "local_sha256": {
+    "original.csv": "d75fc67898dfb1fbbe1ba2207c872f2ff8babed52950b289930202ba5535f01a",
+    "excess.csv": "1a3a67afb0eaf6e0c95fa6830af636e40e01e1838a5195f882f526bab58570f4",
+    "euler.csv": "8c39463735812f8234e6e2399246b44c2aad481d926c642da62d24c2cd03f8a2",
+    "decimal.csv": "cc398b46280bdfba64750868a54b489e645c7e04888f9075cfd35790aee493dd",
+    "successors.csv": "152dad48edb3a1987e3867c1f4fd8935f55394c6b26c8a0a417611d9699545bd",
+    "hybrids.csv": "9b4a6a11342e993346e22709d320013c8b9ff08744c070d682df027cf05f4482",
+    "prefix_detail.csv": "e95c6fdd10383a16436d7b987ae6fcd8d232ce8440650fd0a8e6d66f6d340847",
+    "hybrid_summary.csv": "84c2000310fc5b31684ddde204c5dbbb52d008a83f80f5d2d4b95fa1298c46ea",
+    "continuation_summary.csv": "e7aad8e30489c432e15ca02a45fed928fe2e137dac31133c8860b50cd98f670b"
+  }
+}

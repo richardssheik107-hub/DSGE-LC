@@ -1,0 +1,58 @@
+{
+  "basis": "Retrospective diagnosis of every R7C constant-sign history in domains, after seeing the failed h and main equations. Compare one additional period under the actual innovation law at fixed prefix lengths. Keep the original numerical result. No change of economic inputs, coefficients, decisions or validity criteria.",
+  "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "lengths": [
+    1,
+    12,
+    24,
+    28,
+    29,
+    30,
+    35,
+    48,
+    60,
+    68
+  ],
+  "draws": 16,
+  "months": 69,
+  "tolerance": 1e-8,
+  "settlement": 1e-12,
+  "decimal_digits": 60,
+  "counting": "The first k decisions follow one fixed four-dimensional sign vector. The next h=k decision is conditioned on each of the original 16 innovations. Evaluate all 16 subsequent branches from there. This gives exact immediate exposure under the specified conditional law at that point. It is not a recovery probability after many more periods. A path with previous failures is ever-failed even if its next decision passes.",
+  "conditioning": "For slack borrowing and collateral, gap_j=q-E[M_j] where M=beta*(c/c_next)^gamma. Compute gap with binary64 and again at high precision from the same represented inputs. Attribute drift and convexity using q-beta+beta*gamma*E[z]-beta*E[(1+z)^(-gamma)-1+gamma*z], z=c_next/c-1. The current consumption variation that would annul this scalar gap holding q and all future consumptions fixed is c*((q/E[M])^(1/gamma)-1). It is diagnostic only and never used as a policy.",
+  "hybrid": "Replace coordinates only in separate diagnostic inputs at h=11,28,29,47,68 for each of the 16 histories. Eight subsets of exogenous (0:4), productive and contractual (4:11) and inherited financial (11:17) coordinates copied from the history. All others equal the common pre-innovation anchor. Recover the fourth inherited bond and third position by clearing. These mixtures need not be reachable. Even a valid mixed state cannot certify the original history or identify a channel effect.",
+  "hybrid_h": [
+    11,
+    28,
+    29,
+    47,
+    68
+  ],
+  "precision": "Recompute all E35 aggregations from given current and next controls at 60 decimal digits. At the first observed failure and terminal observation for each failing sign pair, evaluate the frozen polynomials entering E35 with 60 digit arithmetic. Fixed binary64 states including each successor and coefficients are treated as given inputs, not refitted. This isolates arithmetic error and does not test solution or state uncertainty. The local default produces binary64 for long double on Windows.",
+  "decimal_points": [
+    [
+      0,
+      34
+    ],
+    [
+      0,
+      68
+    ],
+    [
+      4,
+      29
+    ],
+    [
+      4,
+      68
+    ],
+    [
+      12,
+      62
+    ],
+    [
+      12,
+      68
+    ]
+  ]
+}
