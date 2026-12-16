@@ -1,0 +1,74 @@
+{
+  "input_commit": "544ad139660d22dc95dc9234e59bbafbfbf02c3b",
+  "input_evidence": "docs/validation/lc_phase1_measurement_20261216.json",
+  "includes_private_output_files": false,
+  "uses_licensed_inputs_locally": true,
+  "role": "Historical local run on the frozen observation and simulation files. No new parameter selection or estimation.",
+  "private_inputs": [
+    "LC_PHASE1_HOME/计算结果",
+    "LC_PHASE1_HOME/经营成本核对",
+    "LC_PHASE1_HOME/独立复算核验.csv",
+    "LC_PHASE1_HOME/来源原件 or LC_ARCHIVE",
+    "LC_PHASE1_HOME/补充核验/SMM_202408_brief.html",
+    "LC_PHASE1_HOME/补充核验/35月发布核对.csv"
+  ],
+  "instructions": [
+    "python -m pip install -r scripts/lc_phase1/requirements.txt",
+    "python scripts/lc_phase1/verify_release.py --folder local/lc_phase1",
+    "python scripts/lc_phase1/book_main.py --out local/phase1.xlsx",
+    "python scripts/lc_phase1/verify_book.py local/phase1.xlsx",
+    "pwsh -NoLogo -STA -File scripts/lc_phase1/review_book.ps1 -Xlsx local/phase1.xlsx -OutputPDF local/review.pdf -CheckCSV local/recalc.csv",
+    "python scripts/lc_phase1/verify_book.py local/phase1.xlsx --excel-log local/recalc.csv"
+  ],
+  "environment": "LC_PHASE1_HOME defaults to local/lc_phase1. Use new local output names. Desktop Excel and PowerShell 7 are only required for native recalculation and printing. Keep workbooks, adjacent CSV/JSON logs and printouts private.",
+  "reproduction": "The XLSX contains relative links. Saving into another directory changes relationship entries and SHA256. Compare sheets, data, formulas and links.",
+  "historical_local_check": {
+    "workbook_sha256": "cc6ceb2a8326f8833738aa343a62cb536b079c6c34dccfed2156f71bdfae2c4f",
+    "inputs": {
+      "result_files": 178,
+      "source_files": 244,
+      "supplemental_files": 2
+    },
+    "tabs": 15,
+    "formula_count": 515,
+    "links": {
+      "internal": 38,
+      "local": 52,
+      "https": 111
+    },
+    "external_web_content_rechecked": false,
+    "charts": 2,
+    "dates_checked": 35,
+    "incomplete_months": [
+      "2023-01",
+      "2024-02",
+      "2025-01"
+    ],
+    "native_excel": {
+      "excel_version": "16.0",
+      "formulas_recalculated": 515,
+      "max_abs_cache_error": 5.966285243630409e-10,
+      "months_exercised": 35,
+      "max_abs_scenario_error": 6.111804395914078e-10,
+      "simultaneous_input_changes": 7
+    }
+  },
+  "print_review": {
+    "export": "Microsoft Excel",
+    "pages": 15,
+    "pages_inspected": 15,
+    "formula_error_markers": 0,
+    "identical_renders_after_final_check": 15,
+    "render_width_px": 1300
+  },
+  "sha256_lf": {
+    "scripts/lc_phase1/book_activity.py": "67bf0f937e07e618965944ae261bc53069b63e05c50f967cc06346ba9adc9008",
+    "scripts/lc_phase1/book_check.py": "d2cb12d1760da7d1303c9c5d5185e9620496da011b6fade61754c1f92e531f28",
+    "scripts/lc_phase1/book_core.py": "44d4e697a062339ab86a81ef8c948b4bd6a3384865b4becab33f826f96aef06c",
+    "scripts/lc_phase1/book_costs.py": "14a06a0ab43de6528a829b95a3be7ae66e7edf9985e9b3c5dab96b3be96ee35a",
+    "scripts/lc_phase1/book_main.py": "771255eccbfddfe34395810c4b60187a344dae76dad3065cc542c424df00602a",
+    "scripts/lc_phase1/book_observation.py": "e178ea77ada1cc8b4c52430d9d266c77212dd1dcadae46babcfdfd9cfe4fcd2e",
+    "scripts/lc_phase1/review_book.ps1": "36251522752d9d636b6bd4b9066855f25358cde4f70492607040288aa3a06673",
+    "scripts/lc_phase1/verify_book.py": "9397aa20f1d16cabe696b820899dfe6747800ac901ded2d2f84fa57d255216e6"
+  }
+}
