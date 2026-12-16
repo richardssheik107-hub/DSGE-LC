@@ -1,0 +1,183 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_phase1/cost_tree.py": "15029ad5ecda508b5bd4b2947cb0fad1b66233a6c424a552defe8713ce432840",
+    "scripts/lc_phase1/cost_tree_design.json": "4fbf4ada5b1eabadf9cce7c4c98998601e4160edc5700982162943a72a944a9e",
+    "scripts/lc_phase1/verify_settled.py": "51f87df5e1213acb50b6b779f8ad080cf5a3e5e256563ef9b2e383acc8950678",
+    "scripts/lc_evidence/branch.py": "71ea3b7b33c5a5a814f1276327838a91e9d5c306767eaac2a4a4a0fa0f864727",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0"
+  },
+  "frozen": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "method": "Conditional means of both signs, one half their difference. Exact summation over sign combinations given this numerical approximation. Collateral histories share controls. A tight sign representative is used only after checking monotonic requirements and strict slack. Every parent has all 16 evaluated children.",
+  "checks": [
+    {
+      "h": 0,
+      "unique": 8,
+      "law_histories": 16,
+      "audited_parents": 8,
+      "continuation_branches": 128,
+      "complete": true,
+      "maximum": 2.246169916730878e-10,
+      "minima": {
+        "inventory_gap": 0.030025094166316824,
+        "collateral": 0.1933074422917608,
+        "next_collateral": 0.19309141144605332,
+        "capacity": 0.46596622275416516,
+        "investment": 0.013939974252197545,
+        "debt": 0.3971236260612552,
+        "consumption": 0.0019975928011363663,
+        "financial_wealth": 0.19992167889979648,
+        "future_wealth": 0.1996791133543845
+      },
+      "account": {
+        "E09": 6.23945339839338e-14,
+        "E25": 0.0,
+        "E06": 6.938893903907228e-18,
+        "E27": 5.608143320953485e-14,
+        "settlement": 2.198762005800603e-19,
+        "paired_control_gap": 0.0,
+        "scalar_audit_gap": 5.551115123125783e-17
+      },
+      "scalar_check": 8
+    },
+    {
+      "h": 1,
+      "unique": 64,
+      "law_histories": 256,
+      "audited_parents": 64,
+      "continuation_branches": 1024,
+      "complete": true,
+      "maximum": 3.6107461465206825e-10,
+      "minima": {
+        "inventory_gap": 0.029283529989788337,
+        "collateral": 0.19309141144605332,
+        "next_collateral": 0.1927564614416194,
+        "capacity": 0.4646428857834347,
+        "investment": 0.012131944460485489,
+        "debt": 0.3934864597996845,
+        "consumption": 0.0019944495190341114,
+        "financial_wealth": 0.1996791133543845,
+        "future_wealth": 0.1993352266511252
+      },
+      "account": {
+        "E09": 2.0339285811132868e-13,
+        "E25": 1.3877787807814457e-17,
+        "E06": 6.938893903907228e-18,
+        "E27": 1.6109624914958123e-13,
+        "settlement": 4.440892098500626e-19,
+        "paired_control_gap": 0.0,
+        "scalar_audit_gap": 5.551115123125783e-17
+      },
+      "scalar_check": 1
+    },
+    {
+      "h": 2,
+      "unique": 512,
+      "law_histories": 4096,
+      "audited_parents": 512,
+      "continuation_branches": 8192,
+      "complete": true,
+      "maximum": 3.8846204031273146e-10,
+      "minima": {
+        "inventory_gap": 0.028485605248416257,
+        "collateral": 0.19275646144161943,
+        "next_collateral": 0.19239165014251325,
+        "capacity": 0.4635980845056121,
+        "investment": 0.01120498602380521,
+        "debt": 0.39017248425372925,
+        "consumption": 0.0019908032632266572,
+        "financial_wealth": 0.1993352266511252,
+        "future_wealth": 0.19898098356556318
+      },
+      "account": {
+        "E09": 3.8813396940895473e-13,
+        "E25": 1.3877787807814457e-17,
+        "E06": 6.938893903907228e-18,
+        "E27": 4.1882432815720875e-13,
+        "settlement": 9.532305500492555e-19,
+        "paired_control_gap": 0.0,
+        "scalar_audit_gap": 1.1102230246251565e-16
+      },
+      "scalar_check": 2
+    },
+    {
+      "h": 3,
+      "unique": 4096,
+      "law_histories": 65536,
+      "audited_parents": 4096,
+      "continuation_branches": 65536,
+      "complete": true,
+      "maximum": 3.9875946988843225e-10,
+      "minima": {
+        "inventory_gap": 0.027730543100478067,
+        "collateral": 0.19239165014251325,
+        "next_collateral": 0.19199444129966362,
+        "capacity": 0.4602304106666545,
+        "investment": 0.010665016173702524,
+        "debt": 0.38695827406393934,
+        "consumption": 0.0019871120263098927,
+        "financial_wealth": 0.19898098356556318,
+        "future_wealth": 0.19860573081840052
+      },
+      "account": {
+        "E09": 7.306377725058155e-13,
+        "E25": 1.3877787807814457e-17,
+        "E06": 6.938893903907228e-18,
+        "E27": 7.449743787911581e-13,
+        "settlement": 1.3322676295501879e-18,
+        "paired_control_gap": 0.0,
+        "scalar_audit_gap": 1.1102230246251565e-16
+      },
+      "scalar_check": 16
+    }
+  ],
+  "tower_and_accounting": {
+    "demand": {
+      "price": 2.843287671278061e-14,
+      "quantity": 4.163336342344337e-17,
+      "procurement": 0.0,
+      "bring_online": 3.469446951953614e-18,
+      "basis": 1.2685165418080402e-16,
+      "pricing": 8.868773770931426e-17,
+      "tower": 0.0,
+      "positions": 6.938893903907228e-18,
+      "cost": 6.261267546103788e-18,
+      "logshock": 0.0
+    },
+    "cost": {
+      "price": 1.194552269601079e-14,
+      "quantity": 2.7755575615628914e-17,
+      "procurement": 0.0,
+      "bring_online": 1.0245710529988017e-17,
+      "basis": 8.7847481025638e-17,
+      "pricing": 1.6910843385342655e-16,
+      "tower": 0.0,
+      "positions": 6.938893903907228e-18,
+      "cost": 8.809142651444724e-18,
+      "logshock": 8.673617379884035e-19
+    }
+  },
+  "failed": 0,
+  "finite_pass": true,
+  "failure_digest": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "unseen_histories_claimed": false,
+  "parameter_inference": false,
+  "global_claim": false,
+  "interpretation": "Quantity, price, investment and risk decompositions are accounting equalities within a single equilibrium approximation. Nominal residual tolerance does not bound the approximation error of any variable. No isolated causal effects.",
+  "local_sha256": {
+    "全树条件均值.csv": "18e4ad041eb93ae6104de4f4366c059bf4afc0e81ec13f3e7783ac38d6442426",
+    "分支核算.csv": "aee7042a49560259db3a71d29811728ae9c5cd2e7e8eabb8a0a32f8258fd8d44"
+  }
+}
