@@ -1,0 +1,24 @@
+{
+  "base_commit": "4fefa272b4d39dedfac07037f85914e0138015a5",
+  "scope": "Within the strict 35-month panel only. Use consecutive observed levels at actual publication dates. This extension was designed after seeing the holiday sensitivity.",
+  "unit": "A single cumulative log contrast for each observed endpoint. No change divided between missing months, no monthly interpolation, no rescaling or change in 34 targets.",
+  "calendar": "Basket and relative-price observation rows connect only complete original endpoint months. Use the later of their publication dates and CPI dates for a real input contrast. Relative-price dates exclude the common CPI. Do not add the following report's derived prices.",
+  "noise": "Same endpoint-level errors. Shared intermediate levels cancel. Preserve the cross-covariance across contrasts and every other signal.",
+  "reference": "spring_signal_design.json",
+  "tolerance": 1e-9,
+  "mc": {
+    "n": 48000,
+    "seed": 20261226,
+    "plan": "PQM_round",
+    "cutoff": "15",
+    "lag": 0,
+    "form": "substitution",
+    "gamma": [
+      0,
+      0.75,
+      1
+    ],
+    "max_abs_z": 7
+  },
+  "empirical_estimation": false
+}

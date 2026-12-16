@@ -292,6 +292,15 @@
     "build_interactive_review": "python scripts/lc_phase1/review.py --out local/phase1_review.html",
     "release_calendar": "docs/validation/lc_phase1_calendar_20261216.json",
     "public_cutoff_check": "python scripts/lc_phase1/release_clock.py",
+    "observed_endpoints": {
+      "record": "docs/validation/lc_phase1_endpoint_audit_20261216.json",
+      "check": "python scripts/lc_phase1/endpoint.py",
+      "replay": "python scripts/lc_phase1/endpoint.py --synthetic local/phase1_synthetic --out local/phase1_endpoint",
+      "single_month_changes": 28,
+      "two_month_totals": 3,
+      "inserted_months": 0,
+      "fitted_to_market_data": false
+    },
     "spring_festival_sensitivity": {
       "check": "python scripts/lc_phase1/spring_calendar.py",
       "source": "references/lc_phase1_spring_20261216.json",
