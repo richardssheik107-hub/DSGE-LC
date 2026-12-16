@@ -1,0 +1,399 @@
+{
+  "build": {
+    "model": "LC_DSGE_EQCHAIN_20261126",
+    "formula": "slack branch, inverse effective capacity, settlement adjusted wealth",
+    "real_order": 7,
+    "position_order": 6,
+    "sigma": 0.01,
+    "parameters_changed": 0,
+    "valuation_passes": 2,
+    "loaded_history_for_fitting": false,
+    "angular_approximation": false,
+    "policy_sha256": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+    "sha256_lf": {
+      "model/dsge/__init__.py": "01b7e48e2008200ca51cb4b4b7407fe55316c959d90c3c5f3deb03ac3ca26cfb",
+      "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+      "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+      "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+      "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+      "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+      "model/dsge/shock_audit.py": "e6c64ac9dc3710b6d316782f600cac43cd1a4d97b1b52885c668efb257f0576c",
+      "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+      "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+      "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+      "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+      "scripts/lc_phase1/higher_order.py": "1920f8ae24edac69ce67e38f7631fd1988ea7cc501369a872060f8cf74a23ed1",
+      "scripts/lc_phase1/higher_order_design.json": "2722425f70accc142fd753fd6586abfca655882297577e98322682774ae5ce9d",
+      "scripts/lc_phase1/check_higher_order.py": "06d56e8d8433927f10908f44a9a453fe7901800007ffc5460dbe44f7543ef020",
+      "scripts/lc_phase1/settled_design.json": "3e2231932f5b831182b3ab2776bccf6812dae7b2f619fb27f15e9cb9d2254aae",
+      "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+      "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+      "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d"
+    },
+    "solver": [
+      {
+        "degree": 2,
+        "linear_solve_error": 8.673617379884035e-18,
+        "wrong_parity": 4.106980843639273e-18,
+        "portfolio_parity": 1.0190127790520133e-20,
+        "largest_control": 0.01097034280367312,
+        "largest_position": 0.0038576225281368587
+      },
+      {
+        "degree": 3,
+        "linear_solve_error": 3.7947076036992655e-19,
+        "wrong_parity": 7.05841848358748e-19,
+        "portfolio_parity": 2.799489839373094e-21,
+        "largest_control": 0.0012088699474572492,
+        "largest_position": 0.00027179438983918313
+      },
+      {
+        "degree": 4,
+        "linear_solve_error": 2.710505431213761e-20,
+        "wrong_parity": 2.6332642547204738e-20,
+        "portfolio_parity": 5.650146119445899e-22,
+        "largest_control": 0.00015261736231460501,
+        "largest_position": 6.2515937401375685e-06
+      },
+      {
+        "degree": 5,
+        "linear_solve_error": 6.776263578034403e-21,
+        "wrong_parity": 9.04510483036741e-21,
+        "portfolio_parity": 1.0350188777632815e-22,
+        "largest_control": 2.9922106194620272e-05,
+        "largest_position": 7.77136592582238e-07
+      },
+      {
+        "degree": 6,
+        "linear_solve_error": 8.470329472543003e-22,
+        "wrong_parity": 3.150774608852329e-21,
+        "portfolio_parity": 5.2013411884330446e-23,
+        "largest_control": 4.013208773966596e-06,
+        "largest_position": 2.1594207709808735e-07
+      },
+      {
+        "degree": 7,
+        "linear_solve_error": 1.0587911840678754e-22,
+        "wrong_parity": 1.441549358162584e-21,
+        "portfolio_parity": 9.990973752507879e-24,
+        "largest_control": 5.071884357537164e-07,
+        "largest_position": 3.683707085295995e-08
+      }
+    ],
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "validation": {
+    "policy_sha256": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+    "prior_failures_sha256": "0f5a313309268013e2ce0175a797b510bccfadf79313020b4009d961c5794de5",
+    "prior_states_sha256_lf": "179491055ca274d04e9995e399da95909c246442990eb4b699cbb017fcb74040",
+    "original_states_reconciled": true,
+    "evaluated_states": 7062,
+    "distinct_samples": false,
+    "largest_raw_residual": 6.741637470497608e-09,
+    "failures": 0,
+    "threshold": 1e-08,
+    "spectral_radius": 0.9999912613130167,
+    "branches": 16,
+    "sampled_gate": true,
+    "scope": "Finite overlapping probes at synthetic defaults only. No global or empirical claim.",
+    "price_and_wealth_rule": "Two fixed settlement iterations. Same rule at every current and successor state.",
+    "validation_sha256_lf": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "output_sha256": {
+      "campaign_cases.csv": "e4f652999fa4e07b23d4c9854ac78cc3b49b1401969b9d34acd2a7ffe27a8b12",
+      "campaign_equations.json": "e1e0dddfcc75d3c24b3bf4cab43a85e5016cd51cace4f6afcca2881af0009d69",
+      "campaign_failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "new_cases.csv": "aaa17ed6204726b537f610f80fe6e87995e409b8bc3367687a5e1b575a98c100",
+      "new_equations.json": "7db3e9cb83c8c544ea44913ccdfcecd5a713d9a8d23eeb7d8905d280db78720e",
+      "new_failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rejected_cases.csv": "ad38fbd3b7ba1b27bb169bd27bb83d28856a83cbb22109b8ff8b412f43ea83b6",
+      "rejected_equations.json": "aebee761f99b22c537fd1a7cc1bc30ae5c970fb7d67b8f061adf05b81c6a109d",
+      "rejected_failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "reports": {
+      "campaign": {
+        "n": 2839,
+        "failed": 0,
+        "domain": 0,
+        "raw_peak": 1.9273106444117616e-09,
+        "maximum_settlement_gap": 3.2469686661595887e-18,
+        "minimum": {
+          "production": 0.21317014373290694,
+          "investment": 0.007984346672926817,
+          "consumption": 0.0019458831110594052,
+          "capacity": 0.4276847135607572,
+          "inventory_gap": 0.027230447464059337,
+          "debt": 0.3770597888960437,
+          "collateral": 0.18845336497310636,
+          "financial_wealth": 0.19478256027109075,
+          "successor_wealth": 0.19453815685275913,
+          "spot_variance": 2.4918123472201587e-06
+        },
+        "groups": {
+          "axis": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.495448540671077e-10
+          },
+          "old_box": {
+            "n": 64,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.486264775811378e-10
+          },
+          "fresh_box": {
+            "n": 128,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.508530298570236e-10
+          },
+          "linear_z_omega": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.385698553794782e-10
+          },
+          "linear_z_m": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.461899821312954e-10
+          },
+          "linear_z_pj": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.935193447825782e-10
+          },
+          "linear_z_kappa": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.459082075276456e-10
+          },
+          "old_path": {
+            "n": 120,
+            "failed": 0,
+            "domain": 0,
+            "peak": 1.1699435864542806e-09
+          },
+          "fresh_path": {
+            "n": 560,
+            "failed": 0,
+            "domain": 0,
+            "peak": 1.9273106444117616e-09
+          },
+          "child": {
+            "n": 1792,
+            "failed": 0,
+            "domain": 0,
+            "peak": 1.3076874028072893e-09
+          }
+        },
+        "conditions": 431,
+        "largest_conditions": {
+          "E35.bond_euler_WID[1]": 1.9273106444117616e-09,
+          "E35.bond_euler_F": 1.1101721764106287e-09,
+          "E15.construction_envelope_0": 7.22435000710675e-10,
+          "E14.ramp_envelope_1": 7.219046471718116e-10,
+          "E14.mature_envelope": 7.218206587999987e-10,
+          "E14.ramp_envelope_0": 7.162166415497495e-10,
+          "E15.construction_envelope_1": 6.979886668645463e-10,
+          "E16.investment.dual_violation": 4.749480253529725e-10,
+          "E38.final_resources_redundant_audit": 1.0357088797707803e-10,
+          "E33.budget_F": 1.0353985378764533e-10,
+          "E35.bond_euler_WID[0]": 7.317146888397019e-11,
+          "E35.bond_euler_WID[2]": 3.9037217902659904e-11
+        },
+        "first_failures": {},
+        "direct_reference_comparisons": 15,
+        "maximum_scalar_difference": 2.220446049250313e-16,
+        "all_passed": true
+      },
+      "rejected": {
+        "n": 2823,
+        "failed": 0,
+        "domain": 0,
+        "raw_peak": 1.927279558167072e-09,
+        "maximum_settlement_gap": 3.2721221565612524e-18,
+        "minimum": {
+          "production": 0.2131701769891901,
+          "investment": 0.007984774333478741,
+          "consumption": 0.0019458831110594052,
+          "capacity": 0.42768566605081504,
+          "inventory_gap": 0.02723046338579682,
+          "debt": 0.37706077069254373,
+          "collateral": 0.18845336497310636,
+          "financial_wealth": 0.19478256027109075,
+          "successor_wealth": 0.19453815685275913,
+          "spot_variance": 2.4918127601211877e-06
+        },
+        "groups": {
+          "exact_Q4_axis": {
+            "n": 32,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.493048238491838e-10
+          },
+          "exact_Q4_old_box": {
+            "n": 62,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.486264775811378e-10
+          },
+          "exact_Q4_fresh_box": {
+            "n": 127,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.508530298570236e-10
+          },
+          "exact_Q4_linear_z_omega": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.385698553794782e-10
+          },
+          "exact_Q4_linear_z_m": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.461899821312954e-10
+          },
+          "exact_Q4_linear_z_pj": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.935193447825782e-10
+          },
+          "exact_Q4_linear_z_kappa": {
+            "n": 35,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.459082075276456e-10
+          },
+          "exact_Q4_old_path": {
+            "n": 120,
+            "failed": 0,
+            "domain": 0,
+            "peak": 1.1699816671040253e-09
+          },
+          "exact_Q4_fresh_path": {
+            "n": 560,
+            "failed": 0,
+            "domain": 0,
+            "peak": 1.927279558167072e-09
+          },
+          "exact_Q4_child": {
+            "n": 1782,
+            "failed": 0,
+            "domain": 0,
+            "peak": 1.3076650873244944e-09
+          }
+        },
+        "conditions": 431,
+        "largest_conditions": {
+          "E35.bond_euler_WID[1]": 1.927279558167072e-09,
+          "E35.bond_euler_F": 1.109935587884081e-09,
+          "E15.construction_envelope_0": 7.224226772351017e-10,
+          "E14.ramp_envelope_1": 7.218922126739358e-10,
+          "E14.mature_envelope": 7.218081687909716e-10,
+          "E14.ramp_envelope_0": 7.162043735853274e-10,
+          "E15.construction_envelope_1": 6.979765654335779e-10,
+          "E16.investment.dual_violation": 4.749400317471952e-10,
+          "E38.final_resources_redundant_audit": 1.0354872514994895e-10,
+          "E33.budget_F": 1.0351754822530024e-10,
+          "E35.bond_euler_WID[0]": 7.316958150482833e-11,
+          "E35.bond_euler_WID[2]": 3.903610767963528e-11
+        },
+        "first_failures": {},
+        "direct_reference_comparisons": 15,
+        "maximum_scalar_difference": 2.220446049250313e-16,
+        "all_passed": true
+      },
+      "new": {
+        "n": 1400,
+        "failed": 0,
+        "domain": 0,
+        "raw_peak": 6.741637470497608e-09,
+        "maximum_settlement_gap": 3.645955065634254e-18,
+        "minimum": {
+          "production": 0.21177842880429842,
+          "investment": 0.008364564618343673,
+          "consumption": 0.0019466854707566477,
+          "capacity": 0.42769617012855676,
+          "inventory_gap": 0.027087470307268546,
+          "debt": 0.3788382766590124,
+          "collateral": 0.18822068115718332,
+          "financial_wealth": 0.19455419281873973,
+          "successor_wealth": 0.19455419281873973,
+          "spot_variance": 2.476922165614308e-06
+        },
+        "groups": {
+          "new_box": {
+            "n": 128,
+            "failed": 0,
+            "domain": 0,
+            "peak": 5.5716475877432e-10
+          },
+          "new_path": {
+            "n": 280,
+            "failed": 0,
+            "domain": 0,
+            "peak": 1.3692033062895348e-09
+          },
+          "new_child": {
+            "n": 512,
+            "failed": 0,
+            "domain": 0,
+            "peak": 1.4872806319843335e-09
+          },
+          "new_long": {
+            "n": 480,
+            "failed": 0,
+            "domain": 0,
+            "peak": 6.741637470497608e-09
+          }
+        },
+        "conditions": 431,
+        "largest_conditions": {
+          "E35.bond_euler_WID[1]": 6.741637470497608e-09,
+          "E35.bond_euler_F": 3.502281020750786e-09,
+          "E14.mature_envelope": 2.2052447090636917e-09,
+          "E14.ramp_envelope_1": 2.2033248003872075e-09,
+          "E14.ramp_envelope_0": 2.1760339086185354e-09,
+          "E15.construction_envelope_0": 2.1723865484268856e-09,
+          "E15.construction_envelope_1": 2.0945818968165497e-09,
+          "E16.investment.dual_violation": 8.327097344995593e-10,
+          "E33.budget_F": 3.5646558391145243e-10,
+          "E38.final_resources_redundant_audit": 3.5510241275238386e-10,
+          "E35.bond_euler_WID[0]": 1.4936085701577895e-10,
+          "E35.bond_euler_WID[2]": 1.0863354660273217e-10
+        },
+        "first_failures": {},
+        "direct_reference_comparisons": 8,
+        "maximum_scalar_difference": 3.3306690738754696e-16,
+        "all_passed": true
+      }
+    },
+    "history_fitted": false,
+    "stationary_distribution_proved": false,
+    "global_or_invariant_domain_proved": false,
+    "previous_rejections_retained": true
+  },
+  "verification_sha256_lf": "51f87df5e1213acb50b6b779f8ad080cf5a3e5e256563ef9b2e383acc8950678",
+  "commands": [
+    "python scripts/lc_phase1/solve_settled.py --out local/lc_settled/policies",
+    "python scripts/lc_phase1/check_settled.py --frozen local/lc_settled/policies --out local/lc_settled/validation",
+    "python scripts/lc_phase1/verify_settled.py --folder local/lc_settled"
+  ],
+  "prior_data": "All 2823 rejected states from the original Q4 run, no choices supplied. Pass --previous local/lc_q4/validation/0.01/failures.jsonl for a byte-specific cross-check.",
+  "sector": "Operating cost and production decisions at synthetic monthly model defaults.",
+  "scope": "Finite paths and checkpoints on the zero-inventory branch. No fit to the industry data. The older policies and results are retained.",
+  "state_transform": "Use an inverse effective capacity coordinate and adjust each owner wealth by the realized futures settlement. The original full state enters the budgets and constraints.",
+  "chronology": "Q4 cases are known diagnostic inputs, not a blind evaluation. Additional paths were fixed before formal checking. No sampling-based fitting.",
+  "coefficient_method": "Ordinary monomial arithmetic, symmetric innovation moments and triangular solving by powers of the common scale. Original 16 branches in verification.",
+  "model_equations_modified": false,
+  "previous_linear_signal_experiments_reinterpreted": false
+}

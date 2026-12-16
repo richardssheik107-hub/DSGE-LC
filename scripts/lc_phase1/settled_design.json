@@ -1,0 +1,48 @@
+{
+  "base": "26b11c35adc7ea09783a5c017011e5ddfb9bef98",
+  "current_policy": "separate reduced-coordinate Taylor diagnostic",
+  "scale": 0.01,
+  "min_real_order": 7,
+  "degree_h_offset": -1,
+  "first_gate": "All 2839 Q4 rules rerun on the candidate, then every exact rejected Q4 state, separately. Counts overlap.",
+  "tolerance": 1e-8,
+  "spectral_limit": 1.00002,
+  "settlement_error_limit": 1e-12,
+  "prior_failures": 2823,
+  "firmly_positive_slacks": true,
+  "additional_panel": {
+    "holdout_seed": 2026121801,
+    "holdout_n": 128,
+    "half_width": 1,
+    "path_seeds": [
+      2026121802,
+      2026121803,
+      2026121804,
+      2026121805,
+      2026121806,
+      2026121807,
+      2026121808,
+      2026121809
+    ],
+    "periods": 35,
+    "checkpoints": [
+      0,
+      11,
+      23,
+      34
+    ],
+    "initial": "independent predetermined perturbations within half a baseline coordinate plus exact sign innovations at month 0",
+    "successor_evaluation": "enumerate 16; at each selected child also re-evaluate the full 16-sign kernel",
+    "longer_seeds": [
+      2026121810,
+      2026121811,
+      2026121812,
+      2026121813
+    ],
+    "longer_months": 120,
+    "longer_start": "leading-holdings anchor before first innovations"
+  },
+  "classify": "Report each stratum. Do not ignore errors, clip, refit or change input parameters. Only finite checks.",
+  "no_sample_fit": true,
+  "prior_policy_retained": true
+}
