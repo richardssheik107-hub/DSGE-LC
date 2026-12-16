@@ -1,0 +1,46 @@
+{
+  "scope": "Predefined measurement exercise for E05 and E25 under inherited closure. The observed cumulative net flow in the last-before-month-end series has been inspected. No refitting, data substitution in the economic model, or selection by fit.",
+  "origin": "2023-06",
+  "start": "2023-07",
+  "windows": {
+    "book_overlap": "2024-12",
+    "un_overlap": "2024-12",
+    "book": "2025-08",
+    "plus_rounded": "2025-09"
+  },
+  "production": [
+    "book",
+    "case"
+  ],
+  "snapshots": [
+    "previous",
+    "closest"
+  ],
+  "decay": {
+    "lossless": [
+      1,
+      1
+    ],
+    "reported": [
+      0.99,
+      1
+    ],
+    "same_survival": [
+      0.99,
+      0.99
+    ]
+  },
+  "caps": [
+    "total",
+    "smelter",
+    "zero",
+    "initial_only"
+  ],
+  "units": "All internal flows and stocks in tonnes of lithium carbonate. Production and net imports are monthly. S is the last weekly survey in the month, or closest available weekly survey to month end with ties resolved to the past. No interpolation. Observation dates do not ensure publication. Neither full stock coverage nor ownership is guaranteed.",
+  "sources": "Independent official UN world comparisons use both imports and exports, July 2023 to December 2024 including estimated net weights. Other series use the earlier trade workbook, adding only the separate rounded September 2025 release in plus_rounded. Flow Q variants use book and case definitions and construct apparent use with the same Q. Changes of K, C and prices are not needed for the necessary quantity test.",
+  "calculation": "Apparent A=Q+N+g*S_prev-S with g the survey survival scenario. This A is constructed. E25 would imply domestic use R=Q+a*I_prev-I for unknown privately controlled bounded stock 0<=I<=U. Check R=A then relax to constant R=theta*A or a band |R-theta*A|<=r*A. Zero cap is the tested slack branch. Smelter and total cap are conditional mapping assumptions. Initial_only removes every later upper cap. No positive stock is imposed.",
+  "certificate": "For each interval i+1..j, use sums weighted by a^(j-t). Write q, d for weighted production and apparent use. Lower bound l=max (q-U_j)/d and upper bound u=min (q+a^(j-i)*U_i)/d, ignoring infinite endpoints. Reachable stocks are intervals by induction. Intersection with each current [0,U_j] requires and suffices for every interval inequality. Thus equality to A needs l<=1<=u. A constant fraction requires [l,u] intersect [0,1]. For a time-varying fraction in [0,1] require l<=1 and u>=0, then the smallest possible half width about some constant is max(0,(l-u)/2) and about 1 is max(0,1-u). Report null when even the unrestricted fraction is impossible. Independently verify by linear programs. The symmetric discrepancy allows R±e*A without a share interpretation.",
+  "cumulative": "With a=g=1, I0 required for R=A is at least max(0,max_j sum_(1:j)(A-Q)), independent of future upper bounds. When I0<=S0 and cumulative imports exceed current reported S, E25 cannot accommodate that apparent-use construction. For general a>0, discount the prefix deficit by a^(-t). Adjustments are changes in units or model coverage that would be needed under this bridge, not re-estimated errors, imported shares or demand shocks.",
+  "independence": "Rows (Q,N,S0..ST,A) obey T exact linear identities when A is mechanically constructed. Including A as an additional independent series would double count information.",
+  "tolerance": 1e-8
+}
