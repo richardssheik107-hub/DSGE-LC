@@ -1,0 +1,57 @@
+{
+  "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "rule": "R7C unchanged at fixed synthetic scale. No histories or estimation from observed data.",
+  "months": 35,
+  "seed": 2026121690,
+  "blocks_per_date": 6,
+  "targets": [
+    "z_omega",
+    "z_m"
+  ],
+  "arms": [
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "strata": "For each target date and block, enumerate the four combinations of investment and collateral innovations at that date. For each such row draw an independent prefix and suffix, common to all four arms. Every calendar month is a target. No mutually exclusive shock labels.",
+  "sampling": "One separate random stream from SeedSequence([seed,t]) per month. Keep the original budget, feasibility checks, all 16 next decisions at every point and every failure. Same initial portfolio as sample_scope.json. No statistical screening.",
+  "scoring": "Use equal-weight sign accuracy for each target, plus joint sign accuracy. Compare the fixed finite best linear projection with the single-sign oracle given all other innovations. The oracle integrates hypothetical Gaussian measurement errors. Model months through t, t+1, t+3 and the full 35-month record. Period-end data availability is hypothetical. Equal date weights. All other parameters treated as known. Analytic integration conditional on each path. Never estimate actual historical shock signs.",
+  "horizons": [
+    0,
+    1,
+    3,
+    34
+  ],
+  "designs": [
+    "P",
+    "PQ",
+    "PQB",
+    "PQM",
+    "PQBM",
+    "complete_M",
+    "precise_M",
+    "precise_Q",
+    "precise_P",
+    "precise_B",
+    "ignore_price",
+    "unit_M",
+    "noisy_M",
+    "smaller_link"
+  ],
+  "precision_factor": 0.25,
+  "definition": "Base masks and level errors from recovery_scope.json. Complete_M adds the four synthetic missing input levels. Precise cases divide one channel's level noise by four. Ignore_price uses a zero feedback instead of 0.5 in the classifier alone. Unit_M sets true feedback to zero with unit exposure and the baseline noise. Noisy_M doubles its noise. Smaller_link halves its exposure. All auxiliary designs retain PQBM.",
+  "uncertainty": "Monte Carlo standard errors across six independent four-stratum block means within each calendar month, propagated through the equally weighted average over all dates. Report score ties and uncertainty about an accuracy difference using the paired differences. No parameter confidence intervals. No claim of real-time availability, or a nonlinear posterior."
+}

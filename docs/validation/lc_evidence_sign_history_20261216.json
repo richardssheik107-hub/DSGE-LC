@@ -1,0 +1,1468 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "scripts/lc_evidence/sign_scope.json": "f24a8dda33278f7314add61be863df3e3a28ef71eb52dc04701a627346dd3e79",
+    "scripts/lc_evidence/sign_history.py": "98076585a5fc9b0832addb75431193da0cf075e84e9110aaeadac0c2cb2ad909"
+  },
+  "design": {
+    "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+    "rule": "R7C unchanged at fixed synthetic scale. No histories or estimation from observed data.",
+    "months": 35,
+    "seed": 2026121690,
+    "blocks_per_date": 6,
+    "targets": [
+      "z_omega",
+      "z_m"
+    ],
+    "arms": [
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "strata": "For each target date and block, enumerate the four combinations of investment and collateral innovations at that date. For each such row draw an independent prefix and suffix, common to all four arms. Every calendar month is a target. No mutually exclusive shock labels.",
+    "sampling": "One separate random stream from SeedSequence([seed,t]) per month. Keep the original budget, feasibility checks, all 16 next decisions at every point and every failure. Same initial portfolio as sample_scope.json. No statistical screening.",
+    "scoring": "Use equal-weight sign accuracy for each target, plus joint sign accuracy. Compare the fixed finite best linear projection with the single-sign oracle given all other innovations. The oracle integrates hypothetical Gaussian measurement errors. Model months through t, t+1, t+3 and the full 35-month record. Period-end data availability is hypothetical. Equal date weights. All other parameters treated as known. Analytic integration conditional on each path. Never estimate actual historical shock signs.",
+    "horizons": [
+      0,
+      1,
+      3,
+      34
+    ],
+    "designs": [
+      "P",
+      "PQ",
+      "PQB",
+      "PQM",
+      "PQBM",
+      "complete_M",
+      "precise_M",
+      "precise_Q",
+      "precise_P",
+      "precise_B",
+      "ignore_price",
+      "unit_M",
+      "noisy_M",
+      "smaller_link"
+    ],
+    "precision_factor": 0.25,
+    "definition": "Base masks and level errors from recovery_scope.json. Complete_M adds the four synthetic missing input levels. Precise cases divide one channel's level noise by four. Ignore_price uses a zero feedback instead of 0.5 in the classifier alone. Unit_M sets true feedback to zero with unit exposure and the baseline noise. Noisy_M doubles its noise. Smaller_link halves its exposure. All auxiliary designs retain PQBM.",
+    "uncertainty": "Monte Carlo standard errors across six independent four-stratum block means within each calendar month, propagated through the equally weighted average over all dates. Report score ties and uncertainty about an accuracy difference using the paired differences. No parameter confidence intervals. No claim of real-time availability, or a nonlinear posterior."
+  },
+  "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "parts": {
+    "split0": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+        "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+        "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+        "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+        "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+        "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+        "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+        "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+        "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+        "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+        "scripts/lc_evidence/sign_scope.json": "f24a8dda33278f7314add61be863df3e3a28ef71eb52dc04701a627346dd3e79",
+        "scripts/lc_evidence/sign_history.py": "98076585a5fc9b0832addb75431193da0cf075e84e9110aaeadac0c2cb2ad909"
+      },
+      "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+      "index": 0,
+      "times": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "failures_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "trajectories": 672,
+      "dates": [
+        {
+          "t": 0,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 1.2537808569135223e-09,
+          "max_settlement": 3.50414142147315e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.02737203397414323,
+            "capacity": 0.4254095248009775,
+            "collateral": 0.19024840387279887,
+            "wealth": 0.19672196259014252,
+            "next_wealth": 0.19667304845138375,
+            "debt": 0.37094722774041405,
+            "consumption": 0.0019661451489633858,
+            "J": 0.0075544664372913595
+          },
+          "range_cI_rel": [
+            -0.10467509771662786,
+            0.08028342764768759
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 5,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 1.0337777300861717e-09,
+          "max_settlement": 3.445973974919303e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.02749669717527492,
+            "capacity": 0.431865312399636,
+            "collateral": 0.18950512242856565,
+            "wealth": 0.19609076686525698,
+            "next_wealth": 0.19595962727976,
+            "debt": 0.3750958259201985,
+            "consumption": 0.001962072822953711,
+            "J": 0.008406787186462117
+          },
+          "range_cI_rel": [
+            -0.07810557826912623,
+            0.08799024346343409
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 10,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 9.908373010958371e-10,
+          "max_settlement": 5.748873599387139e-18,
+          "checks": 16,
+          "max_independent": 1.1102230246251565e-16,
+          "minima": {
+            "inventory_gap": 0.028071179597772056,
+            "capacity": 0.42348624978914484,
+            "collateral": 0.18935178197504937,
+            "wealth": 0.19584470021967837,
+            "next_wealth": 0.19582437766798103,
+            "debt": 0.3784724972214222,
+            "consumption": 0.001959657853366648,
+            "J": 0.008254113082524238
+          },
+          "range_cI_rel": [
+            -0.0687277213708597,
+            0.14536557007457285
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 15,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 6.12312534009618e-10,
+          "max_settlement": 3.369917192519445e-18,
+          "checks": 16,
+          "max_independent": 1.1102749053931759e-16,
+          "minima": {
+            "inventory_gap": 0.027387722280110882,
+            "capacity": 0.4304351505983165,
+            "collateral": 0.19013161919547186,
+            "wealth": 0.1965626605236536,
+            "next_wealth": 0.1965626605236536,
+            "debt": 0.3759267859784421,
+            "consumption": 0.001966938976872987,
+            "J": 0.008410317645808988
+          },
+          "range_cI_rel": [
+            -0.07684117050895634,
+            0.09722043419116888
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 20,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 7.122652467828061e-10,
+          "max_settlement": 3.4382219293860316e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027840388795145166,
+            "capacity": 0.42758876828796843,
+            "collateral": 0.19051806602055743,
+            "wealth": 0.19685043463958785,
+            "next_wealth": 0.19672269082653004,
+            "debt": 0.37555838885844706,
+            "consumption": 0.0019681763776257886,
+            "J": 0.007911986977557166
+          },
+          "range_cI_rel": [
+            -0.09340102239102865,
+            0.12524234690536762
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 25,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 9.840777082104069e-10,
+          "max_settlement": 3.5423053379446405e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027692579898258574,
+            "capacity": 0.42803436819950536,
+            "collateral": 0.19046151960430524,
+            "wealth": 0.19702358763556513,
+            "next_wealth": 0.19689328332605022,
+            "debt": 0.37641134805775733,
+            "consumption": 0.0019705251606470524,
+            "J": 0.008690796019214528
+          },
+          "range_cI_rel": [
+            -0.0656542603615431,
+            0.09495622205797116
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 30,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 1.6275625291939377e-09,
+          "max_settlement": 3.513248719722029e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027817440061262633,
+            "capacity": 0.432042085064582,
+            "collateral": 0.1897871382404607,
+            "wealth": 0.1963895762080168,
+            "next_wealth": 0.19635465812182715,
+            "debt": 0.367350492832087,
+            "consumption": 0.0019653818100220295,
+            "J": 0.008207775168438099
+          },
+          "range_cI_rel": [
+            -0.11850610043874688,
+            0.09088121618558431
+          ],
+          "finite_gate": true
+        }
+      ],
+      "visited": 23520,
+      "planned": 23520,
+      "domain": 0,
+      "failures": 0,
+      "failed_histories": 0,
+      "earliest_h": null,
+      "by_worst": {},
+      "max_raw": 1.6275625291939377e-09,
+      "max_settlement": 5.748873599387139e-18,
+      "checks": 112,
+      "max_independent": 2.220446049250313e-16,
+      "minima": {
+        "inventory_gap": 0.02737203397414323,
+        "capacity": 0.42348624978914484,
+        "collateral": 0.18935178197504937,
+        "wealth": 0.19584470021967837,
+        "next_wealth": 0.19582437766798103,
+        "debt": 0.367350492832087,
+        "consumption": 0.001959657853366648,
+        "J": 0.0075544664372913595
+      },
+      "range_cI_rel": [
+        -0.11850610043874688,
+        0.14536557007457285
+      ],
+      "finite_gate": true,
+      "local_sha256": {
+        "history.csv": "e6695798d6382a25a844db48cdba4f31d0d0c13bb9a5be77542988305749b660"
+      }
+    },
+    "split1": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+        "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+        "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+        "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+        "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+        "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+        "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+        "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+        "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+        "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+        "scripts/lc_evidence/sign_scope.json": "f24a8dda33278f7314add61be863df3e3a28ef71eb52dc04701a627346dd3e79",
+        "scripts/lc_evidence/sign_history.py": "98076585a5fc9b0832addb75431193da0cf075e84e9110aaeadac0c2cb2ad909"
+      },
+      "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+      "index": 1,
+      "times": [
+        1,
+        6,
+        11,
+        16,
+        21,
+        26,
+        31
+      ],
+      "failures_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "trajectories": 672,
+      "dates": [
+        {
+          "t": 1,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.088714142928666e-10,
+          "max_settlement": 3.4052621833424725e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027045413864714818,
+            "capacity": 0.4321424414447177,
+            "collateral": 0.19068802470088608,
+            "wealth": 0.19741916241088925,
+            "next_wealth": 0.19726666265603848,
+            "debt": 0.36610113975349257,
+            "consumption": 0.0019749065912364654,
+            "J": 0.008378367675485663
+          },
+          "range_cI_rel": [
+            -0.11254957474147409,
+            0.09326904008042392
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 6,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.412973651061861e-10,
+          "max_settlement": 3.829402073218802e-18,
+          "checks": 16,
+          "max_independent": 2.2206249849604206e-16,
+          "minima": {
+            "inventory_gap": 0.027795906365852274,
+            "capacity": 0.43500733829413457,
+            "collateral": 0.19061225636254217,
+            "wealth": 0.1972427420182778,
+            "next_wealth": 0.19721272469406945,
+            "debt": 0.3701784223194783,
+            "consumption": 0.0019721786068661513,
+            "J": 0.008351856850417401
+          },
+          "range_cI_rel": [
+            -0.10180716543031276,
+            0.16414606137263466
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 11,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 7.944260804748637e-10,
+          "max_settlement": 3.485059463237405e-18,
+          "checks": 16,
+          "max_independent": 1.1102230246251565e-16,
+          "minima": {
+            "inventory_gap": 0.02784478363790177,
+            "capacity": 0.4291108957814209,
+            "collateral": 0.1908327175121636,
+            "wealth": 0.19739227290640168,
+            "next_wealth": 0.19718745456533965,
+            "debt": 0.37271520960934645,
+            "consumption": 0.001971294077828443,
+            "J": 0.007835279172923464
+          },
+          "range_cI_rel": [
+            -0.09929909371276624,
+            0.10903844967494125
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 16,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 1.357515322375491e-09,
+          "max_settlement": 3.526692826660849e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.02733073597478064,
+            "capacity": 0.4256017348359389,
+            "collateral": 0.19038962951394336,
+            "wealth": 0.19706526414567307,
+            "next_wealth": 0.19706526414567307,
+            "debt": 0.3677432223493153,
+            "consumption": 0.0019726872163095548,
+            "J": 0.007665884051628535
+          },
+          "range_cI_rel": [
+            -0.12154702457947164,
+            0.11109825411910856
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 21,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 6.373974681395111e-10,
+          "max_settlement": 3.486794186713383e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027262306485262955,
+            "capacity": 0.42767840621089526,
+            "collateral": 0.18898907651957597,
+            "wealth": 0.1954407406983109,
+            "next_wealth": 0.1954235525506709,
+            "debt": 0.36107219311005867,
+            "consumption": 0.0019556770763379527,
+            "J": 0.008654409490626517
+          },
+          "range_cI_rel": [
+            -0.1319476848117822,
+            0.11206271363517173
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 26,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 9.068579220894435e-10,
+          "max_settlement": 3.110359192426415e-18,
+          "checks": 15,
+          "max_independent": 5.551115123125783e-17,
+          "minima": {
+            "inventory_gap": 0.027432018388943047,
+            "capacity": 0.42883265061638975,
+            "collateral": 0.1894715589146245,
+            "wealth": 0.19608456278831113,
+            "next_wealth": 0.19604870115062697,
+            "debt": 0.3725543051107113,
+            "consumption": 0.001961634721038122,
+            "J": 0.008892354847875667
+          },
+          "range_cI_rel": [
+            -0.08478354366823182,
+            0.11863178907585059
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 31,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.573608489825801e-10,
+          "max_settlement": 3.50414142147315e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027623217546992818,
+            "capacity": 0.428885689498919,
+            "collateral": 0.1911722066862625,
+            "wealth": 0.19780614499899937,
+            "next_wealth": 0.1977167989024551,
+            "debt": 0.365382219725039,
+            "consumption": 0.001978051062142445,
+            "J": 0.006471623001648503
+          },
+          "range_cI_rel": [
+            -0.1193219825348808,
+            0.06768873717693658
+          ],
+          "finite_gate": true
+        }
+      ],
+      "visited": 23520,
+      "planned": 23520,
+      "domain": 0,
+      "failures": 0,
+      "failed_histories": 0,
+      "earliest_h": null,
+      "by_worst": {},
+      "max_raw": 1.357515322375491e-09,
+      "max_settlement": 3.829402073218802e-18,
+      "checks": 111,
+      "max_independent": 2.2206249849604206e-16,
+      "minima": {
+        "inventory_gap": 0.027045413864714818,
+        "capacity": 0.4256017348359389,
+        "collateral": 0.18898907651957597,
+        "wealth": 0.1954407406983109,
+        "next_wealth": 0.1954235525506709,
+        "debt": 0.36107219311005867,
+        "consumption": 0.0019556770763379527,
+        "J": 0.006471623001648503
+      },
+      "range_cI_rel": [
+        -0.1319476848117822,
+        0.16414606137263466
+      ],
+      "finite_gate": true,
+      "local_sha256": {
+        "history.csv": "dfaecc99608c7eeac6f224879f308ac0f2021d5ebfc2ec27eca0d3c9a8c21fcd"
+      }
+    },
+    "split2": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+        "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+        "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+        "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+        "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+        "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+        "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+        "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+        "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+        "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+        "scripts/lc_evidence/sign_scope.json": "f24a8dda33278f7314add61be863df3e3a28ef71eb52dc04701a627346dd3e79",
+        "scripts/lc_evidence/sign_history.py": "98076585a5fc9b0832addb75431193da0cf075e84e9110aaeadac0c2cb2ad909"
+      },
+      "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+      "index": 2,
+      "times": [
+        2,
+        7,
+        12,
+        17,
+        22,
+        27,
+        32
+      ],
+      "failures_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "trajectories": 672,
+      "dates": [
+        {
+          "t": 2,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 6.368279237278784e-10,
+          "max_settlement": 3.54750950837257e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.0274071141301786,
+            "capacity": 0.4302790641431352,
+            "collateral": 0.19083520363286594,
+            "wealth": 0.19743107728077916,
+            "next_wealth": 0.19731179019460265,
+            "debt": 0.37284013427310714,
+            "consumption": 0.0019749560212784173,
+            "J": 0.008156013774658277
+          },
+          "range_cI_rel": [
+            -0.08845341262768747,
+            0.1369977879352493
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 7,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 7.303175841855136e-10,
+          "max_settlement": 3.9551695252271206e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027156027025340923,
+            "capacity": 0.4337068498683874,
+            "collateral": 0.18944819819939648,
+            "wealth": 0.1960103024583799,
+            "next_wealth": 0.19565347022111285,
+            "debt": 0.36487969521470476,
+            "consumption": 0.0019579560308187337,
+            "J": 0.007837353815853805
+          },
+          "range_cI_rel": [
+            -0.12637557342877037,
+            0.10089709367877475
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 12,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.27559354377172e-10,
+          "max_settlement": 3.3844455016307508e-18,
+          "checks": 16,
+          "max_independent": 1.1102230246251565e-16,
+          "minima": {
+            "inventory_gap": 0.027785915479869194,
+            "capacity": 0.42628518387993986,
+            "collateral": 0.19055604262571357,
+            "wealth": 0.1972459441844742,
+            "next_wealth": 0.19709359456404618,
+            "debt": 0.3705693437833243,
+            "consumption": 0.001973451186767836,
+            "J": 0.007781608225905093
+          },
+          "range_cI_rel": [
+            -0.09648433403763967,
+            0.12946182761310654
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 17,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.921821059715285e-10,
+          "max_settlement": 3.49893725104522e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027327691882265803,
+            "capacity": 0.42953260838156226,
+            "collateral": 0.1898991621365673,
+            "wealth": 0.19649390202068565,
+            "next_wealth": 0.19649390202068565,
+            "debt": 0.3665110597615193,
+            "consumption": 0.001968338217227346,
+            "J": 0.007825888335496994
+          },
+          "range_cI_rel": [
+            -0.11823418032798327,
+            0.13122053280535662
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 22,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 1.0241532066856962e-09,
+          "max_settlement": 2.5292268279741847e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.02791026828528953,
+            "capacity": 0.42568635483433653,
+            "collateral": 0.19039956569430044,
+            "wealth": 0.19684337992169068,
+            "next_wealth": 0.19657032996039298,
+            "debt": 0.367589984655575,
+            "consumption": 0.0019671252055349178,
+            "J": 0.007434752484483713
+          },
+          "range_cI_rel": [
+            -0.10235991667889088,
+            0.13249317262912497
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 27,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 7.478541119709803e-10,
+          "max_settlement": 3.4876615484513706e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027109011831648155,
+            "capacity": 0.4320108834155238,
+            "collateral": 0.1899347180409651,
+            "wealth": 0.19636201354761015,
+            "next_wealth": 0.1962731625130513,
+            "debt": 0.3708819656575341,
+            "consumption": 0.0019626095173118623,
+            "J": 0.008606679585764047
+          },
+          "range_cI_rel": [
+            -0.09907259975726812,
+            0.09960335962974298
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 32,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 7.802034573956007e-10,
+          "max_settlement": 2.4355517602714374e-18,
+          "checks": 16,
+          "max_independent": 1.1102230246251565e-16,
+          "minima": {
+            "inventory_gap": 0.027024196144331714,
+            "capacity": 0.4333321608895418,
+            "collateral": 0.19128278000196483,
+            "wealth": 0.19780786687674443,
+            "next_wealth": 0.19780786687674443,
+            "debt": 0.3752259910612668,
+            "consumption": 0.0019784920811269546,
+            "J": 0.008426431751000375
+          },
+          "range_cI_rel": [
+            -0.07764322446168226,
+            0.1093379524369611
+          ],
+          "finite_gate": true
+        }
+      ],
+      "visited": 23520,
+      "planned": 23520,
+      "domain": 0,
+      "failures": 0,
+      "failed_histories": 0,
+      "earliest_h": null,
+      "by_worst": {},
+      "max_raw": 1.0241532066856962e-09,
+      "max_settlement": 3.9551695252271206e-18,
+      "checks": 112,
+      "max_independent": 2.220446049250313e-16,
+      "minima": {
+        "inventory_gap": 0.027024196144331714,
+        "capacity": 0.42568635483433653,
+        "collateral": 0.18944819819939648,
+        "wealth": 0.1960103024583799,
+        "next_wealth": 0.19565347022111285,
+        "debt": 0.36487969521470476,
+        "consumption": 0.0019579560308187337,
+        "J": 0.007434752484483713
+      },
+      "range_cI_rel": [
+        -0.12637557342877037,
+        0.1369977879352493
+      ],
+      "finite_gate": true,
+      "local_sha256": {
+        "history.csv": "8edae2cf6a715ab88c069e7b0a7fa0b1a11aeaeee4398d98947613c0d6d8d07e"
+      }
+    },
+    "split3": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+        "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+        "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+        "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+        "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+        "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+        "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+        "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+        "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+        "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+        "scripts/lc_evidence/sign_scope.json": "f24a8dda33278f7314add61be863df3e3a28ef71eb52dc04701a627346dd3e79",
+        "scripts/lc_evidence/sign_history.py": "98076585a5fc9b0832addb75431193da0cf075e84e9110aaeadac0c2cb2ad909"
+      },
+      "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+      "index": 3,
+      "times": [
+        3,
+        8,
+        13,
+        18,
+        23,
+        28,
+        33
+      ],
+      "failures_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "trajectories": 672,
+      "dates": [
+        {
+          "t": 3,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.895626457672279e-10,
+          "max_settlement": 4.761815941556336e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027656968608604227,
+            "capacity": 0.41981492863201,
+            "collateral": 0.1887447051056941,
+            "wealth": 0.19553159611284238,
+            "next_wealth": 0.1953204840649328,
+            "debt": 0.37438843008809647,
+            "consumption": 0.001953650749726103,
+            "J": 0.008139151611559455
+          },
+          "range_cI_rel": [
+            -0.08484794718600486,
+            0.1431452838756928
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 8,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 7.158347248292785e-10,
+          "max_settlement": 2.7131075164277264e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027393094196501266,
+            "capacity": 0.43278883293487935,
+            "collateral": 0.19109540756819235,
+            "wealth": 0.19770280885786656,
+            "next_wealth": 0.19768269317204604,
+            "debt": 0.37128400691231767,
+            "consumption": 0.001978052500404788,
+            "J": 0.007870190418325988
+          },
+          "range_cI_rel": [
+            -0.08084558368130446,
+            0.1021684801766114
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 13,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.374764215446362e-10,
+          "max_settlement": 2.636779683484747e-18,
+          "checks": 15,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.02762812793014824,
+            "capacity": 0.4383096045855715,
+            "collateral": 0.190500556602676,
+            "wealth": 0.19686566647790207,
+            "next_wealth": 0.19684504431696895,
+            "debt": 0.3697720673479516,
+            "consumption": 0.0019686211065303,
+            "J": 0.00697982494835843
+          },
+          "range_cI_rel": [
+            -0.08914003989832853,
+            0.09063488977636558
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 18,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 7.031579762895035e-10,
+          "max_settlement": 3.511297155811555e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027600894790109298,
+            "capacity": 0.42683865354563644,
+            "collateral": 0.18914765944563178,
+            "wealth": 0.19581530603007063,
+            "next_wealth": 0.1957941030286758,
+            "debt": 0.371554992673636,
+            "consumption": 0.0019610347930191538,
+            "J": 0.00793275893483419
+          },
+          "range_cI_rel": [
+            -0.08024825874634267,
+            0.14423698437074806
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 23,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 6.858262846520802e-10,
+          "max_settlement": 4.411401799409021e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027648638089174282,
+            "capacity": 0.43062625646223984,
+            "collateral": 0.1908126355838918,
+            "wealth": 0.19758116938687192,
+            "next_wealth": 0.19742681136683904,
+            "debt": 0.3623379106123128,
+            "consumption": 0.001976751993584398,
+            "J": 0.008956641977592487
+          },
+          "range_cI_rel": [
+            -0.1281982823653245,
+            0.09675262075779156
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 28,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 6.99908908607938e-10,
+          "max_settlement": 4.409667075933044e-18,
+          "checks": 16,
+          "max_independent": 1.1102230246251565e-16,
+          "minima": {
+            "inventory_gap": 0.027953585949249127,
+            "capacity": 0.4272733006245214,
+            "collateral": 0.1906251422892651,
+            "wealth": 0.19705101555056295,
+            "next_wealth": 0.19705101555056295,
+            "debt": 0.3801075537598459,
+            "consumption": 0.0019712076092904675,
+            "J": 0.00898652632156915
+          },
+          "range_cI_rel": [
+            -0.0662176499123176,
+            0.15420884781766442
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 33,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.047245092512867e-10,
+          "max_settlement": 2.445960101127298e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.0273244601328696,
+            "capacity": 0.4332304704679806,
+            "collateral": 0.19077170368966861,
+            "wealth": 0.19728478314224412,
+            "next_wealth": 0.19716704979839447,
+            "debt": 0.37145270064992586,
+            "consumption": 0.001971897632533892,
+            "J": 0.0077421609695010885
+          },
+          "range_cI_rel": [
+            -0.09866544528013022,
+            0.09275002711661862
+          ],
+          "finite_gate": true
+        }
+      ],
+      "visited": 23520,
+      "planned": 23520,
+      "domain": 0,
+      "failures": 0,
+      "failed_histories": 0,
+      "earliest_h": null,
+      "by_worst": {},
+      "max_raw": 8.895626457672279e-10,
+      "max_settlement": 4.761815941556336e-18,
+      "checks": 111,
+      "max_independent": 2.220446049250313e-16,
+      "minima": {
+        "inventory_gap": 0.0273244601328696,
+        "capacity": 0.41981492863201,
+        "collateral": 0.1887447051056941,
+        "wealth": 0.19553159611284238,
+        "next_wealth": 0.1953204840649328,
+        "debt": 0.3623379106123128,
+        "consumption": 0.001953650749726103,
+        "J": 0.00697982494835843
+      },
+      "range_cI_rel": [
+        -0.1281982823653245,
+        0.15420884781766442
+      ],
+      "finite_gate": true,
+      "local_sha256": {
+        "history.csv": "f2586da10c07e9b806d2487e24096b9218cb32fb87c183d08e8237efe1db5ec9"
+      }
+    },
+    "split4": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+        "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+        "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+        "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+        "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+        "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+        "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+        "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+        "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+        "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+        "scripts/lc_evidence/sign_scope.json": "f24a8dda33278f7314add61be863df3e3a28ef71eb52dc04701a627346dd3e79",
+        "scripts/lc_evidence/sign_history.py": "98076585a5fc9b0832addb75431193da0cf075e84e9110aaeadac0c2cb2ad909"
+      },
+      "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+      "index": 4,
+      "times": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29,
+        34
+      ],
+      "failures_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "trajectories": 672,
+      "dates": [
+        {
+          "t": 4,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 1.0666590943841925e-09,
+          "max_settlement": 4.3021142204224816e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.02712950982713458,
+            "capacity": 0.425023577375527,
+            "collateral": 0.1881417248596127,
+            "wealth": 0.1946580119680428,
+            "next_wealth": 0.19438338430255434,
+            "debt": 0.3647722857432333,
+            "consumption": 0.0019465134411434178,
+            "J": 0.007067033157694091
+          },
+          "range_cI_rel": [
+            -0.12036795484913065,
+            0.13819498560947863
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 9,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 9.767907593882796e-10,
+          "max_settlement": 3.5509789553245244e-18,
+          "checks": 16,
+          "max_independent": 1.1102230246251565e-16,
+          "minima": {
+            "inventory_gap": 0.02809929916407261,
+            "capacity": 0.4345392444657754,
+            "collateral": 0.19083478595352155,
+            "wealth": 0.19749188901675838,
+            "next_wealth": 0.19742560693495673,
+            "debt": 0.3692742112933734,
+            "consumption": 0.001974080590509772,
+            "J": 0.007084914465997469
+          },
+          "range_cI_rel": [
+            -0.09247505430388714,
+            0.1008912297295872
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 14,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 7.003601032451456e-10,
+          "max_settlement": 3.483324739761429e-18,
+          "checks": 16,
+          "max_independent": 1.1102230246251565e-16,
+          "minima": {
+            "inventory_gap": 0.028033396019077728,
+            "capacity": 0.43183078799827834,
+            "collateral": 0.19001006479144456,
+            "wealth": 0.19657756101660964,
+            "next_wealth": 0.19645695893679802,
+            "debt": 0.3734466266770249,
+            "consumption": 0.0019650718772097975,
+            "J": 0.007618702497606134
+          },
+          "range_cI_rel": [
+            -0.08764978424213565,
+            0.11164517146628672
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 19,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 5.591735963150768e-10,
+          "max_settlement": 4.2153780466236415e-18,
+          "checks": 16,
+          "max_independent": 1.1107799487879762e-16,
+          "minima": {
+            "inventory_gap": 0.02789325050062219,
+            "capacity": 0.42718813246871024,
+            "collateral": 0.1897170493912899,
+            "wealth": 0.1960226611369287,
+            "next_wealth": 0.19569824329339203,
+            "debt": 0.37688245142873184,
+            "consumption": 0.001958675990292317,
+            "J": 0.008858640090145793
+          },
+          "range_cI_rel": [
+            -0.0795226962199127,
+            0.17946927795845924
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 24,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 1.0970111485875123e-09,
+          "max_settlement": 3.485059463237405e-18,
+          "checks": 16,
+          "max_independent": 2.220446049250313e-16,
+          "minima": {
+            "inventory_gap": 0.027524914471464212,
+            "capacity": 0.4346942691953566,
+            "collateral": 0.18961989041960706,
+            "wealth": 0.19635204553017163,
+            "next_wealth": 0.1961096966061315,
+            "debt": 0.36883196030810106,
+            "consumption": 0.0019640183374875202,
+            "J": 0.00639380272267652
+          },
+          "range_cI_rel": [
+            -0.1000286164672346,
+            0.13139732174220775
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 29,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 1.0458398591595142e-09,
+          "max_settlement": 3.341944776469319e-18,
+          "checks": 16,
+          "max_independent": 1.1102230246251565e-16,
+          "minima": {
+            "inventory_gap": 0.027827354199035592,
+            "capacity": 0.42207159240283043,
+            "collateral": 0.19035207340637056,
+            "wealth": 0.1968059061172026,
+            "next_wealth": 0.19665580235024946,
+            "debt": 0.3720926714865107,
+            "consumption": 0.0019668227971587006,
+            "J": 0.007004292439334135
+          },
+          "range_cI_rel": [
+            -0.0923629443690902,
+            0.13182582607700044
+          ],
+          "finite_gate": true
+        },
+        {
+          "t": 34,
+          "visited": 3360,
+          "planned": 3360,
+          "domain": 0,
+          "failures": 0,
+          "failed_histories": 0,
+          "earliest_h": null,
+          "by_worst": {},
+          "max_raw": 8.699838627279632e-10,
+          "max_settlement": 3.509345591901081e-18,
+          "checks": 16,
+          "max_independent": 1.1102706702284396e-16,
+          "minima": {
+            "inventory_gap": 0.027420336693353087,
+            "capacity": 0.4227859487402416,
+            "collateral": 0.19003321390933597,
+            "wealth": 0.1969415372347107,
+            "next_wealth": 0.1969415372347107,
+            "debt": 0.37267778281336017,
+            "consumption": 0.001971858435793503,
+            "J": 0.00694428283740545
+          },
+          "range_cI_rel": [
+            -0.09967076444033107,
+            0.12676517089569694
+          ],
+          "finite_gate": true
+        }
+      ],
+      "visited": 23520,
+      "planned": 23520,
+      "domain": 0,
+      "failures": 0,
+      "failed_histories": 0,
+      "earliest_h": null,
+      "by_worst": {},
+      "max_raw": 1.0970111485875123e-09,
+      "max_settlement": 4.3021142204224816e-18,
+      "checks": 112,
+      "max_independent": 2.220446049250313e-16,
+      "minima": {
+        "inventory_gap": 0.02712950982713458,
+        "capacity": 0.42207159240283043,
+        "collateral": 0.1881417248596127,
+        "wealth": 0.1946580119680428,
+        "next_wealth": 0.19438338430255434,
+        "debt": 0.3647722857432333,
+        "consumption": 0.0019465134411434178,
+        "J": 0.00639380272267652
+      },
+      "range_cI_rel": [
+        -0.12036795484913065,
+        0.17946927795845924
+      ],
+      "finite_gate": true,
+      "local_sha256": {
+        "history.csv": "7e86e867187260546c280d035b460aabdd5b1634ffe90de08a13af693d368353"
+      }
+    }
+  },
+  "groups_per_month": 6,
+  "observed_periods": 35,
+  "paths": 3360,
+  "planned": 117600,
+  "visited": 117600,
+  "failures": 0,
+  "max_raw": 1.6275625291939377e-09,
+  "max_settlement": 5.748873599387139e-18,
+  "checks": 558,
+  "minima": {
+    "inventory_gap": 0.027024196144331714,
+    "capacity": 0.41981492863201,
+    "collateral": 0.1881417248596127,
+    "wealth": 0.1946580119680428,
+    "next_wealth": 0.19438338430255434,
+    "debt": 0.36107219311005867,
+    "consumption": 0.0019465134411434178,
+    "J": 0.00639380272267652
+  },
+  "all_dates_passed": true,
+  "independent_paths_claimed": false,
+  "real_data_estimated": false,
+  "global_claim": false
+}
