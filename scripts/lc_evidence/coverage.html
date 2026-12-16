@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>碳酸锂 DSGE · 随机政策适用范围</title>
+<style>
+:root{--ink:#122e47;--sub:#4c6478;--grid:#dbe4e8;--teal:#006c65;--warm:#b33b13;--soft:#edf4f5;--body:'Microsoft YaHei UI','Microsoft YaHei','PingFang SC',sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:var(--ink);font:15px/1.55 var(--body);font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2vw,32px);line-height:1.3}h2{font-size:19px}h3{font-size:15px}
+b,strong{font-weight:650}a{color:var(--teal);text-underline-offset:4px}header{background:var(--ink);color:white}
+.wrap{max-width:1480px;width:95%;margin:auto}header .wrap,.bar,.flex,.key{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header .wrap{padding:19px 0}header small{color:#c2dce4;font-size:14px}header span{display:inline-block;background:#255069;padding:5px 10px;border-radius:5px;font-size:14px;letter-spacing:.03em}
+main{padding:17px 0 34px}.headline{display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--grid);border-radius:9px;margin-bottom:14px}
+.headline article{padding:12px 21px}.headline article+article{border-left:1px solid var(--grid)}
+.headline strong{font:650 26px/1.28 'Segoe UI',var(--body);margin:0 8px 0 0;display:inline-block;color:var(--teal)}
+.headline article+article strong{color:var(--warm)}
+.cap,small{color:var(--sub);font-size:13px}.headline .cap{margin-top:5px}
+.layout{display:grid;grid-template-columns:minmax(0,1.98fr) minmax(330px,1fr);gap:14px}
+.box,aside{background:white;border:1px solid var(--grid);border-radius:9px;padding:16px 20px;min-width:0}
+.key{justify-content:flex-start;gap:6px 17px;margin:10px 0;color:var(--sub);font-size:13px}
+.key span{display:flex;align-items:center;gap:6px}.key i{display:inline-block;width:13px;height:13px;border-radius:3px}
+button{color:inherit;font:inherit;cursor:pointer;border:1px solid var(--grid);background:white;border-radius:5px;padding:4px 11px}
+button:focus-visible,a:focus-visible{outline:3px solid #116b9e;outline-offset:2px}
+.key i.ok,.ok{background:#edf4f4;color:#517078}.hit{background:#faded0;color:#8f310e}.old{background:#8c3946;color:#fff}.back{background:#d8e5fa;color:#104b74}
+.matrix{display:grid;grid-template-columns:79px repeat(10,minmax(24px,1fr)) 75px;gap:3px 4px;align-items:center;text-align:center;font-size:13px}
+.matrix button{position:relative;padding:1px;border:0;min-height:25px;line-height:24px;font:600 14px/24px 'Segoe UI',var(--body);border-radius:3px}
+.matrix button[aria-pressed=true]{outline:2px solid #102e48;outline-offset:0;z-index:2}
+.matrix button:hover{box-shadow:inset 0 0 0 2px #14667b}
+.matrix .head{font-weight:650;padding-bottom:2px}.sign{font:600 15px/1.25 Consolas,monospace;letter-spacing:2px}
+.matrix .hi{background:#153a54;color:white;border-radius:3px}.first{color:#a83816;font-weight:600}
+.matrix .muted{color:#76909d}.cap strong{color:var(--ink)}.caption{margin-top:12px;line-height:1.75}
+aside .topic{margin:10px 0;padding:13px 14px 14px;background:#f0f6f6;border-radius:7px}
+.numbers{display:flex;margin:13px 0 7px;gap:7px}.numbers section{flex:1;min-width:0;border-top:2px solid var(--grid);padding-top:6px}
+.numbers b{display:block;font:640 26px/1.25 'Segoe UI',var(--body)}.numbers section:first-child{border-color:#b33b13}.numbers section:first-child b{color:#a73510}
+.line{border-top:1px solid var(--grid);margin-top:15px;padding-top:13px}.trigger{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.trigger button{color:#115373;font-size:13px;padding:4px 8px}.trigger button:hover{background:#eef6fc}
+aside p{margin:6px 0}#focusTitle{font-size:18px}.fig{font-size:13px;display:inline-block;border-radius:4px;padding:2px 8px}
+.sticks{display:flex;gap:4px;margin:12px 0}.sticks i{height:15px;flex:1;border-radius:2px}
+.symbols{display:grid;grid-template-columns:1fr 1.2fr;gap:1px 6px}.symbols span{white-space:nowrap}.desc{font-size:14px;line-height:1.75}.thin{font-size:14px;color:var(--sub)}.bottom{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;margin:11px 0}
+td,th{padding:5px 4px;border-bottom:1px solid #e1e9eb}td:first-child,th:first-child{text-align:left}
+th{color:var(--sub);font-weight:550}tr:last-child td{font-weight:600}
+.bar a{font-size:13px}.eqs{display:grid;gap:6px;margin:13px 0}
+.eq{display:grid;grid-template-columns:140px 1fr 37px;font-size:13px;align-items:center;gap:9px}
+.eq span:last-child{text-align:right}.eq i{display:block;background:#a24e31;height:9px;border-radius:2px}.eq .base{background:#edf2f4}
+footer{overflow-wrap:anywhere;display:flex;gap:10px 18px;flex-wrap:wrap;justify-content:space-between}.fine{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.onlySmall{display:none}
+@media(max-width:1130px){.wrap{width:96%}.box,aside{padding:14px}.headline article{padding:12px 14px}.headline .cap{font-size:12px}.matrix{grid-template-columns:60px repeat(10,minmax(22px,1fr)) 61px}.layout{grid-template-columns:minmax(0,2fr) minmax(320px,1fr)}}
+@media(max-width:960px){.layout,.bottom{grid-template-columns:1fr}.matrix button{min-height:29px}.headline strong{display:block}.topic{margin:4px 0}.onlySmall{display:inline-block}.wrap{width:94%}}
+@media(max-width:620px){body{font-size:14px}.headline{grid-template-columns:1fr}.headline article{padding:10px 12px}.headline article+article{border-left:0;border-top:1px solid var(--grid)}.headline strong{display:inline-block;font-size:21px}.headline .cap{margin:0}.box,aside{padding:12px}
+h2{font-size:17px}.matrix{grid-template-columns:45px repeat(10,minmax(16px,1fr)) 32px;gap:3px 2px;font-size:11px}.matrix button{font-size:12px;min-height:26px}.sign{font-size:13px;letter-spacing:1px}.matrix .head{letter-spacing:0;line-height:1.1}
+header .wrap{gap:4px}header span{padding:2px 4px;font-size:12px}.key{gap:5px 11px}.eq{grid-template-columns:128px 1fr 30px}table{font-size:12px}
+}
+@media print{body{background:white}.wrap{width:100%}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.box,aside{break-inside:avoid}.trigger,.onlySmall{display:none}}
+</style></head><body>
+<header><div class="wrap"><div><small>碳酸锂期现价格形成机制研究　 /　动态随机一般均衡模型</small><h1>连续冲击之后，哪些路径开始失效？</h1></div><span>合成参数　·　冻结政策 R7C　·　69 个月</span></div></header>
+<main class="wrap">
+<section class="headline" id="numbers"></section>
+<div class="layout">
+<section class="box" id="grid">
+<div class="bar"><h2>固定前 k 个月，再遍历下一期 16 种创新</h2><a id="download" download="条件分支核查.csv">下载 160 组汇总</a></div>
+<p class="cap">每格显示当期超差的分支数，列标题为已固定的月数。行内符号依次为需求权重、非工资成本、开工资源系数、抵押要求。末列为全程同号时的首次超差期。</p>
+<div class="key"><span><i class="ok"></i>全程合格</span><span><i class="hit"></i>第一次超差</span><span><i class="old"></i>此前已超差，本期全部超差</span><span><i class="back"></i>此前已超差，本期部分或全部合格</span></div>
+<div id="map" class="matrix" role="group" aria-label="条件分支数，支持方向键"></div>
+<p class="cap caption"><strong>读图示例</strong>　第九行保持「＋－－－」可连续通过 69 期。若只固定前 60 个月，随后换回原来的随机创新，有一半分支在下一期首次超差。<a href="#detail" class="onlySmall">查看所选组合</a></p>
+</section>
+<aside id="detail">
+<div class="bar"><h2>选中路径</h2><span class="fig" id="badge"></span></div>
+<div aria-live="polite" id="selection"></div>
+<div class="line"><h3>试着比较三个时点</h3><div class="trigger">
+<button data-id="4-29">首次超差 · 29 个月</button><button data-id="8-60">变号后超差 · 60 个月</button><button data-id="0-35">部分恢复 · 35 个月</button>
+</div></div>
+<p class="cap line">同一状态下，当期和各分支共用冻结政策，重新检查 431 项原始条件。原始残差容差为 10⁻⁸，结算误差容差为 10⁻¹²。第 0 期对应第一次决策。已有失败的路径即便下一期通过，也保留失败记录。</p>
+</aside></div>
+<div class="bottom">
+<section class="box"><h2>独立抽取整条路径</h2><p class="thin">从同一确定性锚出发，每月独立抽取四个等概率正负创新。逐条取截至当月的最大绝对残差，再比较 512 条路径。</p>
+<table><thead><tr><th>已走月数</th><th>中位数</th><th>95% 分位</th><th>最大值</th><th>失效路径</th></tr></thead><tbody id="random"></tbody></table>
+<p id="bound" class="cap"></p></section>
+<section class="box"><h2>哪些方程超过容差？</h2><p class="thin">只统计 16 条持续同号路径。同一状态可以同时违反多条条件，每组按状态去重，组间不可相加。</p><div id="eq" class="eqs"></div><p class="cap" id="precision"></p></section>
+</div>
+<footer class="cap"><span id="sha"></span><div class="fine"><span>只反映固定合成模型下的数值检查</span><a id="src" href="https://github.com/richardssheik107-hub/DSGE-LC/tree/main/scripts/lc_evidence">查看代码与证据</a></div></footer>
+</main>
+<script>
+'use strict'
+const d=@@DATA@@, find=id=>document.getElementById(id), signs=a=>a.map(n=>n>0?'+':'−').join(''), fmt=a=>a.toExponential(2).replace('e-','e−')
+const tile=(num,title,caption)=>'<article><strong>'+num+'</strong><b>'+title+'</b><p class="cap">'+caption+'</p></article>'
+const groups={E09:'产量决策',E14:'成熟与爬坡产能',E15:'在建产能',E16:'投资互补条件',E23:'采购承诺',E33:'金融部门预算',E34:'劳动供给',E35:'债券欧拉方程',E38:'资源约束复核'}
+find('numbers').innerHTML=tile(d.iid.failed_paths+' / '+d.iid.observed_paths,'随机路径失效','每条走满 69 个月，最大残差为 '+fmt(d.iid.max_raw))+
+tile(d.histories.filter(h=>h.failed>0).length+' / '+d.histories.length,'持续同号路径失效',d.original.n.toLocaleString('en-US')+' 个状态中 '+d.original.failed+' 个超差，最早出现在第 29 期')+
+tile(d.first,'个分支首次超差','共 2,560 个分支，另有 '+d.continuing+' 个继续超差，'+d.recovered+' 个当期恢复。')
+const grid=find('map')
+const items=new Map(d.cases.map(v=>[v.j+'-'+v.k,v]))
+const state=v=>v.first_hits?'hit':v.prior_failed?(v.passes_after_failure?'back':'old'):'ok'
+const desc={ok:'全程合格',hit:'出现首次超差',old:'全部继续超差',back:'部分恢复'}
+function label(value,cls,tag){
+ const x=document.createElement('span'); x.textContent=value;x.className=cls;if(tag)x.dataset.key=tag;grid.append(x)
+}
+label('符号','head')
+for(let k of d.lengths)label(k,'head','k'+k)
+label('首次超差','head')
+let prior
+function show(key){
+ const v=items.get(key), x=d.histories[v.j], cls=state(v)
+ if(prior)prior.setAttribute('aria-pressed','false')
+ prior=find('cell'+key);prior.setAttribute('aria-pressed','true')
+ grid.querySelectorAll('span[data-key]').forEach(node=>node.classList.toggle('hi',node.dataset.key==='j'+v.j||node.dataset.key==='k'+v.k))
+ find('badge').className='fig '+cls;find('badge').textContent=desc[cls]
+ const since=x.first_h===null?'连续 69 个月都使用这组符号时，全部合格。':'连续使用这组符号时，首次超差在第 '+x.first_h+' 期，69 个月中有 '+x.failed+' 个月超差。'
+ const walk=v.prior_failed?'此前已超差，本期 '+v.still_failed+' 个分支继续超差，'+v.passes_after_failure+' 个当期合格。':'此前各期都合格，本期有 '+v.first_hits+' 个分支首次超差。'
+ const words=['需求权重','非工资成本','开工资源系数','抵押要求'].map((w,i)=>w+(x.signs[i]===1?'＋':'－'))
+ const sector=v.worst.endsWith('_F')?'金融部门':'生产部门'
+ const markup='<div class="topic"><h3 id="focusTitle">前 '+v.k+' 个月　<span class="sign">'+signs(x.signs)+'</span></h3><p class="desc symbols">'+words.map(w=>'<span>'+w+'</span>').join('')+'</p><p class="thin">'+since+'</p></div>'+
+ '<h3>第 '+v.k+' 期恢复随机创新</h3><p class="desc">'+walk+'</p><div class="sticks" aria-hidden="true">'+Array.from({length:16},(_,i)=>'<i class="'+(i<v.failed?(v.prior_failed?'old':'hit'):(v.prior_failed?'back':'ok'))+'"></i>').join('')+'</div>'+
+ '<div class="numbers"><section><small>首次超差</small><b>'+v.first_hits+'</b></section><section><small>继续超差</small><b>'+v.still_failed+'</b></section><section><small>本期合格</small><b>'+(16-v.failed)+'</b></section></div>'+
+ '<p class="desc">当期超差比例为  <b>'+(100*v.failed/16).toFixed(2).replace(/\.00$/,'').replace(/(\.\d)0$/,'$1')+'%</b>。最大残差 '+fmt(v.max_raw)+'，来自'+sector+'的债券欧拉方程。</p>'
+ find('selection').innerHTML=markup
+}
+for(let h of d.histories){
+ label(signs(h.signs),'sign','j'+h.j)
+ for(let k of d.lengths){
+  const key=h.j+'-'+k,v=items.get(key),node=document.createElement('button')
+  node.id='cell'+key;node.className=state(v);node.textContent=v.failed||'0'
+  node.setAttribute('aria-pressed','false')
+  node.title=signs(h.signs)+' 连续 '+k+' 个月，下一期 '+v.failed+' 个分支超差，'+desc[state(v)]
+  node.setAttribute('aria-label',node.title)
+  node.addEventListener('click',()=>{show(key);if(innerWidth<=960)find('detail').scrollIntoView({block:'start'})})
+  node.addEventListener('keydown',e=>{
+    let t=d.lengths.indexOf(k),j=h.j
+    if(e.key==='ArrowLeft')t--
+    else if(e.key==='ArrowRight')t++
+    else if(e.key==='ArrowUp')j--
+    else if(e.key==='ArrowDown')j++
+    else return
+    e.preventDefault();const z=j+'-'+d.lengths[t]
+    if(items.has(z)){show(z);find('cell'+z).focus()}
+  })
+  grid.append(node)
+ }
+ label(h.first_h===null?'—':h.first_h,h.first_h===null?'muted':'first')
+}
+document.querySelectorAll('[data-id]').forEach(x=>x.addEventListener('click',()=>show(x.dataset.id)))
+show('8-60')
+find('random').innerHTML=d.iid.prefixes.map(v=>'<tr><td>'+(v.h+1)+'</td><td>'+fmt(v.median)+'</td><td>'+fmt(v.p95)+'</td><td>'+fmt(v.maximum)+'</td><td>'+v.failed+'</td></tr>').join('')
+find('bound').textContent='按整条路径计数。在独立抽样假设下，69 个月内至少失效一次的概率，其单侧 95% 置信上限为 '+(100*d.iid.upper_failure_probability).toFixed(3)+'%。只适用于该起点、参数和创新分布。短期结果与长期结果来自相同路径。'
+find('eq').innerHTML=Object.entries(d.excess.by_block_distinct_states).sort((x,y)=>y[1]-x[1]).map(([name,v])=>'<div class="eq"><span>'+name+' '+groups[name]+'</span><span class="base"><i style="width:'+(v/d.original.failed*100)+'%"></i></span><span>'+v+'</span></div>').join('')
+find('precision').textContent='所有超差状态的最大绝对残差均来自 E35。对六个固定状态按 60 位十进制重算相关决策，残差差异最大为 '+fmt(d.precision.deep_max_diff)+'，合格判定未改变。'
+find('sha').textContent='R7C 政策指纹 '+d.policy.slice(0,16)+'…　｜　E01–E40'
+find('download').href='data:text/csv;base64,'+d.input
+document.documentElement.dataset.ready='yes'
+</script>
+</body></html>
