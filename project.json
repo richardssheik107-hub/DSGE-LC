@@ -281,6 +281,14 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "research_evidence_20261216": {
+    "anju": {
+      "audit": "docs/validation/lc_evidence_anju_20261216.json",
+      "portable": "python -m scripts.lc_evidence.anju",
+      "local": "python -m scripts.lc_evidence.anju --home HOME --sources ANJU --out NEW",
+      "scope": "Audit Anju project inputs, capex and intra-year accounting. Preserve the date, scale, and negative reported changes. No monthly interpolation.",
+      "public_source_index": "references/lc_evidence_anju_20261216.json",
+      "local_python": "pdfplumber and pypdf"
+    },
     "signs": {
       "audit": "docs/validation/lc_evidence_signs_20261216.json",
       "portable": "python -m scripts.lc_evidence.signs",
