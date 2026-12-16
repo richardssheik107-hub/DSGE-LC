@@ -281,6 +281,13 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "operating_cost_phase1": {
+    "gfex_extra": {
+      "registry": "references/lc_phase1_gfex_extra_20261216.json",
+      "audit": "docs/validation/lc_phase1_gfex_extra_20261216.json",
+      "public_check": "python scripts/lc_phase1/gfex_extra.py",
+      "local_replay": "python scripts/lc_phase1/gfex_extra.py --home ARCHIVE --daily DAILY_LOCAL_CSV --pairs PAIRS_CSV --out NEW_DIR",
+      "scope": "Secondary historical LC bars and registered warrants only. No direct exchange archive or full margin history."
+    },
     "power_supply": {
       "registry": "references/lc_phase1_power_supply_20261216.json",
       "audit": "docs/validation/lc_phase1_power_supply_20261216.json",
