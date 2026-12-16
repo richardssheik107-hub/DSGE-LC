@@ -1,0 +1,15 @@
+{
+  "input_commit": "5fbe72b455e31a8180e75dfd39897e4317f63283",
+  "fixed_policy": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+  "tolerance": 1e-8,
+  "settlement": 1e-12,
+  "signs": "Exact original 16-point kernel, lexicographic, index 0..15",
+  "scale": 0.01,
+  "months": 69,
+  "random_paths": 12,
+  "seed": 2026121611,
+  "stress": "All 16 constant sign sequences. The eight with positive collateral innovations duplicate real choices and tighten the slack condition. Count per stratum; never pool stress cases with random draws.",
+  "disclosure": "The first 12 random paths and eight constant paths with positive collateral signs are a reproduction of the exploratory run. The remaining eight check collateral invariance. Results were seen before writing this verification script. No model fit or post-selection.",
+  "initial": "Leading risky holdings and deterministic stocks and bonds before the first draw. Dates h=0..68. All sixteen children at every visited point. Continue residual failures if domain admissible. Domain failure stops that path and is recorded.",
+  "width": "max(abs((state-base)/widths)) is diagnostic, not a proved approximation box. Positive slack only. Never clip. No probability or stationary inference."
+}

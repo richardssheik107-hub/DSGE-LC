@@ -1,0 +1,156 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/stress.py": "86b7e60734a1dad853f0474539280b9ef4857b46c81498c81d192e3a671ef7db",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "scripts/lc_evidence/stress_scope.json": "4f144af17a19e0f7aadb2dca9b4bcb30e23b7a0bc5a84cc6ce1473a1b9b526bd",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406"
+  },
+  "frozen_sha256": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+  "scope": {
+    "iid": {
+      "visited": 828,
+      "paths": 12,
+      "paths_with_failure": 0,
+      "failures": 0,
+      "by_worst": {},
+      "min_h_failure": null,
+      "first_h_by_path": {
+        "0": null,
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null,
+        "8": null,
+        "9": null,
+        "10": null,
+        "11": null
+      },
+      "domain_errors": 0,
+      "max_raw": 4.067138070773524e-09,
+      "max_settlement": 3.90659726789977e-18,
+      "max_radius": 3.312253366620399,
+      "max_producer_consumption_deviation": 0.1120738911932826,
+      "min_slacks": {
+        "inventory_gap": 0.027098276215758,
+        "capacity": 0.42647563477903694,
+        "collateral": 0.19034161557072748,
+        "next_wealth": 0.19666525976696608,
+        "debt": 0.36731596145312007,
+        "consumption": 0.0019678818871283945,
+        "J": 0.007538032455781046
+      }
+    },
+    "constant_tight": {
+      "visited": 552,
+      "paths": 8,
+      "paths_with_failure": 8,
+      "failures": 365,
+      "by_worst": {
+        "E35.bond_euler_WID[1]": 308,
+        "E35.bond_euler_F": 56,
+        "E16.investment.dual_violation": 1
+      },
+      "min_h_failure": 14,
+      "first_h_by_path": {
+        "0": 14,
+        "1": 33,
+        "2": 14,
+        "3": 38,
+        "4": 29,
+        "5": 14,
+        "6": 27,
+        "7": 16
+      },
+      "domain_errors": 0,
+      "max_raw": 0.00017021661476745997,
+      "max_settlement": 2.583211422546583e-16,
+      "max_radius": 16.69147032593865,
+      "max_producer_consumption_deviation": 0.7519913694229947,
+      "min_slacks": {
+        "inventory_gap": 0.027337671461808988,
+        "capacity": 0.41714835939635675,
+        "collateral": 0.1694802505330236,
+        "next_wealth": 0.17516012095658534,
+        "debt": 0.11121166875243188,
+        "consumption": 0.0007371874589865356,
+        "J": 0.012131944119477715
+      }
+    },
+    "constant_loose": {
+      "visited": 552,
+      "paths": 8,
+      "paths_with_failure": 8,
+      "failures": 365,
+      "by_worst": {
+        "E35.bond_euler_WID[1]": 308,
+        "E35.bond_euler_F": 56,
+        "E16.investment.dual_violation": 1
+      },
+      "min_h_failure": 14,
+      "first_h_by_path": {
+        "0": 14,
+        "1": 33,
+        "2": 14,
+        "3": 38,
+        "4": 29,
+        "5": 14,
+        "6": 27,
+        "7": 16
+      },
+      "domain_errors": 0,
+      "max_raw": 0.00017021661476745997,
+      "max_settlement": 2.583211422546583e-16,
+      "max_radius": 16.69147032593865,
+      "max_producer_consumption_deviation": 0.7519913694229947,
+      "min_slacks": {
+        "inventory_gap": 0.027337671461808988,
+        "capacity": 0.41714835939635675,
+        "collateral": 0.16988835440665936,
+        "next_wealth": 0.17516012095658534,
+        "debt": 0.11121166875243188,
+        "consumption": 0.0007371874589865356,
+        "J": 0.012131944119477715
+      }
+    }
+  },
+  "code_inputs": {
+    "model/dsge/__init__.py": "01b7e48e2008200ca51cb4b4b7407fe55316c959d90c3c5f3deb03ac3ca26cfb",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/shock_audit.py": "e6c64ac9dc3710b6d316782f600cac43cd1a4d97b1b52885c668efb257f0576c",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+    "scripts/lc_phase1/higher_order.py": "1920f8ae24edac69ce67e38f7631fd1988ea7cc501369a872060f8cf74a23ed1",
+    "scripts/lc_phase1/higher_order_design.json": "2722425f70accc142fd753fd6586abfca655882297577e98322682774ae5ce9d",
+    "scripts/lc_phase1/check_higher_order.py": "06d56e8d8433927f10908f44a9a453fe7901800007ffc5460dbe44f7543ef020",
+    "scripts/lc_phase1/settled_design.json": "3e2231932f5b831182b3ab2776bccf6812dae7b2f619fb27f15e9cb9d2254aae",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d"
+  },
+  "seed": 2026121611,
+  "months": 69,
+  "all_signs_each_point": 16,
+  "finite_original_gate": false,
+  "global_feasibility_claimed": false,
+  "parameters_modified": false,
+  "interpretation": "First sample is ordinary simulation, others are deliberate corner sequences. Constant positive vs negative collateral paths are not independent observations. Earlier tests remain unchanged.",
+  "local_replay": "python -m scripts.lc_evidence.stress --frozen S7_FOLDER --out NEW",
+  "failures_sha256": "ef27125a0ffc82d41dce9a5ea5272b4bc2de283d471efbfb33aa527b49dd985b",
+  "local_sha256": {
+    "states.csv": "01370c00a66317b376df019028b6485d77f64465c8d880cb179f94e78672b9c0"
+  }
+}
