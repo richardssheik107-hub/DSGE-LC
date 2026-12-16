@@ -281,6 +281,14 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "research_evidence_20261216": {
+    "overview": {
+      "audit": "docs/validation/lc_evidence_overview_20261216.json",
+      "portable": "python -m scripts.lc_evidence.overview",
+      "local": "python -m scripts.lc_evidence.overview --out NEW",
+      "scope": "Self-contained offline research view and optional visual checks. All conclusions restricted to their source evidence boundaries.",
+      "guide": "scripts/lc_evidence/README.md",
+      "export": "python -m scripts.lc_evidence.render_charts --html HTML --out NEW --browser BINARY"
+    },
     "account": {
       "audit": "docs/validation/lc_evidence_account_20261216.json",
       "portable": "python -m scripts.lc_evidence.account",

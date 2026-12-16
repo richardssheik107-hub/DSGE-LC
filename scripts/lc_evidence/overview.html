@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>碳酸锂 · 期现价格与产业决策 | DSGE 研究核验</title>
+<style>
+:root{--paper:#f3f6f7;--ink:#132e46;--soft:#50667a;--rule:#d9e3e7;--line:#d1dee4;--demand:#00786e;--cost:#bb4b22;--warm:#fff1e6;--cool:#e6f5f2;--navy:#102e48;--text:'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif;--num:'Segoe UI','Microsoft YaHei',sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.62 var(--text);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,ul{margin:0}h1{font-size:clamp(24px,2.1vw,32px);line-height:1.36;letter-spacing:-.025em}h2{font-size:20px;line-height:1.5}h3{font-size:16px}
+a{color:#006a70;text-decoration-color:#91babb;text-underline-offset:4px}
+b,strong{font-weight:650}
+button,select{font:inherit;font-size:14px;color:inherit;cursor:pointer;background:white;border-radius:6px;padding:7px 13px;border:1px solid var(--line)}
+button{font-weight:550}button:hover,select:hover{background:#eff7f7}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #b67f2f;outline-offset:3px}
+button[aria-pressed=true]{color:white;background:var(--navy);border-color:var(--navy)}
+input{cursor:pointer;accent-color:var(--demand);min-width:60px}select{max-width:100%}
+.frame{width:min(1376px,95%);margin:auto}header{background:var(--navy);color:white}
+.head,.row,.spread,.switch,.legend,.align{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.spread,.head{justify-content:space-between}.head{min-height:62px;gap:8px}.brand{display:flex;gap:18px;align-items:center;font-size:17px;font-weight:650}
+.logo{font:700 17px var(--num);letter-spacing:1.4px;border-right:1px solid #577085;padding-right:16px;color:#94e1d1}
+.dateline{font-size:13px;color:#bed3df;letter-spacing:.04em}
+nav{background:white;border-bottom:1px solid var(--line)}.tabs{display:flex;align-items:stretch;gap:clamp(12px,3.2vw,49px)}.tabs button{padding:13px 0;border:0;border-bottom:3px solid transparent;border-radius:0;font-size:16px;color:var(--soft)}
+.tabs button[aria-selected=true]{font-weight:700;color:var(--demand);border-bottom-color:var(--demand)}.tabs button:hover{background:white;color:var(--demand)}
+main{padding:23px 0 35px}section[hidden],.onlyPaper,[hidden]{display:none!important}
+.kicker{color:var(--demand);font:650 13px/1.65 var(--num);letter-spacing:.06em;margin-bottom:5px}
+.lead{margin:7px 0 17px;color:var(--soft);font-size:15px;max-width:95ch}
+.card,.plot,.stamp{border:1px solid var(--rule);background:white;border-radius:10px;min-width:0}
+.card{padding:21px 24px}.stack{display:grid;gap:15px}.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.trio,.plots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.stamp{padding:13px 17px}.stamp:first-child{border-left:4px solid var(--demand)}.stamp:nth-child(2){border-left:4px solid var(--cost)}.stamp:nth-child(3){border-left:4px solid #597693}
+.stamp h3{margin-bottom:4px}.stamp p{font-size:14px;color:var(--soft)}
+.fine,.note{font-size:13px;color:var(--soft);line-height:1.68}.note{margin-top:10px}
+.green,.demand{color:var(--demand)}.red,.cost{color:var(--cost)}
+.switch{gap:5px}#quote,#error{margin:10px 0}.switch button{padding:6px 12px}
+.tools{margin:4px 0 13px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.legend{font-size:14px;gap:16px}.legend b:before{content:"";display:inline-block;vertical-align:middle;width:21px;border-top:3px solid currentColor;margin-right:8px}
+.legend .cost:before{border-top-style:dashed}.legend s{text-decoration:none}
+.rangeline{padding:10px 17px;display:flex;align-items:center;gap:14px;background:white;border:1px solid var(--rule);border-radius:8px;margin-bottom:13px}
+.rangeline b{min-width:67px}.rangeline input{flex:1} .rangeline output{min-width:65px;font-weight:700}.rangeline button{padding:3px 10px}
+.plot{padding:12px 14px 7px;position:relative}.plot h3{white-space:nowrap;display:flex;align-items:baseline;gap:9px;font-size:16px}
+.plot .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.plot small{white-space:nowrap;color:var(--soft);font-weight:400;font-size:13px}.plot .values{display:flex;gap:15px;font:650 21px/1.4 var(--num);margin-top:2px}.plot .values span{min-width:0}
+.plot svg{display:block;width:100%;height:auto;cursor:crosshair;overflow:visible}.plot .label,.axis{font:12px var(--num);fill:#586f80}
+.plot .num{font:italic 16px Georgia,serif;font-weight:400}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:13px 0}
+.kpis strong{display:block;font:650 clamp(21px,2vw,29px)/1.45 var(--num);letter-spacing:-.025em}.kpis span{font-size:13px;color:var(--soft)}
+.stripe{background:#eef4f7;border-left:4px solid #8ca5b7;padding:13px 16px;margin-top:12px;border-radius:0 6px 6px 0}
+.warn{background:var(--warm);border-color:var(--cost)}.yes{background:var(--cool);border-color:var(--demand)}
+.tablebox{max-width:100%;overflow-x:auto}
+table{width:100%;font:14px/1.55 var(--num);border-spacing:0;border-collapse:collapse;margin-top:12px;text-align:right}
+th{text-align:right;background:#eef3f6;color:#385269;font-weight:600}th,td{padding:8px 9px;border-bottom:1px solid var(--rule);white-space:nowrap}td:first-child,th:first-child{text-align:left}tbody tr:hover{background:#f2f9fa}
+tr.accent{background:var(--cool);color:#075f59;font-weight:650}tr.caution{background:var(--warm)}
+.pair{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.pair>div{flex:1;min-width:104px}
+.bars{margin:12px 0}.bar{display:grid;grid-template-columns:104px 1fr 66px;align-items:center;gap:7px;padding:6px 0}
+.bar i{display:block;height:13px;border-radius:2px;background:#e8eff2;overflow:hidden}.bar u{display:block;height:100%;background:var(--demand);border-radius:2px}.bar b{font-family:var(--num);text-align:right;font-weight:600}
+.field{font-size:14px;color:var(--soft);display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card p+p{margin-top:9px}.card h2+p,.card h3+p{margin-top:8px}.card>.switch,.card>.spread:not(:first-child){margin-top:12px}
+.gauge svg{display:block;width:100%;margin:7px auto}.gauge svg text{font:14px var(--num)}
+.sites{display:grid;grid-template-columns:repeat(4,1fr);gap:7px 18px;margin-top:12px}.sites a{overflow-wrap:anywhere}
+code{font:13px/1.6 Consolas,monospace;overflow-wrap:anywhere;color:#2a4b61}
+details{margin-top:6px}summary{cursor:pointer;font-weight:600}
+footer{font-size:13px;color:var(--soft);padding:18px 0 0;margin-top:24px;border-top:1px solid var(--line)}
+.critical{font-size:16px;color:var(--cost)}#fatal{padding:15px;background:var(--warm)}
+.dl{white-space:nowrap;color:#007068}
+@media(max-width:1080px){.plots{grid-template-columns:repeat(2,minmax(0,1fr))}.trio{gap:8px}.split{grid-template-columns:1fr}.card{padding:17px}.tabs{justify-content:space-between}.sites{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.frame{width:93%}.head{padding:12px 0}.brand{font-size:15px;gap:10px}.logo{font-size:14px;padding-right:10px}
+.dateline{font-size:12px}.tabs{gap:3px}.tabs button{font-size:14px;padding:11px 1px}.trio{grid-template-columns:1fr}.plots{grid-template-columns:1fr}.card{padding:14px}
+main{padding-top:18px}.rangeline{gap:7px;padding:9px}.rangeline .fine{display:none}.rangeline button{font-size:13px}.legend{gap:8px;font-size:13px}
+.switch button{font-size:13px;padding:6px 8px}.kpis{gap:8px}.kpis strong{font-size:20px}.kpis span{font-size:12px}
+.sites{grid-template-columns:repeat(2,1fr)}.plot .values{font-size:20px}h2{font-size:18px}.bar{font-size:14px;grid-template-columns:94px 1fr 62px}.tools{gap:8px}
+}
+body.paper{background:white}.paper .frame{width:1520px;margin:auto}.paper main{padding:16px 0 8px}
+.paper .web,.paper nav,.paper footer,.paper .rangeline,.paper .tools{display:none!important}
+.paper .onlyPaper{display:block!important}.paper .head{height:58px;min-height:58px}.paper h1{font-size:32px}.paper .lead{font-size:18px;max-width:none;margin:6px 0 14px}
+.paper .plots{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.paper .plot{padding:13px 14px 9px}.paper .plot[data-k=I]{display:none}.paper .plot .values{padding-top:2px}.paper .plot h3{font-size:19px}
+.paper .plot .values{font-size:24px}.paper .plot small{font-size:15px}.paper .plot .num{font-size:19px}.paper .plot .label{font-size:14px}.paper .plot .top{min-height:31px}.paper .plot .values{margin-bottom:6px}
+.paper .paperfoot{font-size:16px;line-height:1.6;border-top:1px solid var(--rule);padding:13px 0 8px;margin-top:15px;color:#3f586b}
+.paper .paperfoot b{color:var(--ink)}.paper .stamp{padding:13px 16px}.paper .stamp h3{font-size:18px}.paper .stamp p{font-size:16px}
+@media print{.tools,.rangeline,nav,.dl,footer{display:none}.head{color:var(--ink)}.card,.plot{break-inside:avoid}body{background:white}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="frame head"><div class="brand"><span class="logo">LC / DSGE</span>碳酸锂期现价格形成机制</div><div class="dateline">月度模型　·　E01–E40　 /　2026.12.16</div></div></header>
+<nav aria-label="专题"><div class="frame tabs" role="tablist">
+<button role="tab" data-tab="response">机制响应</button><button role="tab" data-tab="signals">信息识别</button><button role="tab" data-tab="market">产业口径</button><button role="tab" data-tab="scope">验证边界</button>
+</div></nav>
+<div id="fatal" hidden></div>
+<main class="frame">
+<section id="response" role="tabpanel">
+<div class="kicker web">01　/　冻结政策 R7C　·　合成参数</div>
+<h1 id="hero">现货都涨，产量为什么走向相反？</h1>
+<p class="lead" id="summary">需求权重提高后，现货、采购承诺和产量一起上升。单位非工资投入增加后，现货涨得更多，采购承诺和产量回落。两种情形下，有效产能都要到第 3 期才开始变化。</p>
+<div class="tools">
+<div class="switch" id="shock" aria-label="冲击选择"><button data-v="both">两组对照</button><button data-v="demand">需求权重</button><button data-v="cost">生产成本</button></div>
+<div class="switch" id="units" aria-label="显示单位"><button data-v="pct">相对变化</button><button data-v="level">水平差</button></div>
+<div class="switch" id="window" aria-label="展示区间"><button data-v="12">0–12 期</button><button data-v="68">0–68 期</button></div>
+<div class="legend"><b class="demand">需求权重</b><b class="cost">生产成本</b></div>
+</div>
+<div class="rangeline"><output id="hLabel" for="h">第 0 期</output><input id="h" type="range" min="0" max="12" value="0" aria-label="冲击后月数"><button id="reset">回到当期</button><span class="fine">横轴为冲击后月数，拖动或点击曲线可同步读数</span></div>
+<div class="plots" id="plots"></div>
+<div id="takeaways" class="trio" style="margin-top:14px"></div>
+<div class="onlyPaper paperfoot" id="paperfoot"></div>
+<div class="stack web" style="margin-top:15px">
+<div class="card">
+<div class="spread"><h2>用方程核对响应</h2><button class="dl" id="identityCsv">方程分项 CSV</button></div>
+<p class="note">第 0–3 期采用完整分支加总。每一列来自相同均衡，各分项相加得到对应的响应。供给侧和需求侧分别核对同一个现货价，两张表不能相加。</p>
+<div class="spread"><select id="identity" aria-label="方程分项"><option value="orders">E04 / E05 / E23　新采购承诺</option><option value="supply">E09　现货价格 · 供给侧</option><option value="demand">E04 / E37　现货价格 · 需求侧</option><option value="starts">E16　新开工</option><option value="basis">E27　期现基差</option></select>
+<div class="switch" id="treeH"><button data-v="0">当期</button><button data-v="1">第 1 期</button><button data-v="2">第 2 期</button><button data-v="3">第 3 期</button></div></div>
+<div class="split"><div id="idTable" class="tablebox"></div><div id="idNotes"></div></div>
+</div>
+<div class="card">
+<div class="spread"><h2 id="tableHeading">逐期核算</h2><div class="row"><button class="dl" id="csv">全部 23 项响应 CSV</button><button class="dl" id="trees">四期全树 CSV</button></div></div>
+<p class="note">展示正向创新条件均值与同期随机基准之差。基准取正负两组条件均值的等权平均。第 0 期为当期创新实现后的首次决策，此后所有创新都恢复原分布。各图纵轴独立。价格和数量以模型单位计。</p>
+<div id="detail" class="tablebox"></div>
+<p class="note">全树栏为第 0–3 期所有离散分支的条件期望，合并了决策相同的抵押创新分支。模拟标准误按 16 个独立组计算，仅反映数值积分误差。百分比以同期基准为分母，库存、基差与溢价保留水平差。</p>
+</div>
+<div class="card"><h2>读图时先看三个时点</h2><div class="split" id="walk" style="margin-top:14px"></div>
+<p class="note">锚点开始，四维独立等概率正负创新。其余当期创新覆盖 8 种组合，后续随机数在正负路径之间共享，每个冲击各 128 对路径。每期均按同一政策评价 16 个后继。路径长度只覆盖 69 个月。不能从正负响应对称推断结构是线性的。</p></div>
+</div>
+</section>
+
+<section id="signals" role="tabpanel" hidden>
+<div class="kicker">02　/　35 个月　·　合成数据识别诊断</div>
+<h1>知道数据属于哪一个月，还要知道何时能看见</h1>
+<p class="lead">固定同一个目标月，分别判断当月需求和成本创新的方向。两者都猜对的随机基准是 25%。观察窗口向后移动，允许使用的公告和报价随之增加。</p>
+<div class="stack">
+<div class="split">
+<article class="card">
+<h2>两种方向同时判对的比例</h2>
+<div class="spread"><label class="field">信息规则<select id="clockRule">
+<option value="dated_growth">按发布日，允许首报环比</option><option value="dated_levels">仅用相邻首报产量水平</option><option value="dated_postclose">仅用月末后公布的环比</option><option value="dated_no_M">去掉成本代理</option><option value="dated_postclose_no_M">月末后环比，去掉成本代理</option><option value="dated_price_now">假定实际现货当月可得</option><option value="dated_no_B">去掉同日期现报价</option><option value="index">按数据所属月立即可得</option></select></label></div>
+<div id="releaseResults"></div>
+<p class="note">实际现货需等 CPI。月末首报环比含两个月的临时信息。成本取若干已核实发布日期中最晚一天，其余材料假定及时可见。期现比以配对报价日为可见日。尚无完整实时数据库。</p>
+</article>
+<article class="card">
+<div class="spread"><h2>哪类观测更有帮助？</h2><button class="dl" id="directions">方向判断 CSV</button></div>
+<div class="switch" id="signPeriod"><button data-v="0">当月</button><button data-v="1">次月</button><button data-v="3">三个月后</button><button data-v="34">全期</button></div>
+<div id="signTable" class="tablebox"></div>
+<p class="note">本表按模型月份归属，暂不加公告延迟。P 为实际现货，Q 为产量，B 为同日 log(F/P)，M 为投入代理。P、Q 和 M 使用对数一阶差分。提高精度情景把指定观测的噪声标准差降到原来的四分之一。</p>
+</article>
+</div>
+<div class="split">
+<article class="card"><h2>能否同时找回成本冲击的持续性与幅度？</h2>
+<div id="paramTable" class="tablebox"></div>
+<p class="note">独立 512 条合成路径，每条 35 个月。用冻结政策生成数据，再以一阶协方差准则在有限网格内恢复参数。双达标指持续性与 0.75 相差不超过 0.10，幅度相对 0.01 误差不超过 25%。边界率指估计落在网格边界的比例。</p>
+</article>
+<article class="card"><h2>优先核实产量版本和投入计价</h2><div id="versions"></div>
+<div class="stripe">同一组观测能帮助判断冲击方向，也可能不足以精确估出持续性。两项实验分别报告，不把方向命中率换成参数识别结论。</div></article>
+</div>
+<details class="card"><summary>计算设计与适用范围</summary>
+<p class="note">按 35 个目标月分别抽取 6 组，每组枚举开工成本与抵押两项的 4 种组合，再配对需求和经营成本的 4 个方向。共 3,360 条路径，组内共享随机数。基于已知载荷的线性投影规则，条件于非线性合成路径，对假定的高斯测量噪声作数值积分。没有方向信号时两个方向分别以等概率处理。百分比为模型条件下的平均判断能力，不能解读为历史行情预测准确率。</p>
+<p class="note">P、Q、B 的水平误差标准差分别为 0.005、0.01、0.005。M 的基准载荷为 1，含 0.5 倍观测价格反馈，独立误差标准差为 0.01。缺失的投入月份不提前补齐。全期复盘只用原 35 个月相关观测及其后续发布。</p>
+</details></div></section>
+<section id="market" role="tabpanel" hidden>
+<div class="kicker">03　/　真实资料　·　必要条件核验</div>
+<h1>一条库存路径，能否同时解释物量和期现价格？</h1>
+<p class="lead">国内产量加净进口再减库存变动，得到表观耗用。封闭模型没有净进口。如果把全国表观耗用直接放进模型，就必须先解释这部分额外供应从哪里来。</p>
+<div class="stack">
+<div class="card"><div class="spread"><h2>从物量清算到库存持有条件</h2><span class="fine">2023 年 7 月至 2025 年 8 月　·　26 个月</span></div>
+<div id="supply"></div>
+<div class="split" style="margin-top:17px">
+<div><h3>允许模型覆盖表观耗用的固定比例 θ</h3>
+<p class="note">把调查总库存当作可自由支配库存的上限，初始持有量也可以在这个范围内任取。暂不计库存损耗，安全债券价格上限取 1。</p>
+<div class="switch" id="quote"><button data-v="end">月末共同报价日</button><button data-v="survey">库存调查日</button></div>
+<div class="switch" id="error"><button data-v="0">0%</button><button data-v="25">0.25%</button><button data-v="50">0.5%</button><button data-v="100">1%</button><button data-v="200">2%</button><button data-v="500">5%</button></div>
+<p class="note">每个价格允许的相对偏差。放宽时同时让现货向下、期货向上。期限、税费、品级、统计日期的差别都可能造成偏差。</p>
+<div class="gauge" id="gauge"></div>
+</div>
+<div id="jointResult"></div>
+</div>
+<details><summary>查看联合限制的推导和例外检验</summary>
+<p class="note">令 A 为统计表观耗用，Q 为国内产量，I 为可持有库存。要求每月满足 Q + I<sub>上期</sub> − I = θA，且 I 在零与当月调查库存之间。对所有连续子区间求和即可分别得到 θ 的下界与上界。再由 E22、E24、E35，在非负持有成本与借款楔子下，正库存要求 P ≤ α<sub>I</sub> qF。即使放宽报价仍不满足时，相应月份的可自由持有库存只能为零。</p>
+<p class="note">两种计价日各有 21 个月具备可用合约，另 5 个月不施加价格约束。假定一期可比期货报价不超过包围下一观察日的两份合约中收盘和结算四个报价的最大值。实际月度价格未必服从这条期限上界。周度库存、实际货权和月末决策时点也可能不同。最少例外数只放松价格条件，物量月份全部保留。</p>
+<div id="sensitivity" class="tablebox"></div>
+</details></div>
+<div class="split">
+<article class="card"><h2>五项投入能代表多少成本？</h2><div id="costInfo"></div></article>
+<article class="card"><h2>贴现与产能退出能否相容？</h2>
+<div class="spread"><select aria-label="产能分母" id="plant"><option value="design_t_per_year">环评设计 2 万吨 / 年</option><option value="later_built_t_per_year">后续披露 2.3 万吨 / 年</option></select><select id="bond" aria-label="贴现情景"></select></div>
+<div id="rateInfo"></div>
+<p class="note">以安居累计转固作为平均成本参照，建设间隔取 14 个月，负荷曲率取 2，按观测利用率上沿、投产后立即满效率计算。仅检查工资和遗漏投入净额有正空间这一必要条件。国债收益率换算只用于量级对照，不能直接认定为偏好参数。</p>
+</article></div>
+</div></section>
+<section id="scope" role="tabpanel" hidden>
+<div class="kicker">04　/　原始方程　·　数据映射　·　复核入口</div>
+<h1>局部机制可以复算，历史冲击仍待识别</h1>
+<p class="lead">必须分别回答两个问题。冻结政策能否在给定路径上满足原方程？把合成尺度与观测口径放在一起时，能否覆盖真实波动？</p>
+<div class="stack"><div class="split"><div class="card"><h2>同一政策，逐状态检查所有后继</h2><div id="auditList" class="tablebox"></div><div id="stress"></div></div>
+<div class="card"><h2>观测变化超出一阶可达范围的次数</h2><div id="boxCheck"></div></div></div>
+<div class="card"><h2>接下来最值得核实的三件事</h2>
+<div class="trio" style="margin-top:12px">
+<div class="stamp"><h3>01　统一生产口径</h3><p>匹配同线产量、原料采购、能源单价与副产品抵扣。把工资、折旧及资本开支单列。</p></div>
+<div class="stamp"><h3>02　核实货权与消耗</h3><p>分开生产商、下游和在途库存。用独立的下游实际投入核对耗用，保留贸易缺口。</p></div>
+<div class="stamp"><h3>03　重验少数参数</h3><p>先校准可解释的技术量级，再检验能否区分成本创新与价格反馈。同步检查路径和估计边界。</p></div>
+</div></div>
+<div class="card"><div class="spread"><h2>原始证据索引</h2><a id="guide" target="_blank" rel="noopener">复算说明 ↗</a></div>
+<p class="note">页面内容可离线使用。下方链接打开 GitHub 上的核验记录。每项含输入指纹或生成依据，完整的受限资料保存在本地。</p>
+<div id="records" class="sites"></div><p class="note">R7C 冻结政策指纹</p><code id="hash"></code>
+</div></div></section>
+<footer class="spread"><span>碳酸锂研究　 /　合成机制、观测条件与核验结果分列</span><span>机制实验采用四维正负创新　·　未对真实市场做结构估计</span></footer>
+</main>
+<script type="application/json" id="payload">@@DATA@@</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),D=JSON.parse(el('payload').textContent),query=new URLSearchParams(location.search),paper=query.get('sheet'),isSheet=['cost','demand'].includes(paper);
+const ui={shock:isSheet?paper:'both',units:'pct',window:'12',quote:'end',error:'0',signPeriod:'34',h:0};
+const keyOrder=['P','F','Q','C','J','K_e','I','basis','premium'];
+const labels={P:'现货价格',F:'期货价格',Q:'当期产量',C:'新采购承诺',J:'新开工',K_e:'有效产能',I:'期末库存',basis:'当期基差',premium:'风险溢价',expected_spot:'下期现货预期',flexible:'灵活耗用',committed:'前期承诺兑现',omega:'需求权重',m:'单位非工资投入'};
+const pretty={K_e:'Kᵉ',basis:'F − P',premium:'E[P′] − F',expected_spot:'E[P′]',flexible:'Dˢ',committed:'C₋₁',omega:'ω'};
+const shockName={demand:'需求权重',cost:'生产成本'},colors={demand:'#00786e',cost:'#bb4b22'};
+const series=(s,k)=>D.panels[s][k],at=(s,k,h=0)=>series(s,k)[h];
+const nfmt=(x,n=2)=>Number(x).toFixed(n).replace(/^-0(\.0+)?$/,'0$1');
+const pct=(x,n=2)=>nfmt(x*100,n)+'%';
+const signed=(x,n=3)=> (x>0&&x>=.5*10**(-n)?'+':'')+nfmt(x,n).replace('-','−');
+const level=x=>x===null?'—':Math.abs(x)<1e-16?'0':Math.abs(x)<1e-5?x.toExponential(3):nfmt(x,7);
+const count=x=>Number(x).toLocaleString('en-US');
+const cell=(i,x)=>'<td>'+x+'</td>';
+function table(headers,rows,highlight=()=>'',id=''){return '<table'+(id?' id="'+id+'"':'')+'><thead><tr>'+headers.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,j)=>'<tr class="'+highlight(j)+'">'+r.map((x,i)=>cell(i,x)).join('')+'</tr>').join('')+'</tbody></table>'}
+function cards(pairs){return '<div class="kpis">'+pairs.map(([v,l])=>'<div><strong>'+v+'</strong><span>'+l+'</span></div>').join('')+'</div>'}
+function bars(pairs){return '<div class="bars">'+pairs.map(([l,v,n,c])=>'<div class="bar"><span>'+l+'</span><i><u style="width:'+Math.max(0,Math.min(100,v*100))+'%;background:'+(c||colors.demand)+'"></u></i><b>'+(n||pct(v,1))+'</b></div>').join('')+'</div>'}
+const stripe=(s,kind='')=>'<div class="stripe '+kind+'">'+s+'</div>';
+function toggle(id,f){
+ const btn=[...el(id).querySelectorAll('button')];
+ const refresh=()=>btn.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===ui[id])));
+ btn.forEach(b=>b.onclick=()=>{ui[id]=b.dataset.v;refresh();f()});refresh()
+}
+function activate(tab){
+ if(!['response','market','signals','scope'].includes(tab))tab='response';
+ document.querySelectorAll('[role=tab]').forEach(b=>{b.setAttribute('aria-selected',String(b.dataset.tab===tab));b.setAttribute('aria-controls',b.dataset.tab);el(b.dataset.tab).hidden=b.dataset.tab!==tab});
+}
+const shown=()=>ui.shock==='both'?['demand','cost']:[ui.shock],limit=()=>+ui.window;
+
+
+function units(k){
+ if(k==='premium')return [0,1e9,'10⁻⁹ 价格单位',3];
+ if(k==='basis')return [0,1e4,'10⁻⁴ 价格单位',3];
+ if(k==='I')return [0,1,'数量单位',0];
+ if(ui.units==='pct')return [1,1,'%',4];
+ return [0,1,'模型单位',7];
+}
+const val=(s,k,h)=>{const [col,mult]=units(k);return at(s,k,h)[col]*mult};
+const trace=(s,k,h)=>signed(val(s,k,h),units(k)[3])+(units(k)[2]==='%'?'%':'');
+function plot(k){
+ let vals=shown().flatMap(s=>series(s,k).slice(0,limit()+1).map((_,h)=>val(s,k,h)));
+ let lo=Math.min(0,...vals),hi=Math.max(0,...vals);const flat=hi===lo;
+ if(flat){lo=-1;hi=1}
+ const span=hi-lo;lo-=.105*span;hi+=.105*span;
+ const X=h=>64+h/limit()*323,Y=v=>12+113*(hi-v)/(hi-lo);
+ const dims=units(k),svgtitle=labels[k]+'，第 0 到 '+limit()+' 期，单位 '+dims[2];
+ const ticks=limit()===12?[0,3,6,9,12]:[0,12,24,36,48,60,68];
+ let svg='<svg viewBox="0 0 405 157" role="img" aria-label="'+svgtitle+'">';
+ function line(x1,y1,x2,y2,c,s=1){return '<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+s+'"/>'}
+ function text(x,y,s,align='middle'){return '<text x="'+x+'" y="'+y+'" text-anchor="'+align+'" class="label">'+s+'</text>'}
+ for(const t of ticks){
+  svg+=line(X(t),10,X(t),130,'#e6eef1');
+  svg+=text(X(t),149,t);
+ }
+ const scale=span>=2?2:span>=.1?3:span>=.005?4:6;
+ const trim=x=>Math.abs(x)<1e-14?'0':Math.abs(x)<.0003?x.toExponential(1):String(+nfmt(x,scale));
+ const step=flat?1:Math.max(Math.abs(hi),Math.abs(lo))/1.105;
+ const levels=flat?[0]:[0,hi-.105*span,lo+.105*span];
+ for(const q of new Set(levels)){
+  if(q!==0&&Math.abs(q)<.175*step)continue;
+  svg+=line(64,Y(q),387,Y(q),q===0?'#839baa':'#dbe6e9',q===0?1.35:1);
+  svg+=text(56,Y(q)+4,trim(q),'end');
+ }
+ if(!isSheet)svg+=line(X(ui.h),9,X(ui.h),131,'#59748b',1.3);
+ for(const s of shown()){
+  const pts=Array.from({length:limit()+1},(_,t)=>[X(t),Y(val(s,k,t))]);
+  const dash=s==='cost'&&ui.shock==='both'?' stroke-dasharray="6 4"':'';
+  svg+='<polyline fill="none" stroke="'+colors[s]+'" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"'+dash+' points="'+pts.map(p=>p.join(',')).join(' ')+'"/>';
+  if(limit()===12)svg+=pts.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="2.35" fill="'+colors[s]+'"/>').join('');
+  svg+='<circle cx="'+pts[ui.h][0]+'" cy="'+pts[ui.h][1]+'" r="4.1" fill="'+colors[s]+'" stroke="white" stroke-width="1.2"/>';
+ }
+ if(flat)svg+=text(226,46,'本组样本各期均为零');
+ svg+='</svg>';
+ return '<article class="plot" data-k="'+k+'"><div class="top"><h3>'+labels[k]+'<span class="num">'+(pretty[k]||k)+'</span></h3><small>'+dims[2]+'</small></div><div class="values">'+shown().map(s=>'<span class="'+s+'">'+trace(s,k,ui.h)+'</span>').join('')+'</div>'+svg+'</article>'
+}
+function tableRow(s,k){
+ const [d,q,se,b,e]=at(s,k,ui.h);
+ return ['<b class="'+s+'">'+shockName[s]+'</b>',labels[k],level(b),level(d),q===null?'—':signed(q,4)+'%',level(se),level(e)]
+}
+function updatePlots(){
+ ui.h=Math.min(limit(),ui.h);el('h').max=limit();el('h').value=ui.h;el('hLabel').textContent='第 '+ui.h+' 期';
+ document.querySelectorAll('.legend b').forEach(b=>b.hidden=!(ui.shock==='both'||ui.shock===b.className));
+ el('plots').innerHTML=keyOrder.map(plot).join('');
+ el('tableHeading').textContent='第 '+ui.h+' 期　·　逐项核算';
+ el('detail').innerHTML=table(['创新','指标','同期基准','水平差','相对基准','模拟标准误 · 水平','全树水平差'],keyOrder.concat(['expected_spot','flexible','committed','omega','m']).flatMap(k=>shown().map(s=>tableRow(s,k))));
+ const omega=100*at('demand','omega')[0],span=s=>Math.max(...series(s,'premium').map(q=>Math.abs(q[0])))*1e9;
+ const peak=s=>series(s,'K_e').reduce((j,c,h,v)=>Math.abs(c[0])>Math.abs(v[j][0])?h:j,0);
+ const recap=(title,x)=>'<div class="stamp"><h3>'+title+'</h3><p>'+x+'</p></div>';
+ let notes=[];
+ if(isSheet){
+  const s=ui.shock;
+  const reduction=s==='demand'?'增加':'减少';
+  const contribution=at(s,'C',0)[4]/at(s,'Q',1)[4];
+  notes=[recap('本期签约，下期兑现','第 1 期产量'+reduction+'，其中上期采购承诺的变化占产量变化的 '+pct(contribution,1)+'。'),
+    recap('新开工先于产能','第 0 期新开工'+reduction+'。有效产能第 3 期开始变化，第 '+peak(s)+' 期的水平差绝对值最大。'),
+    recap('区分基差和风险溢价','库存保持为零。69 期内风险溢价变化的绝对值不超过 '+(Math.ceil(span(s)*100)/100).toFixed(2)+' × 10⁻⁹，不据此判断方向。')];
+ }else{
+  notes=[recap('需求权重创新','组合权重的对数几率提高 0.01。当期权重相对两组均值增加 '+nfmt(omega,4)+' 个百分点。'),
+  recap('生产成本创新','单位非工资投入的对数提高 0.01。当期投入系数相对两组均值增加 '+nfmt(at('cost','m')[1],4)+'%。'),
+  recap('先看基差，再看溢价','基差为期货减现货。溢价为下期预期现货减期货，其变动量级小于 10⁻⁸，暂不判断经济方向。')];
+ }
+ el('takeaways').innerHTML=notes.join('')
+}
+function chartSetup(){
+ ['shock','window','units'].forEach(id=>toggle(id,updatePlots));
+ el('h').oninput=e=>{ui.h=Number(e.target.value);updatePlots()};
+ el('reset').onclick=()=>{ui.h=0;updatePlots()};
+ el('plots').onclick=e=>{const svg=e.target.closest('svg');if(!svg)return;
+ const box=svg.getBoundingClientRect();ui.h=Math.min(limit(),Math.max(0,Math.round(((e.clientX-box.left)/box.width*405-64)*limit()/323)));updatePlots()};
+ const ratios=['demand','cost'].map(s=>pct(at(s,'C',0)[4]/at(s,'Q',1)[4],1));
+ el('walk').innerHTML='<p><b>第 0 期</b>　上期承诺已经确定。库存为零时，当期产量变化全部对应灵活耗用。新签采购在下一期交付。</p><p><b>第 1 期</b>　按全树核算，上期承诺变动分别占需求和成本两组产量变化的 '+ratios.join(' 和 ')+'。这是数量恒等式的分项比例。</p><p><b>第 3 期起</b>　新开工进入有效产能。建设期为 3 个月，爬坡权重依次为 0.45 和 0.80，存续部分随后转入成熟产能。</p><p><b>对照两种价格</b>　需求权重提高时，当期期货相对现货涨得更多。生产成本升高时，现货涨得更多。采购和风险承担共同调整。</p>';
+ if(isSheet){
+  document.body.classList.add('paper');
+  const d=paper==='demand';
+  el('hero').textContent=d?'需求权重提高，采购与产量同步增加':'生产成本上升，现货上涨而新开工收缩';
+  el('summary').textContent=(d?'需求权重相对同期基准增加 '+nfmt(at(paper,'omega')[0]*100,4)+' 个百分点。期货响应在当期最大，现货响应在次月最大。':'单位非工资投入相对同期基准增加约 '+nfmt(at(paper,'m')[1],2)+'%。当期现货涨幅大于期货，基差下降。')+'图中数值为第 0 期响应。';
+  el('paperfoot').innerHTML='<b>合成机制实验　·　R7C</b>　横轴为冲击实现后的月数，图示第 0–12 期。每个冲击 128 对路径，后续创新保持随机并在两组之间配对。<br>响应取正向创新条件均值减正负两组的等权均值。百分比以同一期等权均值为分母。基差和风险溢价保留价格水平差，各图纵轴独立。';
+ }
+ updatePlots();
+ el('csv').onclick=()=>download('response','LC_R7C_两组响应_69期');el('trees').onclick=()=>download('branch','LC_R7C_四期全树');el('directions').onclick=()=>download('signs','LC_R7C_方向判断');el('identityCsv').onclick=()=>download('account','LC_R7C_方程分项');const download=(k,name)=>{
+ const out=D.csv[k];
+ if(!out)throw Error('表格缺失');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/csv;charset=utf-8'}));a.download=name+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+}
+
+
+function identity(){
+ const names={m:'单位非工资投入',wage_unit:'单位工资',load_Q:'负荷成本中的产量项',load_K:'负荷成本中的产能项',adjust_now:'当期调产边际成本',adjust_next:'下期调产的贴现项',capacity_net:'产能和产量约束净项',
+ taste:'需求权重',composite_output:'最终复合产出',relative_price:'下游相对价格',flex_use:'当期灵活耗用',next_use:'投入份额 × 下期预期耗用',joint_weight:'随机贴现与价格的联合加权',future_adjust:'下期采购调整',current_adjust:'当期采购调整',
+ shadow:'下一期在建项目影子价值',discount:'生产者贴现因子均值',co_movement:'贴现与影子价值协方差',resource:'开工资源价格',queue:'已有项目拥挤',expected_spot:'下期现货预期',minus_spot:'减去当期现货',minus_premium:'减去风险溢价'};
+ const notes={
+  orders:['承诺为何接近下一期耗用变动的 40%？','在现有参数下，预定投入的份额为 0.10 ÷ (0.10 + 0.15) = 40%。采购最优条件给出了这个基准。偏离部分来自贴现、价格与耗用的共同变化，以及前后两期的采购调整。','分母为下一期预期实际耗用的响应。这里各期库存为零，分母也等于下一期预期产量响应。比例以百分点计，符号随分母变化。'],
+  supply:['边际生产成本如何对应现货变化？','每吨直接投入变化和现货价格变化可以不同。产量调整会改变设备利用率、负荷成本和跨期调产代价，工资也会随均衡变化。','每一项除以同一期基准现货价格，单位为百分点。产量与产能按成对路径的对数平均精确拆分负荷成本变化。'],
+  demand:['从灵活采购的一阶条件核对现货价','需求权重先改变部门支出。下游相对价格、最终产出与灵活耗用同时调整，共同决定现货价格。','在每对状态内，先把价格的对数变化按恒等式拆开，再乘两端价格的对数平均，最后按条件分支加总。单位为相对同期基准价格的百分点。'],
+  starts:['先看在建项目的未来价值','当期新开工由未来影子价值、贴现、开工资源价格和在建拥挤共同决定。投资已作选择时，新产能仍需等到第 3 期才能进入。','仅适用于此处正开工的内点。分母是同期新开工基准，单位为百分点。贴现和影子价值的乘积按两端均值拆开。'],
+  basis:['基差与风险溢价分开看','期货减现货，等于预期下期现货减当期现货，再减去风险溢价。即使预期现货上升，若当期现货升幅更大，基差也会下降。','均为价格水平差。风险溢价变化很小，保留科学记数，不据此判断风险承担的独立作用。']};
+ ui.treeH='0';
+ function display(){
+  let k=el('identity').value;const by=s=>D.account.filter(t=>t[0]===s&&t[1]===+ui.treeH&&t[2]===k);
+  let a=by('demand'),b=by('cost');
+  const fmt=(r,all=false)=>k==='basis'?level(r[all?6:4]):r[all?7:5]===null?'—':signed(r[all?7:5],5);
+  let body=a.map((x,i)=>[names[x[3]],fmt(x),fmt(b[i])]);
+  body.push(['总响应',fmt(a[0],true),fmt(b[0],true)]);
+  el('idTable').innerHTML=table(['方程分项','需求创新','成本创新'],body,i=>i===body.length-1?'accent':'');
+  let [title,note,unit]=notes[k];el('idNotes').innerHTML=stripe('<b>'+title+'</b><p class="note">'+note+'</p>','yes')+'<p class="note">'+unit+' 各分项为恒等式核算，不能单独解释成因果贡献。</p>'
+ }
+ toggle('treeH',display);el('identity').onchange=display;display()
+}
+function signals(){
+ const sources={P:'仅 P',PQ:'P + Q',PQB:'P + Q + B',PQBM:'P + Q + B + M',complete_M:'补齐成本缺月',precise_M:'提高 M 精度',precise_Q:'提高 Q 精度'};
+ function update(){
+  const sub=Object.keys(sources).map(id=>D.signs.find(r=>r.lag_cap==ui.signPeriod&&r.design===id));
+  el('signTable').innerHTML=table(['情景','需求判对','成本判对','同时判对','模拟标准误'],sub.map(r=>[sources[r.design],pct(r.demand),pct(r.cost),pct(r.joint),nfmt(100*r.se_joint,2)+' 个百分点']),i=>i===3?'accent':'');
+ }
+ toggle('signPeriod',update);update();
+ function clock(){
+ const a=D.clock.filter(v=>v.variant===el('clockRule').value),ref=D.clock.find(v=>v.variant==='index'&&v.horizon===0);
+ const labels=['当月末','次月末','三个月后','样本截止日','报告出齐后'];
+ const ab=a[0].no_signal_demand,bc=a[0].no_signal_cost;
+ el('releaseResults').innerHTML=bars(a.map((r,i)=>[labels[i],r.joint,pct(r.joint),i===0?colors.cost:colors.demand]))+
+  stripe('按所属月立即可得时，当月判对 '+pct(ref.joint)+'。当前规则下为 <b>'+pct(a[0].joint)+'</b>。35 个月中，需求有 '+ab+' 个月、成本有 '+bc+' 个月没有可区分当期方向的信号。')+
+  '<p class="note">“样本截止日”统一截到 2025 年 9 月末，目标月各不相同。“报告出齐后”包括原样本月份的后续发布。横条满格为 100%。</p>';
+ }
+ el('clockRule').onchange=clock;clock();
+ const alg={P:'仅 P',PQ:'P + Q',PQB:'P + Q + B',PQM_known:'P + Q + M',PQBM_known:'四项，已知映射',PQBM_profile:'四项，另估映射'};
+ const par=Object.keys(alg).map(k=>D.param.find(v=>v.method===k));
+ el('paramTable').innerHTML=table(['信息组合','双达标','持续性绝对误差','幅度相对误差','边界率'],par.map(x=>[alg[x.method],pct(x.both_near),nfmt(x.mae_rho,3),pct(x.mae_sigma_relative,1),pct(x.on_edge,1)]),i=>i===4?'accent':'');
+ const v=D.qFloors[0],a=D.signs.filter(r=>r.lag_cap===34),acc=k=>a.find(z=>z.design===k).joint;
+ el('versions').innerHTML='<p>在全期复盘中，四项观测同时使用时，需求与成本方向同时判对 '+pct(acc('PQBM'))+'。如果只补齐 4 个投入缺月，这项比例为 '+pct(acc('complete_M'))+'。如果只提高产量观测精度，则为 '+pct(acc('precise_Q'))+'。</p><p>但首报与案例口径有 '+v.n+' 个产量水平可比月。允许原有显示精度后，仍有 '+v.incompatible_intervals+' 个月的取值区间不相交。若两版测同一真值，合并对数均方根误差至少为 '+nfmt(v.min_pooled_rms_log,5)+'，去掉偏差最大的一期后下界降至 '+nfmt(v.best_omission_rms_log,5)+'。</p><p class="note">这个下界来自两版数据之间的距离。它不能直接用作噪声标准差，调低噪声的试验也不能当成已达到的数据质量。</p>';
+}
+function interval(v){
+ const l=v.theta_lower,u=v.theta_upper,fit=l<=u+1e-10;
+ const place=x=>23+504*Math.max(0,Math.min(1,(x-.6)/.4));
+ const a=place(l),b=place(u),L=Math.min(a,b),H=Math.max(a,b);
+ let g='<svg viewBox="0 0 552 100" role="img" aria-label="下界 '+pct(l)+'，上界 '+pct(u)+'"><line x1="23" y1="49" x2="527" y2="49" stroke="#bdccd4" stroke-width="2"/>';
+ for(let i=0;i<=4;i++){
+  let x=23+126*i;g+='<path d="M'+x+' 44v12" stroke="#7091a5"/><text x="'+x+'" y="81" text-anchor="middle" fill="#50667a">'+(60+10*i)+'%</text>'
+ }
+ let c=fit?colors.demand:colors.cost;
+ g+='<rect x="'+L+'" y="43" width="'+Math.max(1,H-L)+'" height="12" rx="4" opacity=".28" fill="'+c+'"/>';
+ for(let [x,t] of [[a,'下界 '+pct(l)],[b,'上界 '+pct(u)]]){
+  g+='<circle cx="'+x+'" cy="49" r="5" fill="'+c+'"/><text fill="'+c+'" x="'+(x===L?Math.max(1,x-66):Math.min(550,x+66))+'" y="27" text-anchor="'+(x===L?'start':'end')+'">'+t+'</text>';
+ }
+ return g+'</svg>'
+}
+function market(){
+ const ref=D.caps.find(v=>v.window==='book'&&v.snapshot==='previous'&&v.cap==='total'&&v.decay==='lossless');
+ el('supply').innerHTML=cards([[pct(ref.net_fraction),'净进口 / 表观耗用合计'],[nfmt(ref.required_opening_over_survey)+' 倍','所需期初库存下界 / 调查总库存'],[ref.first_insufficient_origin.replace('-','.'),'调查期初库存首次不够用']])+
+ '<p>即使不给后续库存设上限，给定调查期初库存时，封闭模型也无法承担全部表观耗用。只施加物量和调查总库存上限时，固定覆盖比例 θ 的可行范围是 <b>'+pct(ref.theta_lower)+' 至 '+pct(ref.theta_upper)+'</b>。这一比例只检验口径相容性。</p>';
+ function show(){
+  const rows=D.market.reference_grid.filter(r=>r.mode===ui.quote),v=rows.find(x=>x.error_bp==ui.error),z=D.market.examples.find(r=>r.mode===ui.quote&&r.decay==='lossless');
+  el('gauge').innerHTML=interval(v);
+  el('jointResult').innerHTML='<h3>联立后的必要条件</h3>'+cards([[v.forced_zero+' / '+v.price_months,'要求可持有库存为零'],[v.relax_at_least+' 个月','至少需放宽的报价限制'],[nfmt(v.half_width*100,2),'覆盖比例最小半宽 · 百分点']])+
+  stripe(v.constant?'<b>覆盖比例有交集。</b> 必要条件允许的区间为 '+pct(v.theta_lower)+' 至 '+pct(v.theta_upper)+'，尚需满足其余均衡条件。':'<b>固定覆盖比例无解。</b> 下界超过上界 '+nfmt((v.theta_lower-v.theta_upper)*100,2)+' 个百分点。可以继续检验随时间变化的口径，不能直接把差额称为需求冲击。',v.constant?'yes':'warn')+
+  '<p class="note">在这套计价日下，若不允许日期例外，两侧价格各自至少要允许 '+nfmt(z.min_quote_bp/100,3)+'% 的映射偏差，才可能保留固定比例。允许一个月免于价格限制，下限降到 '+nfmt(z.min_bp_with_one_exception/100,3)+'%。这是条件门槛，不能据此调价。</p>';
+  el('sensitivity').innerHTML=table(['每侧价格偏差','零库存条件','比例下界','比例上界','最少例外','固定比例'],rows.map(u=>[nfmt(u.error_bp/100,2)+'%',u.forced_zero+' 个月',pct(u.theta_lower),pct(u.theta_upper),u.relax_at_least+' 个月',u.constant?'有交集':'无解']),i=>rows[i].error_bp==ui.error?'accent':'')
+ }
+ toggle('quote',show);toggle('error',show);show();
+ const c=D.cost,all=D.act;
+ el('costInfo').innerHTML=cards([[c.levels+' / 35','投入项完整月'],[pct(D.ore,1),'矿石占各项绝对变动之和'],[pct(all.M_over_P,1),'窗口内投入与现货比值均值']])+
+ '<p>按安居环评设计用量，将锂精矿、硫酸、纯碱、烧碱和电价组合成单位产品投入代理。2022 年 11 月至 2025 年 9 月，'+[...c.missing_nbs,...c.missing_sc].sort().join('、')+' 存在缺项。相邻月可比 27 组。</p>'+
+ '<p>2024 年 10 月至 2025 年 9 月有 '+all.complete_n+' 个月可计算投入与现货的比值。设计用量还包括每吨产品 '+D.inputs['天然气']+' 立方米天然气，副产无水硫酸钠 '+D.inputs['无水硫酸钠副产品']+' 吨。采购折扣、天然气和副产品抵扣会改变结果。</p>'+
+ stripe('把调查开工率直接当作产量除以有效产能时，跨口径联立检验有 <b>'+D.fitCount+' / '+D.capacity+'</b> 组相容。保留各原始口径，避免反推一条平滑的产能序列。')+
+ '<p class="note">五项投入比值为当月代理水平与现货价之比的等权平均。矿石占比是绝对变动的构成，不能解释成矿价的因果贡献。</p>';
+ const tenors={'3M':'3 个月','6M':'6 个月','1Y':'1 年'},def={flat:'零通胀',lag12:'前 12 个月通胀',realized:'事后通胀'};
+ el('bond').innerHTML=D.rates.examples.filter(r=>r.capacity==='design_t_per_year').map(r=>{let [t,l]=r.comparator.split('/');return '<option value="'+r.comparator+'">'+(t==='synthetic'?'合成月贴现 0.99':tenors[t]+' · '+def[l])+'</option>'}).join('');
+ el('bond').value='3M/lag12';
+ function rate(){
+  const z=D.rates.examples.find(r=>r.capacity===el('plant').value&&r.comparator===el('bond').value);
+  const limits=D.rates.boundary_examples.filter(q=>q.capacity===z.capacity),t=limits.find(x=>x.exit==='mean_10y');
+  el('rateInfo').innerHTML=cards([[nfmt(100*(z.beta**(-12)-1))+'%','等效年实际回报'],[nfmt(z.min_mean_life_years)+' 年','要求平均存续期大于'],[nfmt(t.supremum_annual_real_pct)+'%','10 年存续期的年回报上界']])+
+  table(['退出率假设','临界年回报','正空间'],limits.map((x,i)=>[['合成月退出率 3%','平均 5 年','平均 10 年','平均 32 年'][i],x.supremum_annual_real_pct===null?'无可行值':'低于 '+nfmt(x.supremum_annual_real_pct)+'%',z[x.exit]?'<b class="green">可能</b>':'不足']))+
+  '<p class="note">国债曲线覆盖 '+D.rates.unique_reference_dates+' 个日期、3 个期限。前 12 个月通胀取上月为止的 CPI。合成月贴现 0.99 对应的年实际回报约为 '+nfmt(D.rates.synthetic_annual_rate_pct)+'%。临界值按未取整数判断，退出率按月度几何存续换算。</p>'
+ }
+ el('plant').onchange=rate;el('bond').onchange=rate;rate()
+}
+
+
+function validation(){
+ el('auditList').innerHTML=table(['验证样本','状态数','超差','最大原始残差'],D.audit.map(x=>[x.name,count(x.visited),x.failures,x.maximum.toExponential(3)]),i=>D.audit[i].failures?'caution':'');
+ const z=D.corner;
+ el('stress').innerHTML=stripe('16 条持续同号路径中有 '+z.failed_histories+' 条超差，最早出现在第 '+z.earliest_h+' 期。主要是生产者与金融中介的债券欧拉方程。极端路径保留在失败记录中。','warn')+
+ '<p class="note">原始条件容差 10⁻⁸，结算误差容差 10⁻¹²。R7C 在 S7 基础上作有理展开与一次全局共用的锚点校正。当前和所有后继使用同一规则。表中状态按访问计数，组内可能共享历史，不能视为独立样本。财富方向仍有三个中性根。</p>';
+ const names={P:'实际现货',Q:'产量',B:'期现比',M:'投入代理'};
+ el('boxCheck').innerHTML=bars(Object.entries(D.support).map(([k,v])=>[names[k],v.outside_box/v.n,v.outside_box+' / '+v.n,colors.cost]))+
+ '<p class="note">对应一阶合成载荷与固定初始状态。把离散正负创新放宽为区间，测量误差允许在正负三倍假定标准差内变化。超出范围说明这套尺度或观测口径不足。</p>'+
+ cards([[D.span.n,'观测行'],[D.span.rank,'一阶映射秩'],[D.span.restrictions,'独立联合限制']])+
+ '<p>把冲击幅度进一步放开，按假定误差标准化后，联合限制方向的均方根距离仍为 <b>'+nfmt(D.span.rms,2)+'</b>。在 '+count(D.grid.n)+' 个固定组合中，这个距离介于 '+D.grid.rms_range.map(x=>nfmt(x)).join(' 和 ')+' 之间。</p>'+
+ '<p class="note">该距离用于定位观测与尺度冲突，没有按估计模型计算显著性。现有结果支持有限样本的机制展示，尚不足以分解真实历史价格。</p>';
+ const root='https://github.com/richardssheik107-hub/DSGE-LC/blob/main/';
+ el('hash').textContent=D.hash;el('guide').href=root+'scripts/lc_evidence/README.md';
+ el('records').innerHTML=D.files.map((r,i)=>'<a target="_blank" rel="noopener" title="SHA256　'+r.hash+'" href="'+root+r.file+'">'+String(i+1).padStart(2,'0')+'　'+r.name+' ↗</a>').join('');
+}
+try{
+ document.querySelectorAll('[role=tab]').forEach(b=>{b.onclick=()=>activate(b.dataset.tab);b.onkeydown=e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ const all=[...document.querySelectorAll('[role=tab]')],dir=e.key==='ArrowLeft'?-1:1;let q=all[(all.indexOf(b)+dir+all.length)%all.length];q.focus();q.click()}});
+ activate(isSheet?'response':query.get('tab'));chartSetup();identity();signals();market();validation();
+ document.documentElement.dataset.ready='yes'
+}catch(err){el('fatal').hidden=false;el('fatal').textContent='显示异常　'+err.message;throw err}
+</script>
+</body>
+</html>
