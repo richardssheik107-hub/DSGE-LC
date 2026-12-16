@@ -1,0 +1,72 @@
+{
+  "basis": "R7C exactly as frozen, same shocks and original tolerance. Paired response summaries from the fresh samples are primary. The original seed rows are a separate simulation check. No estimation or path selection. Any failed group is retained in the numerical record and ineligible as validated evidence.",
+  "targets": [
+    "demand",
+    "cost"
+  ],
+  "stages": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    17,
+    23,
+    34,
+    47,
+    59,
+    68
+  ],
+  "percent": [
+    "m",
+    "P",
+    "F",
+    "Q",
+    "C",
+    "J",
+    "K_e",
+    "flexible",
+    "committed",
+    "expected_spot",
+    "variance"
+  ],
+  "levels": [
+    "omega",
+    "m",
+    "P",
+    "F",
+    "Q",
+    "C",
+    "I",
+    "J",
+    "K_e",
+    "flexible",
+    "committed",
+    "expected_spot",
+    "variance",
+    "premium",
+    "premium_cov",
+    "basis",
+    "H_I",
+    "H_D",
+    "H_F",
+    "cI_rel",
+    "cF_rel",
+    "inventory_gap",
+    "collateral"
+  ],
+  "units": "Use raw level differences throughout. Optional percentages divide by the equally weighted unconditional mean of the same variable at the same horizon. For omega show percentage points. Premium = mean future spot minus forward. Basis = forward minus spot, in model price units. All quantities synthetic. h=0 follows the contemporaneous signs.",
+  "rule": "Use the simple half-difference of conditional means. One group contains all eight sign combinations of the other three impact innovations. The 16 group means, not 256 single histories, are the Monte Carlo units. Group SE is descriptive. No SE for a single group. No parameter confidence intervals. At h=0 every group integrates the full law.",
+  "premium": "Flag responses whose magnitude is at most the raw original-equation tolerance. A residual tolerance is not a policy error bound. Do not infer the sign of tiny premiums from nominal Monte Carlo precision.",
+  "capital": "J_t enters the ramp at t+L. Subsequent ramp weights multiply geometric survival. Mature after both ramp stages. Compare all paired K_e differences with the convolution of paired J differences, including the inherited state cancellation.",
+  "identity_tolerance": 2e-12
+}

@@ -1,0 +1,763 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/response.py": "75a058eaae6bcb813024d887a5a46c6ac7e2a3c79ac6e7c2c6e885e53377d148",
+    "scripts/lc_evidence/response_scope.json": "f6d0b4783cfe998b4755a88903a2cbe74157dedcb1cb3e8a8869a2b0f6461d34",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_branch_20261216.json": "ade5da488b6263dba5940dc82157189efa00e9c792a3b0e8772a69fca3fb1a18",
+    "scripts/lc_evidence/branch.py": "71ea3b7b33c5a5a814f1276327838a91e9d5c306767eaac2a4a4a0fa0f864727",
+    "docs/validation/lc_evidence_branch_20261216.csv": "18e4ad041eb93ae6104de4f4366c059bf4afc0e81ec13f3e7783ac38d6442426"
+  },
+  "spec": {
+    "basis": "R7C exactly as frozen, same shocks and original tolerance. Paired response summaries from the fresh samples are primary. The original seed rows are a separate simulation check. No estimation or path selection. Any failed group is retained in the numerical record and ineligible as validated evidence.",
+    "targets": [
+      "demand",
+      "cost"
+    ],
+    "stages": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "points": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      17,
+      23,
+      34,
+      47,
+      59,
+      68
+    ],
+    "percent": [
+      "m",
+      "P",
+      "F",
+      "Q",
+      "C",
+      "J",
+      "K_e",
+      "flexible",
+      "committed",
+      "expected_spot",
+      "variance"
+    ],
+    "levels": [
+      "omega",
+      "m",
+      "P",
+      "F",
+      "Q",
+      "C",
+      "I",
+      "J",
+      "K_e",
+      "flexible",
+      "committed",
+      "expected_spot",
+      "variance",
+      "premium",
+      "premium_cov",
+      "basis",
+      "H_I",
+      "H_D",
+      "H_F",
+      "cI_rel",
+      "cF_rel",
+      "inventory_gap",
+      "collateral"
+    ],
+    "units": "Use raw level differences throughout. Optional percentages divide by the equally weighted unconditional mean of the same variable at the same horizon. For omega show percentage points. Premium = mean future spot minus forward. Basis = forward minus spot, in model price units. All quantities synthetic. h=0 follows the contemporaneous signs.",
+    "rule": "Use the simple half-difference of conditional means. One group contains all eight sign combinations of the other three impact innovations. The 16 group means, not 256 single histories, are the Monte Carlo units. Group SE is descriptive. No SE for a single group. No parameter confidence intervals. At h=0 every group integrates the full law.",
+    "premium": "Flag responses whose magnitude is at most the raw original-equation tolerance. A residual tolerance is not a policy error bound. Do not infer the sign of tiny premiums from nominal Monte Carlo precision.",
+    "capital": "J_t enters the ramp at t+L. Subsequent ramp weights multiply geometric survival. Mature after both ramp stages. Compare all paired K_e differences with the convolution of paired J differences, including the inherited state cancellation.",
+    "identity_tolerance": 2e-12
+  },
+  "parts": {
+    "demand": {
+      "eligible": true,
+      "n": 17664,
+      "errors": 0,
+      "maximum": 2.329767490039103e-09,
+      "checks": {
+        "mass": 1.3877787807814457e-17,
+        "inventory": 0.0,
+        "carry_commitment": 0.0,
+        "initial_commitment": 0.0,
+        "pipeline": 8.578885215063115e-16,
+        "net_positions": 0.0,
+        "risk": 0.0,
+        "basis": 0.0,
+        "other_current": 0.0,
+        "target_state": 8.152383744390281e-16,
+        "maximum_covariance_check": 3.5390517647508325e-12
+      }
+    },
+    "fresh_demand": {
+      "eligible": true,
+      "n": 17664,
+      "errors": 0,
+      "maximum": 2.327957826508964e-09,
+      "checks": {
+        "mass": 1.3877787807814457e-17,
+        "inventory": 0.0,
+        "carry_commitment": 0.0,
+        "initial_commitment": 0.0,
+        "pipeline": 9.995666403958547e-16,
+        "net_positions": 0.0,
+        "risk": 0.0,
+        "basis": 0.0,
+        "other_current": 0.0,
+        "target_state": 8.302069090723346e-16,
+        "maximum_covariance_check": 2.950987666364198e-12
+      }
+    },
+    "cost": {
+      "eligible": true,
+      "n": 17664,
+      "errors": 0,
+      "maximum": 2.782716168603372e-09,
+      "checks": {
+        "mass": 1.3877787807814457e-17,
+        "inventory": 0.0,
+        "carry_commitment": 0.0,
+        "initial_commitment": 0.0,
+        "pipeline": 1.0432193303655524e-15,
+        "net_positions": 0.0,
+        "risk": 0.0,
+        "basis": 0.0,
+        "other_current": 0.0,
+        "target_state": 4.466842011630946e-16,
+        "maximum_covariance_check": 5.270309541684719e-12
+      }
+    },
+    "fresh_cost": {
+      "eligible": true,
+      "n": 17664,
+      "errors": 0,
+      "maximum": 2.825163880615378e-09,
+      "checks": {
+        "mass": 1.3877787807814457e-17,
+        "inventory": 0.0,
+        "carry_commitment": 0.0,
+        "initial_commitment": 0.0,
+        "pipeline": 1.0228092244685127e-15,
+        "net_positions": 0.0,
+        "risk": 0.0,
+        "basis": 0.0,
+        "other_current": 0.0,
+        "target_state": 4.4123749641647993e-16,
+        "maximum_covariance_check": 3.985209893020387e-12
+      }
+    }
+  },
+  "pairs_per_shock": 128,
+  "months": 69,
+  "impact_kernel": 16,
+  "policy_sha256": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "panel_eligible": true,
+  "all_constant_sign_stress_passed": false,
+  "outside_certified_market_estimation": true,
+  "actual_estimates": false,
+  "summary": {
+    "demand": {
+      "omega": {
+        "impact": 0.0022749861604898225,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0022749861604898225,
+        "peak_mc_se": 0.0,
+        "final": 5.847576971251822e-10,
+        "below_tolerance_all_h": false
+      },
+      "m": {
+        "impact": 0.0,
+        "impact_pct": 0.0,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0,
+        "peak_mc_se": 0.0,
+        "final": 0.0,
+        "below_tolerance_all_h": true
+      },
+      "P": {
+        "impact": 0.00023796181083923784,
+        "impact_pct": 0.042769173156665646,
+        "absolute_peak_h": 1,
+        "signed_peak": 0.0004223154044427982,
+        "peak_mc_se": 1.6506845776807724e-07,
+        "final": -5.646582441169723e-07,
+        "below_tolerance_all_h": false
+      },
+      "F": {
+        "impact": 0.00042247578177156964,
+        "impact_pct": 0.07593143698314342,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.00042247578177156964,
+        "peak_mc_se": 0.0,
+        "final": -5.645188876218787e-07,
+        "below_tolerance_all_h": false
+      },
+      "Q": {
+        "impact": 0.0006577516386659377,
+        "impact_pct": 0.3014396929528071,
+        "absolute_peak_h": 1,
+        "signed_peak": 0.0008212107987230748,
+        "peak_mc_se": 6.94235815475547e-08,
+        "final": 2.471028927439854e-06,
+        "below_tolerance_all_h": false
+      },
+      "C": {
+        "impact": 0.00032314860297676107,
+        "impact_pct": 0.37024260622838895,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.00032314860297676107,
+        "peak_mc_se": 0.0,
+        "final": 9.880599597428437e-07,
+        "below_tolerance_all_h": false
+      },
+      "I": {
+        "impact": 0.0,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0,
+        "peak_mc_se": 0.0,
+        "final": 0.0,
+        "below_tolerance_all_h": true
+      },
+      "J": {
+        "impact": 9.890435374644742e-05,
+        "impact_pct": 0.4746803779852059,
+        "absolute_peak_h": 0,
+        "signed_peak": 9.890435374644742e-05,
+        "peak_mc_se": 0.0,
+        "final": 2.93149649612098e-07,
+        "below_tolerance_all_h": false
+      },
+      "K_e": {
+        "impact": 0.0,
+        "impact_pct": 0.0,
+        "absolute_peak_h": 6,
+        "signed_peak": 0.00019437193368902067,
+        "peak_mc_se": 6.290126413111651e-07,
+        "final": 9.570398830514165e-06,
+        "below_tolerance_all_h": false
+      },
+      "flexible": {
+        "impact": 0.0006577516386659238,
+        "impact_pct": 0.5024053114120048,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0006577516386659238,
+        "peak_mc_se": 0.0,
+        "final": 1.4824394164950766e-06,
+        "below_tolerance_all_h": false
+      },
+      "committed": {
+        "impact": 0.0,
+        "impact_pct": 0.0,
+        "absolute_peak_h": 1,
+        "signed_peak": 0.00032314860297676107,
+        "peak_mc_se": 0.0,
+        "final": 9.885895109404408e-07,
+        "below_tolerance_all_h": false
+      },
+      "expected_spot": {
+        "impact": 0.0004224732254455299,
+        "impact_pct": 0.07593105401007562,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0004224732254455299,
+        "peak_mc_se": 0.0,
+        "final": -5.640703059708874e-07,
+        "below_tolerance_all_h": false
+      },
+      "variance": {
+        "impact": -6.066825515835095e-09,
+        "impact_pct": -0.22884315548094558,
+        "absolute_peak_h": 0,
+        "signed_peak": -6.066825515835095e-09,
+        "peak_mc_se": 0.0,
+        "final": 1.7718468544404305e-12,
+        "below_tolerance_all_h": true
+      },
+      "premium": {
+        "impact": -2.556326053615443e-09,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": -2.556326053615443e-09,
+        "peak_mc_se": 0.0,
+        "final": 4.485816535934606e-10,
+        "below_tolerance_all_h": true
+      },
+      "premium_cov": {
+        "impact": -2.556298799180306e-09,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": -2.556298799180306e-09,
+        "peak_mc_se": 0.0,
+        "final": 4.485816009831424e-10,
+        "below_tolerance_all_h": true
+      },
+      "basis": {
+        "impact": 0.00018451397093241506,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.00018451397093241506,
+        "peak_mc_se": 0.0,
+        "final": 1.3935650897134444e-10,
+        "below_tolerance_all_h": false
+      },
+      "H_I": {
+        "impact": 0.0009100436246230609,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0009100436246230609,
+        "peak_mc_se": 0.0,
+        "final": -0.00011183718265798514,
+        "below_tolerance_all_h": false
+      },
+      "H_D": {
+        "impact": -0.0006129608837635928,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": -0.0006129608837635928,
+        "peak_mc_se": 0.0,
+        "final": 0.0001293125493069939,
+        "below_tolerance_all_h": false
+      },
+      "H_F": {
+        "impact": -0.0002970827408594681,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": -0.0002970827408594681,
+        "peak_mc_se": 0.0,
+        "final": -1.7475366649003345e-05,
+        "below_tolerance_all_h": false
+      },
+      "cI_rel": {
+        "impact": 0.0024020248147845202,
+        "impact_pct": null,
+        "absolute_peak_h": 25,
+        "signed_peak": 0.002850269535481259,
+        "peak_mc_se": 2.4445353797544253e-06,
+        "final": 0.0028372083953234002,
+        "below_tolerance_all_h": false
+      },
+      "cF_rel": {
+        "impact": 0.00038427373467997405,
+        "impact_pct": null,
+        "absolute_peak_h": 61,
+        "signed_peak": 0.000836686894555406,
+        "peak_mc_se": 1.1016961724122523e-06,
+        "final": 0.0008363463213626743,
+        "below_tolerance_all_h": false
+      },
+      "inventory_gap": {
+        "impact": -5.285560749317131e-05,
+        "impact_pct": null,
+        "absolute_peak_h": 1,
+        "signed_peak": 0.00019468205102017404,
+        "peak_mc_se": 8.63083080443908e-08,
+        "final": -1.1345455038554858e-08,
+        "below_tolerance_all_h": false
+      },
+      "collateral": {
+        "impact": -4.552187302356292e-05,
+        "impact_pct": null,
+        "absolute_peak_h": 63,
+        "signed_peak": 0.0001637405937250959,
+        "peak_mc_se": 2.138802882549906e-07,
+        "final": 0.00016366814481793852,
+        "below_tolerance_all_h": false
+      }
+    },
+    "cost": {
+      "omega": {
+        "impact": 0.0,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0,
+        "peak_mc_se": 0.0,
+        "final": 0.0,
+        "below_tolerance_all_h": true
+      },
+      "m": {
+        "impact": 0.002000033333499976,
+        "impact_pct": 0.9999666679999335,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.002000033333499976,
+        "peak_mc_se": 0.0,
+        "final": 6.377290188985807e-12,
+        "below_tolerance_all_h": false
+      },
+      "P": {
+        "impact": 0.0016095117892754862,
+        "impact_pct": 0.28927956200385113,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0016095117892754862,
+        "peak_mc_se": 0.0,
+        "final": 4.104336902982508e-08,
+        "below_tolerance_all_h": false
+      },
+      "F": {
+        "impact": 0.0010783620480478429,
+        "impact_pct": 0.19381366560943172,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0010783620480478429,
+        "peak_mc_se": 0.0,
+        "final": 4.11180145383494e-08,
+        "below_tolerance_all_h": false
+      },
+      "Q": {
+        "impact": -0.0004045926228852248,
+        "impact_pct": -0.18541995009066767,
+        "absolute_peak_h": 1,
+        "signed_peak": -0.00047183460435488035,
+        "peak_mc_se": 1.765397564389078e-07,
+        "final": -3.253482801796742e-07,
+        "below_tolerance_all_h": false
+      },
+      "C": {
+        "impact": -0.0001854998524556256,
+        "impact_pct": -0.21253363992754604,
+        "absolute_peak_h": 0,
+        "signed_peak": -0.0001854998524556256,
+        "peak_mc_se": 0.0,
+        "final": -1.30114482350778e-07,
+        "below_tolerance_all_h": false
+      },
+      "I": {
+        "impact": 0.0,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0,
+        "peak_mc_se": 0.0,
+        "final": 0.0,
+        "below_tolerance_all_h": true
+      },
+      "J": {
+        "impact": -0.00036274209044607694,
+        "impact_pct": -1.740940070702119,
+        "absolute_peak_h": 0,
+        "signed_peak": -0.00036274209044607694,
+        "peak_mc_se": 0.0,
+        "final": -3.4527703606608215e-08,
+        "below_tolerance_all_h": false
+      },
+      "K_e": {
+        "impact": 0.0,
+        "impact_pct": 0.0,
+        "absolute_peak_h": 5,
+        "signed_peak": -0.00044396380797477597,
+        "peak_mc_se": 1.319129893433219e-07,
+        "final": -1.1103170509743632e-06,
+        "below_tolerance_all_h": false
+      },
+      "flexible": {
+        "impact": -0.00040459262288525255,
+        "impact_pct": -0.30903683206011295,
+        "absolute_peak_h": 0,
+        "signed_peak": -0.00040459262288525255,
+        "peak_mc_se": 0.0,
+        "final": -1.9521720211711224e-07,
+        "below_tolerance_all_h": false
+      },
+      "committed": {
+        "impact": 0.0,
+        "impact_pct": 0.0,
+        "absolute_peak_h": 1,
+        "signed_peak": -0.0001854998524556256,
+        "peak_mc_se": 0.0,
+        "final": -1.30131078063863e-07,
+        "below_tolerance_all_h": false
+      },
+      "expected_spot": {
+        "impact": 0.0010783558081197686,
+        "impact_pct": 0.1938127393092699,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0010783558081197686,
+        "peak_mc_se": 0.0,
+        "final": 4.10559776661823e-08,
+        "below_tolerance_all_h": false
+      },
+      "variance": {
+        "impact": 4.337199648694308e-08,
+        "impact_pct": 1.636009558816909,
+        "absolute_peak_h": 0,
+        "signed_peak": 4.337199648694308e-08,
+        "peak_mc_se": 0.0,
+        "final": -3.452441181321175e-14,
+        "below_tolerance_all_h": false
+      },
+      "premium": {
+        "impact": -6.239928088125346e-09,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": -6.239928088125346e-09,
+        "peak_mc_se": 0.0,
+        "final": -6.203687867231689e-11,
+        "below_tolerance_all_h": true
+      },
+      "premium_cov": {
+        "impact": -6.239936364329531e-09,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": -6.239936364329531e-09,
+        "peak_mc_se": 0.0,
+        "final": -6.203676726477656e-11,
+        "below_tolerance_all_h": true
+      },
+      "basis": {
+        "impact": -0.0005311497412276434,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": -0.0005311497412276434,
+        "peak_mc_se": 0.0,
+        "final": 7.464550332014763e-11,
+        "below_tolerance_all_h": false
+      },
+      "H_I": {
+        "impact": -0.0005750227261098889,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": -0.0005750227261098889,
+        "peak_mc_se": 0.0,
+        "final": 3.968273634550809e-06,
+        "below_tolerance_all_h": false
+      },
+      "H_D": {
+        "impact": 0.0002120963948297333,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0002120963948297333,
+        "peak_mc_se": 0.0,
+        "final": -8.259233671265541e-06,
+        "below_tolerance_all_h": false
+      },
+      "H_F": {
+        "impact": 0.0003629263312801695,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0003629263312801695,
+        "peak_mc_se": 0.0,
+        "final": 4.290960036717551e-06,
+        "below_tolerance_all_h": false
+      },
+      "cI_rel": {
+        "impact": -0.0002378092286588196,
+        "impact_pct": null,
+        "absolute_peak_h": 1,
+        "signed_peak": -0.00023845352421747847,
+        "peak_mc_se": 7.926479247764643e-07,
+        "final": -0.00014834175101155912,
+        "below_tolerance_all_h": false
+      },
+      "cF_rel": {
+        "impact": -0.0002479725826912138,
+        "impact_pct": null,
+        "absolute_peak_h": 1,
+        "signed_peak": -0.0002494322295897729,
+        "peak_mc_se": 1.0960796166844078e-07,
+        "final": -0.00016108275302643233,
+        "below_tolerance_all_h": false
+      },
+      "inventory_gap": {
+        "impact": 0.0005510501847380694,
+        "impact_pct": null,
+        "absolute_peak_h": 0,
+        "signed_peak": 0.0005510501847380694,
+        "peak_mc_se": 0.0,
+        "final": 7.460493178096383e-10,
+        "below_tolerance_all_h": false
+      },
+      "collateral": {
+        "impact": -3.8211666053153404e-05,
+        "impact_pct": null,
+        "absolute_peak_h": 2,
+        "signed_peak": -4.5930756077813654e-05,
+        "peak_mc_se": 3.815745144184158e-08,
+        "final": -3.141848467170128e-05,
+        "below_tolerance_all_h": false
+      }
+    }
+  },
+  "exact_comparisons": 304,
+  "max_impact_gap": 1.1102230246251565e-16,
+  "independent_checks": [
+    {
+      "target": "demand",
+      "variable": "P",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 2.0891471402134654e-07,
+      "maximum_joint_se": 2.766227358619248e-07,
+      "reference_peak": 0.0004223154044427982,
+      "maximum_gap_over_peak": 0.0004946888316730669
+    },
+    {
+      "target": "demand",
+      "variable": "F",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 1.3342442974420554e-07,
+      "maximum_joint_se": 2.025580798732113e-07,
+      "reference_peak": 0.00042247578177156964,
+      "maximum_gap_over_peak": 0.00031581556979364895
+    },
+    {
+      "target": "demand",
+      "variable": "Q",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 1.6280248163642874e-07,
+      "maximum_joint_se": 1.6935467803494288e-07,
+      "reference_peak": 0.0008212107987230748,
+      "maximum_gap_over_peak": 0.00019824688361328805
+    },
+    {
+      "target": "demand",
+      "variable": "C",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 5.272512279509353e-08,
+      "maximum_joint_se": 6.287719045221397e-08,
+      "reference_peak": 0.00032314860297676107,
+      "maximum_gap_over_peak": 0.00016316060880165777
+    },
+    {
+      "target": "demand",
+      "variable": "J",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 2.835324722755923e-07,
+      "maximum_joint_se": 6.616422245454819e-07,
+      "reference_peak": 9.890435374644742e-05,
+      "maximum_gap_over_peak": 0.0028667339862758733
+    },
+    {
+      "target": "demand",
+      "variable": "K_e",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 2.7846536128361965e-07,
+      "maximum_joint_se": 9.455262783783442e-07,
+      "reference_peak": 0.00019437193368902067,
+      "maximum_gap_over_peak": 0.0014326418222969457
+    },
+    {
+      "target": "demand",
+      "variable": "premium",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 2.5524378617636234e-12,
+      "maximum_joint_se": 1.566753028584471e-12,
+      "reference_peak": 2.556326053615443e-09,
+      "maximum_gap_over_peak": null
+    },
+    {
+      "target": "demand",
+      "variable": "basis",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 1.2664527603532816e-07,
+      "maximum_joint_se": 1.3757162668676365e-07,
+      "reference_peak": 0.00018451397093241506,
+      "maximum_gap_over_peak": 0.0006863722860406955
+    },
+    {
+      "target": "cost",
+      "variable": "P",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 3.7047540970107373e-06,
+      "maximum_joint_se": 1.722389977901686e-06,
+      "reference_peak": 0.0016095117892754862,
+      "maximum_gap_over_peak": 0.0023017874871723767
+    },
+    {
+      "target": "cost",
+      "variable": "F",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 2.008613229541323e-06,
+      "maximum_joint_se": 9.18748624614674e-07,
+      "reference_peak": 0.0010783620480478429,
+      "maximum_gap_over_peak": 0.001862652003728722
+    },
+    {
+      "target": "cost",
+      "variable": "Q",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 3.491317704064009e-07,
+      "maximum_joint_se": 2.922794044507456e-07,
+      "reference_peak": 0.00047183460435488035,
+      "maximum_gap_over_peak": 0.0007399452417945354
+    },
+    {
+      "target": "cost",
+      "variable": "C",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 1.0590803592187142e-07,
+      "maximum_joint_se": 9.424232863319166e-08,
+      "reference_peak": 0.0001854998524556256,
+      "maximum_gap_over_peak": 0.0005709332623173176
+    },
+    {
+      "target": "cost",
+      "variable": "J",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 6.629944229002678e-07,
+      "maximum_joint_se": 2.772784564433451e-07,
+      "reference_peak": 0.00036274209044607694,
+      "maximum_gap_over_peak": 0.0018277295090982132
+    },
+    {
+      "target": "cost",
+      "variable": "K_e",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 1.5510139825154756e-06,
+      "maximum_joint_se": 5.950232659041878e-07,
+      "reference_peak": 0.00044396380797477597,
+      "maximum_gap_over_peak": 0.0034935595079038455
+    },
+    {
+      "target": "cost",
+      "variable": "premium",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 8.246866297495492e-12,
+      "maximum_joint_se": 7.562584159055e-12,
+      "reference_peak": 6.239928088125346e-09,
+      "maximum_gap_over_peak": null
+    },
+    {
+      "target": "cost",
+      "variable": "basis",
+      "impact_difference": 0.0,
+      "maximum_level_gap": 1.6961408674746187e-06,
+      "maximum_joint_se": 8.05130835804473e-07,
+      "reference_peak": 0.0005311497412276434,
+      "maximum_gap_over_peak": 0.0031933384050123756
+    }
+  ],
+  "scope": "One initial state, signs at the configured synthetic scale and these specific finite draws only. Zero inventory branch with strict gap. Monte Carlo errors do not include numerical, parameter or specification error. Accounting contributions are not separately identified mechanisms.",
+  "local_sha256": {
+    "全阶段配对响应.csv": "152c991a398786b748ba106181544d28177c50d73fc6cab63b1a94fed9b456d8",
+    "两批随机数对照.csv": "72907f37d86e346d620dc0a669799b522533248db4a5deef87db6fcb908d6bb4",
+    "模拟重复次数.csv": "9739a5ffecb11b035f9cb4382283e18387bbe66958953223bea3fde3db6db612",
+    "独立样本响应.csv": "0545e652053a0ff00a9380678eacbb6394407e53448e68c4723fadab2b307fe8",
+    "关键时点.csv": "08764bf5ce95d90d82dc554253fe9d1ba9a0a44ad62dd69e1a4f7a8d9986aef1",
+    "前四期全树对照.csv": "3300396fcae899c75940eaf70ae9c1269b51b8e19ff4672efdec47748578438e"
+  }
+}
