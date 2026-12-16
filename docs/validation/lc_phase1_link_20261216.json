@@ -1,0 +1,60 @@
+{
+  "public_run": {
+    "sources": {
+      "ORELINK": {
+        "name": "天华新能2023-001号投资者关系记录",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-04-14/1216412698.PDF",
+        "sha256": "2ff9a432894f6ab1e7792f08b0c217616bcdcabdda81595b83dc78ed187135ae"
+      },
+      "SMM_LINK": {
+        "name": "SMM 定价机制",
+        "url": "https://news.smm.cn/news/102617819",
+        "sha256": "b750ec0ee83447da68f3bd9953d9a7100d22608e91fd7fe97aeefbbe27b1cbc0"
+      }
+    },
+    "input_hashes": {
+      "centers/irf_mean.csv": "a40385e7f600d40ce1ff95842349cb555a35bd3a472a4ecac1f27595d1291883",
+      "diagnostics/局部扰动配置.csv": "d0b2c6675f4ed45f041309bc35baf043e423a9daaafb20139467c534a9ff25fb",
+      "diagnostics/成本冲击分离.csv": "ec8a378c0ba6e117d736149c5959f136e3b8b613af10c18245179a5af39e6254",
+      "diagnostics/synthetic_audit.json": "f917a3c4f020d165b6620810d16e345408318a8b724601aea72e545c402e5238"
+    },
+    "integral_error_bound_before_roundoff": 1.5903058323268847e-48,
+    "mappings": 120,
+    "score_rows": 1920,
+    "grid_comparisons": 384,
+    "mc_checks": 192,
+    "seed": 20261224,
+    "mc_paths": 48000,
+    "simulation_max_z": 2.2153201657511508,
+    "max_quadratic_gap": 4.440892098500626e-16,
+    "max_normal_equation_gap": 5.730225322020388e-15,
+    "uncertainty": "Measurement mappings only. No estimated price weight, no actual exposure assignment.",
+    "assumed_known_coefficient": "informed",
+    "baseline_rules_unchanged": "fixed",
+    "inputs_from_empirical_series": false,
+    "parameter_updates": 0,
+    "nonlinear_gate_passed": false
+  },
+  "design": "scripts/lc_phase1/price_link_design.json",
+  "prerequisite": "python scripts/lc_phase1/run_synthetic.py --out local/phase1_synthetic",
+  "replay": "python scripts/lc_phase1/price_link.py --synthetic local/phase1_synthetic --out local/phase1_link",
+  "scope": "Only the measurement equation changes across scenarios. No spot path is supplied to the solver and no structural equations or parameters are changed.",
+  "information": "The same quote includes the observed price error. The separate reference uses model price before that error. Noise in the cost proxy is a separate level error differenced at observation.",
+  "interpretation": "The informed predictor uses the scenario coefficients. The fixed predictor assumes zero price linkage and 0.001 proxy error. Compare each with the same-date rule excluding cost. Entries are fractions of pooled squared prediction loss relative to zero in a synthetic exercise.",
+  "thresholds": "The quadratic crossings describe a fixed linear predictor and a specified observation scenario. They do not describe contracts or estimate real pass-through.",
+  "source_limits": "Disclosures motivate the observation check only. No empirical loading or pricing formula assigned to a producer or licensed series.",
+  "repeat_identical_outputs": 4,
+  "sha256_lf": {
+    "scripts/lc_phase1/price_link.py": "42752bea86320fb134d6a27f90bdf6103779d6273b5ee61704fd509c33112ae2",
+    "scripts/lc_phase1/price_link_design.json": "1d6e6ce92a9612a741efcdfc68966d3b3ef07e45f04459518ca36060e426bba4",
+    "docs/validation/lc_phase1_link_scores_20261216.csv": "7607dd04cf10a34bbd459ada39ccdecfb5599a05cbc54d000b0327259557b268",
+    "docs/validation/lc_phase1_link_break_even_20261216.csv": "9728ffedb0d9715b25ca049f4920253eaa5cbc9616c8a91d1256093ed06f1c01",
+    "docs/validation/lc_phase1_link_mc_20261216.csv": "96cc830918b216c9b160969eafb16ce160279e25afdc323b5ca78fdb7146aca3",
+    "scripts/lc_phase1/rounding_projection.py": "653ee9b20bbbae283ae09a450d3f3fe0e20232d94f42d8338942e9fdafadd5e5",
+    "scripts/lc_phase1/release_signal.py": "81b2fa32aed3224a6705203028c9c9bf4530216caeeedf76260585fd2588354d",
+    "scripts/lc_phase1/release_signal_design.json": "bfc3d62e10626fba4a56cada93fc785f450a6ed3cc48ffef1c17f1d9107c22cf",
+    "scripts/lc_phase1/release_clock.py": "38d155febdc29005d2586722783145b06e5687f8d29d0f4497dfa470dbc06f96",
+    "references/lc_phase1_calendar_20261216.json": "3113c43059673e8cdfd629c4cc9ed32a62531d77de2f188f7da92ab5b349d58d",
+    "docs/validation/lc_phase1_integrated_scores_20261216.csv": "17045b5893a11f79f0b67c03aec7093136c292422ff5fda46476697cb63283f7"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "input_commit": "74111512f651f7dca4f523b9c8e274f2f5dc9eeb",
+  "model": "LC_DSGE_EQCHAIN_20261126",
+  "scope": "Observation-only stress after review of the dated baseline. No refit of the DSGE model, contract, price path or proxy weights.",
+  "reference": "release_signal_design.json",
+  "monthly_changes": 34,
+  "observation": "m_proxy(s) = lambda z_m(s) + g p_ref(s-k) + eta_M(s). Compare log differences with the original release calendar. Error added to levels before differencing.",
+  "forms": {
+    "additive": "lambda=1",
+    "substitution": "lambda=1-g"
+  },
+  "reference_prices": {
+    "same_quote": "p_ref is measured log spot with the identical price measurement error",
+    "separate_quote": "p_ref is model log spot before price measurement error"
+  },
+  "lags": [
+    0,
+    1
+  ],
+  "common_support": "For k=1 drop only the first M change and its relative quote in every comparison. No pre-window prices are generated. Keep the same 34 targets.",
+  "grid": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "measurement_error_sd": [
+    0.0005,
+    0.001,
+    0.002
+  ],
+  "reference_error_sd": 0.001,
+  "default_weight_assumption": "g=0 at reference error, correct missingness mask and information cutoff. The informed rule knows the observation mapping. Both use just the same dated features.",
+  "schedules": [
+    [
+      "PQM_round",
+      "0"
+    ],
+    [
+      "PQM_round",
+      "15"
+    ],
+    [
+      "PQM_round_R",
+      "5"
+    ],
+    [
+      "PQM_round_R",
+      "10"
+    ]
+  ],
+  "reference_plan": "PQ_round",
+  "targets": [
+    "e_m",
+    "z_m",
+    "adjust",
+    "load"
+  ],
+  "scoring": "Pooled linear recovery score relative to zero prediction over 34 changes. Negative values retained. No selection by score.",
+  "break_even": "Under fixed unit-loading weights score(g)-score(no M) is quadratic. Report first real zero over [0,1] only when initially positive. Coefficients are scenario indices, never inferred price shares.",
+  "tests": {
+    "covariance_modes": 22,
+    "identity_abs": 1e-9,
+    "curvature_abs": 1e-9,
+    "mc_seed": 20261224,
+    "mc_n": 48000,
+    "mc_abs_z": 7,
+    "validation_g": [
+      0,
+      0.5,
+      1
+    ],
+    "validation_schedule": [
+      "PQM_round",
+      "15"
+    ],
+    "validation_sd": 0.001
+  },
+  "sources": [
+    {
+      "key": "ORELINK",
+      "issuer": "苏州天华新能源科技股份有限公司",
+      "date": "2023-04-13",
+      "filing": "2023-001",
+      "pages": [
+        2,
+        5
+      ],
+      "questions": [
+        3,
+        14,
+        15
+      ],
+      "supports": "Lithium-salt reference pricing for specified concentrates; coefficients and industry coverage unknown."
+    },
+    {
+      "key": "SMM_LINK",
+      "date": "2024-02-07",
+      "title": "电池之心的价值博弈：解析锂行业的定价机制",
+      "supports": "Reference month may differ across formulas. No lead price from a future reference month is supplied to this experiment."
+    }
+  ],
+  "never_inferred": [
+    "input procurement weights",
+    "series pricing method",
+    "firm realized cash cost",
+    "structural cost share",
+    "industry forecast"
+  ]
+}
