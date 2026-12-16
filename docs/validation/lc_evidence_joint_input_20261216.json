@@ -1,0 +1,793 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_anju_20261216.json": "abb3a756e38e8736deb53f3437fafaa85f0c1340c1c1c0a5817422379e3e3277",
+    "scripts/lc_evidence/anju.py": "a7d1d12002fdf21653db45adb80d4c6958a674d0c6574a13b145b5e66d393d02",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "scripts/lc_evidence/investment.py": "6bd8efe1e04ef8e6afcbf6517216acd185eb66bc26ad68bec9c5ab582dfddd56",
+    "scripts/lc_evidence/investment_scope.json": "07f066201bc0048028d002a80034c804b82254a0062ff0cd14ae0803479d031b",
+    "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+    "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+    "docs/validation/lc_evidence_capacity_20261216.json": "979ba9b170db6677c12d59254759dcb592d8a4dcd77cee7df28ca782cbf93ebb",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "scripts/lc_evidence/cost.py": "4e6810614be779d79604c0e8990a7623a6baa0a4b26e769561afd54f41be5209",
+    "scripts/lc_evidence/cost_scope.json": "18fad0c494f0fae793353175562899837c2c2a1e763af098eba7b6200964284b",
+    "scripts/lc_phase1/ash_comparison.json": "0c8276ca32992e7dbfc18f4907dd0b9d5fc5929f59b768119ee52aae58def993",
+    "docs/validation/lc_phase1_ash_comparison_20261216.json": "d92c0ad7e82af2be895625c2475bc7b7c14b289fb29124a50b4f19cf49e6d5c7",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_sichuan_acid_20261216.json": "7da2e34c0d6eef54b25a025695c005a4d1447a5258d80876d9c9bea47c949d08",
+    "docs/validation/lc_phase1_power_supply_20261216.json": "58284344a9e83d3ded4637fa51e65d713caa8082ae43943c46ca0ecf851b0e40",
+    "docs/validation/lc_phase1_mofcom_20261216.json": "443f987615a8206cb955c3c0d98bed40cf15eda4ff24d526336fad369c364f32",
+    "docs/validation/lc_phase1_firm_cost_extra_20261216.json": "3ab881b194cb551e9ec676ebceb9464441c5630e48580052a9690fe2c77eb1a6",
+    "scripts/lc_evidence/joint_input_scope.json": "8f12aa0cf4151f61583a4592c9e13d721bce64ea847f478a85b606c804b97abf",
+    "scripts/lc_evidence/joint_input.py": "079637305d090d0b1a36226f428dbdde9206befe3d646612802ee669932fca32",
+    "docs/validation/lc_evidence_anju_20261216.json": "53e1d1c960980f316d9ee09e1d6355cb572d7b6efecd4cd8a02c9bf247e6c442",
+    "docs/validation/lc_evidence_investment_20261216.json": "fb35bba66079e6aba8f68c311e9ecfe6e49034c41a9e0f9c3d1d3e2d8436398c"
+  },
+  "design": {
+    "basis": "Source-matched process screen. Spodumene technology in Anju EIA versus reconstructed SC6 and four input prices. The utilization observations describe the domestic spodumene route, not this factory. The five costs are a gross partial proxy, not a lower bound when joint production, own mines, taxes, grade and contracts differ.",
+    "windows": {
+      "post_q3": [
+        "2024-10",
+        "2025-09"
+      ],
+      "post_h1": [
+        "2024-07",
+        "2025-09"
+      ],
+      "year_2024": [
+        "2024-01",
+        "2024-12"
+      ],
+      "ytd_2025": [
+        "2025-01",
+        "2025-09"
+      ]
+    },
+    "timing": "Primary calendar is the first twelve months after the later 2024 Q3 ramp wording. Two timing windows and calendar years are alternatives. The dates and proxy series were previously reviewed. No claim of external holdout or precise commissioning month. Keep all months with complete inputs, never fill missing months. Also show the exact five-cost shortfall threshold for the absent price-weighted resource total at equality.",
+    "cpi_sensitivity": [
+      "2021-01",
+      "2024-12"
+    ],
+    "deflation": "Simple CPI sensitivity for the full nominal project amount, including earlier commitments. Not capital-goods inflation or a spending profile. Same CPI chain converts each observed LC and input price before averaging.",
+    "scales": [
+      "cumulative_transfers",
+      "2022_october"
+    ],
+    "tonnes": [
+      "design_t_per_year",
+      "later_built_t_per_year"
+    ],
+    "weights": [
+      "equal_month",
+      "route_output"
+    ],
+    "durations": {
+      "begins": [
+        "2018-09",
+        "2022-07",
+        "2022-10"
+      ],
+      "enters": [
+        "2023-10",
+        "2023-12"
+      ],
+      "full": [
+        "2024-06",
+        "2024-09"
+      ]
+    },
+    "rates": {
+      "synthetic": 0.99,
+      "annual_2pct": 0.9983511419212522,
+      "annual_5pct": 0.9959424073510671
+    },
+    "rate_rule": "Synthetic monthly beta or illustrative annual real discount scenarios. Neither sourced from bond yields nor imposed on the solved model.",
+    "nu": 2,
+    "exit": [
+      "synthetic",
+      "mean_5y",
+      "mean_10y",
+      "mean_32y"
+    ],
+    "ramp": "Computed outer envelope across all g in (0,1] through each hypothetical full date. The corner with g identically zero is an excluded limit. The synthetic clock uses the two original weights exactly. The interior constant-flow calculation requires positive replacement and positive production with slack capacity.",
+    "condition": "x=(w/AL + net omissions in m)/P. With A denoting average investment resources per unit of monthly capacity, B its all-in marginal measure, T discounted services and u reference utilization, x=1-M5/P-(1+1/nu)B/(P u T). Use A<=B<2A. x>0 is a necessary implication only if net omissions are nonnegative. Negative x may reflect byproducts or a bridge error. This is neither a general rejection nor a contemporaneous profit formula.",
+    "gas": "The residual divided by 1414.5 is an upper limit for real gas expenditure per cubic metre only under no credits, the design quantities and nonnegative other inputs plus wages. A negative maximum is reported as an offset requirement, never a negative gas tariff.",
+    "reference": "Every interior calculation uses all declared corners. The T required for x>0 at the most favorable benchmark is compared to the best-case envelope with g=1. No investment/accounting amount is assumed to identify marginal cost. No asset coefficients or equilibrium outputs changed."
+  },
+  "cases": 4992,
+  "grouped": [
+    {
+      "rate": "synthetic",
+      "exit": "synthetic",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 0,
+      "none": 384,
+      "least_optimistic_max_share": -2.1671817,
+      "most_optimistic_max_share": -0.3604444,
+      "no_positive_missing_level_would_suffice": 384
+    },
+    {
+      "rate": "synthetic",
+      "exit": "synthetic",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 0,
+      "none": 48,
+      "least_optimistic_max_share": -2.0735371,
+      "most_optimistic_max_share": -0.6025062,
+      "no_positive_missing_level_would_suffice": 48
+    },
+    {
+      "rate": "synthetic",
+      "exit": "synthetic",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -2.0735371,
+      "most_optimistic_max_share": -0.73587,
+      "no_positive_missing_level_would_suffice": 24
+    },
+    {
+      "rate": "synthetic",
+      "exit": "synthetic",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -1.1998753,
+      "most_optimistic_max_share": -0.75663,
+      "no_positive_missing_level_would_suffice": 8
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_5y",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 0,
+      "none": 384,
+      "least_optimistic_max_share": -1.3555619,
+      "most_optimistic_max_share": -0.1308937,
+      "no_positive_missing_level_would_suffice": 384
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_5y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 0,
+      "none": 48,
+      "least_optimistic_max_share": -1.2888111,
+      "most_optimistic_max_share": -0.3068886,
+      "no_positive_missing_level_would_suffice": 48
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_5y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -1.2888111,
+      "most_optimistic_max_share": -0.3959098,
+      "no_positive_missing_level_would_suffice": 24
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_5y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -0.7056363,
+      "most_optimistic_max_share": -0.4097672,
+      "no_positive_missing_level_would_suffice": 8
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_10y",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 6,
+      "none": 378,
+      "least_optimistic_max_share": -0.8482995,
+      "most_optimistic_max_share": 0.0125755,
+      "no_positive_missing_level_would_suffice": 354
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_10y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 0,
+      "none": 48,
+      "least_optimistic_max_share": -0.7983573,
+      "most_optimistic_max_share": -0.1221277,
+      "no_positive_missing_level_would_suffice": 48
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_10y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -0.7983573,
+      "most_optimistic_max_share": -0.1834347,
+      "no_positive_missing_level_would_suffice": 24
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_10y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -0.3967369,
+      "most_optimistic_max_share": -0.192978,
+      "no_positive_missing_level_would_suffice": 8
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_32y",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 62,
+      "none": 322,
+      "least_optimistic_max_share": -0.4995567,
+      "most_optimistic_max_share": 0.1112106,
+      "no_positive_missing_level_would_suffice": 222
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_32y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 2,
+      "none": 46,
+      "least_optimistic_max_share": -0.4611703,
+      "most_optimistic_max_share": 0.0048955,
+      "no_positive_missing_level_would_suffice": 32
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_32y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -0.4611703,
+      "most_optimistic_max_share": -0.0373581,
+      "no_positive_missing_level_would_suffice": 16
+    },
+    {
+      "rate": "synthetic",
+      "exit": "mean_32y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -0.1843686,
+      "most_optimistic_max_share": -0.0439355,
+      "no_positive_missing_level_would_suffice": 4
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "synthetic",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 0,
+      "none": 384,
+      "least_optimistic_max_share": -0.8706995,
+      "most_optimistic_max_share": -0.1668811,
+      "no_positive_missing_level_would_suffice": 384
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "synthetic",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 0,
+      "none": 48,
+      "least_optimistic_max_share": -0.820015,
+      "most_optimistic_max_share": -0.3532336,
+      "no_positive_missing_level_would_suffice": 48
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "synthetic",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -0.820015,
+      "most_optimistic_max_share": -0.4492065,
+      "no_positive_missing_level_would_suffice": 24
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "synthetic",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -0.739122,
+      "most_optimistic_max_share": -0.4516389,
+      "no_positive_missing_level_would_suffice": 8
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_5y",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 24,
+      "none": 360,
+      "least_optimistic_max_share": -0.3885642,
+      "most_optimistic_max_share": 0.0424093,
+      "no_positive_missing_level_would_suffice": 324
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_5y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 0,
+      "none": 48,
+      "least_optimistic_max_share": -0.3538557,
+      "most_optimistic_max_share": -0.0837075,
+      "no_positive_missing_level_would_suffice": 48
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_5y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -0.3538557,
+      "most_optimistic_max_share": -0.1392515,
+      "no_positive_missing_level_would_suffice": 24
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_5y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -0.3070391,
+      "most_optimistic_max_share": -0.1406593,
+      "no_positive_missing_level_would_suffice": 8
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_10y",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 272,
+      "none": 112,
+      "least_optimistic_max_share": -0.0872297,
+      "most_optimistic_max_share": 0.1732158,
+      "no_positive_missing_level_would_suffice": 24
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_10y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 32,
+      "none": 16,
+      "least_optimistic_max_share": -0.0625061,
+      "most_optimistic_max_share": 0.0847463,
+      "no_positive_missing_level_would_suffice": 4
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_10y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 12,
+      "none": 12,
+      "least_optimistic_max_share": -0.0625061,
+      "most_optimistic_max_share": 0.0544704,
+      "no_positive_missing_level_would_suffice": 4
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_10y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 4,
+      "none": 4,
+      "least_optimistic_max_share": -0.0369873,
+      "most_optimistic_max_share": 0.053703,
+      "no_positive_missing_level_would_suffice": 0
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_32y",
+      "sample": "all",
+      "n": 384,
+      "all": 302,
+      "mixed": 82,
+      "none": 0,
+      "least_optimistic_max_share": 0.1199378,
+      "most_optimistic_max_share": 0.2631453,
+      "no_positive_missing_level_would_suffice": 0
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_32y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 36,
+      "mixed": 12,
+      "none": 0,
+      "least_optimistic_max_share": 0.1377967,
+      "most_optimistic_max_share": 0.2005583,
+      "no_positive_missing_level_would_suffice": 0
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_32y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 12,
+      "mixed": 12,
+      "none": 0,
+      "least_optimistic_max_share": 0.1377967,
+      "most_optimistic_max_share": 0.1876542,
+      "no_positive_missing_level_would_suffice": 0
+    },
+    {
+      "rate": "annual_2pct",
+      "exit": "mean_32y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 4,
+      "mixed": 4,
+      "none": 0,
+      "least_optimistic_max_share": 0.1486733,
+      "most_optimistic_max_share": 0.1873271,
+      "no_positive_missing_level_would_suffice": 0
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "synthetic",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 0,
+      "none": 384,
+      "least_optimistic_max_share": -1.1573683,
+      "most_optimistic_max_share": -0.2193098,
+      "no_positive_missing_level_would_suffice": 384
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "synthetic",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 0,
+      "none": 48,
+      "least_optimistic_max_share": -1.0971848,
+      "most_optimistic_max_share": -0.4207517,
+      "no_positive_missing_level_would_suffice": 48
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "synthetic",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -1.0971848,
+      "most_optimistic_max_share": -0.5268524,
+      "no_positive_missing_level_would_suffice": 24
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "synthetic",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -0.8611408,
+      "most_optimistic_max_share": -0.533494,
+      "no_positive_missing_level_would_suffice": 8
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_5y",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 0,
+      "none": 384,
+      "least_optimistic_max_share": -0.5973365,
+      "most_optimistic_max_share": -0.0043836,
+      "no_positive_missing_level_would_suffice": 356
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_5y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 0,
+      "none": 48,
+      "least_optimistic_max_share": -0.5557101,
+      "most_optimistic_max_share": -0.1439678,
+      "no_positive_missing_level_would_suffice": 48
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_5y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -0.5557101,
+      "most_optimistic_max_share": -0.2085509,
+      "no_positive_missing_level_would_suffice": 24
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_5y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -0.412031,
+      "most_optimistic_max_share": -0.2125936,
+      "no_positive_missing_level_would_suffice": 8
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_10y",
+      "sample": "all",
+      "n": 384,
+      "all": 0,
+      "mixed": 120,
+      "none": 264,
+      "least_optimistic_max_share": -0.2473166,
+      "most_optimistic_max_share": 0.1299452,
+      "no_positive_missing_level_would_suffice": 172
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_10y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 8,
+      "none": 40,
+      "least_optimistic_max_share": -0.2172884,
+      "most_optimistic_max_share": 0.0290221,
+      "no_positive_missing_level_would_suffice": 28
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_10y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 0,
+      "none": 24,
+      "least_optimistic_max_share": -0.2172884,
+      "most_optimistic_max_share": -0.0096124,
+      "no_positive_missing_level_would_suffice": 16
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_10y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 0,
+      "none": 8,
+      "least_optimistic_max_share": -0.1313373,
+      "most_optimistic_max_share": -0.0120309,
+      "no_positive_missing_level_would_suffice": 4
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_32y",
+      "sample": "all",
+      "n": 384,
+      "all": 40,
+      "mixed": 336,
+      "none": 8,
+      "least_optimistic_max_share": -0.0066779,
+      "most_optimistic_max_share": 0.2222963,
+      "no_positive_missing_level_would_suffice": 0
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_32y",
+      "sample": "post_q3",
+      "n": 48,
+      "all": 0,
+      "mixed": 48,
+      "none": 0,
+      "least_optimistic_max_share": 0.0153766,
+      "most_optimistic_max_share": 0.1479527,
+      "no_positive_missing_level_would_suffice": 0
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_32y",
+      "sample": "design_post_q3",
+      "n": 24,
+      "all": 0,
+      "mixed": 24,
+      "none": 0,
+      "least_optimistic_max_share": 0.0153766,
+      "most_optimistic_max_share": 0.1271577,
+      "no_positive_missing_level_would_suffice": 0
+    },
+    {
+      "rate": "annual_5pct",
+      "exit": "mean_32y",
+      "sample": "review_to_first_bag",
+      "n": 8,
+      "all": 0,
+      "mixed": 8,
+      "none": 0,
+      "least_optimistic_max_share": 0.0616395,
+      "most_optimistic_max_share": 0.125856,
+      "no_positive_missing_level_would_suffice": 0
+    }
+  ],
+  "aggregates": [
+    {
+      "period": "post_q3",
+      "weight": "equal_month",
+      "calendar_n": 12,
+      "complete_n": 11,
+      "excluded": "2025-01",
+      "M_over_P": 0.713414,
+      "u_low": 0.567581,
+      "u_high": 0.577728
+    },
+    {
+      "period": "post_q3",
+      "weight": "route_output",
+      "calendar_n": 12,
+      "complete_n": 11,
+      "excluded": "2025-01",
+      "M_over_P": 0.715087,
+      "u_low": 0.567581,
+      "u_high": 0.577728
+    },
+    {
+      "period": "post_h1",
+      "weight": "equal_month",
+      "calendar_n": 15,
+      "complete_n": 14,
+      "excluded": "2025-01",
+      "M_over_P": 0.70895,
+      "u_low": 0.564334,
+      "u_high": 0.574473
+    },
+    {
+      "period": "post_h1",
+      "weight": "route_output",
+      "calendar_n": 15,
+      "complete_n": 14,
+      "excluded": "2025-01",
+      "M_over_P": 0.711532,
+      "u_low": 0.564334,
+      "u_high": 0.574473
+    },
+    {
+      "period": "year_2024",
+      "weight": "equal_month",
+      "calendar_n": 12,
+      "complete_n": 10,
+      "excluded": "2024-01|2024-02",
+      "M_over_P": 0.670053,
+      "u_low": 0.591362,
+      "u_high": 0.601486
+    },
+    {
+      "period": "year_2024",
+      "weight": "route_output",
+      "calendar_n": 12,
+      "complete_n": 10,
+      "excluded": "2024-01|2024-02",
+      "M_over_P": 0.675384,
+      "u_low": 0.591362,
+      "u_high": 0.601486
+    },
+    {
+      "period": "ytd_2025",
+      "weight": "equal_month",
+      "calendar_n": 9,
+      "complete_n": 8,
+      "excluded": "2025-01",
+      "M_over_P": 0.726174,
+      "u_low": 0.560006,
+      "u_high": 0.570183
+    },
+    {
+      "period": "ytd_2025",
+      "weight": "route_output",
+      "calendar_n": 9,
+      "complete_n": 8,
+      "excluded": "2025-01",
+      "M_over_P": 0.725814,
+      "u_low": 0.560006,
+      "u_high": 0.570183
+    }
+  ],
+  "synthetic_anchor": {
+    "input_share": 0.3594674723,
+    "u": 0.318404407,
+    "implied_wage_share": 0.4947593136,
+    "service": 23.7207607805
+  },
+  "max_lag": 63,
+  "status_keys": {
+    "none": "No strictly positive room for wage plus net unmeasured inputs, even at the optimistic corner.",
+    "mixed": "The sign changes with the unknown investment margin or other bounds.",
+    "all": "Positive room throughout this envelope. Not evidence that any full equilibrium fits."
+  },
+  "checks": [
+    "Service bounds independently compared with E10-E16 queue and shadow recursions.",
+    "The original interior solution recovers wage per LC unit.",
+    "Calendar break-even checks use withheld unknowns only algebraically."
+  ],
+  "partial_conditions": true,
+  "plant_data_verified": false,
+  "industry_estimated": false,
+  "gas_price_observed": false,
+  "sample_interpolated": false,
+  "attribution": "Retrospective arithmetic. The best-case sign test is conditional on nonnegative net additions, including unmeasured inputs net of any byproduct credits. Accounting transfers need not equal resource expenditure. Estimated price/quantity paths are not released.",
+  "local_sha256": {
+    "联合口径.csv": "e2deaed7fd1f3882fe8beccf42dee399224dd686d7bedef02950fc8abe295b54",
+    "资源余量与临界值.csv": "6b8221f8a8bf486e316f88c668a73a7ba219a3b1cb45bbd0e1b3441a6eb88c1d",
+    "分组边界.csv": "d7728684361d64eb6e65b45d19d6e0c7a9328c7c1e1ef88b2288698cc07b7c97"
+  }
+}
