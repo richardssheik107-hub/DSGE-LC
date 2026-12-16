@@ -1,0 +1,68 @@
+{
+  "scope": "Offline Chinese phase 1 review. Public calendar metadata, counts and synthetic outputs only.",
+  "build": "python scripts/lc_phase1/review.py --out local/phase1_review.html",
+  "browser_test": "python scripts/lc_phase1/check_preview.py --page local/phase1_review.html --browser <chromium-executable> --out local/preview_qa",
+  "requires": {
+    "playwright": "1.66.0",
+    "browser": "159.0.8154.107"
+  },
+  "sha256_lf": {
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_calendar_20261216.json": "3e8a4a727e239a1bff96c23a6c6f216d1b118d743a92632dc613f1ce565408ea",
+    "docs/validation/lc_phase1_lots_20261216.json": "664fbeb455a0e2e627b8918c43c690221e55051970ae305f190d516e53d138ca",
+    "docs/validation/lc_phase1_integrated_20261216.json": "9e905c8c1f207ea0a07829249ff9d1cfbc12381ddab482df2acd3253482b4458",
+    "docs/validation/lc_phase1_link_20261216.json": "9022f8077348c6d7d72dff86f74837a6989155041089b6855df88043c34a7d14",
+    "docs/validation/lc_phase1_expansion_20261216.json": "adae2d8919dcdc031d348d0bf5988ffbbbde30b6906e3d8682b1977cb7ecf0f8",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "docs/validation/lc_phase1_tree_20261216.json": "c029458bf8ae67edbeee62a7aaf1158b5dd788a9bbeafeaca673fe876c821121",
+    "docs/validation/lc_phase1_integrated_scores_20261216.csv": "17045b5893a11f79f0b67c03aec7093136c292422ff5fda46476697cb63283f7",
+    "docs/validation/lc_phase1_link_scores_20261216.csv": "7607dd04cf10a34bbd459ada39ccdecfb5599a05cbc54d000b0327259557b268",
+    "docs/validation/lc_phase1_tree_responses_20261216.csv": "9ba7b3b6339296e9724bea1be5b8077980d544c365e5b3fea5c514d897b7be4e",
+    "scripts/lc_phase1/review_template.html": "512216309502c8915b16f12eaad277cff96f8854697ddce72d3a36c809c42acc",
+    "scripts/lc_phase1/review.py": "0b62d86354aca96e26b618da869049967f272ab76e38d5948d430d921705d3cb",
+    "scripts/lc_phase1/release_clock.py": "38d155febdc29005d2586722783145b06e5687f8d29d0f4497dfa470dbc06f96",
+    "scripts/lc_phase1/check_preview.py": "6c9241cea343760a55c70fe339e588afc0a1c7c09ca168e9c30ec3d0262cbe02",
+    "references/lc_phase1_calendar_20261216.json": "3113c43059673e8cdfd629c4cc9ed32a62531d77de2f188f7da92ab5b349d58d",
+    "references/lc_phase1_lots_20261216.json": "858afa01d21f39a636c1c3c9bb8611c45043314c5e571e8d3027418b31bc5c19",
+    "references/lc_phase1_sources_20261216.csv": "ca0511a2659a3af9cdbc2218ae2a466f5dbe0d9d327e28e50e054d5caa7d43ee"
+  },
+  "page_sha256_lf": "aa47923f15a58431c5c07b54bc2f1fcf98f36e0b5f82718c64235b3dae710a73",
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1280,
+    1440
+  ],
+  "external_requests": 0,
+  "browser_errors": 0,
+  "views": 4,
+  "verified_csv_exports": {
+    "response": {
+      "data_rows": 116,
+      "columns": 8,
+      "sha256": "2099c043da387dea5e56b0535fd9ca0754e1e1160246e7bcade3b226248e0151"
+    },
+    "coverage": {
+      "data_rows": 340,
+      "columns": 14,
+      "sha256": "3b2ee642eee14852535ba08785b68aa835a7a63669159938a726173a18cad873"
+    },
+    "signal": {
+      "data_rows": 320,
+      "columns": 12,
+      "sha256": "2c1680ffab57f2e433d33d250cd447b24d6ba332c48bf8126c545ec4fc06f3d7"
+    },
+    "residuals": {
+      "data_rows": 5,
+      "columns": 7,
+      "sha256": "e1b908b432591913b2d530337464d50f598d66500581bb7f9d195bef354b1821"
+    }
+  },
+  "controls": {
+    "cost_views": 8,
+    "calendar_clicks": 476,
+    "signal_views": 320
+  }
+}

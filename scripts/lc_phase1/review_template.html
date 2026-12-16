@@ -1,0 +1,1938 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>碳酸锂期现定价 · 经营成本传导</title>
+    <style>
+      :root {
+        --navy: #102e42;
+        --dark: #102c40;
+        --mid: #4d6677;
+        --grey: #70818e;
+        --green: #097971;
+        --pale: #e6f4f1;
+        --blue: #315bc3;
+        --orange: #bb5522;
+        --paper: #f3f6f7;
+        --line: #dbe4e7;
+        --red: #a24323;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: var(--dark);
+        font:
+          15px/1.55 'Segoe UI',
+          'Microsoft YaHei UI',
+          'Microsoft YaHei',
+          'PingFang SC',
+          sans-serif;
+        background: var(--paper);
+        font-variant-numeric: tabular-nums;
+      }
+      button,
+      a,
+      select {
+        font: inherit;
+        touch-action: manipulation;
+      }
+      button,
+      select {
+        cursor: pointer;
+        border: 0;
+        color: inherit;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #cf861f;
+        outline-offset: 3px;
+      }
+      a {
+        color: #126a86;
+        text-underline-offset: 3px;
+      }
+      a:hover {
+        color: var(--green);
+      }
+      header {
+        background: var(--navy);
+        color: white;
+      }
+      .wrap {
+        width: min(1330px, 93.5%);
+        margin: auto;
+      }
+      .brand,
+      .line,
+      .spread,
+      .head,
+      .actions,
+      .seg,
+      .pill,
+      .kicker,
+      .controls,
+      .desc,
+      .legend,
+      .tip {
+        display: flex;
+        align-items: center;
+      }
+      .brand {
+        font-size: 20px;
+        font-weight: 650;
+        gap: 13px;
+      }
+      .brand svg {
+        width: 35px;
+        height: 35px;
+      }
+      .brand small {
+        font-weight: 400;
+        color: #c0d4dc;
+        font-size: 14px;
+        line-height: 1.3;
+        padding-left: 14px;
+        border-left: 1px solid #668494;
+      }
+      .spread,
+      .head {
+        justify-content: space-between;
+        gap: 14px;
+      }
+      .head {
+        min-height: 70px;
+      }
+      .actions,
+      .line,
+      .controls {
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .actions button {
+        font-size: 14px;
+        line-height: 1.3;
+        font-weight: 500;
+        background: #ffffff0c;
+        border: 1px solid #7893a2;
+        color: #fff;
+        padding: 8px 15px;
+        border-radius: 6px;
+      }
+      .actions button:hover {
+        background: #31556b;
+      }
+      nav {
+        border-bottom: 1px solid var(--line);
+        background: white;
+      }
+      .tabs {
+        display: flex;
+        gap: 32px;
+        white-space: nowrap;
+      }
+      .tabs button {
+        background: white;
+        padding: 14px 4px 12px;
+        border-bottom: 3px solid transparent;
+        color: var(--mid);
+        font-weight: 500;
+      }
+      .tabs button.active {
+        color: var(--green);
+        border-bottom-color: var(--green);
+        font-weight: 700;
+      }
+      .tabs button:hover {
+        background: #f3faf9;
+      }
+      .tabs b {
+        font-size: 12px;
+        margin-right: 8px;
+        color: #81939c;
+        letter-spacing: 0.4px;
+      }
+      main {
+        padding: 24px 0 38px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(24px, 2.15vw, 32px);
+        letter-spacing: 0.1px;
+        line-height: 1.35;
+      }
+      h2 {
+        font-size: 18px;
+        letter-spacing: 0.1px;
+        line-height: 1.5;
+      }
+      h3 {
+        font-size: 15px;
+        line-height: 1.6;
+      }
+      .muted,
+      .small,
+      small {
+        color: var(--mid);
+      }
+      .small,
+      small {
+        font-size: 13px;
+      }
+      p {
+        line-height: 1.75;
+      }
+      .sub {
+        font-size: 14px;
+        color: var(--mid);
+        margin-top: 6px;
+      }
+      .kicker {
+        gap: 8px;
+        color: var(--green);
+        font-size: 13px;
+        letter-spacing: 1px;
+        font-weight: 600;
+        margin-bottom: 6px;
+      }
+      .dot {
+        display: inline-block;
+        background: currentColor;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+      }
+      .seg {
+        gap: 1px;
+        padding: 3px;
+        border: 1px solid var(--line);
+        background: #e8eef1;
+        border-radius: 8px;
+        flex-wrap: wrap;
+      }
+      .seg button {
+        min-height: 33px;
+        padding: 6px 14px;
+        border-radius: 5px;
+        font-size: 14px;
+        white-space: nowrap;
+        background: transparent;
+        color: #445f6f;
+      }
+      .seg .active {
+        background: white;
+        color: var(--green);
+        font-weight: 700;
+        box-shadow: 0 1px 4px #14324215;
+      }
+      .seg button:not(.active):hover {
+        color: var(--dark);
+        background: #f4f8f9;
+      }
+      .controls select {
+        padding: 6px 26px 6px 12px;
+        background: white;
+        border: 1px solid #a7bdc7;
+        border-radius: 6px;
+        min-height: 37px;
+      }
+      .controls label {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        color: var(--mid);
+        font-size: 14px;
+      }
+      .card,
+      .stats {
+        background: #fff;
+        min-width: 0;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+      }
+      .card {
+        padding: 19px 23px;
+      }
+      .stats {
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: 1fr;
+        margin-top: 18px;
+        padding: 16px 0;
+      }
+      .stat {
+        min-width: 0;
+        padding: 0 21px;
+        border-left: 1px solid var(--line);
+      }
+      .stat:first-child {
+        border-left: 0;
+      }
+      .stat .label {
+        font-size: 14px;
+        font-weight: 500;
+        color: #456171;
+      }
+      .stat b {
+        display: block;
+        font-size: clamp(24px, 2.35vw, 34px);
+        letter-spacing: -0.8px;
+        font-weight: 650;
+        line-height: 1.38;
+        margin: 2px 0;
+      }
+      .stat .small {
+        font-size: 13px;
+      }
+      .teal {
+        color: var(--green);
+      }
+      .blue {
+        color: var(--blue);
+      }
+      .amber {
+        color: var(--orange);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 16px;
+        margin-top: 16px;
+      }
+      .top {
+        margin-top: 16px;
+      }
+      .chart {
+        margin: 10px 0 0;
+        min-height: 230px;
+        font-variant-numeric: tabular-nums;
+      }
+      .chart svg {
+        display: block;
+        overflow: visible;
+        width: 100%;
+        height: auto;
+      }
+      .chart svg text {
+        font-family: inherit;
+        letter-spacing: 0;
+      }
+      .legend {
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-top: 10px;
+        color: #324e62;
+        font-size: 13px;
+      }
+      .legend .dot {
+        height: 9px;
+        width: 9px;
+        margin-right: 6px;
+      }
+      .caption {
+        padding-top: 12px;
+        margin-top: 7px;
+        border-top: 1px solid var(--line);
+        color: var(--mid);
+        font-size: 14px;
+        line-height: 1.75;
+      }
+      .pill {
+        gap: 6px;
+        background: var(--pale);
+        color: #076f66;
+        font-size: 13px;
+        border-radius: 6px;
+        padding: 4px 9px;
+        white-space: nowrap;
+        font-weight: 600;
+      }
+      .pill.bad {
+        background: #fff2e9;
+        color: var(--red);
+      }
+      .call {
+        background: #e6f3ef;
+        color: #124744;
+        border-left: 3px solid var(--green);
+        padding: 12px 17px;
+        line-height: 1.8;
+        margin-top: 16px;
+        border-radius: 0 7px 7px 0;
+      }
+      .numeral {
+        font-weight: 650;
+        font-size: 18px;
+        letter-spacing: -0.1px;
+      }
+      .table {
+        overflow-x: auto;
+        width: 100%;
+        margin-top: 13px;
+      }
+      table {
+        border-collapse: collapse;
+        text-align: right;
+        font-size: 14px;
+        width: 100%;
+        white-space: nowrap;
+      }
+      th,
+      td {
+        padding: 9px 12px;
+        border-bottom: 1px solid #e1e9ed;
+      }
+      th {
+        font-weight: 600;
+        background: #f0f5f7;
+        color: #365367;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+      }
+      tr.focus {
+        background: #f0faf8;
+        color: #076d64;
+        font-weight: 650;
+      }
+      tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      td .pill {
+        display: inline-flex;
+      }
+      .logic {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 16px;
+        margin-top: 16px;
+      }
+      .logic > div {
+        border-left: 3px solid var(--line);
+        padding: 0 14px;
+      }
+      .logic > div:first-child {
+        border-color: var(--green);
+      }
+      .logic p {
+        margin-top: 5px;
+        color: var(--mid);
+        font-size: 14px;
+      }
+      .desc {
+        justify-content: space-between;
+        gap: 16px;
+        border-bottom: 1px solid var(--line);
+        padding: 11px 0;
+      }
+      .desc:last-child {
+        border-bottom: 0;
+      }
+      .barline {
+        margin-top: 18px;
+      }
+      .track {
+        border-radius: 3px;
+        background: #edf2f5;
+        height: 10px;
+        margin-top: 6px;
+        overflow: hidden;
+      }
+      .track > i {
+        height: 100%;
+        display: block;
+        border-radius: 3px;
+      }
+      .note {
+        padding: 12px 0 0;
+        font-size: 13px;
+        color: var(--mid);
+      }
+      details {
+        margin-top: 15px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+        color: #36566a;
+      }
+      details[open] summary {
+        margin-bottom: 12px;
+      }
+      code {
+        font:
+          13px/1.5 Consolas,
+          monospace;
+        overflow-wrap: anywhere;
+        white-space: normal;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 15px 0 25px;
+        color: var(--mid);
+        font-size: 13px;
+      }
+      footer .spread {
+        flex-wrap: wrap;
+      }
+      footer a {
+        color: #36566a;
+      }
+      #focusdesc {
+        position: absolute;
+        clip: rect(0, 0, 0, 0);
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+      }
+      @media (max-width: 1080px) {
+        .wrap {
+          width: 95%;
+        }
+        .stat {
+          padding: 0 14px;
+        }
+        .card {
+          padding: 18px;
+        }
+        .grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 13px;
+        }
+        .seg button {
+          padding: 6px 10px;
+        }
+        .card .spread {
+          flex-wrap: wrap;
+          gap: 8px;
+        }
+        .stat .small {
+          font-size: 12px;
+        }
+      }
+      @media (max-width: 885px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .lead {
+          flex-wrap: wrap;
+        }
+        .stat b {
+          font-size: 24px;
+        }
+        .stat {
+          padding: 0 12px;
+        }
+        .logic {
+          grid-template-columns: 1fr;
+        }
+        .logic > div {
+          border-color: #7faaa7;
+        }
+        .brand small {
+          display: none;
+        }
+      }
+      @media (max-width: 650px) {
+        .wrap {
+          width: 93%;
+        }
+        main {
+          padding-top: 18px;
+        }
+        .head {
+          min-height: 60px;
+        }
+        .brand {
+          font-size: 17px;
+          gap: 7px;
+        }
+        .brand svg {
+          width: 27px;
+          height: 27px;
+        }
+        .actions button {
+          padding: 7px 9px;
+          font-size: 13px;
+        }
+        .actions #print {
+          display: none;
+        }
+        .tabs {
+          gap: 0;
+          justify-content: space-between;
+        }
+        .tabs button {
+          padding: 12px 1px 10px;
+          font-size: 14px;
+        }
+        .tabs b {
+          display: none;
+        }
+        .stats {
+          grid-template-columns: 1fr 1fr;
+          grid-auto-flow: row;
+          padding: 0;
+        }
+        .stat {
+          padding: 11px 13px;
+        }
+        .stat:nth-child(odd) {
+          border-left: none;
+        }
+        .stat:nth-child(n + 3) {
+          border-top: 1px solid var(--line);
+        }
+        .stat b {
+          font-size: 23px;
+        }
+        .stat .small {
+          font-size: 12px;
+        }
+        .stat .label {
+          font-size: 13px;
+        }
+        .chart {
+          min-height: 190px;
+        }
+        .card {
+          padding: 15px 13px;
+        }
+        h1 {
+          font-size: 23px;
+        }
+        h2 {
+          font-size: 17px;
+        }
+        .seg button {
+          font-size: 13px;
+          padding: 6px 10px;
+        }
+        .spread {
+          flex-wrap: wrap;
+        }
+        .spread.data {
+          flex-wrap: nowrap;
+        }
+        .kicker {
+          font-size: 12px;
+        }
+        .caption,
+        .sub {
+          font-size: 13px;
+        }
+        .table {
+          font-size: 13px;
+        }
+        th,
+        td {
+          padding: 8px 9px;
+        }
+        .controls select {
+          padding: 6px 10px;
+        }
+        .controls label {
+          font-size: 13px;
+        }
+        .controls {
+          gap: 8px;
+        }
+        .pill {
+          font-size: 12px;
+        }
+      }
+      h1 {
+        text-wrap: balance;
+      }
+      .spread + .controls {
+        margin-top: 12px;
+      }
+      .section-note {
+        display: none;
+      }
+      @media screen and (max-width: 1024px) {
+        .table[data-wide] {
+          scrollbar-color: #94a7ae #e3eef2;
+          scrollbar-width: thin;
+          padding-bottom: 4px;
+        }
+        .table[data-wide]:before {
+          display: block;
+          content: '横向滑动查看全部数据 →';
+          font-size: 12px;
+          color: var(--mid);
+          margin-bottom: 5px;
+        }
+        .table[data-wide] th:first-child,
+        .table[data-wide] td:first-child {
+          position: sticky;
+          left: 0;
+          box-shadow: 1px 0 #e1e9ed;
+          background: #f6fafb;
+        }
+      }
+      @media (max-width: 380px) {
+        h1 {
+          font-size: 21px;
+        }
+        .stat b {
+          font-size: 20px;
+        }
+        .stat {
+          padding: 10px 9px;
+        }
+        .seg button {
+          padding: 5px 7px;
+        }
+        .brand {
+          font-size: 16px;
+        }
+      }
+      @page {
+        size: A4 portrait;
+        margin: 9mm;
+      }
+      @media print {
+        * {
+          print-color-adjust: exact;
+          outline: none !important;
+        }
+        body {
+          background: white;
+          font-size: 12px;
+        }
+        header {
+          background: white;
+          color: var(--navy);
+        }
+        .head {
+          min-height: 40px;
+        }
+        .wrap {
+          width: 100%;
+        }
+        .actions,
+        nav,
+        footer,
+        .seg button:not(.active),
+        details:not([open]) {
+          display: none;
+        }
+        main {
+          padding: 0;
+        }
+        .brand,
+        .brand svg {
+          font-size: 15px;
+        }
+        .brand svg {
+          width: 26px;
+          height: 26px;
+        }
+        .card,
+        .stats,
+        .call,
+        .grid {
+          break-inside: avoid;
+        }
+        .stats {
+          margin-top: 12px;
+          padding: 9px 0;
+        }
+        .stat {
+          padding: 0 9px;
+        }
+        .stat b {
+          font-size: 21px;
+        }
+        .grid,
+        .top,
+        .call {
+          margin-top: 10px;
+        }
+        .grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 10px;
+        }
+        .logic {
+          grid-template-columns: 1fr 1fr 1fr;
+          gap: 8px;
+          margin-top: 8px;
+        }
+        .logic > div {
+          padding: 0 8px;
+        }
+        .card {
+          padding: 12px 13px;
+        }
+        .chart {
+          min-height: 0;
+        }
+        .chart svg {
+          width: 100%;
+        }
+        .seg,
+        .seg .active {
+          padding: 0;
+          box-shadow: none;
+          background: white;
+          border: 0;
+        }
+        .lead {
+          gap: 8px;
+          margin-top: 6px;
+        }
+        .lead .controls {
+          order: 1;
+        }
+        .spread {
+          gap: 6px;
+        }
+        .controls,
+        .legend {
+          gap: 6px;
+        }
+        .seg button,
+        .pill,
+        .controls select,
+        .controls label {
+          font-size: 11px;
+          padding: 3px 5px;
+          min-height: 0;
+        }
+        .spread + .controls {
+          margin-top: 5px;
+        }
+        .controls select {
+          appearance: none;
+        }
+        .controls label {
+          padding: 0;
+        }
+        h1 {
+          font-size: 21px;
+        }
+        h2 {
+          font-size: 15px;
+        }
+        h3 {
+          font-size: 13px;
+        }
+        .caption,
+        .call,
+        .stat .label,
+        .logic p,
+        .sub,
+        .kicker,
+        .desc,
+        .label,
+        .data {
+          font-size: 12px;
+          line-height: 1.5;
+        }
+        .caption,
+        .note,
+        .call,
+        .desc {
+          padding: 7px 0;
+        }
+        .call {
+          padding: 7px 10px;
+        }
+        .legend,
+        .small,
+        .note,
+        .stat .small,
+        code {
+          font-size: 11px;
+          line-height: 1.45;
+        }
+        .table {
+          margin-top: 8px;
+          overflow: visible;
+        }
+        table {
+          font-size: 11px;
+          white-space: normal;
+        }
+        th,
+        td {
+          padding: 6px 4px;
+          line-height: 1.5;
+        }
+        td:not(:first-child),
+        th:not(:first-child) {
+          white-space: nowrap;
+        }
+        td .pill {
+          font-size: 10px;
+        }
+        .barline {
+          margin-top: 13px;
+        }
+        .track {
+          height: 7px;
+        }
+        .logic p {
+          margin-top: 4px;
+        }
+        details[open] {
+          break-before: page;
+          page-break-before: always;
+        }
+      }
+      .calendar {
+        display: grid;
+        grid-template-columns: 54px repeat(12, 1fr);
+        align-items: center;
+        gap: 6px;
+        margin: 16px 0;
+      }
+      .calendar b {
+        font-size: 14px;
+        color: var(--mid);
+      }
+      .calendar button,
+      .calkey span {
+        border-radius: 4px;
+        padding: 4px;
+        color: var(--dark);
+        font-size: 14px;
+      }
+      .calkey {
+        display: flex;
+        gap: 8px;
+      }
+      .calkey span {
+        font-size: 13px;
+        padding: 4px 8px;
+      }
+      .calendar .on,
+      .calkey .on {
+        background: #0b786e;
+        color: white;
+      }
+      .calendar .later,
+      .calkey .later {
+        background: #e5eef8;
+        color: #224f88;
+      }
+      .calendar .missing,
+      .calkey .missing {
+        background: #f9e5d6;
+        color: #933b13;
+      }
+      .calendar button[aria-pressed='true'],
+      .calendar button:hover {
+        outline: 2px solid var(--dark);
+        outline-offset: 1px;
+        font-weight: 700;
+      }
+      .calinfo {
+        margin-top: 14px;
+        padding: 10px 14px;
+        background: #f5f8fa;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+      .calinfo .small {
+        margin-top: 4px;
+        line-height: 1.8;
+      }
+      @media (max-width: 650px) {
+        .calendar {
+          grid-template-columns: 34px repeat(12, 1fr);
+          gap: 4px;
+          margin-top: 12px;
+        }
+        .calendar b,
+        .calendar button {
+          font-size: 12px;
+          padding: 5px 0;
+        }
+        .calinfo {
+          padding: 9px;
+          font-size: 13px;
+        }
+        .calkey span,
+        .calinfo .small {
+          font-size: 12px;
+        }
+      }
+      @media print {
+        .calendar {
+          gap: 4px;
+          margin: 8px 0;
+        }
+        .calendar button,
+        .calendar b,
+        .calkey span {
+          font-size: 11px;
+          padding: 1px 3px;
+        }
+        .calinfo,
+        .calinfo .small {
+          font-size: 11px;
+          padding: 0;
+          line-height: 1.5;
+          margin-top: 3px;
+        }
+        .monthly {
+          padding: 9px 12px;
+        }
+        main[data-page='3'] td,
+        main[data-page='3'] th {
+          padding: 4px;
+        }
+        main[data-page='3'] .card {
+          padding: 9px 12px;
+        }
+        main[data-page='3'] .desc {
+          padding: 4px 0;
+        }
+        main[data-page='3'] .pill {
+          padding: 1px 6px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap head">
+        <div class="brand">
+          <svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
+            <path fill="#8be4d3" d="M2 21 11 6h11L13 21Z" />
+            <path fill="#e4f6fd" d="M14 30 28 6h6L20 30Z" />
+            <path fill="#5ba6c3" d="m2 30 4-7h10l-4 7z" />
+          </svg>
+          碳酸锂期现定价
+          <small>DSGE 研究　/　第一阶段</small>
+        </div>
+        <div class="actions">
+          <button id="print">打印本页</button>
+          <button id="export">导出数据 ↓</button>
+        </div>
+      </div>
+    </header>
+    <nav aria-label="研究内容"><div class="wrap tabs" id="tabs"></div></nav>
+    <main class="wrap" id="app"></main>
+    <footer>
+      <div class="wrap spread">
+        <span>动态随机一般均衡模型　·　月度　·　合成参数</span>
+        <a href="https://github.com/richardssheik107-hub/DSGE-LC" target="_blank" rel="noopener noreferrer">
+          GitHub 研究仓库 ↗
+        </a>
+      </div>
+    </footer>
+    <span id="focusdesc" aria-live="polite"></span>
+    <script id="payload" type="application/json">
+      /*SEALED_DATA*/
+    </script>
+    <script>
+      'use strict';
+      const D = JSON.parse(document.querySelector('#payload').textContent);
+      const el = (x) => document.getElementById(x);
+      const A = {
+        page: 0,
+        focus: 33,
+        h: 0,
+        lines: 0,
+        deadline: 'by_day_15',
+        timing: '15',
+        extra: 0,
+        target: 'z_m',
+        g: 2,
+        lag: 0,
+        relation: 'substitution',
+      };
+      const titles = ['成本传导', '数据覆盖', '识别试算', '数值复核'];
+      const dark = '#153c50',
+        ink = '#4c6677',
+        green = '#087a71',
+        blue = '#365cc1',
+        orange = '#b75522',
+        light = '#dce7ec';
+      const label = {
+        P: '现货价格 P',
+        F: '期货价格 F',
+        Q: '产量 Q',
+        C: '新采购承诺 C',
+        J: '新开工 J',
+        K_e: '有效产能 Kₑ',
+        m: '单位非工资投入 m',
+        I: '库存 I',
+        committed: '已承诺交付量',
+        flexible: '灵活采购量',
+        expected_spot: '预期下期现货价',
+        basis: '当期基差 F − P',
+        premium: '风险溢价 E[P′] − F',
+        use_rate: '生产负荷 Q / Kₑ',
+        variance: '下期现货条件方差',
+        H_I: '生产方期货头寸',
+        H_D: '下游期货头寸',
+        H_F: '风险交易者期货头寸',
+        load_marginal: '负荷成本项',
+        wage_unit: '单位工资项',
+        adjust_now: '当期调产项',
+        adjust_next: '预期调产项',
+        capacity_net: '约束净项',
+        z_m: '对数成本状态',
+        input_total: '经营投入总额',
+        load_total: '负荷成本总额',
+        adjustment_total: '调产成本总额',
+        production_resources: '生产资源合计',
+        from_covariance: '协方差定价复核',
+      };
+      const targets = { z_m: '成本状态', e_m: '当期成本创新', adjust: '调产边际项', load: '负荷边际项' };
+      const month = ['冲击当月', '第 1 个月', '第 2 个月', '第 3 个月'];
+      const cutoffs = {
+        0: '当月末',
+        5: '月末后 5 天',
+        10: '月末后 10 天',
+        15: '月末后 15 天',
+        next_end: '次月末',
+      };
+      const avail = {
+        by_day_0: '当月末',
+        by_day_5: '月末后 5 天',
+        by_day_10: '月末后 10 天',
+        by_day_15: '月末后 15 天',
+        at_next_month_end: '次月末',
+        by_day_93: '月末后 93 天',
+        eventually: '回溯全部资料',
+      };
+      const fmt = (x, n = 3, show = true) =>
+        x === null ? '—' : (x < 0 ? '−' : x > 0 && show ? '+' : '') + Math.abs(x).toFixed(n);
+      const pct = (x, n = 3, show = true) => (x === null ? '—' : fmt(x, n, show) + '%');
+      const num = (x) => Number(x).toLocaleString('zh-CN', { maximumFractionDigits: 4 });
+      const sci = (x) =>
+        x === 0
+          ? '0'
+          : x
+              .toExponential(2)
+              .replace('e-', ' × 10⁻')
+              .replace(
+                /⁻(\d+)$/,
+                (_, s) =>
+                  '⁻' +
+                  s
+                    .split('')
+                    .map((t) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[t])
+                    .join(''),
+              );
+      const real = (x, n = 6) => (x === 0 ? '0' : Math.abs(x) < 1e-5 ? sci(x) : fmt(x, n, false));
+      const htm = (tag, body, cls = '') => `<${tag} class="${cls}">${body}</${tag}>`;
+      const link = (key, pg, name) =>
+        `<a href="${D.files[key]}${pg ? '#page=' + pg : ''}" target="_blank" rel="noopener noreferrer">${name} ↗</a>`;
+      const source = (file, txt) =>
+        `<a href="https://github.com/richardssheik107-hub/DSGE-LC/blob/c428fe4bdf90cf9e5ab69cbe5f8cf9010907d1cf/${file}" target="_blank" rel="noopener noreferrer">${txt} ↗</a>`;
+      const spread = (a, b, more = '') => htm('div', a + b, 'spread ' + more);
+      const seg = (key, names) =>
+        htm(
+          'div',
+          names
+            .map(
+              (name, i) =>
+                `<button data-key="${key}" data-id="${i}" aria-pressed="${A[key] === i}" class="${A[key] === i ? 'active' : ''}">${name}</button>`,
+            )
+            .join(''),
+          'seg',
+        );
+      const drop = (key, text, options) =>
+        `<label>${text}<select id="${key}" data-select="${key}">${Object.entries(options)
+          .map(([v, l]) => `<option value="${v}" ${String(A[key]) === v ? 'selected' : ''}>${l}</option>`)
+          .join('')}</select></label>`;
+      const tip = (x) => htm('p', x, 'caption');
+      const note = (x) => htm('p', x, 'note');
+      const card = (title, body, right = '', cls = '') =>
+        htm('section', spread(htm('h2', title), right) + body, 'card ' + cls);
+      const table = (titles, rows, hot = -1) =>
+        htm(
+          'div',
+          '<table><thead><tr>' +
+            titles.map((t) => htm('th', t)).join('') +
+            '</tr></thead><tbody>' +
+            rows
+              .map((r, i) => htm('tr', r.map((d) => htm('td', d)).join(''), i === hot ? 'focus' : ''))
+              .join('') +
+            '</tbody></table>',
+          'table',
+        );
+      const intro = (k, t, s, z = '') =>
+        spread(
+          htm('div', htm('div', '<i class="dot"></i>' + k, 'kicker') + htm('h1', t) + htm('p', s, 'sub')),
+          z,
+          'lead',
+        );
+      const stats = (items) =>
+        htm(
+          'div',
+          items
+            .map(([t, v, caption, style = '']) =>
+              htm('div', htm('div', t, 'label') + htm('b', v, style) + htm('div', caption, 'small'), 'stat'),
+            )
+            .join(''),
+          'stats',
+        );
+      const legend = (cols) =>
+        htm(
+          'div',
+          cols.map(([txt, col]) => `<span><i class="dot" style="color:${col}"></i>${txt}</span>`).join(''),
+          'legend',
+        );
+      const pill = (text, bad = false) => htm('span', text, bad ? 'pill bad' : 'pill');
+      const grid = (a, b) => htm('div', a + b, 'grid');
+      const desc = (a, b) => spread(htm('span', a), htm('b', b), 'desc');
+      const call = (x) => htm('div', x, 'call');
+
+      const bar = (t, val, total, color, content) =>
+        htm(
+          'div',
+          spread(htm('span', t), htm('b', content), 'data') +
+            `<div class="track"><i style="background:${color};width:${(100 * val) / total}%"></i></div>`,
+          'barline',
+        );
+      const controls = (x) => htm('div', x, 'controls');
+      const svg = (w, h, title, body) =>
+        `<svg role="img" aria-label="${title}" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><title>${title}</title>${body}</svg>`;
+      const rect = (x, y, w, h, c, r = 2) =>
+        `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" rx="${r}"/>`;
+      const line = (x, y, x2, y2, c, width = 1, dash = '') =>
+        `<line x1="${x}" x2="${x2}" y1="${y}" y2="${y2}" stroke="${c}" stroke-width="${width}" stroke-dasharray="${dash}"/>`;
+      const textSVG = (x, y, v, anchor = 'start', color = ink, sz = 13, weight = 400) =>
+        `<text x="${x}" y="${y}" fill="${color}" font-size="${sz}" text-anchor="${anchor}" font-weight="${weight}">${v}</text>`;
+      let printing = false;
+      const dims = (id) => (printing ? 334 : Math.max(250, Math.floor(el(id).getBoundingClientRect().width)));
+      function graph(id, groups, xNames, title, chosen = -1, hotKey = 'h', unit = '%', baseRange = null) {
+        const w = dims(id),
+          h = w < 440 ? 233 : 252,
+          L = 64,
+          R = w - 31,
+          top = 18,
+          B = h - 36;
+        const values = groups.flatMap((g) => g[0]);
+        const lo = Math.min(0, ...values),
+          hi = Math.max(0, ...values);
+        if (hi === 0 && lo === 0) {
+          el(id).innerHTML = svg(
+            w,
+            h,
+            title,
+            textSVG(w / 2, h / 2 - 12, '所有设定的得分均为 0%', 'middle', dark, 16, 600) +
+              textSVG(w / 2, h / 2 + 19, '当期独立创新尚无可用信息', 'middle', ink, 13),
+          );
+          return;
+        }
+        const span = hi - lo;
+        const tick = baseRange
+          ? baseRange[2]
+          : [0.01, 0.02, 0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 25, 50, 100].find(
+              (t) => span / t <= 5,
+            ) || 100;
+        const min = baseRange ? baseRange[0] : Math.floor(lo / tick) * tick;
+        const max = baseRange ? baseRange[1] : Math.ceil(hi / tick) * tick || tick;
+        const X = (i) => L + ((R - L) * i) / (xNames.length - 1),
+          Y = (v) => B - ((B - top) * (v - min)) / (max - min);
+        let raw = '';
+        if (chosen !== -1) raw += rect(X(chosen) - 15, top - 7, 30, B - top + 14, '#f0f6fa', 5);
+        for (let j = 0; j <= Math.round((max - min) / tick); j++) {
+          const v = min + j * tick;
+          const zero = Math.abs(v) < 1e-9;
+          raw += line(
+            L - 7,
+            Y(v),
+            R + 14,
+            Y(v),
+            zero ? '#a0b7c1' : light,
+            zero ? 1.25 : 1,
+            zero ? '' : '3 4',
+          );
+          raw += textSVG(
+            L - 14,
+            Y(v) + 4,
+            (zero ? '0' : String(+v.toFixed(2)).replace('-', '−')) + unit,
+            'end',
+            ink,
+            12,
+          );
+        }
+        xNames.forEach(
+          (x, i) =>
+            (raw += textSVG(
+              X(i),
+              B + 26,
+              x,
+              'middle',
+              i === chosen ? dark : ink,
+              12,
+              i === chosen ? 700 : 400,
+            )),
+        );
+        groups.forEach(([vals, c], j) => {
+          const pts = vals.map((v, i) => X(i) + ',' + Y(v)).join(' ');
+          raw += `<polyline fill="none" points="${pts}" stroke="${c}" stroke-linejoin="round" stroke-width="${j === 2 ? 2 : 2.6}" stroke-dasharray="${j === 2 ? '6 3' : ''}"/>`;
+          vals.forEach((v, i) => {
+            raw += `<circle cx="${X(i)}" cy="${Y(v)}" r="${i === chosen ? 5.2 : 3.7}" fill="${i === chosen ? c : 'white'}" stroke="${c}" stroke-width="2.2"><title>${xNames[i]} · ${fmt(v, 4, false)}${unit}</title></circle>`;
+          });
+        });
+        xNames.forEach(
+          (x, i) =>
+            (raw += `<rect data-key="${hotKey}" data-id="${i}" fill="transparent" x="${Math.max(0, X(i) - ((R - L) / (xNames.length - 1)) * 0.48)}" width="${Math.min(w, X(i) + ((R - L) / (xNames.length - 1)) * 0.48) - Math.max(0, X(i) - ((R - L) / (xNames.length - 1)) * 0.48)}" y="0" height="${h}" style="cursor:pointer"><title>${x}　${groups.map(([v]) => fmt(v[i], 4, false) + unit).join('  /  ')}</title></rect>`),
+        );
+        el(id).innerHTML = svg(w, h, title, raw);
+      }
+
+      function waterfall() {
+        const y = D.y[A.h],
+          w = dims('water'),
+          h = w < 440 ? 233 : 252;
+        const L = w < 440 ? 80 : 98,
+          R = w - (w < 440 ? 66 : 90),
+          pad = 8;
+        const rows = [
+          ['单位投入', 'm'],
+          ['生产负荷', 'load_marginal'],
+          ['单位工资', 'wage_unit'],
+          ['当期调产', 'adjust_now'],
+          ['下期调产', 'adjust_next'],
+          ['现货价格', 'P'],
+        ];
+        const X = (x) => L + (x * (R - L)) / (y.m[3] * 1000);
+        let last = 0,
+          raw = '',
+          step = (h - 2 * pad) / 6;
+        rows.forEach(([name, k], i) => {
+          const total = i === 5,
+            v = y[k][3] * 1000,
+            base = total ? 0 : last,
+            end = base + v,
+            cy = pad + step * (i + 0.5);
+          const col = total ? dark : i === 0 ? green : v < 0 ? orange : blue;
+          if (total) raw += line(0, cy - step / 2, w, cy - step / 2, light);
+          raw += textSVG(
+            L - 13,
+            cy + 5,
+            name,
+            'end',
+            total ? dark : ink,
+            w < 420 ? 12 : 14,
+            total ? 700 : 500,
+          );
+          raw += rect(
+            Math.min(X(base), X(end)),
+            cy - 9,
+            Math.max(1.5, Math.abs(X(base) - X(end))),
+            18,
+            col,
+            2,
+          );
+          raw += textSVG(w - 1, cy + 5, fmt(v, 4), 'end', col, w < 420 ? 12 : 14, 650);
+          if (i < 5) raw += line(X(end), cy + 10, X(end), cy + step - 10, '#8299ac', 1, '3 3');
+          last = end;
+        });
+        el('water').innerHTML = svg(w, h, '从单位投入变化到现货价格变化的累加图', raw);
+      }
+      function cost() {
+        const y = D.y[A.h],
+          r = (n) => y[n][3],
+          q = (n) => y[n][4];
+        const sets = [
+            ['P', 'F', 'Q'],
+            ['J', 'C', 'K_e'],
+          ],
+          names = sets[A.lines],
+          colors = [green, blue, orange];
+        const header = intro(
+          '机制实验　/　合成参数',
+          '一次成本上升，如何传到期现价格？',
+          '从基准状态出发，将成本创新取正值（+0.01）后的均值与同期随机均值比较。第 0 期为首次决策。',
+          seg('h', month),
+        );
+        const metrics = stats(
+          ['m', 'P', 'F', 'Q'].map((k, i) => [
+            label[k],
+            pct(q(k), k === 'm' ? 5 : 3),
+            month[A.h] + ' · 相对基准',
+            ['', 'teal', 'blue', 'amber'][i],
+          ]),
+        );
+        const a = card(
+          A.lines === 0 ? '价格与生产响应' : '开工、采购与有效产能',
+          legend(names.map((k, i) => [label[k], colors[i]])) +
+            '<div class="chart" id="path"></div>' +
+            tip('纵轴为相对同期随机均值的变化率。选取任一月份可同步查看现货价格分解。'),
+          seg('lines', ['期现与产量', '投资与产能']),
+        );
+        const b = card(
+          '现货价格怎样形成',
+          legend([
+            ['单位投入', green],
+            ['抵消项', orange],
+            ['其他同向项', blue],
+            ['现货净变化', dark],
+          ]) +
+            '<div class="chart" id="water"></div>' +
+            tip(
+              '按生产一阶条件累加各项水平差。负荷回落降低边际成本，抵消了部分投入涨价。约束净项为零。各项会同时变动。',
+            ),
+          pill('E09　·　10⁻³ 模型价格'),
+        );
+        const logic = htm(
+          'div',
+          [
+            ['签订采购承诺', `新采购承诺 <b>${pct(q('C'))}</b>。当期履行上月订单，新签数量在下个月交付。`],
+            [
+              '产量与建设',
+              `新开工 <b>${pct(q('J'))}</b>，有效产能 <b>${pct(q('K_e'))}</b>。建设期为 3 个月，首月爬坡权重为 45%。`,
+            ],
+            [
+              '期货定价',
+              `基差 F − P 变化 <b>${real(r('basis'))}</b>。风险溢价 E[P′] − F 变化 <span style="white-space:nowrap">${sci(r('premium'))}</span>，量级接近残差门槛。`,
+            ],
+          ]
+            .map(([k, v]) => htm('div', htm('h3', k) + htm('p', v)))
+            .join(''),
+          'logic',
+        );
+        const detail = card(
+          '各期决策',
+          logic + note('库存保持为零，所查状态的持库存条件均有正余量。成本、价格和产量为归一化模型量。'),
+          pill(month[A.h]),
+          'top',
+        );
+        const cols = [
+          'P',
+          'F',
+          'Q',
+          'C',
+          'J',
+          'K_e',
+          'I',
+          'm',
+          'basis',
+          'premium',
+          'expected_spot',
+          'H_I',
+          'H_D',
+          'H_F',
+        ];
+        const more = `<details class="card"><summary>查看条件均值和原始水平差　·　${month[A.h]}</summary>
+ ${table(
+   ['指标', '正向均值', '负向均值', '随机基准', '原始水平差', '相对基准'],
+   cols.map((k) => [label[k], ...y[k].slice(0, 4).map((v) => real(v, 8)), pct(q(k))]),
+ )}
+ ${note('两个符号等概率，随机基准取两组条件均值的平均数。原始水平差 = 正向均值 − 随机基准。其余创新及未来创新按原分布积分。')}</details>`;
+        el('app').innerHTML = header + metrics + grid(a, b) + detail + more;
+        graph(
+          'path',
+          names.map((k, i) => [D.y.map((d) => d[k][4]), colors[i]]),
+          ['当月', '第 1 月', '第 2 月', '第 3 月'],
+          '四个月的合成响应',
+          A.h,
+          'h',
+          '%',
+          A.lines === 0 ? [-0.3, 0.3, 0.1] : [-2, 0.5, 0.5],
+        );
+        waterfall();
+      }
+      function calendar() {
+        const data = D.months[A.extra],
+          current = data[A.focus],
+          k = A.deadline;
+        const stamp = (v) => v.cutoffs[k];
+        const status = (v) => (!v.PQUM ? 2 : !stamp(v) || v.PQUM <= stamp(v) ? 0 : 1);
+        const notes = ['已齐备', '稍后才齐', '资料缺口'];
+        const units = ['on', 'later', 'missing'];
+        let calendar = '';
+        for (let year = 2022; year <= 2025; year++) {
+          calendar += `<b>${year}</b>`;
+          for (let m = 1; m <= 12; m++) {
+            const key = year + '-' + String(m).padStart(2, '0');
+            const i = data.findIndex((x) => x.month === key);
+            if (i < 0) calendar += '<span></span>';
+            else {
+              const code = status(data[i]),
+                text = key + '　' + notes[code];
+              calendar += `<button title="${text}" aria-label="${text}" aria-pressed="${i === A.focus}" data-key="focus" data-id="${i}" class="${units[code]}">${m}</button>`;
+            }
+          }
+        }
+        const missing = [
+          current.gaps.length ? '缺少 ' + current.gaps.join('、') + '原页' : '',
+          !current.QU ? '未找到覆盖相邻两个月的同表产量和开工率' : '',
+        ]
+          .filter(Boolean)
+          .join('，');
+        const brief = `<b>${current.month}　·　${notes[status(current)]}</b>　${stamp(current) ? '截至 ' + stamp(current) : '回看现有资料'}，${missing || '四项于 ' + current.PQUM + ' 齐备'}。`;
+        const parts = [
+          ['现价', 'P'],
+          ['投入', 'M'],
+          ['同表产量与开工率', 'QU'],
+        ].map(([name, f]) => name + '　' + (current[f] || '缺失'));
+        if (current.source) parts.push(link(current.source, 0, '对应周报'));
+        return card(
+          '哪些月份有四项共同变化？',
+          htm('div', calendar, 'calendar') +
+            htm('div', brief + htm('div', parts.join('　 · 　'), 'small'), 'calinfo'),
+          htm('div', notes.map((n, i) => htm('span', n, units[i])).join(''), 'calkey'),
+          'top monthly',
+        );
+      }
+      function coverage() {
+        const c = D.counts,
+          when = A.deadline,
+          sub = D.dates[A.extra + '_PQUM'];
+        const rows = [
+          ['P', '实际现货价变化'],
+          ['M', '三项投入代理变化'],
+          ['Q_late', '月末后发布的产量增速'],
+          ['QU', '同表产量与开工率变化'],
+          ['PQUM', '四项共同可见'],
+        ];
+        const values = rows.map(([k, label]) => [label, D.dates[A.extra + '_' + k]]);
+        const selected = values.map(([label, d]) => [label, d[when], d.eventually, d.eventually - d[when]]);
+        const main = intro(
+          '数据核验　/　历史覆盖',
+          '同月对齐后，还能用多少数据？',
+          '投入资料覆盖 2022 年 11 月至 2025 年 9 月。表中区分事后补齐的月份与当时已能取得的资料。',
+          pill('核心月表　69 个月'),
+        );
+        const figures = stats([
+          ['矿价与汇率', c.months + ' 个月', num(c.matched_currency_dates) + ' 个配对日期'],
+          ['三项投入齐备', c.full_input_months + ' 个月', '两种辅料上中下旬均有原页', 'teal'],
+          ['四项共同变化', c.joint_changes + ' 期', '现价、产量、开工率、投入', 'blue'],
+          ['再加入基差', c.with_basis + ' 期', '按第 10 个交易日取价', 'amber'],
+        ]);
+        const clock = card(
+          '按发布时点重算',
+          controls(drop('deadline', '截至', avail) + drop('extra', '周报延后', { 0: '0 天', 7: '7 天' })) +
+            table(['指标', '可见期数', '最终齐全', '尚未可见'], selected, 4) +
+            tip(
+              '只按所收集公告与报告推算，周报取封面与文件日期中较迟者。实际价格需等 CPI 发布，报价终端的真实到达时间未知。',
+            ),
+          pill('34 个相邻月份'),
+          '',
+        );
+        const stages = [
+          ['投入报价月份', c.months],
+          ['矿价与两种辅料的旬度资料齐备', c.full_input_months],
+          ['投入资料连续两个月齐全', c.input_changes],
+          ['再要求现价、产量和开工率齐全', c.joint_changes],
+          ['进一步匹配期现基差', c.with_basis],
+        ];
+        const first = card(
+          '从报价到共同样本',
+          stages
+            .map(([s, v], i) =>
+              bar(s, v, 35, i < 3 ? '#7f9ebe' : i === 3 ? green : blue, v + (i < 2 ? ' 个月' : ' 期')),
+            )
+            .join('') +
+            tip('三项投入包括干基锂辉石、硫酸和液碱。纯碱、电力、燃气仍有缺口。三旬缺报月份不按零填补。'),
+          pill('投入代理'),
+        );
+        const s = D.ore,
+          g = D.lot;
+        const company = card(
+          '同一批矿，公司披露能核到哪一步？',
+          htm(
+            'div',
+            [
+              [
+                '购矿与到港',
+                `2021 年 11 月签约购买约 ${num(s.ore_t_approx)} 吨锂辉石，约 ${num(s.ore_yuan_t_approx)} 元/吨。2022 年 2 月到港。`,
+              ],
+              [
+                '委托加工',
+                `2022 年加工成 ${num(s.product_t)} 吨电池级碳酸锂，按加工费总额折算约 ${num(g.fee_from_total_yuan_t)} 元/吨。`,
+              ],
+              [
+                '投入量口径',
+                `购矿量除以产出约 ${Number(g.gross_ore_ratio).toFixed(3)} 吨矿/吨产品。品位与干湿基待核，安居项目干基设计用量仍按 ${D.basis.dry_per_t} 吨列示。`,
+              ],
+            ]
+              .map(([k, v]) => htm('div', htm('h3', k) + htm('p', v)))
+              .join(''),
+            'logic',
+          ) +
+            tip(
+              '经营成本还需分开核对工资、折旧、委托服务利润、合同损失和存货跌价。各公司年报保持原报告频率。',
+            ) +
+            note(
+              [
+                link('SSE23_ISSUER', 353, '蜂巢能源购矿'),
+                link('SSE23_JUNE', 103, '加工合同'),
+                link('SSE23_ISSUER', 451, '加工款'),
+                link('TQ_EIA', 69, '安居环评'),
+                link('CNINFO20', 23, '江特营业成本'),
+                link('CNINFO21', 23, '天赐存货'),
+              ].join('　'),
+            ),
+          pill('企业披露'),
+          'top',
+        );
+        el('app').innerHTML =
+          main +
+          figures +
+          grid(first, clock) +
+          call(
+            `<b>${avail[when]}</b>能核对四项共同变化的有 <b>${sub[when]} 期</b>。点击月份可查数据日期与缺口。`,
+          ) +
+          calendar() +
+          company;
+      }
+
+      function experiment() {
+        const which = A.target,
+          cut = A.timing;
+        const vals = ['PQ', 'PQM', 'PQ_round', 'PQM_round'].map((k) => D.signals[[which, cut, k].join('|')]);
+        const forms = { substitution: '替代部分成本信息', additive: '额外叠加报价' };
+        const data = [0, 1, 2, 3, 4].map((v) => D.mixing[[which, cut, A.relation, A.lag, v].join('|')]);
+        const cur = data[A.g];
+        const early = ['5', '10'].includes(cut);
+        const lagged = A.lag === 1;
+        const tag = early
+          ? '右图还使用已发布的现货与投入相对价格变动。'
+          : '右图与左表均使用可见的实际价格与投入变动。';
+        const mask = lagged ? '挂钩报价滞后一个月，缺少窗口前报价，右图剔除首期投入变化。' : '';
+        const silent = which === 'e_m' && cut === '0';
+        const gamma = ['0', '0.25', '0.50', '0.75', '1.00'];
+        const lead = intro(
+          '识别试算　/　一阶局部解',
+          '投入指标能帮助识别成本变化吗？',
+          '35 个月合成路径，34 个变化期。使用历史发布日和披露精度，四类创新幅度均为 0.001。',
+          controls(
+            drop('target', '目标', targets) +
+              drop('timing', '截至', Object.fromEntries(Object.entries(cutoffs).slice(0, 4))),
+          ),
+        );
+        const score = (x) => pct(x * 100, 2, false);
+        const summary = stats([
+          ['只看现价和披露产量', score(vals[2]), '按披露精度取整'],
+          ['补充独立投入代理', score(vals[3]), '不含提前可见的相对价格', 'teal'],
+          ['考虑价格联动', score(cur[1]), early ? '包含可见的相对价格' : '使用所选的挂钩关系', 'blue'],
+          ['忽略价格联动', score(cur[2]), '沿用无联动时的观测权重', 'amber'],
+        ]);
+        const names = ['现价 ＋ 产量', '再加投入代理'];
+        const left = card(
+          '产量披露精度的影响',
+          table(
+            ['观测组合', '连续精度', '按披露取整'],
+            names.map((v, i) => [v, score(vals[i]), score(vals[i + 2])]),
+          ) +
+            htm(
+              'div',
+              bar('补充投入指标前', vals[2], 1, '#86a4c0', score(vals[2])) +
+                bar('补充投入指标后', vals[3], 1, green, score(vals[3])),
+            ) +
+            tip(
+              '得分衡量相对零预测，模型内的预测平方误差减少了多少。负值表示误差更大。该得分不能解释成现实价格波动的贡献率。',
+            ) +
+            note(
+              '按各期平方误差的期望加总计算。现价、产量和投入的对数水平测量误差标准差均为 0.001。' +
+                tag +
+                mask,
+            ),
+          pill(targets[which]),
+        );
+        const right = card(
+          '投入指标随现货价格变动',
+          controls(drop('relation', '形式', forms) + drop('lag', '报价月份', { 0: '本月', 1: '上月' })) +
+            legend([
+              ['考虑挂钩', green],
+              ['忽略挂钩', orange],
+              ['仅价格和产量', blue],
+            ]) +
+            '<div id="mix" class="chart"></div>' +
+            spread(htm('b', '挂钩系数 g', 'small'), seg('g', gamma)) +
+            tip(
+              (A.relation === 'substitution'
+                ? '代理 = (1 − g) × 成本状态 ＋ g × 现价 ＋ 误差。'
+                : '代理 = 成本状态 ＋ g × 现价 ＋ 误差。') + '现价按所选月份取对数，加入误差后计算一阶差分。',
+            ),
+          pill('情景设定'),
+        );
+        const difference = (cur[2] - cur[0]) * 100;
+        const sources = note(
+          '价格联动的行业线索　' +
+            link('ORELINK', 5, '天华新能披露') +
+            '　' +
+            link('SMM_LINK', 0, 'SMM 定价机制') +
+            '　数值权重仅用于敏感性检验。',
+        );
+        el('app').innerHTML =
+          lead +
+          summary +
+          grid(left, right) +
+          call(
+            silent
+              ? '当月末尚无可用的当期观测。历史信息有助于判断持续的成本状态，无法预知当期独立创新。'
+              : `当挂钩系数为 <b>${gamma[A.g]}</b> 时，忽略联动的得分与只看价格和产量相比${Math.abs(difference) < 0.0001 ? '基本持平' : difference > 0 ? '高 <b>' + Math.abs(difference).toFixed(2) + '</b> 个百分点' : '低 <b>' + Math.abs(difference).toFixed(2) + '</b> 个百分点'}。`,
+          ) +
+          sources;
+        graph(
+          'mix',
+          [
+            [data.map((r) => r[1] * 100), green],
+            [data.map((r) => r[2] * 100), orange],
+            [data.map((r) => r[0] * 100), blue],
+          ],
+          gamma,
+          '挂钩权重与合成误差改善幅度',
+          A.g,
+          'g',
+        );
+      }
+      function verification() {
+        const title = intro(
+          '冻结政策　/　原式检查',
+          '七阶政策在哪些状态通过了检查？',
+          '按原方程重算当期决策与全部 16 个后继。每点核对 431 项残差，包含重复的会计恒等式。',
+          pill('同一套冻结政策'),
+        );
+        const g = D.records,
+          p = D.tree;
+        const items = stats([
+          ['原检查设计', num(g[2][2]) + ' 点', '四阶与七阶分别运行'],
+          ['原失败状态', num(g[3][2]) + ' 点', '逐个重放原状态', 'teal'],
+          ['新增检查', num(g[4][2]) + ' 点', '含四条 120 个月长路径', 'blue'],
+          ['最大原式残差', sci(D.peak), '原门槛 ' + sci(D.tolerance)],
+        ]);
+        const full = card(
+          '不同幅度与求解精度',
+          table(
+            ['政策', '冲击幅度', '检查范围', '检查点', '超差或越界', '最大残差', '有限样本结果'],
+            g.map(([ord, scale, n, bad, peak, ok], i) => [
+              ord === 4 ? '四阶' : '七阶',
+              scale,
+              ['原规则', '原规则', '原规则', '旧失败点重放', '新增样本'][i],
+              num(n),
+              num(bad),
+              sci(peak),
+              pill(ok ? '通过' : '未通过', !ok),
+            ]),
+          ) +
+            tip(
+              '三组七阶检查范围有重叠。结果限于零库存、其他约束松弛的局部分支，尚未证明全部状态可行、全局最优或财富分布平稳。',
+            ),
+          pill('合成参数'),
+          'top',
+        );
+        const recap = card(
+          '成本实验的分期核对',
+          table(
+            ['时点', '状态组数', '对应冲击历史', '最大残差'],
+            p.map((r) => [month[r[0]], num(r[1]), num(r[2]), sci(r[3])]),
+          ) + tip('抵押要求只影响松弛约束。同一组内检查最高抵押要求，并对全部 16 个后继重新计价。'),
+          pill('精确求平均'),
+        );
+        const checks = card(
+          '复算信息',
+          desc('默认创新幅度', '0.01') +
+            desc('期货头寸近似阶数', '六阶') +
+            desc('条件均值转移谱半径', D.rho.toFixed(9)) +
+            htm('div', '<p class="small">政策文件 SHA-256</p><code>' + D.certificate + '</code>', 'top') +
+            note(
+              [
+                source('docs/validation/lc_phase1_settled_20261216.json', '七阶验收'),
+                source('docs/validation/lc_phase1_expansion_20261216.json', '四阶记录'),
+                source('docs/validation/lc_phase1_tree_responses_20261216.csv', '响应数表'),
+                source('docs/06_equation_chain.md', '原方程'),
+              ].join('　'),
+            ),
+        );
+        const compare = card(
+          '同一冲击下的水平差',
+          table(
+            ['冲击当月', '原一阶近似', '七阶条件均值差', '两者之差'],
+            D.compare
+              .filter((r) => r.h === 0)
+              .map((r) => [
+                label[r.variable],
+                real(r.linear_change, 9),
+                real(r.tree_change, 9),
+                real(r.difference, 9),
+              ]),
+          ) + note('一阶响应是条件均值的局部变动。此处的七阶结果取正向条件均值减同期随机均值。'),
+          '',
+          'top',
+        );
+        el('app').innerHTML = title + items + full + grid(recap, checks) + compare;
+      }
+      function tableWidths() {
+        document.querySelectorAll('.table').forEach((e) => {
+          const wide = e.scrollWidth > e.clientWidth + 2;
+          e.toggleAttribute('data-wide', wide);
+          if (wide) e.tabIndex = 0;
+          else e.removeAttribute('tabindex');
+        });
+      }
+      function render() {
+        el('app').dataset.page = A.page;
+        const open = !!document.querySelector('details[open]');
+        el('tabs').innerHTML = titles
+          .map(
+            (t, i) =>
+              `<button data-key="page" data-id="${i}" class="${i === A.page ? 'active' : ''}" aria-current="${i === A.page ? 'page' : 'false'}"><b>0${i + 1}</b>${t}</button>`,
+          )
+          .join('');
+        [cost, coverage, experiment, verification][A.page]();
+        const detail = document.querySelector('details');
+        if (detail) {
+          detail.open = open;
+          detail.addEventListener('toggle', tableWidths);
+        }
+        tableWidths();
+        el('focusdesc').textContent = titles[A.page] + (A.page === 0 ? ' ' + month[A.h] : '');
+      }
+      function change(key, v, source) {
+        const pos = window.scrollY;
+        A[key] = v;
+        render();
+        let target =
+          source === 'select'
+            ? el(key)
+            : document.querySelector('button[data-key="' + key + '"][data-id="' + v + '"]');
+        if (target) target.focus({ preventScroll: true });
+        window.scrollTo(0, key === 'page' ? 0 : pos);
+      }
+      document.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-key]');
+        if (b) change(b.dataset.key, Number(b.dataset.id), 'button');
+      });
+      document.addEventListener('change', (e) => {
+        const k = e.target.dataset.select;
+        if (k) change(k, ['extra', 'lag'].includes(k) ? Number(e.target.value) : e.target.value, 'select');
+      });
+      let t;
+      window.addEventListener('resize', () => {
+        clearTimeout(t);
+        t = setTimeout(() => {
+          if (!printing) {
+            if (A.page === 0 || A.page === 2) render();
+            else tableWidths();
+          }
+        }, 110);
+      });
+      window.addEventListener('beforeprint', () => {
+        printing = true;
+        render();
+      });
+      window.addEventListener('afterprint', () => {
+        printing = false;
+        render();
+      });
+      el('print').onclick = () => window.print();
+      el('export').onclick = () => {
+        let rows = [];
+        if (A.page === 0) {
+          rows = [
+            [
+              '月序',
+              '变量',
+              '标识',
+              '正向均值',
+              '负向均值',
+              '随机基准',
+              '正向水平差',
+              '相对同期随机基准百分比',
+            ],
+          ];
+          D.y.forEach((u, h) => Object.entries(u).forEach(([k, v]) => rows.push([h, label[k], k, ...v])));
+        } else if (A.page === 1) {
+          rows = [
+            [
+              '变化月份',
+              '周报额外延迟天数',
+              '字段',
+              '项目',
+              '现有档案可见日期',
+              ...Object.values(avail),
+              '相邻两月缺报旬',
+              '周报来源',
+            ],
+          ];
+          const keys = {
+            P: '实际现货价变化',
+            M: '三项投入代理变化',
+            Q_late: '月末后发布的产量增速',
+            QU: '同表产量与开工率变化',
+            PQUM: '四项共同变化',
+          };
+          Object.entries(D.months).forEach(([hold, dated]) =>
+            dated.forEach((row) =>
+              Object.entries(keys).forEach(([k, name]) => {
+                const flags = Object.keys(avail).map((q) =>
+                  Number(Boolean(row[k] && (!row.cutoffs[q] || row[k] <= row.cutoffs[q]))),
+                );
+                const gaps = ['M', 'PQUM'].includes(k) ? row.gaps.join('、') : '';
+                const source = ['QU', 'PQUM'].includes(k) && row.source ? D.files[row.source] : '';
+                rows.push([row.month, hold, k, name, row[k], ...flags, gaps, source]);
+              }),
+            ),
+          );
+        } else if (A.page === 2) {
+          rows = [
+            [
+              '目标',
+              '时点',
+              '形式',
+              '滞后月数',
+              '挂钩系数',
+              '挂钩试算可用相对价格',
+              '仅现价产量_取整_得分小数',
+              '考虑挂钩_取整_得分小数',
+              '忽略挂钩_取整_得分小数',
+              '仅现价产量_连续_得分小数',
+              '无挂钩代理_连续_得分小数',
+              '无挂钩代理_取整_得分小数',
+            ],
+          ];
+          Object.entries(D.mixing).forEach(([k, v]) => {
+            let [target, period, form, lag, idx] = k.split('|');
+            rows.push([
+              targets[target],
+              cutoffs[period],
+              form,
+              lag,
+              Number(idx) * 0.25,
+              ['5', '10'].includes(period) ? '是' : '否',
+              ...v,
+              ...['PQ', 'PQM', 'PQM_round'].map((plan) => D.signals[[target, period, plan].join('|')]),
+            ]);
+          });
+        } else {
+          rows = [
+            ['阶数', '冲击幅度', '检查点', '失败', '最大残差', '全部通过', '组别'],
+            ...D.records.map((r, i) => [...r, ['原规则', '原规则', '原规则', '旧失败点', '新增'][i]]),
+          ];
+        }
+        const csv = rows
+          .map((row) =>
+            row.map((c) => (c == null ? '' : '"' + String(c).replaceAll('"', '""') + '"')).join(','),
+          )
+          .join('\r\n');
+        const blob = URL.createObjectURL(new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8;' }));
+        const a = document.createElement('a');
+        a.href = blob;
+        a.download = '碳酸锂_' + titles[A.page] + '.csv';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(blob), 2000);
+      };
+      render();
+    </script>
+  </body>
+</html>
