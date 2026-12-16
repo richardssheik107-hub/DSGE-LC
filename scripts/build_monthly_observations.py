@@ -20,6 +20,7 @@ CORE = ROOT / 'data/recovered/core_monthly_panel_2020-01_2025-09.csv'
 NBS = ROOT / 'data/public_downloads/nbs_monthly_price_indices.csv'
 PUBLIC = ROOT / 'data/derived/nbs_monthly_chain_2020-01_2026-11.csv'
 EVIDENCE = ROOT / 'docs/validation/monthly_observations_20261210.json'
+PORTABILITY = ROOT / 'docs/validation/lc_phase1_monthly_portability_20261216.json'
 SERIES = ('CPI', 'PPI', 'PPIRM', 'PPIRM_CHEM', 'PPIRM_CONSTRUCTION',
           'PPIRM_FARM', 'PPIRM_FERROUS', 'PPIRM_FUEL', 'PPIRM_NONFERROUS',
           'PPIRM_OTHER_INDUSTRIAL', 'PPIRM_TEXTILE', 'PPIRM_WOOD_PULP')
@@ -29,6 +30,43 @@ CORE_VALUES = ('lc_spot_cny_t', 'sc6_cif_usd_t', 'lc_output_total_t',
 
 def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def checkout_bytes(path):
+    """Reconstruct the LF blob of a tracked text file without changing the checkout."""
+    raw = Path(path).read_bytes()
+    if b'\r' not in raw:
+        return raw
+    # Only an all-CRLF checkout is equivalent. Never trim whitespace, rewrite
+    # fields, strip a BOM, or normalize an optional private input.
+    if raw.count(b'\r\n') != raw.count(b'\r') or raw.count(b'\n') != raw.count(b'\r'):
+        raise ValueError(f'Mixed or invalid checkout line endings: {Path(path).name}')
+    return raw.replace(b'\r\n', b'\n')
+
+
+def tracked_sha(path):
+    return hashlib.sha256(checkout_bytes(path)).hexdigest()
+
+
+def check_public_evidence(base, derived):
+    """Keep the Dec 10 release and the portable checker separately fingerprinted."""
+    seal = json.loads(PORTABILITY.read_text(encoding='utf-8'))
+    current = tracked_sha(Path(__file__))
+    if current != seal['checker_sha256_lf']:
+        raise ValueError('Monthly checker source fingerprint differs')
+    original = checkout_bytes(EVIDENCE)
+    report = json.loads(original)
+    archived = (report['pipeline_source_sha256'] == seal['original_pipeline_sha256']
+                and hashlib.sha256(original).hexdigest() == seal['original_report_sha256'])
+    # Explicit --write-evidence runs identify the actual current writer.
+    if not archived and report['pipeline_source_sha256'] != current:
+        raise ValueError('Historical monthly evidence fingerprint differs')
+    tracked = seal['tracked_blobs_sha256_lf']
+    if report['base'] != base or any(tracked.get(k) != v for k, v in base['source_hashes'].items()):
+        raise ValueError('Public monthly input fingerprints or calendar differ')
+    if (checkout_bytes(PUBLIC) != derived
+            or hashlib.sha256(derived).hexdigest() != tracked[PUBLIC.relative_to(ROOT).as_posix()]):
+        raise ValueError('Public monthly price chain differs')
 
 
 def numeric(value, label='value', *, optional=False):
@@ -259,7 +297,7 @@ def fred_verification():
     report = json.loads(path.read_text(encoding='utf-8'))
     check = report['verification']
     return (check['mismatches'] == 0 and check['missing_months'] == 0
-            and check['core_panel_sha256'] == sha(CORE)
+            and check['core_panel_sha256'] == tracked_sha(CORE)
             and check['core_panel_matched_months'] == check['expected_months'] == 69)
 
 
@@ -282,7 +320,7 @@ def base_report(core, nbs, missing):
             'nbs_months': len(nbs), 'nbs_series': len(SERIES), 'nbs_missing_cells': missing,
             'basket_changes': [r['month'] for r in nbs if r['basket_changed']],
             'nbs_chain_anchor': '2020-01=1; first month MoM not compounded into its own anchor',
-            'source_hashes': {str(p.relative_to(ROOT)): sha(p) for p in (CORE, NBS)},
+            'source_hashes': {p.relative_to(ROOT).as_posix(): tracked_sha(p) for p in (CORE, NBS)},
             'public_derived_sha256': hashlib.sha256(csv_bytes(nbs)).hexdigest()}
 
 
@@ -304,10 +342,7 @@ def main():
     if missing:
         raise ValueError(f'Missing NBS observations: {missing[:10]}')
     if args.check:
-        report = json.loads(EVIDENCE.read_text(encoding='utf-8'))
-        if (report['base'] != base or PUBLIC.read_bytes() != csv_bytes(nbs)
-                or report['pipeline_source_sha256'] != sha(Path(__file__))):
-            raise ValueError('Public observation evidence does not reproduce')
+        check_public_evidence(base, csv_bytes(nbs))
         assemble(core, nbs)  # also validate signs, calendar and the price bridge
         print(json.dumps({'public_input_and_chain_check': 'PASSED', 'base': base,
                           'optional_private_inputs_replayed': False}, ensure_ascii=False))
@@ -322,7 +357,7 @@ def main():
     report = {'as_of': args.as_of, 'model_id': 'LC_DSGE_EQCHAIN_20261126', 'base': base,
               'optional_inputs': {'cfets': fx_meta, 'chinabond': bond_meta, 'cost_proxy': cost_meta,
                                   'trade_inventory_context': context_meta},
-              'pipeline_source_sha256': sha(Path(__file__)),
+              'pipeline_source_sha256': tracked_sha(Path(__file__)),
               'joined_panel': {'rows': len(panel), 'columns': len(list(csv.DictReader(io.StringIO(csv_bytes(panel).decode())))[0]),
                                'sha256': sha(args.out),
                                'months_with_cfets': sum(r.get('cfets_cny_usd_mean') is not None for r in panel),

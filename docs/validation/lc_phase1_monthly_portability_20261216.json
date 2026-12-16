@@ -1,0 +1,26 @@
+{
+  "base_commit": "b656f43c2efbe0aca8961cfd49d55dd68a3a2aac",
+  "code": "scripts/build_monthly_observations.py",
+  "command": "python scripts/build_monthly_observations.py --check",
+  "original_pipeline_sha256": "53a76ac184a8561d3d7d2c5c8ecf73697bc06aa2ccf4080489129f17f31a462e",
+  "original_report_sha256": "c08d567c0b068c7ce5bae52eccb9074d6d1495aea1aecd03a976005189d8a2bb",
+  "checker_sha256_lf": "9477436447f42f1df0d22d7e004dd56459ac64deff13cd199cc88db367395433",
+  "tracked_blobs_sha256_lf": {
+    "data/recovered/core_monthly_panel_2020-01_2025-09.csv": "c32138d77bfe7f0785c62792a0ddb3df126fd6254d0017037685b3607cdaf10c",
+    "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+    "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+    "docs/validation/monthly_observations_20261210.json": "c08d567c0b068c7ce5bae52eccb9074d6d1495aea1aecd03a976005189d8a2bb",
+    "references/fred_verification_20261210.json": "dcb4c7f60d2f3b39f5ba6add759019a513db43f52187ae9ee0bb7cbda5f1eba1"
+  },
+  "mode": "Compare the exact tracked LF blobs and POSIX repository keys. Reject lone CR, mixed line endings and content edits. Optional file hashes remain raw.",
+  "coverage": {
+    "core_start": "2020-01",
+    "core_end": "2025-09",
+    "core_months": 69,
+    "nbs_months": 83,
+    "nbs_series": 12
+  },
+  "official_fred_comparison": "Recheck the core table against the existing 69-month verification fingerprint only. No fresh external download.",
+  "original_records_changed": false,
+  "optional_inputs_replayed": false
+}
