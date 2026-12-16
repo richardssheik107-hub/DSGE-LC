@@ -1,0 +1,30 @@
+{
+  "parent": "c054625409fcd75a0c4190a95774e530d89638f2",
+  "purpose": "New unpaired 69-month paths on the previously frozen R7C. Evaluate risk of encountering at least one failed original check on a whole path under the actual IID sign law. Report both the number of failed states and the number of affected histories.",
+  "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "months": 69,
+  "per_seed": 64,
+  "seeds": [
+    20261216901,
+    20261216902,
+    20261216903,
+    20261216904,
+    20261216905,
+    20261216906,
+    20261216907,
+    20261216908
+  ],
+  "ends": [
+    11,
+    23,
+    34,
+    47,
+    59,
+    68
+  ],
+  "error_probability": 0.05,
+  "primary": "H=69 only. A single Bernoulli trial is a fresh entire path from the same deterministic pre-shock anchor. Invert the binomial CDF at the realized failure count. For zero observed failures, the one-sided upper limit is 1 - 0.05^(1/n), since probability of zero at failure rate p is (1-p)^n. No claim for paths longer than 69, other starting distributions, other solutions or parameters. Shorter prefixes share paths and are descriptive only. The binomial sampling interpretation assumes the seeded streams behave as independent random draws.",
+  "protocol": "Four independent signs per month at original scales, all 16 conditional decisions and 431 residual entries, same original margins and settlement gate. Retain failures, including every feasible date after residual failure. An infeasible path cannot be counted as a success because of a missing suffix. No paired response histories counted as IID. No use of the observed pass rate to redefine a valid region.",
+  "tolerance": 1e-8,
+  "settlement": 1e-12
+}

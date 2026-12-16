@@ -281,6 +281,12 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "research_evidence_20261216": {
+    "horizon": {
+      "audit": "docs/validation/lc_evidence_horizon_20261216.json",
+      "portable": "python -m scripts.lc_evidence.horizon",
+      "local": "python -m scripts.lc_evidence.horizon --frozen S7 --policy CANDIDATE --workers 6 --out NEW",
+      "scope": "Whole-path validation at the 69-month stress horizon using 512 new independent paths and a finite binomial limit. No global claim."
+    },
     "overview": {
       "audit": "docs/validation/lc_evidence_overview_20261216.json",
       "portable": "python -m scripts.lc_evidence.overview",
