@@ -281,6 +281,14 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "operating_cost_phase1": {
+    "firm_cost_extra": {
+      "registry": "references/lc_phase1_firm_cost_extra_20261216.json",
+      "audit": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "public_check": "python scripts/lc_phase1/firm_cost_extra.py",
+      "local_replay": "python scripts/lc_phase1/firm_cost_extra.py --local PRIVATE_COPY_OF_FILING_DIRECTORY",
+      "scope": "Issuer-level purchases, fuel use, settlement timing and sales/production costs from 34 filings. No disaggregation into months.",
+      "dependencies": "Poppler pdftotext -layout"
+    },
     "gfex_extra": {
       "registry": "references/lc_phase1_gfex_extra_20261216.json",
       "audit": "docs/validation/lc_phase1_gfex_extra_20261216.json",

@@ -1,0 +1,563 @@
+{
+  "archive_date_basis": "原件网址日期，用于定位披露版本。非采购、收货或生产日期。页码均为 PDF 顺序页，限所列部分段落与表格。",
+  "coverage": "2020-01 至 2025-09 期间的非月度披露，允许事后披露。排除跨越样本终点的全年量与下半年均价。不补月、不跨企业或路线相加。",
+  "scope": {
+    "JL": "九岭发行人口径，含自采及外购，云母为主，另有共生矿和折LCE中间品。2021起部分云母回购按购销净额确认。含锂矿石品种在2022H1改变。采购数量与能源消耗分列，均不视为单线投入。年度与半年不叠加。",
+    "GF": "赣锋集团锂辉石半年采购均价，按折氧化锂吨列示。2025上半年分母未明，另表保留。关联采购按财报本期发生额列示，部分行含其他品种，不能用集团均价倒算特定交易量。临时定价仅覆盖所述安排，待收回款为期末余额。年度最低约定量不等于实际采购量。",
+    "ZG": "藏格公司碳酸锂分产品披露，察尔汗盐湖卤水路线。按年初累计登记，另做单季产销量差分。2025年第三季度受停产影响，复产在样本期后。年度材料与能源属于营业成本的一部分。投资者记录中生产成本独立保留，不能从单位销售成本反推。",
+    "tax": "投入、余额及成本表未明确统一增值税口径，不作含税或不含税假定。售价是否含税不能外推至成本。营业成本除销量仅为已售单位成本。"
+  },
+  "local_replay": "python scripts/lc_phase1/firm_cost_extra.py --local DIR  # DIR 下使用与 files 键同名的 .pdf；需 Poppler pdftotext -layout（核验用 24.04.0），逐期数据仅写 DIR。无参数只查公开登记与指纹。",
+  "files": {
+    "JL23": {
+      "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202302/001536_20230228_6LEF.pdf",
+      "http": 200,
+      "sha256": "feddb5c520a9b0f1fc75d5edf2f77a7728059cd3485209c2da952107eecb8df5",
+      "retrieved_utc": "2026-12-16T06:33:59.238253+00:00",
+      "bytes": 9175025,
+      "author": "江西九岭锂业股份有限公司",
+      "title": "首次公开发行股票并在主板上市招股说明书（申报稿）",
+      "period": "2020、2021、2022H1",
+      "archive_date": "2023-02-28",
+      "pdf_pages": [
+        126,
+        127,
+        182,
+        183,
+        199,
+        200,
+        201,
+        246,
+        317,
+        318
+      ],
+      "pages": 548
+    },
+    "GF20H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2020-08-26/1208247241.PDF",
+      "http": 200,
+      "sha256": "db8ff84956f0c5487b3572e714133aa0aa054122da25e30619d8e882a127866f",
+      "retrieved_utc": "2026-12-16T06:39:06.934820+00:00",
+      "bytes": 7875023,
+      "author": "江西赣锋锂业股份有限公司",
+      "title": "2020年半年度报告",
+      "period": "2020-01…2020-06",
+      "archive_date": "2020-08-26",
+      "pdf_pages": [
+        180
+      ],
+      "pages": 198
+    },
+    "GF20": {
+      "url": "https://static.cninfo.com.cn/finalpage/2021-07-23/1210551144.PDF",
+      "http": 200,
+      "sha256": "d9e528d01a490d53d08e142c23b9981e6339073d04ea116e3f966dd6f85d59e2",
+      "retrieved_utc": "2026-12-16T06:37:15.240543+00:00",
+      "bytes": 5737170,
+      "author": "江西赣锋锂业股份有限公司",
+      "title": "2020年年度报告（更新后）",
+      "period": "2020-01…2020-12",
+      "archive_date": "2021-07-23",
+      "pdf_pages": [
+        31,
+        241
+      ],
+      "pages": 263
+    },
+    "GF21H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2021-11-16/1211588655.PDF",
+      "http": 200,
+      "sha256": "3a7a99cf0f6a847723a35d3a1153d256fdfe2b8abdf0132bcac55e3cbfbc60cf",
+      "retrieved_utc": "2026-12-16T06:39:07.229681+00:00",
+      "bytes": 5549466,
+      "author": "江西赣锋锂业股份有限公司",
+      "title": "2021年半年度报告（更新后）",
+      "period": "2021-01…2021-06",
+      "archive_date": "2021-11-16",
+      "pdf_pages": [
+        188
+      ],
+      "pages": 207
+    },
+    "GF21": {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212751615.PDF",
+      "http": 200,
+      "sha256": "8e994566f4370bd88e23f4c06522616b0bc29ebfd373a6028a2fe73b31e1c01f",
+      "retrieved_utc": "2026-12-16T06:37:13.974994+00:00",
+      "bytes": 8000419,
+      "author": "江西赣锋锂业股份有限公司",
+      "title": "2021年年度报告",
+      "period": "2021-01…2021-12",
+      "archive_date": "2022-03-31",
+      "pdf_pages": [
+        24,
+        248,
+        249
+      ],
+      "pages": 271
+    },
+    "GF22H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-08-31/1214472922.PDF",
+      "http": 200,
+      "sha256": "f1f9517a3702eda12706eb8f5b681458152fa614c59ab3cf2d3329021e2973b1",
+      "retrieved_utc": "2026-12-16T06:39:06.553882+00:00",
+      "bytes": 5314715,
+      "author": "江西赣锋锂业股份有限公司",
+      "title": "2022年半年度报告",
+      "period": "2022-01…2022-06",
+      "archive_date": "2022-08-31",
+      "pdf_pages": [
+        190
+      ],
+      "pages": 208
+    },
+    "GF22": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-30/1216261817.PDF",
+      "http": 200,
+      "sha256": "003eaadde792ff8905b97b19e22b696719fe6601abe4849ede64e95ea9ee4475",
+      "retrieved_utc": "2026-12-16T06:37:15.229743+00:00",
+      "bytes": 7767447,
+      "author": "江西赣锋锂业集团股份有限公司",
+      "title": "2022年年度报告",
+      "period": "2022-01…2022-12",
+      "archive_date": "2023-03-30",
+      "pdf_pages": [
+        26,
+        253,
+        256
+      ],
+      "pages": 276
+    },
+    "GF23H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-08-30/1217700647.PDF",
+      "http": 200,
+      "sha256": "9889ccc646b6a7dfc3ec7e76504cd5947adce80b261f56bf801de1b3aa5f05e3",
+      "retrieved_utc": "2026-12-16T06:38:41.823179+00:00",
+      "bytes": 5342493,
+      "author": "江西赣锋锂业集团股份有限公司",
+      "title": "2023年半年度报告",
+      "period": "2023-01…2023-06",
+      "archive_date": "2023-08-30",
+      "pdf_pages": [
+        119,
+        181
+      ],
+      "pages": 199
+    },
+    "GF23": {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-29/1219453182.PDF",
+      "http": 200,
+      "sha256": "8c2f955210634e9e2f212b17729a53e1612429124fffcb079fb689cae88a1a75",
+      "retrieved_utc": "2026-12-16T06:37:16.537557+00:00",
+      "bytes": 8293157,
+      "author": "江西赣锋锂业集团股份有限公司",
+      "title": "2023年年度报告",
+      "period": "2023-01…2023-12",
+      "archive_date": "2024-03-29",
+      "pdf_pages": [
+        30,
+        178,
+        249
+      ],
+      "pages": 271
+    },
+    "GF24H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-08-29/1221034051.PDF",
+      "http": 200,
+      "sha256": "1a66908a323bedca046338ec90a4bb5f0f6be93d2a28df663a2ecdd8a1dd31e4",
+      "retrieved_utc": "2026-12-16T06:38:42.189301+00:00",
+      "bytes": 6246270,
+      "author": "江西赣锋锂业集团股份有限公司",
+      "title": "2024年半年度报告",
+      "period": "2024-01…2024-06",
+      "archive_date": "2024-08-29",
+      "pdf_pages": [
+        122,
+        196
+      ],
+      "pages": 219
+    },
+    "GF24": {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222949700.PDF",
+      "http": 200,
+      "sha256": "74db32844c877e0d88828612f3060108efc504d5a6f2169da3b38198847ae5c9",
+      "retrieved_utc": "2026-12-16T06:36:48.943449+00:00",
+      "bytes": 7226804,
+      "author": "江西赣锋锂业集团股份有限公司",
+      "title": "2024年年度报告",
+      "period": "2024-01…2024-12",
+      "archive_date": "2025-03-29",
+      "pdf_pages": [
+        36,
+        196,
+        197,
+        267
+      ],
+      "pages": 289
+    },
+    "GF25H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-08-23/1224557396.PDF",
+      "http": 200,
+      "sha256": "5c38298e68d13fe6d28be93b7908049bd9a08078c5740ed353dee511c26dd3dc",
+      "retrieved_utc": "2026-12-16T06:37:17.550734+00:00",
+      "bytes": 1886734,
+      "author": "江西赣锋锂业集团股份有限公司",
+      "title": "2025年半年度报告",
+      "period": "2025-01…2025-06",
+      "archive_date": "2025-08-23",
+      "pdf_pages": [
+        115,
+        181
+      ],
+      "pages": 204
+    },
+    "GF25": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059953.PDF",
+      "http": 200,
+      "sha256": "80b32c84cfb34719e8720f9079e17c205f5a9cebb91daca3c6c7a1741eb7d70f",
+      "retrieved_utc": "2026-12-16T06:38:13.295805+00:00",
+      "bytes": 2798319,
+      "author": "江西赣锋锂业集团股份有限公司",
+      "title": "2025年年度报告",
+      "period": "2025-01…2025-06（分母未明，单列）",
+      "archive_date": "2026-03-31",
+      "pdf_pages": [
+        24
+      ],
+      "pages": 276
+    },
+    "ZG20": {
+      "url": "https://static.cninfo.com.cn/finalpage/2021-04-13/1209678638.PDF",
+      "http": 200,
+      "sha256": "a12036836cdf68ae552f891c0f720dfdc44edb2768b6a2ca1fa9dfd608d6af3b",
+      "retrieved_utc": "2026-12-16T06:35:23.552825+00:00",
+      "bytes": 3730321,
+      "author": "藏格控股股份有限公司",
+      "title": "2020年年度报告",
+      "period": "2020-01…2020-12",
+      "archive_date": "2021-04-13",
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "pages": 228
+    },
+    "ZG21H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2021-08-20/1210793294.PDF",
+      "http": 200,
+      "sha256": "689bb322ba80246428fed7e038040006fb0d2d34ec928d586dce4449a4202a9f",
+      "retrieved_utc": "2026-12-16T06:36:35.498773+00:00",
+      "bytes": 2733440,
+      "author": "藏格控股股份有限公司",
+      "title": "2021年半年度报告",
+      "period": "2021-01…2021-06",
+      "archive_date": "2021-08-20",
+      "pdf_pages": [
+        13
+      ],
+      "pages": 157
+    },
+    "ZG21": {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-11/1212540184.PDF",
+      "http": 200,
+      "sha256": "898dcb6eb505a7f2229155e6bc0e8b1c8111ae61fc999e9ab19d27c9cf2635db",
+      "retrieved_utc": "2026-12-16T06:35:22.909712+00:00",
+      "bytes": 5771415,
+      "author": "藏格矿业股份有限公司",
+      "title": "2021年年度报告",
+      "period": "2021-01…2021-12",
+      "archive_date": "2022-03-11",
+      "pdf_pages": [
+        12,
+        29,
+        30
+      ],
+      "pages": 225
+    },
+    "ZG22Q1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-29/1213205036.PDF",
+      "http": 200,
+      "sha256": "630e2a32375cf69cd0b54c53176d8894db0465e019a4110063d852f6819f589e",
+      "retrieved_utc": "2026-12-16T06:36:35.247806+00:00",
+      "bytes": 346381,
+      "author": "藏格矿业股份有限公司",
+      "title": "2022年第一季度报告",
+      "period": "2022-01…2022-03",
+      "archive_date": "2022-04-29",
+      "pdf_pages": [
+        6
+      ],
+      "pages": 14
+    },
+    "ZG22H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-07-26/1214128552.PDF",
+      "http": 200,
+      "sha256": "d7fc599804184860d135f3c7c184e10f3350a4af5715091ea5de6cd9282ddbcd",
+      "retrieved_utc": "2026-12-16T06:36:33.901021+00:00",
+      "bytes": 3933688,
+      "author": "藏格矿业股份有限公司",
+      "title": "2022年半年度报告",
+      "period": "2022-01…2022-06、2021H1产销比较数",
+      "archive_date": "2022-07-26",
+      "pdf_pages": [
+        11,
+        20
+      ],
+      "pages": 222
+    },
+    "ZG22Q3": {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-10-20/1214840648.PDF",
+      "http": 200,
+      "sha256": "9ccba2ed57828787153ba67cf440a0a6ebf9dcf0ceffb78278a90a99dd3c6bca",
+      "retrieved_utc": "2026-12-16T06:36:31.978200+00:00",
+      "bytes": 483378,
+      "author": "藏格矿业股份有限公司",
+      "title": "2022年第三季度报告",
+      "period": "2022-01…2022-09",
+      "archive_date": "2022-10-20",
+      "pdf_pages": [
+        6
+      ],
+      "pages": 13
+    },
+    "ZG22": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-10/1216083648.PDF",
+      "http": 200,
+      "sha256": "65237353a55365e34d93653e38b531760a7b18bb3a63e01dd92c052b29221d6f",
+      "retrieved_utc": "2026-12-16T06:36:30.462315+00:00",
+      "bytes": 4789212,
+      "author": "藏格矿业股份有限公司",
+      "title": "2022年年度报告",
+      "period": "2022-01…2022-12",
+      "archive_date": "2023-03-10",
+      "pdf_pages": [
+        20,
+        31
+      ],
+      "pages": 191
+    },
+    "ZG23Q1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-18/1216435640.PDF",
+      "http": 200,
+      "sha256": "65429774169f979d28a58c914839f69e14b9ca365665f06804ebf6b4c7b6191a",
+      "retrieved_utc": "2026-12-16T06:36:28.051166+00:00",
+      "bytes": 391391,
+      "author": "藏格矿业股份有限公司",
+      "title": "2023年第一季度报告",
+      "period": "2023-01…2023-03",
+      "archive_date": "2023-04-18",
+      "pdf_pages": [
+        7
+      ],
+      "pages": 15
+    },
+    "ZG23H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-07-25/1217375662.PDF",
+      "http": 200,
+      "sha256": "8c41c9b8d4c8e1034f2ca145730b0c505c4dfd5cde0e6c670440f36e3e06e756",
+      "retrieved_utc": "2026-12-16T06:36:34.045421+00:00",
+      "bytes": 47685363,
+      "author": "藏格矿业股份有限公司",
+      "title": "2023年半年度报告",
+      "period": "2023-01…2023-06",
+      "archive_date": "2023-07-25",
+      "pdf_pages": [
+        14,
+        24
+      ],
+      "pages": 147
+    },
+    "ZG23Q3": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-10-20/1218092313.PDF",
+      "http": 200,
+      "sha256": "f6fef7bc9ef615c5645feab68a76e2f09eacff1045d69c47c12676cc3ffe9652",
+      "retrieved_utc": "2026-12-16T06:36:23.714165+00:00",
+      "bytes": 545151,
+      "author": "藏格矿业股份有限公司",
+      "title": "2023年第三季度报告",
+      "period": "2023-01…2023-09",
+      "archive_date": "2023-10-20",
+      "pdf_pages": [
+        7
+      ],
+      "pages": 14
+    },
+    "ZG23": {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-21/1219359611.PDF",
+      "http": 200,
+      "sha256": "92348202ceabcb95b5f96c24ed0cf20e77b2aab1c40e7e8a1275d14d9ce2f9de",
+      "retrieved_utc": "2026-12-16T06:36:35.245053+00:00",
+      "bytes": 32194679,
+      "author": "藏格矿业股份有限公司",
+      "title": "2023年年度报告",
+      "period": "2023-01…2023-12、2022年材料及能源比较数",
+      "archive_date": "2024-03-21",
+      "pdf_pages": [
+        26,
+        29,
+        30
+      ],
+      "pages": 207
+    },
+    "ZG24Q1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219909929.PDF",
+      "http": 200,
+      "sha256": "a4383ba34db390222dd638d6ab1c74e035909b6d2a6aa0ac1be68c0ac70664b5",
+      "retrieved_utc": "2026-12-16T06:36:22.037430+00:00",
+      "bytes": 521312,
+      "author": "藏格矿业股份有限公司",
+      "title": "2024年第一季度报告",
+      "period": "2024-01…2024-03",
+      "archive_date": "2024-04-30",
+      "pdf_pages": [
+        8
+      ],
+      "pages": 16
+    },
+    "ZG24H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-08-10/1220834437.PDF",
+      "http": 200,
+      "sha256": "48f4fec8c23b23927f91527902358c29e261f26f3d7466b6ea06e08efe663932",
+      "retrieved_utc": "2026-12-16T06:35:07.868531+00:00",
+      "bytes": 5121319,
+      "author": "藏格矿业股份有限公司",
+      "title": "2024年半年度报告",
+      "period": "2024-01…2024-06",
+      "archive_date": "2024-08-10",
+      "pdf_pages": [
+        17,
+        23
+      ],
+      "pages": 192
+    },
+    "ZG24Q3": {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-10-26/1221521643.PDF",
+      "http": 200,
+      "sha256": "bd1584ae6c400df350311109bcd78be6a39f439573006fc349140bc1c1aafe7d",
+      "retrieved_utc": "2026-12-16T06:36:22.041823+00:00",
+      "bytes": 518445,
+      "author": "藏格矿业股份有限公司",
+      "title": "2024年第三季度报告",
+      "period": "2024-01…2024-09",
+      "archive_date": "2024-10-26",
+      "pdf_pages": [
+        9
+      ],
+      "pages": 17
+    },
+    "ZG24": {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222951087.PDF",
+      "http": 200,
+      "sha256": "d46d48a467f841568c11ae476cc76762340555698c5f490369dda804e275ee6a",
+      "retrieved_utc": "2026-12-16T06:36:26.012234+00:00",
+      "bytes": 34163228,
+      "author": "藏格矿业股份有限公司",
+      "title": "2024年年度报告",
+      "period": "2024-01…2024-12",
+      "archive_date": "2025-03-29",
+      "pdf_pages": [
+        33,
+        35,
+        36
+      ],
+      "pages": 215
+    },
+    "ZG25Q1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-19/1223147871.PDF",
+      "http": 200,
+      "sha256": "ead8d47ae5b998e40a13c412cdc64693507844325743c745b9e4522f8fc632ea",
+      "retrieved_utc": "2026-12-16T06:36:20.636194+00:00",
+      "bytes": 502746,
+      "author": "藏格矿业股份有限公司",
+      "title": "2025年第一季度报告",
+      "period": "2025-01…2025-03",
+      "archive_date": "2025-04-19",
+      "pdf_pages": [
+        7
+      ],
+      "pages": 14
+    },
+    "ZG25H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-08-02/1224367971.PDF",
+      "http": 200,
+      "sha256": "eb54746a32c3f2c4b3a7a4f8f588a1b6d38a6d4760e1443a062127a5b85af37e",
+      "retrieved_utc": "2026-12-16T06:35:25.632772+00:00",
+      "bytes": 28269073,
+      "author": "藏格矿业股份有限公司",
+      "title": "2025年半年度报告",
+      "period": "2025-01…2025-06、7月停产通知",
+      "archive_date": "2025-08-02",
+      "pdf_pages": [
+        22,
+        23,
+        24,
+        28
+      ],
+      "pages": 176
+    },
+    "ZG25Q3": {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-17/1224716827.PDF",
+      "http": 200,
+      "sha256": "782c644283b2176a540613879788d7538bd6814df349867826341159db32c82b",
+      "retrieved_utc": "2026-12-16T06:36:20.617717+00:00",
+      "bytes": 513458,
+      "author": "藏格矿业股份有限公司",
+      "title": "2025年第三季度报告",
+      "period": "2025-01…2025-09、复产仅作期后说明",
+      "archive_date": "2025-10-17",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "pages": 15
+    },
+    "ZG22IR": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-06-09/1217027312.PDF",
+      "http": 200,
+      "sha256": "b0ad70077bc90aa148af814bd319b258325edcbb1d7ae0c7d9ec003c4d64ebb3",
+      "retrieved_utc": "2026-12-16T06:35:07.328478+00:00",
+      "bytes": 132509,
+      "author": "藏格矿业股份有限公司",
+      "title": "投资者关系活动记录表 2023-007",
+      "period": "2022",
+      "archive_date": "2023-06-09",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "pages": 3
+    },
+    "ZG23H1IR": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-08-06/1217472141.PDF",
+      "http": 200,
+      "sha256": "1da621a95c0b377fbe657be914a53188d8cbd8ca98752582ce490b484fab3d4b",
+      "retrieved_utc": "2026-12-16T06:35:21.981025+00:00",
+      "bytes": 193365,
+      "author": "藏格矿业股份有限公司",
+      "title": "投资者关系活动记录表 2023-010",
+      "period": "2022、2023H1",
+      "archive_date": "2023-08-06",
+      "pdf_pages": [
+        1,
+        7
+      ],
+      "pages": 7
+    },
+    "ZG24Q1IR": {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-05-07/1219996856.PDF",
+      "http": 200,
+      "sha256": "2d09de4a0f0c627724aa17080501b16057ff5bdaf5e3fe0c7e3f7e69337e52c0",
+      "retrieved_utc": "2026-12-16T06:35:08.106801+00:00",
+      "bytes": 147970,
+      "author": "藏格矿业股份有限公司",
+      "title": "投资者关系活动记录表 2024-005",
+      "period": "2024Q1",
+      "archive_date": "2024-05-07",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "pages": 4
+    }
+  }
+}
