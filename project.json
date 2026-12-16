@@ -281,6 +281,14 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "operating_cost_phase1": {
+    "intake": {
+      "registry": "references/lc_phase1_intake_20261216.json",
+      "audit": "docs/validation/lc_phase1_intake_20261216.json",
+      "public_check": "python scripts/lc_phase1/intake.py",
+      "local_replay": "python scripts/lc_phase1/intake.py --home EVIDENCE_ROOT --workbook LICENSED_WORKBOOK --out NEW_DIR",
+      "scope": "69 months, original and new observation channels separately flagged. Never add warehouse receipts to survey inventories. Hold affected quotes for review.",
+      "dependencies": "requirements-data.txt and Poppler pdftotext"
+    },
     "sichuan_acid": {
       "registry": "references/lc_phase1_sichuan_acid_20261216.json",
       "audit": "docs/validation/lc_phase1_sichuan_acid_20261216.json",

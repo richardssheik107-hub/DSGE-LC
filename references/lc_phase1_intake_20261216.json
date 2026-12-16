@@ -1,0 +1,344 @@
+{
+  "run": "LC_DATA_20261216_B",
+  "sample": [
+    "2020-01",
+    "2025-09"
+  ],
+  "audits": {
+    "data/recovered/core_monthly_panel_2020-01_2025-09.csv": "c32138d77bfe7f0785c62792a0ddb3df126fd6254d0017037685b3607cdaf10c",
+    "references/trade_inventory_bridge_20261210.json": "410985a135dd080294c6d6f20d021de484757b4b3d85f5c7cebdd16155b2cd6b",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "docs/validation/lc_phase1_sichuan_acid_20261216.json": "7da2e34c0d6eef54b25a025695c005a4d1447a5258d80876d9c9bea47c949d08",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/lc_phase1_firm_cost_extra_20261216.json": "3ab881b194cb551e9ec676ebceb9464441c5630e48580052a9690fe2c77eb1a6",
+    "docs/validation/lc_phase1_power_supply_20261216.json": "58284344a9e83d3ded4637fa51e65d713caa8082ae43943c46ca0ecf851b0e40"
+  },
+  "local_inputs": [
+    {
+      "path": "补采_联合核查/原件/aug_ore.html",
+      "url": "https://news.smm.cn/news/ZB446KUQIXPJBGTVEWGEKNJX4N2EXNZ3GG5ZIUY",
+      "utc": "2026-12-16T06:53:06.101431+00:00",
+      "sha256": "3193f8c7954038b0c1315d922d4bb1e730d710f9379e890c52ea70a612cdbb63",
+      "use": "Rounded ore market bulletin. Keep physical weight and LCE separate."
+    },
+    {
+      "path": "补采_联合核查/原件/sep_ore.html",
+      "url": "https://news.smm.cn/news/103582232",
+      "utc": "2026-12-16T06:52:16.909513+00:00",
+      "sha256": "b431ba1ad5b984a94125713c14c3ffb080fe7413ebe23e56b401c90a20ef7c7f",
+      "use": "Rounded ore market bulletin. Keep physical weight and LCE separate."
+    },
+    {
+      "path": "补采_联合核查/原件/sep_ore_alt.html",
+      "url": "https://news.smm.cn/news/YOWASOXANMDNKH7TCNCLIX2A53RGD5E6OR3CHHI",
+      "utc": "2026-12-16T06:52:18.566723+00:00",
+      "sha256": "a375326a7b6fef7434b0127649ce53a9d2f4a50ac098170d335136a6310edd12",
+      "use": "Rounded ore market bulletin. Keep physical weight and LCE separate."
+    },
+    {
+      "path": "补采_联合核查/原件/ht0926.pdf",
+      "url": "https://www.htfc.com/wz_upload/png_upload/20240926/17272845372085dd4e5.pdf",
+      "utc": "2026-12-16T06:54:09.684867+00:00",
+      "sha256": "3b747eee9bb763e7822aabf764406e023a3e8d45024958bb3bdfc243f20dc74e",
+      "use": "LC2411 conflict, page 1"
+    },
+    {
+      "path": "补采_期货/一致性检查/yh_0925.pdf",
+      "url": "https://www.yhqh.com.cn/upload/cn/file/2024-09/col23/1727254680728.pdf",
+      "utc": "2026-12-16T06:50:54.066955+00:00",
+      "sha256": "9f751d4ae3319457c2d0e30a23ee403a0d74bd8f355372ce893c4d3d5ff55682",
+      "use": "LC2411 conflict, page 8"
+    },
+    {
+      "path": "补采_区域用气/原件/suining_2025.pdf",
+      "url": "https://jhj.sc.gov.cn/scjhj/c112708/2025/7/4/90e1321393ee42af88ef3e994dd6f790/files/cb3acf31c9b74f8ab800677df0de0d71.pdf",
+      "utc": "2026-12-16T06:44:40.400148+00:00",
+      "sha256": "8892787b099246eb083303e30843770d8b8332c2678e8c9901d92705c3a842e4",
+      "use": "Suining Investment Guide. Page 12 contains energy resources but no billed industrial gas prices. No price extracted."
+    },
+    {
+      "path": "补采_贸易分国别/数据表/分国别与世界合计.csv",
+      "verification": "docs/validation/lc_phase1_trade_extra_20261216.json",
+      "sha256": "45f73315f86ee45803a9d86468ea4acd7cadeb074fb6ff3a4a5483f15e6e6461"
+    },
+    {
+      "path": "补采_贸易分国别/数据表/加总检验.csv",
+      "verification": "docs/validation/lc_phase1_trade_extra_20261216.json",
+      "sha256": "7e1d5ebf1b7e86a283b269c6d473a3a1c9185b2e7dfe174adae0720b96f99862"
+    },
+    {
+      "path": "补采_贸易分国别/数据表/月度贸易对照.csv",
+      "verification": "docs/validation/lc_phase1_trade_extra_20261216.json",
+      "sha256": "f347c004bfa49dc15b7036bfe0bbec90cb4a75ccf2c991a6cb4b6840771249b0"
+    },
+    {
+      "path": "补采_四川硫酸/数据表/四川98%硫酸逐月核对.csv",
+      "verification": "docs/validation/lc_phase1_sichuan_acid_20261216.json",
+      "sha256": "35c55c4abe46fcee879e217950679e9e019d84ade4d3025afc5deaaa2cbe7499"
+    },
+    {
+      "path": "补采_期货/数据表/listing_margin.csv",
+      "verification": "docs/validation/lc_phase1_gfex_extra_20261216.json",
+      "sha256": "958a7d518dade9352eaa45af807ef387ca9c02c47aa1c99a64818229182ee22f"
+    },
+    {
+      "path": "补采_期货/数据表/market.csv",
+      "verification": "docs/validation/lc_phase1_gfex_extra_20261216.json",
+      "sha256": "34d716518ab870269fd7f6e0909cab8461fd47ae97f6de3b8c2bd90f1a117c84"
+    },
+    {
+      "path": "补采_期货/数据表/missing_bars.csv",
+      "verification": "docs/validation/lc_phase1_gfex_extra_20261216.json",
+      "sha256": "858fa22d5d0530df7ced545206ac4428bce560c0b0880e5eb7795000d8c9e44f"
+    },
+    {
+      "path": "补采_期货/数据表/paired_prices.csv",
+      "verification": "docs/validation/lc_phase1_gfex_extra_20261216.json",
+      "sha256": "e7115ea127a4357784f190df3f7f72396ee8d59b6a63b1e59db84433116c8eba"
+    },
+    {
+      "path": "补采_期货/数据表/warehouses.csv",
+      "verification": "docs/validation/lc_phase1_gfex_extra_20261216.json",
+      "sha256": "32b00e7fde910184812aebcd00e5f1f565b15f38cf792b1a66e957a664c97f48"
+    },
+    {
+      "path": "补采_期货/数据表/warrants.csv",
+      "verification": "docs/validation/lc_phase1_gfex_extra_20261216.json",
+      "sha256": "d59e7756101d93a15407a43947ccd97de2e1e1b0dd074bc0efa8caf7ca4b1cc2"
+    },
+    {
+      "path": "补采_期货/数据表/warrants_monthly.csv",
+      "verification": "docs/validation/lc_phase1_gfex_extra_20261216.json",
+      "sha256": "65d80f5253ee7bfd9cb47e42d12dd3733607b15c7595d83653e6f042510d18b2"
+    },
+    {
+      "path": "补采_企业成本/九岭采购与消耗.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "a8e4e3a7a988770dbaec42ea2abb523f9b9184631082a6396ab54ea633d73590"
+    },
+    {
+      "path": "补采_企业成本/九岭分品级产销.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "ddb80b2e5c1990e89cac80d26a8cb12b987b1f250989939b44e694c1a9ebe0f5"
+    },
+    {
+      "path": "补采_企业成本/九岭主营成本.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "53ef005abec8097fe32b27b6464fb171e2b3d58d18b911ff1ed6298bf3224ee2"
+    },
+    {
+      "path": "补采_企业成本/赣锋辉石半年均价.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "2669d166d41592a32c1139b87199a1fe00b0d66fa791987806571a932400d6c8"
+    },
+    {
+      "path": "补采_企业成本/赣锋分母待核.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "34e9379076f1afa916bb78c06134a875a133b84a85a1d5c58663ba62cf707379"
+    },
+    {
+      "path": "补采_企业成本/赣锋关联采购.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "4013c97d00bedd16aa143bd753b8bf2868a8a59f03fe211c97c31ad4fad92dab"
+    },
+    {
+      "path": "补采_企业成本/赣锋临时定价.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "52dccca8655fffb4f9e69cd58d4ec57a816ef172e2922797f87ed3a5220daf5f"
+    },
+    {
+      "path": "补采_企业成本/赣锋包销约定.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "dffd8860082704a0fc9b4d41146080a7aa46a2014bcccdad57d70fc30f328e62"
+    },
+    {
+      "path": "补采_企业成本/藏格生产成本.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "d4c4af01f3e3702e6a79fd521cd7448867e0a2364776aaa654a0a7de88f52e79"
+    },
+    {
+      "path": "补采_企业成本/藏格年初累计.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "08f0a55a9e9ca8b0697da269e427038a37146fd1d1b676854824154e59f7d5ef"
+    },
+    {
+      "path": "补采_企业成本/藏格营业成本分项.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "36778d626248662c06f7e17e6feb94ddd0b3483b701573d5b5265277ac9a12ca"
+    },
+    {
+      "path": "补采_企业成本/藏格单季产销.csv",
+      "verification": "docs/validation/lc_phase1_firm_cost_extra_20261216.json",
+      "sha256": "b5d132a06565dec558f52912479b51c11f62c25afde7d558f72e1ec70b07f2aa"
+    },
+    {
+      "path": "补采_供电/核验_正式/35千伏两部制分项与分时价格.csv",
+      "verification": "docs/validation/lc_phase1_power_supply_20261216.json",
+      "sha256": "ecb90f8133bceb2aa30a081b24a5309eda05a68b088ba4558ea21b6a517bc8cb"
+    },
+    {
+      "path": "补采_供电/核验_正式/平段按执行日数加权_分电网.csv",
+      "verification": "docs/validation/lc_phase1_power_supply_20261216.json",
+      "sha256": "3b09486735e153b2e7694657038f41fb54ce4d40cf56cd6dc3bcef3f307d9b3c"
+    }
+  ],
+  "workbook_scope": "Existing licensed file 2025-10-16, verified against trade_inventory_bridge. No redistribution. Monthly tonnes of finished material are neither LCE nor measured carbonate use. Preserve the printed NCM total, not the sum of four named grades.",
+  "workbook_sheets": {
+    "cathodes": {
+      "sheet": "SMM月度新能源金属材料产量",
+      "first_row": 5,
+      "date_column": 2,
+      "columns": [
+        8,
+        9,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "fields": [
+        "lc_output_t",
+        "hydroxide_t",
+        "lfp_t",
+        "lco_t",
+        "ncm333_t",
+        "ncm523_t",
+        "ncm622_t",
+        "ncm811_t",
+        "lmo_t",
+        "ncm_reported_t"
+      ],
+      "frequency": "monthly"
+    },
+    "battery": {
+      "sheet": "SMM锂电池月度库存",
+      "first_row": 3,
+      "date_column": 1,
+      "columns": [
+        2,
+        3
+      ],
+      "fields": [
+        "traction_gwh",
+        "storage_gwh"
+      ],
+      "frequency": "monthly"
+    },
+    "ore": {
+      "sheet": "中国锂矿进口数据(分国别)",
+      "first_row": 3,
+      "date_column": 1,
+      "columns": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fields": [
+        "all_t",
+        "all_usd_t",
+        "au_t",
+        "au_usd_t",
+        "br_t",
+        "br_usd_t",
+        "ca_t",
+        "ca_usd_t",
+        "ng_t",
+        "ng_usd_t",
+        "zw_t",
+        "zw_usd_t",
+        "rw_t",
+        "rw_usd_t"
+      ],
+      "frequency": "monthly"
+    },
+    "lc_inventory": {
+      "sheet": "SMM碳酸锂周度产量库存&天数",
+      "first_row": 3,
+      "date_column": 1,
+      "columns": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "fields": [
+        "downstream_t",
+        "smelter_t",
+        "other_t",
+        "stock_t"
+      ],
+      "frequency": "weekly"
+    },
+    "weekly_production": {
+      "sheet": "SMM碳酸锂周度产量库存&天数",
+      "first_row": 3,
+      "date_column": 18,
+      "columns": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "fields": [
+        "brine_t",
+        "mica_t",
+        "spodumene_t",
+        "total_t"
+      ],
+      "frequency": "weekly"
+    },
+    "inventory_days": {
+      "sheet": "SMM碳酸锂周度产量库存&天数",
+      "first_row": 3,
+      "date_column": 37,
+      "columns": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "fields": [
+        "up_days",
+        "down_days",
+        "other_days",
+        "total_days"
+      ],
+      "frequency": "weekly"
+    },
+    "materials_stock": {
+      "sheet": "SMM下游锂电材料周度库存",
+      "first_row": 3,
+      "date_column": 1,
+      "columns": [
+        2,
+        3
+      ],
+      "fields": [
+        "lfp_stock_t",
+        "ncm_stock_t"
+      ],
+      "frequency": "weekly"
+    }
+  },
+  "rules": [
+    "Weekly records keep their original dates. For stock indicators the monthly view uses the last observation within the month. Missing periods remain blank. Warehouse warrants are not added to the supply chain inventories. Do not attribute weekly residuals to recycling or utilization.",
+    "Unscreened ore, screened concentrate and provider-calculated LCE are separate. September 2025 concentrate is rounded, not appended to the workbook. Keep estimated trade weights and release dates.",
+    "Quarantine all 12 bars on 2024-09-25. Two independent reports for LC2411 disagree with the daily feed. No overwriting. Hold another 36 settlement fields for review. These holds exclude none of the 41 existing pairs.",
+    "No simultaneous release assumption. No observed plant tariff, monthly payroll or actual monthly cost. Not for direct estimation. No change to equations or synthetic parameters."
+  ]
+}
