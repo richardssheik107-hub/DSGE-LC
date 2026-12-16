@@ -1,0 +1,33 @@
+{
+  "basis": "Retrospective diagnostic. Dates and the first direction experiments are already known. Test how recording lags and disputed units affect interpretations. No post-September 2025 LC observation is added. This is not a trading exercise.",
+  "calendars": {
+    "index": "Baseline assigns every datum to its model calendar, exactly as in signs.",
+    "dated_growth": "Use CPI release for real P. Use reported growth publication for Q, including August 2024 supplement. Assume the dated F/P quote is available on the paired day. Give M the latest of price release, released NBS dekads and Sichuan acid publication. Other M sources optimistically assumed timely.",
+    "dated_levels": "As dated_growth except require adjacent first reported Q levels rather than rounded growth. Never infer levels from rounded rates.",
+    "dated_no_M": "As dated_growth without any observations of M. A MOFCOM reference Friday is not a certified release date.",
+    "dated_price_now": "As dated_growth but assume the spot observation is available at month end despite deflation. Sensitivity only.",
+    "dated_no_B": "As dated_growth without dated log F/P. No other instantaneous signal is assumed.",
+    "dated_postclose": "Exclude early and same-day reporting from the direct growth mask. December 2024 was reported late on month end and January 2025 before month end. In the more optimistic masks both remain provisional survey information at month-end. No replacement by later values.",
+    "dated_postclose_no_M": "Use only growth releases strictly after month end and disable any M for which prior public availability is uncertified (all months)."
+  },
+  "timing": [
+    0,
+    1,
+    3,
+    "cutoff",
+    "after_releases"
+  ],
+  "definition": "t+h is a calendar cutoff for a fixed target. Use only observations in the original 35-month model window. cutoff is the end of September 2025 and after_releases includes the reports for those dates only. Lag windows may extend to publications after the last model period. No information assumed before a checked release except the explicitly named optimistic assumptions. These are observation masks, not comparable real-time archives.",
+  "accuracy": "Same 3,360 R7C paths, known synthetic loading, nominal errors and linear rule. Calendar masks change rows only. Rounded monthly growth is granted the same synthetic error law as the reference model. First available month is differenced out. Ties use independent fair coins.",
+  "version_bound": "Retrospective pairs y_A, y_B in log units. For a common latent level and specified reporting intervals first minimize the distance d between intervals. Then max absolute discrepancy is at least max(d)/2. Across dates the pooled two-version RMS discrepancy is at least RMS(d)/2. A per-series RMS cap shared by both versions must be no smaller than the same bound. This is a deterministic necessary condition, not a noise SD estimate. Show the best possible leave-one-out floor, keeping the original pass unchanged.",
+  "cases": [
+    "output_initial_case",
+    "output_initial_book",
+    "output_book_case",
+    "basis_close_settle",
+    "spot_month_pair_day",
+    "input_flat_alternative",
+    "input_week_end"
+  ],
+  "limits": "Comparisons between daily and monthly levels, settlement versus close, tariff categories or input aggregation methods check alternative definitions only. They are not duplicate measurements of a certified common quantity. In the first two output comparisons allow rounding in the initial release and 0.5 tonne display precision in the later table."
+}
