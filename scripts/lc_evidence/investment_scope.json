@@ -1,0 +1,72 @@
+{
+  "input_commit": "315411cf83aa03fa5f4cc6948e97e6d90abaf30d",
+  "equations": [
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "case": "Conditional interior deterministic stationary screens. Not a structural estimate or a proposed replacement of the synthetic baseline.",
+  "periods": {
+    "full": [
+      "2023-01",
+      "2025-09"
+    ],
+    "y2023": [
+      "2023-01",
+      "2023-12"
+    ],
+    "y2024": [
+      "2024-01",
+      "2024-12"
+    ],
+    "partial2025": [
+      "2025-01",
+      "2025-09"
+    ]
+  },
+  "references": "Use monthly real LC spot means, and total mica output divided by summed denominators implied by its reported utilization. Same published periods. Not a common plant. No SC6 or Anju mapping to a mica project. Empirical utilization proxy is not certified effective utilization.",
+  "monetary_basis": "Each nominal amount divided by CPI of every candidate cost month 2021-01 to 2022-12. Envelope is a common-price sensitivity, not a date of cash outflow or deflator for equipment. Plan, later budget, accounting transfer remain separate. No tax adjustment.",
+  "cpi_window": [
+    "2021-01",
+    "2022-12"
+  ],
+  "beta": 0.99,
+  "nu": 2,
+  "lag": [
+    3,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "meaning": "3 is synthetic. Remaining lags cover first and second line conventions, separately. Cross-product with ramp and exit screens for sensitivity. Not all cells match disclosed events, nor is a representative monthly plant observed.",
+  "ramp_keys": [
+    "none",
+    "base",
+    "three",
+    "six",
+    "twelve"
+  ],
+  "depreciation_keys": [
+    "mean_32y",
+    "mean_10y",
+    "mean_5y",
+    "synthetic"
+  ],
+  "omitted": "Do not use zero exit at a positive-start steady state. Annual accounting lives only motivate sensitivity levels.",
+  "inversion": "Let A=C^J/J, B=full marginal cost including future pipeline congestion, H=sum g_a [beta(1-delta)]^a with unit weights beyond maturity, and T=beta^L H. Nonnegative adjustment and congestion with pJ>0 imply A<=B<2A. Interior E09, E13 and E16 imply operating spread=(P-w/AL-m-alpha*u^nu/(nu+1))/P=B/(P u T). Production marginal loading share=(1+1/nu) times spread. If a quote proxies only pJ then B>=pJ without that upper bound.",
+  "domain": "w/AL+m>0 requires spread<nu/(1+nu). Screen both endpoints, no selection. Even strict compatibility need not produce an equilibrium. No financial return or realized profit implication.",
+  "curvature": "Minimize the finite cosine polynomial for discounted construction costs, not total firm value. A negative value alone does not rule out an optimum with other terms. Unit pJ and omega are not inferred.",
+  "tol": 1e-9
+}
