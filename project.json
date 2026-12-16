@@ -281,6 +281,14 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "operating_cost_phase1": {
+    "margin_events": {
+      "registry": "references/lc_phase1_margin_events_20261216.json",
+      "audit": "docs/validation/lc_phase1_margin_events_20261216.json",
+      "public_check": "python scripts/lc_phase1/margin_events.py",
+      "local_replay": "python scripts/lc_phase1/margin_events.py --home MARGIN_ARCHIVE",
+      "scope": "LC margin changes by settlement date and contract scope. Holiday reopening is not proof of adjustment. Broker add-ons separate.",
+      "dependencies": "Local source extraction audit via python -B MARGIN_ARCHIVE/check_margins.py with beautifulsoup4 and Poppler pdftotext"
+    },
     "intake": {
       "registry": "references/lc_phase1_intake_20261216.json",
       "audit": "docs/validation/lc_phase1_intake_20261216.json",
