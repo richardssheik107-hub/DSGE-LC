@@ -1,0 +1,15 @@
+{
+  "question": "In the same lossless allocation can five selected cathode groups source little foreign lithium carbonate, while the rest of apparent use also sources little? Retrospective accounting diagnostic after inspecting separate and provisional joint bounds. No actual allocation is observed.",
+  "inputs": "Use all four windows, two production series, two inventory dates, three coefficient schedules and five timing rules from technology. Hold total stocks at the observed series with unknown origin. Exports free by origin. The rest includes all unassigned apparent disappearance, not a measured industry. No imposed end demand, import substitution rules, common purchasing, homogeneity, price reaction or inference.",
+  "construction": "Let a be the share of national apparent use assigned to the five products (including only in-window input in the trimmed case). Let x,y be foreign-origin fractions in that assignment and the rest. The individual and national dated bounds impose L<=x<=U, 0<=y<=1, and B<=a*x+(1-a)*y<=C. This is only an outer polygon a priori. Enumerate its vertices and recover a feasible dated, two-origin allocation at every vertex. The linear feasibility restrictions then imply exact attainment throughout the polygon by convexity, for the tested cases only. Stop if any vertex cannot be reconstructed.",
+  "verification": "Compute L,U and B,C by independent preferred-source programs. Recheck grouped bounds against technology and origin. For vertex attainment, represent total named input by cumulative intervals and reconstruct dated FIFO assignments. Verify both origins, exports, stocks and all completion windows. For five reference ceilings on y also minimize x by direct linear programming and check the reported primal and dual residuals. Never mix extrema across scenarios.",
+  "ceilings": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "interpretation": "The reported ceilings on the residual-use import fraction are hypothetical and apply to the whole window. They are not claims about firms, a policy restriction or assumptions for estimating shocks. An algebraically feasible corner need not be likely. Neither pricing equations nor data, model trade or financial closure are changed.",
+  "tolerance": 1e-8
+}

@@ -1,0 +1,45 @@
+{
+  "description": "Physical origin of carbonate embodied in covered production. An accounting exercise outside E05/E25. No foreign sector is added to the DSGE and no model parameter is estimated. The feed results and rough opening-stock inequalities for the book window were inspected before this follow-up.",
+  "dates": "The same four windows, two Q variants, two survey snapshots and two sets of route coefficients as feed. All route tests retain the observed total stock trajectory, including both endpoints. Same-month alternatives for foreign ownership of starting material and the source of exports are confined to the principal book window, national use and the ordinary route. Sensitivities are not observations or random draws.",
+  "trade_basis": "Gross LC imports M, gross LC exports X. Assume no loss or conversion between origins and no source other than domestic output and imports. This is origin of physical carbonate, not domicile or provenance of the ore. Q made domestically with imported ore is domestic output here. Location in a smelter, downstream or other warehouse does not establish origin or title. Net weights can be estimated for some UN entries. September 2025 is a separate rounded extension.",
+  "identity": "A=Q+M-X+S_lag-S. Residual apparent use includes any unrecorded loss, scope discrepancy or omitted movement. Assume S measures total stock for this test. A is not another independent measurement. The national range is conditional on treating that balance as use. No sampling probabilities.",
+  "allocation": "Let Z be foreign-origin stock with 0<=Z<=S. E is re-export of foreign LC in [0,X]. Foreign disappearance is M-E+Z_lag-Z. Domestic disappearance is Q-(X-E)+(S-Z)_lag-(S-Z). Both are nonnegative, sum to A, and split into product assignments and other uses. Product allocations exactly meet their scenario tonnes over permissible input months. Minimize and maximize foreign-origin assigned tonnes over these variables. Only quantities of explicitly assigned completions enter the product denominator.",
+  "timing": "H is the maximum months between material use and reported output. Trimmed admits free pre-sample WIP for the first H completions and excludes those completions from the denominator. Inside requires every completion to be supplied inside the sample and truncates its use window at month one. Actual product mix, losses and assignments are not observed. No post-window output demand imposed.",
+  "timings": [
+    [
+      0,
+      "inside"
+    ],
+    [
+      1,
+      "inside"
+    ],
+    [
+      1,
+      "trimmed"
+    ],
+    [
+      2,
+      "inside"
+    ],
+    [
+      2,
+      "trimmed"
+    ]
+  ],
+  "exports": [
+    "free",
+    "domestic",
+    "foreign"
+  ],
+  "opening_foreign_share": [
+    null,
+    0,
+    0.5,
+    1
+  ],
+  "alternative_lp": "Independently maximize preferred-origin usage w under only its source and carried inventory, with w<=g<=A where g is the total assigned at each use date. Its cumulative sum through s is between cumulative completions through s and through min(s+H,T). These are exact for these ordered windows by first-in-first-out assignment. Export obligations are deducted from the preferred source only where fixed. All imports and all domestic outputs in the data separately cover each month's gross exports.",
+  "sufficiency": "A feasible full allocation gives feasible preferred constraints. Conversely, process a reduced witness in time order, carrying min(S_t,preferred_supply+last_preferred_stock-w_t) to the next date. Then available preferred use is at least w_t. The other origin has enough supply to carry the remaining stock by the total identity and g<=A. Allocate as much preferred as possible to g, and allocate the rest to other uses. Free exports can be charged to the other origin in this calculation. Any strict improvement contradicts reduced optimality. Lower foreign share is one minus maximum domestic share. Upper share is maximum foreign share. Intermediate values are feasible by convexity.",
+  "validation": "Check both LPs, the signed budgets of every witness, cumulative FIFO feasibility, and primal and dual certificates. For H=0 and eligible totals independently compute each minimum nonpreferred mass from the disjoint interval deficits in feed, using the exact opening limit by origin. A failed scenario remains in the CSV with empty bounds. No inferred demand is substituted into E04 or its shock process.",
+  "tolerance": 1e-8
+}

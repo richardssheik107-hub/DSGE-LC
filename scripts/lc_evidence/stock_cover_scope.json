@@ -1,0 +1,18 @@
+{
+  "purpose": "Evaluate dependence of the national result on survey coverage. Retrospective sensitivity after inspecting national endpoints and conditional manufacturing requirements. Test physical disappearance of foreign-origin lithium carbonate, not structural demand or imports of raw ore. Use the same 4 windows, 2 production definitions and 2 dated stock choices as origin.",
+  "envelope": "At each endpoint a possibly incomplete survey S is a lower reporting bound. True stock T may vary separately within [S,k*S], including the opening endpoint unless it is fixed at S. No assumption that actual under-reporting exists or is bounded by k. Survey over-reporting, conversion or double counting are separate risks. Units in shares of scenario-specific total disappearance. Never retain the original apparent-use denominator after changing either endpoint.",
+  "multipliers": [
+    1,
+    1.25,
+    1.5,
+    2,
+    3,
+    4
+  ],
+  "share": "Foreign stock Z plus domestic stock B equals T, each nonnegative. Foreign re-exports E in [0,X]. Disappearance f=M-E+Z_prev-Z and d=Q-X+E+B_prev-B are nonnegative. Compute min and max sum(f)/sum(d+f) by scaling all unknowns by the reciprocal of total disappearance and imposing unit total. Verify unscaled per-date balances, terminal identity and linear-program dual certificates. The ratio is not a final-use share if there are unobserved losses or scope changes.",
+  "floor": "For net flow N=M-X and no other flow, foreign disappearance through t is at least cumulative N through t minus T_t. Terminal foreign disappearance is at least max(0,sum N-k*S_T), with maximal opening T_0. Fractional lower bound max(0,(sum N-k*S_T)/(sum Q+sum N+maximum opening-k*S_T)) by monotonicity in both endpoints. An upper bound uses min(1,(sum M+maximum opening)/(sum Q+sum N+maximum opening-k*S_T)) when domestic supply can cover exports. Store gaps to dated optima rather than assuming endpoint bounds are attainable.",
+  "zero_test": "Under zero foreign disappearance and positive monthly net flows, cumulative N through t must remain in T_t. Stock cannot be smaller than S_t. An optional contemporaneous named product load b_t imposes T_t <= T_prev + Q_t+N_t-b_t. Work backwards from T_T = max(S_T, cumulative N_T); recursively T_i = max(S_i,cumulative N_i,T_(i+1)-Q_(i+1)-N_(i+1)+b_(i+1)). This is the componentwise minimum feasible total stock. Use Z_i=cumulative N_i and re-export all X to construct an allocation: other domestic use is nonnegative by construction. With free starting level, the minimum uniform upper multiplier is max_i T_i/S_i. With an exact initial endpoint also require T_0<=S_0. Independently minimize the multiplier by a two-origin LP without fixing export origins.",
+  "profiles": "No floor on named use, or a scenario requirement for all five product categories in the completion month (no free initial work in process). Adding loads is a constraint on the domestic physical flow, not adding demand to the residual. The national share calculation itself imposes no product floor. Survey stock observations are not producer positions in the DSGE.",
+  "stock_days": "Separately ask if reported tonnes and reported stock days for total, smelter, downstream and other categories permit one common positive denominator at each exact shared survey date. Half-unit display bands for tonnes and half a last decimal place for stock days. Do not change dates, infer the source method, or import a denominator as consumption. No stock-day ratio enters either model. A compatible denominator does not establish that one was used.",
+  "tolerance": 1e-8
+}

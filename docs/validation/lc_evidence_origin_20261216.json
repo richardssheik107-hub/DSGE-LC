@@ -1,0 +1,1977 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+    "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+    "scripts/lc_evidence/origin_scope.json": "3715e9f0a489d7676e9572ed948126766d2f4a29df9b1d08ed04fe38d943cce0",
+    "scripts/lc_evidence/origin.py": "9a49390300d0f0f47aca08982063e1626ed51c6dda551cb6f74c4909b69e9757"
+  },
+  "scope": {
+    "description": "Physical origin of carbonate embodied in covered production. An accounting exercise outside E05/E25. No foreign sector is added to the DSGE and no model parameter is estimated. The feed results and rough opening-stock inequalities for the book window were inspected before this follow-up.",
+    "dates": "The same four windows, two Q variants, two survey snapshots and two sets of route coefficients as feed. All route tests retain the observed total stock trajectory, including both endpoints. Same-month alternatives for foreign ownership of starting material and the source of exports are confined to the principal book window, national use and the ordinary route. Sensitivities are not observations or random draws.",
+    "trade_basis": "Gross LC imports M, gross LC exports X. Assume no loss or conversion between origins and no source other than domestic output and imports. This is origin of physical carbonate, not domicile or provenance of the ore. Q made domestically with imported ore is domestic output here. Location in a smelter, downstream or other warehouse does not establish origin or title. Net weights can be estimated for some UN entries. September 2025 is a separate rounded extension.",
+    "identity": "A=Q+M-X+S_lag-S. Residual apparent use includes any unrecorded loss, scope discrepancy or omitted movement. Assume S measures total stock for this test. A is not another independent measurement. The national range is conditional on treating that balance as use. No sampling probabilities.",
+    "allocation": "Let Z be foreign-origin stock with 0<=Z<=S. E is re-export of foreign LC in [0,X]. Foreign disappearance is M-E+Z_lag-Z. Domestic disappearance is Q-(X-E)+(S-Z)_lag-(S-Z). Both are nonnegative, sum to A, and split into product assignments and other uses. Product allocations exactly meet their scenario tonnes over permissible input months. Minimize and maximize foreign-origin assigned tonnes over these variables. Only quantities of explicitly assigned completions enter the product denominator.",
+    "timing": "H is the maximum months between material use and reported output. Trimmed admits free pre-sample WIP for the first H completions and excludes those completions from the denominator. Inside requires every completion to be supplied inside the sample and truncates its use window at month one. Actual product mix, losses and assignments are not observed. No post-window output demand imposed.",
+    "timings": [
+      [
+        0,
+        "inside"
+      ],
+      [
+        1,
+        "inside"
+      ],
+      [
+        1,
+        "trimmed"
+      ],
+      [
+        2,
+        "inside"
+      ],
+      [
+        2,
+        "trimmed"
+      ]
+    ],
+    "exports": [
+      "free",
+      "domestic",
+      "foreign"
+    ],
+    "opening_foreign_share": [
+      null,
+      0,
+      0.5,
+      1
+    ],
+    "alternative_lp": "Independently maximize preferred-origin usage w under only its source and carried inventory, with w<=g<=A where g is the total assigned at each use date. Its cumulative sum through s is between cumulative completions through s and through min(s+H,T). These are exact for these ordered windows by first-in-first-out assignment. Export obligations are deducted from the preferred source only where fixed. All imports and all domestic outputs in the data separately cover each month's gross exports.",
+    "sufficiency": "A feasible full allocation gives feasible preferred constraints. Conversely, process a reduced witness in time order, carrying min(S_t,preferred_supply+last_preferred_stock-w_t) to the next date. Then available preferred use is at least w_t. The other origin has enough supply to carry the remaining stock by the total identity and g<=A. Allocate as much preferred as possible to g, and allocate the rest to other uses. Free exports can be charged to the other origin in this calculation. Any strict improvement contradicts reduced optimality. Lower foreign share is one minus maximum domestic share. Upper share is maximum foreign share. Intermediate values are feasible by convexity.",
+    "validation": "Check both LPs, the signed budgets of every witness, cumulative FIFO feasibility, and primal and dual certificates. For H=0 and eligible totals independently compute each minimum nonpreferred mass from the disjoint interval deficits in feed, using the exact opening limit by origin. A failed scenario remains in the CSV with empty bounds. No inferred demand is substituted into E04 or its shock process.",
+    "tolerance": 1e-08
+  },
+  "variants": 628,
+  "LPs": 2512,
+  "endpoint_months": 27800,
+  "infeasible": 24,
+  "zero_lag_cut_checks": 440,
+  "max_error": 1.7763568394002505e-14,
+  "national": [
+    {
+      "window": "book",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.1676155271441033,
+        0.1677353811485127
+      ],
+      "upper": [
+        0.2827355113437725,
+        0.28293768225120974
+      ],
+      "width": [
+        0.1151199841996692,
+        0.11520230110269705
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.16950653055397913,
+        0.17010830139773014
+      ],
+      "upper": [
+        0.3225057324262001,
+        0.32303139932335173
+      ],
+      "width": [
+        0.15259054223274668,
+        0.15333212706310345
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.16950715005930492,
+        0.1701089208527683
+      ],
+      "upper": [
+        0.3225068167521445,
+        0.3230324850241212
+      ],
+      "width": [
+        0.15259100766289307,
+        0.15333259269806224
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.1701452579185026,
+        0.1702602802176244
+      ],
+      "upper": [
+        0.27694211618565706,
+        0.27712933573745085
+      ],
+      "width": [
+        0.10679685826715446,
+        0.10686905551982645
+      ]
+    }
+  ],
+  "cathodes": [
+    {
+      "window": "book",
+      "route": "three",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.377561222794689,
+        0.3863627854056666
+      ],
+      "width": [
+        0.377561222794689,
+        0.3863627854056666
+      ]
+    },
+    {
+      "window": "book",
+      "route": "three",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.377561222794689,
+        0.3863627854056666
+      ],
+      "width": [
+        0.377561222794689,
+        0.3863627854056666
+      ]
+    },
+    {
+      "window": "book",
+      "route": "three",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.3881496483520684,
+        0.3971934681907947
+      ],
+      "width": [
+        0.3881496483520684,
+        0.3971934681907947
+      ]
+    },
+    {
+      "window": "book",
+      "route": "three",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.377561222794689,
+        0.3863627854056666
+      ],
+      "width": [
+        0.377561222794689,
+        0.3863627854056666
+      ]
+    },
+    {
+      "window": "book",
+      "route": "three",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.3986382285177661,
+        0.40792541918828845
+      ],
+      "width": [
+        0.3986382285177661,
+        0.40792541918828845
+      ]
+    },
+    {
+      "window": "book",
+      "route": "ordinary",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.34218377180093723,
+        0.351116318967442
+      ],
+      "width": [
+        0.34218377180093723,
+        0.351116318967442
+      ]
+    },
+    {
+      "window": "book",
+      "route": "ordinary",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.34218377180093723,
+        0.351116318967442
+      ],
+      "width": [
+        0.34218377180093723,
+        0.351116318967442
+      ]
+    },
+    {
+      "window": "book",
+      "route": "ordinary",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.3525005535400475,
+        0.361679065671698
+      ],
+      "width": [
+        0.3525005535400475,
+        0.361679065671698
+      ]
+    },
+    {
+      "window": "book",
+      "route": "ordinary",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.34218377180093723,
+        0.351116318967442
+      ],
+      "width": [
+        0.34218377180093723,
+        0.351116318967442
+      ]
+    },
+    {
+      "window": "book",
+      "route": "ordinary",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.3629099580046877,
+        0.37233460891514847
+      ],
+      "width": [
+        0.3629099580046877,
+        0.37233460891514847
+      ]
+    },
+    {
+      "window": "book",
+      "route": "with_six",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 0,
+      "includes_zero": 0,
+      "strict_positive": 0,
+      "lower": null,
+      "upper": null,
+      "width": null
+    },
+    {
+      "window": "book",
+      "route": "with_six",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.06952524548895478,
+        0.09642192173294191
+      ],
+      "upper": [
+        0.3071814918080808,
+        0.3160537757348293
+      ],
+      "width": [
+        0.2107595700751389,
+        0.2465285302458745
+      ]
+    },
+    {
+      "window": "book",
+      "route": "with_six",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.041395473862235285,
+        0.06904805988242724
+      ],
+      "upper": [
+        0.3164875428534052,
+        0.325608597604075
+      ],
+      "width": [
+        0.247439482970978,
+        0.2842131237418397
+      ]
+    },
+    {
+      "window": "book",
+      "route": "with_six",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.06952524548895478,
+        0.09642192173294191
+      ],
+      "upper": [
+        0.3071814918080808,
+        0.3160537757348293
+      ],
+      "width": [
+        0.2107595700751389,
+        0.2465285302458745
+      ]
+    },
+    {
+      "window": "book",
+      "route": "with_six",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.02118742412737642,
+        0.04460846774369943
+      ],
+      "upper": [
+        0.32584149516515876,
+        0.3352117451664899
+      ],
+      "width": [
+        0.28123302742145934,
+        0.3140243210391135
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "three",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.4587930484595823,
+        0.4695181581129457
+      ],
+      "width": [
+        0.4587930484595823,
+        0.4695181581129457
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "three",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.45879304845958235,
+        0.4695181581129457
+      ],
+      "width": [
+        0.45879304845958235,
+        0.4695181581129457
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "three",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.48100079250385186,
+        0.4922367764965587
+      ],
+      "width": [
+        0.48100079250385186,
+        0.4922367764965587
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "three",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.45879304845958235,
+        0.4695181581129457
+      ],
+      "width": [
+        0.45879304845958235,
+        0.4695181581129457
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "three",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.5038837261166567,
+        0.5156534282843597
+      ],
+      "width": [
+        0.5038837261166567,
+        0.5156534282843597
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "ordinary",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.4053234437581736,
+        0.41620464818204767
+      ],
+      "width": [
+        0.4053234437581736,
+        0.41620464818204767
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "ordinary",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.40532344375817364,
+        0.41620464818204767
+      ],
+      "width": [
+        0.40532344375817364,
+        0.41620464818204767
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "ordinary",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.42588799159450175,
+        0.43728975080005084
+      ],
+      "width": [
+        0.42588799159450175,
+        0.43728975080005084
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "ordinary",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.40532344375817364,
+        0.41620464818204767
+      ],
+      "width": [
+        0.40532344375817364,
+        0.41620464818204767
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "ordinary",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.44748732480045433,
+        0.4594311771725611
+      ],
+      "width": [
+        0.44748732480045433,
+        0.4594311771725611
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "with_six",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.040714355796767694,
+        0.04202627606887501
+      ],
+      "upper": [
+        0.37270302460034566,
+        0.3727030246003457
+      ],
+      "width": [
+        0.33067674853147067,
+        0.331988668803578
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "with_six",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.040714355796767694,
+        0.06963598497298484
+      ],
+      "upper": [
+        0.361961370878707,
+        0.3727030246003457
+      ],
+      "width": [
+        0.29232538590572216,
+        0.331988668803578
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "with_six",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.022461533290706014
+      ],
+      "upper": [
+        0.3803147561403598,
+        0.39157606268991385
+      ],
+      "width": [
+        0.3578532228496538,
+        0.39157606268991385
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "with_six",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.0407143557967677,
+        0.06963598497298484
+      ],
+      "upper": [
+        0.361961370878707,
+        0.3727030246003457
+      ],
+      "width": [
+        0.29232538590572216,
+        0.331988668803578
+      ]
+    },
+    {
+      "window": "book_overlap",
+      "route": "with_six",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.39951029500281837,
+        0.41131320703157825
+      ],
+      "width": [
+        0.39951029500281837,
+        0.41131320703157825
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "three",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.45879493307851543,
+        0.4695200867882236
+      ],
+      "width": [
+        0.45879493307851543,
+        0.4695200867882236
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "three",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.45879493307851543,
+        0.4695200867882236
+      ],
+      "width": [
+        0.45879493307851543,
+        0.4695200867882236
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "three",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.48100276834721617,
+        0.49223879849482494
+      ],
+      "width": [
+        0.48100276834721617,
+        0.49223879849482494
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "three",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.45879493307851543,
+        0.4695200867882236
+      ],
+      "width": [
+        0.45879493307851543,
+        0.4695200867882236
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "three",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.5038857959579796,
+        0.515655546472979
+      ],
+      "width": [
+        0.5038857959579796,
+        0.515655546472979
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "ordinary",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.40532510873596417,
+        0.4162063578573852
+      ],
+      "width": [
+        0.40532510873596417,
+        0.4162063578573852
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "ordinary",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.40532510873596417,
+        0.4162063578573852
+      ],
+      "width": [
+        0.40532510873596417,
+        0.4162063578573852
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "ordinary",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.42588974104684196,
+        0.43729154708826046
+      ],
+      "width": [
+        0.42588974104684196,
+        0.43729154708826046
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "ordinary",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.40532510873596417,
+        0.4162063578573852
+      ],
+      "width": [
+        0.40532510873596417,
+        0.4162063578573852
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "ordinary",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.44748916297801056,
+        0.45943306441278375
+      ],
+      "width": [
+        0.44748916297801056,
+        0.45943306441278375
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "with_six",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.040714355796767694,
+        0.042026276068875004
+      ],
+      "upper": [
+        0.3727045555807712,
+        0.3727045555807713
+      ],
+      "width": [
+        0.3306782795118963,
+        0.3319901997840035
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "with_six",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.040714355796767694,
+        0.06963598497298483
+      ],
+      "upper": [
+        0.3619628577348285,
+        0.3727045555807713
+      ],
+      "width": [
+        0.29232687276184366,
+        0.3319901997840035
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "with_six",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.022461533290706017
+      ],
+      "upper": [
+        0.38031631838807123,
+        0.3915776711965466
+      ],
+      "width": [
+        0.35785478509736524,
+        0.3915776711965466
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "with_six",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.0407143557967677,
+        0.06963598497298482
+      ],
+      "upper": [
+        0.3619628577348285,
+        0.37270455558077137
+      ],
+      "width": [
+        0.29232687276184366,
+        0.33199019978400357
+      ]
+    },
+    {
+      "window": "un_overlap",
+      "route": "with_six",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.3995119361014977,
+        0.41131489661397275
+      ],
+      "width": [
+        0.3995119361014977,
+        0.41131489661397275
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "three",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.36671001072430104,
+        0.37525019649778363
+      ],
+      "width": [
+        0.36671001072430104,
+        0.37525019649778363
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "three",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.36671001072430104,
+        0.37525019649778363
+      ],
+      "width": [
+        0.36671001072430104,
+        0.37525019649778363
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "three",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.37633441123889916,
+        0.3850943577217283
+      ],
+      "width": [
+        0.37633441123889916,
+        0.3850943577217283
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "three",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.36671001072430104,
+        0.3752501964977836
+      ],
+      "width": [
+        0.36671001072430104,
+        0.3752501964977836
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "three",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.38583490528708103,
+        0.3948148585775995
+      ],
+      "width": [
+        0.38583490528708103,
+        0.3948148585775995
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "ordinary",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.007710026066756604
+      ],
+      "upper": [
+        0.3334262106246932,
+        0.3420938873026194
+      ],
+      "width": [
+        0.32571618455793677,
+        0.3420938873026194
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "ordinary",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.0017044935512202516
+      ],
+      "upper": [
+        0.3334262106246932,
+        0.3420938873026194
+      ],
+      "width": [
+        0.33172171707347303,
+        0.3420938873026194
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "ordinary",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.3428641912367041,
+        0.35175484235366383
+      ],
+      "width": [
+        0.3428641912367041,
+        0.35175484235366383
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "ordinary",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.0017044935512202516
+      ],
+      "upper": [
+        0.3334262106246932,
+        0.3420938873026194
+      ],
+      "width": [
+        0.331721717073473,
+        0.3420938873026194
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "ordinary",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.3523527258160024,
+        0.361465713589351
+      ],
+      "width": [
+        0.3523527258160024,
+        0.361465713589351
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "with_six",
+      "lag": 0,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 0,
+      "includes_zero": 0,
+      "strict_positive": 0,
+      "lower": null,
+      "upper": null,
+      "width": null
+    },
+    {
+      "window": "plus_rounded",
+      "route": "with_six",
+      "lag": 1,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.07775870928736335,
+        0.10430369449733536
+      ],
+      "upper": [
+        0.29915853881449284,
+        0.30777368825189716
+      ],
+      "width": [
+        0.1948548443171575,
+        0.23001497896453382
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "with_six",
+      "lag": 1,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.051599711655128645,
+        0.07884235107585084
+      ],
+      "upper": [
+        0.30766251303815634,
+        0.3165035632459178
+      ],
+      "width": [
+        0.22882016196230548,
+        0.2649038515907891
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "with_six",
+      "lag": 2,
+      "begin": "inside",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.07775870928736335,
+        0.10430369449733537
+      ],
+      "upper": [
+        0.29915853881449284,
+        0.30777368825189716
+      ],
+      "width": [
+        0.19485484431715747,
+        0.23001497896453382
+      ]
+    },
+    {
+      "window": "plus_rounded",
+      "route": "with_six",
+      "lag": 2,
+      "begin": "trimmed",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.03295599288527426,
+        0.056223092340677676
+      ],
+      "upper": [
+        0.31617923062829273,
+        0.3252457675782312
+      ],
+      "width": [
+        0.25995613828761505,
+        0.2922897746929569
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "route": "apparent",
+      "opening": null,
+      "exports": "free",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.1676155271441033,
+        0.1677353811485127
+      ],
+      "upper": [
+        0.2827355113437725,
+        0.28293768225120974
+      ],
+      "width": [
+        0.1151199841996692,
+        0.11520230110269705
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": null,
+      "exports": "domestic",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.1729636446069445,
+        0.1730873227993924
+      ],
+      "upper": [
+        0.28273551134377245,
+        0.28293768225120974
+      ],
+      "width": [
+        0.10977186673682796,
+        0.10985035945181734
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": null,
+      "exports": "foreign",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.1676155271441033,
+        0.1677353811485127
+      ],
+      "upper": [
+        0.2773873938809313,
+        0.27758574060033003
+      ],
+      "width": [
+        0.10977186673682801,
+        0.10985035945181734
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 0,
+      "exports": "free",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.16761552714410333,
+        0.1677353811485127
+      ],
+      "upper": [
+        0.24630737165865924,
+        0.24648349451142731
+      ],
+      "width": [
+        0.07869184451455591,
+        0.07874811336291462
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 0,
+      "exports": "domestic",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.1729636446069445,
+        0.1730873227993924
+      ],
+      "upper": [
+        0.24630737165865924,
+        0.24648349451142731
+      ],
+      "width": [
+        0.07334372705171474,
+        0.07339617171203491
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 0,
+      "exports": "foreign",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.1676155271441033,
+        0.1677353811485127
+      ],
+      "upper": [
+        0.24095925419581798,
+        0.24113155286054766
+      ],
+      "width": [
+        0.07334372705171466,
+        0.07339617171203497
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 0.5,
+      "exports": "free",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.18582959698665993,
+        0.1859624750184039
+      ],
+      "upper": [
+        0.2645214415012158,
+        0.2647105883813185
+      ],
+      "width": [
+        0.07869184451455588,
+        0.0787481133629146
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 0.5,
+      "exports": "domestic",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.19117771444950116,
+        0.19131441666928364
+      ],
+      "upper": [
+        0.2645214415012158,
+        0.2647105883813185
+      ],
+      "width": [
+        0.07334372705171466,
+        0.07339617171203486
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 0.5,
+      "exports": "foreign",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.1858295969866599,
+        0.1859624750184039
+      ],
+      "upper": [
+        0.2591733240383746,
+        0.2593586467304388
+      ],
+      "width": [
+        0.07334372705171471,
+        0.07339617171203489
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 1,
+      "exports": "free",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.20404366682921657,
+        0.20418956888829512
+      ],
+      "upper": [
+        0.2827355113437725,
+        0.28293768225120974
+      ],
+      "width": [
+        0.07869184451455594,
+        0.07874811336291465
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 1,
+      "exports": "domestic",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.20939178429205785,
+        0.20954151053917489
+      ],
+      "upper": [
+        0.2827355113437725,
+        0.28293768225120974
+      ],
+      "width": [
+        0.07334372705171466,
+        0.07339617171203491
+      ]
+    },
+    {
+      "route": "apparent",
+      "opening": 1,
+      "exports": "foreign",
+      "scheduled": 4,
+      "possible": 4,
+      "includes_zero": 0,
+      "strict_positive": 4,
+      "lower": [
+        0.20404366682921657,
+        0.20418956888829512
+      ],
+      "upper": [
+        0.2773873938809313,
+        0.27758574060033003
+      ],
+      "width": [
+        0.07334372705171474,
+        0.07339617171203494
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": null,
+      "exports": "free",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.34218377180093723,
+        0.351116318967442
+      ],
+      "width": [
+        0.34218377180093723,
+        0.351116318967442
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": null,
+      "exports": "domestic",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.004281175624731667
+      ],
+      "upper": [
+        0.34218377180093723,
+        0.351116318967442
+      ],
+      "width": [
+        0.33790259617620555,
+        0.351116318967442
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": null,
+      "exports": "foreign",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.33571115363998627,
+        0.3444747361396128
+      ],
+      "width": [
+        0.33571115363998627,
+        0.3444747361396128
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 0,
+      "exports": "free",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.2980962138641934,
+        0.30587787597073957
+      ],
+      "width": [
+        0.2980962138641934,
+        0.30587787597073957
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 0,
+      "exports": "domestic",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.004281175624731667
+      ],
+      "upper": [
+        0.2980962138641934,
+        0.30587787597073957
+      ],
+      "width": [
+        0.2938150382394617,
+        0.30587787597073957
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 0,
+      "exports": "foreign",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 8,
+      "strict_positive": 0,
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "upper": [
+        0.2916235957032424,
+        0.29923629314291045
+      ],
+      "width": [
+        0.2916235957032424,
+        0.29923629314291045
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 0.5,
+      "exports": "free",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.015506070208110952
+      ],
+      "upper": [
+        0.3201399928325653,
+        0.3284970974690907
+      ],
+      "width": [
+        0.3046339226244543,
+        0.3284970974690907
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 0.5,
+      "exports": "domestic",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.02197868836906193
+      ],
+      "upper": [
+        0.3201399928325653,
+        0.3284970974690907
+      ],
+      "width": [
+        0.29816130446350336,
+        0.3284970974690907
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 0.5,
+      "exports": "foreign",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 4,
+      "strict_positive": 4,
+      "lower": [
+        0.0,
+        0.015506070208110952
+      ],
+      "upper": [
+        0.3136673746716143,
+        0.3218555146412616
+      ],
+      "width": [
+        0.29816130446350336,
+        0.3218555146412616
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 1,
+      "exports": "free",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.011538181272382585,
+        0.03754984917648289
+      ],
+      "upper": [
+        0.34218377180093723,
+        0.351116318967442
+      ],
+      "width": [
+        0.3046339226244543,
+        0.33957813769505935
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 1,
+      "exports": "domestic",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.018179764100211746,
+        0.04402246733743387
+      ],
+      "upper": [
+        0.34218377180093723,
+        0.351116318967442
+      ],
+      "width": [
+        0.29816130446350336,
+        0.33293655486723017
+      ]
+    },
+    {
+      "route": "ordinary",
+      "opening": 1,
+      "exports": "foreign",
+      "scheduled": 8,
+      "possible": 8,
+      "includes_zero": 0,
+      "strict_positive": 8,
+      "lower": [
+        0.011538181272382585,
+        0.03754984917648289
+      ],
+      "upper": [
+        0.33571115363998627,
+        0.3444747361396128
+      ],
+      "width": [
+        0.29816130446350336,
+        0.33293655486723017
+      ]
+    }
+  ],
+  "closed_model_modified": false,
+  "identifies_actual_import_allocation": false,
+  "observation_is_independent_demand": false,
+  "meaning": "The national calculation concerns a trade-adjusted residual. A feasible assignment of zero imports to the named products need not be observed or likely. These are accounting bounds under the stated coverage, timing, and product assumptions.",
+  "local_sha256": {
+    "allocation_ranges.csv": "ed7fa786d4f68c84f8af22a2932a83e6960c307093ca57e5ae23864285ecea0e",
+    "endpoint_witnesses.csv": "05435c5195b848948e4b373487f17fb711cda6bb43d1631043cf973b1ec3d672"
+  }
+}

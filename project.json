@@ -281,6 +281,61 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "research_evidence_20261216": {
+    "supply": {
+      "audit": "docs/validation/lc_evidence_supply_20261216.json",
+      "portable": "python -m scripts.lc_evidence.supply",
+      "local": "python -m scripts.lc_evidence.supply --out NEW",
+      "scope": "Offline Chinese explorer with matching conditional ranges for stock, use and origin. Only aggregate inputs.",
+      "guide": "docs/validation/lc_evidence_supply_20261216.md"
+    },
+    "allocation_cover": {
+      "audit": "docs/validation/lc_evidence_allocation_cover_20261216.json",
+      "portable": "python -m scripts.lc_evidence.allocation_cover",
+      "local": "python -m scripts.lc_evidence.allocation_cover --home HOME --out NEW",
+      "scope": "Joint stock and sourcing sensitivity with varying residual demand and independent minimum-coverage checks."
+    },
+    "allocation": {
+      "audit": "docs/validation/lc_evidence_allocation_20261216.json",
+      "portable": "python -m scripts.lc_evidence.allocation",
+      "local": "python -m scripts.lc_evidence.allocation --home HOME --out NEW",
+      "scope": "Joint allocation bounds for five cathode groups and all remaining apparent uses. Dated vertex and direct program checks."
+    },
+    "stock_cover": {
+      "audit": "docs/validation/lc_evidence_stock_cover_20261216.json",
+      "portable": "python -m scripts.lc_evidence.stock_cover",
+      "local": "python -m scripts.lc_evidence.stock_cover --home HOME --out NEW",
+      "scope": "Solve national share bounds under inventory coverage uncertainty and an independent reverse stock recursion. Do not infer monthly use from stock days."
+    },
+    "technology": {
+      "audit": "docs/validation/lc_evidence_technology_20261216.json",
+      "portable": "python -m scripts.lc_evidence.technology",
+      "local": "python -m scripts.lc_evidence.technology --home HOME --sources INPUTS --out NEW",
+      "scope": "Compare plant inputs with the public 2022 SMM benchmarks and test single-input thresholds. Requires the matching disclosure and public HTML for local replay."
+    },
+    "mix": {
+      "audit": "docs/validation/lc_evidence_mix_20261216.json",
+      "portable": "python -m scripts.lc_evidence.mix",
+      "local": "python -m scripts.lc_evidence.mix --home HOME --out NEW",
+      "scope": "Bound the feasible direct carbonate route share of NCM622 with or without imported material, using time-expanded flows and independent linear programs."
+    },
+    "origin": {
+      "audit": "docs/validation/lc_evidence_origin_20261216.json",
+      "portable": "python -m scripts.lc_evidence.origin",
+      "local": "python -m scripts.lc_evidence.origin --home HOME --out NEW",
+      "scope": "Bound physical origin of national disappearance and of the named cathode production separately with stock and gross trade accounting. All infeasible variants retained."
+    },
+    "feed": {
+      "audit": "docs/validation/lc_evidence_feed_20261216.json",
+      "portable": "python -m scripts.lc_evidence.feed",
+      "local": "python -m scripts.lc_evidence.feed --home HOME --out NEW",
+      "scope": "Check E05/E25 necessary bounds without inserting apparent use as independent demand. Date allocations, direct salts, gross stock and optional quote constraints are distinct."
+    },
+    "usage": {
+      "audit": "docs/validation/lc_evidence_usage_20261216.json",
+      "portable": "python -m scripts.lc_evidence.usage",
+      "local": "python -m scripts.lc_evidence.usage --sources INPUTS --out NEW",
+      "scope": "Verify 15 product-years and an experience range against issuer and accountant disclosures. Requires the matching six PDFs and pdftotext for local replay."
+    },
     "coverage": {
       "audit": "docs/validation/lc_evidence_coverage_20261216.json",
       "portable": "python -m scripts.lc_evidence.coverage",

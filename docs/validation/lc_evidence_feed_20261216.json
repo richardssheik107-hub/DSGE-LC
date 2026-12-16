@@ -1,0 +1,2075 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc"
+  },
+  "scope": {
+    "purpose": "E05/E25 necessary-condition diagnostic using only output-based direct physical carbonate requirements on its demand side. No calibration of the equilibrium system. Compare closed domestic availability with physical net trade as a separate accounting experiment. Retrospective design. Preliminary comparisons of observed production, net imports and survey inventory with product output, issuer ratios and selected price dates were seen before fixing this menu. This is neither an independent holdout nor an estimate of historical demand.",
+    "periods": {
+      "book": "2025-08",
+      "book_overlap": "2024-12",
+      "un_overlap": "2024-12",
+      "plus_rounded": "2025-09"
+    },
+    "first": "2023-07",
+    "initial": "2023-06",
+    "production": [
+      "book",
+      "case"
+    ],
+    "vintages": [
+      "previous",
+      "closest"
+    ],
+    "inputs": "Same local cathode production table as the locked data intake. Output observations are algebraically distinct from the apparent-use residual but can share a survey source with Q. No statistical independence or exogeneity assumed. Products measured in tonnes at completion, no cell or vehicle series added. Coefficients come from usage at the extreme observed annual ratios and the manganese disclosure, for stated firm technologies only. They are scenarios, not Chinese industry bounds or statistical intervals.",
+    "routes": {
+      "three": "A = LFP + LCO + LMO with respective input intensities. All other uses can be nonnegative and arbitrary.",
+      "ordinary": "A plus the reported NCM333 and NCM523 output at the ordinary route. This assignment across firms is a scenario, not a fact about every plant.",
+      "with_six": "Ordinary plus NCM622. This is a limiting allocation, not a default. Certain 6-series products use carbonate and others hydroxide. NCM811 and the unassigned residual of reported NCM less the four grades never enter direct carbonate use here."
+    },
+    "intensity": [
+      "low",
+      "high"
+    ],
+    "leads": [
+      0,
+      1,
+      2
+    ],
+    "quote_error_bp": [
+      0,
+      100,
+      300
+    ],
+    "main": [
+      "book",
+      "book",
+      "previous",
+      "ordinary"
+    ],
+    "roundoff": 1e-08,
+    "timing": "Let H be the maximum gap between use and completion, in months. Product completing in t draws inputs at dates t-H through t, split without restriction. Give early completions t<=H entirely free pre-window work in progress distinct from opening carbonate stock. No assumed use for post-window completions. This optimistic timing envelope can only weaken a necessary restriction. H=0 is direct contemporaneous mapping. This is not an assumption about the model's construction lag.",
+    "resource": "Lossless stock with unknown I0 in [0,U0]. Unallocated material can enter unrestricted other uses. Supply may include a fixed fraction gamma of the observed net-import profile or arbitrary nonnegative external deliveries, handled separately. The latter have no upper bound and no specific origin. No claim these flows solve the model. Survey caps total, smelter and zero are alternatives. Do not identify legal ownership from location. Exact survey stock scenarios fix I=S, then use Q+S_prev-S and U=0. In these scenarios full net imports give the usual apparent total. Survey dates are weekly proxies. Nearest dates may be after month end. No interpolation.",
+    "price_bound": "For the previous snapshot, also apply the previously audited E22/E24/E35 necessary condition with bond price <=1 and zero storage loss, nonnegative marginal storage costs. Pin discretionary inventory to zero only where necessary at fixed maximum symmetric per-side errors of 0, 100, 300 basis points using the prior survey or end date convention. The proxy may fail. No-pair months remain free. These are not measured proprietary stocks. None of these prices enters the direct demand series.",
+    "test": "Capacity scale lambda is the maximum common multiplier of the named material vector that is physically coverable, possibly above one. A value below one rules out full coverage under those assumptions even before including other consumers. A value above one does not measure a market share. Gamma is the smallest nonnegative multiple of the observed net trade profile that makes full named coverage possible in the physical ledger. It is not an import share estimate. Gamma>1 requires more contemporaneous availability or another relaxation. Free relief is the minimum total of freely dated nonnegative additions, divided by the tested window's named required inputs excluding free initial WIP.",
+    "proof": "Index supply periods from 1..T. Material for completion t>H has an admissible interval [t-H,t]. Let B(i,j)=U_i+sum_{i+1..j} q and R(i,j)=sum_{i+H+1..j} d. Necessity follows since those completions must draw inside (i,j]. Sufficiency follows by max flow. Source arcs supply q_t (plus U0 at t=1), forward storage arcs have capacity U_t, and each time vertex connects at infinite capacity to every completion eligible then. Each completion has a required outgoing quantity to the sink. For a cut, the time vertices on the sink side form disjoint intervals. A completion can be on that side only when all its eligible dates are there. The most restrictive cut puts every such completion there. The cut deficit is thus the sum of the interval deficits; it cannot be positive when each is nonpositive. Verify independently using a dated allocation LP, not the interval formula. With arbitrary additions, cumulative minimal relief satisfies V_j=max(V_(j-1), max_i(V_i+R(i,j)-B(i,j))). Any feasible cumulative deliveries must dominate V by induction. Increments of V meet all inequalities.",
+    "checks": "Cross-check every distinct effective input using linear programs for both capacity multipliers, net-profile relief and free delivery relief. Separately invert feasibility in the ordinary and 6-series use fractions and cross-check breakpoints. Compare no-trade and full physical trade. All planned variants retained, including cases that pass. No licensed rows in published summaries."
+  },
+  "grid": 2880,
+  "frontiers": 3840,
+  "primal_LPs": 8064,
+  "route_LPs": 2688,
+  "lp_gap": 2.842170943040401e-14,
+  "unassigned_positive_months": 27,
+  "fixed_survey": [
+    {
+      "window": "book",
+      "lead": 0,
+      "route": "three",
+      "relative_to_output": [
+        0.9193816426994614,
+        0.9416592573303562
+      ],
+      "relative_to_apparent": [
+        0.7317876411075946,
+        0.7493822595363986
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.8333262931154439,
+        0.917297331757457
+      ],
+      "physical": [
+        1.104206330119142,
+        1.1437228048167407
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book",
+      "lead": 1,
+      "route": "three",
+      "relative_to_output": [
+        0.9193816426994614,
+        0.9416592573303562
+      ],
+      "relative_to_apparent": [
+        0.7317876411075946,
+        0.7493822595363986
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9829647594044532,
+        1.0076648852439123
+      ],
+      "physical": [
+        1.2980828334223318,
+        1.3282839069657093
+      ],
+      "closed_pass": 4,
+      "physical_pass": 8
+    },
+    {
+      "window": "book",
+      "lead": 2,
+      "route": "three",
+      "relative_to_output": [
+        0.9193816426994614,
+        0.9416592573303562
+      ],
+      "relative_to_apparent": [
+        0.7317876411075946,
+        0.7493822595363986
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        1.0133716830513027,
+        1.0381786394210306
+      ],
+      "physical": [
+        1.3364468151405449,
+        1.368782499603752
+      ],
+      "closed_pass": 8,
+      "physical_pass": 8
+    },
+    {
+      "window": "book",
+      "lead": 0,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0116728649036084,
+        1.0390148509451147
+      ],
+      "relative_to_apparent": [
+        0.8052474239170575,
+        0.8268588564620956
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.7526512664966031,
+        0.8308360411059871
+      ],
+      "physical": [
+        1.030930972395819,
+        1.0698788641417487
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book",
+      "lead": 1,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0116728649036084,
+        1.0390148509451147
+      ],
+      "relative_to_apparent": [
+        0.8052474239170575,
+        0.8268588564620956
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9069195458848739,
+        0.9318546839701081
+      ],
+      "physical": [
+        1.2025356117088768,
+        1.2352025538363007
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book",
+      "lead": 2,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0116728649036084,
+        1.0390148509451147
+      ],
+      "relative_to_apparent": [
+        0.8052474239170575,
+        0.8268588564620956
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9371272275194024,
+        0.9626815709234857
+      ],
+      "physical": [
+        1.237506859709335,
+        1.2701809761761997
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book",
+      "lead": 0,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1239063716240125,
+        1.1574070382981172
+      ],
+      "relative_to_apparent": [
+        0.8945803943851287,
+        0.9210765941197462
+      ],
+      "above_apparent_same_month": [
+        1,
+        5
+      ],
+      "closed": [
+        0.6744373065624714,
+        0.7465441604773944
+      ],
+      "physical": [
+        0.9448502048577446,
+        0.9827664848368965
+      ],
+      "closed_pass": 0,
+      "physical_pass": 0
+    },
+    {
+      "window": "book",
+      "lead": 1,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1239063716240125,
+        1.1574070382981172
+      ],
+      "relative_to_apparent": [
+        0.8945803943851287,
+        0.9210765941197462
+      ],
+      "above_apparent_same_month": [
+        1,
+        5
+      ],
+      "closed": [
+        0.8205409079570206,
+        0.8452602162213917
+      ],
+      "physical": [
+        1.0858154043295098,
+        1.1182381997524886
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book",
+      "lead": 2,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1239063716240125,
+        1.1574070382981172
+      ],
+      "relative_to_apparent": [
+        0.8945803943851287,
+        0.9210765941197462
+      ],
+      "above_apparent_same_month": [
+        1,
+        5
+      ],
+      "closed": [
+        0.8472717990057201,
+        0.8721664812149295
+      ],
+      "physical": [
+        1.1173922819020288,
+        1.1499044296401049
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book_overlap",
+      "lead": 0,
+      "route": "three",
+      "relative_to_output": [
+        0.8895077526567738,
+        0.9116417942690763
+      ],
+      "relative_to_apparent": [
+        0.6868866024743163,
+        0.7040895680698385
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.8333262931154439,
+        0.917297331757457
+      ],
+      "physical": [
+        1.1609052323642073,
+        1.188008897228409
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book_overlap",
+      "lead": 1,
+      "route": "three",
+      "relative_to_output": [
+        0.8895077526567738,
+        0.9116417942690763
+      ],
+      "relative_to_apparent": [
+        0.6868866024743163,
+        0.7040895680698385
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        1.0137770854977224,
+        1.0407431862877203
+      ],
+      "physical": [
+        1.387717660882669,
+        1.4234298564789682
+      ],
+      "closed_pass": 8,
+      "physical_pass": 8
+    },
+    {
+      "window": "book_overlap",
+      "lead": 2,
+      "route": "three",
+      "relative_to_output": [
+        0.8895077526567738,
+        0.9116417942690763
+      ],
+      "relative_to_apparent": [
+        0.6868866024743163,
+        0.7040895680698385
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        1.0709479315728414,
+        1.09941056682495
+      ],
+      "physical": [
+        1.462167047836957,
+        1.4997799056273957
+      ],
+      "closed_pass": 8,
+      "physical_pass": 8
+    },
+    {
+      "window": "book_overlap",
+      "lead": 0,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0034487684816018,
+        1.0319040863212798
+      ],
+      "relative_to_apparent": [
+        0.7748729713492682,
+        0.7969719104530271
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.7526512664966031,
+        0.8308360411059871
+      ],
+      "physical": [
+        1.0782461306796394,
+        1.1057042756541802
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book_overlap",
+      "lead": 1,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0034487684816018,
+        1.0319040863212798
+      ],
+      "relative_to_apparent": [
+        0.7748729713492682,
+        0.7969719104530271
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9235637987320265,
+        0.9505812694428435
+      ],
+      "physical": [
+        1.2642284115379123,
+        1.300114934944722
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book_overlap",
+      "lead": 2,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0034487684816018,
+        1.0319040863212798
+      ],
+      "relative_to_apparent": [
+        0.7748729713492682,
+        0.7969719104530271
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9756471655127404,
+        1.0041661632002443
+      ],
+      "physical": [
+        1.3320527484778377,
+        1.3698506080654023
+      ],
+      "closed_pass": 4,
+      "physical_pass": 8
+    },
+    {
+      "window": "book_overlap",
+      "lead": 0,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1205705725153017,
+        1.1555236319293027
+      ],
+      "relative_to_apparent": [
+        0.8653155760461754,
+        0.8924471651191733
+      ],
+      "above_apparent_same_month": [
+        0,
+        2
+      ],
+      "closed": [
+        0.6744373065624714,
+        0.7465441604773944
+      ],
+      "physical": [
+        0.9857935415686621,
+        1.0134864375650212
+      ],
+      "closed_pass": 0,
+      "physical_pass": 4
+    },
+    {
+      "window": "book_overlap",
+      "lead": 1,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1205705725153017,
+        1.1555236319293027
+      ],
+      "relative_to_apparent": [
+        0.8653155760461754,
+        0.8924471651191733
+      ],
+      "above_apparent_same_month": [
+        0,
+        2
+      ],
+      "closed": [
+        0.8320690165269258,
+        0.8586612005690526
+      ],
+      "physical": [
+        1.1389849759139012,
+        1.1743953797571804
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "book_overlap",
+      "lead": 2,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1205705725153017,
+        1.1555236319293027
+      ],
+      "relative_to_apparent": [
+        0.8653155760461754,
+        0.8924471651191733
+      ],
+      "above_apparent_same_month": [
+        0,
+        2
+      ],
+      "closed": [
+        0.8789926354844224,
+        0.9070644993559761
+      ],
+      "physical": [
+        1.2000901528509729,
+        1.237387696910022
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "un_overlap",
+      "lead": 0,
+      "route": "three",
+      "relative_to_output": [
+        0.8895077526567738,
+        0.9116417942690763
+      ],
+      "relative_to_apparent": [
+        0.6868860903444389,
+        0.7040890422581004
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.8333262931154439,
+        0.917297331757457
+      ],
+      "physical": [
+        1.160905146109356,
+        1.188008808959765
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "un_overlap",
+      "lead": 1,
+      "route": "three",
+      "relative_to_output": [
+        0.8895077526567738,
+        0.9116417942690763
+      ],
+      "relative_to_apparent": [
+        0.6868860903444389,
+        0.7040890422581004
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        1.0137770854977224,
+        1.0407431862877203
+      ],
+      "physical": [
+        1.3877177536295704,
+        1.4234299513951265
+      ],
+      "closed_pass": 8,
+      "physical_pass": 8
+    },
+    {
+      "window": "un_overlap",
+      "lead": 2,
+      "route": "three",
+      "relative_to_output": [
+        0.8895077526567738,
+        0.9116417942690763
+      ],
+      "relative_to_apparent": [
+        0.6868860903444389,
+        0.7040890422581004
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        1.0709479315728414,
+        1.09941056682495
+      ],
+      "physical": [
+        1.4621663598893468,
+        1.4997792015893814
+      ],
+      "closed_pass": 8,
+      "physical_pass": 8
+    },
+    {
+      "window": "un_overlap",
+      "lead": 0,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0034487684816018,
+        1.0319040863212798
+      ],
+      "relative_to_apparent": [
+        0.7748723936183904,
+        0.7969713152770659
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.7526512664966031,
+        0.8308360411059871
+      ],
+      "physical": [
+        1.0782460505663305,
+        1.1057041935007406
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "un_overlap",
+      "lead": 1,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0034487684816018,
+        1.0319040863212798
+      ],
+      "relative_to_apparent": [
+        0.7748723936183904,
+        0.7969713152770659
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9235637987320265,
+        0.9505812694428435
+      ],
+      "physical": [
+        1.2642284960315173,
+        1.3001150216380808
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "un_overlap",
+      "lead": 2,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0034487684816018,
+        1.0319040863212798
+      ],
+      "relative_to_apparent": [
+        0.7748723936183904,
+        0.7969713152770659
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9756471655127404,
+        1.0041661632002443
+      ],
+      "physical": [
+        1.3320521217488286,
+        1.3698499650197804
+      ],
+      "closed_pass": 4,
+      "physical_pass": 8
+    },
+    {
+      "window": "un_overlap",
+      "lead": 0,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1205705725153017,
+        1.1555236319293027
+      ],
+      "relative_to_apparent": [
+        0.8653149308829733,
+        0.8924464986426108
+      ],
+      "above_apparent_same_month": [
+        0,
+        2
+      ],
+      "closed": [
+        0.6744373065624714,
+        0.7465441604773944
+      ],
+      "physical": [
+        0.985794020181765,
+        1.0134869296233155
+      ],
+      "closed_pass": 0,
+      "physical_pass": 4
+    },
+    {
+      "window": "un_overlap",
+      "lead": 1,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1205705725153017,
+        1.1555236319293027
+      ],
+      "relative_to_apparent": [
+        0.8653149308829733,
+        0.8924464986426108
+      ],
+      "above_apparent_same_month": [
+        0,
+        2
+      ],
+      "closed": [
+        0.8320690165269258,
+        0.8586612005690526
+      ],
+      "physical": [
+        1.1389850520369702,
+        1.1743954580673952
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "un_overlap",
+      "lead": 2,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1205705725153017,
+        1.1555236319293027
+      ],
+      "relative_to_apparent": [
+        0.8653149308829733,
+        0.8924464986426108
+      ],
+      "above_apparent_same_month": [
+        0,
+        2
+      ],
+      "closed": [
+        0.8789926354844224,
+        0.9070644993559761
+      ],
+      "physical": [
+        1.2000895882101856,
+        1.2373871160461405
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 0,
+      "route": "three",
+      "relative_to_output": [
+        0.9278442441401059,
+        0.9502595783907996
+      ],
+      "relative_to_apparent": [
+        0.7380199098371232,
+        0.7557179450598676
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.8333262931154439,
+        0.917297331757457
+      ],
+      "physical": [
+        1.104206330119142,
+        1.1437228048167407
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 1,
+      "route": "three",
+      "relative_to_output": [
+        0.9278442441401059,
+        0.9502595783907996
+      ],
+      "relative_to_apparent": [
+        0.7380199098371232,
+        0.7557179450598676
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9819048720098801,
+        1.00674407639465
+      ],
+      "physical": [
+        1.2848188720126585,
+        1.3146729355495328
+      ],
+      "closed_pass": 4,
+      "physical_pass": 8
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 2,
+      "route": "three",
+      "relative_to_output": [
+        0.9278442441401059,
+        0.9502595783907996
+      ],
+      "relative_to_apparent": [
+        0.7380199098371232,
+        0.7557179450598676
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        1.0088322815803294,
+        1.0334164461834638
+      ],
+      "physical": [
+        1.3228235517117228,
+        1.3547162770267729
+      ],
+      "closed_pass": 8,
+      "physical_pass": 8
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 0,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0177724532824366,
+        1.0451178973892956
+      ],
+      "relative_to_apparent": [
+        0.8095500284127307,
+        0.8311564205412434
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.7526512664966031,
+        0.8308360411059871
+      ],
+      "physical": [
+        1.030930972395819,
+        1.0698788641417487
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 1,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0177724532824366,
+        1.0451178973892956
+      ],
+      "relative_to_apparent": [
+        0.8095500284127307,
+        0.8311564205412434
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9069195458848739,
+        0.9318546839701081
+      ],
+      "physical": [
+        1.1953505276632863,
+        1.227580845509697
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 2,
+      "route": "ordinary",
+      "relative_to_output": [
+        1.0177724532824366,
+        1.0451178973892956
+      ],
+      "relative_to_apparent": [
+        0.8095500284127307,
+        0.8311564205412434
+      ],
+      "above_apparent_same_month": [
+        0,
+        0
+      ],
+      "closed": [
+        0.9363374958568811,
+        0.9611637283320158
+      ],
+      "physical": [
+        1.22776532282451,
+        1.2599994440459645
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 0,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1312654337363295,
+        1.1648328727753439
+      ],
+      "relative_to_apparent": [
+        0.8998238860464054,
+        0.9263627802022985
+      ],
+      "above_apparent_same_month": [
+        1,
+        6
+      ],
+      "closed": [
+        0.6744373065624714,
+        0.7465441604773944
+      ],
+      "physical": [
+        0.9448502048577446,
+        0.9827664848368965
+      ],
+      "closed_pass": 0,
+      "physical_pass": 0
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 1,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1312654337363295,
+        1.1648328727753439
+      ],
+      "relative_to_apparent": [
+        0.8998238860464054,
+        0.9263627802022985
+      ],
+      "above_apparent_same_month": [
+        1,
+        6
+      ],
+      "closed": [
+        0.8205409079570206,
+        0.8452602162213917
+      ],
+      "physical": [
+        1.0781503010763889,
+        1.1101647594515225
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    },
+    {
+      "window": "plus_rounded",
+      "lead": 2,
+      "route": "with_six",
+      "relative_to_output": [
+        1.1312654337363295,
+        1.1648328727753439
+      ],
+      "relative_to_apparent": [
+        0.8998238860464054,
+        0.9263627802022985
+      ],
+      "above_apparent_same_month": [
+        1,
+        6
+      ],
+      "closed": [
+        0.8445326535645067,
+        0.8692300007452437
+      ],
+      "physical": [
+        1.1073869311306046,
+        1.139482572430942
+      ],
+      "closed_pass": 0,
+      "physical_pass": 8
+    }
+  ],
+  "main": [
+    {
+      "intensity": "low",
+      "lead": 0,
+      "cap": "total",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.0258284726118188,
+      "physical": 1.3081689237833265,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-01..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.23804119443963132
+    },
+    {
+      "intensity": "low",
+      "lead": 1,
+      "cap": "total",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.0481749238697955,
+      "physical": 1.3467513813448735,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.46057656252067575
+    },
+    {
+      "intensity": "low",
+      "lead": 2,
+      "cap": "total",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.0758262194693127,
+      "physical": 1.3826147223732244,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-01..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.7249368905388299
+    },
+    {
+      "intensity": "low",
+      "lead": 0,
+      "cap": "smelter",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9837698566491875,
+      "physical": 1.2449322194773085,
+      "profile": 0.05795305286882987,
+      "free": 0.00873851537085831,
+      "tight_closed": "2024-08..2025-01",
+      "low_grades": 0.7794856219487467,
+      "six_given_low": null
+    },
+    {
+      "intensity": "low",
+      "lead": 1,
+      "cap": "smelter",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.0203756055078463,
+      "physical": 1.3189520629829243,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.19480106225897037
+    },
+    {
+      "intensity": "low",
+      "lead": 2,
+      "cap": "smelter",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.054677467286847,
+      "physical": 1.3614659701907588,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-01..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.5227441562414583
+    },
+    {
+      "intensity": "low",
+      "lead": 0,
+      "cap": "zero",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.7940520992009453,
+      "physical": 1.0197685741374964,
+      "profile": 0.9113520928955146,
+      "free": 0.05114432434300511,
+      "tight_closed": "2024-10..2024-10",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "low",
+      "lead": 1,
+      "cap": "zero",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9888572152397942,
+      "physical": 1.2681557732677753,
+      "profile": 0.03731970314885221,
+      "free": 0.009207701751709317,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 0.8453162968843196,
+      "six_given_low": null
+    },
+    {
+      "intensity": "low",
+      "lead": 2,
+      "cap": "zero",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.0222612867857839,
+      "physical": 1.3290497896896956,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-01..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.2128291260572525
+    },
+    {
+      "intensity": "low",
+      "lead": 0,
+      "cap": "total",
+      "quote": "survey",
+      "bp": 0,
+      "closed": 0.8837835201020151,
+      "physical": 1.1627304903727493,
+      "profile": 0.4166257112783484,
+      "free": 0.033630262019197214,
+      "tight_closed": "2025-01..2025-01",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "low",
+      "lead": 1,
+      "cap": "total",
+      "quote": "survey",
+      "bp": 0,
+      "closed": 1.0047587595449714,
+      "physical": 1.3019171209128564,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-04..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.04732755698054577
+    },
+    {
+      "intensity": "low",
+      "lead": 2,
+      "cap": "total",
+      "quote": "survey",
+      "bp": 0,
+      "closed": 1.0585274359578614,
+      "physical": 1.3715879346537259,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-04..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.5841264354273444
+    },
+    {
+      "intensity": "low",
+      "lead": 0,
+      "cap": "total",
+      "quote": "end",
+      "bp": 0,
+      "closed": 0.8372626595212291,
+      "physical": 1.0976410195130057,
+      "profile": 0.6250033239471608,
+      "free": 0.047797652854215424,
+      "tight_closed": "2024-08..2024-11",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "low",
+      "lead": 1,
+      "cap": "total",
+      "quote": "end",
+      "bp": 0,
+      "closed": 0.9888572152397942,
+      "physical": 1.2681557732677753,
+      "profile": 0.03731970314885221,
+      "free": 0.009207701751709317,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 0.8453162968843196,
+      "six_given_low": null
+    },
+    {
+      "intensity": "low",
+      "lead": 2,
+      "cap": "total",
+      "quote": "end",
+      "bp": 0,
+      "closed": 1.0241552668170382,
+      "physical": 1.3333896504651588,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.23541990116084735
+    },
+    {
+      "intensity": "low",
+      "lead": 0,
+      "cap": "fixed_survey",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.8308360411059871,
+      "physical": 1.0698788641417487,
+      "profile": 0.6218709509806476,
+      "free": 0.07169465056760231,
+      "tight_closed": "2024-07..2024-07",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "low",
+      "lead": 1,
+      "cap": "fixed_survey",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9305742851803971,
+      "physical": 1.2332114867872839,
+      "profile": 0.22547897941300624,
+      "free": 0.0540135314514783,
+      "tight_closed": "2024-02..2025-06",
+      "low_grades": 0.07410739167547455,
+      "six_given_low": null
+    },
+    {
+      "intensity": "low",
+      "lead": 2,
+      "cap": "fixed_survey",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9614909017513674,
+      "physical": 1.269074827815635,
+      "profile": 0.12357253861562852,
+      "free": 0.032082366172709244,
+      "tight_closed": "2024-01..2025-07",
+      "low_grades": 0.47646023446580316,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 0,
+      "cap": "total",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.0001812796898,
+      "physical": 1.2758060426318893,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-01..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.0016258785783681425
+    },
+    {
+      "intensity": "high",
+      "lead": 1,
+      "cap": "total",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.0221017941840558,
+      "physical": 1.3132512253874924,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.20560680217408897
+    },
+    {
+      "intensity": "high",
+      "lead": 2,
+      "cap": "total",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.049065269649999,
+      "physical": 1.3482224733879509,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-01..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.45644046390692194
+    },
+    {
+      "intensity": "high",
+      "lead": 0,
+      "cap": "smelter",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9592273152969069,
+      "physical": 1.214308851818867,
+      "profile": 0.15125398552811387,
+      "free": 0.024029054340829917,
+      "tight_closed": "2024-08..2025-01",
+      "low_grades": 0.41806661685650076,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 1,
+      "cap": "smelter",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9949939779906093,
+      "physical": 1.286143409194046,
+      "profile": 0.01719399549811519,
+      "free": 0.004134531478838187,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 0.9323803801829535,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 2,
+      "cap": "smelter",
+      "quote": "none",
+      "bp": null,
+      "closed": 1.028442588208006,
+      "physical": 1.3275997919459577,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-01..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.2645934333793284
+    },
+    {
+      "intensity": "high",
+      "lead": 0,
+      "cap": "zero",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.7739194278343368,
+      "physical": 0.9943501210461881,
+      "profile": 1.0259833161585183,
+      "free": 0.0669983908586333,
+      "tight_closed": "2024-10..2024-10",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 1,
+      "cap": "zero",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9642596010186497,
+      "physical": 1.2370226686628714,
+      "profile": 0.12275620403454317,
+      "free": 0.029518408903802407,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 0.4899059243863396,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 2,
+      "cap": "zero",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9968327533453216,
+      "physical": 1.2959899570832734,
+      "profile": 0.010587231780160487,
+      "free": 0.002693112626413755,
+      "tight_closed": "2024-01..2025-08",
+      "low_grades": 0.9572179238815935,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 0,
+      "cap": "total",
+      "quote": "survey",
+      "bp": 0,
+      "closed": 0.861969943456635,
+      "physical": 1.1340319345694698,
+      "profile": 0.5073478142932449,
+      "free": 0.0485010170442078,
+      "tight_closed": "2025-01..2025-01",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 1,
+      "cap": "total",
+      "quote": "survey",
+      "bp": 0,
+      "closed": 0.979901963354631,
+      "physical": 1.269708903543444,
+      "profile": 0.0693497423915206,
+      "free": 0.015334039961797172,
+      "tight_closed": "2024-04..2025-08",
+      "low_grades": 0.7121997002844721,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 2,
+      "cap": "total",
+      "quote": "survey",
+      "bp": 0,
+      "closed": 1.032383037156897,
+      "physical": 1.3377113049736185,
+      "profile": 0.0,
+      "free": 0.0,
+      "tight_closed": "2024-04..2025-08",
+      "low_grades": 1.0,
+      "six_given_low": 0.31442403442806
+    },
+    {
+      "intensity": "high",
+      "lead": 0,
+      "cap": "total",
+      "quote": "end",
+      "bp": 0,
+      "closed": 0.8162520024922132,
+      "physical": 1.0700963073014822,
+      "profile": 0.7238610204229303,
+      "free": 0.05949828407085867,
+      "tight_closed": "2024-08..2024-11",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 1,
+      "cap": "total",
+      "quote": "end",
+      "bp": 0,
+      "closed": 0.9642596010186497,
+      "physical": 1.2370226686628714,
+      "profile": 0.12275620403454317,
+      "free": 0.029518408903802407,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 0.4899059243863396,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 2,
+      "cap": "total",
+      "quote": "end",
+      "bp": 0,
+      "closed": 0.9987419754397309,
+      "physical": 1.300303046505126,
+      "profile": 0.0041717074283647146,
+      "free": 0.0010327671574518285,
+      "tight_closed": "2024-02..2025-08",
+      "low_grades": 0.9824852663655022,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 0,
+      "cap": "fixed_survey",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.8096872717882491,
+      "physical": 1.043368629241487,
+      "profile": 0.7593606010401047,
+      "free": 0.09070122406902693,
+      "tight_closed": "2024-07..2024-07",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 1,
+      "cap": "fixed_survey",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9072917852894831,
+      "physical": 1.2025356117088768,
+      "profile": 0.3099865544387343,
+      "free": 0.07318717845687965,
+      "tight_closed": "2024-02..2025-06",
+      "low_grades": null,
+      "six_given_low": null
+    },
+    {
+      "intensity": "high",
+      "lead": 2,
+      "cap": "fixed_survey",
+      "quote": "none",
+      "bp": null,
+      "closed": 0.9375018995849508,
+      "physical": 1.237506859709335,
+      "profile": 0.20608009186574583,
+      "free": 0.05242134195041999,
+      "tight_closed": "2024-01..2025-07",
+      "low_grades": 0.16724840262689483,
+      "six_given_low": null
+    }
+  ],
+  "book_counts": [
+    {
+      "cap": "zero",
+      "lead": 0,
+      "rows": 8,
+      "closed_pass": 0,
+      "physical_pass": 4,
+      "closed": [
+        0.7739194278343368,
+        0.7940520992009453
+      ],
+      "physical": [
+        0.9943501210461881,
+        1.0197685741374964
+      ],
+      "profile": [
+        0.9113520928955146,
+        1.0259833161585183
+      ],
+      "free": [
+        0.05114432434300511,
+        0.0669983908586333
+      ]
+    },
+    {
+      "cap": "zero",
+      "lead": 1,
+      "rows": 8,
+      "closed_pass": 0,
+      "physical_pass": 8,
+      "closed": [
+        0.9642596010186497,
+        0.9899633636003591
+      ],
+      "physical": [
+        1.2370226686628714,
+        1.2681557732677753
+      ],
+      "profile": [
+        0.03361496242709851,
+        0.12275620403454317
+      ],
+      "free": [
+        0.008293649796438885,
+        0.029518408903802407
+      ]
+    },
+    {
+      "cap": "zero",
+      "lead": 2,
+      "rows": 8,
+      "closed_pass": 4,
+      "physical_pass": 8,
+      "closed": [
+        0.9968327533453216,
+        1.0233674351463486
+      ],
+      "physical": [
+        1.2959899570832734,
+        1.3301559380502603
+      ],
+      "profile": [
+        0.0,
+        0.010587231780160487
+      ],
+      "free": [
+        0.0,
+        0.002693112626413755
+      ]
+    },
+    {
+      "cap": "smelter",
+      "lead": 0,
+      "rows": 8,
+      "closed_pass": 0,
+      "physical_pass": 8,
+      "closed": [
+        0.9592273152969069,
+        0.9877880876438372
+      ],
+      "physical": [
+        1.214308851818867,
+        1.2467306855156841
+      ],
+      "profile": [
+        0.046550025763420766,
+        0.15125398552811387
+      ],
+      "free": [
+        0.0076033433822250964,
+        0.024029054340829917
+      ]
+    },
+    {
+      "cap": "smelter",
+      "lead": 1,
+      "rows": 8,
+      "closed_pass": 4,
+      "physical_pass": 8,
+      "closed": [
+        0.9932948366005466,
+        1.0214817538684111
+      ],
+      "physical": [
+        1.2844442678039834,
+        1.320058211343489
+      ],
+      "profile": [
+        0.0,
+        0.023029972518710484
+      ],
+      "free": [
+        0.0,
+        0.005537872005714128
+      ]
+    },
+    {
+      "cap": "smelter",
+      "lead": 2,
+      "rows": 8,
+      "closed_pass": 8,
+      "physical_pass": 8,
+      "closed": [
+        1.028442588208006,
+        1.055783615647412
+      ],
+      "physical": [
+        1.3275997919459577,
+        1.3625721185513238
+      ],
+      "profile": [
+        0.0,
+        0.0
+      ],
+      "free": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cap": "total",
+      "lead": 0,
+      "rows": 8,
+      "closed_pass": 8,
+      "physical_pass": 8,
+      "closed": [
+        1.0001812796898,
+        1.0268832140400022
+      ],
+      "physical": [
+        1.2758060426318893,
+        1.3093661701547603
+      ],
+      "profile": [
+        0.0,
+        0.0
+      ],
+      "free": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cap": "total",
+      "lead": 1,
+      "rows": 8,
+      "closed_pass": 8,
+      "physical_pass": 8,
+      "closed": [
+        1.0221017941840558,
+        1.0501659909188124
+      ],
+      "physical": [
+        1.3132512253874924,
+        1.3487424483938903
+      ],
+      "profile": [
+        0.0,
+        0.0
+      ],
+      "free": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cap": "total",
+      "lead": 2,
+      "rows": 8,
+      "closed_pass": 8,
+      "physical_pass": 8,
+      "closed": [
+        1.049065269649999,
+        1.0769323678298777
+      ],
+      "physical": [
+        1.3482224733879509,
+        1.3837208707337894
+      ],
+      "profile": [
+        0.0,
+        0.0
+      ],
+      "free": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cap": "fixed_survey",
+      "lead": 0,
+      "rows": 8,
+      "closed_pass": 0,
+      "physical_pass": 8,
+      "closed": [
+        0.7526512664966031,
+        0.8308360411059871
+      ],
+      "physical": [
+        1.030930972395819,
+        1.0698788641417487
+      ],
+      "profile": [
+        0.6218709509806476,
+        0.8283733948534686
+      ],
+      "free": [
+        0.06994156738921635,
+        0.09070122406902693
+      ]
+    },
+    {
+      "cap": "fixed_survey",
+      "lead": 1,
+      "rows": 8,
+      "closed_pass": 0,
+      "physical_pass": 8,
+      "closed": [
+        0.9069195458848739,
+        0.9318546839701081
+      ],
+      "physical": [
+        1.2025356117088768,
+        1.2352025538363007
+      ],
+      "profile": [
+        0.21889518577189393,
+        0.3099865544387343
+      ],
+      "free": [
+        0.052368237931991524,
+        0.07318717845687965
+      ]
+    },
+    {
+      "cap": "fixed_survey",
+      "lead": 2,
+      "rows": 8,
+      "closed_pass": 0,
+      "physical_pass": 8,
+      "closed": [
+        0.9371272275194024,
+        0.9626815709234857
+      ],
+      "physical": [
+        1.237506859709335,
+        1.2701809761761997
+      ],
+      "profile": [
+        0.11975177887464325,
+        0.20608009186574583
+      ],
+      "free": [
+        0.03114138503889193,
+        0.05242134195041999
+      ]
+    }
+  ],
+  "price_checks": [
+    {
+      "quote": "end",
+      "bp": 0,
+      "lead": 0,
+      "n": 4,
+      "closed_pass": 0,
+      "physical_pass": 4,
+      "closed": [
+        0.8162520024922132,
+        0.8372626595212291
+      ]
+    },
+    {
+      "quote": "end",
+      "bp": 0,
+      "lead": 1,
+      "n": 4,
+      "closed_pass": 0,
+      "physical_pass": 4,
+      "closed": [
+        0.9642596010186497,
+        0.9899633636003591
+      ]
+    },
+    {
+      "quote": "end",
+      "bp": 0,
+      "lead": 2,
+      "n": 4,
+      "closed_pass": 2,
+      "physical_pass": 4,
+      "closed": [
+        0.9987419754397309,
+        1.0253009000307058
+      ]
+    },
+    {
+      "quote": "end",
+      "bp": 100,
+      "lead": 0,
+      "n": 4,
+      "closed_pass": 0,
+      "physical_pass": 4,
+      "closed": [
+        0.89248962103076,
+        0.9145829546341265
+      ]
+    },
+    {
+      "quote": "end",
+      "bp": 100,
+      "lead": 1,
+      "n": 4,
+      "closed_pass": 2,
+      "physical_pass": 4,
+      "closed": [
+        0.979901963354631,
+        1.0059560059164054
+      ]
+    },
+    {
+      "quote": "end",
+      "bp": 100,
+      "lead": 2,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.032383037156897,
+        1.0597887517908657
+      ]
+    },
+    {
+      "quote": "end",
+      "bp": 300,
+      "lead": 0,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.0001812796898,
+        1.0268832140400022
+      ]
+    },
+    {
+      "quote": "end",
+      "bp": 300,
+      "lead": 1,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.0221017941840558,
+        1.0492810722303605
+      ]
+    },
+    {
+      "quote": "end",
+      "bp": 300,
+      "lead": 2,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.049065269649999,
+        1.0769323678298777
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 0,
+      "lead": 0,
+      "n": 4,
+      "closed_pass": 0,
+      "physical_pass": 4,
+      "closed": [
+        0.861969943456635,
+        0.8837835201020151
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 0,
+      "lead": 1,
+      "n": 4,
+      "closed_pass": 2,
+      "physical_pass": 4,
+      "closed": [
+        0.979901963354631,
+        1.0059560059164054
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 0,
+      "lead": 2,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.032383037156897,
+        1.0597887517908657
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 100,
+      "lead": 0,
+      "n": 4,
+      "closed_pass": 0,
+      "physical_pass": 4,
+      "closed": [
+        0.89248962103076,
+        0.9145829546341265
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 100,
+      "lead": 1,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.0221017941840558,
+        1.0492810722303605
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 100,
+      "lead": 2,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.049065269649999,
+        1.0769323678298777
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 300,
+      "lead": 0,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.0001812796898,
+        1.0268832140400022
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 300,
+      "lead": 1,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.0221017941840558,
+        1.0492810722303605
+      ]
+    },
+    {
+      "quote": "survey",
+      "bp": 300,
+      "lead": 2,
+      "n": 4,
+      "closed_pass": 4,
+      "physical_pass": 4,
+      "closed": [
+        1.049065269649999,
+        1.0769323678298777
+      ]
+    }
+  ],
+  "independent_identity": "Physical requirements depend on product outputs and issuer quantities. No Q, trade, inventory, basis or price enters demand. A common data provider is possible. The output proxy is not a fitted shock or the full household demand.",
+  "closure_changed": false,
+  "identification": false,
+  "trade_in_model": false,
+  "true_monthly_demand": false,
+  "interpretation": "Compatibility of material delivery under conditional route, timing and title assumptions. A zero pass count is a failure of that mapping. Passing cannot establish an economic equilibrium. Unconstrained other uses, initial WIP and lossless storage favor coverage.",
+  "local_sha256": {
+    "grid.csv": "72c87647720b334ba0020d5ff6d78041d98647a8f78956ab069c6539de98d5ab",
+    "frontiers.csv": "57234fc57dfab9e6d96551cc5588ff474fe37f030995b9cd38522e7f05daa813",
+    "stock_trade.csv": "40ae11f10c2c2f60f197be4d597cd7e605bc5bd3431cfd69c61e531e030b769d",
+    "requirements.csv": "b0e962a91133f911dd15d2020ad110009ca75b56dea838642c6f7b4f51c452c3",
+    "selected.csv": "2c4d2161571099eaf4a45ad56ab192d80326fdec330836034fbb0e028d539105",
+    "comparison.csv": "30f54560719e4ad9cf7f33dc99c5fad357bfae71710d51c547dcbc256d9e1b95"
+  }
+}

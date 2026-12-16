@@ -1,0 +1,52 @@
+{
+  "purpose": "E05/E25 necessary-condition diagnostic using only output-based direct physical carbonate requirements on its demand side. No calibration of the equilibrium system. Compare closed domestic availability with physical net trade as a separate accounting experiment. Retrospective design. Preliminary comparisons of observed production, net imports and survey inventory with product output, issuer ratios and selected price dates were seen before fixing this menu. This is neither an independent holdout nor an estimate of historical demand.",
+  "periods": {
+    "book": "2025-08",
+    "book_overlap": "2024-12",
+    "un_overlap": "2024-12",
+    "plus_rounded": "2025-09"
+  },
+  "first": "2023-07",
+  "initial": "2023-06",
+  "production": [
+    "book",
+    "case"
+  ],
+  "vintages": [
+    "previous",
+    "closest"
+  ],
+  "inputs": "Same local cathode production table as the locked data intake. Output observations are algebraically distinct from the apparent-use residual but can share a survey source with Q. No statistical independence or exogeneity assumed. Products measured in tonnes at completion, no cell or vehicle series added. Coefficients come from usage at the extreme observed annual ratios and the manganese disclosure, for stated firm technologies only. They are scenarios, not Chinese industry bounds or statistical intervals.",
+  "routes": {
+    "three": "A = LFP + LCO + LMO with respective input intensities. All other uses can be nonnegative and arbitrary.",
+    "ordinary": "A plus the reported NCM333 and NCM523 output at the ordinary route. This assignment across firms is a scenario, not a fact about every plant.",
+    "with_six": "Ordinary plus NCM622. This is a limiting allocation, not a default. Certain 6-series products use carbonate and others hydroxide. NCM811 and the unassigned residual of reported NCM less the four grades never enter direct carbonate use here."
+  },
+  "intensity": [
+    "low",
+    "high"
+  ],
+  "leads": [
+    0,
+    1,
+    2
+  ],
+  "quote_error_bp": [
+    0,
+    100,
+    300
+  ],
+  "main": [
+    "book",
+    "book",
+    "previous",
+    "ordinary"
+  ],
+  "roundoff": 1e-8,
+  "timing": "Let H be the maximum gap between use and completion, in months. Product completing in t draws inputs at dates t-H through t, split without restriction. Give early completions t<=H entirely free pre-window work in progress distinct from opening carbonate stock. No assumed use for post-window completions. This optimistic timing envelope can only weaken a necessary restriction. H=0 is direct contemporaneous mapping. This is not an assumption about the model's construction lag.",
+  "resource": "Lossless stock with unknown I0 in [0,U0]. Unallocated material can enter unrestricted other uses. Supply may include a fixed fraction gamma of the observed net-import profile or arbitrary nonnegative external deliveries, handled separately. The latter have no upper bound and no specific origin. No claim these flows solve the model. Survey caps total, smelter and zero are alternatives. Do not identify legal ownership from location. Exact survey stock scenarios fix I=S, then use Q+S_prev-S and U=0. In these scenarios full net imports give the usual apparent total. Survey dates are weekly proxies. Nearest dates may be after month end. No interpolation.",
+  "price_bound": "For the previous snapshot, also apply the previously audited E22/E24/E35 necessary condition with bond price <=1 and zero storage loss, nonnegative marginal storage costs. Pin discretionary inventory to zero only where necessary at fixed maximum symmetric per-side errors of 0, 100, 300 basis points using the prior survey or end date convention. The proxy may fail. No-pair months remain free. These are not measured proprietary stocks. None of these prices enters the direct demand series.",
+  "test": "Capacity scale lambda is the maximum common multiplier of the named material vector that is physically coverable, possibly above one. A value below one rules out full coverage under those assumptions even before including other consumers. A value above one does not measure a market share. Gamma is the smallest nonnegative multiple of the observed net trade profile that makes full named coverage possible in the physical ledger. It is not an import share estimate. Gamma>1 requires more contemporaneous availability or another relaxation. Free relief is the minimum total of freely dated nonnegative additions, divided by the tested window's named required inputs excluding free initial WIP.",
+  "proof": "Index supply periods from 1..T. Material for completion t>H has an admissible interval [t-H,t]. Let B(i,j)=U_i+sum_{i+1..j} q and R(i,j)=sum_{i+H+1..j} d. Necessity follows since those completions must draw inside (i,j]. Sufficiency follows by max flow. Source arcs supply q_t (plus U0 at t=1), forward storage arcs have capacity U_t, and each time vertex connects at infinite capacity to every completion eligible then. Each completion has a required outgoing quantity to the sink. For a cut, the time vertices on the sink side form disjoint intervals. A completion can be on that side only when all its eligible dates are there. The most restrictive cut puts every such completion there. The cut deficit is thus the sum of the interval deficits; it cannot be positive when each is nonpositive. Verify independently using a dated allocation LP, not the interval formula. With arbitrary additions, cumulative minimal relief satisfies V_j=max(V_(j-1), max_i(V_i+R(i,j)-B(i,j))). Any feasible cumulative deliveries must dominate V by induction. Increments of V meet all inequalities.",
+  "checks": "Cross-check every distinct effective input using linear programs for both capacity multipliers, net-profile relief and free delivery relief. Separately invert feasibility in the ordinary and 6-series use fractions and cross-check breakpoints. Compare no-trade and full physical trade. All planned variants retained, including cases that pass. No licensed rows in published summaries."
+}

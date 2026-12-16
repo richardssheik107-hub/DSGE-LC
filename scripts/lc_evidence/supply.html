@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>碳酸锂货源与用途 · 供需口径核验</title>
+<style>
+:root{color-scheme:light;--ink:#112f47;--sea:#006c60;--warm:#a04620;--note:#475f6d;--line:#d3dfdf;--paper:#fff;--wash:#f3f6f5}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--wash);font:15px/1.62 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1200px;padding:20px 32px;margin:auto}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,3.3vw,39px);font-weight:700;line-height:1.35;letter-spacing:-.02em}h2{font-size:19px;line-height:1.45}
+button,select,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--sea)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #e49419;outline-offset:2px}
+button,select{background:white;border:1px solid #b9cacd;border-radius:6px}
+button:hover{border-color:var(--sea)}.meta,header,.row,.split,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.meta{font-size:13px;letter-spacing:.09em;font-weight:650;color:var(--sea);border-bottom:1px solid #a6babb;padding-bottom:10px}
+header{padding:17px 0}.sub,small,.caption,footer{font-size:14px;color:var(--note)}.sub{margin-top:5px}
+#reset{flex:none;padding:5px 14px;background:transparent}
+.filters{display:grid;grid-template-columns:1.29fr 1.29fr 1fr auto;align-items:center;gap:14px;padding:14px 17px 17px;border-radius:10px 10px 0 0;color:white;background:var(--ink)}
+.filters label{min-width:0;display:block;font-size:13px;letter-spacing:.02em}
+.filters .box{padding:19px 4px 0;font-size:14px;display:flex;align-items:center;gap:6px}
+input{margin:0;width:17px;height:17px}
+select{display:block;border:0;width:100%;margin-top:4px;color:var(--ink);font-size:15px;font-weight:550;padding:7px 5px}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--paper);padding:17px 0;border-radius:0 0 10px 10px;border:1px solid var(--line)}
+.stat{min-width:0;padding:0 19px}.stat+.stat{border-left:1px solid var(--line)}
+.stat p{font-weight:600;font-size:15px}.large{font-size:clamp(21px,2.5vw,31px);font-weight:700;letter-spacing:-.028em;line-height:1.37;display:block;margin:6px 0}
+#five,.sea,.number{color:var(--sea)}#crit,.warm{color:var(--warm)}.number{font-size:14px;letter-spacing:.04em;margin-right:8px}
+.grid{display:grid;grid-template-columns:minmax(0,1.82fr) minmax(0,1fr);gap:14px;margin:14px 0}
+.panel,details{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:18px 20px;min-width:0}
+.caption{margin:5px 0 10px}.matrix{display:grid;grid-template-columns:48px repeat(5,minmax(0,1fr));gap:4px;align-items:stretch}
+.axis{font-size:13px;font-weight:650;display:grid;place-items:center;padding:1px;text-align:center;line-height:1.25}
+.cell{min-height:47px;padding:6px 0;border:1px solid transparent;display:flex;align-items:center;justify-content:center;gap:3px;background:var(--tone);font-size:14px;font-weight:600;line-height:1.35;font-variant-numeric:tabular-nums}
+.cell[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 2px white, 0 0 0 1px var(--ink)}
+.legend{font-size:13px;color:var(--note);margin-top:9px;flex-wrap:wrap}
+.legend i{display:inline-block;width:74px;height:9px;background:linear-gradient(90deg,#f1f6f4,#69bfae);margin:0 6px;border-radius:4px}
+#choice{font-size:14px;color:var(--sea);font-weight:600;margin-top:7px}
+.calc{display:flex;flex-direction:column;gap:11px}.calc hr{width:100%;height:1px;border:0;background:var(--line);margin:2px 0}
+.call{border-left:3px solid var(--sea);padding:9px 12px;background:#eef7f4;line-height:1.65}
+#other{font-size:22px;font-weight:700;display:block;color:var(--sea)}
+#why,#timingNote,#setting{font-size:14px;color:var(--note)}
+details{margin-bottom:12px;padding:12px 20px}
+summary{font-weight:650;font-size:16px;cursor:pointer}
+details[open] summary{margin-bottom:12px}
+details p{margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5}
+th,td{border-bottom:1px solid var(--line);padding:8px;text-align:right}
+th{background:var(--wash);font-weight:600}td:first-child,th:first-child{text-align:left}
+.segments{height:13px;display:flex;overflow:hidden;border-radius:4px;margin:12px 0}
+.segments span+span{border-left:2px solid white}
+.chip{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+footer{padding:5px 0 14px}.links{margin-top:7px;display:flex;gap:10px 17px;flex-wrap:wrap}
+a{color:var(--sea);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1110px){.cell{font-size:13px;flex-direction:column;line-height:1.18;gap:1px}.cell .dash{display:none}.stat{padding:0 14px}}
+@media(max-width:940px){main{padding:18px}.filters{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.cell{font-size:14px;flex-direction:row}.cell .dash{display:inline}.large{font-size:21px}.stat p{font-size:14px}}
+@media(max-width:720px){main{padding:12px}.meta{font-size:11px}.large{font-size:23px}.stat{padding:10px 0}.stats{display:block;padding:3px 14px}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.filters{grid-template-columns:1fr;gap:9px;padding:14px}.filters .box{padding:6px 0 0}
+header{align-items:flex-start;flex-wrap:wrap;gap:9px}#reset{font-size:13px;padding:4px 12px}.cell{font-size:13px;flex-direction:column;gap:1px}.cell .dash{display:none}
+.panel,details{padding:14px 11px}.axis{font-size:12px}.matrix{grid-template-columns:39px repeat(5,minmax(0,1fr));gap:3px}.caption,small{font-size:13px}
+th,td{padding:6px 2px;font-size:12px;overflow-wrap:anywhere}.legend{gap:5px}.segments{height:11px}h2{font-size:17px}.sub{font-size:14px}}
+@media print{body{background:white}main{padding:0}#reset{display:none}section,.panel,details{break-inside:avoid}.grid{grid-template-columns:1fr}.filters,.cell{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<div class="meta"><span>碳酸锂研究　/　实物核算</span><span>E05　·　E25</span></div>
+<header><div><h1>进口碳酸锂去了哪里？</h1>
+<p class="sub">按五类正极材料的产量核对投料，涵盖磷酸铁锂、钴酸锂、锰酸锂、NCM333 和 NCM523。</p></div><button id="reset">恢复初始设定</button></header>
+<div class="filters">
+<label>统计窗口<select id="window"></select></label>
+<label>投料与完工<select id="timing"></select></label>
+<label>五类材料单耗<select id="basis"></select></label>
+<label class="box"><input type="checkbox" id="fixed">期初库存固定为调查值</label>
+</div>
+<div class="stats" aria-live="polite">
+<div class="stat"><p>全国表观耗用中的进口比例</p><strong class="large" id="nat"></strong><small id="natnote"></small></div>
+<div class="stat"><p>五类材料进口比例的下限</p><strong class="large" id="five"></strong><small id="fivenote"></small></div>
+<div class="stat"><p>五类全用国产所需的最低库存上限</p><strong class="large" id="crit"></strong><small id="critnote"></small></div>
+</div>
+<div class="grid">
+<section class="panel">
+<h2><span class="number">01</span>其余用途能吸收多少进口货？</h2>
+<p class="caption">横向改变其余耗用中进口货源的占比上限，纵向调整库存上限。点击格子查看不同假设。</p>
+<div id="matrix" class="matrix" role="group" aria-label="五类投料最低进口比例，单位为百分比"></div>
+<div class="legend"><span>下限低<i></i>下限高</span><span>单位为 %　每格从最小下限到最大下限</span></div>
+<p id="choice" aria-live="polite"></p>
+</section>
+<section class="panel calc">
+<h2><span class="number">02</span>如何理解这组数字</h2>
+<div id="setting"></div>
+<p id="why"></p>
+<hr>
+<p><b>库存等于调查量时</b></p>
+<div class="call">若五类材料全部用国产，其余耗用至少有多少来自进口？<strong id="other"></strong><small id="count"></small></div>
+<p id="timingNote"></p>
+</section>
+</div>
+<details id="more">
+<summary>对照不同生产路线与投料量</summary>
+<p class="caption">以下比较沿用所选统计窗口和投料时间，库存固定在调查量，不限制其余用途的来源。无可行解时保留失败组。</p>
+<table><thead><tr><th>材料范围</th><th>可配平 / 总计</th><th>允许全用国产</th><th>进口比例下限</th></tr></thead><tbody id="routes"></tbody></table>
+<p>三类包括磷酸铁锂、钴酸锂和锰酸锂。五类在此基础上加入普通工艺的 NCM333 和 NCM523。第三行假设全部 NCM622 也用碳酸锂。前三行均采用企业披露单耗。第四行改用 SMM 的五类材料经验值。</p>
+<p>下面按各材料产量，分解企业低端组合与 SMM 经验值之间的投料量差额。单耗的单位为吨碳酸锂 / 吨正极材料。</p>
+<div id="segments" class="segments"></div>
+<table><thead><tr><th>材料</th><th>企业单耗情形</th><th>SMM 单耗</th><th>差额占比</th></tr></thead><tbody id="gap"></tbody></table>
+<small>差额按整个窗口内的完工量计算，仅随统计窗口变化。</small>
+</details>
+<details id="method">
+<summary>核算口径与数据来源</summary>
+<p><b>全国表观耗用</b> 等于国内产量加进口、减出口、再减库存增加。按碳酸锂的产地分货源，使用进口矿在国内生产的碳酸锂计入国产。按无损耗计算，未覆盖的用途和统计差异留在其余项。</p>
+<p><b>库存上限</b> 为所选倍数乘各期调查量，实际检验允许库存逐期在调查量和上限之间变动。若勾选固定期初，仅期初库存的数量锁定，货源仍可变化。实际漏统程度未知。</p>
+<p><b>进口比例</b> 用整个窗口进口来源的耗用量除以相应用途的总耗用量。全国结果只约束总账，五类结果还约束月度投料和其余耗用的来源。两个下限未必对应同一种分配。其余用途的进口比例上限是假设，100% 表示不加限制。</p>
+<p><b>组数</b> 由两种生产量、两个库存调查日口径及单耗组合构成。企业低、高组合各四组，SMM 单耗四组。各组分别计算，区间描述不同设定的结果，不代表估计置信区间。</p>
+<p id="week"></p>
+<p id="nationalZero"></p>
+</details>
+<footer>
+<p>原始依据包括企业问询回复、正极材料产量、库存调查和贸易记录。所有数值为实物核算约束，不给企业指定实际购货来源。</p>
+<div class="links">
+<a href="https://github.com/richardssheik107-hub/DSGE-LC/blob/main/docs/validation/lc_evidence_supply_20261216.md">核算记录与复算命令</a>
+<a href="https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202203/RAS_202203_00017FBB2785A93FEB413764B028423F.pdf#page=111">湖南裕能</a>
+<a href="https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202305/RAS_202305_C8D660A2E8114F9082C32A7215199E40.pdf#page=144">盟固利</a>
+<a href="https://news.smm.cn/news/102015900">SMM 单耗参考</a>
+</div>
+</footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const put=(id,str)=>{$(id).textContent=str};
+const D=JSON.parse($('data').textContent);
+const clean=x=>Math.abs(x)<1e-9?0:x;
+const pct=x=>(100*clean(x)).toFixed(2);
+const span=(p,fmt,unit)=>!p?'无可行解':(fmt(p[0])===fmt(p[1])?fmt(p[0]):fmt(p[0])+'–'+fmt(p[1]))+unit;
+const percent=p=>span(p,pct,'%');
+const times=p=>span(p,x=>x.toFixed(3),' 倍');
+function populate(id,pairs){
+  for(const [key,label] of pairs) $(id).add(new Option(label,key));
+}
+populate('window',Object.entries(D.windows));
+populate('timing',D.timing.map(([h,b,title],i)=>[i,title]));
+populate('basis',Object.entries(D.bases));
+let i=0,j=2,block,nation;
+const tip=['主样本共 26 个月。','对照窗口共 18 个月。','UN Comtrade 同期窗口共 18 个月，部分净重为估算值。','共 27 个月，新增的 9 月按已披露的取整贸易量计算。'];
+const axes=D.k, columns=D.caps;
+const box=$('matrix');
+const axis=s=>{const el=document.createElement('div');el.className='axis';el.textContent=s;box.append(el)};
+axis('上限');
+columns.forEach(x=>axis(x*100+'%'));
+const ids=[];
+axes.forEach((k,y)=>{
+  axis(k+'×');
+  columns.forEach((cap,x)=>{
+    const el=document.createElement('button');
+    el.id='at'+y+'-'+x;
+    el.className='cell';
+    el.setAttribute('type','button');
+    el.addEventListener('click',()=>select(y,x));
+    el.addEventListener('keydown',event=>{
+      const diff={ArrowRight:[0,1],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowUp:[-1,0]}[event.key];
+      if(!diff)return;
+      event.preventDefault();
+      const next=$('at'+(y+diff[0])+'-'+(x+diff[1]));
+      if(next){next.click();next.focus()}
+    });
+    box.append(el);
+    ids.push([el,y,x]);
+  });
+});
+function select(y,x){
+  i=y;j=x;
+  const item=block.results[j], bound=item.values[i], cap=columns[j]*100;
+  for(const [el,u,v] of ids){
+    const on=i===u&&j===v;
+    el.setAttribute('aria-pressed',String(on));
+    el.tabIndex=on?0:-1;
+  }
+  put('nat',percent(nation.ranges[i]));
+  put('natnote','四种产量与调查日组合的可行范围。');
+  put('five',percent(bound));
+  put('fivenote',(cap===100?'其余耗用不限货源。':'假设其余耗用的进口占比不超过 '+cap+'%。')+'共 '+block.cases+' 组。');
+  put('crit',times(item.threshold));
+  put('critnote',item.attain+' / '+block.cases+' 组可行。'+(item.attain?'倍数相对调查量计算。':'放宽库存上限也无法配平。'));
+  put('choice','已选　库存最高 '+axes[i]+' 倍　·　其余进口比例上限 '+cap+'%');
+  const fixed=$('fixed').checked;
+  put('setting',tip[$('window').selectedIndex]+(i===0?'每期库存等于调查量。':(fixed?'期初固定，其余各期':'各期含期初')+'库存可在调查量至其 '+axes[i]+' 倍之间变动。'));
+  let status=bound[0]>1e-8?'每组的五类投料都需要进口碳酸锂。':bound[1]>1e-8?'部分组允许五类材料全用国产。':'每组都存在五类材料全用国产的分配。';
+  put('why',status+(cap===100?'其余用途可以吸收未分配的进口货。':'其余用途能吸收的进口货越少，留给五类材料的进口货就越多。'));
+  put('other',block.rest?percent(block.rest):'无可行分配');
+  put('count',block.zero+' / '+block.cases+' 组可行。此处只看调查库存，放开其余进口比例上限。');
+  put('nationalZero','在全国总账中，若想让进口碳酸锂完全不进入表观耗用，库存上限至少要达到调查量的 '+times(nation.critical)+'。最紧月份为 '+nation.binding.join('、')+'。');
+}
+function paint(){
+  const w=$('window').value;
+  const [lag,begin]=D.timing[Number($('timing').value)];
+  const same=r=>r.window===w&&r.lag===lag&&r.begin===begin;
+  const fixed=$('fixed').checked;
+  nation=D.national.find(r=>r.window===w&&r.opening_fixed===fixed);
+  block=D.rows.find(r=>same(r)&&r.opening_fixed===fixed&&r.basis===$('basis').value);
+  for(const [el,y,x] of ids){
+    const p=block.results[x].values[y];
+    el.style.setProperty('--tone','hsl(168 39% '+(96-Math.min(35,(p[0]+p[1])*68))+'%)');
+    el.innerHTML=span(p,pct,'').split('–').map(a=>'<span>'+a+'</span>').join('<span class="dash">–</span>');
+    el.title='库存上限 '+axes[y]+' 倍，其他用途进口上限 '+columns[x]*100+'%，五类下限 '+percent(p);
+    el.setAttribute('aria-label',el.title);
+  }
+  put('timingNote',begin==='trimmed'?'前 '+lag+' 个月的产出由期初在制品完成，移出五类投料量的分母。其余月份最多提前 '+lag+' 个月投料。':lag===0?'当月完工的材料，碳酸锂在当月投入。':'最多提前 '+lag+' 个月投料。所有投入均须发生在窗口内。');
+  $('routes').innerHTML=D.routes.filter(same).map(r=>'<tr><td>'+D.names[r.route]+'</td><td>'+r.possible+' / '+r.total+'</td><td>'+r.zero+'</td><td>'+percent(r.low)+'</td></tr>').join('');
+  const labels=['磷酸铁锂','钴酸锂','锰酸锂','普通三元'];
+  const colors=['#087c6c','#ce733d','#497fae','#736591'];
+  const shares=['LFP','LCO','LMO','ordinary'].map(key=>D.gaps[w][key]);
+  $('segments').innerHTML=shares.map((s,t)=>'<span style="width:'+s*100+'%;background:'+colors[t]+'"></span>').join('');
+  const c=D.coeffs;
+  $('gap').innerHTML=labels.map((s,t)=>'<tr><td><span class="chip" style="background:'+colors[t]+'"></span>'+s+'</td><td>'+c.issuer_low[t].toFixed(4)+'–'+c.issuer_high[t].toFixed(4)+'</td><td>'+c.survey[t].toFixed(2)+'</td><td>'+pct(shares[t])+'%</td></tr>').join('');
+  select(i,j);
+}
+for(const id of ['window','timing','basis','fixed'])$(id).addEventListener('change',paint);
+put('week','库存吨数和库存天数在 '+D.week.both+' 个调查日可按日期配对。其中 '+D.week.not_compatible+' 期即使考虑显示精度，也无法用同一个日均量解释各环节。这里没有用库存天数倒推月度需求。');
+function reset(){
+  $('window').selectedIndex=$('timing').selectedIndex=$('basis').selectedIndex=0;
+  $('fixed').checked=false;i=0;j=2;paint();
+}
+$('reset').addEventListener('click',reset);
+reset();
+document.documentElement.dataset.ready='yes';
+</script>
+</body>
+</html>
