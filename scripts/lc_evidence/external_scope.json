@@ -1,0 +1,98 @@
+{
+  "purpose": "A retrospective accounting test for E25, E33, E35 and E38. The observation and scenario choices were informed by provisional data. No extension to the equilibrium solver, no asset position or pass-through estimated, no change to E01-E40.",
+  "calendar": "Use the 60 available UN months through 2024-12 and 66 separate workbook months from 2020-03 to 2025-08. Also compare identical windows. Do not append rounded 2025-09 mass with missing value. Keep the combined 2020 Jan-Feb observation as one QA check, never apportion.",
+  "windows": {
+    "un_full": [
+      "2020-01",
+      "2024-12"
+    ],
+    "book_full": [
+      "2020-03",
+      "2025-08"
+    ],
+    "shared": [
+      "2020-03",
+      "2024-12"
+    ],
+    "common_lags": [
+      "2021-01",
+      "2024-12"
+    ],
+    "market_overlap": [
+      "2023-07",
+      "2024-12"
+    ],
+    "product_book": [
+      "2023-07",
+      "2025-08"
+    ]
+  },
+  "axes": {
+    "un_full": [
+      "un",
+      "un_alt"
+    ],
+    "book_full": [
+      "book",
+      "book_implied"
+    ],
+    "shared": [
+      "un",
+      "un_alt",
+      "book",
+      "book_implied"
+    ],
+    "common_lags": [
+      "un",
+      "un_alt",
+      "book",
+      "book_implied"
+    ],
+    "market_overlap": [
+      "un",
+      "un_alt",
+      "book"
+    ],
+    "product_book": [
+      "book"
+    ]
+  },
+  "lookback": [
+    0,
+    1,
+    3,
+    6,
+    12
+  ],
+  "trade": "China world M and X, HS 283691, H5/H6 original classifications. Net weight in tonnes. Check primaryValue against raw CIF import and FOB export USD, and check alternative kilogram quantity separately. The workbook values are in ten thousand CNY and are only a secondary source. Compute net from gross import and export legs. Preserve reported net and implied price discrepancies; in a separately labelled measurement sensitivity replace only the single discordant export weight by the quantity common to amount divided by displayed unit value and imports minus published net. Never overwrite.",
+  "dates": "Unweighted monthly means of observed daily domestic 99.5% battery quotes, alternative domestic 99.2% technical quotes or last observed battery quote. No filling or averaging across missing months. Monthly CFETS USD central parity, plus last and daily extrema, are separate from invoice FX and customs conversion. Quote-day and parity-day sets can differ.",
+  "payment": "Let V=converted imports less exports. Let L=P*(M-X) at a domestic LC quote. The signed difference L-V equals M*(P-v_M)+X*(v_X-P). Neither the sum nor either term is identified profit. Actual trade settlement, quality, delivery, freight, VAT, timing, terms and financing are not matched. Net value uses different border conventions. Domestic LC receipts less spending, the domestic conversion difference and the foreign outlay must sum to zero.",
+  "interval": "At a given lookback, let p range over the full min-max hull of both observed domestic grades in the current and specified previous months. Allow two independent prices in that hull for imports and exports. Allow independent in-month FX extrema for each direction for UN, no FX adjustment to workbook CNY. Trade month is fixed; early dates lacking complete history are kept as unavailable. A constant positive conversion factor times domestic values is allowed as an additional diagnostic only. This is an optimistic containment test, never a fit or identification of actual lags, grade, prices or tax treatment.",
+  "counts": "Count months outside at scale one, the fewest exclusions compatible with any single positive scale (maximum closed-interval overlap), and periods in which import and export scales cannot agree even with a different factor each month. Compare by exhaustive interval endpoints and a sweep. Net intervals relax both gross equalities, so they can pass while the two legs fail. Common 48 months for all horizons and both sources; report all calendars and coverage separately.",
+  "revisions": "No source selected by proximity. Keep raw flags for estimated weights. Report signed, median absolute and normalized total absolute differences. Report opposite-signed cancellation as one minus the absolute cumulative gap divided by the sum of absolute monthly gaps.",
+  "separate_scales": "Allow separate constant positive conversion factors on imports and exports. For each month their feasible set is a closed rectangle. Compute the least possible number of failed months by intersecting endpoint-coverage masks; independently sweep the other axis within every export slice. No fitted slopes are used for calibration. This is an optimistic in-sample compatibility calculation.",
+  "web_sources": [
+    {
+      "title": "Trade valuation",
+      "institution": "UN Comtrade Help Center",
+      "url": "https://uncomtrade.org/docs/trade-valuation/",
+      "location": "Valuation and primaryValue clarification",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "人民币汇率中间价（历史数据）",
+      "institution": "国家外汇管理局",
+      "url": "https://www.safe.gov.cn/safe/2020/1218/17833.html",
+      "location": "历史数据 1994–2025",
+      "checked": "2026-12-16"
+    },
+    {
+      "title": "人民币汇率中间价",
+      "institution": "国家外汇管理局",
+      "url": "https://www.safe.gov.cn/safe/rmbhlzjj/index.html",
+      "location": "数据来源与报价方式",
+      "checked": "2026-12-16"
+    }
+  ],
+  "tolerance": 1e-8
+}

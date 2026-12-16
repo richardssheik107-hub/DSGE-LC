@@ -281,6 +281,20 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "research_evidence_20261216": {
+    "trade_dates": {
+      "audit": "docs/validation/lc_evidence_trade_dates_20261216.json",
+      "portable": "python -m scripts.lc_evidence.trade_dates",
+      "local": "python -m scripts.lc_evidence.trade_dates --home HOME --metadata TRADE_META --out NEW",
+      "scope": "Audit UN publication notes, domestic inquiry schedules and dated secondary data separately. No vintage backfill.",
+      "guide": "docs/validation/lc_evidence_external_20261216.md"
+    },
+    "external": {
+      "audit": "docs/validation/lc_evidence_external_20261216.json",
+      "portable": "python -m scripts.lc_evidence.external",
+      "local": "python -m scripts.lc_evidence.external --home HOME --book SMM_BOOK --fx FX_FOLDER --out NEW",
+      "scope": "Paired LC trade values, timing and budget identities using UN raw flows, RMB workbook fields and official parity. No external equilibrium added.",
+      "guide": "docs/validation/lc_evidence_external_20261216.md"
+    },
     "supply": {
       "audit": "docs/validation/lc_evidence_supply_20261216.json",
       "portable": "python -m scripts.lc_evidence.supply",
