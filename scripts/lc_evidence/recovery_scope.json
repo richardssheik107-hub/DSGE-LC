@@ -1,0 +1,128 @@
+{
+  "input_commit": "a624e62db28660477795100b1b07e2e1859b07dd",
+  "T": 35,
+  "scenario": "Synthetic 35-month frequency experiment at the current positive shock scale using only first-order loadings. Wealth neutral roots retained. Fixed pre-window state. No real prices, costs or likelihood estimates.",
+  "months": [
+    "2022-11",
+    "2025-09"
+  ],
+  "unobserved_cost_levels": [
+    "2023-01",
+    "2024-01",
+    "2024-02",
+    "2025-01"
+  ],
+  "futures": [
+    "2023-12",
+    "2025-08"
+  ],
+  "availability": "Ex post only. Use log-level first differences P and Q (34 each), date-mismatched log basis B (21), and cost proxy changes M (27 adjacent). Do not use U as an exact observable. Log basis assumed one-period and measured with separate error. No actual quotes included.",
+  "observation": "P = p+eP, Q=q+eQ, B=f-p+eB. M=lambda*z_m + g*(p+eP) + eM unless stated. Independent errors added before differencing, reused spot error in M. Omega, m, pJ, collateral innovations are independent signs, not Gaussian.",
+  "errors": {
+    "P": 0.005,
+    "Q": 0.01,
+    "B": 0.005
+  },
+  "nuisance": {
+    "lambda": 1,
+    "g": 0.5,
+    "error": 0.01
+  },
+  "nuisance_grid": {
+    "lambda": [
+      0.5,
+      1,
+      1.5
+    ],
+    "g": [
+      0,
+      0.5,
+      1
+    ],
+    "error": [
+      0.005,
+      0.01,
+      0.02
+    ]
+  },
+  "rho": [
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "sigma": [
+    0.005,
+    0.00625,
+    0.0075,
+    0.00875,
+    0.01,
+    0.01125,
+    0.0125,
+    0.01375,
+    0.015
+  ],
+  "truths": {
+    "default": [
+      0.75,
+      0.01
+    ],
+    "less_persistent": [
+      0.6,
+      0.0125
+    ],
+    "persistent": [
+      0.9,
+      0.0075
+    ],
+    "between_nodes": [
+      0.825,
+      0.009375
+    ]
+  },
+  "scores": "Use exact finite historical covariance, and a Gaussian covariance criterion as a quadratic loss. No claim of exact Gaussian likelihood. Project score covariance using sign excess kurtosis -2 including all non-diagonal elements. No stationary initialization or infinite-horizon variance.",
+  "methods": [
+    "P",
+    "PQ",
+    "PQB",
+    "PQM_known",
+    "PQBM_known",
+    "PQBM_ignore_price",
+    "PQBM_profile",
+    "M_known"
+  ],
+  "seeds": [
+    2026121621,
+    2026121622
+  ],
+  "replications_per_seed": 256,
+  "same_noise": "Draws shared across nested rules and truth scenarios for paired comparison. Seeds independent, do not pool different truth values.",
+  "coordinates": [
+    "rho",
+    "log_sigma",
+    "log_sigma_omega",
+    "log_sigma_pj",
+    "log_lambda",
+    "g",
+    "log_error"
+  ],
+  "derivative_steps": [
+    0.0005,
+    0.00025
+  ],
+  "thresholds": {
+    "rcond": 1e-9,
+    "linear": 1e-8,
+    "portfolio": 1e-7,
+    "neutral": 2e-7,
+    "maximum_root": 1.00002
+  },
+  "decision": "Joint proximity describes both absolute rho error <=.10 and relative scale error <=25%. Report boundary frequencies, MAE, RMSE and pairs. No gate relaxation or choice of best run. Only rho and sigma of m vary across the primary recovery grid. The auxiliary proxy parameters vary only in the profiled case. Other structural parameters known. The grid is a diagnostic, not a proposed estimation range."
+}

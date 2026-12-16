@@ -281,6 +281,13 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "research_evidence_20261216": {
+    "recovery": {
+      "audit": "docs/validation/lc_evidence_recovery_20261216.json",
+      "portable": "python -m scripts.lc_evidence.recovery",
+      "local": "python -m scripts.lc_evidence.recovery --bank BANK --out NEW",
+      "scope": "Finite-sample synthetic cost persistence and scale. Covariance loss, not fitted to market observations.",
+      "build": "python -m scripts.lc_evidence.finite_kernels --out BANK"
+    },
     "stress": {
       "audit": "docs/validation/lc_evidence_stress_20261216.json",
       "portable": "python -m scripts.lc_evidence.stress",
