@@ -1,0 +1,55 @@
+{
+  "input_commit": "56da5beaeb81843600b7540305f73b16d3fa8d94",
+  "period": [
+    "2023-01",
+    "2025-09"
+  ],
+  "single_issue": "TH2603",
+  "basis": "Require finalized, jointly reported output and integer utilization. Q held as printed. Only counterfactual use of U=Q/K_e. Allow ±0.5 percentage point. Repeat with all flow quantities normalized to 30 days, never combine the two clocks.",
+  "equations": "E10–E13 nonnegative completions and unrestricted nonnegative initial cohorts. No cap on starts, E16 choice or full equilibrium imposed. Without start records L shifts completion labels. Failure excludes the direct proxy under the stated conditions. Feasibility alone does not identify K, L, g, delta, investment or technology.",
+  "depreciation": {
+    "no_exit": 0,
+    "mean_32y": 0.0026041666666666665,
+    "mean_10y": 0.008333333333333333,
+    "mean_5y": 0.016666666666666666,
+    "synthetic": 0.03
+  },
+  "寿命": "32, 10, 5 years converted only as hypothetical expected geometric service lives. No accounting write-down used as physical loss. Zero exit for finite paths only.",
+  "ramp": {
+    "none": [],
+    "base": [
+      0.45,
+      0.8
+    ],
+    "three": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "six": [
+      0.25,
+      0.4,
+      0.55,
+      0.7,
+      0.85,
+      0.95
+    ],
+    "twelve": [
+      0.07692307692307693,
+      0.15384615384615385,
+      0.23076923076923078,
+      0.3076923076923077,
+      0.38461538461538464,
+      0.46153846153846156,
+      0.5384615384615384,
+      0.6153846153846154,
+      0.6923076923076923,
+      0.7692307692307693,
+      0.8461538461538461,
+      0.9230769230769231
+    ]
+  },
+  "method": "Minimize e>=0 such that (1-e)lo_t<=K_t<=(1+e)hi_t and Q_t<=K_t, where [lo,hi] comes only from display rounding. Numeric LP witness is not measured investment. Compare primal, dual, direct queue recursion, and sharp no-ramp bound. Also test whether total implied capacity can contain three routes plus at least recycling output.",
+  "joint_extension": "After inspecting standalone paths, also require K_all=K_sc+K_mica+K_salt+K_recycle with identical technology and K_recycle>=Q_recycle. Preserve printed output residual separately. This is a stricter hypothetical measurement test, not a four-sector model or a change to E25.",
+  "check_tolerance": 1e-7
+}
