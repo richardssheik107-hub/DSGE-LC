@@ -1,0 +1,41 @@
+{
+  "base_commit": "f5292ca95e39dda3030fad6d2ee4d1de24f3bc2e",
+  "scope": "Retrospective only. No original MOFCOM first-release dates. No provincial prices. Compare the published-endpoint sample only. No estimates or changes to the structural model.",
+  "frequency": "Monthly observations of quote levels and cumulative log changes across consecutive complete original endpoints. Do not create individual changes in gap months.",
+  "units": "Yuan per tonne of battery LC using engineering design quantities. CPI adjusted for log comparisons. Tax, freight, contract price, processing dates and grades are unverified.",
+  "requires": [
+    "锂辉石干基 SC6",
+    "硫酸 98%",
+    "氢氧化钠溶液 32%"
+  ],
+  "per_tonne": {
+    "矿石干重": 7.7299,
+    "浓硫酸": 2.68,
+    "烧碱": 0.48,
+    "纯碱": 2.35,
+    "电": 2900,
+    "天然气": 1414.5
+  },
+  "eia": {
+    "key": "TQ_EIA",
+    "pages": [
+      38,
+      43,
+      69
+    ],
+    "basis": "Project design, 20000 tonnes per year. Soda ash design grade 99%. National weekly grade not stated. No equivalence claimed."
+  },
+  "comparisons": {
+    "original": "Original three components using NBS 10-day observations",
+    "mean_ash": "Original plus 2.35 times the monthly average of MOFCOM national soda ash",
+    "last_ash": "Same, using only the last reported Friday of each month for soda ash",
+    "mean_swap": "Same as mean_ash except that national weekly sulfuric acid replaces NBS acid, never added twice"
+  },
+  "energy": "Compute two separate deflated energy price changes (expressed at terminal purchasing power) that offset the four-input change assuming all remaining real inputs are unchanged. Not observed utility prices.",
+  "energy_unit_steps": {
+    "electricity_cny_kwh": 0.01,
+    "gas_cny_m3": 0.1
+  },
+  "energy_source": "Local unit-conversion increments only, not empirical bounds or elasticities.",
+  "threshold": 1e-10
+}
