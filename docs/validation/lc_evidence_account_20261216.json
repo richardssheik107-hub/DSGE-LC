@@ -1,0 +1,72 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_phase1/cost_tree.py": "15029ad5ecda508b5bd4b2947cb0fad1b66233a6c424a552defe8713ce432840",
+    "scripts/lc_phase1/cost_tree_design.json": "4fbf4ada5b1eabadf9cce7c4c98998601e4160edc5700982162943a72a944a9e",
+    "scripts/lc_phase1/verify_settled.py": "51f87df5e1213acb50b6b779f8ad080cf5a3e5e256563ef9b2e383acc8950678",
+    "scripts/lc_evidence/branch.py": "71ea3b7b33c5a5a814f1276327838a91e9d5c306767eaac2a4a4a0fa0f864727",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "scripts/lc_evidence/account_scope.json": "0de72e276bd4bcbe30400d82d87861838790c73ade270aa47aa68f775baca461",
+    "scripts/lc_evidence/account.py": "5d35e9f1c605a81b1822aeef31b39217f37b50ce65eb0ecc33202fd193537980",
+    "docs/validation/lc_evidence_branch_20261216.json": "ade5da488b6263dba5940dc82157189efa00e9c792a3b0e8772a69fca3fb1a18",
+    "docs/validation/lc_evidence_branch_20261216.csv": "18e4ad041eb93ae6104de4f4366c059bf4afc0e81ec13f3e7783ac38d6442426"
+  },
+  "plan": {
+    "model": "LC_DSGE_EQCHAIN_20261126",
+    "method": "Retrospective identities after observing similar commitment changes relative to the next monthly output change. No independent causal effects are claimed. No new calibration or pressure gate.",
+    "basis": "Same R7C anchor and shocks as branch. Repeat the entire tree for h=0..3 and all 16 continuations at each node, not just aggregate table ratios. Pair both signs on all other innovations. D is physical use; Q equals D only on this zero inventory history and its checked continuations.",
+    "P_supply": "E09. Use a symmetric logarithmic mean on the paired positive load terms to allocate the exact level difference between quantity and capacity. Account separately for wages, m, the two adjustment terms and the constraint term.",
+    "P_demand": "E04 and E37 give P = alpha_s * omega * pB^(1-epsilon) * Y / Ds. Multiply each paired half log-difference by the logarithmic mean of the two spot prices before averaging. This is an exact additive identity in price units, not an elasticity.",
+    "C": "Let theta=alpha_c/(alpha_c+alpha_s), Z=E[MD*Pnext]. Insert E04 at t+1 into E23 and use E05. C=theta*E[Dnext]+theta*Cov(MD*Pnext,Dnext)/Z+(1-theta)*kappa_C*C/Z*(E[MD*(Cnext-C)]-(C-Cprev)). E22 separately implies Z=F*E[MD]. At zero inventory throughout Dnext=Qnext. A ratio of responses is neither a structural share estimate nor an independent causal effect.",
+    "J": "Interior E16. With L=3, new starts equal the expected discounted shadow at the back of the future pipeline, less resource price and current construction congestion, divided by chi_J. Split the discounted shadow into the product of means and covariance, using the midpoint product identity across paired signs.",
+    "basis_terms": "F-P = E[Pnext]-P - (E[Pnext]-F). A positive change in expected spot alone need not raise the basis. Never divide by a near-zero premium. Do not infer a time-varying premium from the residual tolerance.",
+    "units": "Price rows and basis in model price units, orders and starts in model quantities. Convert supply and demand reconciliations by the same contemporaneous mean spot. For C divide all four response terms by the same change in expected use only where |change| exceeds 1e-6. For J use the same-horizon mean starts. No fitting or selection.",
+    "residual": 1e-08,
+    "settlement": 1e-12,
+    "minimum_use_response": 1e-06,
+    "expectation_check": 2e-12
+  },
+  "policy": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "theta": 0.4,
+  "levels": 4680,
+  "branches": 74880,
+  "paired": 4680,
+  "terms": 184,
+  "maxima": {
+    "original_max": 3.9875946988843225e-10,
+    "P_04_37": 3.3306690738754696e-16,
+    "E22_D": 7.394085344003543e-13,
+    "C_04_05_23": 2.2562507417944744e-13,
+    "J_16": 8.028312927649273e-10,
+    "P_09": 7.306377725058155e-13,
+    "basis": 0.0
+  },
+  "paired_maxima": {
+    "supply": 1.3677294431573006e-13,
+    "demand": 1.616545439175887e-16,
+    "orders": 3.864215804977311e-14,
+    "starts": 9.64289832608e-11,
+    "basis": 0.0
+  },
+  "means_max": 8.668130791053205e-11,
+  "evidence": "Arithmetic decompositions in the same equilibrium under synthetic parameters. No independent channel attribution or historical estimation.",
+  "shock_history_fit": false,
+  "policy_adjusted": false,
+  "local_sha256": {
+    "方程响应分项.csv": "7bbf6b9510a07f29883f39bde2e6d920dc08fe0d753a024a6decd25a8abd4f7e",
+    "节点恒等核对.csv": "eb734d9b93c345abde24a9c0b44ce58155531bb886dd6aea2f33c309c020035b",
+    "配对差额.csv": "f357695e1266229e1c47f5d5b26fb461746d4de08427954ec645640c8d8181a9"
+  }
+}
