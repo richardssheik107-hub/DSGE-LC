@@ -1,0 +1,429 @@
+{
+  "build": {
+    "coefficients": [
+      {
+        "degree": 2,
+        "parity": 3.3405708890288724e-17,
+        "sylvester": 4.0657581468206416e-20,
+        "hedge_parity": 1.8088678432702222e-16,
+        "max_coef": 9.097367360010747e-05,
+        "max_hedge_coef": 0.00038576225286105376
+      },
+      {
+        "degree": 3,
+        "parity": 1.1426484550063985e-16,
+        "sylvester": 1.852884572118782e-22,
+        "hedge_parity": 1.8302247665661697e-15,
+        "max_coef": 1.2088699458073214e-06,
+        "max_hedge_coef": 3.2900172656529863e-06
+      },
+      {
+        "degree": 4,
+        "parity": 3.362218286448839e-17,
+        "sylvester": 7.880026245561313e-24,
+        "hedge_parity": 3.743248891059645e-16,
+        "max_coef": 1.5261734143531373e-08,
+        "max_hedge_coef": 1.7888000514561356e-08
+      }
+    ],
+    "real_degree": 4,
+    "portfolio_degree": 3,
+    "widths": [
+      0.002,
+      0.002,
+      0.002,
+      0.002,
+      0.0004364143738234126,
+      0.00017456574952936504,
+      0.0026381331373415743,
+      0.0009462960291771508,
+      0.0009462960291771508,
+      0.0009462960291771508,
+      0.0009179071483018363,
+      0.002,
+      0.0016,
+      0.0016,
+      0.002,
+      0.002,
+      0.0008345678624346045
+    ],
+    "circle_radius": 2.0,
+    "angles": 12,
+    "sensitivity": [
+      [
+        0.4145251023732892,
+        -0.01317038711096442
+      ],
+      [
+        0.8909209352713825,
+        0.4763958328930298
+      ]
+    ],
+    "sha256_lf": {
+      "model/dsge/__init__.py": "01b7e48e2008200ca51cb4b4b7407fe55316c959d90c3c5f3deb03ac3ca26cfb",
+      "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+      "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+      "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+      "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+      "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+      "model/dsge/shock_audit.py": "e6c64ac9dc3710b6d316782f600cac43cd1a4d97b1b52885c668efb257f0576c",
+      "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+      "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+      "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+      "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+      "scripts/lc_phase1/higher_order.py": "1920f8ae24edac69ce67e38f7631fd1988ea7cc501369a872060f8cf74a23ed1",
+      "scripts/lc_phase1/higher_order_design.json": "2722425f70accc142fd753fd6586abfca655882297577e98322682774ae5ce9d",
+      "scripts/lc_phase1/check_higher_order.py": "06d56e8d8433927f10908f44a9a453fe7901800007ffc5460dbe44f7543ef020"
+    },
+    "files": {
+      "0.001": {
+        "name": "policy_0.001.npz",
+        "sha256": "f15aa30b5545555dd63f6daddf486f40d9f2e2e72d8dd9e90808e4eccf61c8d8"
+      },
+      "0.01": {
+        "name": "policy_0.01.npz",
+        "sha256": "43d7b9b8bb9e251fce2659ceeafb532be3e697837fd8ae2383d2512d9fa19776"
+      }
+    },
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "model_fit_to_data": false,
+    "adjusted_after_saving": false
+  },
+  "checks": {
+    "0.001": {
+      "innovation_scale": 0.001,
+      "n": 2839,
+      "failed": 0,
+      "domain": 0,
+      "spectral_radius": 0.9999999106886992,
+      "first_failed_path_month": {},
+      "raw_threshold": 1e-08,
+      "raw_gate": true,
+      "positive_slacks": true,
+      "sampled_gate": true,
+      "conditions": 431,
+      "peak": 3.587330432708313e-11,
+      "worst": "E35.bond_euler_F",
+      "minimum": {
+        "investment": 0.019742855633219567,
+        "production": 0.21770425749451913,
+        "consumption": 0.0019946275065854456,
+        "capacity_slack": 0.46308892585876876,
+        "inventory_gap": 0.03068703268456041,
+        "debt_slack": 0.39762235404245894,
+        "collateral_slack": 0.19294665619305013,
+        "net_worth": 0.19948075456447587,
+        "successor_wealth": 0.19945587971280876,
+        "variance": 2.634250294637419e-08
+      },
+      "groups": {
+        "axis": {
+          "n": 35,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 8.558709296835332e-13
+        },
+        "old_box": {
+          "n": 64,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 5.127009927718973e-13
+        },
+        "fresh_box": {
+          "n": 128,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 1.2576606422953773e-12
+        },
+        "linear_z_omega": {
+          "n": 35,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 3.398392678377604e-13
+        },
+        "linear_z_m": {
+          "n": 35,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 1.602051824534101e-13
+        },
+        "linear_z_pj": {
+          "n": 35,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 8.558709296835332e-13
+        },
+        "linear_z_kappa": {
+          "n": 35,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 1.432187701766452e-14
+        },
+        "old_path": {
+          "n": 120,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 1.4173995310784449e-11
+        },
+        "fresh_path": {
+          "n": 560,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 3.587330432708313e-11
+        },
+        "child": {
+          "n": 1792,
+          "failed": 0,
+          "domain": 0,
+          "max_abs": 1.431044172051088e-11
+        }
+      },
+      "anchor": {
+        "group": "axis",
+        "seed": -1,
+        "period": 0,
+        "child": -1,
+        "passed": true,
+        "failed_domain": false,
+        "max_abs": 1.432187701766452e-14,
+        "worst": "E35.bond_euler_WID[1]",
+        "Q": 0.21820716496320527,
+        "J": 0.021026887902070707,
+        "P": 0.5563785668491505,
+        "F": 0.5563786472388604,
+        "C": 0.08728285363855136,
+        "K_e": 0.6853145939303089,
+        "H_I": 0.13568280327353555,
+        "H_D": -0.09473111233145305,
+        "H_F": -0.040951690942082494,
+        "EP": 0.5563786416356029,
+        "premium": -5.6032575246334204e-09,
+        "var_P": 2.650565627096013e-08
+      },
+      "sampled_conditions_only": true,
+      "empirical_parameters_estimated": false,
+      "invariant_domain_proved": false,
+      "stationary_solution_claimed": false,
+      "policy_sha256": "f15aa30b5545555dd63f6daddf486f40d9f2e2e72d8dd9e90808e4eccf61c8d8",
+      "output_sha256": {
+        "cases.csv": "bb1af61a9fbd6c820afa9a1ca8b209a26f06be341b6743a68d9e3cd3da16481b",
+        "failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "largest_conditions": {
+        "E35.bond_euler_F": 3.587330432708313e-11,
+        "E35.bond_euler_WID[1]": 7.279954417072076e-12,
+        "E38.final_resources_redundant_audit": 3.777478330135864e-12,
+        "E33.budget_F": 3.6075345930474366e-12,
+        "E34.labor_supply": 3.0753177782116836e-12,
+        "E14.mature_envelope": 2.5555113580821853e-12,
+        "E14.ramp_envelope_1": 2.297273482554374e-12,
+        "E16.investment.dual_violation": 2.0581869542013465e-12,
+        "E14.ramp_envelope_0": 2.0460855232329322e-12,
+        "E15.construction_envelope_1": 1.9803048090238917e-12,
+        "E15.construction_envelope_0": 1.945277272596968e-12,
+        "E09.production_foc": 1.7641443861293737e-12,
+        "E27.premium_decomposition_redundant_audit": 5.494599263871673e-13,
+        "E22.futures_I": 5.441393795507614e-13,
+        "E22.futures_F_subgradient": 5.439857006690751e-13,
+        "E22.futures_D": 5.439831256889155e-13,
+        "E35.bond_euler_WID[2]": 2.2926105458509483e-13,
+        "E37.CES_price_index": 2.2470914018413168e-13,
+        "E35.bond_euler_WID[0]": 2.2015722578316854e-13,
+        "E37.zero_profit_redundant_audit": 1.6964207816272392e-13
+      }
+    },
+    "0.01": {
+      "innovation_scale": 0.01,
+      "n": 2839,
+      "failed": 2823,
+      "domain": 0,
+      "spectral_radius": 0.9999912674200018,
+      "first_failed_path_month": {
+        "71126": 0,
+        "2026121602": 0,
+        "2026121603": 0,
+        "2026121604": 0,
+        "2026121605": 0,
+        "2026121606": 0,
+        "2026121607": 0,
+        "2026121608": 0,
+        "2026121609": 0,
+        "2026121610": 0,
+        "2026121611": 0,
+        "2026121612": 0,
+        "2026121613": 0,
+        "2026121614": 0,
+        "2026121615": 0,
+        "2026121616": 0,
+        "2026121617": 0
+      },
+      "raw_threshold": 1e-08,
+      "raw_gate": false,
+      "positive_slacks": true,
+      "sampled_gate": false,
+      "conditions": 431,
+      "peak": 3.4581196485250487e-06,
+      "worst": "E35.bond_euler_F",
+      "minimum": {
+        "investment": 0.007984302015451859,
+        "production": 0.21317017905471083,
+        "consumption": 0.0019458831758070593,
+        "capacity_slack": 0.4276856462256927,
+        "inventory_gap": 0.027230421171905883,
+        "debt_slack": 0.3770610374852911,
+        "collateral_slack": 0.1884533747414268,
+        "net_worth": 0.19478256022202922,
+        "successor_wealth": 0.19453816344540417,
+        "variance": 2.4918127944393323e-06
+      },
+      "groups": {
+        "axis": {
+          "n": 35,
+          "failed": 32,
+          "domain": 0,
+          "max_abs": 8.64093867569693e-08
+        },
+        "old_box": {
+          "n": 64,
+          "failed": 62,
+          "domain": 0,
+          "max_abs": 5.945318415356837e-08
+        },
+        "fresh_box": {
+          "n": 128,
+          "failed": 127,
+          "domain": 0,
+          "max_abs": 1.2838836238593387e-07
+        },
+        "linear_z_omega": {
+          "n": 35,
+          "failed": 35,
+          "domain": 0,
+          "max_abs": 3.200660658730925e-08
+        },
+        "linear_z_m": {
+          "n": 35,
+          "failed": 35,
+          "domain": 0,
+          "max_abs": 1.7425660692182987e-08
+        },
+        "linear_z_pj": {
+          "n": 35,
+          "failed": 35,
+          "domain": 0,
+          "max_abs": 8.514886495891716e-08
+        },
+        "linear_z_kappa": {
+          "n": 35,
+          "failed": 35,
+          "domain": 0,
+          "max_abs": 1.4000792414314844e-08
+        },
+        "old_path": {
+          "n": 120,
+          "failed": 120,
+          "domain": 0,
+          "max_abs": 1.3985150130180202e-06
+        },
+        "fresh_path": {
+          "n": 560,
+          "failed": 560,
+          "domain": 0,
+          "max_abs": 3.4581196485250487e-06
+        },
+        "child": {
+          "n": 1792,
+          "failed": 1782,
+          "domain": 0,
+          "max_abs": 1.3942706348357703e-06
+        }
+      },
+      "anchor": {
+        "group": "axis",
+        "seed": -1,
+        "period": 0,
+        "child": -1,
+        "passed": false,
+        "failed_domain": false,
+        "max_abs": 1.4000791970225634e-08,
+        "worst": "E35.bond_euler_WID[1]",
+        "Q": 0.21820503465314184,
+        "J": 0.020840703283390903,
+        "P": 0.5563777892487153,
+        "F": 0.5563858263009631,
+        "C": 0.08728077758570116,
+        "K_e": 0.6853145939303089,
+        "H_I": 0.13566448145189652,
+        "H_D": -0.09471488371776483,
+        "H_F": -0.04094959773413169,
+        "EP": 0.5563852659493724,
+        "premium": -5.603515906837941e-07,
+        "var_P": 2.6506925991471735e-06
+      },
+      "sampled_conditions_only": true,
+      "empirical_parameters_estimated": false,
+      "invariant_domain_proved": false,
+      "stationary_solution_claimed": false,
+      "policy_sha256": "43d7b9b8bb9e251fce2659ceeafb532be3e697837fd8ae2383d2512d9fa19776",
+      "output_sha256": {
+        "cases.csv": "5c67d41222216dc9236adefb514de44baeee5b9d2efe5bfcea38d4472f485e0e",
+        "failures.jsonl": "0f5a313309268013e2ce0175a797b510bccfadf79313020b4009d961c5794de5"
+      },
+      "largest_conditions": {
+        "E35.bond_euler_F": 3.4581196485250487e-06,
+        "E35.bond_euler_WID[1]": 6.717009812806651e-07,
+        "E38.final_resources_redundant_audit": 3.6010493549565314e-07,
+        "E33.budget_F": 3.442325227030865e-07,
+        "E34.labor_supply": 2.931944256268082e-07,
+        "E14.mature_envelope": 2.3119927122783324e-07,
+        "E14.ramp_envelope_1": 2.058191762577266e-07,
+        "E14.ramp_envelope_0": 1.8917887267821953e-07,
+        "E16.investment.dual_violation": 1.8766780213175238e-07,
+        "E15.construction_envelope_1": 1.80477916389421e-07,
+        "E15.construction_envelope_0": 1.780274945795135e-07,
+        "E09.production_foc": 1.7383374451007683e-07,
+        "E27.premium_decomposition_redundant_audit": 5.271214054001763e-08,
+        "E22.futures_I": 5.233173201062754e-08,
+        "E22.futures_F_subgradient": 5.219076842531353e-08,
+        "E22.futures_D": 5.218810644508527e-08,
+        "E37.CES_price_index": 2.1059416988045143e-08,
+        "E23.procurement_foc": 1.7938318430451715e-08,
+        "E35.bond_euler_WID[2]": 1.658018711214737e-08,
+        "E37.zero_profit_redundant_audit": 1.587241249545457e-08
+      }
+    }
+  },
+  "alternate": {
+    "radius": 1.37,
+    "points": 16,
+    "directions": 31,
+    "seed": 2026121619,
+    "reduced_1": 1.7565773095980991e-13,
+    "reduced_2": 2.2165923935845638e-15,
+    "reduced_3": 1.3199635603772786e-15,
+    "reduced_4": 2.702152610565537e-15,
+    "portfolio_2": 4.481513793023916e-14,
+    "portfolio_3": 1.8274517107340134e-14,
+    "portfolio_4": 3.1873476060495155e-14,
+    "portfolio_5": 6.127780307874065e-14
+  },
+  "scope": "Positive risk, finite sampled numerical diagnostics only. All sixteen branches use exactly the same stored state rule as current choices.",
+  "assumptions": [
+    "Fixed zero-inventory branch, other constraints slack and checked.",
+    "The deterministic anchor uses leading risky holdings. Old path uses original seed with new policy.",
+    "Directional polynomial coefficients use analytic continuation for derivatives. Actual validation uses the physical kernel only.",
+    "The old log-affine candidate and all published failures are unchanged."
+  ],
+  "commands": [
+    "python scripts/lc_phase1/higher_order.py --out local/lc_q4/policies",
+    "python scripts/lc_phase1/check_higher_order.py --frozen local/lc_q4/policies --out local/lc_q4/validation",
+    "python scripts/lc_phase1/verify_expansion.py --folder local/lc_q4"
+  ],
+  "verifier_sha256_lf": "b1a98727934162272c6177385f64e677a77488aeb6181c3aa9e873ec664d6909",
+  "repository_primary_inputs": "scripts/lc_phase1/model_inputs.json",
+  "old_results_updated": false,
+  "additional_private_data_used": false,
+  "earnings_or_forecast_claimed": false
+}

@@ -297,6 +297,13 @@
     "firm_lot_check": "python scripts/lc_phase1/firm_lots.py",
     "proxy_link_sensitivity": "docs/validation/lc_phase1_link_20261216.json",
     "proxy_link_replay": "python scripts/lc_phase1/price_link.py --synthetic local/phase1_synthetic --out local/phase1_link",
+    "separate_fourth_order_policy": {
+      "record": "docs/validation/lc_phase1_expansion_20261216.json",
+      "scale_0.001_finite_sample_passed": true,
+      "scale_0.01_default_passed": false,
+      "historical_failure_replaced": false,
+      "global_equilibrium_claimed": false
+    },
     "authorized_local_build": "python scripts/lc_phase1/book_main.py --out local/phase1.xlsx",
     "equations_changed": false,
     "parameter_defaults_changed": false,

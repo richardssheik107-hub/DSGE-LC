@@ -1,0 +1,75 @@
+{
+  "model": "LC_DSGE_EQCHAIN_20261126",
+  "anchor_commit": "e9f9d84b470a77db5ab4a34ef87471bbdaa80718",
+  "purpose": "First-stage numerical diagnostic. Original equations, parameter file and historical failed projection preserved.",
+  "branch": "I=0, slack for other constraints, validate inequalities from original evaluator",
+  "L": 3,
+  "ramp_weights": [
+    0.45,
+    0.8
+  ],
+  "kernel": "four independent symmetric signs, full enumeration",
+  "innovation_scales": [
+    0.001,
+    0.01
+  ],
+  "primary_scale": 0.001,
+  "original_abs_tolerance": 1e-8,
+  "spectral_radius_limit": 1.00002,
+  "original_probes": {
+    "center": "deterministic anchor and leading zero-risk holdings",
+    "axis_radius": 1,
+    "n_held": 64,
+    "uniform_half_width": 0.5,
+    "held_seed": 20261126,
+    "path_months": 120,
+    "path_seed": 71126,
+    "linear_irf_months": 35,
+    "all_4_entrances": true
+  },
+  "fresh": {
+    "holdout_seed": 2026121601,
+    "holdout_size": 128,
+    "uniform_half_width": 1,
+    "random_path_seeds": [
+      2026121602,
+      2026121603,
+      2026121604,
+      2026121605,
+      2026121606,
+      2026121607,
+      2026121608,
+      2026121609,
+      2026121610,
+      2026121611,
+      2026121612,
+      2026121613,
+      2026121614,
+      2026121615,
+      2026121616,
+      2026121617
+    ],
+    "months": 35,
+    "checkpoint_indices": [
+      0,
+      1,
+      5,
+      11,
+      17,
+      23,
+      34
+    ],
+    "include_all_16_successors_at_checkpoints": true
+  },
+  "development": {
+    "seed": 18321,
+    "months": 45,
+    "paths": 4,
+    "holdout_size": 48
+  },
+  "allow_per_state_correction": false,
+  "delete_or_resample_failures": false,
+  "empirical_estimation": false,
+  "gate": "Every specified current state, original 16 successors and prespecified extra successor states must pass at their stated scale. No replacements or acceptance by average.",
+  "scope": "Finite tested samples only. No global, stationary or empirical claim."
+}
