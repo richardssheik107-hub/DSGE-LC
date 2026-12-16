@@ -1,0 +1,41 @@
+{
+  "input_commit": "bff4cbbd46dbf410b08266150c40a62bb4674a81",
+  "floor_sensitivity": "Exploratory, motivated by first carry counts. Same reference dates only, no release-time claim. Require S*=a X+b I with constant a>=0, b>0. X=1, current or previous month production per day, separately. If q<=1 and even both favorably adjusted futures quotes lie below adjusted spot, I=0. Let H=max(S/X) in those rows and L=min(S/X) in all rows. Componentwise |S*-S|<=e S requires (1-e)H<=(1+e)L. Hence e>=max(0,(H-L)/(H+L)). Ignores other equilibrium restrictions. No new inventory technology. Dates and units are not proof of representativeness. Also report smallest lower bound when any one date may be removed.",
+  "equations": [
+    22,
+    24,
+    28,
+    35
+  ],
+  "last": "2025-09-30",
+  "signs": "I>0 implies P+g'(I)=alpha*F*(q-eta); g'>=0, 0<alpha<=1, eta>=0. Thus P<=qF is necessary. With I=0 the equality test does not apply.",
+  "test": "Conditional proxy stress only. Both price fields nominal, fixed quality and delivery bridge assumed. One-period real futures payoff, daily settlement and surveyed stocks can differ. Neither equality nor an arbitrage claim follows from passing the one-sided test.",
+  "prior_inputs": "Last strictly earlier weekly smelter stock and warrant count separately, not added. Prior reference date is not proof of prior release or ownership. Neither equals model end-of-period I.",
+  "discount": "No loss, no marginal cost and no borrowing wedge give the most favorable carry for any given q. Use q=1 and a nominal proxy (1+y/100)^(-days/365) at last strictly earlier daily 3M sovereign yield. Neither is the observed real pricing kernel.",
+  "break_even": "Allow both nominal quotes to adjust by up to e of their own levels, independently. Required adjustment e_min=max(0,(P-qF)/(P+qF)). Positive minimum is conditional on the price and inventory bridge. No change to the equilibrium.",
+  "price_error_bps": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    500
+  ],
+  "additional_window": [
+    25,
+    35
+  ],
+  "scope": "All 41 existing rows, also distinct contract-dates, then all contract-days 25 to 35 calendar days before tenth-trading-day expiry proxy within original cutoff. Expose overlap and incomplete last month. Pricing conventions kept separate. Descriptive counts only, no IID assumption.",
+  "quality": "Keep every flag. Separate close and settlement. Common clean set excludes zero-missing date and outside-range observations. Include an all-observed sensitivity and reasons. Independent repetition of a field is not independent data lineage.",
+  "options_sha256": "4163b3b21f97f854bdc437e90e10502e9ec3137e89db886b77cd47acacecf32a",
+  "option_role": "Check repeated underlying fields only. Never use option prices, position, exercise, margins or post-cutoff quotes as model data.",
+  "fields": {
+    "UnderlyingSettlePrice": "settlement_price",
+    "UnderlyingClosePrice": "close_price",
+    "UnderlyingVolume": "volume",
+    "UnderlyingPosition": "open_interest",
+    "UnderlyingHighPrice": "high_price",
+    "UnderlyingLowPrice": "low_price",
+    "UnderlyingOpenPrice": "open_price"
+  }
+}

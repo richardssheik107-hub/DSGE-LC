@@ -1,0 +1,497 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5"
+  },
+  "fixed_floor_sensitivity": {
+    "same_date_rows": 35,
+    "contract_count": 21,
+    "bounds": {
+      "tonnes": {
+        "0": {
+          "forced_zero": 21,
+          "min_relative_error": 0.287641,
+          "lower_bound_after_any_one_deletion": 0.275274
+        },
+        "25": {
+          "forced_zero": 16,
+          "min_relative_error": 0.287508,
+          "lower_bound_after_any_one_deletion": 0.274819
+        },
+        "50": {
+          "forced_zero": 13,
+          "min_relative_error": 0.287508,
+          "lower_bound_after_any_one_deletion": 0.274819
+        },
+        "100": {
+          "forced_zero": 4,
+          "min_relative_error": 0.287508,
+          "lower_bound_after_any_one_deletion": 0.218745
+        },
+        "200": {
+          "forced_zero": 2,
+          "min_relative_error": 0.287508,
+          "lower_bound_after_any_one_deletion": 0.218745
+        },
+        "500": {
+          "forced_zero": 0,
+          "min_relative_error": 0.0,
+          "lower_bound_after_any_one_deletion": 0.0
+        }
+      },
+      "days_current_output": {
+        "0": {
+          "forced_zero": 21,
+          "min_relative_error": 0.440208,
+          "lower_bound_after_any_one_deletion": 0.401113
+        },
+        "25": {
+          "forced_zero": 16,
+          "min_relative_error": 0.440208,
+          "lower_bound_after_any_one_deletion": 0.401113
+        },
+        "50": {
+          "forced_zero": 13,
+          "min_relative_error": 0.440208,
+          "lower_bound_after_any_one_deletion": 0.401113
+        },
+        "100": {
+          "forced_zero": 4,
+          "min_relative_error": 0.440208,
+          "lower_bound_after_any_one_deletion": 0.390798
+        },
+        "200": {
+          "forced_zero": 2,
+          "min_relative_error": 0.440208,
+          "lower_bound_after_any_one_deletion": 0.390798
+        },
+        "500": {
+          "forced_zero": 0,
+          "min_relative_error": 0.0,
+          "lower_bound_after_any_one_deletion": 0.0
+        }
+      },
+      "days_previous_output": {
+        "0": {
+          "forced_zero": 21,
+          "min_relative_error": 0.428154,
+          "lower_bound_after_any_one_deletion": 0.407363
+        },
+        "25": {
+          "forced_zero": 16,
+          "min_relative_error": 0.428154,
+          "lower_bound_after_any_one_deletion": 0.407363
+        },
+        "50": {
+          "forced_zero": 13,
+          "min_relative_error": 0.428154,
+          "lower_bound_after_any_one_deletion": 0.393747
+        },
+        "100": {
+          "forced_zero": 4,
+          "min_relative_error": 0.428154,
+          "lower_bound_after_any_one_deletion": 0.393244
+        },
+        "200": {
+          "forced_zero": 2,
+          "min_relative_error": 0.393244,
+          "lower_bound_after_any_one_deletion": 0.36838
+        },
+        "500": {
+          "forced_zero": 0,
+          "min_relative_error": 0.0,
+          "lower_bound_after_any_one_deletion": 0.0
+        }
+      }
+    }
+  },
+  "options": {
+    "contracts": 21,
+    "days": 216,
+    "first": "2024-11-15",
+    "last": "2025-09-30",
+    "contract_days": 2315,
+    "multiple_versions": 0,
+    "missing_futures": 0,
+    "all_fields_identical": 2315,
+    "field_differences": {
+      "settlement_price": 0,
+      "close_price": 0,
+      "volume": 0,
+      "open_interest": 0,
+      "high_price": 0,
+      "low_price": 0,
+      "open_price": 0
+    },
+    "original_pairs_seen": 0,
+    "range_flags_repeated": 2,
+    "eligible_as_official_exchange_validation": false,
+    "file_rows": 218528,
+    "rows_through_cutoff": 193372,
+    "excluded_after_cutoff": 25156
+  },
+  "last": "2025-09-30",
+  "fixed_missing": "LC2403 30d, original start or spot missing, not replaced",
+  "fixed_methods": {
+    "10th": {
+      "n": 21,
+      "dates": 21,
+      "contracts": 21,
+      "positive_prior_smelter": 21,
+      "positive_prior_receipts": 21,
+      "max_stock_age_days": 15,
+      "max_yield_age_days": 3,
+      "discounts": {
+        "unit": {
+          "n_comparable": 21,
+          "close_only_test": 14,
+          "settle_only_test": 12,
+          "incompatible_under_both": {
+            "0": 12,
+            "25": 10,
+            "50": 10,
+            "100": 6,
+            "200": 3,
+            "500": 0
+          },
+          "distinct_contracts_with_any_incompatibility": 12,
+          "with_positive_prior_receipts": 12,
+          "with_prior_survey_at_most_week_old": 11,
+          "sign_disagreement": 2,
+          "one_month_contracts_all_dates_incompatible": 12
+        },
+        "prior": {
+          "n_comparable": 21,
+          "close_only_test": 15,
+          "settle_only_test": 12,
+          "incompatible_under_both": {
+            "0": 12,
+            "25": 11,
+            "50": 10,
+            "100": 6,
+            "200": 3,
+            "500": 0
+          },
+          "distinct_contracts_with_any_incompatibility": 12,
+          "with_positive_prior_receipts": 12,
+          "with_prior_survey_at_most_week_old": 11,
+          "sign_disagreement": 3,
+          "one_month_contracts_all_dates_incompatible": 12
+        }
+      }
+    },
+    "30d": {
+      "n": 20,
+      "dates": 20,
+      "contracts": 20,
+      "positive_prior_smelter": 20,
+      "positive_prior_receipts": 20,
+      "max_stock_age_days": 7,
+      "max_yield_age_days": 3,
+      "discounts": {
+        "unit": {
+          "n_comparable": 20,
+          "close_only_test": 11,
+          "settle_only_test": 12,
+          "incompatible_under_both": {
+            "0": 11,
+            "25": 11,
+            "50": 10,
+            "100": 4,
+            "200": 1,
+            "500": 0
+          },
+          "distinct_contracts_with_any_incompatibility": 11,
+          "with_positive_prior_receipts": 11,
+          "with_prior_survey_at_most_week_old": 11,
+          "sign_disagreement": 1,
+          "one_month_contracts_all_dates_incompatible": 11
+        },
+        "prior": {
+          "n_comparable": 20,
+          "close_only_test": 12,
+          "settle_only_test": 14,
+          "incompatible_under_both": {
+            "0": 12,
+            "25": 11,
+            "50": 10,
+            "100": 5,
+            "200": 1,
+            "500": 0
+          },
+          "distinct_contracts_with_any_incompatibility": 12,
+          "with_positive_prior_receipts": 12,
+          "with_prior_survey_at_most_week_old": 12,
+          "sign_disagreement": 2,
+          "one_month_contracts_all_dates_incompatible": 12
+        }
+      }
+    }
+  },
+  "fixed_rows": {
+    "n": 41,
+    "dates": 39,
+    "contracts": 21,
+    "positive_prior_smelter": 41,
+    "positive_prior_receipts": 41,
+    "max_stock_age_days": 15,
+    "max_yield_age_days": 3,
+    "discounts": {
+      "unit": {
+        "n_comparable": 41,
+        "close_only_test": 25,
+        "settle_only_test": 24,
+        "incompatible_under_both": {
+          "0": 23,
+          "25": 21,
+          "50": 20,
+          "100": 10,
+          "200": 4,
+          "500": 0
+        },
+        "distinct_contracts_with_any_incompatibility": 13,
+        "with_positive_prior_receipts": 23,
+        "with_prior_survey_at_most_week_old": 22,
+        "sign_disagreement": 3,
+        "one_month_contracts_all_dates_incompatible": 11
+      },
+      "prior": {
+        "n_comparable": 41,
+        "close_only_test": 27,
+        "settle_only_test": 26,
+        "incompatible_under_both": {
+          "0": 24,
+          "25": 22,
+          "50": 20,
+          "100": 11,
+          "200": 4,
+          "500": 0
+        },
+        "distinct_contracts_with_any_incompatibility": 13,
+        "with_positive_prior_receipts": 24,
+        "with_prior_survey_at_most_week_old": 23,
+        "sign_disagreement": 5,
+        "one_month_contracts_all_dates_incompatible": 12
+      }
+    }
+  },
+  "distinct_fixed": {
+    "n": 39,
+    "dates": 39,
+    "contracts": 21,
+    "positive_prior_smelter": 39,
+    "positive_prior_receipts": 39,
+    "max_stock_age_days": 15,
+    "max_yield_age_days": 3,
+    "discounts": {
+      "unit": {
+        "n_comparable": 39,
+        "close_only_test": 23,
+        "settle_only_test": 22,
+        "incompatible_under_both": {
+          "0": 21,
+          "25": 19,
+          "50": 18,
+          "100": 9,
+          "200": 3,
+          "500": 0
+        },
+        "distinct_contracts_with_any_incompatibility": 13,
+        "with_positive_prior_receipts": 21,
+        "with_prior_survey_at_most_week_old": 20,
+        "sign_disagreement": 3,
+        "one_month_contracts_all_dates_incompatible": 11
+      },
+      "prior": {
+        "n_comparable": 39,
+        "close_only_test": 25,
+        "settle_only_test": 24,
+        "incompatible_under_both": {
+          "0": 22,
+          "25": 20,
+          "50": 18,
+          "100": 10,
+          "200": 3,
+          "500": 0
+        },
+        "distinct_contracts_with_any_incompatibility": 13,
+        "with_positive_prior_receipts": 22,
+        "with_prior_survey_at_most_week_old": 21,
+        "sign_disagreement": 5,
+        "one_month_contracts_all_dates_incompatible": 12
+      }
+    }
+  },
+  "fixed_strict_basis_flips": 2,
+  "band_overlapping_original": 34,
+  "band_missing_bars": 0,
+  "band_flags": {
+    "in_range": 164,
+    "zero_missing": 1,
+    "outside_range": 1
+  },
+  "band_available": {
+    "n": 166,
+    "dates": 166,
+    "contracts": 22,
+    "positive_prior_smelter": 166,
+    "positive_prior_receipts": 166,
+    "max_stock_age_days": 14,
+    "max_yield_age_days": 4,
+    "discounts": {
+      "unit": {
+        "n_comparable": 165,
+        "close_only_test": 104,
+        "settle_only_test": 102,
+        "incompatible_under_both": {
+          "0": 99,
+          "25": 84,
+          "50": 71,
+          "100": 36,
+          "200": 9,
+          "500": 1
+        },
+        "distinct_contracts_with_any_incompatibility": 17,
+        "with_positive_prior_receipts": 99,
+        "with_prior_survey_at_most_week_old": 98,
+        "sign_disagreement": 8,
+        "one_month_contracts_all_dates_incompatible": 9
+      },
+      "prior": {
+        "n_comparable": 165,
+        "close_only_test": 109,
+        "settle_only_test": 107,
+        "incompatible_under_both": {
+          "0": 101,
+          "25": 89,
+          "50": 75,
+          "100": 38,
+          "200": 9,
+          "500": 1
+        },
+        "distinct_contracts_with_any_incompatibility": 17,
+        "with_positive_prior_receipts": 101,
+        "with_prior_survey_at_most_week_old": 100,
+        "sign_disagreement": 14,
+        "one_month_contracts_all_dates_incompatible": 9
+      }
+    }
+  },
+  "band_clean": {
+    "n": 164,
+    "dates": 164,
+    "contracts": 22,
+    "positive_prior_smelter": 164,
+    "positive_prior_receipts": 164,
+    "max_stock_age_days": 14,
+    "max_yield_age_days": 4,
+    "discounts": {
+      "unit": {
+        "n_comparable": 164,
+        "close_only_test": 104,
+        "settle_only_test": 102,
+        "incompatible_under_both": {
+          "0": 99,
+          "25": 84,
+          "50": 71,
+          "100": 36,
+          "200": 9,
+          "500": 1
+        },
+        "distinct_contracts_with_any_incompatibility": 17,
+        "with_positive_prior_receipts": 99,
+        "with_prior_survey_at_most_week_old": 98,
+        "sign_disagreement": 8,
+        "one_month_contracts_all_dates_incompatible": 9
+      },
+      "prior": {
+        "n_comparable": 164,
+        "close_only_test": 109,
+        "settle_only_test": 107,
+        "incompatible_under_both": {
+          "0": 101,
+          "25": 89,
+          "50": 75,
+          "100": 38,
+          "200": 9,
+          "500": 1
+        },
+        "distinct_contracts_with_any_incompatibility": 17,
+        "with_positive_prior_receipts": 101,
+        "with_prior_survey_at_most_week_old": 100,
+        "sign_disagreement": 14,
+        "one_month_contracts_all_dates_incompatible": 9
+      }
+    }
+  },
+  "clean_in_sample_expiry": {
+    "n": 156,
+    "dates": 156,
+    "contracts": 21,
+    "positive_prior_smelter": 156,
+    "positive_prior_receipts": 156,
+    "max_stock_age_days": 14,
+    "max_yield_age_days": 4,
+    "discounts": {
+      "unit": {
+        "n_comparable": 156,
+        "close_only_test": 98,
+        "settle_only_test": 95,
+        "incompatible_under_both": {
+          "0": 93,
+          "25": 80,
+          "50": 70,
+          "100": 36,
+          "200": 9,
+          "500": 1
+        },
+        "distinct_contracts_with_any_incompatibility": 16,
+        "with_positive_prior_receipts": 93,
+        "with_prior_survey_at_most_week_old": 92,
+        "sign_disagreement": 7,
+        "one_month_contracts_all_dates_incompatible": 9
+      },
+      "prior": {
+        "n_comparable": 156,
+        "close_only_test": 103,
+        "settle_only_test": 100,
+        "incompatible_under_both": {
+          "0": 95,
+          "25": 85,
+          "50": 73,
+          "100": 38,
+          "200": 9,
+          "500": 1
+        },
+        "distinct_contracts_with_any_incompatibility": 16,
+        "with_positive_prior_receipts": 95,
+        "with_prior_survey_at_most_week_old": 94,
+        "sign_disagreement": 13,
+        "one_month_contracts_all_dates_incompatible": 9
+      }
+    }
+  },
+  "sensitivity_to_cleaning": {
+    "missing_close_only_count": 1,
+    "all_close_below_spot": 104,
+    "clean_close_below_spot": 104
+  },
+  "interpretation": "A failure is conditional on privately owned positive discretionary I and a like-for-like payoff. Passing the lower bound does not verify the model. Cannot use total stocks or warrants as direct I, identify convenience yield or interpret F-P as a premium.",
+  "official_exchange_history_verified": false,
+  "model_rejected": false,
+  "structural_parameters_estimated": false,
+  "local_replay": "python -m scripts.lc_evidence.carry --home HOME --rates DAILY_3M_CSV --options CMO_CSV --out NEW",
+  "local_sha256": {
+    "标的逐合约核验.csv": "7be082acc7c38b23e8374a7078058cd62476f25461b2d74e54a83ccfe88a5d36",
+    "固定日配对.csv": "197415c0f99c94f55b061ddfad8f804bb8c73c1abba2ff89e7c5f88a9a005c6a",
+    "全部期限窗口.csv": "ec84057f396893a094ffb09ceaafccf5c97722d9fa48cfa033fc873062f168c6",
+    "同日库存与周转量.csv": "2cf9494f66b19cebdbf7c12c01d49f10e74c65b59cdd3c222dbdcfed964b705c"
+  }
+}
