@@ -281,6 +281,13 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "research_evidence_20261216": {
+    "projection": {
+      "audit": "docs/validation/lc_evidence_projection_20261216.json",
+      "portable": "python -m scripts.lc_evidence.projection",
+      "local": "python -m scripts.lc_evidence.projection --frozen S7 --stress STRESS --charts CHARTS --policy CANDIDATE --out NEW",
+      "scope": "Exploratory fixed-state numerical comparisons only. Common sign kernel, no chart switching or market fit.",
+      "build": "python -m scripts.lc_evidence.collocate --frozen S7 --out CANDIDATE"
+    },
     "sensitivity": {
       "audit": "docs/validation/lc_evidence_sensitivity_20261216.json",
       "portable": "python -m scripts.lc_evidence.sensitivity",

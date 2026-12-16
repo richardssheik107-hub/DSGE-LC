@@ -1,0 +1,222 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794"
+  },
+  "design": {
+    "base": "a04e88700f7908584405684d566baf662145d998",
+    "source_policy": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+    "candidate": "R7C",
+    "rational_digest": "4fa3c71a449c89f9510fa3356370e4ca2ecd78c5e16363f7191383207ec651e4",
+    "offset_digest": "1af918a2c7e603b12e53f65c58c92de62f291fd1090f658b7278116c9ec33792",
+    "design": "Numerical exploration only. Zero-risk redistributions move calculation centers on the same anchor manifold. Four separate order-seven expansions at I-to-D offsets are compared using a common set of old S7 states. Never switch centers across branches or choose the best at each state.",
+    "centers": {
+      "I_m160": -0.16,
+      "I_m080": -0.08,
+      "I_p080": 0.08,
+      "I_p160": 0.16
+    },
+    "scope": "Original constant-tight stress histories at h=0,8,...64,68. These exploratory states were inspected during development. Also check the common anchor and each numerical center. No new histories or acceptance claim here.",
+    "months": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      68
+    ],
+    "tolerance": 1e-08,
+    "settlement": 1e-12,
+    "chosen": "R7C is a test candidate. Consumption denominators for I, D, F use powers 1, 3, 5. For the order-eight constant a single anchor Newton step uses power 7. Other powers and owner sets were explored on old points. Keep the original, a raw rational map, and the corrected map separate. The anchor is the only collocation point. Test unseen random seeds separately.",
+    "configuration": "All asset, calibration and regime constraints, all four signs, and every original equation are unchanged. Only the numerical approximation changes. No current-only root solution. Do not use the new rule in estimates."
+  },
+  "policy": {
+    "sha256_lf": {
+      "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+      "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+      "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+      "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+      "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+      "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+      "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+      "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+      "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5"
+    },
+    "parent": {
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406"
+      },
+      "original": "132b2ac2127baaba751b41ec5e4eb709e747f6feaa763638124f00b76ea0d5e0",
+      "rational": "4fa3c71a449c89f9510fa3356370e4ca2ecd78c5e16363f7191383207ec651e4",
+      "orders": [
+        7,
+        6
+      ],
+      "consumption_rows": [
+        8,
+        9,
+        10
+      ],
+      "powers": [
+        1,
+        3,
+        5
+      ],
+      "settlement_steps": 2,
+      "expanded_at_positive_scale": 0.01,
+      "training": false,
+      "changed_economic_inputs": false,
+      "coefficient_gap": 4.748678460544421e-20,
+      "odd_risk_max": 0.0
+    },
+    "offset_sha256": "1af918a2c7e603b12e53f65c58c92de62f291fd1090f658b7278116c9ec33792",
+    "steps": 1,
+    "power": 7,
+    "jacobian_steps": [
+      1e-16,
+      1e-20
+    ],
+    "anchor_maximum_raw": 5.773159728050814e-15,
+    "anchor_settlement": 6.454391058077769e-21,
+    "training_histories": 0,
+    "online_corrections": false,
+    "scope": "Numerical projection at fixed scale and one anchor. Original economic parameters and market clearing retained. Domain checked externally.",
+    "anchor_scaled_before": 6.699616170477738e-10,
+    "anchor_scaled_after": 7.612019813313917e-15,
+    "relative_jacobian": 1.5882262245930064e-15,
+    "condition": 34082.260430815426,
+    "step_size": 3.3611800591867256e-08,
+    "linear_step_residual": 4.265150033476549e-25
+  },
+  "charts": {
+    "I_m160": {
+      "coefficients": "a9c1b413dfa3953d6a0f522a5594f99619259c15605fecac5c4304db25b3f3de",
+      "details": "0ccab78df5edb2a8a7bc70c5015e1991ad81926d9fa23874beef8da1d855e32d"
+    },
+    "I_m080": {
+      "coefficients": "21f483c0c02f4d606ec9f56d1ffc772b7a5a8fb1996777192c26fb8dbf0752b6",
+      "details": "068d2d8d6514eea9866ffabdcee4eac561b153fba9467e1967529b2b530c99a8"
+    },
+    "I_p080": {
+      "coefficients": "f94ff4148418d2765f06e8b2513546f23d0b27c9036ea9792d00a991c087a221",
+      "details": "b36aa88da0b1fd6cc88fe81dbd944b0d77e07ae4944bf06e94dc70620eeb7ea7"
+    },
+    "I_p160": {
+      "coefficients": "cbf8d5c183c625410b5bf2f0726bc559cace7c37ef7223b23e879963b67bbcab",
+      "details": "c474079f0cb6b1c32016d296dfd84787f6789a90bc1d30d4b65b683f458be432"
+    }
+  },
+  "profiles": {
+    "S7": {
+      "n": 80,
+      "passed": 26,
+      "domain_failures": 0,
+      "max_raw_when_defined": 0.00017021661476745997,
+      "max_settlement": 2.583211422546583e-16,
+      "own_center": 5.459082075276456e-10,
+      "common_anchor": 5.459082075276456e-10,
+      "max_simultaneous_gap": 0.0,
+      "terminal_passes": 0
+    },
+    "R7": {
+      "n": 80,
+      "passed": 68,
+      "domain_failures": 0,
+      "max_raw_when_defined": 8.886716749922918e-06,
+      "max_settlement": 4.406752740493403e-16,
+      "own_center": 6.63262000877296e-10,
+      "common_anchor": 6.63262000877296e-10,
+      "max_simultaneous_gap": 1.734723475976807e-18,
+      "terminal_passes": 6
+    },
+    "R7C": {
+      "n": 80,
+      "passed": 67,
+      "domain_failures": 0,
+      "max_raw_when_defined": 7.661285975513188e-06,
+      "max_settlement": 4.218986271453673e-16,
+      "own_center": 5.773159728050814e-15,
+      "common_anchor": 5.773159728050814e-15,
+      "max_simultaneous_gap": 3.469446951953614e-18,
+      "terminal_passes": 5
+    },
+    "I_m160": {
+      "n": 80,
+      "passed": 0,
+      "domain_failures": 28,
+      "max_raw_when_defined": 0.9827374565181691,
+      "max_settlement": 0.22977065513896677,
+      "own_center": 4.137387894509459e-06,
+      "common_anchor": 0.09144379797759816,
+      "max_simultaneous_gap": 2.7755575615628914e-17,
+      "terminal_passes": 0
+    },
+    "I_m080": {
+      "n": 80,
+      "passed": 5,
+      "domain_failures": 0,
+      "max_raw_when_defined": 0.001477000936921491,
+      "max_settlement": 1.350979050851464e-13,
+      "own_center": 1.2559464024342049e-08,
+      "common_anchor": 3.9015344943660324e-07,
+      "max_simultaneous_gap": 0.0,
+      "terminal_passes": 0
+    },
+    "I_p080": {
+      "n": 80,
+      "passed": 34,
+      "domain_failures": 0,
+      "max_raw_when_defined": 0.0004020017670157694,
+      "max_settlement": 4.789502128232925e-16,
+      "own_center": 6.599853996647198e-11,
+      "common_anchor": 1.5031135225385128e-09,
+      "max_simultaneous_gap": 0.0,
+      "terminal_passes": 2
+    },
+    "I_p160": {
+      "n": 80,
+      "passed": 12,
+      "domain_failures": 0,
+      "max_raw_when_defined": 0.000615329514632279,
+      "max_settlement": 6.43762820828897e-16,
+      "own_center": 1.3460788039765248e-11,
+      "common_anchor": 7.39874908894933e-07,
+      "max_simultaneous_gap": 1.3322676295501878e-15,
+      "terminal_passes": 2
+    }
+  },
+  "validation_claim": false,
+  "economic_inputs_changed": false,
+  "policy_selector": false,
+  "in_sample_only": true,
+  "construction": [
+    "python -m scripts.lc_evidence.chart_build --id 0 VALUE 0 --out CHARTS/NAME (each entry in centers)",
+    "python -m scripts.lc_evidence.collocate --frozen S7 --out CANDIDATE",
+    "python -m scripts.lc_evidence.projection --frozen S7 --stress STRESS --charts CHARTS --policy CANDIDATE --out NEW"
+  ],
+  "local_sha256": {
+    "共同状态.csv": "b4e80c37b38f712654e2dcd5b7b2d7c341032ca5b28e7083686324964a4db672"
+  }
+}
