@@ -1,0 +1,33 @@
+{
+  "first": "2022-11",
+  "last": "2025-09",
+  "source": "https://yield.chinabond.com.cn/cbweb-czb-web/czb/bzcxsmDown?locale=cn_ZH",
+  "description": "Use official curve data for nominal annual percentage yields. Preserve every reported reference date, including weekend dates, without equating them to trading days or inferring publication times. Monthly mean is for reconciliation. Last reported date is the comparator. No zero-coupon or one-month yield is inferred.",
+  "tenors": {
+    "3M": [
+      "threeMonth",
+      3
+    ],
+    "6M": [
+      "sixMonth",
+      6
+    ],
+    "1Y": [
+      "oneYear",
+      12
+    ]
+  },
+  "conventions": [
+    "annual_effective",
+    "simple_prorata"
+  ],
+  "gross": "Treat yield percent y as an illustrative effective annual rate or pro-rate simply over n months. Neither convention reconstructs prices of individual bonds. Use only approximations to a horizon-n nominal gross return.",
+  "deflators": {
+    "flat": "Illustrative zero inflation.",
+    "lag12": "Observed compound monthly CPI change over the previous 12 months through month t-1, repeated as a constant monthly factor. Verify actual releases before the last yield date. Hypothetical extrapolation, not a direct measure of expected inflation.",
+    "realized": "Ex post realized CPI change from t to t+n. Keep missing tails, no use of post-window CPI. Include base-link and forecast limitations."
+  },
+  "equivalent": "b_t=(CPI_factor/NominalGross)^(1/n). Display the equally weighted geometric mean over all eligible dates including b>=1 and mark nonpositive real rates. A horizon-equivalent discount scenario is not the one-period pricing kernel. No term premia, tax, real-time trading claims or preference estimates.",
+  "comparison": "Upper discounted services T=beta^L/[1-beta(1-delta)] with immediate full ramp. The most favorable marginal investment equals the lower average cost proxy. Report thresholds for positive wage plus net additions. Use actual route utilization upper envelope or the limiting u to 1 from below. Show both nu=2 and the favorable limit nu to infinity. No regime switching.",
+  "clock": "For the timing screens use only 2022 July and October reviews to first tested product in 2023 December, 17 or 14 months. They are elapsed lags, not identified construction durations. Use post_q3 equal-month operating window. Retain both project scales and denominators. Exclude no observed dates for fit."
+}

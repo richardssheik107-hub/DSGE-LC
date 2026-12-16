@@ -281,6 +281,12 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "research_evidence_20261216": {
+    "rates": {
+      "audit": "docs/validation/lc_evidence_rates_20261216.json",
+      "portable": "python -m scripts.lc_evidence.rates",
+      "local": "python -m scripts.lc_evidence.rates --sources CHINABOND --bridge BRIDGE --out NEW",
+      "scope": "Reconstruct calendar-matched government term yields from original files. Compare implied unit-consistent discount scenarios without changing beta."
+    },
     "joint_input": {
       "audit": "docs/validation/lc_evidence_joint_input_20261216.json",
       "portable": "python -m scripts.lc_evidence.joint_input",
