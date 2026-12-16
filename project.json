@@ -294,6 +294,16 @@
     "build_interactive_review": "python scripts/lc_phase1/review.py --out local/phase1_review.html",
     "release_calendar": "docs/validation/lc_phase1_calendar_20261216.json",
     "public_cutoff_check": "python scripts/lc_phase1/release_clock.py",
+    "mofcom_weekly_chemicals": {
+      "source": "references/lc_phase1_mofcom_20261216.json",
+      "record": "docs/validation/lc_phase1_mofcom_20261216.json",
+      "check": "python scripts/lc_phase1/mofcom_inputs.py",
+      "fresh_replay": "python scripts/lc_phase1/mofcom_inputs.py --fetch --originals local/weekly_raw --out local/weekly_checked",
+      "window": ["2022-11", "2025-09"],
+      "fridays_per_chemical": 152,
+      "known_first_publication_dates": 0,
+      "replaces_plant_costs": false
+    },
     "observed_endpoints": {
       "record": "docs/validation/lc_phase1_endpoint_audit_20261216.json",
       "check": "python scripts/lc_phase1/endpoint.py",
