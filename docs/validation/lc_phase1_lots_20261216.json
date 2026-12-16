@@ -1,0 +1,70 @@
+{
+  "scope": "Three public company cases. One tolling lot. COGS, impairment and finished-product orders separated.",
+  "prior_commit": "751af80b5a591ad10ed6ce47417ba25d4138aa5e",
+  "registry": "references/lc_phase1_lots_20261216.json",
+  "public_check": "python scripts/lc_phase1/firm_lots.py",
+  "local_run": "python scripts/lc_phase1/firm_lots.py --originals local/lots/pdf --out local/lots/check",
+  "local_input": "Use each registry key as the filename with .pdf. Verify original bytes before extraction.",
+  "software": {
+    "python": "3.11.9",
+    "pdfplumber": "0.11.10",
+    "pdftotext": "pdftotext version 24.04.0"
+  },
+  "arithmetic": {
+    "files": 5,
+    "pages": 19,
+    "distinct_cases": 3,
+    "processed_lots": 1,
+    "procurement_months_to_arrival": 3,
+    "gross_ore_ratio": "9.446516",
+    "ore_arithmetic_yuan_t": "95409.81",
+    "fee_from_total_yuan_t": "42931.01",
+    "fee_rounding_difference_yuan": 1030,
+    "fee_half_step_yuan": 5095,
+    "sum_only_yuan_t": "138340.82",
+    "difference_from_swap_yuan_t": "6440.82",
+    "quote_to_delivery_months": [
+      [
+        2,
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "cogs_parts_less_total_wan": "0.01",
+    "cogs_ex_contract_loss_wan": "89605.68",
+    "inbound_charges_wan": "2313.63",
+    "actual_unit_resource_cost": null,
+    "industry_calibration": false,
+    "direct_monthly_observations_added": 0,
+    "commercial_series_published": false
+  },
+  "originals_check": {
+    "verified_pages": 19,
+    "matched_quotes": true,
+    "reference_rounded_as_printed": true,
+    "purchase_differs_from_reference_beyond_unit_rounding": true,
+    "equivalent_ore_grade_available": false,
+    "actual_consumption_matched": false
+  },
+  "flags": [
+    "same transaction across three filings",
+    "dry basis and lithium grade unknown for the processed ore",
+    "contract and arrival months differ",
+    "processing fee includes an unknown service component",
+    "no inference of a general pricing lag",
+    "no mapping from finished-product price to ore price",
+    "COGS includes a provision for undelivered material",
+    "unprocessed inventory is not consumption"
+  ],
+  "sha256_lf": {
+    "references/lc_phase1_lots_20261216.json": "858afa01d21f39a636c1c3c9bb8611c45043314c5e571e8d3027418b31bc5c19",
+    "scripts/lc_phase1/firm_lots.py": "e661d2799c3e87362a8185399876af8fee68d9165e706a24a75989a119c26c2a"
+  },
+  "local_output_sha256": {
+    "成品采购合同.csv": "2df360082661471539ae628532042de10ead40890b23c6d242f54e392665815e",
+    "披露原页核对.csv": "adda6f2db6f88b1340673067c5f896a4c3041b1fb34a085f61cd6e291d3b6c2c",
+    "矿石加工及费用口径.csv": "41189af1d1681ddeec1ccb68828197d6dfb5fa82e0623e5f9c0536b8e97f3e08"
+  }
+}
