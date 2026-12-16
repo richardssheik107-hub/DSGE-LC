@@ -281,6 +281,14 @@
   },
   "current_progress_document": "docs/23_data_integration_progress_20261210.md",
   "operating_cost_phase1": {
+    "sichuan_acid": {
+      "registry": "references/lc_phase1_sichuan_acid_20261216.json",
+      "audit": "docs/validation/lc_phase1_sichuan_acid_20261216.json",
+      "public_check": "python scripts/lc_phase1/sichuan_acid.py",
+      "local_replay": "python scripts/lc_phase1/sichuan_acid.py --raw ARCHIVE/原件 --out NEW_DIR",
+      "scope": "69 monthly Sichuan price observations of 98% sulfuric acid. Keep published rates and changes in levels separate, especially January 2025.",
+      "dependencies": "beautifulsoup4, Poppler pdftotext"
+    },
     "trade_extra": {
       "registry": "references/lc_phase1_trade_extra_20261216.json",
       "audit": "docs/validation/lc_phase1_trade_extra_20261216.json",
