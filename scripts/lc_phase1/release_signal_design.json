@@ -1,0 +1,169 @@
+{
+  "model": "LC_DSGE_EQCHAIN_20261126",
+  "reference_commit": "8b658042f7c8baa1c7807f1b4ed9bfbc08bd4550",
+  "purpose": "Information timing in the public L=3 linear diagnostic. The calendar and prior synthetic results were seen before this extension. No empirical fit.",
+  "window": [
+    "2022-11",
+    "2025-09"
+  ],
+  "targets": [
+    "e_m",
+    "z_m",
+    "adjust",
+    "load"
+  ],
+  "T": 35,
+  "L": 3,
+  "anchor": "L3_base_75_C40_s1000",
+  "sigma": 0.001,
+  "rho_m": 0.75,
+  "cutoffs": [
+    0,
+    5,
+    10,
+    15,
+    "next_end"
+  ],
+  "hold_days": [
+    0,
+    7
+  ],
+  "levels_error_sd": {
+    "P": 0.001,
+    "Q": 0.001,
+    "M": 0.001
+  },
+  "cost_loading": 1,
+  "price_feedback": 0,
+  "innovations": "Independent equally likely signs for four economic innovations. Independent Gaussian log level errors for P,Q,M. Missing values and published precision follow the calendar. No market values.",
+  "timestamp": "Use only reference months no later than target t, even for delayed evaluation. Use month-end, plus calendar days, or end of following month. Prior data arriving after cutoff remain hidden. Date-only timestamps include that entire day. Weekly sensitivity shifts only proxy dates.",
+  "measurement": "P and M are deflated log changes. R=P-M can be observed before CPI if both strict material baskets are complete. R is omitted when both components are already observed. U is integer percent at the anchored scale, verify a constant over all 35-period sign histories. Q changes are first-order percent changes; decimal precision refers to percentage points.",
+  "q_dates": "Only rates published strictly after month end enter rate-based designs. No partial-month flash treated as a completed quantity. Whole tonne levels in adjacent announcements and same-report Q or QU are continuous measurement comparisons with the same log level error.",
+  "comparison": "Legacy reproduces PQM_10bp with immediate P,Q and delayed M. No calibration of measurement precision or of the proxy relationship to actual data.",
+  "plans": [
+    [
+      "legacy",
+      "immediate",
+      "lag_M"
+    ],
+    [
+      "P",
+      "none",
+      "none"
+    ],
+    [
+      "PM",
+      "none",
+      "M"
+    ],
+    [
+      "PMR",
+      "none",
+      "MR"
+    ],
+    [
+      "PQ",
+      "Q_late",
+      "none"
+    ],
+    [
+      "PQM",
+      "Q_late",
+      "M"
+    ],
+    [
+      "PQ_round",
+      "printed",
+      "none"
+    ],
+    [
+      "PQM_round",
+      "printed",
+      "M"
+    ],
+    [
+      "PQM_round_R",
+      "printed",
+      "MR"
+    ],
+    [
+      "PQM_tonne",
+      "Q_tonne",
+      "M"
+    ],
+    [
+      "PQM_table",
+      "Q_table",
+      "M"
+    ],
+    [
+      "PQM_pair",
+      "QU",
+      "M"
+    ]
+  ],
+  "pairs": [
+    [
+      "PM",
+      "P"
+    ],
+    [
+      "PMR",
+      "PM"
+    ],
+    [
+      "PQM",
+      "PQ"
+    ],
+    [
+      "PQM_round",
+      "PQ_round"
+    ],
+    [
+      "PQM_round",
+      "PM"
+    ],
+    [
+      "PQM_round",
+      "PQM"
+    ],
+    [
+      "PQM_round_R",
+      "PQM_round"
+    ],
+    [
+      "PQM_tonne",
+      "PM"
+    ],
+    [
+      "PQM_table",
+      "PM"
+    ],
+    [
+      "PQM_pair",
+      "PM"
+    ]
+  ],
+  "projection": "Zero-intercept best linear predictor. Continuous rows use exact second moments. Rounded rows use simulation coefficients on independent design samples. No fitted policies. Report independent evaluation errors, including negative scores if present.",
+  "score": "1 - sum_t E(error_t^2) / sum_t E(target_t^2) over all t=1..34. Same denominator with and without current observations. MC standard errors use independent evaluation paths conditional on synthetic projection weights.",
+  "training_draws": [
+    12000,
+    48000
+  ],
+  "training_seeds": [
+    20261219,
+    20261220
+  ],
+  "evaluation_draws": 48000,
+  "evaluation_seed": 20261221,
+  "cutoffs_numeric": {
+    "standardized_eigen_ratio": 1e-12,
+    "legacy_gap": 1e-9,
+    "max_orthogonality": 1e-8,
+    "mc_se_checks": 7
+  },
+  "memory_batch": 4000,
+  "nonlinear_threshold": 1e-8,
+  "model_parameters_changed": false,
+  "empirical_estimation": false
+}

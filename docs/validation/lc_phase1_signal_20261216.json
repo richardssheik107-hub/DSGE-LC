@@ -1,0 +1,69 @@
+{
+  "source_commit": "8b658042f7c8baa1c7807f1b4ed9bfbc08bd4550",
+  "public_run": {
+    "design_sha256_lf": "bfc3d62e10626fba4a56cada93fc785f450a6ed3cc48ffef1c17f1d9107c22cf",
+    "model": "LC_DSGE_EQCHAIN_20261126",
+    "model_inputs": {
+      "centers/irf_mean.csv": "a40385e7f600d40ce1ff95842349cb555a35bd3a472a4ecac1f27595d1291883",
+      "diagnostics/局部扰动配置.csv": "d0b2c6675f4ed45f041309bc35baf043e423a9daaafb20139467c534a9ff25fb",
+      "diagnostics/成本冲击分离.csv": "ec8a378c0ba6e117d736149c5959f136e3b8b613af10c18245179a5af39e6254",
+      "diagnostics/synthetic_audit.json": "f917a3c4f020d165b6620810d16e345408318a8b724601aea72e545c402e5238"
+    },
+    "T": 35,
+    "target_dates": 34,
+    "evaluation_paths": 48000,
+    "engine": "L=3 local first-order responses and time-stamped observation masks",
+    "integer_utilization": {
+      "upper_pct": 32.12160267182965,
+      "lower_pct": 31.559278734847627,
+      "integer_pct": 32
+    },
+    "legacy_scores": {
+      "e_m": 0.08045767090390055,
+      "z_m": 0.24258380187699424,
+      "adjust": 0.1860614767210288,
+      "load": 0.2113666008199634
+    },
+    "max_legacy_gap": 3.885780586188048e-16,
+    "n_schedules": 66,
+    "n_scores": 264,
+    "n_contrasts": 200,
+    "n_month_rows": 2244,
+    "max_normal_equation_gap": 3.2699537522162814e-15,
+    "max_zero_columns": 0,
+    "max_check_vs_exact": 0.002035040260196519,
+    "max_short_fit_change": 0.0029296922087608257,
+    "max_alternate_fit_change": 0.0001601856931349177,
+    "max_conditional_mc_se": 0.0014097579493738052,
+    "sse_denominator": "Same 34 target dates and fixed initial state for all schedules",
+    "used_market_levels": false,
+    "estimated_industry_parameters": false,
+    "nonlinear_gate_passed": false
+  },
+  "prerequisites": [
+    "python -m pip install -r scripts/lc_phase1/requirements.txt",
+    "python scripts/lc_phase1/run_synthetic.py --out local/phase1_synthetic"
+  ],
+  "replay": "python scripts/lc_phase1/release_signal.py --synthetic local/phase1_synthetic --out local/phase1_signal",
+  "interpretation": "Expected squared loss relative to zero prediction, not estimated price variance shares. Day 0 omits current nominal prices until the CPI release. R uses cancellation of common CPI where observable.",
+  "caveats": "Earlier nominal information and revisions outside this inventory are unmodeled. No claim about real traders. No exchange of parameters or distributions. No industry calibration.",
+  "mc_scope": "Independent evaluation conditional on synthetic weights. Comparisons use paired simulations. Rare integer-percent signals can have negative finite-sample scores. All included.",
+  "negative_scores": 2,
+  "repeat_identical_outputs": 5,
+  "artifact_hashes": {
+    "audit.json": "40e5d2e595bcfe2cdebdf9d003dfb06d525242f609b45058786d305fe65ccf29",
+    "information_by_month.csv": "f206794ee8a14d109bda9fe9bc8f1a0694a9c4a78a14532bb813c6673ec1b4b8",
+    "paired_comparisons.csv": "8561ea0ec1a94e21bc026b4e5f22f859a7b0068643fce0bf047863f88be9f640",
+    "release_precision.csv": "fd684f77def73bfb29a9b3cd95fe3f0bc1260337d206a7e11a79be2ac487faf0",
+    "scores.csv": "d7ce5dabf387a5dab8639ce46a44dd15b33c05fb58e3bb58d73d6c8e6b8a2759"
+  },
+  "sha256_lf": {
+    "scripts/lc_phase1/release_signal.py": "81b2fa32aed3224a6705203028c9c9bf4530216caeeedf76260585fd2588354d",
+    "scripts/lc_phase1/release_signal_design.json": "bfc3d62e10626fba4a56cada93fc785f450a6ed3cc48ffef1c17f1d9107c22cf",
+    "docs/validation/lc_phase1_signal_scores_20261216.csv": "d7ce5dabf387a5dab8639ce46a44dd15b33c05fb58e3bb58d73d6c8e6b8a2759",
+    "docs/validation/lc_phase1_signal_comparisons_20261216.csv": "8561ea0ec1a94e21bc026b4e5f22f859a7b0068643fce0bf047863f88be9f640",
+    "docs/validation/lc_phase1_signal_precision_20261216.csv": "fd684f77def73bfb29a9b3cd95fe3f0bc1260337d206a7e11a79be2ac487faf0",
+    "scripts/lc_phase1/release_clock.py": "38d155febdc29005d2586722783145b06e5687f8d29d0f4497dfa470dbc06f96",
+    "references/lc_phase1_calendar_20261216.json": "3113c43059673e8cdfd629c4cc9ed32a62531d77de2f188f7da92ab5b349d58d"
+  }
+}
