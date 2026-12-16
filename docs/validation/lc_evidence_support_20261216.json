@@ -1,0 +1,501 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/support.py": "cebdb92070a9262e53b10bc5f733f9ada45d9cbc5d531d83c1fd416f25c77fc2",
+    "scripts/lc_evidence/support_scope.json": "201f7c0cf4d2da58d5a88e0e1f19bd2370cc2bda5ae1fb8e9ee91341e8c70642",
+    "scripts/lc_evidence/support_math.py": "c42c5f1287e4801b7092b506478e194bb41fe2454326fea44ef69b5153bd37a3",
+    "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+    "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "docs/22_calibration_observation_map_20261210.md": "a849209b816e89862b5a2ede4eabe0104f3008f143d588051b785f1b5c33a55a"
+  },
+  "design": {
+    "base": "a04e88700f7908584405684d566baf662145d998",
+    "design": "Retrospective compatibility screen. Observed dates and channels were inspected while designing it. Fixed finite linear response bank and the hypothetical measurement equation from recovery. Never fit structural parameters or infer actual innovations.",
+    "panels": [
+      "P",
+      "Q",
+      "B",
+      "M",
+      "PQ",
+      "PQB",
+      "PQBM"
+    ],
+    "cases": {
+      "reference": [
+        "cpi",
+        "Q_case"
+      ],
+      "nominal": [
+        "one",
+        "Q_case"
+      ],
+      "ppi": [
+        "ppi",
+        "Q_case"
+      ],
+      "original_output": [
+        "cpi",
+        "Q_book"
+      ],
+      "same_report": [
+        "cpi",
+        "Q_same"
+      ]
+    },
+    "proxies": "Changes in log battery-grade LC spot and reported LC tonnes. One rolling paired log F/P around the tenth of the month, not maturity-matched to one month. Changes in log arithmetic five-input proxy per tonne, not observed marginal non-labor costs. Month averages and individual quote days are distinct. Nominal and both deflators are scenarios.",
+    "errors": "Measurement normals are hypothetical. Distance t is the smallest common box in units of level noise sd under a relaxed continuous innovation box. The radius 3 is illustrative, not an empirical statistical threshold or a confidence level. A failure rules out only the joint assumptions including this scale, mapping, starting conditions and linearization. Synthetic scale unchanged.",
+    "radius": 3,
+    "initial_box": 1000,
+    "free": "The auxiliary starting offset enters normalized pre-innovation first state coordinates. Allow +/-1000 in each direction as an intentionally broad algebraic relaxation. Free intercepts per channel, then free calendar-month effects for each channel in changes or basis levels. This introduces neither new states nor new dynamics to the model.",
+    "numerics": "Primal repair via the full-row-rank noise map. Dual weights centered within each freely shifted group. Recheck the support function independently in the original units. No output of per-date observations, maximizing weights, vendor quotes or unobserved paths in public artifacts.",
+    "certificate_tolerance": 5e-05,
+    "drop_one": "For P and Q separately drop a single underlying log level with every adjacent change touching it, one level at a time. Do not report this as a preferred sample. The recorded baseline includes all dates. Missing Q_same levels drop only affected changes. No interpolation.",
+    "grid": "Apply the componentwise support inequalities to every rho,sigma pair on the pre-existing 11 by 9 synthetic grid at the known observation rule. No minimizer interpreted as a parameter estimate."
+  },
+  "loading_gap": 1.734723475976807e-18,
+  "maximum_certificate_gap": 4.064304448547773e-12,
+  "baseline": [
+    {
+      "case": "reference",
+      "panel": "P",
+      "mode": "fixed",
+      "n": 34,
+      "upper": 219.7841477,
+      "lower": 219.7841477,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "P",
+      "mode": "initial",
+      "n": 34,
+      "upper": 85.2576862,
+      "lower": 85.2576862,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "P",
+      "mode": "means",
+      "n": 34,
+      "upper": 67.6763817,
+      "lower": 67.6763817,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "P",
+      "mode": "season",
+      "n": 34,
+      "upper": 43.2244347,
+      "lower": 43.2244347,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "Q",
+      "mode": "fixed",
+      "n": 34,
+      "upper": 50.2576226,
+      "lower": 50.2576226,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "Q",
+      "mode": "initial",
+      "n": 34,
+      "upper": 35.832517,
+      "lower": 35.832517,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "Q",
+      "mode": "means",
+      "n": 34,
+      "upper": 23.3887252,
+      "lower": 23.3887252,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "Q",
+      "mode": "season",
+      "n": 34,
+      "upper": 10.5882254,
+      "lower": 10.5882254,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "B",
+      "mode": "fixed",
+      "n": 21,
+      "upper": 11.272002,
+      "lower": 11.272002,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "B",
+      "mode": "initial",
+      "n": 21,
+      "upper": 10.0943506,
+      "lower": 10.0943506,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "B",
+      "mode": "means",
+      "n": 21,
+      "upper": 9.5826859,
+      "lower": 9.5826859,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "B",
+      "mode": "season",
+      "n": 21,
+      "upper": 7.4004594,
+      "lower": 7.4004594,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "M",
+      "mode": "fixed",
+      "n": 27,
+      "upper": 43.3990875,
+      "lower": 43.3990875,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "M",
+      "mode": "initial",
+      "n": 27,
+      "upper": 15.8622027,
+      "lower": 15.8622027,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "M",
+      "mode": "means",
+      "n": 27,
+      "upper": 13.6596815,
+      "lower": 13.6596815,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "M",
+      "mode": "season",
+      "n": 27,
+      "upper": 9.9818177,
+      "lower": 9.9818177,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQ",
+      "mode": "fixed",
+      "n": 68,
+      "upper": 219.7841477,
+      "lower": 219.7841477,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQ",
+      "mode": "initial",
+      "n": 68,
+      "upper": 85.334528,
+      "lower": 85.334528,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQ",
+      "mode": "means",
+      "n": 68,
+      "upper": 67.8893249,
+      "lower": 67.8893249,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQ",
+      "mode": "season",
+      "n": 68,
+      "upper": 43.413323,
+      "lower": 43.413323,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQB",
+      "mode": "fixed",
+      "n": 89,
+      "upper": 219.7841477,
+      "lower": 219.7841477,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQB",
+      "mode": "initial",
+      "n": 89,
+      "upper": 85.334528,
+      "lower": 85.334528,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQB",
+      "mode": "means",
+      "n": 89,
+      "upper": 67.8893249,
+      "lower": 67.8893249,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQB",
+      "mode": "season",
+      "n": 89,
+      "upper": 43.413323,
+      "lower": 43.413323,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQBM",
+      "mode": "fixed",
+      "n": 116,
+      "upper": 219.7841477,
+      "lower": 219.7841477,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQBM",
+      "mode": "initial",
+      "n": 116,
+      "upper": 86.1751717,
+      "lower": 86.1751717,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQBM",
+      "mode": "means",
+      "n": 116,
+      "upper": 67.8893249,
+      "lower": 67.8893249,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    },
+    {
+      "case": "reference",
+      "panel": "PQBM",
+      "mode": "season",
+      "n": 116,
+      "upper": 43.4341723,
+      "lower": 43.4341723,
+      "gap": 0.0,
+      "residual": 0.0,
+      "orthogonal": 0.0
+    }
+  ],
+  "channels": {
+    "P": {
+      "fixed": {
+        "case": "reference",
+        "panel": "P",
+        "n": 34,
+        "without_noise": 31,
+        "outside_box": 23,
+        "worst": 48.1664502,
+        "median": 8.6613198
+      },
+      "outside_grid_range": [
+        23.0,
+        25.0
+      ],
+      "fixed_worst_grid_range": [
+        47.828661,
+        48.494131
+      ],
+      "season_cases_lower_range": [
+        42.913677,
+        43.728842
+      ],
+      "drop_one_level_lower_range": [
+        22.944253,
+        43.224435
+      ]
+    },
+    "Q": {
+      "fixed": {
+        "case": "reference",
+        "panel": "Q",
+        "n": 34,
+        "without_noise": 33,
+        "outside_box": 13,
+        "worst": 12.9495339,
+        "median": 2.2941219
+      },
+      "outside_grid_range": [
+        11.0,
+        13.0
+      ],
+      "fixed_worst_grid_range": [
+        12.817875,
+        13.071871
+      ],
+      "season_cases_lower_range": [
+        10.56823,
+        10.588225
+      ],
+      "drop_one_level_lower_range": [
+        6.923408,
+        10.588225
+      ]
+    },
+    "B": {
+      "fixed": {
+        "case": "reference",
+        "panel": "B",
+        "n": 21,
+        "without_noise": 15,
+        "outside_box": 8,
+        "worst": 11.272002,
+        "median": 2.0704061
+      },
+      "outside_grid_range": [
+        8.0,
+        9.0
+      ],
+      "fixed_worst_grid_range": [
+        10.983458,
+        11.66484
+      ],
+      "season_cases_lower_range": [
+        7.400459,
+        7.400459
+      ],
+      "drop_one_level_lower_range": null
+    },
+    "M": {
+      "fixed": {
+        "case": "reference",
+        "panel": "M",
+        "n": 27,
+        "without_noise": 21,
+        "outside_box": 9,
+        "worst": 9.1836647,
+        "median": 2.050065
+      },
+      "outside_grid_range": [
+        7.0,
+        10.0
+      ],
+      "fixed_worst_grid_range": [
+        8.707842,
+        9.753859
+      ],
+      "season_cases_lower_range": [
+        9.793937,
+        9.981818
+      ],
+      "drop_one_level_lower_range": null
+    }
+  },
+  "paired_days_to_expiry": [
+    21,
+    38
+  ],
+  "leave_one_level_checks": 70,
+  "grid_points": 99,
+  "linear_only": true,
+  "recovered_actual_shocks": false,
+  "estimated": false,
+  "economic_law_changed": false,
+  "interpretation": "Use as a diagnostic of the distance between synthetic and observed scales. A bound in units of assumed measurement noise is not an estimated observation error. It does not reject the economic equations or certify validity of large shocks. Only aggregate summaries leave the private directory.",
+  "local_sha256": {
+    "全路径上下界.csv": "8c952b2f98ae2017d85ac32748b2dea65432a73fc99349d9f354f11ed5567749",
+    "逐条包络汇总.csv": "8b56740493994a35d14a5b9d998eb94999b92d30decdf4d0ec8a2f5bbe48d3f7",
+    "剔除一个水平值.csv": "18d7975b878c039ceb7c151a7cb981fe1f5ff9fa2ae4a269855932bb7b5a3c97",
+    "合成网格包络.csv": "9cac35fdfa283a941dcba824adca4e00fcdc194883501e3dfbe0d7f1e4d29569",
+    "本地对偶权重与逐期半径.csv": "e9dde51de35fbae5e474c6b44410cd182248d79244e3097b90554fbe8fe93b3e"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "base": "a04e88700f7908584405684d566baf662145d998",
+  "design": "Retrospective compatibility screen. Observed dates and channels were inspected while designing it. Fixed finite linear response bank and the hypothetical measurement equation from recovery. Never fit structural parameters or infer actual innovations.",
+  "panels": [
+    "P",
+    "Q",
+    "B",
+    "M",
+    "PQ",
+    "PQB",
+    "PQBM"
+  ],
+  "cases": {
+    "reference": [
+      "cpi",
+      "Q_case"
+    ],
+    "nominal": [
+      "one",
+      "Q_case"
+    ],
+    "ppi": [
+      "ppi",
+      "Q_case"
+    ],
+    "original_output": [
+      "cpi",
+      "Q_book"
+    ],
+    "same_report": [
+      "cpi",
+      "Q_same"
+    ]
+  },
+  "proxies": "Changes in log battery-grade LC spot and reported LC tonnes. One rolling paired log F/P around the tenth of the month, not maturity-matched to one month. Changes in log arithmetic five-input proxy per tonne, not observed marginal non-labor costs. Month averages and individual quote days are distinct. Nominal and both deflators are scenarios.",
+  "errors": "Measurement normals are hypothetical. Distance t is the smallest common box in units of level noise sd under a relaxed continuous innovation box. The radius 3 is illustrative, not an empirical statistical threshold or a confidence level. A failure rules out only the joint assumptions including this scale, mapping, starting conditions and linearization. Synthetic scale unchanged.",
+  "radius": 3,
+  "initial_box": 1000,
+  "free": "The auxiliary starting offset enters normalized pre-innovation first state coordinates. Allow +/-1000 in each direction as an intentionally broad algebraic relaxation. Free intercepts per channel, then free calendar-month effects for each channel in changes or basis levels. This introduces neither new states nor new dynamics to the model.",
+  "numerics": "Primal repair via the full-row-rank noise map. Dual weights centered within each freely shifted group. Recheck the support function independently in the original units. No output of per-date observations, maximizing weights, vendor quotes or unobserved paths in public artifacts.",
+  "certificate_tolerance": 0.00005,
+  "drop_one": "For P and Q separately drop a single underlying log level with every adjacent change touching it, one level at a time. Do not report this as a preferred sample. The recorded baseline includes all dates. Missing Q_same levels drop only affected changes. No interpolation.",
+  "grid": "Apply the componentwise support inequalities to every rho,sigma pair on the pre-existing 11 by 9 synthetic grid at the known observation rule. No minimizer interpreted as a parameter estimate."
+}
