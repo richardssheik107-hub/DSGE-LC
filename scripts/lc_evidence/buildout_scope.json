@@ -1,0 +1,39 @@
+{
+  "parent": "c412c26b02fa91f8db273efc61c5015507a3cfcb",
+  "scope": "E09-E12 necessary physical conditions and project timing only. No parameter fit, new equilibrium, causal interpretation or change to defaults. All results conditional on mapping assumptions. Research calendar ends 2025-09.",
+  "monthly": "Month numbers ignore day within month. First full weight defines effective R. No unit ramp coefficient counted as a further ramp month. Trial and internally checked battery product are two separate proxies, not dates of commercial acceptance. Month of April still ramping in two records. Annual H1 and Q3 are distinct interpretations. Mid-year and transfer are not exact dates.",
+  "anjufirst": [
+    "2023-10",
+    "2023-12"
+  ],
+  "fullsets": {
+    "annual_H1": [
+      "2024-05",
+      "2024-06"
+    ],
+    "annual_Q3": [
+      "2024-07",
+      "2024-08",
+      "2024-09"
+    ]
+  },
+  "yx": "Conditional Yongxing March 2021 proxy start. Use prior two line first-service conventions, June still ramping, October full by end with 0/1 month slack. Check a common full-weight age, and separately each line. Do not pool routes. Common construction lag with staggered starts only conditional on the first line starting in March.",
+  "service": "E10-E12 one normalized start in month 0. Cumulate h=0,...,H-1 for H months. Free positive monotone pre-full weights in (0,1), report infimum/supremum. Include linear interpolation as a mathematical case only. Compare every period to actual next_state. No prices or outputs inferred.",
+  "horizons": [
+    12,
+    18,
+    24,
+    36
+  ],
+  "exit": [
+    "no_exit",
+    "mean_32y",
+    "mean_10y",
+    "mean_5y",
+    "synthetic"
+  ],
+  "company": "Table 5-33 includes subcontracting. Test 2022-24 only. 2022 nameplate held as old capacity with full replacement. Anju 20k design. 23k only an upper sensitivity for 2024, never backdate to 2023. Compute annual outside contribution necessary if self production cannot exceed available capacity. No assumption that the difference is measured subcontracting. Whole months and exact first-day ceiling separately. New cohort survives at 1-d per month. No old plant additions or unobserved overloading in this restricted diagnostic.",
+  "route": "Check against the exact 33 paired months in the frozen phase-one panel after the new report verification. Hold Q as printed, allow half a percentage point on observed utilization. K=Q/u is a conditional measurement. In monthly units only, deduct Anju 20k/12 from first service times monotone ramp times survival. Other capacity free to expand subject to survival. LP bounds on average pre-full weights in the closure, and test strict interior separately. No interpolation. Run full assumption with and without output bridge. Do not allow hypothetical nominal overrun to masquerade as measured tonnage.",
+  "bridge": "For 2023 and 2024 minimize one common proportional allowance over annual disclosed Q for production outside modelled limits, with a second test allowing a uniform annual extra amount. Report zero allowance feasibility, and where feasible minimize/maximize 2024 mean service weight. Examine separation by year. Also test linear ramp inside route bounds. Compare closed limits with constraints on open weights. No 2025 annual output in sample.",
+  "tolerance": 1e-7
+}
