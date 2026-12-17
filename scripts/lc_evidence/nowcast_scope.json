@@ -1,0 +1,43 @@
+{
+  "parent": "ac2132a3beec415d03fffa9453d2e86cdf1fb0c4",
+  "scope": "Historical pseudo-real-time monthly nowcast. First stored SMM announcement of national monthly LC output MoM in percentage points, not tonnage from revised adjacent levels. Fixed before scoring this round; historical data already inspected in earlier research, no untouched holdout or prospective validity.",
+  "calendar": [
+    "2023-12",
+    "2025-08"
+  ],
+  "primary": {
+    "quote": "10th",
+    "price": "close",
+    "regression": "ols",
+    "controls": "basic",
+    "initial": 12
+  },
+  "time": "Decision at start of next calendar day after the price date, conditional on finalized prices being available by then. Require strictly prior month announcement before the price date, target strictly later than decision day, and all training labels published before that decision. No orders or intraday claim. Require features in both arms. Do not substitute other days.",
+  "baseline": "Intercept, previous first-vintage MoM in pp, log nominal spot. Plus arm adds only log nominal next-contract futures over same-day spot. Standardize nonconstant columns within training only with population standard deviation. OLS with intercept. No fitting row removal even if adverse. Fewer than 6 usable training rows or rank deficiency stops fitting.",
+  "sensitivity": "Full factorial. 30d alternative keeps available pairs and reports missing. Use identical 9 test months where possible, training eligibility per quote. Month-end-unreleased subset and dual quote support shown separately, no month-end prices used. Calendar sensitivity adds log ratio of month lengths to both. Ridge minimizes sum squared errors plus 1 times squared standardized slopes, intercept free. Also report first 9 or 15 months as initial window, not optimized.",
+  "initial_months": [
+    9,
+    12,
+    15
+  ],
+  "quotes": [
+    "10th",
+    "30d"
+  ],
+  "prices": [
+    "close",
+    "settle"
+  ],
+  "regressions": [
+    "ols",
+    "ridge"
+  ],
+  "controls": [
+    "basic",
+    "calendar"
+  ],
+  "metrics": "Equal month MAE in pp; improvement=base-minus-added absolute error. Also RMSE, strict 3-way directional matches using a 1e-10 pp tie tolerance, wins/ties/losses, median paired improvement. Compare zero, previous, expanding mean and median. No iid significance or model selection.",
+  "influence": "Omit each evaluation month from scoring without refitting, then omit every paired observation in turn from training and scoring with fixed calendar without shifting scores. Separately remove an underlying first release as both target and next month's lagged input, no gap interpolation. Always keep primary results unchanged.",
+  "screen": "Only describe a robust incremental MAE gain if positive in primary, positive for settlement and matched 30-day prices, positive with calendar control and ridge, and positive for every single target and linked release omission in primary. Descriptive only. No selection of sign, sample, feature or penalty.",
+  "tol": 1e-10
+}
