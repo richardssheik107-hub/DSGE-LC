@@ -1,0 +1,58 @@
+{
+  "version": "20261216.1",
+  "anchor": "7af4ae0035b12f125b4825d3ae974f63ef85a454",
+  "purpose": "本地事后稳健性复核。先看过进口总量、主要来源及报价差异，后确定以下分解。保留全部月份并区分净货值与进口单位货值。不估计合同价或供给弹性，不改动 E01–E40。",
+  "windows": {
+    "un_full": [
+      "2020-01",
+      "2024-12"
+    ],
+    "common_lags": [
+      "2021-01",
+      "2024-12"
+    ],
+    "market_overlap": [
+      "2023-07",
+      "2024-12"
+    ],
+    "product_book": [
+      "2023-07",
+      "2025-08"
+    ]
+  },
+  "sources": {
+    "un_full": [
+      "un"
+    ],
+    "common_lags": [
+      "un",
+      "book"
+    ],
+    "market_overlap": [
+      "un",
+      "book"
+    ],
+    "product_book": [
+      "book"
+    ]
+  },
+  "grades": [
+    "battery",
+    "technical",
+    "last"
+  ],
+  "check_quantity": [
+    "netWgt",
+    "altQty"
+  ],
+  "primary_pair": [
+    152,
+    32
+  ],
+  "unit": "USD per t of China imports shifted to CNY using USD parity. Currency conversion is for statistics only. Domestic prices in CNY/t across observed days; no volume weighted invoice price.",
+  "timing": "All calendar months retained including revisions. Report all leave-one-out sensitivities and all full overlapping 12-month windows. No exclusions from the baseline. All 2020 fixed shares are ex post. No forecast.",
+  "decomposition": "For adjacent months use exact midpoint identities, first split USD price versus FX. For USD price split continuing origin price and mix changes around the world midpoint. Show all entry, exit and zero-quantity cells separately. Use both all origins and pooled Chile, Argentina, remainder. Also split USD fixed group endpoints using either order to probe sensitivity. Preserve world rounding as a separate change.",
+  "hull": "Holding reported within-origin CIF unit values fixed, allow all monthly import quantity for Chile and Argentina combined to move freely between them while holding all other partners unchanged. Next let three pooled shares vary freely. Test direct equality with observed quotes, then any one constant positive factor and the full domestic two-grade price and FX hull. Only a valuation diagnostic, no elasticity or causal interpretation.",
+  "quantities": "For the alternative kg quantity retain money in zero kg cells, never divide by zero. Group before converting to unit values or keep as unmatched contribution in unpooled changes. No truncation of small shipments. Partner 156 among imports is reported separately.",
+  "files": "Only local output. Public raw archive and previous hashed aggregates are prerequisites. Nothing transferred externally."
+}
