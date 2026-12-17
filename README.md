@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+**2026 年 12 月 17 日补采**　[新增资料与未得项](docs/26_lc_source_supplement_20261217.md) · [公开来源索引](references/lc_phase1_supplement_sources_20261217.csv)
+
+补充蓝科连续 15 季产销、两个月锂精矿候选记录及 39 个固定合约日的保证金依据，其中一个合约日的异口径证据单列。32 次工艺变化均可作同版核对。21 个主报价日前有 17 个能查到上月全部纯碱周环比，完整成本的历史可得性仍待核实。
+
 **2026 年 12 月 17 日**　[后续研究计划与分国别进口计价补充](docs/24_lc_research_plan_20261217.md) · [12 月 16 日机制与观测核验](scripts/lc_evidence/README.md)
 
 **[第一阶段核验结果](docs/25_lc_phase1_release_20261217.md)**　[字段字典](docs/validation/lc_phase1_fields_20261217.csv) · [复算记录](docs/validation/lc_evidence_phase1_20261217.json)
