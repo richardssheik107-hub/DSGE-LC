@@ -1,0 +1,32 @@
+{
+  "purpose": "Exploratory calendar check after seeing the primary results. No replacement of the five-input series. No new months outside the frozen calendar.",
+  "baseline": "2022-11 to 2025-09. Require both Q and U changes and all four lag changes at once.",
+  "signals": [
+    "full_book",
+    "full_ore",
+    "full_spot",
+    "spot_less_book"
+  ],
+  "targets": [
+    "Q",
+    "U",
+    "per_day",
+    "relative_total"
+  ],
+  "samples": [
+    "primary17",
+    "outside17",
+    "balanced",
+    "jan_may",
+    "jun_dec",
+    "single_lag1"
+  ],
+  "groups": "Show all samples. Single lag 1 uses all eligible route changes. Compare the disjoint complement with primary. Month groups subdivide balanced only. Also remove each outcome year in turn from balanced. Decompose cost covariance into within and between primary/complement.",
+  "units": "Delta logs of real monthly means except arithmetic change of (spot minus industry workbook cost) in 10000 CNY/t at Jan 2020 prices. Subtract log total growth from log route growth for relative_total. No imputation, no tuning and no causal claims.",
+  "lags": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

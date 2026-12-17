@@ -1,0 +1,64 @@
+{
+  "title": "Phase two. Retrospective same-route operating decisions. No structural fit, real-time forecast or causal identification.",
+  "parent": "f3276eabc032e3d66021897977e1d8cc87759f87",
+  "dates": [
+    "2022-11",
+    "2025-09"
+  ],
+  "lags": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "missing": "No interpolation. Require calendar adjacency. Base needs every lagged change, including both endpoints.",
+  "common_n": 17,
+  "nested_n": [
+    26,
+    23,
+    20,
+    17
+  ],
+  "unit": "Equal-weight calendar months. Annual exclusions use the outcome year. Calendar days are exposure only, not worked days.",
+  "source_pair": "Check both endpoints against one common report for each pair. Keep frozen levels. Validate same-report differences and report switches.",
+  "target": [
+    "dlog_spodumene_output",
+    "dlog_spodumene_utilization"
+  ],
+  "others": [
+    "dlog_spodumene_output_per_calendar_day",
+    "dlog_total_paired",
+    "dlog_mica_output",
+    "dlog_salt_output"
+  ],
+  "signal": "CPI-deflated Anju five-input bill, delta log. Compare changes in real price, real ore, and real non-ore subtotal; real P minus bill in 10000 base CNY/tonne (arithmetic differences). Never call the latter net profit.",
+  "metric": "Pearson, Spearman with average ranks, unconstrained intercept slope and opposite/same/tie counts. No iid p-values. Always report all lags and all failures.",
+  "sensitivity": [
+    "all available per lag",
+    "nested complete history",
+    "only same selected report",
+    "omit 2023-10",
+    "remove each target month",
+    "remove each year",
+    "remove each complete run",
+    "remove each source month across both endpoints and all candidate lags",
+    "within-run demeaning",
+    "net out the same-lag real spot change as descriptive check only",
+    "per calendar day output",
+    "national5",
+    "alternative5",
+    "last_friday5",
+    "sichuan4",
+    "ore",
+    "nonore",
+    "real spot",
+    "arithmetic change in real price less inputs",
+    "one and two month future-cost alignment using fully balanced common subset"
+  ],
+  "uncertainty": "Exact min/max OLS slope for dlog utilization assuming independent bounded +/-0.5 point errors on each printed monthly level. One value per month shared across adjacent differences.",
+  "screen": "Report a lag as a robust negative descriptive candidate only if negative and strictly most negative at the same lag for both outcomes, Pearson and Spearman, day-adjusted output and all alternative five-item bills, and stable to every single outcome deletion, full calendar-year and complete-run deletion. Separately report if negative slopes survive rounding and overlapping-month deletion. No lag is an identified delay.",
+  "ties": 1e-12,
+  "rounding_pp": 0.5,
+  "forecast": false,
+  "estimate": false
+}
