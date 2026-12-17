@@ -33,6 +33,8 @@
 
 ## 三　检查点
 
+12 月 17 日已提前完成第一项的版本、日期、合约和字段核验。[查看第一阶段结果与未决事项](25_lc_phase1_release_20261217.md)。下一项从锂辉石工艺的共同月份开始。
+
 |建议时段|工作|应交付的证据|
 |---|---|---|
 |12.19—12.25|数据版本与发布时间|35 个月对照、反转清单、期现合约及日期、数据字典、观测用途与限制|
@@ -50,12 +52,12 @@
 
 [核算程序](../scripts/lc_evidence/partner_check/reconcile.py)与[独立复核](../scripts/lc_evidence/partner_check/verify.py)读取[设计](../scripts/lc_evidence/partner_check/scope.json)。在有权读取原始材料的本机，将环境变量 `LC_HOME` 指向“研究复核”目录，保留原数据布局和完整 Git 历史。在仓库根目录运行以下命令。输出目录必须尚不存在。依赖 Python 3.11、NumPy、pandas、SciPy，验证程序须启用断言。
 
-~~~powershell
+```powershell
 $base = Join-Path $env:LC_HOME '实证准备_20261216'
 $out = Join-Path $base '分国别独立复算_新批次'
 python -B -X utf8 scripts/lc_evidence/partner_check/reconcile.py --repo . --base $base --out $out
 if ($LASTEXITCODE) { throw 'Reconciliation failed' }
 python -B -X utf8 -W error scripts/lc_evidence/partner_check/verify.py --base $base --out $out
-~~~
+```
 
 已存两次核算的八个产物逐字节一致，核对 480 个线性规划极值及 18 组不相容图。原汇总 SHA256 为 `91a8857375b9df586a801f902bc0a6af6ff58932e7fad4cd34e53c82beaafb8a`。公开库只保留方法和汇总，复算需要本地材料。

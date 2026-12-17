@@ -1,7 +1,7 @@
 {
   "project": "DSGE-LC",
   "model_id": "LC_DSGE_EQCHAIN_20261126",
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-17",
   "stage": "DATA_RECONCILIATION_AND_CALIBRATION_PREPARATION",
   "user_direction": "Build a full DSGE, with the group hog manuscript as primary structural reference; archive obsolete work.",
   "primary_reference_id": "HOG-REF",
@@ -40,6 +40,8 @@
     "docs/21_cost_proxy_preparation_20261210.md",
     "docs/22_calibration_observation_map_20261210.md",
     "docs/23_data_integration_progress_20261210.md",
+    "docs/24_lc_research_plan_20261217.md",
+    "docs/25_lc_phase1_release_20261217.md",
     "data/README.md",
     "results/cost_sensitivity_20261210/README.md",
     "reports/2026-12-11_weekly_dsge/README.md",
@@ -279,7 +281,21 @@
     "classification": "synthetic_anchor_parameter_sensitivity",
     "default_parameters_modified": false
   },
-  "current_progress_document": "docs/23_data_integration_progress_20261210.md",
+  "current_progress_document": "docs/25_lc_phase1_release_20261217.md",
+  "observation_release_20261217": {
+    "status": "OBSERVATION_AND_TIMING_RECONCILED_WITH_GAPS",
+    "plan": "docs/24_lc_research_plan_20261217.md",
+    "summary": "docs/validation/lc_evidence_phase1_20261217.json",
+    "dictionary": "docs/validation/lc_phase1_fields_20261217.csv",
+    "build": "scripts/lc_evidence/phase1_panel.py",
+    "verify": "scripts/lc_evidence/verify_phase1.py",
+    "verify_sha256_lf": "f6e6829dfa709c78ea246b5d19be63413fdda676c2d3c8d1dd3c2d0ebb2ec419",
+    "paired_private_replays": 2,
+    "complete_realtime_archive": false,
+    "private_rows_published": false,
+    "forecast_scored": false,
+    "next": "Compare same-process output and utilization with common-window retrospective inputs."
+  },
   "research_evidence_20261216": {
     "trade_dates": {
       "audit": "docs/validation/lc_evidence_trade_dates_20261216.json",
