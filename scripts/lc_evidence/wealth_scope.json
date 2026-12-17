@@ -1,0 +1,41 @@
+{
+  "base": "01158a5faf91ad4e3e9fc7e163f38925f03e6533",
+  "source": "R7C",
+  "target": "R7C-W",
+  "scope": "Post-development check. The old 16 directions, selected dates and transitions were used to develop the common projection. They do not count as independent evidence. The IID paths alone use independent whole-path sampling. All 16 one-step states at each visited date. Record every rejected point, continue if defined.",
+  "horizon": 69,
+  "per_seed": 64,
+  "iid": [
+    20261217801,
+    20261217802,
+    20261217803,
+    20261217804,
+    20261217805,
+    20261217806,
+    20261217807,
+    20261217808
+  ],
+  "turn": [
+    24,
+    36,
+    48,
+    60
+  ],
+  "turn_rule": "after the indicated number of constant innovations reverse all four signs through date 68",
+  "release": [
+    36,
+    48,
+    60,
+    65
+  ],
+  "suffix_seed": 20261217849,
+  "suffix_rule": "after the indicated constant prefix use 4 new random suffixes per direction. Do not count shared prefixes as independent paths.",
+  "children": "all 16 children of every h with at least one original R7C failure at that h in that direction, reached under R7C-W, including h=69 when applicable. Recheck their 16 successors.",
+  "fixed": "each exact old failed state, with the new policy on both legs",
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "check_every": 211,
+  "tolerance_changed": false,
+  "estimation": false,
+  "global": false
+}
