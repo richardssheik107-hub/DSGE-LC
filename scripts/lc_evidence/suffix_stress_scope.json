@@ -1,0 +1,15 @@
+{
+  "task": "LC_SUFFIX_STRESS_01. Post-failure arithmetic and support diagnostics. No training, changed decision, endogenous commitment experiment or statistical inference.",
+  "parent": "dd5af33dc7c75cf8a1a54cfa6022a49223b69266",
+  "known": "Existing stress records already show 140 raw failures on 24 constant-sign paths. The largest row entry is E35.I throughout, with E14/E15 co-violations. Seen signs, dates and marginal slacks. All pressure records plus failure and previous-point scalar support, same-history no-endowment comparisons. Separate from any random archive.",
+  "selection": "Rebuild the 7 x 16 constant or reverse groups from the independent three-date tree and verify design, 112 stress records and their hashes. No read of the pending path index or other draws. Dates h=3..68; h=1,2 from the tree, no shock at h=0. Reversal at h=35. Retain rejected and later defined visits. Reapply B on every archived current state for next-state and control comparisons. Independent original-equation replay at every failure, previous date, and same sign-date comparisons at zero opening. Deduplicate by arm, path, reporting date.",
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "scalar_match": 2e-12,
+  "decimal_match": 2e-14,
+  "digits": 60,
+  "precision": "17 separate frozen scalar evaluations per replay and the original full 431-entry checker. Audit settlement, controls, state transitions, primal slacks, consumption and denominator positivity. Recompute industry E35.I and all five E14/E15 values in decimal arithmetic using exact binary inputs. Decompose each continuation discrepancy into its algebraic bond residual term and the remaining normalized continuation term. No altered SDF or decision enters the evaluated residual.",
+  "support": "Geometric check on 13 active nonconstant projection coordinates, not a certified policy domain. Compare scalar visits against the two frozen fitting caches with 12,840 current nodes and separately the union with 8 distinct successor rows per node. Exclude pure post-fit comparison samples. Count coordinate range breaches. For each pair of axes inspect all hull facets and directly verify any strongest positive separation with dot products over the stored points. Positive gap implies outside this finite hull; lack of a witness inconclusive. Recheck the first breach of current-control bounds against matched zero opening, and report range of relevant slack/current consumption on all saved histories. No statistical cutoff.",
+  "supplement": "The worst failure was not separated in any coordinate pair from the union of training positions and successors. Supplement with a cutting-plane search over all 13 coordinates per current point and test every positive witness explicitly against the entire reference set. Reuse those same directions for child comparisons. Numerical nonseparation is inconclusive.",
+  "support_guard": 1e-7
+}

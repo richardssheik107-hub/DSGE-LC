@@ -1,0 +1,47 @@
+{
+  "model": "LC_DSGE_EQCHAIN_20261126",
+  "type": "Exploratory post hoc decomposition after observing shift sensitivity on the first six balanced replicates. No new shocks or selected survivors.",
+  "question": "Does the positive price-production covariance reflect a reproducible mean transition or dispersion around that transition?",
+  "source": "All seven audited B initial endowments. Use all 12 independent replicates of all 256 pairs of first innovations for each window. Halt on any failed random path in any arm. Report stress failures separately; do not mix stress and stratified draws.",
+  "definition": "Center first log differences within each history. Calculate mean sample covariance over paths. Estimate covariance over time of mean responses by all ordered products of distinct independent panels, never the same panel twice. Subtract for dispersion component. Equivalent to one half of the covariance of differences between independent histories. Divide contributions by the same total RMS scale; also report normalized dispersion using its own second moments. Compare matched arms, delete one whole panel at a time for simulation SE only.",
+  "reps": 12,
+  "arms": [
+    0,
+    0.154,
+    0.1545,
+    0.2,
+    0.25,
+    0.35,
+    0.5
+  ],
+  "windows": [
+    [
+      0,
+      34
+    ],
+    [
+      1,
+      35
+    ],
+    [
+      2,
+      36
+    ],
+    [
+      3,
+      37
+    ],
+    [
+      34,
+      68
+    ],
+    [
+      0,
+      68
+    ]
+  ],
+  "periods": 69,
+  "joint": "Re-use the two 35b windows [0,34) and [34,69), original sign, magnitude, ordering and quantity variance targets. Additionally count early-positive to late-negative cases and simultaneous late amplitude. All thresholds previously observed. No probability or significance test.",
+  "seed_note": "Unchanged streams of carry_suffix_scope. The two initial signs are integrated exactly. Only suffix Monte Carlo error is estimated.",
+  "limit": "Covariance of expected changes includes all equilibrium effects of the fixed starting state. It cannot be estimated from one historical trajectory without extra restrictions, and cannot identify the causal effect of storage."
+}

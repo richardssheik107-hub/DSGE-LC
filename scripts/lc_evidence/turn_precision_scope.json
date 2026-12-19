@@ -1,0 +1,51 @@
+{
+  "task": "LC_TURN_PRECISION_01. Post-failure local arithmetic diagnosis of the re-solved C handoff on event 1013. No new discovery, statistical test, training, changed state or repaired decision.",
+  "parent": "2bb50e8a27056ff9e58ac3e466f35130f4ee4cb8",
+  "known": "Two re-solved C histories, arm 5 at h68 and arm 6 at h67..68, have positive E35.I over 1e-8. B has already failed before the switch. Continue defined visits, preserving prefix failures. Comparisons on a rejected history are diagnostic only.",
+  "policy": {
+    "B": "36899a4b3b5465fe94d301355f8c2cf4c41d29ab1b89c49188791bd7eaf3a8bb",
+    "C": "a62d6ab82cd2176cb0525b6489390161a0aaca4b0243d806f83d871c635bad41"
+  },
+  "input": {
+    "B_freeze": "22f01103e6e546ddef4e796d323b1b8d906758a2235c096de9ac931c4c465f25",
+    "C_freeze": "c3ac84f3418036c5f90e62a2f33516cf79c2c661035882ffade473aa9bb5ce6a",
+    "C_training": "c60de70f33b47a6f3dda1aa18c18a73644cb5c662996f614457d8eaed0905474",
+    "B_tree": "31d6f71b164edff4510f051258492d03a98739fb7441376d791a8ade64679937",
+    "C_tree": "03a500f8aaa0261b75ddd5fda1379435641ef0d71c4da5d225c6bf1f59daa924",
+    "B_design": "f7c0723cff59648a726c0945ef4c118638a96755b20d25cc3ac7ce50077701df",
+    "C_design": "bef7b87dc3ab63d16cf8ff55a46f28b4636da3b3c0deeb0e22887243fd792674",
+    "tail": "e6c2488d8654011b43543e60073d4596a89d31ef330f2a4998af2355b14c4eb0",
+    "stress05_0_0005": "49a63237fb155cc399b9b5568265625c2d529af2d2ed5883abb92c6738e2542e",
+    "stress06_0_0005": "92d38194d870f85e9522284b46b9ad5fadcaee0d5aca2adc279a7347bc51cedb",
+    "switch05_0_1013": "c15fdd36ad4952c0b8ba71c4c50e6b4f1f49297687f78329e8eba8217d4c339e",
+    "switch06_0_1013": "ec7193100849607168c9d741e7e9109b7489876b8dd8fc31baee3290e5e025e2"
+  },
+  "event": 1013,
+  "seed": 202612202819,
+  "arms": [
+    5,
+    6
+  ],
+  "opening": [
+    0.35,
+    0.5
+  ],
+  "sign": 5,
+  "cut": 63,
+  "after": [
+    10,
+    13,
+    5,
+    14,
+    1
+  ],
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "scalar_match": 2e-12,
+  "decimal_match": 2e-14,
+  "digits": 60,
+  "replay": "No pending indices. Reconstruct the three realized controls per arm and policy, including all 16 one-step choices for each. Compare each frozen path from h3 through h68 to the C archive, B against its original fixed-sign prefix through h63. At h63..68 evaluate B and C from both sets of inherited states, using one and the same rule at each point and every successor. Recover signed E35.I policy/state effects by symmetric two-order differences. No change to either simulation.",
+  "precision": "At every observed C failure recompute from binary stored states and frozen binary coefficients, both price substitutions, C projection, budget and all 16 transitions, successor industry consumption and E35.I with 60 decimal digits. Report agreement and gate, no decision substitution.",
+  "geometry": "At C own h63..68 compare 13 active coordinates against the 19,000 derivative grid rows, also the union with their 8 represented successors. Report nearest distances and only direct support witnesses above 1e-7. No inferred certified domain.",
+  "support_guard": 1e-7
+}

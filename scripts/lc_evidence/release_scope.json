@@ -1,0 +1,64 @@
+{
+  "parent": "LC_DSGE_EQCHAIN_20261126",
+  "version": "B after the transition; replay the independently re-solved 34d endowment candidates at h0, no fitting or corrections in any future decision.",
+  "weights": "36899a4b3b5465fe94d301355f8c2cf4c41d29ab1b89c49188791bd7eaf3a8bb",
+  "known": "Prior first-step checks already seen. Five starts share 0, 1 and 2 percent. Centered 5 percent explicitly an additional comparison. Keep all 52 prior results and their failures in 34d. h=0 already known, use fresh paths only for extension.",
+  "draws": [
+    null,
+    3,
+    7,
+    11,
+    15
+  ],
+  "common": [
+    0,
+    0.01,
+    0.02
+  ],
+  "additional": [
+    0.05
+  ],
+  "H": 68,
+  "seeds": [
+    202612200801,
+    202612200802,
+    202612200803,
+    202612200804,
+    202612200805,
+    202612200806,
+    202612200807,
+    202612200808,
+    202612200809,
+    202612200810,
+    202612200811,
+    202612200812,
+    202612200813,
+    202612200814,
+    202612200815,
+    202612200816
+  ],
+  "per": 64,
+  "chunk": 8,
+  "stress": "16 runs holding each sign vector fixed for the full 68 dates; 16 with one full sign reversal after 34 dates. Not assigned uniform path probabilities. Check in addition to new random runs.",
+  "gate": "Individual comparisons must report every path and retained failure with original state, realized history and branch equations. Any failed visit in a comparison precludes presenting its results as accepted. Separate IID and extreme screens. No inferred historical shocks.",
+  "timing": "Initial inventory in monthly anchor production units before survival. Use identical future paths within controls and shocks. E22-E25 and all equations scored with all 16 branches via region_states.track and frozen 34d control. Measurements at h=0,1,2,3,5,11,23,35,47,59,68. Check if signs reverse. Raw levels, not industry forecasts.",
+  "panels": [
+    128,
+    512,
+    1024
+  ],
+  "report": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    11,
+    23,
+    35,
+    47,
+    59,
+    68
+  ],
+  "covariances": "Compare within path demeaned log P,log Q using 0..34, 1..35, 34..68 and 0..68. Use common draws. Never append random stocks to the original shock law. Decompose change in covariance using exact bilinear paired differences."
+}

@@ -1,0 +1,41 @@
+{
+  "base": "dd5af33dc7c75cf8a1a54cfa6022a49223b69266",
+  "stage": "40b. Exploratory sharpening after conditional storage and 38b. No equations, calibrations, tolerances or original outputs changed. The proof checks intervals of exact necessary conditions. All strict comparisons on bounds use rational arithmetic; floats display margins and check actual archived synthetic coordinates.",
+  "domain": "Same as pre_wealth_scope.json except lower output threshold. Include both inherited construction components, current early ramp and their transition links. Use the recorded states, not a prespecified investment path. All descendants obey the original budget, labor, bond and feasibility conditions with finite expected utility. As in 38b no historical supply ceiling, no overnight collateral relaxation, no missing successor.",
+  "Qmin": 0.4909,
+  "plant": {
+    "starts_min": 0.021,
+    "unfinished_min": 0.042
+  },
+  "bound": {
+    "T": 0.07023,
+    "H": 0.07109,
+    "steepness": 0.0138,
+    "worker": 0.7298,
+    "current_Q": 0.58,
+    "next_x": 0.58,
+    "next_worker": 1.78,
+    "spot": [
+      0.28,
+      0.82
+    ],
+    "current_discount_min": 0.7,
+    "current_C_max": 0.0475,
+    "safe_rate_price": [
+      1.6,
+      1.93
+    ],
+    "earlier_C_min": 0.37,
+    "omega": [
+      [
+        0.347,
+        0.3473
+      ],
+      [
+        0.3527,
+        0.353
+      ]
+    ]
+  },
+  "cuts": "All current x in [.19,.60] in intervals of .001 after a separate small-x proof. Current spot inside [.28,.82] in intervals of .005 after two global tail checks. Prior bond price in 66 closed intervals of width .005 per prior omega band. Endpoints may be shared. No implied branch probabilities. No claim about other asset assignments or policy extrapolation."
+}

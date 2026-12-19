@@ -1,0 +1,100 @@
+{
+  "scope": {
+    "base": "2bb50e8a27056ff9e58ac3e466f35130f4ee4cb8",
+    "purpose": "Conditional exclusion test for a quoted futures price one date before the tested decisions. Issued after the two sibling designs. The certificate itself uses only fixed physical and financial coordinates and equilibrium restrictions other than E22. It is not a new solve, a reconstruction of the preceding history, or a bound for alternative continuations.",
+    "scope": "Cases 4 and 5 only. For any fixed complete current family use its original equal-probability law, positive current prices and consumptions, nonnegative output and shared inherited state. Candidate previous controls and inherited quantities obey original domains including nonnegative physical queues, debt bounds, commitment timing, labor, price index, bond Euler, production, collateral, and state-transition residuals. Bound each auxiliary absolute residual at 1e-8, including complementary products. Require beta*E(1/cW) >= 1/1.87 for the fixed family. This last check is numerical when applied to stored decisions, and follows from the current real economy for exact decisions.",
+    "cases": [
+      4,
+      5
+    ],
+    "tau": 1e-08,
+    "coverage": "Enumerate all 16 possible realized shock signs and all corresponding 16 members. Never infer frequencies for the 16 possible preceding exogenous coordinates. Never fill missing siblings or remove failed cases. Preceding financial slack here is separate from current and later slack.",
+    "validation": "Default verifies a stand-alone analytic certificate with the archived initial coordinates. Optional --quotes prior edge links the sealed pricing summaries. With --lab PATH, also read and independently aggregate signed payoffs and marginal utility weights as fractions from saved decimal decisions. No external data or numerical policy is loaded by the stand-alone proof.",
+    "owners": [
+      "I",
+      "D",
+      "F_before_margin"
+    ]
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/prior_slack.py": "9afa569042bb6a3a87bf2723cd91b18b561eabbcf6463f0d4e04c0ad23a0030d",
+    "scripts/lc_evidence/prior_slack_scope.json": "5d579a072be35af135ca78d113c4bb1af8fd2ac39ee3e41d1533f585cd96a29d",
+    "docs/validation/lc_evidence_pre_state_20261220.json": "1103074e64d6f05fdd0aaf32aaed63b42e20b2c7980bb4348b73f8f20e4ee1d7",
+    "docs/validation/lc_evidence_pre_wealth_20261220.json": "6d6bfb783fa293c349e9dada2770fa12945cff2b8d7c27b0e7a724968caa37b3",
+    "scripts/lc_evidence/origin_stock_scope.json": "e9ddca08d12dadffd57f5803dd5b78e5c32bec858aaae3f12b506cb9522475b3",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c"
+  },
+  "policy": "36899a4b3b5465fe94d301355f8c2cf4c41d29ab1b89c49188791bd7eaf3a8bb",
+  "family_count": 16,
+  "coordinates": 81,
+  "inherited_price": 0.556378574956403,
+  "proof": {
+    "minimum_K": 0.5534079241766322,
+    "cases": [
+      {
+        "index": 4,
+        "multiple": 2.3,
+        "output": 0.5018765298969244,
+        "minimum_spare": 0.05153138427970772
+      },
+      {
+        "index": 5,
+        "multiple": 2.5,
+        "output": 0.5455179672792657,
+        "minimum_spare": 0.007889946897366459
+      }
+    ],
+    "aux_tol": 1e-08,
+    "minimum_q": 0.21,
+    "maximum_a": 1.87,
+    "maximum_P_over_q": 5.9,
+    "minimum_slack_over_q": 0.148,
+    "minimum_slack": 0.03108,
+    "margins": {
+      "short_sign": 0.04095170208821548,
+      "short_size": 4.827791178452e-05,
+      "creditor": 9.99e-06,
+      "worker_face": 0.04999999,
+      "debt_slack": 0.00999999,
+      "debt_product_error": 4.358974358974359e-09,
+      "lag_exogenous": 0.0007142714285714286,
+      "omega_previous": 0.02073665875521293,
+      "input_previous": 0.006954314720812183,
+      "margin_previous": 0.007954314720812183,
+      "previous_capacity": 0.000407924176632209,
+      "output_low_4": 0.00187651989692449,
+      "output_high_4": 0.04412346010307551,
+      "spare_capacity_4": 0.044531384279707716,
+      "output_low_5": 0.04551795727926575,
+      "output_high_5": 0.00048202272073425,
+      "spare_capacity_5": 0.000889946897366459,
+      "worker_wage": 0.00056598389434,
+      "worker_previous": 0.0120999859,
+      "wage_upper_square": 0.0625000050000001,
+      "current_K": 0.0006854060696911,
+      "current_C": 2.12523531748e-06,
+      "omega_low": 0.017118289565419473,
+      "omega_high": 0.017947569671707603,
+      "w0_low": 0.000566,
+      "w0_high": 0.000634,
+      "current_v": 0.007504,
+      "current_x": 5.0344701252062815e-15,
+      "current_w": 0.01552,
+      "current_c": 0.019125,
+      "inverse_scale": 0.0013,
+      "minimum_bond_price": 0.0039037033155080213,
+      "production_upper_intercept": 9.851919257142857e-05,
+      "production_upper_slope": 0.0001,
+      "relative_price": 0.005904761904761905,
+      "collateral_lower": 0.0009491,
+      "trader_discount_error": 0.24324324324324326,
+      "trader_wedge_error": 0.5885135135135136
+    }
+  }
+}

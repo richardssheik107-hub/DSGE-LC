@@ -1,0 +1,70 @@
+{
+  "primary": "All seven preassigned starts in the three-date ledger. Report every failure and reason. Generate stochastic paths only from a verified original-equation start, retaining any subsequent failures. No state, equation, coefficient, parameter, tolerance or decision altered after freezing.",
+  "shape": "Condition on h0. Enumerate all 256 sign pairs h1,h2 at equal probability. Draw independent suffixes for months h3..68, 12 per pair using the registered seed for each draw. Pair identically across all initial endowments. 3,072 paths per eligible arm. Check 32 additional matched stress paths, one constant per sign and one reversal after h34. Not lottery weighted. Date 0 is the endowed decision, date 1 and 2 are joint solved decisions. Policy B from date 3.",
+  "gate": "Require full three-date replay in another process, 431 equations per visited suffix state with all 16 branches. Use the full original gate, retain failed prefixes. No averaging over selected survivors. Report IID suffixes separately from stress.",
+  "n": 12,
+  "H": 68,
+  "seeds": [
+    202612201001,
+    202612201002,
+    202612201003,
+    202612201004,
+    202612201005,
+    202612201006,
+    202612201007,
+    202612201008,
+    202612201009,
+    202612201010,
+    202612201011,
+    202612201012
+  ],
+  "panels": [
+    2,
+    6,
+    12
+  ],
+  "chunk": 6,
+  "research": "Exploratory extension, includes observed sign, amplitude and omission sensitivity. Test time stability for complete windows 0..34,1..35,2..36,3..37,34..68,0..68. Keep all raw outcomes. Compute Monte Carlo SE of paired means across independently stratified suffix panels, never as empirical confidence intervals. Retain failures. Do not estimate history.",
+  "windows": [
+    [
+      0,
+      34
+    ],
+    [
+      1,
+      35
+    ],
+    [
+      2,
+      36
+    ],
+    [
+      3,
+      37
+    ],
+    [
+      34,
+      68
+    ],
+    [
+      0,
+      68
+    ]
+  ],
+  "report": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    23,
+    34,
+    35,
+    47,
+    59,
+    68
+  ]
+}
