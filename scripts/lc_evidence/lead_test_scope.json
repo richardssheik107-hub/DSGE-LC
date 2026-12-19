@@ -1,0 +1,325 @@
+{
+  "version": "LC_LEADS_LOCAL_01",
+  "anchor": "90ca1e1fe261e8c7b28e0522c32f311227d8ec36",
+  "type": "Exploratory conditional mechanism tests following pq_grid and pq_lag. Dates and observed discrepancy known before design. No historical fit. Isolated in memory. Economic FOCs unchanged. E01 information/arrival extension specified explicitly. Not a replacement for baseline or frozen B.",
+  "law": "Four independent symmetric signs each month. A public demand sign enters the demand log-odds state in installments on dates j>=0, weights normalized to unit L2, fully known when the sign arrives. A pure lead changes information, a distributed arrival changes both information and the primitive flow's autocorrelation. Cost and construction changes use the same rule only where explicitly scheduled. All scales and long-run persistence parameters unchanged except explicit grid coordinates. No pre-initial orders, news queues initially zero, and all wealth states retained. Compare at both the archive start and after 34 months. News is hypothetical public information, not a measured order.",
+  "T": 69,
+  "dates": [
+    [
+      0,
+      34
+    ],
+    [
+      34,
+      69
+    ]
+  ],
+  "timing": "January 2020 to October 2022 inclusive (34 levels), November 2022 to September 2025 inclusive (35 levels), excluding crossing. Simulated starts match exactly. Raw prehistory inherited at month 35. Repeat late-window shape with zero prehistory for baseline controls. Compare the same p and q standardizations at empirical and simulated windows. Center within windows, all lag products use the same means and denominator as contemporaneous covariance.",
+  "supply": [
+    [
+      0.15,
+      2
+    ],
+    [
+      1.5,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "persistence": [
+    [
+      0.8,
+      0.75,
+      0.7
+    ],
+    [
+      0.3,
+      0.75,
+      0.7
+    ],
+    [
+      0.95,
+      0.75,
+      0.7
+    ],
+    [
+      0.8,
+      0.3,
+      0.7
+    ],
+    [
+      0.8,
+      0.95,
+      0.7
+    ],
+    [
+      0.8,
+      0.75,
+      0.25
+    ],
+    [
+      0.8,
+      0.75,
+      0.95
+    ],
+    [
+      0.3,
+      0.3,
+      0.25
+    ],
+    [
+      0.95,
+      0.95,
+      0.95
+    ],
+    [
+      0.95,
+      0.3,
+      0.7
+    ],
+    [
+      0.3,
+      0.95,
+      0.7
+    ]
+  ],
+  "scales": [
+    1,
+    2,
+    3
+  ],
+  "grid": "Full supply x persistence x all schedules at demand scale 1. Also demand x2, x3 at first persistence triple, re-solve leading portfolio and RE policy for every combination. No macro parameter, calibration, time series, baseline policy or estimation changes. No optimizer selection. Distinguish contemporaneous sign information, pure delay, and news distributed across delivery dates.",
+  "schedules": {
+    "current": [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "notice1": [
+      [
+        0,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "notice3": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "notice6": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "orders2": [
+      [
+        1,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "orders3": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "orders6": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "cost3": [
+      [
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "build3": [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "both3": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "all3": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "all6": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "test": "Record each prior branch failure, generalized roots, E22 leading portfolio residual, slack and leading conditional price variance. Cross-check announcement queue recursion against independent augmented ordered generalized Schur selection, archived current grid where applicable, and the exact leading-order identities f_t=E_t p_{t+1}, p_{t+1}-f_t=H eta_{t+1}. The first-order branch is not a finite-risk solution. No extrapolation into binding regions.",
+  "moments": [
+    "var_price",
+    "var_quantity",
+    "price_quantity",
+    "persistence_price",
+    "persistence_quantity",
+    "price_leads",
+    "quantity_leads"
+  ],
+  "summary": "Unscaled market-vs-model error, separately record five shape diagnostics standardized by each sample's own dispersion. Report exact expected numerator and denominator before ratios, not expected empirical correlations. Shapes compared via max absolute gap. Qualitative timing test requires positive same-month co-movement, both positive own lags and price leading quantity more than reverse with both positive. Examine early and late separately and fixed-law switch. Seven-moment LP with fixed loadings in pq_lag for independent and free PSD reweights, just a necessary compatibility diagnostic. Three additional basis diagnostics, not fit targets.",
+  "simulation": {
+    "seeds": [
+      202612200131,
+      202612200132,
+      202612200133,
+      202612200134
+    ],
+    "per_seed": 4096,
+    "block": 512,
+    "supply": [
+      0,
+      3
+    ],
+    "rho": [
+      0
+    ],
+    "scales": [
+      1,
+      3
+    ],
+    "schedules": [
+      "current",
+      "notice1",
+      "notice3",
+      "orders3",
+      "orders6",
+      "cost3",
+      "both3",
+      "all3",
+      "all6"
+    ],
+    "tests": "Fixed comparison only. Whole 69-month tapes. Early negative and late positive. Also early no higher than real and late no lower, and the latter joint event with positive own lags and price leading more than reverse in the late period. Count same-month, directional and amount differences. No failed or undefined tapes dropped."
+  },
+  "basis": "Inherited 21 contract intervals with day-10 quoted same-day spot and last-trading-day spot, nominal log changes, use both close and settlement, development and named time subset and full sample. Check exact decomposition of realized spot change into log spread and realized forecast residual including lag contributions. Do not conflate such residuals with ex-ante risk premia. Contrast corresponding E17 restriction in the model filter and the same 21 positions in the CPI-deflated monthly price-change series. Only common-adjacent contract endpoints qualify for empirical lag. No subperiod means across omitted gaps and no ex post quote substitution."
+}

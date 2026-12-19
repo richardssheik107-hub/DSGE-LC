@@ -1,0 +1,30 @@
+{
+  "version": "35d. Conditional endowment. No change to E01-E40, distribution, parameters or B terminal rule.",
+  "base": "0ff0b9cd8547891dad9996d0a40948b0f2a4efd2",
+  "known": "At the center 15% a zero carry passes; 20% rejected on E24. Check all liquidation candidates from 35c which converge numerically and have a negative gap. Include nearby positive-gap controls center 15% and 0.1525 for a dual-sign check. Solve even if B failed at second date in 35c.",
+  "control": [
+    0.15,
+    0.1525
+  ],
+  "stages": [
+    "core",
+    "interior",
+    "stress"
+  ],
+  "kernel": "All 16 equiprobable innovations. I_prev is an initial endowment of I measured before loss, as a fraction of anchor monthly Q. The 307th variable is the t0 choice of I, same scaling. At t1 all branches have I1=0, conditional on strict E24 there. At t2 B is evaluated without correction.",
+  "method": "Solve E24 as an equality at t0, jointly with the 17 sets of 18 controls. Start with the zero regime and no added stock. Negative interior answers are inadmissible, never clipped. Compare both regimes. No smoothing or max approximation of complementarity. Use an arrowhead complex-step Jacobian including all successor settlement and consumption effects, checked using a dense direction and symmetric real differences. Recompute each raw condition in a fresh process, using actual nonzero inventory in state, budget, storage cost and supply.",
+  "relative_step": 0.000002,
+  "check_step": 0.000004,
+  "fd_tolerance": 0.00001,
+  "complex": 1e-22,
+  "product_tolerance": 1e-9,
+  "linear_tolerance": 1e-10,
+  "updates": 5,
+  "iterations": 5,
+  "halvings": 10,
+  "target": 1e-10,
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "match": 2e-12,
+  "pass": "Require positive I at 0, |gap|<=1e-8, all other economic slacks positive, original equations and transitions incl. all 16 next branches at 1+16+256 nodes. Check t1 and t2 own residuals separately, and independently re-evaluate worst t2 node without duplicate reduction. No extrapolation between cases or beyond terminal checks. Signed equality solution with I<0 cannot be passed to B and is never counted as an equilibrium."
+}

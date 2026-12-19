@@ -1,0 +1,34 @@
+{
+  "version": "LC_AGGREGATION_01",
+  "parent": "lead_test_scope.json",
+  "context": "Additional exercise after seeing different price persistence in day-ten spot intervals and full monthly prices. No new data or timing selection. Existing 2020-01 to 2025-09 monthly arithmetic spot means recomputed from 1396 nonempty observations. February prices, domestic output and import series left unchanged. Early and late calendars exactly as in lead_test_scope.",
+  "identity": "Use both price and output in logs and within-window means. Split log changes of deflated monthly arithmetic spot into end quote log change plus change of the intra-month price gap. Split own lag into four components and contemporaneous / two cross lags into two each. A separate exact identity uses nominal geometric averages, Jensen remainder and deflation. For each calendar separate diagonal (repeated same quote-to-quote change) from other daily cross-products before and after demeaning. Always divide by the same study denominators within a comparison.",
+  "measurements": [
+    "arithmetic",
+    "geometric",
+    "first",
+    "last",
+    "first5",
+    "last5",
+    "middle5"
+  ],
+  "quantity": [
+    "national",
+    "daily_rate",
+    "including_net"
+  ],
+  "variants": "Real and nominal. Use every common within-month quantile from the inherited price_clock method for additional sensitivity. Alternate released volume growth on the late sample. No extrapolation to continuous unobserved quotes.",
+  "independent_signs": "A reference experiment, not a null test. Hold absolute quote-to-quote log changes fixed, replace their signs by independent symmetric draws with fixed monthly output and CPI. This removes their realized timing association with output and isolates overlap. Compare analytic expected ratios under geometric averaging with simulation. Recompute monthly arithmetic averaging exactly using logsumexp. Distinct windows, shared draws across measurement rules.",
+  "seeds": [
+    202612200141,
+    202612200142,
+    202612200143,
+    202612200144
+  ],
+  "per_seed": 4096,
+  "batch": 128,
+  "clocks": "Analytical independent calendar-day increments with constant variances and contemporaneous covariance, or independent quote-day increments with no changes over unquoted dates. These are stylized reference processes of log levels, not the DSGE. Price uses observed quote-day geometric weights. Monthly quantity is a weighted geometric aggregation of daily log levels. Test equal weights over calendar days, quote days, first or last calendar day, and then ANY nonnegative dates and weights separately in each month. Use the same growth differencing/centering as the study. Observe unmodeled CPI and Jensen changes separately, no hand-selected date. No implication of a random walk for the actual market.",
+  "upper": "For zero delay compute deterministic bounds for the sum and difference of the two cross-lags divided by the contemporaneous cross-moment. Arbitrary calendar weights on quantity are allowed separately in every month. Require positive same-moment exposure across all assignments. Direction and innovation-scale cancels. Calculate each endpoint by independent daily extrema and a bisection root, report signs. Compare measured cross-moment vector in raw empirical price and geometric, nominal, calendar-rate and endpoint sensitivities without interpreting these ratios as sampling tests.",
+  "delay": "Supplementary temporal consistency check. Price and output as above, equal weights on all calendar days for quantity. Allow output daily increments to depend on price increments up to 90 calendar days earlier with nonnegative impulse weights. Cross-moment ray cone, independent residuals need only be orthogonal to the price process. Ignore any constraint imposed by quantity variance to favor this account. For early and late cross-moments test min uniform error plus dual lower bound at caps 0,7,14,21,30,45,60,90 days. Delays hypothetical, no latency estimates. Report attainable shape only, never promote coefficients to model.",
+  "tolerance": 1e-8
+}

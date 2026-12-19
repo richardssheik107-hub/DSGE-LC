@@ -1,0 +1,40 @@
+{
+  "timing": "Post-diagnostic extension after learning that both material intensities had one single-stock-date witness in November 2023. Keep all original prices, dates and 32f constraints. Retain the original results separately. No limit on inventory at dates with no eligible contract pair unless a restriction is explicitly named.",
+  "notice": "https://bocifco.com.cn/newsinfo.aspx?cid=3&id=48295",
+  "start": "2023-07-21",
+  "first": [
+    "LC2401",
+    "LC2402",
+    "LC2403",
+    "LC2404",
+    "LC2405",
+    "LC2406",
+    "LC2407"
+  ],
+  "months_without_pair": [
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11"
+  ],
+  "stock_supports": [
+    "all",
+    "no_open",
+    "no_gap",
+    "no_both",
+    "no_end",
+    "no_endpoints",
+    "no_nov",
+    "only_open",
+    "only_gap",
+    "only_2023",
+    "only_2024",
+    "only_2025",
+    "only_nov"
+  ],
+  "variants": "Primary surveyed total with and without restricting opening, maturity gap, both, final stock or both endpoints. Separate single-date and calendar-year supports are not additive attribution. Show maximum inventory covariance and minima in survey fraction, tonnes and fraction step at each target. Trade lambda=1, both intensities. Opening is the only pre-listing date. Never treat zero caps in these checks as observations.",
+  "concentration": "For supports all and no_open, minimize peak inventory tonnes specifically within the five maturity gap dates and separately the sum of those stocks in tonne-months to meet either sign criterion across the full calendar and on a common path also robust to any one omitted change. For no_both also identify individually unattainable one-change deletions, allowing a different path per objective to distinguish date effects from incompatible paths.",
+  "windows": "Primary macro series with full constraints. Decompose fixed full-calendar sample covariance by the ending month of the change, using both full means and n-1. Separately compute recentered covariance for the 20 changes with qualified price pairs at both dates and for the 19 changes with qualified price pairs at all three stock dates entering the change. No physical constraint is dropped or adjusted. Use the latter for no-exposure-to-earlier-stock check. Preserve negative, zero and positive observed covariance when testing reversals.",
+  "reports": "Keep only aggregate estimates, eligibility dates and counts public. All certificates and witnesses local. Report omitted-change date labels only for infeasibility. Proxy 10th trading day, not assumption that delayed delivery is a one-month maturity."
+}

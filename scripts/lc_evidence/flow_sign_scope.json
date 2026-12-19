@@ -1,0 +1,49 @@
+{
+  "name": "36b. A stock-flow accounting identity on the joint material and price window, conditional on proxy bounds. Exploratory after the earlier positive price-output sign. No estimates, historical reconstruction, causal effects or change to the model.",
+  "calendar": [
+    "2023-07",
+    "2025-08"
+  ],
+  "changes": 25,
+  "open": "2023-06",
+  "macro": "Matched 32k monthly spot divided by CPI, 32f output. Only exact overlaps. No gap bridging. 26 levels and 25 adjacent changes; June is only for opening stock, not an additional flow.",
+  "identity": "S[t]=I[t]-a*I[t-1]. All uses D=Q+lambda*M-S=completion+W[t]-W[t-1]+other. Other is residual and nonnegative. Delta log Q=(delta D-delta(lambda*M)+delta S)/L(Q_t,Q_t-1); covariance denominator k-1. Normalize all contributions by same sd(p)*sd(q) or same var(q), where p and q are adjacent log changes. Extremes of different terms need not be jointly attained.",
+  "primary": "32f primary, both intensities, whole observed net shape (lambda=1), 0 bp screen. No policy, loan or stock fitting. Under that price proxy, failures of the necessary inequality pin the share to zero, equality is allowed, no eligible quote normally adds no restriction.",
+  "grid": "Every 32f combination at 0bp including opening stock and WIP. Also show price-free, no inventory incl opening, 100/200bp, no missing-date carry incl opening, and constant, capped or smooth survey shares for primary only.",
+  "trade": {
+    "observed": [
+      1,
+      1
+    ],
+    "closed": [
+      0,
+      0
+    ],
+    "bounded": [
+      0,
+      1
+    ]
+  },
+  "extra_bp": [
+    100,
+    200
+  ],
+  "share_max": [
+    0.01,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "step_max": [
+    0,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "shares": "I_t=x_t U_t incl opening. U=observed predecessor survey bound, x in [0,1] arbitrarily date-specific unless constrained. Constant/steps limit absolute share changes in fractions, not quantity changes. No restoration requirement. Pre-fed inputs independently eligible up to 32f cap. Unknown proxy months at zero is a distinct sensitivity.",
+  "tests": "For primary, no missing carry, and price-free at lambda=1, minimize peak stock share, peak absolute share step, and peak stock tonnes to leave nonpositive total after subtracting stock covariance (or nonpositive all-use covariance after accounting also for observed net flows). Also impose each respective inequality simultaneously on full and all 25 single-change omissions using one common physical path, recenter and recompute N-1 on retained changes, never drop physical constraints. Check every single stock-date support incl opening on primary. No representative path selected.",
+  "certificates": "Save primal witnesses, all dual prices and objective coefficients locally. Independent checks of direct month identities and sample covariance, primal and dual signs, stationarity, complementarity, and duality gap. For every empty feasible set derive a normalized infeasibility certificate by a phase-I LP minimizing common bound on scaled inequality violations. Check any trade-interval emptiness against independent greedy 32f when unconstrained by share changes.",
+  "solver_feasibility": 1e-9,
+  "tolerance_scaled": 1e-8,
+  "covariance_tolerance": 1e-10
+}

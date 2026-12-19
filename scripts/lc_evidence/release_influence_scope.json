@@ -1,0 +1,28 @@
+{
+  "label": "Exploratory concentration check. Full market signs and first 32 draws of the centered 5 percent case already inspected. No causal attribution, no estimation or validation holdout.",
+  "purpose": "A high sample correlation can come from a single transition. How many months would need to change to undo the sign? Compare changes on fixed months without bridging deleted dates or recentering against the original mean.",
+  "dataset": "National physical tons, monthly mean divided by CPI, 2022-11 to 2025-09. Fixed 34 adjacent changes. Recalculate after every subset of up to six removed changes until a nonpositive correlation exists. Retain the dates locally and just the envelope publicly. Also delete each consecutive block up to 12 changes. A sensitivity exercise only. Neither series is shortened for the primary results.",
+  "models": "All 1024 matched center runs for each 34d amount, plus the later 3-date grids if accepted. Compute extrema over losing one, two, or three arbitrary changes and contiguous blocks up to 12. Compare with 5% case by common draws. Exclude no path within a panel. Count separately how many paths match magnitude and deletion stability; these are frequencies under synthetic parameters, not tests against history.",
+  "formula": "For an omitted set J subtract raw sufficient statistics and recompute both means and variances. Check all extremizers by direct centering. The baseline sample uses all changes. Also report fraction of centered price, output and absolute cross-product mass at the most influential transition. No new inventory arrivals.",
+  "primary": [
+    0,
+    34
+  ],
+  "blocks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "arbitrary": 6,
+  "simulated": 3,
+  "check": 1e-10
+}

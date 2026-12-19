@@ -1,0 +1,49 @@
+{
+  "baseline": "0ff0b9cd8547891dad9996d0a40948b0f2a4efd2",
+  "label": "Independent continuation-depth check within LC_DSGE_EQCHAIN_20261126. No parameter change or new policy fitting.",
+  "known": "Center gap signs on the liquidation grid, signed 20% interior pilot at 2.270572% retained. Select by opening ratio, not by subsequent outcomes. Compare the same 0, 15.40, 15.45, 20, 25, 35, 50 percent centered starts after moving the continuation from date 2 to date 3. Keep all failures. No inference on prevalence.",
+  "grid": [
+    [
+      "core",
+      0
+    ],
+    [
+      "interior",
+      0.154
+    ],
+    [
+      "interior",
+      0.1545
+    ],
+    [
+      "core",
+      0.2
+    ],
+    [
+      "stress",
+      0.25
+    ],
+    [
+      "stress",
+      0.35
+    ],
+    [
+      "stress",
+      0.5
+    ]
+  ],
+  "solve": "Three decision dates. Use two-date signed controls as an initial point if date-0 inventory interior is indicated at the two-date liquidation prices. Otherwise start from the two-date liquidation root. Solve t0,t1,t2 jointly. Date 2 always empties into B from t3. Inventory at 0 and 1 may be positive. Re-solve with active set changed when E24 sign or stock sign violated; stop if repeated. Record every trial regime. Enforce original KKT on the full tree, report unresolved violations.",
+  "branch": "Numerical solve only: adjacent collateral innovations paired. They have identical unconstrained control equations, transitions of the other coordinates and terminal B function. All 16 next branches in expectations. Audit both signs individually with realized collateral, true state and original evaluation across all 1+16+256+4096 nodes with 16 successors each. The reduced solve is ineligible if a constraint is violated. No assertion beyond this finite tree.",
+  "checks": "Eliminate the date-2 block diagonal against date 1 and 0 including grandparent effects. Check Jacobian on a dense complex-step direction. Require scaled residual <=1e-10, original raw 1e-8, settlement 1e-12, strict slack on inactive constraints. Additional hedged-carry comparison. No interpolation.",
+  "H": 1e-22,
+  "target": 1e-10,
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "transition": 2e-12,
+  "product": 1e-9,
+  "linear": 1e-10,
+  "regimes": 6,
+  "updates": 4,
+  "steps": 8,
+  "halves": 10
+}

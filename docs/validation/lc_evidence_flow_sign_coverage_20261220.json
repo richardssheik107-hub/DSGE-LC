@@ -1,0 +1,1368 @@
+{
+  "scope": {
+    "timing": "Post-diagnostic extension after learning that both material intensities had one single-stock-date witness in November 2023. Keep all original prices, dates and 32f constraints. Retain the original results separately. No limit on inventory at dates with no eligible contract pair unless a restriction is explicitly named.",
+    "notice": "https://bocifco.com.cn/newsinfo.aspx?cid=3&id=48295",
+    "start": "2023-07-21",
+    "first": [
+      "LC2401",
+      "LC2402",
+      "LC2403",
+      "LC2404",
+      "LC2405",
+      "LC2406",
+      "LC2407"
+    ],
+    "months_without_pair": [
+      "2023-07",
+      "2023-08",
+      "2023-09",
+      "2023-10",
+      "2023-11"
+    ],
+    "stock_supports": [
+      "all",
+      "no_open",
+      "no_gap",
+      "no_both",
+      "no_end",
+      "no_endpoints",
+      "no_nov",
+      "only_open",
+      "only_gap",
+      "only_2023",
+      "only_2024",
+      "only_2025",
+      "only_nov"
+    ],
+    "variants": "Primary surveyed total with and without restricting opening, maturity gap, both, final stock or both endpoints. Separate single-date and calendar-year supports are not additive attribution. Show maximum inventory covariance and minima in survey fraction, tonnes and fraction step at each target. Trade lambda=1, both intensities. Opening is the only pre-listing date. Never treat zero caps in these checks as observations.",
+    "concentration": "For supports all and no_open, minimize peak inventory tonnes specifically within the five maturity gap dates and separately the sum of those stocks in tonne-months to meet either sign criterion across the full calendar and on a common path also robust to any one omitted change. For no_both also identify individually unattainable one-change deletions, allowing a different path per objective to distinguish date effects from incompatible paths.",
+    "windows": "Primary macro series with full constraints. Decompose fixed full-calendar sample covariance by the ending month of the change, using both full means and n-1. Separately compute recentered covariance for the 20 changes with qualified price pairs at both dates and for the 19 changes with qualified price pairs at all three stock dates entering the change. No physical constraint is dropped or adjusted. Use the latter for no-exposure-to-earlier-stock check. Preserve negative, zero and positive observed covariance when testing reversals.",
+    "reports": "Keep only aggregate estimates, eligibility dates and counts public. All certificates and witnesses local. Report omitted-change date labels only for infeasibility. Proxy 10th trading day, not assumption that delayed delivery is a one-month maturity."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+    "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+    "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+    "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+    "references/lc_evidence_feed_window_20261219.json": "ccb9ff7f73a77671dc071b820d824372f8a5d931fd1ca472bbae8c739519749f",
+    "scripts/lc_evidence/feed_window_scope.json": "3ea474104253322b79a562bff9117e2171d8253d322a5adb27cef48ee4773a7b",
+    "scripts/lc_evidence/feed_window_sources.py": "90f2b0e6314730195a72502433f0800232512c21e3c84b2d7959ad9783f5c821",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+    "scripts/lc_evidence/feed_window_solve.py": "4be32d2c71f94dd1a5630be09fb9c24d6533871e46e5f8c75b70e9bd9d497c9a",
+    "scripts/lc_evidence/feed_window.py": "16e39db9007aaaafca44a26287edf28003d1a313d72324ba0355765e5beef9d3",
+    "scripts/lc_evidence/joint_feed_scope.json": "527c3508d4520224f237a123b5018cbe5e697c143429eb1f6a7fc420010597bb",
+    "scripts/lc_evidence/joint_feed.py": "1151730038e2e607b132380f4d5e8fbd008e4b2dcd123d33f40871ba20a6d19f",
+    "docs/validation/lc_evidence_joint_feed_20261219.json": "6cf8240d1d624b242dd59ec0c09b435875160b8ba6c7589befefa008f623c851",
+    "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+    "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+    "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+    "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+    "scripts/lc_evidence/flow_sign_scope.json": "c85c3a8dd2e53b3e983085ca6d044a19426170a3fb9aab27e77b11602e13856f",
+    "scripts/lc_evidence/flow_sign_lp.py": "85d83825d194d523d13fd2c891df8f2238ffa412ab95e359a08f08a85dea8b0e",
+    "scripts/lc_evidence/flow_sign.py": "89523ac037223fa175af21e7cfa49fe1b50fc0370c069903d143cf3cee4ad230",
+    "docs/validation/lc_evidence_flow_sign_20261220.json": "a68c320af29e1feea9a0c278921888179a08edfe3f38a443d9a961515921e2bf",
+    "scripts/lc_evidence/flow_sign_coverage_scope.json": "b0ee0ccd4676ab896c1460a65e68ef4520617b1530b26c5eb006624cbb9fb81c",
+    "scripts/lc_evidence/flow_sign_coverage.py": "75e478af0ca35d430f1854785b4d06fac00d2331fcbd75e07004f88dbdf07262"
+  },
+  "summary": {
+    "windows": {
+      "full": {
+        "cov": 0.004294985547429738,
+        "corr": 0.3448881405949088,
+        "ratio": 0.34058722999182195,
+        "scale": 0.01245327119691961,
+        "varq": 0.012610530193785796,
+        "n": 25,
+        "first": "2023-08",
+        "last": "2025-08"
+      },
+      "both": {
+        "cov": 0.0038011367270512735,
+        "corr": 0.3774133024346517,
+        "ratio": 0.25304724612521073,
+        "scale": 0.010071549419510543,
+        "varq": 0.015021450678702215,
+        "n": 20,
+        "first": "2024-01",
+        "last": "2025-08"
+      },
+      "triple": {
+        "cov": 0.003441676505675989,
+        "corr": 0.34556707419879285,
+        "ratio": 0.2238576884105789,
+        "scale": 0.00995950355992571,
+        "varq": 0.01537439491184054,
+        "n": 19,
+        "first": "2024-02",
+        "last": "2025-08"
+      }
+    },
+    "years": {
+      "2023": {
+        "n": 5,
+        "cov": 0.001046175709927055
+      },
+      "2024": {
+        "n": 12,
+        "cov": 0.0028836960585068663
+      },
+      "2025": {
+        "n": 8,
+        "cov": 0.00036511377899581764
+      }
+    },
+    "cases": [
+      {
+        "id": "C1",
+        "intensity": "low",
+        "tag": "all",
+        "window": "full",
+        "stock_hi": 0.0342223039751735,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C2",
+        "intensity": "low",
+        "tag": "all",
+        "window": "both",
+        "stock_hi": 0.025648971151787617,
+        "observed": 0.0038011367270512735,
+        "joint": 0.008242361953473172,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C3",
+        "intensity": "low",
+        "tag": "all",
+        "window": "triple",
+        "stock_hi": 0.02255007936117837,
+        "observed": 0.003441676505675989,
+        "joint": 0.006675886934548212,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C4",
+        "intensity": "low",
+        "tag": "no_open",
+        "window": "full",
+        "stock_hi": 0.029518181267570616,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C5",
+        "intensity": "low",
+        "tag": "no_gap",
+        "window": "full",
+        "stock_hi": 0.006524721820468205,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C6",
+        "intensity": "low",
+        "tag": "no_both",
+        "window": "full",
+        "stock_hi": 0.006524721820468205,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C7",
+        "intensity": "low",
+        "tag": "no_end",
+        "window": "full",
+        "stock_hi": 0.0342223039751735,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C8",
+        "intensity": "low",
+        "tag": "no_endpoints",
+        "window": "full",
+        "stock_hi": 0.029518181267570616,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C9",
+        "intensity": "low",
+        "tag": "no_nov",
+        "window": "full",
+        "stock_hi": 0.02076480719736311,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C10",
+        "intensity": "low",
+        "tag": "only_open",
+        "window": "full",
+        "stock_hi": 0.0,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": false,
+        "use": false
+      },
+      {
+        "id": "C11",
+        "intensity": "low",
+        "tag": "only_gap",
+        "window": "full",
+        "stock_hi": 0.02299345944710241,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C12",
+        "intensity": "low",
+        "tag": "only_2023",
+        "window": "full",
+        "stock_hi": 0.02769758215470528,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C13",
+        "intensity": "low",
+        "tag": "only_2024",
+        "window": "full",
+        "stock_hi": 0.006524721820468205,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C14",
+        "intensity": "low",
+        "tag": "only_2025",
+        "window": "full",
+        "stock_hi": 0.0,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": false,
+        "use": false
+      },
+      {
+        "id": "C15",
+        "intensity": "low",
+        "tag": "only_nov",
+        "window": "full",
+        "stock_hi": 0.0110770397207815,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C16",
+        "intensity": "high",
+        "tag": "all",
+        "window": "full",
+        "stock_hi": 0.033388481673107526,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C17",
+        "intensity": "high",
+        "tag": "all",
+        "window": "both",
+        "stock_hi": 0.025335317607928075,
+        "observed": 0.0038011367270512735,
+        "joint": 0.008242361953473172,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C18",
+        "intensity": "high",
+        "tag": "all",
+        "window": "triple",
+        "stock_hi": 0.02231103930910322,
+        "observed": 0.003441676505675989,
+        "joint": 0.006675886934548212,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C19",
+        "intensity": "high",
+        "tag": "no_open",
+        "window": "full",
+        "stock_hi": 0.028381761882217235,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C20",
+        "intensity": "high",
+        "tag": "no_gap",
+        "window": "full",
+        "stock_hi": 0.006322157337224124,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": false
+      },
+      {
+        "id": "C21",
+        "intensity": "high",
+        "tag": "no_both",
+        "window": "full",
+        "stock_hi": 0.006322157337224124,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": false
+      },
+      {
+        "id": "C22",
+        "intensity": "high",
+        "tag": "no_end",
+        "window": "full",
+        "stock_hi": 0.033388481673107526,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C23",
+        "intensity": "high",
+        "tag": "no_endpoints",
+        "window": "full",
+        "stock_hi": 0.028381761882217235,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C24",
+        "intensity": "high",
+        "tag": "no_nov",
+        "window": "full",
+        "stock_hi": 0.0203920622679803,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C25",
+        "intensity": "high",
+        "tag": "only_open",
+        "window": "full",
+        "stock_hi": 0.0,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": false,
+        "use": false
+      },
+      {
+        "id": "C26",
+        "intensity": "high",
+        "tag": "only_gap",
+        "window": "full",
+        "stock_hi": 0.02205960454499313,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C27",
+        "intensity": "high",
+        "tag": "only_2023",
+        "window": "full",
+        "stock_hi": 0.02706632433588341,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      },
+      {
+        "id": "C28",
+        "intensity": "high",
+        "tag": "only_2024",
+        "window": "full",
+        "stock_hi": 0.006322157337224124,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": false
+      },
+      {
+        "id": "C29",
+        "intensity": "high",
+        "tag": "only_2025",
+        "window": "full",
+        "stock_hi": 0.0,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": false,
+        "use": false
+      },
+      {
+        "id": "C30",
+        "intensity": "high",
+        "tag": "only_nov",
+        "window": "full",
+        "stock_hi": 0.010824374236774343,
+        "observed": 0.004294985547429738,
+        "joint": 0.006427166857525541,
+        "nonstock": true,
+        "use": true
+      }
+    ],
+    "thresholds": [
+      {
+        "id": "C1",
+        "intensity": "low",
+        "tag": "all",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.07859049486502746,
+        "step": 0.05393033351647794,
+        "tonnes": 5687.053120330596
+      },
+      {
+        "id": "C1",
+        "intensity": "low",
+        "tag": "all",
+        "window": "full",
+        "target": "use",
+        "share": 0.11760557010845192,
+        "step": 0.08070324064299458,
+        "tonnes": 8510.305547791597
+      },
+      {
+        "id": "C2",
+        "intensity": "low",
+        "tag": "all",
+        "window": "both",
+        "target": "nonstock",
+        "share": 0.10967483555312678,
+        "step": 0.07407357279527203,
+        "tonnes": 8893.592335337216
+      },
+      {
+        "id": "C2",
+        "intensity": "low",
+        "tag": "all",
+        "window": "both",
+        "target": "use",
+        "share": 0.2378182519411186,
+        "step": 0.16062068849578112,
+        "tonnes": 19284.81198079652
+      },
+      {
+        "id": "C3",
+        "intensity": "low",
+        "tag": "all",
+        "window": "triple",
+        "target": "nonstock",
+        "share": 0.12107652649054394,
+        "step": 0.09702857488187465,
+        "tonnes": 11001.71729657883
+      },
+      {
+        "id": "C3",
+        "intensity": "low",
+        "tag": "all",
+        "window": "triple",
+        "target": "use",
+        "share": 0.23485449604158645,
+        "step": 0.18820821604339397,
+        "tonnes": 21340.24526613605
+      },
+      {
+        "id": "C4",
+        "intensity": "low",
+        "tag": "no_open",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.07859049486502746,
+        "step": 0.05393033351647795,
+        "tonnes": 5687.053120330596
+      },
+      {
+        "id": "C4",
+        "intensity": "low",
+        "tag": "no_open",
+        "window": "full",
+        "target": "use",
+        "share": 0.11760557010845192,
+        "step": 0.08070324064299458,
+        "tonnes": 8510.305547791597
+      },
+      {
+        "id": "C5",
+        "intensity": "low",
+        "tag": "no_gap",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.35006137608020343,
+        "step": 0.25049145211993845,
+        "tonnes": 42828.71140986835
+      },
+      {
+        "id": "C5",
+        "intensity": "low",
+        "tag": "no_gap",
+        "window": "full",
+        "target": "use",
+        "share": 0.5952144201510774,
+        "step": 0.5805609752484437,
+        "tonnes": 73899.44154827717
+      },
+      {
+        "id": "C6",
+        "intensity": "low",
+        "tag": "no_both",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.35006137608020343,
+        "step": 0.25049145211993845,
+        "tonnes": 42828.71140986835
+      },
+      {
+        "id": "C6",
+        "intensity": "low",
+        "tag": "no_both",
+        "window": "full",
+        "target": "use",
+        "share": 0.5952144201510774,
+        "step": 0.5805609752484437,
+        "tonnes": 73899.44154827717
+      },
+      {
+        "id": "C7",
+        "intensity": "low",
+        "tag": "no_end",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.07859049486502746,
+        "step": 0.05393033351647794,
+        "tonnes": 5687.053120330596
+      },
+      {
+        "id": "C7",
+        "intensity": "low",
+        "tag": "no_end",
+        "window": "full",
+        "target": "use",
+        "share": 0.11760557010845192,
+        "step": 0.08070324064299458,
+        "tonnes": 8510.305547791597
+      },
+      {
+        "id": "C8",
+        "intensity": "low",
+        "tag": "no_endpoints",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.07859049486502746,
+        "step": 0.05393033351647795,
+        "tonnes": 5687.053120330596
+      },
+      {
+        "id": "C8",
+        "intensity": "low",
+        "tag": "no_endpoints",
+        "window": "full",
+        "target": "use",
+        "share": 0.11760557010845192,
+        "step": 0.08070324064299458,
+        "tonnes": 8510.305547791597
+      },
+      {
+        "id": "C9",
+        "intensity": "low",
+        "tag": "no_nov",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.12765684524649532,
+        "step": 0.11149501219164314,
+        "tonnes": 10334.076054382882
+      },
+      {
+        "id": "C9",
+        "intensity": "low",
+        "tag": "no_nov",
+        "window": "full",
+        "target": "use",
+        "share": 0.19103017596777233,
+        "step": 0.1668450427187981,
+        "tonnes": 15464.273485070333
+      },
+      {
+        "id": "C10",
+        "intensity": "low",
+        "tag": "only_open",
+        "window": "full",
+        "target": "nonstock",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C10",
+        "intensity": "low",
+        "tag": "only_open",
+        "window": "full",
+        "target": "use",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C11",
+        "intensity": "low",
+        "tag": "only_gap",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.10134234896990385,
+        "step": 0.10134234896990385,
+        "tonnes": 6661.907843681556
+      },
+      {
+        "id": "C11",
+        "intensity": "low",
+        "tag": "only_gap",
+        "window": "full",
+        "target": "use",
+        "share": 0.15165224175269687,
+        "step": 0.15165224175269687,
+        "tonnes": 9969.112312012965
+      },
+      {
+        "id": "C12",
+        "intensity": "low",
+        "tag": "only_2023",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.10134234896990385,
+        "step": 0.08149851251768632,
+        "tonnes": 6661.907843681556
+      },
+      {
+        "id": "C12",
+        "intensity": "low",
+        "tag": "only_2023",
+        "window": "full",
+        "target": "use",
+        "share": 0.15165224175269687,
+        "step": 0.12195722961274365,
+        "tonnes": 9969.112312012965
+      },
+      {
+        "id": "C13",
+        "intensity": "low",
+        "tag": "only_2024",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.35006137608020343,
+        "step": 0.25049145211993845,
+        "tonnes": 42828.71140986835
+      },
+      {
+        "id": "C13",
+        "intensity": "low",
+        "tag": "only_2024",
+        "window": "full",
+        "target": "use",
+        "share": 0.5952144201510774,
+        "step": 0.5805609752484437,
+        "tonnes": 73899.44154827717
+      },
+      {
+        "id": "C14",
+        "intensity": "low",
+        "tag": "only_2025",
+        "window": "full",
+        "target": "nonstock",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C14",
+        "intensity": "low",
+        "tag": "only_2025",
+        "window": "full",
+        "target": "use",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C15",
+        "intensity": "low",
+        "tag": "only_nov",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.20447036640857583,
+        "step": 0.20447036640857583,
+        "tonnes": 12646.901103103231
+      },
+      {
+        "id": "C15",
+        "intensity": "low",
+        "tag": "only_nov",
+        "window": "full",
+        "target": "use",
+        "share": 0.3059766203669166,
+        "step": 0.3059766203669166,
+        "tonnes": 18925.265922934526
+      },
+      {
+        "id": "C16",
+        "intensity": "high",
+        "tag": "all",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.07859049486502746,
+        "step": 0.05393033351647794,
+        "tonnes": 5687.053120330596
+      },
+      {
+        "id": "C16",
+        "intensity": "high",
+        "tag": "all",
+        "window": "full",
+        "target": "use",
+        "share": 0.11760557010845192,
+        "step": 0.08070324064299458,
+        "tonnes": 8510.305547791597
+      },
+      {
+        "id": "C17",
+        "intensity": "high",
+        "tag": "all",
+        "window": "both",
+        "target": "nonstock",
+        "share": 0.10967483555312678,
+        "step": 0.07407357279527203,
+        "tonnes": 8893.592335337216
+      },
+      {
+        "id": "C17",
+        "intensity": "high",
+        "tag": "all",
+        "window": "both",
+        "target": "use",
+        "share": 0.2378182519411186,
+        "step": 0.16062068849578112,
+        "tonnes": 19284.81198079652
+      },
+      {
+        "id": "C18",
+        "intensity": "high",
+        "tag": "all",
+        "window": "triple",
+        "target": "nonstock",
+        "share": 0.12107652649054394,
+        "step": 0.09702857488187465,
+        "tonnes": 11001.71729657883
+      },
+      {
+        "id": "C18",
+        "intensity": "high",
+        "tag": "all",
+        "window": "triple",
+        "target": "use",
+        "share": 0.23485449604158645,
+        "step": 0.18820821604339397,
+        "tonnes": 21340.24526613605
+      },
+      {
+        "id": "C19",
+        "intensity": "high",
+        "tag": "no_open",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.07859049486502746,
+        "step": 0.05393033351647795,
+        "tonnes": 5687.053120330596
+      },
+      {
+        "id": "C19",
+        "intensity": "high",
+        "tag": "no_open",
+        "window": "full",
+        "target": "use",
+        "share": 0.11760557010845192,
+        "step": 0.08070324064299458,
+        "tonnes": 8510.305547791597
+      },
+      {
+        "id": "C20",
+        "intensity": "high",
+        "tag": "no_gap",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.35006137608020343,
+        "step": 0.25049145211993845,
+        "tonnes": 43061.20438134891
+      },
+      {
+        "id": "C20",
+        "intensity": "high",
+        "tag": "no_gap",
+        "window": "full",
+        "target": "use",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C21",
+        "intensity": "high",
+        "tag": "no_both",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.35006137608020343,
+        "step": 0.25049145211993845,
+        "tonnes": 43061.20438134891
+      },
+      {
+        "id": "C21",
+        "intensity": "high",
+        "tag": "no_both",
+        "window": "full",
+        "target": "use",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C22",
+        "intensity": "high",
+        "tag": "no_end",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.07859049486502746,
+        "step": 0.05393033351647794,
+        "tonnes": 5687.053120330596
+      },
+      {
+        "id": "C22",
+        "intensity": "high",
+        "tag": "no_end",
+        "window": "full",
+        "target": "use",
+        "share": 0.11760557010845192,
+        "step": 0.08070324064299458,
+        "tonnes": 8510.305547791597
+      },
+      {
+        "id": "C23",
+        "intensity": "high",
+        "tag": "no_endpoints",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.07859049486502746,
+        "step": 0.05393033351647795,
+        "tonnes": 5687.053120330596
+      },
+      {
+        "id": "C23",
+        "intensity": "high",
+        "tag": "no_endpoints",
+        "window": "full",
+        "target": "use",
+        "share": 0.11760557010845192,
+        "step": 0.08070324064299458,
+        "tonnes": 8510.305547791597
+      },
+      {
+        "id": "C24",
+        "intensity": "high",
+        "tag": "no_nov",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.12765684524649532,
+        "step": 0.11149501219164314,
+        "tonnes": 10334.076054382882
+      },
+      {
+        "id": "C24",
+        "intensity": "high",
+        "tag": "no_nov",
+        "window": "full",
+        "target": "use",
+        "share": 0.19103017596777233,
+        "step": 0.1668450427187981,
+        "tonnes": 15464.273485070333
+      },
+      {
+        "id": "C25",
+        "intensity": "high",
+        "tag": "only_open",
+        "window": "full",
+        "target": "nonstock",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C25",
+        "intensity": "high",
+        "tag": "only_open",
+        "window": "full",
+        "target": "use",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C26",
+        "intensity": "high",
+        "tag": "only_gap",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.10134234896990385,
+        "step": 0.10134234896990385,
+        "tonnes": 6661.907843681556
+      },
+      {
+        "id": "C26",
+        "intensity": "high",
+        "tag": "only_gap",
+        "window": "full",
+        "target": "use",
+        "share": 0.15165224175269687,
+        "step": 0.15165224175269687,
+        "tonnes": 9969.112312012965
+      },
+      {
+        "id": "C27",
+        "intensity": "high",
+        "tag": "only_2023",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.10134234896990385,
+        "step": 0.08149851251768632,
+        "tonnes": 6661.907843681556
+      },
+      {
+        "id": "C27",
+        "intensity": "high",
+        "tag": "only_2023",
+        "window": "full",
+        "target": "use",
+        "share": 0.15165224175269687,
+        "step": 0.12195722961274365,
+        "tonnes": 9969.112312012965
+      },
+      {
+        "id": "C28",
+        "intensity": "high",
+        "tag": "only_2024",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.35006137608020343,
+        "step": 0.25049145211993845,
+        "tonnes": 43061.20438134891
+      },
+      {
+        "id": "C28",
+        "intensity": "high",
+        "tag": "only_2024",
+        "window": "full",
+        "target": "use",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C29",
+        "intensity": "high",
+        "tag": "only_2025",
+        "window": "full",
+        "target": "nonstock",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C29",
+        "intensity": "high",
+        "tag": "only_2025",
+        "window": "full",
+        "target": "use",
+        "share": null,
+        "step": null,
+        "tonnes": null
+      },
+      {
+        "id": "C30",
+        "intensity": "high",
+        "tag": "only_nov",
+        "window": "full",
+        "target": "nonstock",
+        "share": 0.20447036640857583,
+        "step": 0.20447036640857583,
+        "tonnes": 12646.901103103231
+      },
+      {
+        "id": "C30",
+        "intensity": "high",
+        "tag": "only_nov",
+        "window": "full",
+        "target": "use",
+        "share": 0.3059766203669166,
+        "step": 0.3059766203669166,
+        "tonnes": 18925.265922934526
+      }
+    ],
+    "minimum_gap": [
+      {
+        "id": "G1",
+        "intensity": "low",
+        "tag": "all",
+        "test": "full",
+        "target": "nonstock",
+        "peak": -0.0,
+        "sum": 0.0
+      },
+      {
+        "id": "G2",
+        "intensity": "low",
+        "tag": "all",
+        "test": "joint_deletion",
+        "target": "nonstock",
+        "peak": 3581.0958310320148,
+        "sum": 7505.470461802768
+      },
+      {
+        "id": "G3",
+        "intensity": "low",
+        "tag": "all",
+        "test": "full",
+        "target": "use",
+        "peak": -0.0,
+        "sum": 0.0
+      },
+      {
+        "id": "G4",
+        "intensity": "low",
+        "tag": "all",
+        "test": "joint_deletion",
+        "target": "use",
+        "peak": 6615.397614340656,
+        "sum": 15309.270949123033
+      },
+      {
+        "id": "G5",
+        "intensity": "low",
+        "tag": "no_open",
+        "test": "full",
+        "target": "nonstock",
+        "peak": -0.0,
+        "sum": 0.0
+      },
+      {
+        "id": "G6",
+        "intensity": "low",
+        "tag": "no_open",
+        "test": "joint_deletion",
+        "target": "nonstock",
+        "peak": 3581.0958310320148,
+        "sum": 7505.470461802768
+      },
+      {
+        "id": "G7",
+        "intensity": "low",
+        "tag": "no_open",
+        "test": "full",
+        "target": "use",
+        "peak": -0.0,
+        "sum": 0.0
+      },
+      {
+        "id": "G8",
+        "intensity": "low",
+        "tag": "no_open",
+        "test": "joint_deletion",
+        "target": "use",
+        "peak": 6615.397614340656,
+        "sum": 15309.270949123033
+      },
+      {
+        "id": "G9",
+        "intensity": "high",
+        "tag": "all",
+        "test": "full",
+        "target": "nonstock",
+        "peak": -0.0,
+        "sum": 0.0
+      },
+      {
+        "id": "G10",
+        "intensity": "high",
+        "tag": "all",
+        "test": "joint_deletion",
+        "target": "nonstock",
+        "peak": 3643.196284546149,
+        "sum": 7768.887120644127
+      },
+      {
+        "id": "G11",
+        "intensity": "high",
+        "tag": "all",
+        "test": "full",
+        "target": "use",
+        "peak": 162.87918532715648,
+        "sum": 309.2082623959265
+      },
+      {
+        "id": "G12",
+        "intensity": "high",
+        "tag": "all",
+        "test": "joint_deletion",
+        "target": "use",
+        "peak": 6729.224454447402,
+        "sum": 15572.687607964388
+      },
+      {
+        "id": "G13",
+        "intensity": "high",
+        "tag": "no_open",
+        "test": "full",
+        "target": "nonstock",
+        "peak": 0.0,
+        "sum": 0.0
+      },
+      {
+        "id": "G14",
+        "intensity": "high",
+        "tag": "no_open",
+        "test": "joint_deletion",
+        "target": "nonstock",
+        "peak": 3643.196284546149,
+        "sum": 7768.887120644127
+      },
+      {
+        "id": "G15",
+        "intensity": "high",
+        "tag": "no_open",
+        "test": "full",
+        "target": "use",
+        "peak": 162.87918532715648,
+        "sum": 309.2082623959265
+      },
+      {
+        "id": "G16",
+        "intensity": "high",
+        "tag": "no_open",
+        "test": "joint_deletion",
+        "target": "use",
+        "peak": 6729.224454447402,
+        "sum": 15572.687607964388
+      }
+    ],
+    "impossible_omission": {
+      "low": {
+        "nonstock": [
+          "2024-08"
+        ],
+        "use": [
+          "2023-11",
+          "2024-08",
+          "2024-09",
+          "2024-11",
+          "2025-01",
+          "2025-02"
+        ]
+      },
+      "high": {
+        "nonstock": [
+          "2024-08"
+        ],
+        "use": [
+          "2023-11",
+          "2024-08",
+          "2024-09",
+          "2024-11",
+          "2025-01",
+          "2025-02",
+          "2025-04",
+          "2025-06"
+        ]
+      }
+    },
+    "single_reach": {
+      "low": {
+        "nonstock": [
+          "2023-11"
+        ],
+        "use": [
+          "2023-11"
+        ]
+      },
+      "high": {
+        "nonstock": [
+          "2023-11"
+        ],
+        "use": [
+          "2023-11"
+        ]
+      }
+    },
+    "n": 346,
+    "empty": 33,
+    "max_error": 4.440892098500626e-16,
+    "minimum_proof": 0.0036942326827755917,
+    "delivery": {
+      "open": "2023-06-29",
+      "launch": "2023-07-21",
+      "first": [
+        "LC2401",
+        "LC2402",
+        "LC2403",
+        "LC2404",
+        "LC2405",
+        "LC2406",
+        "LC2407"
+      ],
+      "periods": {
+        "survey": [
+          {
+            "month": "2023-07",
+            "day": "2023-07-27",
+            "target": "2023-08-31",
+            "n": 7,
+            "earliest": "2024-01-15"
+          },
+          {
+            "month": "2023-08",
+            "day": "2023-08-31",
+            "target": "2023-09-28",
+            "n": 8,
+            "earliest": "2024-01-15"
+          },
+          {
+            "month": "2023-09",
+            "day": "2023-09-28",
+            "target": "2023-10-26",
+            "n": 9,
+            "earliest": "2024-01-15"
+          },
+          {
+            "month": "2023-10",
+            "day": "2023-10-26",
+            "target": "2023-11-30",
+            "n": 10,
+            "earliest": "2024-01-15"
+          },
+          {
+            "month": "2023-11",
+            "day": "2023-11-30",
+            "target": "2023-12-29",
+            "n": 11,
+            "earliest": "2024-01-15"
+          }
+        ],
+        "end": [
+          {
+            "month": "2023-07",
+            "day": "2023-07-31",
+            "target": "2023-08-31",
+            "n": 7,
+            "earliest": "2024-01-15"
+          },
+          {
+            "month": "2023-08",
+            "day": "2023-08-31",
+            "target": "2023-09-28",
+            "n": 8,
+            "earliest": "2024-01-15"
+          },
+          {
+            "month": "2023-09",
+            "day": "2023-09-28",
+            "target": "2023-10-31",
+            "n": 9,
+            "earliest": "2024-01-15"
+          },
+          {
+            "month": "2023-10",
+            "day": "2023-10-31",
+            "target": "2023-11-30",
+            "n": 10,
+            "earliest": "2024-01-15"
+          },
+          {
+            "month": "2023-11",
+            "day": "2023-11-30",
+            "target": "2023-12-29",
+            "n": 11,
+            "earliest": "2024-01-15"
+          }
+        ]
+      }
+    }
+  },
+  "local_sha256": {
+    "supports.csv": "d35c17195df056e94785300e71a36a20d19e9bedb461d600639991b1ef631c8b",
+    "thresholds.csv": "3cf8651e20b4750cb6af97388971437fca3c860020b99c07fa926b6f0d599af1",
+    "gap.csv": "324c941ab0374c09f9357d911fdeff1abfa6bd89b3e6b374b5e437703307d392",
+    "individual.csv": "7952d5c7c17b8851cf506aeac440a7026f37890e4a6a8a898b32cb05ae162d4b",
+    "single.csv": "dfef8f9a0caa7ea12a15c727d5534939cccd51644d2b92e51b501b3fcdcc8060",
+    "certificates.csv": "76e586a0c7c0296531d29577b01da1c6fa0d9f155f24dd3f869a904ee6ae4a3d"
+  }
+}
