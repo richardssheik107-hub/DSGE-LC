@@ -1,0 +1,33 @@
+{
+  "adjustment": [
+    0,
+    0.15,
+    0.6,
+    1.5,
+    3,
+    6
+  ],
+  "curvature": [
+    1,
+    2,
+    3
+  ],
+  "T": 69,
+  "dates": [
+    [
+      0,
+      35
+    ],
+    [
+      34,
+      69
+    ],
+    [
+      0,
+      69
+    ]
+  ],
+  "units": "Natural log linearizations. Parameter changes isolated via dataclasses.replace. Compare N-1 centered expected covariance ratios on the identical simulated calendars. No feedback to held policy or reference files.",
+  "policy": "Local deterministic anchor with the same four sign laws and same wealth. Recompute all linear loadings and the leading covariance portfolio. Diagnostic covariance relaxations keep those loadings frozen. They are not new equilibrium calibrations. A failed solve stays in the record.",
+  "safety": "Three neutral roots, positive collateral slack, leading portfolio and linear residual tolerances inherited from finite_kernels. No extrapolation to finite-risk global validity. A conditional price-output comovement target is not an identification condition."
+}

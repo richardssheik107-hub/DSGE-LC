@@ -1,0 +1,37 @@
+{
+  "parent": "90ca1e1fe261e8c7b28e0522c32f311227d8ec36",
+  "experiment": "Exploratory diagnostics after seeing a positive Chinese late-window price-output covariance and a negative synthetic covariance. No fitted parameters, unchanged frozen B and unchanged primary 35-month window.",
+  "frozen": "36899a4b3b5465fe94d301355f8c2cf4c41d29ab1b89c49188791bd7eaf3a8bb",
+  "sample": "All 2048 independent archived paths. Full 69 dates for replays and next-period E09 including h=68. Primary at 34..68, front 0..34 and full 0..68 as checks. Reuse 16 equiprobable branches in every conditional evaluation. Preserve any failures. No conditional patch or training.",
+  "periods": {
+    "tail": [
+      34,
+      69
+    ],
+    "front": [
+      0,
+      35
+    ],
+    "full": [
+      0,
+      69
+    ]
+  },
+  "rules": "Log changes. Within-path centering. Report the ratio of mean sample covariance to mean sample variance and separately the median of correlations. Exact additive E09 components from arithmetic level changes over the logarithmic price mean. Decompose future conditional log-change cross products by the Walsh basis, predictable means, realization gap and sample centering. Report path-cluster Monte Carlo errors. No historical attribution.",
+  "empirical": "2022-11 to 2025-09, 34 transitions. Compare all 32 adjacent route pairs Jan 2023 onward using case and book totals, list rounding and benchmark differences. Exact level-change terms over log mean of total output. For each of three reported utilization series split using own log means into utilization and implicit base, retain recycling and residual. Report sharp sensitivity to +/-0.5 percentage point rounding and differences for fixed days. No filling missing months.",
+  "robustness": "Always retain all dates in primary comparison. Report endpoints for omitting one or three consecutive changes, no Feb/Mar, early/late halves. For price and quantity compare recent 35 months with 35 adjacent starts and earlier windows. Use calendar-preserving difference filters. Report uncertainty with paired circular resampling of changes, block lengths 2,3,6 and 12. No structural p-values.",
+  "seeds": [
+    202612199001,
+    202612199002,
+    202612199003,
+    202612199004
+  ],
+  "draws": 20000,
+  "blocks": [
+    2,
+    3,
+    6,
+    12
+  ],
+  "sensitivity": "First-order benchmark. Factor grid for production adjustment 0,.15,.6,1.5,3,6 and output curvature 1,2,3 at fixed remaining values. Recompute anchor, local solution and leading hedge for each. Check at default response matrix. Inspect attainable price-output covariance ratios with fixed impulse loadings, removing independence only as a second-moment bound, compare fixed iid, orthogonal, fixed pairwise signs and general contemporaneous PSD alternatives. No modification of source, default distribution or parameters. No selecting a new model from these values."
+}

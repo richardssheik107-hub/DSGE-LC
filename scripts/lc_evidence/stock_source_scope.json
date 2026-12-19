@@ -1,0 +1,42 @@
+{
+  "purpose": "Retrospective transmission diagnosis, not live information, no change to any structural or market input. Documents and selected snapshots inspected before this diagnostic. Calendar 2024-03 to 04 is inherited from march_quote. Annual cases are not representative.",
+  "loss": 0.01,
+  "rounding_tonnes": 0.5,
+  "calendar_source": "LC2407 daily sessions, independent of LC2404-06 price files but same upstream possible",
+  "fees": {
+    "storage_daily": 5,
+    "entry": 25,
+    "assist": 20,
+    "batch": 10,
+    "small": 9000,
+    "bulk": 8000
+  },
+  "days_to_add": [
+    -1,
+    0,
+    1
+  ],
+  "rates": [
+    0,
+    0.02,
+    0.04
+  ],
+  "methods": [
+    "benchmark",
+    "day_high",
+    "scheduled_bid",
+    "post_bid",
+    "post_all_bid"
+  ],
+  "prices": [
+    "lower",
+    "midpoint"
+  ],
+  "routes": [
+    "receipt_like",
+    "new_exempt",
+    "new_10t",
+    "new_20t"
+  ],
+  "note": "All costs as simple unit examples. Receipt-like starts with no incremental entry/inspection. Exemption, stock title, final receipt and damages not verified. Storage counted to final delivery date with a one-day bracket. No claim of realizable trade, no daily accrual calibration of monthly equations."
+}

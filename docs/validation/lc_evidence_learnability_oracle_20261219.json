@@ -1,0 +1,201 @@
+{
+  "scope": {
+    "parent": "90ca1e1fe261e8c7b28e0522c32f311227d8ec36",
+    "source": "Post-diagnostic supplement. After examining the equal-product pairs in learnability_scope.json, probe the nearest continuously disjoint amplitude at or above the bottom cost grid point. No extra estimation nodes or design selection using sign realizations.",
+    "anchor": [
+      0.005,
+      1
+    ],
+    "grid": [
+      [
+        0.00875,
+        0.5
+      ],
+      [
+        0.01,
+        0.5
+      ]
+    ],
+    "continuous": [
+      0.00834,
+      0.5995203836930456
+    ],
+    "continuous_note": "The off-grid amplitude is the prior 32e analytic probe only. The proxy loading is within the previous grid's extrema but not itself a grid point. Its product with the amplitude is the left product. Scalar projection and the exact rational formula cross-check the Jensen upper bound.",
+    "calendar": "Original 35 months. All nuisance other than lambda held at the original proxy truth. Conditional oracle for each grid pair. Hide 16 signs ranked from the 35 cost signs by squared mean difference divided by one plus mean whitened power as in 32e. Reveal the other 124 signs. Sum all possible hidden signs for the exact posterior using equal priors. No innovation data or observed-quote values used to select the hidden set.",
+    "hidden": 16,
+    "seeds": [
+      2026121967811,
+      2026121967812,
+      2026121967813,
+      2026121967814
+    ],
+    "per_seed": 4096,
+    "chunk": 32,
+    "direct_checks": [
+      0,
+      2017,
+      4095
+    ],
+    "family_alpha": 0.01,
+    "replication": "Independent draws across seeds. Common random numbers across the two grid experiments. Absolute error for equal-prior classification versus truth measured by a one-sided Hoeffding bound simultaneous over the two oracle estimators. Numerical replication limited to this first-order experiment."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+    "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+    "scripts/lc_evidence/learnability_scope.json": "71f23b8fb8fa5491579dcc281359f643967a373d13b073788626b17711b10468",
+    "scripts/lc_evidence/learnability.py": "14c530cce514b4215a4aa6fcfd69cdd563d30fa11dc08f87ff017c356705c7c3",
+    "docs/validation/lc_evidence_learnability_20261219.json": "11c31bed02f60a93b35d31b887fb2952ee2fcd7e457854ef49e1ad2e87154c5e",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+    "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+    "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+    "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+    "scripts/lc_evidence/info_test_scope.json": "9968345e0638649188ed5a5bbc321333ff47d922068c7ed905b56caa8986e167",
+    "scripts/lc_evidence/info_test.py": "6a561fa9001dce02e4c90da42325708a18a60737d097033be63280344cfca4c3",
+    "scripts/lc_evidence/info_test_oracle.py": "d92c98935d6cf8732e7121245107cdac4828ee6b94243559cfe4f7e224ce53b2",
+    "scripts/lc_evidence/info_test_oracle_scope.json": "f75ded8f0e57a7eb45bf018098d7c5ac3ebb5cb520568b84bc2ed48f8b18de4b",
+    "scripts/lc_evidence/learnability_oracle_scope.json": "db3e85764ae094ca3a669d9b1c4721ee19ff6870a9a078d4962e8b4556f12a5e",
+    "scripts/lc_evidence/learnability_oracle.py": "6276401b98cacf7fd75497a775351180f7fa9d1a9c7d266064d216ee70bd4af5"
+  },
+  "summary": {
+    "archive": "80b2976991fada4219ef8e0af88d5004f2773b731e987ef43d8208f3084f1941",
+    "continuous": {
+      "right": [
+        0.00834,
+        0.5995203836930456
+      ],
+      "d2": 2.7424542074173037,
+      "jensen": 0.7961698031062414,
+      "below_80": true,
+      "parts": {
+        "P": 2.173571451819078,
+        "Q": 0.4404580250476433,
+        "B": 0.12842473055058293,
+        "M": 8.861960701688894e-32
+      }
+    },
+    "linear": 6.827212609811749e-15,
+    "portfolio": 7.10106298334522e-15,
+    "grid": [
+      {
+        "right": [
+          0.00875,
+          0.5
+        ],
+        "d2": 3.592716721553183,
+        "jensen": 0.8283647953011108,
+        "below_80": false,
+        "parts": {
+          "P": 2.73995558654002,
+          "Q": 0.5552315408613145,
+          "B": 0.1618893446670355,
+          "M": 0.1356402494848135
+        },
+        "hidden_zero_based": [
+          0,
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "revealed": 124,
+        "mixture_count": 65536,
+        "max_direct_error": 1.4210854715202004e-14,
+        "posterior": 0.7803294083932951,
+        "n": 16384,
+        "mc_se": 0.00114150907927498,
+        "empirical": 0.77764892578125,
+        "radius": 0.006357904807495036,
+        "simultaneous_upper": 0.7866873132007901
+      },
+      {
+        "right": [
+          0.01,
+          0.5
+        ],
+        "d2": 6.145913728121563,
+        "jensen": 0.8924286272186417,
+        "below_80": false,
+        "parts": {
+          "P": 4.8710321538489385,
+          "Q": 0.9870782948645596,
+          "B": 0.2878032794080653,
+          "M": 0.0
+        },
+        "hidden_zero_based": [
+          0,
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "revealed": 124,
+        "mixture_count": 65536,
+        "max_direct_error": 1.4210854715202004e-14,
+        "posterior": 0.8403285053583617,
+        "n": 16384,
+        "mc_se": 0.001150996748316521,
+        "empirical": 0.8394775390625,
+        "radius": 0.006357904807495036,
+        "simultaneous_upper": 0.8466864101658567
+      }
+    ]
+  },
+  "local_sha256": {
+    "draws.csv": "137016ec811c6a748161175ebeeb31fc0d866bdf9a898bc4dfca885e054285de"
+  }
+}

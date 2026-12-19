@@ -1,0 +1,40 @@
+{
+  "parent": "90ca1e1fe261e8c7b28e0522c32f311227d8ec36",
+  "source": "Post-diagnostic supplement. After examining the equal-product pairs in learnability_scope.json, probe the nearest continuously disjoint amplitude at or above the bottom cost grid point. No extra estimation nodes or design selection using sign realizations.",
+  "anchor": [
+    0.005,
+    1
+  ],
+  "grid": [
+    [
+      0.00875,
+      0.5
+    ],
+    [
+      0.01,
+      0.5
+    ]
+  ],
+  "continuous": [
+    0.00834,
+    0.5995203836930456
+  ],
+  "continuous_note": "The off-grid amplitude is the prior 32e analytic probe only. The proxy loading is within the previous grid's extrema but not itself a grid point. Its product with the amplitude is the left product. Scalar projection and the exact rational formula cross-check the Jensen upper bound.",
+  "calendar": "Original 35 months. All nuisance other than lambda held at the original proxy truth. Conditional oracle for each grid pair. Hide 16 signs ranked from the 35 cost signs by squared mean difference divided by one plus mean whitened power as in 32e. Reveal the other 124 signs. Sum all possible hidden signs for the exact posterior using equal priors. No innovation data or observed-quote values used to select the hidden set.",
+  "hidden": 16,
+  "seeds": [
+    2026121967811,
+    2026121967812,
+    2026121967813,
+    2026121967814
+  ],
+  "per_seed": 4096,
+  "chunk": 32,
+  "direct_checks": [
+    0,
+    2017,
+    4095
+  ],
+  "family_alpha": 0.01,
+  "replication": "Independent draws across seeds. Common random numbers across the two grid experiments. Absolute error for equal-prior classification versus truth measured by a one-sided Hoeffding bound simultaneous over the two oracle estimators. Numerical replication limited to this first-order experiment."
+}

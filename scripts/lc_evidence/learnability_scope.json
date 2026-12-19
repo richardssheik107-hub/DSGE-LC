@@ -1,0 +1,133 @@
+{
+  "parent": "90ca1e1fe261e8c7b28e0522c32f311227d8ec36",
+  "purpose": "Synthetic first-order distinguishability. No fit, no change to E01-E40 or policy B, no gate relaxation. Follow the original seven-coordinate finite score and add demand and construction persistence. Baseline at the default only. Check two decision points via the pre-existing cost grid, not a joint grid search.",
+  "steps": [
+    0.0005,
+    0.00025
+  ],
+  "coordinates": [
+    "rho_m",
+    "log_sigma_m",
+    "log_sigma_omega",
+    "log_sigma_pj",
+    "log_lambda",
+    "g",
+    "log_error",
+    "rho_omega",
+    "rho_pj"
+  ],
+  "zero_checks": [
+    "storage_linear",
+    "storage_quadratic",
+    "inventory_survival",
+    "rho_kappa",
+    "log_sigma_kappa"
+  ],
+  "inactive": "At the deterministic anchor in the strict zero-stock and slack-intermediation branch only. Use symmetric perturbations of the indicated parameter or log scale, on its own.",
+  "designs": {
+    "status": [
+      35,
+      "original",
+      "",
+      0
+    ],
+    "repair": [
+      35,
+      "complete",
+      "",
+      0
+    ],
+    "wait35": [
+      70,
+      "extend",
+      "",
+      0
+    ],
+    "wait105": [
+      140,
+      "extend",
+      "",
+      0
+    ],
+    "commitment": [
+      35,
+      "original",
+      "C",
+      0.01
+    ],
+    "new_build": [
+      35,
+      "original",
+      "J",
+      0.01
+    ],
+    "capacity": [
+      35,
+      "original",
+      "K",
+      0.01
+    ],
+    "cost_quarterly": [
+      35,
+      "original",
+      "M3",
+      0.01
+    ],
+    "cost_monthly": [
+      35,
+      "original",
+      "M",
+      0.01
+    ],
+    "cost_precise": [
+      35,
+      "original",
+      "M",
+      0.005
+    ],
+    "cost_orders": [
+      35,
+      "original",
+      "MC",
+      0.01
+    ],
+    "all_three": [
+      35,
+      "original",
+      "MCJ",
+      0.01
+    ]
+  },
+  "design": "Retain actual retrospective date masks in all designs except repair, which fills only the four missing synthetic proxy levels. Extension appends complete new months to the original calendar without resetting neutral states. For each added observable, take adjacent log differences after independent measurement noise at the indicated level standard deviation. M is non-wage non-capital unit cost from a matched production line, C is new commitments and J new projects, K is effective capacity. M3 samples every third cost level starting at index 2, differencing across these hypothetical reports only. No annualized or quarterly average substitution.",
+  "pairs": [
+    [
+      [
+        0.005,
+        1
+      ],
+      [
+        0.01,
+        0.5
+      ]
+    ],
+    [
+      [
+        0.005,
+        1.5
+      ],
+      [
+        0.015,
+        0.5
+      ]
+    ]
+  ],
+  "experiment": "Candidate pairs (sigma_m, lambda) with disjoint continuous hits and a common product. All else fixed. Relative amplitude tolerance 25 percent. Equal weights, fresh paired signs and Gaussian level errors. Report the full-sign oracle Jensen upper bound and a feasible hidden-sign quadratic decision rule. Pair classification only. No new estimator.",
+  "seeds": [
+    2026121967801,
+    2026121967802,
+    2026121967803,
+    2026121967804
+  ],
+  "n_per_seed": 1024,
+  "metrics": "Linearized scatter of the finite covariance score G^-1 V G^-1. Use actual fourth cumulant of independent signs. Include the log ratio of demand and cost amplitudes, the proxy scale product, and the price-output moment correlation from expected sample covariances on the same initial 35 months. Not standard errors of estimated parameters, not hit rates. No stationary prior or model selection."
+}

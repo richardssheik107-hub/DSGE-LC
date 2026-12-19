@@ -1,0 +1,18 @@
+{
+  "reference": "90ca1e1fe261e8c7b28e0522c32f311227d8ec36",
+  "scope": "Single initial date. Inherited circulating inventory is an initial endowment of I before survival, in units of deterministic monthly Q. The initial origin, accumulation and financing of the stock are not explained. No trade shock or transition added. Current choice restricted to liquidate all. Tomorrow and beyond use unchanged policy B.",
+  "center": "m.base with inherited risky positions, z=0 as preassigned level of exogenous states. This is a benchmark state, not a fifth or zero innovation. The other four states take all current demand/cost sign pairs, holding both other signs positive. All 16 independent next signs retained.",
+  "center_ratios": [0, 0.0001, 0.0005, 0.001, 0.0025, 0.005, 0.01, 0.015, 0.02, 0.025, 0.03, 0.04, 0.05, 0.075, 0.1, 0.15, 0.2, 0.25, 0.35, 0.5],
+  "indices": [3,7,11,15],
+  "shock_ratios": [0, 0.0025, 0.005, 0.01, 0.02, 0.05, 0.1, 0.25],
+  "solver": "18 contemporaneous unknowns in units of the positive anchor and Q scaling for two free futures positions. Scaled conditions from LocalProjection with physical sales including surviving inherited stocks. Powell hybrid, fixed relative finite difference setting. Continue the roots of the reduced equations even if E24 or downstream gates reject them, so that invalid regions are recorded. A rejected state is never counted as eligible or simulated forward to seed a new state.",
+  "xtol": 1e-10,
+  "eps": 1e-12,
+  "maxfev": 80,
+  "factor": 0.1,
+  "start": "Use the original policy at zero opening stock as a starting vector. Linear extrapolation in opening stock from the last two available roots, otherwise hold the previous root. If the predictor fails or misses the reduced target, also try the previous root where distinct. Keep all attempts and select the smallest scaled infinity norm, ties first.",
+  "reduced_target": 1e-8,
+  "agreement": 2e-12,
+  "validation": "Require scaled target and original evaluation with 16 successors, 431 residuals, all strict branch margins and unchanged settlement and raw tolerances. Then evaluate all 16 successor states against 16 next states each under the frozen rule. Track current equation, E24 and continuation failures separately. No deletion or interpolation. A rejected liquidate-all candidate does not establish positive equilibrium stock.",
+  "limits": "No full positive-stock policy, no general equilibrium with changed supply law, no real-stock calibration or feasibility claim outside the recorded finite checks."
+}

@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+**[价量差距与开工变化](docs/34_lc_sign_20261219.md)**　[零库存条件](docs/34a_lc_carry_gap.md) · [参数可辨别性](docs/34b_lc_learnability.md) · [库存资料](docs/34c_lc_stock_source.md) · [期初带货实验](docs/34d_lc_open_stock.md)
+
+2026 年 12 月 19 日。价格与全国产量同向的部分主要出现在工艺开工率变化上。原模型经营投入变化对价量协方差的贡献为负。期初额外存货一次性释放可以同时压低新产量和现价，31 个正期初库存候选通过当期和全部一级后继检查，16 个未通过。现有证据不足以从原零库存分支识别损耗、仓储费或真实库存动机。
+
 **[需求、经营与建设冲击](docs/33_lc_mechanisms_20261219.md)**　[报价时点检验](docs/32l_lc_price_clock.md) · [模拟汇总](docs/validation/lc_evidence_region_effects_20261219.json) · [起点对照](docs/validation/lc_evidence_region_comparison_20261219.json)
 
 冻结政策 B 的独立验收、配对实验与历史起点对照共检查 2,944,665 次状态，均满足原容差。在给定的合成参数下，需求增强与经营成本上升均推高现货价，前者促进生产，后者抑制生产。四种冲击历史下方向一致。已查路径中库存为零，抵押约束未绑定。

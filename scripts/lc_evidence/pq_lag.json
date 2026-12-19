@@ -1,0 +1,18 @@
+{
+  "parent": "pq_grid.json",
+  "context": "Exploratory after observing sign reversal when adjustment is large in an 18-point re-solved linear grid; no selection or tuning. Every row retains its own recomputed portfolio, ignores re-pricing the linear loadings for hypothetical weights. Not an estimation.",
+  "moments": [
+    "price_variance",
+    "output_variance",
+    "covariance",
+    "lag_price",
+    "lag_output",
+    "p_leads",
+    "q_leads"
+  ],
+  "targets": "Scale both observed and modeled log growth by empirical SD, demean over all 34 transitions, divide all products including lag by 33. No weighting by estimated precision. Same forward-start and prehistory cases as pq_grid. All coefficient matrices are Gram/cross-Gram sums over independent dates.",
+  "weights": "Independent nonnegative variance scaling; nonnegative mixtures of sign corners preserving symmetric binary marginal laws up to one common scale; unrestricted positive semidefinite contemporaneous mixing. Same matrix across dates. Collateral inactive throughout. No serial dependence among innovations.",
+  "solver": "Minimize the largest absolute moment discrepancy. Column generation with eigenvalue separation. Report both a primal upper bound via explicit feasible covariance and dual lower bound via nonpositive spectral support. Zero only concerns moment compatibility at fixed loadings.",
+  "tol": 0.000003,
+  "cap": 165
+}

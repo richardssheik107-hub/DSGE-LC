@@ -1,0 +1,16 @@
+{
+  "scope": "Retrospective inventory diagnostics for the B policy accepted at 90ca1e1fe261e8c7b28e0522c32f311227d8ec36. Preserve the original four-innovation system, quantities, prices, signs, path lengths, tolerances and checkpoints. No new simulation law, no fitting, no estimates from trade data.",
+  "groups": ["constant","children","first","second","fresh","random","turn","release","short","suffix","R7C","Wturn","Wshort","Sfail","Schild","Wchild"],
+  "counts": "All 253593 state visits of independent evaluation, including nonunique paths, inherited cases and alternate successors. Group random covers the 2048 held-out 69-month paths. No merging with paired simulations.",
+  "components": "Report P+s-alpha*E[M P_next] directly from the raw E24 diagnostic and P+s-alpha*q*F from the hedged deviation. Split the loss-discount interaction equally using the two orders. State all component means relative to each contemporaneous P, alongside unconditional sample extrema (not population moments).",
+  "frictions": ["storage","loss","funding"],
+  "screen": "All eight subsets at unchanged P, F. Omit a term by substituting the arithmetic boundary s=0, survival=1 or q=1 in P+s-alpha*q*F. Sign classes at +/-1e-8 in levels. q=1 is a financing diagnostic only. Signed extrema retained even if inside the tolerance band.",
+  "probes": ["first","minimum_gap","minimum_gap_over_spot","maximum_basis","maximum_no_loss_value","maximum_qF_minus_P","maximum_pricing_difference"],
+  "replay": "First occurrence in benchmark generation order for each selection in each stratum. Verify by full 16-branch scalar controls, raw equation replay, separate E22 and E35 corrections, and one-sided utility derivatives with and without financial offset. No averaging across probe selections.",
+  "positive_direction_steps": [1e-7, 5e-8],
+  "step_unit": "Fraction of present I-owner consumption divided by P+s. Finite current sacrifice covered out of consumption. Unhedged sale next month, or sell alpha*d forward and reduce bond holdings by alpha*d*F. Hold other private decisions and all prices fixed.",
+  "identity_tolerance": 2e-12,
+  "utility_tolerance": 2e-11,
+  "economic_conditions": "At each verified row I=0 and debt slack. For fixed zero-stock allocations, changing loss or the cost schedule leaves every displayed equality except the E24 inequality unchanged. Check the most permissive alpha=1, s=0 at the original SDF and at qF. No inference for untested states or a re-solved equilibrium.",
+  "exclusions": "No clipping, positive inventory paths, ad hoc convenience yield, modified forecasts, model changes, claims of uniqueness or global optimality."
+}
