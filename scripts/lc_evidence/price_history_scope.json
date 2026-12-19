@@ -1,0 +1,8 @@
+{
+  "purpose": "Strengthen 38d after observing all its results. Keep all five boxes. Use the entire observed output history to limit utilization, including after a rebound. Keep the positive load term in E09 at every low date. Require a single quantity and price conversion per window, preserve the separate daily sensitivity. Additional check of arbitrary price timing shifts is not an estimate.",
+  "method": "Write a necessary lower curve L/p and upper line H/p for every eligible date, allowing adversarial quantity errors. The scale of price is common. Search the nonnegative quantity scale, including zero as a relaxation. For each trial the largest required ratio is max(L/p)/min(H/p). A witness provides an upper bound on this relaxed optimization, a convex combination of date-pair inequalities proves a lower bound using a quadratic minimum over the full interval.",
+  "checks": "Compare against original pairwise lower bound. Check the relaxed maximum on a grid. Keep every window, quantity noise level and scenario. No change to original parameters or empirical files. No reachability or global-fit conclusion.",
+  "bisections": 64,
+  "guard": 1e-9,
+  "grid": 401
+}

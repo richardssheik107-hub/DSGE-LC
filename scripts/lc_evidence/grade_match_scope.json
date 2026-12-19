@@ -1,0 +1,39 @@
+{
+  "study": "LC_GRADE_MATCH_01",
+  "parent": "dd5af33dc7c75cf8a1a54cfa6022a49223b69266",
+  "status": "Exploratory. The prior screen had seen paired-month correlations for the 2020--2025 workbook, grade price split, relative premium and subperiods. This design was written before the dynamic joint extrema, fixed mixtures and release comparisons. No parameter estimation, data extension or input revision.",
+  "calendar": "Use observed matched SMM dates for domestic 99.5% battery and 99.2% industrial zero-grade quotes. CPI-deflate both monthly arithmetic means on exactly the same dates. Match workbook tonnage for battery grade, industrial grade and all grades separately. The quote is a proxy in each broad output class and not a delivery or sales price. No redistribution of licensed observations.",
+  "windows": {
+    "early": [
+      "2020-01",
+      "2022-10"
+    ],
+    "late": [
+      "2022-11",
+      "2025-09"
+    ],
+    "routes": [
+      "2023-01",
+      "2025-09"
+    ],
+    "front": [
+      "2023-01",
+      "2024-05"
+    ],
+    "back": [
+      "2024-05",
+      "2025-09"
+    ],
+    "first_levels": [
+      "2022-11",
+      "2024-07"
+    ]
+  },
+  "checks": "Read the original licensed workbook and both frozen histories. Verify units, dual daily quote headers, the published output-grade gap, monthly inputs and measured real prices. Retain all original observations. Contrast month means, first and last matched quotes, first and last five-day means. Contrast all grades, both individual grades, actual calendar-day mean output, earliest archived month growth, headline tonnes where contiguous, June-2024 case, later post-month reports and paired total where present. Earliest archived release is not necessarily first public knowledge. Later versions need not share one print date. Report the count of rates printed before month-end or on the last day.",
+  "decomposition": "CPI-deflated log price changes and log output changes. Keep common means and denominators for lag numerators. Decompose the covariance of battery price and total output into two price and three flow components. Common log price is the equal log-mean index. Second component half log price premium. Divide increments of each grade and unassigned differences by the exact logarithmic mean of the total. Report matched pair correlations and relative price vs relative production movements. No mapping between grades and process route is assumed.",
+  "grades": "For each window and output version compare all fixed geometric mixes of the two monthly arithmetic quote means, with exact bounds also on normalized correlation extrema. Additionally compare common quantile-of-date calendars with mixtures of both quotes on the same calendar. A linear functional of price log levels gives exact range for geometric pooling, and a joint bound for common arithmetic pooling using the range-squared/8 Jensen correction. Analyze same-month and price-leading-minus-quantity-leading products. Bound their signs with a common normalization in units of the primary price and output standard deviations, not re-standardized extrema.",
+  "stress": "Allow each month to select any convex mixture between its two grade means or, separately, any quote/date inside the month. Select one aggregate output per month from the enclosing range of workbook, dated actual (post-month) survey tables, June case and first published levels where available with a half-step expansion. No estimates dated within the month used for the post-month table range. First printed levels alone use their own approximation intervals over 21 contiguous months. The first growth series uses its own printed rate intervals, not inferred adjacent levels. Mark these as hypothetical adverse envelopes, not a new measured panel.",
+  "proof": "For joint interval uncertainty divide centered cross-products by fixed full-sample primary norms. Each price or quantity variable enters separately affinely, so box extremes are at corners. For level boxes fix first and last price and output, giving both means by telescoping. Evaluate the resulting chain of adjacent and next-adjacent terms by dynamic programming, recompute the witnesses directly. For dated growth intervals and variable prices, fix the first two and last two price levels. This fixes the price mean and the end changes used to account for demeaning the rates while optimizing prices and rates jointly. Unit tests must compare the dynamic algorithm with exhaustive small cases.",
+  "supplement": "Input inspection found a second set of WK tables from October 2024 and August 2025 that quote 24 completed months. One, January 2025, extends the archived envelope of the industry route tables. Include these in the release stress in addition to the planned dated route table levels. Neither replaced nor dropped any primary series.",
+  "tolerance": 1e-9
+}

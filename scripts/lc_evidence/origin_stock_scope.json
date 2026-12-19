@@ -1,0 +1,86 @@
+{
+  "base": "0ff0b9cd8547891dad9996d0a40948b0f2a4efd2",
+  "name": "Origin of storage with no incoming stock. Conditional inherited quantities only.",
+  "known": "Exploratory one-date pilot (not a passed result) suggested E24 changes sign with q_prev around 2.3 times monthly Q, C_prev near 0.62 times C. That one-date pilot had failed successor residuals. The complete 69-month ex-post output decline ratio was already seen. No estimation or change of the shock law.",
+  "grid": [
+    [
+      1,
+      1
+    ],
+    [
+      1.25,
+      1
+    ],
+    [
+      1.5,
+      1
+    ],
+    [
+      2.25,
+      1
+    ],
+    [
+      2.3,
+      1
+    ],
+    [
+      2.5,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      0.8
+    ],
+    [
+      1,
+      0.7
+    ],
+    [
+      1,
+      0.62
+    ],
+    [
+      1,
+      0.6
+    ],
+    [
+      1,
+      0.5
+    ],
+    [
+      1.25,
+      0.7
+    ],
+    [
+      1.25,
+      0.6
+    ],
+    [
+      1.5,
+      0.75
+    ],
+    [
+      1.5,
+      0.6
+    ]
+  ],
+  "state": "Replace only inherited Q and previously contracted delivery in the central state. Inventory at start, current exogenous levels and predetermined financial ownership remain as before. No surprise injection. Include all original 16 next signs. Conditional states need not come from the preceding policy; no assertion of reachability. q_prev must not exceed anchor capital under a stationary plant prehistory. Compare implied ratio of consecutive quantities with historical ratios separately.",
+  "methods": "Use the saved central zero-stock three-date solution. In other cases solve the first two dates with zero carry, then use the signed equations for carry if the relaxed E24 is negative, followed by the full three-date solve with date 0 and 1 complementary regimes. Two-date roots only for initialization and diagnosis, never cited as validated equilibria. Keep every failure. Date 2 is required to liquidate, date 3 B unmodified. Solve the same 19-row system as 35d. If the one-date initialization fails, refine the continuation step; interpolate inputs only for initialization. No interpolation among accepted decisions.",
+  "increments": [
+    0.1,
+    0.05,
+    0.025
+  ],
+  "max_q_increment": 0.25,
+  "check": "Fresh process, restore all 16^h signs per date. Test actual state links to reduced states ignoring only collateral in the equality-of-states comparison, then perform the full original branch check including collateral at every node (1+16+256+4096). Classify root and horizon failures separately. Compare worst B by direct scalar replay. 431 original entries per defined node. Release only aggregate results.",
+  "h": 3,
+  "raw": 1e-8,
+  "settle": 1e-12,
+  "reduced": 1e-10,
+  "transition": 2e-12,
+  "interpretation": "A positive I0 here would be deliberate storage from new production. Distinguish it from an inherited endowment and from a demonstrated transition starting at the central anchor. No real inventory parameter recovery."
+}

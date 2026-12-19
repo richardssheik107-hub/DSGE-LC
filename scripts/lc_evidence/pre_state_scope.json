@@ -1,0 +1,102 @@
+{
+  "base": "0ff0b9cd8547891dad9996d0a40948b0f2a4efd2",
+  "purpose": "Necessary predecessor restrictions for the exploratory conditional no-inventory grid, after learning that the low inherited commitment and high lagged output points can reverse the carry condition. No new equilibrium, retuning or extrapolation of policy B.",
+  "inputs": "Use the exact 16 rows and Q,C normalization of origin_stock_scope.json; current exogenous coordinates zero in each hypothetical state, all other coordinates fixed at 32j base including the original nonzero old positions, not a zero-risk asset allocation.",
+  "ratios": [
+    [
+      1,
+      1
+    ],
+    [
+      1.25,
+      1
+    ],
+    [
+      1.5,
+      1
+    ],
+    [
+      2.25,
+      1
+    ],
+    [
+      2.3,
+      1
+    ],
+    [
+      2.5,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      0.8
+    ],
+    [
+      1,
+      0.7
+    ],
+    [
+      1,
+      0.62
+    ],
+    [
+      1,
+      0.6
+    ],
+    [
+      1,
+      0.5
+    ],
+    [
+      1.25,
+      0.7
+    ],
+    [
+      1.25,
+      0.6
+    ],
+    [
+      1.5,
+      0.75
+    ],
+    [
+      1.5,
+      0.6
+    ]
+  ],
+  "finite": "Exact rational 4/5, 3/4, 7/10, 4/5 and 1/100. For each date find the minimum distance to zero by matching two signed integer half-sums, verify against direct enumeration at short horizons. Coordinate extremes can be attained jointly only because the shock law is the full product. Finite dates do not bound an infinite support closure.",
+  "exact_steps": 36,
+  "brute_steps": 13,
+  "short_B": "Treat B only as a numerical mapping, without dropping any policy states. From its own zero-shock starting coordinates apply the actual first innovation before the first decision. Enumerate every sign history through 3 decisions and bound the next lagged coordinates for all 4th-date signs. No new raw feasibility certification.",
+  "B_steps": 3,
+  "visits": "Read all 32j archived states, separately B path points, new random paths, evaluated children and archived inherited states. State4 and state5 are previous Q and C, not current. Normalize by Qbar,Cbar. Report minimum linfinity distance over both coordinates, distance to the rectangular hull, and the actual nearest state labels. Counts are visits, not independent draws.",
+  "prior": "Assume exact predecessor E22.D,E23,E33.W,E34,E35, date t conditions on every sibling including static CES and technology, market clearing, positive consumption, nonnegative other uses. Explicit neighborhood of asset, demand, cost, inherited forward, capacity and opening inventory. No continuation based on B. Compare against the weak single-branch weight restriction. No treating a supplied price pair as an estimated historical observation. Replay unscaled E22.D, E23, E35.W and D on each of the 80 constant-history parent dates with the full 16 first children saved in 32j (all signs, lengths 36,48,60,65,67). This cross-check is distinct from applying the exact exclusion theorem.",
+  "box": {
+    "omega": [
+      0.338,
+      0.362
+    ],
+    "input_lower": 0.19,
+    "w0": [
+      0.61,
+      0.658
+    ],
+    "C_max": 0.07,
+    "F": [
+      0.555,
+      0.557
+    ],
+    "available_max": 0.7,
+    "worker_old_bonds": [
+      -0.5,
+      0
+    ],
+    "buyer_old_bonds_min": -0.5,
+    "discount_floor": 0.21
+  },
+  "tolerance": 2e-12
+}

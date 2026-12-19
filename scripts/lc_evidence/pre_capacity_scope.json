@@ -1,0 +1,60 @@
+{
+  "purpose": "Post-37b analytic restrictions on high predecessor output after learning that an exogenously supplied 2.50 row can support positive inventory. The rectangular certificates below were developed by exploring inequalities, not pre-registered forecasts or model estimates.",
+  "state": "t is the date of the conditional grid. The previous choice of I is zero, the previous F at least .555, inherited capacity and queues satisfy the explicit backward caps. Start from the original stationary quantity and physical queues before the first innovation.",
+  "hypotheses": "Along the realized prior path, each date has an available upper bound A=effective capacity + survival times inherited inventory at most U. Each earlier commitment is an interior plan under the original pricing kernel. At every candidate crossing all immediate successors must satisfy the static equilibrium, positive inputs, and the physical bound for the next delivery. The t-1 production, labor, worker budget, futures, inventory and debt conditions and the full support of feasible date-t production are imposed. Under the current construction lag t+2 capacity is already predetermined at t. No assumption of future liquidation or policy B.",
+  "columns": [
+    "U",
+    "prior_C_limit",
+    "excluded_Q_from",
+    "sibling_price_floor",
+    "sibling_v_floor"
+  ],
+  "certificate": [
+    [
+      0.75,
+      0.37,
+      0.49,
+      0.182,
+      0.98
+    ],
+    [
+      0.76,
+      0.38,
+      0.5,
+      0.18,
+      0.98
+    ],
+    [
+      0.8,
+      0.4,
+      0.515,
+      0.182,
+      0.98
+    ],
+    [
+      0.86,
+      0.44,
+      0.545,
+      0.174,
+      0.98
+    ],
+    [
+      1,
+      0.545,
+      0.65,
+      0.156,
+      0.96
+    ]
+  ],
+  "cuts": {
+    "sibling_x": 0.535,
+    "parent_x": 0.51,
+    "F_min": 0.555,
+    "K_now": 0.69,
+    "K_previous": 0.69,
+    "K_two_back": 0.71
+  },
+  "window": "For first-ever positive inventory after the anchor, earlier realized stocks are zero. Conditional on the inherited plant, count backwards the fewest months separating the high capacity date from today, and forwards the earliest month new investment can affect productive capacity. No claims of attainability once the lower bound has elapsed.",
+  "sample": "Review every B timeline from 32j, excluding separate fixed points and auxiliary branches. Report maximum A, C and Q by group and number of complete paths crossing each A ceiling. Never infer a physical upper bound from missing simulated visits.",
+  "portable": "Exact Fraction comparisons for sufficient inequalities; finite floating calculations on 32j diagnose algebra and visited ranges only. No changed tolerances or new branch solutions."
+}

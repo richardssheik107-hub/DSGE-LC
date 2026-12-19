@@ -1,0 +1,70 @@
+{
+  "model": "LC_DSGE_EQCHAIN_20261126",
+  "base": "dd5af33dc7c75cf8a1a54cfa6022a49223b69266",
+  "purpose": "Necessary conditions for simultaneous levels, no historical parameter fitting. Infer compulsory slack from a monthly output decline. Compare the price at a forced-slack date with all prices whose next two dates remain inside the same window.",
+  "known": "Exploratory. Signs, price extremes and output declines of the 69-month sample have been seen. Results are conditional bounds, not inferential thresholds. No replacement of observations. A necessary condition is not a fit.",
+  "mapping": "Actual P = constant times CPI-deflated monthly spot times exp(error_P), Q = independent constant times nationwide production times exp(error_Q). Constants positive and common over a window. Market and model levels differ. All monthly errors in absolute natural log units. Lower bound on uniform price error, with adversarial quantity errors. Permit distinct errors by month. Keep each window independent. Separate diagnostics for average production per calendar day.",
+  "windows": {
+    "full": [
+      0,
+      69
+    ],
+    "late": [
+      34,
+      69
+    ],
+    "early": [
+      0,
+      34
+    ]
+  },
+  "date_rule": "Both dates except first must have previous output. Low date must have two further dates in window. All ordered distinct dates, not necessarily in time order. Count distinct high and low observations and a maximum matching of non-overlapping date PAIRS (can share lag data). Also report concentration across high dates.",
+  "cases": [
+    {
+      "A": 1,
+      "U": 1,
+      "I": 0,
+      "B": 1.05,
+      "b": 0
+    },
+    {
+      "A": 1,
+      "U": 1,
+      "I": 1,
+      "B": 1.05,
+      "b": 0
+    },
+    {
+      "A": 1.9,
+      "U": 1.9,
+      "I": 1.9,
+      "B": 1.05,
+      "b": 0
+    },
+    {
+      "A": 1,
+      "U": 1,
+      "I": 0,
+      "B": 1.05,
+      "b": 0.9
+    },
+    {
+      "A": 1.9,
+      "U": 1.9,
+      "I": 1.9,
+      "B": 1.5,
+      "b": 0
+    }
+  ],
+  "caps": "A bounds Q+.99 incoming I. U bounds next and second effective capacity on the realized calendar, hence in all siblings. I caps end stock. B bounds the conditional expected producer SDF at both dates including all siblings. b is an optional lower bound at the low date, used only under zero inventory.",
+  "errors": [
+    0,
+    0.01,
+    0.025,
+    0.05,
+    0.075,
+    0.1
+  ],
+  "check": "Independent interval intersection check, random branch algebra and exact constant checks. Conservative -1e-9 guard on violations in log ratio, skip nonpositive lower bounds. Show failure to exclude. No temporal cutting or optimizing A to data.",
+  "guard": 1e-9
+}
