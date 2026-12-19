@@ -1,0 +1,61 @@
+{
+  "parent": "5fead81732cb671f441de72a8b3126ea28fbea45",
+  "scope": "Stage 6 synthetic diagnostic only. Reuse recovery_scope.json unchanged including masks, nuisance grid, shock law, signs, finite covariance loss, scales, linear gates and grids. Fix the other structural parameter exactly at its default. No new joint or market fit.",
+  "masks": {
+    "P": 34,
+    "Q": 34,
+    "B": 21,
+    "M": 27
+  },
+  "baseline": {
+    "rho": 0.75,
+    "sigma": 0.01
+  },
+  "holdouts": {
+    "rho": [
+      0.6,
+      0.85,
+      0.825
+    ],
+    "sigma": [
+      0.0075,
+      0.0125,
+      0.009375
+    ]
+  },
+  "design": "Each target separately. The last holdout in each list is halfway between two candidate nodes and is never a candidate. Score every truth separately. The other two cover lower and upper values inside the grid. No selection by outcomes.",
+  "seeds": [
+    20261219031,
+    20261219032,
+    20261219033,
+    20261219034
+  ],
+  "replications_per_seed": 256,
+  "pairing": "Each seed drives independent signs and Gaussian level errors via finite_score.shock_draws. Use the same columns for the two targets, truths, nuisance methods, alternative initial wealth and no-feedback design. Do not pool scenarios as independent runs.",
+  "r7c": "88e503ab0dd5f3d249dee87377aa7077bb2c1cdd538277ff1c826519029a1e63",
+  "r7c_control": "Reuse both linear and nonlinear versions of fresh_iid (512 archived pairs, not new seeds), baseline only. Reject incomplete paths or hash discrepancies. Fixed finite linear score for each generator.",
+  "wealth_shifts": [
+    -0.001,
+    0.001
+  ],
+  "wealth": "Linear baseline only. Shift inherited producer bonds by d and worker bonds by -d, keeping total assets and financial collateral unchanged. This is half a default normalized bond unit in either direction. Use the known initial displacement to compute the finite conditional mean separately for every candidate, with all neutral roots retained.",
+  "methods": [
+    "PQBM_known",
+    "PQBM_profile"
+  ],
+  "controls": [
+    "PQBM_ignore_price",
+    "PQB"
+  ],
+  "controls_scope": "Default linked proxy g=0.5 in all cells except one matched linear baseline control with true and known g=0. Use the omit-feedback and no-proxy scores only on the default linked linear baseline. All controls are diagnostic and excluded from the decision.",
+  "tolerance": {
+    "rho": 0.1,
+    "sigma": 0.25
+  },
+  "roundoff": 1e-10,
+  "min_near": 0.8,
+  "max_edge": 0.1,
+  "rationale": "Retain existing pointwise absolute rho and relative sigma rules. Project screening choice, not a statistical critical value. Require at least four histories out of five near truth and no more than one out of ten at a target grid extreme. A point can count as both near and on edge. Report Monte Carlo standard errors separately.",
+  "decision": "Pass per target and method only if every default, holdout, wealth and archived pair cell passes separately, including zero numerical failures. Require both known and profiled methods to advance a target, and both targets before reconsidering joint work. No pooling or alternative-method override.",
+  "failures": "Stable first minimum in declared order. Any nonfinite loss invalidates its history, recorded as a miss with no estimate. Use all paths as hit and boundary denominators. Bias and RMSE on finite estimates only. A failed grid solve, Cholesky, upstream gate or digest aborts the complete design."
+}

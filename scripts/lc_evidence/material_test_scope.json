@@ -1,0 +1,45 @@
+{
+  "question": "Retrospective E25 necessary conditions for a time-invariant fraction of survey stock representing model inventory. Reuse prior inputs without estimating the economic model or imposing apparent use.",
+  "first": "2023-07",
+  "last": "2025-08",
+  "opening": "2023-06",
+  "production": [
+    "book",
+    "case"
+  ],
+  "survey": [
+    "previous",
+    "closest"
+  ],
+  "stock": [
+    "stock",
+    "smelter"
+  ],
+  "basket": [
+    "three",
+    "ordinary",
+    "with_six"
+  ],
+  "intensity": [
+    "low",
+    "high"
+  ],
+  "timing": [
+    0,
+    1,
+    2
+  ],
+  "survival": [
+    1,
+    0.99
+  ],
+  "net": [
+    0,
+    1
+  ],
+  "tol": 1e-8,
+  "inputs": "Reuse physical units in tonnes from feed and material. Demand proxy uses only completed cathode output and firm ratios. The common fraction restriction is an auxiliary measurement assumption. Unmeasured use is unrestricted and nonnegative. No statistical inference.",
+  "timing_rule": "Allow zero, one or two months of early input for each completion, split freely. Free initial work in progress for up to the first H loads and no requirement on completions after sample. Carry of work in progress has no carbonate loss.",
+  "targets": "Minimize the range of the inventory fraction over endpoints in [0,1]. Separately minimize a common nonnegative multiplier on monthly net imports with a constant inventory fraction. Values above one are infeasible at observed net imports. Bookkeeping sensitivity only, no changes to E25.",
+  "comparisons": "Primary scenario uses book output, latest survey no later than month-end, all surveyed stock, five grades, both intensities. Show smelter, three and six product, calendar and output alternatives without pooling them as statistical tests."
+}

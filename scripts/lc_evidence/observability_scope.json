@@ -1,0 +1,24 @@
+{
+  "scope": "Supplement after solo design. Value of better measurement versus longer histories. Synthetic only. Single targets. Never changes solo gate.",
+  "panel": "Use paired 35 month solo columns, base truth only, known mapping with existing PQB. Remove only cost missingness or replace M by measured pure z_m with 0.010 or 0.005 level noise. No actual data filled.",
+  "ar": "Observe direct log operating-cost state alone. Zero pre-window state. Cost innovations and independent level errors are shared across designs. Known log center vs first differences only. Use the finite covariance score, the original solo grids and gates. Also use exact innovation support on noiseless levels as a diagnostic.",
+  "lengths": [
+    35,
+    70,
+    140
+  ],
+  "errors": [
+    0.01,
+    0.005,
+    0
+  ],
+  "seeds": [
+    20261219631,
+    20261219632,
+    20261219633,
+    20261219634
+  ],
+  "reps": 256,
+  "truths": "Default only. Not sufficient for approval. No full model simulation beyond 35 months, only the exogenous AR law.",
+  "design": "Suffixes extend paths, not independent replicates. Compare scores for the direct measurement process holding the other parameter at truth. Signs exact only in the noiseless support control."
+}
