@@ -1,0 +1,20 @@
+{
+  "scope": "Post-bound supplementary numerical check, fixed after seeing the analytical witnesses and before partial-revelation simulation. Same original 35-month linear system and actual masks with LINK = (1,0.5,0.01), no market data. This supplements, never replaces, the deterministic bounds and pre-existing gates.",
+  "target": "rho",
+  "left": 0.45,
+  "right": 0.651,
+  "sigma": 0.01,
+  "question": "The smallest continuous original-map analytical upper bound was inconclusive. Recheck this same synthetic pair with less privileged oracle information. No pair or estimator selection on the new draws.",
+  "hidden": 16,
+  "design": "Give the classifier both parameter values and 124 of 140 true signs. Among cost signs, withhold the 16 largest columns by squared whitened loading difference divided by one plus their mean squared whitened signal norm, ties by lower month index. Original measurement error covariance, all dates, shared price measurement. Fixed deterministic design based on loadings only.",
+  "seeds": [
+    20261219911,
+    20261219912,
+    20261219913,
+    20261219914
+  ],
+  "per_seed": 4096,
+  "batch": 32,
+  "criterion": "Under independent equiprobable hypothesis, sign and Gaussian draws calculate max posterior using exact enumeration of 2^16 hidden signs per hypothesis, stable log-sum-exp and equal priors. Average is an unbiased estimate of the privileged Bayes accuracy. Report a one-sided 99% Hoeffding upper confidence bound using max posterior in [1/2,1]. Compare only this bound with 0.80, no optional stopping. Monte Carlo claim only, not a deterministic proof. DGP-specific bound for weaker observations, no claims about real costs.",
+  "alpha": 0.01
+}

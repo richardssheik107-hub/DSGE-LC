@@ -1,0 +1,34 @@
+{
+  "scope": "Post hoc sampling check motivated by a sign gap. Conditional on first-order loadings with zero initial history and 35 fixed dates. No estimation or structural p-value.",
+  "statistic": "Sample covariance of real price log changes with volume log changes divided by sample variance of volume changes. Use national statistic and compare variants and omissions.",
+  "logic": "Positive upper bound on the ratio of expectations from independent loadings. Orthogonal errors in price or quantity cannot increase it. This does not bound every finite realization.",
+  "finite": "Draw independent two-point innovations with four signs. For each tape bound the realized ratio for every linear combination of the three nonzero first-order channels including ex post choices. Check eigenvalues of C - threshold V and generalized eigenvalues on fixed blocks. This is an envelope, not a change to the structural equations, a policy or a fitted amplitude. Measurement errors and nonlinear re-solution are outside this sampling envelope.",
+  "seeds": [
+    202612199100,
+    202612199101,
+    202612199102,
+    202612199103,
+    202612199104,
+    202612199105,
+    202612199106,
+    202612199107,
+    202612199108,
+    202612199109,
+    202612199110,
+    202612199111,
+    202612199112,
+    202612199113,
+    202612199114,
+    202612199115
+  ],
+  "per_seed": 16384,
+  "chunk": 1024,
+  "check_blocks": [
+    0,
+    7,
+    15
+  ],
+  "alpha": 0.01,
+  "confidence": "One-sided exact binomial 99 percent bound conditional on one fixed real threshold. Monte Carlo integration error only, not inference on the real economy.",
+  "timing": "Compare P_t and Q_(t+lag) for lag -3 to +3 using the same first-order matrices. Do not identify a causal effect from a lead or lag."
+}

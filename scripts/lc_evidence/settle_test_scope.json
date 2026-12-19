@@ -1,0 +1,36 @@
+{
+  "parent": "82109af6f6d36349a3cf9f28e767635087362f87",
+  "question": "Does adding a same-day identified next-month LC quote to a same-grade spot benchmark reduce error for domestic battery-grade 99.5% spot on the last trading date? Nominal CNY/tonne, monthly origins. Historical pseudo-out-of-sample only, without fitting any structural parameter.",
+  "delivery": [
+    "2024-01",
+    "2025-09"
+  ],
+  "holdout_start": "2025-01",
+  "dates": [
+    "10th",
+    "30d"
+  ],
+  "prices": [
+    "close",
+    "settle"
+  ],
+  "targets": [
+    "expiry",
+    "last5"
+  ],
+  "primary": "Fixed tenth observed session of the prior month, specific next delivery, futures close versus unchanged current spot for expiry-day spot. Equal contract weights. Last 9 deliveries (2025) as chronological holdout, 12 earlier deliveries for development and all 21 separately. No rolls, nearby-continuous series, fitted coefficients or carry subtraction in this comparison.",
+  "information": "All origin observations through the quote date assumed usable by 00:00 local time the following calendar day in both arms. Ex post matched nominal spot and individual contract close/settlement, no same-day sequence claim. Prior spot targets for rolling models must end strictly before the quote day, excluding same-date labels even if that day's spot is visible. No future contract volume, basis or realized maturity prices as features.",
+  "matching": "Use frozen observed-market calendar, contract_audit calendar_pairs, historical P column and broker expiry cross-checks. 30d retrospective sensitivity uses nearest expiry minus 30 calendar days within +/-3, ties earlier. Preserve LC2403 30d missing. last5 is the arithmetic mean on the last five observed market sessions through expiry, all strictly after cutoff. Never replace absent quotes, industrial-grade prices, or spot with delivery settlement. Abort on missing primary inputs or hash changes.",
+  "rules": [
+    "direct",
+    "drift",
+    "slope"
+  ],
+  "rolling": "Secondary holdout diagnostics only. Compare S+mean(dS) vs S+mean(dS)+(F-S)-mean(F-S) for drift. For slope compare same base to an expanding regression dS=a+b*(F-S), unbounded OLS with intercept. Same paired eligible histories, at least 8 before each evaluation; dS=target-S. A gap excludes a target in both arms, with no imputation. Fail on rank or coverage loss.",
+  "minimum_training": 8,
+  "scores": "MAE primary and RMSE, signed mean prediction error (prediction minus spot target), three-way sign of change from origin spot, worst month and maximum absolute error, paired wins/ties/losses, median MAE gain and mean absolute log error. Gain=baseline error minus augmented error. Numerical tie tolerance in CNY/t 1e-8. Report log errors times 100. No iid inference, trading claims or model selection.",
+  "sensitivity": "All combinations of prices, dates and targets. Direct development, all, common origins by delivery (identical contract set, actual quote dates vary), and holdout. Count interval overlap (origin,end] within each sample and duplicate quote keys. Test holdout stability by odd/even delivery months and leave each month out of scoring. No retraining after dropping a score. For every rolling rule retain training months, latest target date, coefficients and one-step forecasts.",
+  "screen": "Only describe a robust direct holdout MAE gain if strictly positive under all 8 direct holdout variants, all single-month exclusions and both parity subsamples in the primary design. Separately report both rolling rules without letting either replace the primary. A pass would still be descriptive because the history was previously inspected.",
+  "limits": "Price gap contains carry, financing, location, tax, deliverable grade and market-specific wedges. Ex-post spot minus quote combines a surprise with other components; it is not a conditional expected risk premium. This is a spot forecast check, not a test of a futures mispricing or an isolated causal mechanism.",
+  "tolerance": 1e-8
+}

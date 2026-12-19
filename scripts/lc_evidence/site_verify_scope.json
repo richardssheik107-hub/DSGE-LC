@@ -1,0 +1,43 @@
+{
+  "scope": "Independent deterministic unilateral producer test at fixed prices. No other owner's optimization, market clearing of deviations, positive-risk policy, fitted parameter or industry production function.",
+  "source": "Same project timing grid and synthetic calibrations as 31a. Do not modify the economic model or select settings by results.",
+  "assumptions": "Exact interior zero-shock stationary producer solution at constant P=F and q_bond=beta. No prior settlement windfall. Nonnegative physical stocks and outputs, K effective positive, strictly positive consumption, inherited state fixed, debt floor, all original single-owner budgets and admissibility restrictions. Realized wealth bound is a sufficient inequality, not an imposed no-bubble assumption on all agents.",
+  "rules": [
+    "equal_margin",
+    "even_work"
+  ],
+  "scenarios": "All 540 combinations in site_cost.scenarios (45 project timing interpretations, four strictly positive exit rates and three operating ramps), plus the five synthetic and limiting controls. Report linear 180 as the main comparison. These are correlated settings.",
+  "horizon": 24,
+  "permanent_start_cut": 0.05,
+  "permanent_rule": "Reduce starts permanently by 5 percent, keep utilization, bonds and zero inventory unchanged. Check cash and supporting wealth over the first 24 periods, use the monotone capacity interval to certify feasibility after the cutoff. The global inequality does not require a bounded deviator state.",
+  "cross_rule": "Keep the reference price vector and allocation unchanged but evaluate the other construction technology. Predetermined two pulses 24 months apart, second = minus survival^24 times first. Hold utilization constant and settle all deviations in terminal producer consumption with the original bond budget. Choose the maximizing signed amplitude on this single quadratic ray. Check opposite sign, and the same signed movement under the original supporting rule.",
+  "thresholds": {
+    "anchor": 1e-10,
+    "one_period": 1e-11,
+    "path": 1e-11,
+    "budget": 1e-12,
+    "terminal": 1e-12,
+    "positive_gain": 2e-13
+  },
+  "polynomial": "Rational Bernstein bounds for the original discounted E07 construction quadratic only, lags 1..7 on 64 equal intervals spanning [-1,1] in x=sqrt(beta)cos(theta). Report exact negative polynomial value for lag 8 at x=41/50. This is not a feasible E07 counterexample at lag 8.",
+  "subdivisions": 64,
+  "project": "Review the four prior project disclosures as engineering percentages, not values or cash flows. Monthly starts independent by line, nonnegative fixed weights summing to 1, no bridge between ramp and construction. Consumption and shadow prices use the original scenario grid, not later date-search results.",
+  "events": [
+    "2021-06",
+    "2021-12",
+    "2022-06",
+    "2022-12"
+  ],
+  "start_windows": [
+    "ceremony",
+    "delayed_long",
+    "delayed_any",
+    "dec2020_any"
+  ],
+  "first_period": "March 2021 is index 0. Deduplicate quarter and installation interpretations separately for first-use dates. Delayed starts are integer months up to one month before first use. The 2020 December extension is a sensitivity motivated by opening CIP, not a verified production-line launch.",
+  "rounding_pp": [
+    0.005,
+    0.5
+  ],
+  "rounding_meaning": "First three percentages have two printed decimals. Use 0.005 percentage point display bands. 0.5 pp is a separate measurement sensitivity. Both lines are fully constructed before the final observation under the hypothesis."
+}

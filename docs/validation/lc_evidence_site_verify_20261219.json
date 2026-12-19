@@ -1,0 +1,915 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/site_verify.py": "52f7a5a5af030be1f3bbbb6d3c7c29cfe735bc91f0f680ba82cbb1e1ab561707",
+    "scripts/lc_evidence/site_verify_producer.py": "d6f2f68695bc6b86f5342756d065e88be6cc33317663722a5c8e35ac6fabb38a",
+    "scripts/lc_evidence/site_verify_proof.py": "bfbfb277fedd7f996c279904520a2bef40178fa101e5fc82f21f92a4b5453da4",
+    "scripts/lc_evidence/site_verify_scope.json": "d66a79819896738497b49771850a21cbc2d86917067a5367b97def23596dced4",
+    "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+    "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+    "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+    "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+    "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+    "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+    "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+    "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+    "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+    "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+    "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+    "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75"
+  },
+  "plan": {
+    "scope": "Independent deterministic unilateral producer test at fixed prices. No other owner's optimization, market clearing of deviations, positive-risk policy, fitted parameter or industry production function.",
+    "source": "Same project timing grid and synthetic calibrations as 31a. Do not modify the economic model or select settings by results.",
+    "assumptions": "Exact interior zero-shock stationary producer solution at constant P=F and q_bond=beta. No prior settlement windfall. Nonnegative physical stocks and outputs, K effective positive, strictly positive consumption, inherited state fixed, debt floor, all original single-owner budgets and admissibility restrictions. Realized wealth bound is a sufficient inequality, not an imposed no-bubble assumption on all agents.",
+    "rules": [
+      "equal_margin",
+      "even_work"
+    ],
+    "scenarios": "All 540 combinations in site_cost.scenarios (45 project timing interpretations, four strictly positive exit rates and three operating ramps), plus the five synthetic and limiting controls. Report linear 180 as the main comparison. These are correlated settings.",
+    "horizon": 24,
+    "permanent_start_cut": 0.05,
+    "permanent_rule": "Reduce starts permanently by 5 percent, keep utilization, bonds and zero inventory unchanged. Check cash and supporting wealth over the first 24 periods, use the monotone capacity interval to certify feasibility after the cutoff. The global inequality does not require a bounded deviator state.",
+    "cross_rule": "Keep the reference price vector and allocation unchanged but evaluate the other construction technology. Predetermined two pulses 24 months apart, second = minus survival^24 times first. Hold utilization constant and settle all deviations in terminal producer consumption with the original bond budget. Choose the maximizing signed amplitude on this single quadratic ray. Check opposite sign, and the same signed movement under the original supporting rule.",
+    "thresholds": {
+      "anchor": 1e-10,
+      "one_period": 1e-11,
+      "path": 1e-11,
+      "budget": 1e-12,
+      "terminal": 1e-12,
+      "positive_gain": 2e-13
+    },
+    "polynomial": "Rational Bernstein bounds for the original discounted E07 construction quadratic only, lags 1..7 on 64 equal intervals spanning [-1,1] in x=sqrt(beta)cos(theta). Report exact negative polynomial value for lag 8 at x=41/50. This is not a feasible E07 counterexample at lag 8.",
+    "subdivisions": 64,
+    "project": "Review the four prior project disclosures as engineering percentages, not values or cash flows. Monthly starts independent by line, nonnegative fixed weights summing to 1, no bridge between ramp and construction. Consumption and shadow prices use the original scenario grid, not later date-search results.",
+    "events": [
+      "2021-06",
+      "2021-12",
+      "2022-06",
+      "2022-12"
+    ],
+    "start_windows": [
+      "ceremony",
+      "delayed_long",
+      "delayed_any",
+      "dec2020_any"
+    ],
+    "first_period": "March 2021 is index 0. Deduplicate quarter and installation interpretations separately for first-use dates. Delayed starts are integer months up to one month before first use. The 2020 December extension is a sensitivity motivated by opening CIP, not a verified production-line launch.",
+    "rounding_pp": [
+      0.005,
+      0.5
+    ],
+    "rounding_meaning": "First three percentages have two printed decimals. Use 0.005 percentage point display bands. 0.5 pp is a separate measurement sensitivity. Both lines are fully constructed before the final observation under the hypothesis."
+  },
+  "exact_polynomial": {
+    "bounds": [
+      {
+        "lag": 1,
+        "lower": 0.2,
+        "exact": "1/5"
+      },
+      {
+        "lag": 2,
+        "lower": 0.1,
+        "exact": "1/10"
+      },
+      {
+        "lag": 3,
+        "lower": 0.0885,
+        "exact": "177/2000"
+      },
+      {
+        "lag": 4,
+        "lower": 0.07020442708333334,
+        "exact": "53917/768000"
+      },
+      {
+        "lag": 5,
+        "lower": 0.05091130615234375,
+        "exact": "20853271/409600000"
+      },
+      {
+        "lag": 6,
+        "lower": 0.031245553588867186,
+        "exact": "10238543/327680000"
+      },
+      {
+        "lag": 7,
+        "lower": 0.011517006494140626,
+        "exact": "235868293/20480000000"
+      }
+    ],
+    "lag8_x": "41/50",
+    "lag8_symbol": "-59048840091/7812500000000",
+    "lag8_value": -0.007558251531648
+  },
+  "anchors": 1090,
+  "finite_paths": 3270,
+  "permanent_paths": 1090,
+  "primary": {
+    "anchors": 360,
+    "initial_consumption_increases": 360,
+    "positive_prefix": 360,
+    "negative_upper": 360,
+    "prefix": [
+      0.001147798676849093,
+      0.007925406404737764
+    ],
+    "continuation_upper_on_whole_path": [
+      -0.0008255827443627147,
+      -1.4769183370462317e-05
+    ],
+    "pv_by_rule": {
+      "equal_margin": {
+        "own": [
+          -1.4920539640231818e-06,
+          -2.6650775939657323e-10
+        ],
+        "cross": [
+          1.6999632226188253e-10,
+          6.915240893644172e-07
+        ],
+        "start_fraction": [
+          0.00945065098067948,
+          0.103472299482451
+        ],
+        "cross_positive": 180,
+        "own_negative": 180
+      },
+      "even_work": {
+        "own": [
+          -1.4887717143301659e-07,
+          -6.91736431138615e-11
+        ],
+        "cross": [
+          1.0844471210052113e-10,
+          3.212252786834644e-07
+        ],
+        "start_fraction": [
+          -0.047956852853601656,
+          -0.006030832755912071
+        ],
+        "cross_positive": 180,
+        "own_negative": 180
+      }
+    }
+  },
+  "all_ramps": {
+    "anchors": 1080,
+    "initial_consumption_increases": 1080,
+    "positive_prefix": 1080,
+    "negative_upper": 1080,
+    "prefix": [
+      0.0011462077804678921,
+      0.008355657267640681
+    ],
+    "continuation_upper_on_whole_path": [
+      -0.000833670956238956,
+      -1.4677557008158896e-05
+    ],
+    "pv_by_rule": {
+      "equal_margin": {
+        "own": [
+          -1.5071209860812144e-06,
+          -2.640119067244124e-10
+        ],
+        "cross": [
+          1.6843956463498106e-10,
+          6.996127517182747e-07
+        ],
+        "start_fraction": [
+          0.009435056304395496,
+          0.103472299482451
+        ],
+        "cross_positive": 540,
+        "own_negative": 540
+      },
+      "even_work": {
+        "own": [
+          -1.5109920005848165e-07,
+          -6.856937540945913e-11
+        ],
+        "cross": [
+          1.0747520658163488e-10,
+          3.2550532623937415e-07
+        ],
+        "start_fraction": [
+          -0.047956852853601656,
+          -0.006024478987468125
+        ],
+        "cross_positive": 540,
+        "own_negative": 540
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": 29,
+      "sample": "timing",
+      "line": "first",
+      "extra_month": 0,
+      "exit": "synthetic",
+      "ramp": "linear",
+      "rule": "equal_margin",
+      "substituted": "even_work",
+      "L": 10,
+      "R": 6,
+      "delta": 0.03,
+      "first_consumption_change": 0.00042644410797197923,
+      "utility_prefix": 0.00746753500461877,
+      "future_upper": -0.00828993094316945,
+      "all_continuations_upper": -0.000822395938550218,
+      "permanent_start_penalty": -1.0651455680171551e-05,
+      "c_floor": 0.0029694183167995078,
+      "capacity_floor": 0.5122400163400236,
+      "prefix_c_min": 0.0038821842236872704,
+      "one_step_error": 1.010116435753907e-16,
+      "budget_error": 6.8575787409708155e-18,
+      "identity_error": 4.614364446098307e-16
+    },
+    {
+      "id": 30,
+      "sample": "timing",
+      "line": "first",
+      "extra_month": 0,
+      "exit": "synthetic",
+      "ramp": "linear",
+      "rule": "even_work",
+      "substituted": "equal_margin",
+      "L": 10,
+      "R": 6,
+      "delta": 0.03,
+      "first_consumption_change": 0.00041905087711398455,
+      "utility_prefix": 0.007439901753780962,
+      "future_upper": -0.008256719892583165,
+      "all_continuations_upper": -0.0008168181388020485,
+      "permanent_start_penalty": -1.0659517076183934e-05,
+      "c_floor": 0.002960389816461166,
+      "capacity_floor": 0.5124576759587675,
+      "prefix_c_min": 0.0038731157424279593,
+      "one_step_error": 1.1359580031451103e-16,
+      "budget_error": 5.773376568485311e-18,
+      "identity_error": 1.5439038936193583e-16
+    },
+    {
+      "id": 29,
+      "sample": "timing",
+      "line": "first",
+      "extra_month": 0,
+      "exit": "synthetic",
+      "ramp": "linear",
+      "rule": "equal_margin",
+      "substituted": "even_work",
+      "L": 10,
+      "R": 6,
+      "delta": 0.03,
+      "mc_gap": 0.0003618047602063081,
+      "pulse": 0.000661244914306834,
+      "pulse_over_J": 0.03203523151028482,
+      "own_loss": -1.164292288781189e-07,
+      "benefit": 7.437553651732633e-08,
+      "test": "cross",
+      "evaluated_as": "even_work",
+      "predicted": 7.437553651732633e-08,
+      "periods": 41,
+      "pv": 7.437553622032501e-08,
+      "scaled_utility": 7.43732609772555e-08,
+      "budget_error": 1.3904892862126594e-17,
+      "terminal_error": 1.1102230246251565e-16,
+      "gain_error": 2.970013165195327e-16,
+      "min_c": 0.0036342211358191233,
+      "min_debt_slack": 0.3996903363240689,
+      "min_J": 0.020322843261399926,
+      "min_Q": 0.2135615690707763,
+      "min_spare": 0.4155591087906284,
+      "min_domain": 0.5436960502330939
+    },
+    {
+      "id": 30,
+      "sample": "timing",
+      "line": "first",
+      "extra_month": 0,
+      "exit": "synthetic",
+      "ramp": "linear",
+      "rule": "even_work",
+      "substituted": "equal_margin",
+      "L": 10,
+      "R": 6,
+      "delta": 0.03,
+      "mc_gap": -0.0003619416475901268,
+      "pulse": -0.0004225670738178338,
+      "pulse_over_J": -0.020464299989237066,
+      "own_loss": -3.037352972291151e-08,
+      "benefit": 4.7547501772170236e-08,
+      "test": "cross",
+      "evaluated_as": "equal_margin",
+      "predicted": 4.7547501772170236e-08,
+      "periods": 41,
+      "pv": 4.754750155738539e-08,
+      "scaled_utility": 4.754656928265176e-08,
+      "budget_error": 1.780802068307441e-17,
+      "terminal_error": 1.1102230246251565e-16,
+      "gain_error": 2.147848443527923e-16,
+      "min_c": 0.003624892980152155,
+      "min_debt_slack": 0.4,
+      "min_J": 0.020226420384344797,
+      "min_Q": 0.21346327794794992,
+      "min_spare": 0.41554343866276966,
+      "min_domain": 0.5435736245737431
+    }
+  ],
+  "audit": {
+    "one_step": 2.217692232642226e-16,
+    "prefix": 2.2748729983090854e-15,
+    "anchor": 8.664180484174722e-13,
+    "smallest_shadow": 0.4048529519975934,
+    "consumption_lower_bound": 0.0013381288652423795,
+    "inherited_capacity_lower_bound": 0.47305442432092104,
+    "permanent_E33": 1.4257258568184383e-17,
+    "return_errors": {
+      "budget_error": 3.2341411992063696e-17,
+      "terminal_error": 7.993605777301127e-15,
+      "gain_error": 1.257108369547813e-15
+    },
+    "return_slacks": {
+      "min_c": 0.0019174357969692795,
+      "min_debt_slack": 0.3989528626936767,
+      "min_J": 0.0026510275879647956,
+      "min_Q": 0.2093306351914022,
+      "min_spare": 0.3763267247910266,
+      "min_domain": 0.501852083871893
+    }
+  },
+  "project": {
+    "proof": {
+      "late_line_max_lag": 6,
+      "implied_denominator": [
+        {
+          "first": 10,
+          "k_min": 3.931689436854382,
+          "k_max": 3.934978326108703
+        },
+        {
+          "first": 11,
+          "k_min": 3.698322781295124,
+          "k_max": 3.701678337223519
+        },
+        {
+          "first": 12,
+          "k_min": 3.4649561257358656,
+          "k_max": 3.468378348338335
+        }
+      ],
+      "remaining_months_needed_if_L2_at_least_ten": {
+        "all": {
+          "even_work": 2,
+          "equal_margin": 3
+        },
+        "half": {
+          "even_work": 3,
+          "equal_margin": 6
+        }
+      }
+    },
+    "unique_line_calendars": 7560,
+    "checks": [
+      {
+        "rule": "equal_margin",
+        "convention": "installation_then_trial",
+        "window": "ceremony",
+        "cases": 6,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "equal_margin",
+          "convention": "installation_then_trial",
+          "use1": 10,
+          "use2": 17,
+          "start1": 0,
+          "start2": 0,
+          "lag1": 10,
+          "lag2": 17,
+          "weight1": 0.0,
+          "error_pp": 39.375,
+          "exact_error": "315/8",
+          "exact_weight": "0",
+          "equal_weight_error_pp": 48.0625,
+          "2021-06": 59.375,
+          "2021-12": 78.125,
+          "2022-06": 96.875,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 43.51704545454545
+      },
+      {
+        "rule": "equal_margin",
+        "convention": "installation_then_trial",
+        "window": "delayed_long",
+        "cases": 90,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "equal_margin",
+          "convention": "installation_then_trial",
+          "use1": 10,
+          "use2": 17,
+          "start1": 0,
+          "start2": 7,
+          "lag1": 10,
+          "lag2": 10,
+          "weight1": 0.0,
+          "error_pp": 20.11111111111111,
+          "exact_error": "181/9",
+          "exact_weight": "0",
+          "equal_weight_error_pp": 39.55555555555556,
+          "2021-06": 0.0,
+          "2021-12": 61.111111111111114,
+          "2022-06": 94.44444444444444,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 34.0
+      },
+      {
+        "rule": "equal_margin",
+        "convention": "installation_then_trial",
+        "window": "delayed_any",
+        "cases": 1089,
+        "compatible": [
+          0,
+          1
+        ],
+        "best": {
+          "rule": "equal_margin",
+          "convention": "installation_then_trial",
+          "use1": 10,
+          "use2": 17,
+          "start1": 3,
+          "start2": 14,
+          "lag1": 7,
+          "lag2": 3,
+          "weight1": 0.4066666666666667,
+          "error_pp": 0.3333333333333333,
+          "exact_error": "1/3",
+          "exact_weight": "61/150",
+          "equal_weight_error_pp": 9.0,
+          "2021-06": 20.333333333333332,
+          "2021-12": 40.666666666666664,
+          "2022-06": 85.16666666666667,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 5.0
+      },
+      {
+        "rule": "equal_margin",
+        "convention": "installation_then_trial",
+        "window": "dec2020_any",
+        "cases": 1638,
+        "compatible": [
+          0,
+          1
+        ],
+        "best": {
+          "rule": "equal_margin",
+          "convention": "installation_then_trial",
+          "use1": 10,
+          "use2": 17,
+          "start1": 3,
+          "start2": 14,
+          "lag1": 7,
+          "lag2": 3,
+          "weight1": 0.4066666666666667,
+          "error_pp": 0.3333333333333333,
+          "exact_error": "1/3",
+          "exact_weight": "61/150",
+          "equal_weight_error_pp": 9.0,
+          "2021-06": 20.333333333333332,
+          "2021-12": 40.666666666666664,
+          "2022-06": 85.16666666666667,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 5.0
+      },
+      {
+        "rule": "equal_margin",
+        "convention": "profile_quarters",
+        "window": "ceremony",
+        "cases": 9,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "equal_margin",
+          "convention": "profile_quarters",
+          "use1": 10,
+          "use2": 15,
+          "start1": 0,
+          "start2": 0,
+          "lag1": 10,
+          "lag2": 15,
+          "weight1": 0.0,
+          "error_pp": 41.142857142857146,
+          "exact_error": "288/7",
+          "exact_weight": "0",
+          "equal_weight_error_pp": 50.07142857142857,
+          "2021-06": 60.714285714285715,
+          "2021-12": 82.14285714285714,
+          "2022-06": 100.0,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 45.52597402597402
+      },
+      {
+        "rule": "equal_margin",
+        "convention": "profile_quarters",
+        "window": "delayed_long",
+        "cases": 90,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "equal_margin",
+          "convention": "profile_quarters",
+          "use1": 10,
+          "use2": 15,
+          "start1": 0,
+          "start2": 5,
+          "lag1": 10,
+          "lag2": 10,
+          "weight1": 0.0,
+          "error_pp": 31.22222222222222,
+          "exact_error": "281/9",
+          "exact_weight": "0",
+          "equal_weight_error_pp": 45.111111111111114,
+          "2021-06": 0.0,
+          "2021-12": 72.22222222222223,
+          "2022-06": 100.0,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 39.55555555555556
+      },
+      {
+        "rule": "equal_margin",
+        "convention": "profile_quarters",
+        "window": "delayed_any",
+        "cases": 1386,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "equal_margin",
+          "convention": "profile_quarters",
+          "use1": 10,
+          "use2": 13,
+          "start1": 0,
+          "start2": 9,
+          "lag1": 10,
+          "lag2": 4,
+          "weight1": 0.0975,
+          "error_pp": 15.0,
+          "exact_error": "15",
+          "exact_weight": "39/400",
+          "equal_weight_error_pp": 34.0,
+          "2021-06": 6.5,
+          "2021-12": 54.875,
+          "2022-06": 100.0,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 15.0
+      },
+      {
+        "rule": "equal_margin",
+        "convention": "profile_quarters",
+        "window": "dec2020_any",
+        "cases": 2142,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "equal_margin",
+          "convention": "profile_quarters",
+          "use1": 10,
+          "use2": 13,
+          "start1": -3,
+          "start2": 9,
+          "lag1": 13,
+          "lag2": 4,
+          "weight1": 0.09333333333333334,
+          "error_pp": 15.0,
+          "exact_error": "15",
+          "exact_weight": "7/75",
+          "equal_weight_error_pp": 34.0,
+          "2021-06": 7.0,
+          "2021-12": 54.666666666666664,
+          "2022-06": 100.0,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 15.0
+      },
+      {
+        "rule": "even_work",
+        "convention": "installation_then_trial",
+        "window": "ceremony",
+        "cases": 6,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "even_work",
+          "convention": "installation_then_trial",
+          "use1": 10,
+          "use2": 17,
+          "start1": 0,
+          "start2": 0,
+          "lag1": 10,
+          "lag2": 17,
+          "weight1": 0.0,
+          "error_pp": 17.823529411764707,
+          "exact_error": "303/17",
+          "exact_weight": "0",
+          "equal_weight_error_pp": 38.411764705882355,
+          "2021-06": 23.529411764705884,
+          "2021-12": 58.8235294117647,
+          "2022-06": 94.11764705882354,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 30.07843137254902
+      },
+      {
+        "rule": "even_work",
+        "convention": "installation_then_trial",
+        "window": "delayed_long",
+        "cases": 90,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "even_work",
+          "convention": "installation_then_trial",
+          "use1": 11,
+          "use2": 17,
+          "start1": 0,
+          "start2": 7,
+          "lag1": 11,
+          "lag2": 10,
+          "weight1": 0.3186915887850467,
+          "error_pp": 8.411214953271028,
+          "exact_error": "900/107",
+          "exact_weight": "341/1070",
+          "equal_weight_error_pp": 19.454545454545453,
+          "2021-06": 11.588785046728972,
+          "2021-12": 49.41121495327103,
+          "2022-06": 93.18691588785046,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 14.0
+      },
+      {
+        "rule": "even_work",
+        "convention": "installation_then_trial",
+        "window": "delayed_any",
+        "cases": 1089,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "even_work",
+          "convention": "installation_then_trial",
+          "use1": 10,
+          "use2": 17,
+          "start1": 0,
+          "start2": 13,
+          "lag1": 10,
+          "lag2": 4,
+          "weight1": 0.4357142857142857,
+          "error_pp": 2.5714285714285716,
+          "exact_error": "18/7",
+          "exact_weight": "61/140",
+          "equal_weight_error_pp": 9.0,
+          "2021-06": 17.428571428571427,
+          "2021-12": 43.57142857142857,
+          "2022-06": 85.89285714285714,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 3.3333333333333335
+      },
+      {
+        "rule": "even_work",
+        "convention": "installation_then_trial",
+        "window": "dec2020_any",
+        "cases": 1638,
+        "compatible": [
+          0,
+          1
+        ],
+        "best": {
+          "rule": "even_work",
+          "convention": "installation_then_trial",
+          "use1": 10,
+          "use2": 17,
+          "start1": -2,
+          "start2": 13,
+          "lag1": 12,
+          "lag2": 4,
+          "weight1": 0.4066666666666667,
+          "error_pp": 0.3333333333333333,
+          "exact_error": "1/3",
+          "exact_weight": "61/150",
+          "equal_weight_error_pp": 9.0,
+          "2021-06": 20.333333333333332,
+          "2021-12": 40.666666666666664,
+          "2022-06": 85.16666666666667,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 1.6666666666666667
+      },
+      {
+        "rule": "even_work",
+        "convention": "profile_quarters",
+        "window": "ceremony",
+        "cases": 9,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "even_work",
+          "convention": "profile_quarters",
+          "use1": 10,
+          "use2": 15,
+          "start1": 0,
+          "start2": 0,
+          "lag1": 10,
+          "lag2": 15,
+          "weight1": 0.0,
+          "error_pp": 25.666666666666668,
+          "exact_error": "77/3",
+          "exact_weight": "0",
+          "equal_weight_error_pp": 42.333333333333336,
+          "2021-06": 26.666666666666668,
+          "2021-12": 66.66666666666667,
+          "2022-06": 100.0,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 34.0
+      },
+      {
+        "rule": "even_work",
+        "convention": "profile_quarters",
+        "window": "delayed_long",
+        "cases": 90,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "even_work",
+          "convention": "profile_quarters",
+          "use1": 11,
+          "use2": 15,
+          "start1": 0,
+          "start2": 5,
+          "lag1": 11,
+          "lag2": 10,
+          "weight1": 0.14208333333333334,
+          "error_pp": 15.0,
+          "exact_error": "15",
+          "exact_weight": "341/2400",
+          "equal_weight_error_pp": 29.454545454545453,
+          "2021-06": 5.166666666666667,
+          "2021-12": 55.8125,
+          "2022-06": 100.0,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 24.0
+      },
+      {
+        "rule": "even_work",
+        "convention": "profile_quarters",
+        "window": "delayed_any",
+        "cases": 1386,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "even_work",
+          "convention": "profile_quarters",
+          "use1": 10,
+          "use2": 13,
+          "start1": 0,
+          "start2": 8,
+          "lag1": 10,
+          "lag2": 5,
+          "weight1": 0.19583333333333333,
+          "error_pp": 15.0,
+          "exact_error": "15",
+          "exact_weight": "47/240",
+          "equal_weight_error_pp": 29.0,
+          "2021-06": 7.833333333333333,
+          "2021-12": 51.75,
+          "2022-06": 100.0,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 15.0
+      },
+      {
+        "rule": "even_work",
+        "convention": "profile_quarters",
+        "window": "dec2020_any",
+        "cases": 2142,
+        "compatible": [
+          0,
+          0
+        ],
+        "best": {
+          "rule": "even_work",
+          "convention": "profile_quarters",
+          "use1": 10,
+          "use2": 13,
+          "start1": -3,
+          "start2": 7,
+          "lag1": 13,
+          "lag2": 6,
+          "weight1": 0.10642857142857143,
+          "error_pp": 15.0,
+          "exact_error": "15",
+          "exact_weight": "149/1400",
+          "equal_weight_error_pp": 34.0,
+          "2021-06": 5.730769230769231,
+          "2021-12": 55.32142857142857,
+          "2022-06": 100.0,
+          "2022-12": 100.0
+        },
+        "equal_weight_min_pp": 15.0
+      }
+    ]
+  },
+  "filings_verified": [
+    {
+      "label": "YX_H121",
+      "description": "2021年半年度报告",
+      "published": "2021-08-03",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-08-03/1210640256.PDF",
+      "pdf_page": 105,
+      "printed": "20.00%",
+      "sha256": "375bb54a8feeca55e4f38eb6aeadce4605d1c8046a2ed8d54ecdd86816b12025"
+    },
+    {
+      "label": "YX_AR21",
+      "description": "2021年年度报告",
+      "published": "2022-04-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-26/1213099899.PDF",
+      "pdf_page": 156,
+      "printed": "41.00%",
+      "sha256": "0d9977efe1032133eb446a5bb4306531692e76434b8b0cfd29a88f40394bf3b2"
+    },
+    {
+      "label": "YX_H122",
+      "description": "2022年半年度报告",
+      "published": "2022-08-09",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-08-09/1214251601.PDF",
+      "pdf_page": 105,
+      "printed": "85.00%",
+      "sha256": "c941a014313c0cdef1eff90c6034131dd441d3e17904c5499c4f163baba35075"
+    },
+    {
+      "label": "YX_AR22",
+      "description": "永兴材料2022年年报",
+      "published": "2023-03-21",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-21/1216166951.PDF",
+      "pdf_page": 154,
+      "printed": "100%",
+      "sha256": "4328ce36b9b50b1534d0ad151cb5ceba8191bae572158fb990a2af698b377a13"
+    }
+  ],
+  "changed_model": false,
+  "market_cleared_after_deviation": false,
+  "estimated_parameters": false,
+  "stochastic_optimality": false,
+  "local_sha256": {
+    "anchors.csv": "5b6a65ef98051b568c6bb5faae0c525d988d322fb1e47c3dbded76fbe9973410",
+    "nonreturn.csv": "7dea32850424936c3a7217a94bfc7ecc7dc6133617df3a6182270fb39b958783",
+    "paired.csv": "baf6c78fb34ba5c6959111d92ef36f3f8019df132ec4174937e041d087fc602a",
+    "two_lines.csv": "7f3d192cf0be9fec9ab2853e2a9fdf76444af513a0fcd6c75279d7b017f7a34e"
+  }
+}

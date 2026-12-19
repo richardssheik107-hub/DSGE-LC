@@ -1,0 +1,76 @@
+{
+  "context": "Retrospective focused check of March and April constraints in joint_dates, selected after the primary ledger. Daily bar bounds and public price ranges already seen. Fix snapshot timing and all exposures before reading intraday extremes. Never replace the baseline.",
+  "dates": [
+    [
+      "survey",
+      "2024-03-28",
+      "2024-04-25",
+      "LC2404",
+      "LC2405",
+      "2024-03-29",
+      9
+    ],
+    [
+      "end",
+      "2024-03-29",
+      "2024-04-30",
+      "LC2404",
+      "LC2405",
+      "2024-04-01",
+      8
+    ],
+    [
+      "survey",
+      "2024-04-25",
+      "2024-05-30",
+      "LC2405",
+      "LC2406",
+      "2024-04-26",
+      9
+    ],
+    [
+      "end",
+      "2024-04-30",
+      "2024-05-31",
+      "LC2405",
+      "LC2406",
+      "2024-05-06",
+      9
+    ]
+  ],
+  "clock": "Shanghai. Strictly after SMM daily article timestamp, inclusive 14:00:00 local fixed-window control. End 15:00 inclusive. Retain same-second rows in raw order. Largest positive-volume reported last and largest observed positive size uncrossed best bid on those snapshots, by contract and over their union. No guarantee of matched trades or depth. No interpolation or extrapolation.",
+  "futures": [
+    "benchmark",
+    "day_high",
+    "day_last",
+    "post_last",
+    "post_bid",
+    "late_last",
+    "late_bid"
+  ],
+  "spot": [
+    "midpoint",
+    "lower",
+    "upper",
+    "shown",
+    "index",
+    "fubao"
+  ],
+  "alternatives": "SMM printed daily battery range, its midpoint, printed mean and index are distinct. Founder/Fubao ordinary battery quote only as retrospective assessment from next report. No substitution with term contract quotes. Use only SMM industrial lower end for separate substitute-grade stress, conditional on actual eligibility.",
+  "adjustments": [
+    [
+      "standard",
+      0
+    ],
+    [
+      "qinghai",
+      -1000
+    ],
+    [
+      "substitute",
+      -25000
+    ]
+  ],
+  "assumptions": "Optimistic necessary P <= a*b*(F+adjustment), zero other cost and dual term, benchmark a=.99, b=1. Preserve other a,b from joint_feed. Also report positive spot-only / futures-only correction in CNY/t and equal adverse-side relative relaxation (bp). Unadjusted standard for benchmark. Adjustments are conditional seller-side delivery equivalents, not futures price changes. Do not assume all input supplies deliverable.",
+  "storage": "Require positive minimum closing stock for both months in primary physical case for both intensity scenarios. Retain other triggered dates on prior joint_dates ledger."
+}

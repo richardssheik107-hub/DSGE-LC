@@ -1,0 +1,18 @@
+{
+  "intent": "Retrospective diagnosis after inspecting the baseline bounds, not a new confirmatory test. Integrate the monthly survey stock, lagged usage and actual price envelopes without looking past the listed date. Use battery-grade prices and only the two dated contracts. Keep all endpoints, including illiquid or unobserved pairs.",
+  "windows": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "candidates": [
+    "benchmark",
+    "joint_high",
+    "split_high"
+  ],
+  "quotes": "W most recent common sessions through chosen endpoint (inclusive). Use only dates where both original contracts have positive volume and clean settlement. Hold target and expiry pair fixed. Benchmark uses endpoint close/settle. Joint_high maximizes the high/spot ratio over valid common dates. Split_high overstates attainable carry by allowing highest futures and lowest spot on different valid dates. No new constraint when the baseline pair was unavailable.",
+  "diagnostics": "For each calendar date compute a necessary lower bound on stock using independent downstream loads and remaining supply. Verify all price restrictions jointly against every pre-existing stock-free test and every LP at its own multiplier. When one date is named it is a necessary bottleneck, not a cause.",
+  "scope": "These proxy prices need not be jointly tradable. Battery-grade conversion, financing, warehouse locations, synchronization and reserves are not identified. No calibration of error allowance.",
+  "witness": "At zero supplementary inflow, allow unidentified uses to absorb all excess. Derive minimum closing stock if freely chosen separately by month. Every unit of preloading is eligible for next month only. Full opening flexibility, no terminal requirement."
+}

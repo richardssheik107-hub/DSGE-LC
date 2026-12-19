@@ -1,0 +1,19 @@
+{
+  "scope": "Additional diagnostic after seeing the observed contemporaneous correlation and scale gap. Test the geometry of 35-month first-order second moments only. Do not change the structural equations, policy, shock law or calibrate weights.",
+  "calendars": [
+    "all",
+    "first17",
+    "last17",
+    "ex_february",
+    "winsor10",
+    "first_release",
+    "alternate",
+    "route",
+    "nominal"
+  ],
+  "moments": "Sample covariance with the n-1 denominator of adjacent log changes in real spot and volume. Also log F/P variance on the 21 valid dates only, compared to expected sample variance. No gap joining. No variance is matched by rescaling the observed components separately.",
+  "calendar_notes": "Fixed rechecks of price and quantity co-movement, including all leave-one-month-out samples, all 3- and 6-consecutive-transition omissions, turnover differences, and lags -3..3. Dropping a transition does not recompute a change across that gap. Additional sensitivity removes a level and both changes touching it. Winsor and lags only for descriptive co-movement.",
+  "cone": "Given the same fixed first-order response matrices, compare observed covariance ratios to their convex hull over arbitrary independent nonnegative shock variance multipliers. This relaxation covers more than the fixed equal innovations, does not solve the nonlinear economy under new parameters. Exclude a zero response only after verifying all relevant coordinates are numerically null. Do not report hypothetical weights as estimates. Include an extreme sensitivity adding arbitrary orthogonal observation error separately to prices, output and basis. Check how much price-only variance would be unavoidable.",
+  "uncertainty": "No formal rejection, sampling significance, pseudo-realtime, true structural variance shares or historical shocks. Compare primary nonparametric correlations over all 34 adjacent changes to 2048 fixed-policy histories and check an aggregate covariance from the exact first-order matrix versus the same tapes.",
+  "tol": 1e-8
+}

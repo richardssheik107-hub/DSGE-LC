@@ -1,0 +1,128 @@
+{
+  "parent": "82109af6f6d36349a3cf9f28e767635087362f87",
+  "context": "Local synthetic three-month construction model. Positive risk, zero inventory branch. No economic edits. Diagnostics and conditional mechanism demonstrations only.",
+  "development": "R7C-S failed the prior switching design. All prior S/W paths and new development trees are development material; never call them independent holdouts. Freeze exactly one candidate before drawing new tests. One policy on both legs, no changes once checked.",
+  "dev_seed": 202612191003,
+  "T": 69,
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "scales": [
+    0.01,
+    0.01,
+    0.01,
+    0.01
+  ],
+  "persistence": [
+    0.8,
+    0.75,
+    0.7,
+    0.8
+  ],
+  "checks": 211,
+  "record_count": 431,
+  "failures": "Keep the entire realized tape, state and all raw residuals of each rejection. Continue whenever defined. Interrupted histories fail, never drop their draws.",
+  "regression": "16 constant; 64 reversals; 160 short pulses; both sets of 256 old random releases including S validation; exact archived failures from R7C,W,S and all complete archived and regenerated child sets. Old IID samples reused only for development.",
+  "new_iid": {
+    "seeds": [
+      202612195101,
+      202612195102,
+      202612195103,
+      202612195104,
+      202612195105,
+      202612195106,
+      202612195107,
+      202612195108,
+      202612195109,
+      202612195110,
+      202612195111,
+      202612195112,
+      202612195113,
+      202612195114,
+      202612195115,
+      202612195116
+    ],
+    "per_seed": 128
+  },
+  "new_switch": {
+    "lengths": [
+      36,
+      48,
+      60,
+      65
+    ],
+    "seed": 202612195141,
+    "repeats": 8
+  },
+  "branch_check": "Exhaustive two new signs (16 x 16) after prefixes 36,48,60,65 and 67 for all 16 constant directions to check near-edge coverage. Both subsequent calendar dates are evaluated, including 16 future decisions for the last.",
+  "gate": "No missed point or failure in any original or new group. A failure keeps the candidate experimental and forbids substituting it for the original or making unrestricted claims. Separate paired diagnostics are evaluated independently under their own checks, never pooled to offset stress failures.",
+  "mechanism": {
+    "seeds": [
+      202612195501,
+      202612195502,
+      202612195503,
+      202612195504,
+      202612195505,
+      202612195506,
+      202612195507,
+      202612195508,
+      202612195509,
+      202612195510,
+      202612195511,
+      202612195512,
+      202612195513,
+      202612195514,
+      202612195515,
+      202612195516,
+      202612195517,
+      202612195518,
+      202612195519,
+      202612195520,
+      202612195521,
+      202612195522,
+      202612195523,
+      202612195524,
+      202612195525,
+      202612195526,
+      202612195527,
+      202612195528,
+      202612195529,
+      202612195530,
+      202612195531,
+      202612195532
+    ],
+    "per_seed": 64,
+    "horizon": 69,
+    "impact": "All 16 combinations at h=0 share a single 68-month suffix. All 4 signs resume IID after h=0. No zero-innovation reference. Conditional minus unconditional = half-difference; integrate over all other current signs exactly. Current and all 16 next decisions checked at every date.",
+    "groups": [
+      128,
+      512,
+      1024,
+      2048
+    ],
+    "responses": [
+      "z_omega",
+      "z_m",
+      "z_pj",
+      "z_kappa"
+    ],
+    "scope": "One synthetic pre-innovation anchor. No attribution to historical shocks. A failed sample is retained and prevents treating the associated comparison as accepted. Monte Carlo error from independent suffix means only. Inspect response levels before interpretation.",
+    "selected_h": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      23,
+      35,
+      47,
+      59,
+      68
+    ],
+    "batch": 8,
+    "additional": "All nonempty subsets of four impact signs, fixed suffix-specific Walsh contrasts. Retain E[(Y-mu)eps_i eps_j], distinguish co-movement within the model from causal attribution. Compute a shock-specific squared contribution to variability over the 16 initial signs conditional on a given future tape, not stationary FEVD. Parseval exact before averaging. Report pairwise subsample MC error. Check for cancellation between demand and cost and for inheritance of construction lags; do not select signs after testing.",
+    "checks": "Retain cI, cF and SDF, investment and old commitment, realized and conditional prices, hedges, risk premium, discounted carry, feasibility slack, all original residual maxima. Report unconditional, plus, minus, difference and common-suffix integration error. Selected dates and main pair tests predetermined."
+  }
+}

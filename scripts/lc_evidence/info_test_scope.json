@@ -1,0 +1,117 @@
+{
+  "parent": "82109af6f6d36349a3cf9f28e767635087362f87",
+  "scope": "Additional finite-information diagnostic. Single structural target only. Same 35-month linear impulse bank, retained neutral roots, known initial anchor, shock signs and original masks. Synthetic only, does not replace solo gate. No nonlinear or real-data estimation.",
+  "truths": {
+    "rho": [
+      0.75,
+      0.6,
+      0.85,
+      0.825
+    ],
+    "sigma": [
+      0.01,
+      0.0075,
+      0.0125,
+      0.009375
+    ]
+  },
+  "additional": {
+    "rho": [
+      0.651
+    ],
+    "sigma": [
+      0.00834,
+      0.01251
+    ]
+  },
+  "pairs": "All unordered pairs among prior candidate grid plus holdouts and additional analytical probes. Last three probes sit just beyond touching tolerances (.45/.651, .005/.00834 and .0075/.01251). Label continuous or original-grid-only disjoint hit sets including prior rounding tolerance. Exclude pairs with intersecting grid hit sets. No new estimation nodes. Report the minimum upper bound for each observation design, plus all pairs locally. Minima select counterexamples analytically, not using simulation scores.",
+  "focus": {
+    "rho": [
+      [
+        0.6,
+        0.825
+      ],
+      [
+        0.45,
+        0.651
+      ],
+      [
+        0.45,
+        0.7
+      ]
+    ],
+    "sigma": [
+      [
+        0.0075,
+        0.0125
+      ],
+      [
+        0.0075,
+        0.01251
+      ],
+      [
+        0.005,
+        0.00834
+      ],
+      [
+        0.005,
+        0.01
+      ]
+    ]
+  },
+  "channels": "P and Q changes, B levels, and observed M differences after partialling out the same observed P including its shared error. Conditions on known signs. Components have independent noise. Evaluate original mask, complement-free PQB, filled-in dates as a synthetic control, lower noise, weak link, unknown true loading, and cost only. Compute the necessary loading/noise threshold when holding PQB and the original mask fixed with a common known link.",
+  "panels": {
+    "original": [
+      1,
+      1,
+      0.01,
+      "observed"
+    ],
+    "no_M": [
+      0,
+      0,
+      0.01,
+      "none"
+    ],
+    "full_dates": [
+      1,
+      1,
+      0.01,
+      "full"
+    ],
+    "precise": [
+      1,
+      1,
+      0.005,
+      "observed"
+    ],
+    "weak": [
+      0.5,
+      0.5,
+      0.02,
+      "observed"
+    ],
+    "different_loading": [
+      1,
+      0.5,
+      0.01,
+      "observed"
+    ],
+    "cost_only": [
+      1,
+      1,
+      0.01,
+      "only"
+    ]
+  },
+  "bound": "Give the decision maker all 140 true signs, the candidate pair and both measurement maps, equiprobable hypotheses. With identical measurement covariance, Jensen gives accuracy <= Phi(Frobenius norm of whitened loading difference divided by two). This also upper-bounds the smaller of the two recovery rates for disjoint hit sets. Compare to 80 percent prior criterion only, no claims about edge rates or uniform nonidentification. Recheck selected certificates by exact rational arithmetic on stored binary loadings and a conservative normal CDF polynomial.",
+  "seeds": [
+    20261219811,
+    20261219812,
+    20261219813,
+    20261219814
+  ],
+  "per_seed": 256,
+  "heldout": "All new independent sign and noise columns, common across truths, targets and estimators. No training, tuning, real data or sample reuse from prior Monte Carlo. Original solo truths, masks, nuisance scenarios (fixed true link and profiled 27-node link), unchanged structural and nuisance grids. Prior 80% near and 10% edges, zero failures per cell. Primary comparison uses same-column finite covariance score versus a frozen non-Gaussian correction. Also report bias, RMSE, wins, losses, and paired simulation error per cell. No pooling across true parameters.",
+  "estimator": "At each candidate replace one Gaussianized cost innovation at a time by its exact symmetric binary mixture, leaving all other draws Gaussianized for that ratio. Add all 35 log ratios once to the Gaussian log score with unit weight. An approximation, not an exact joint likelihood. First minimum in original order, fail closed on nonfinite numerics or singularities. Do not promote the correction unless hit rates rise at both default truths under both proxy methods without any remaining failed cell. This comparison does not recertify policy or estimation."
+}

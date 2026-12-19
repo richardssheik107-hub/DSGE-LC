@@ -1,0 +1,101 @@
+{
+  "purpose": "Retrospective test of five-product consumption, purchase timing and inventory measurement after seeing the old two-month result, the aggregate use/output gap and candidate receipt matches. The grid was set before solving the new LPs. No input is a fitted economic parameter.",
+  "start": "2023-07",
+  "end": "2025-08",
+  "trade": [
+    "same_month",
+    "delay_import"
+  ],
+  "trade_rule": "Compare M_t-X_t to M_(t-1)-X_t, taking June 2023 opening imports and excluding the August 2025 arrival in the latter. A scale on these positive net profiles is not an estimated share. The closed baseline has zero additional flow.",
+  "production": [
+    "book",
+    "case"
+  ],
+  "surveys": [
+    "previous",
+    "closest"
+  ],
+  "survival": [
+    0.99,
+    1
+  ],
+  "inventory": [
+    "zero",
+    "total",
+    "smelter",
+    "sectors",
+    "all"
+  ],
+  "identity": "Only stock mapping changes across scenarios. zero has no active inventory, total and smelter allow a constant 0..1 share of the named survey stock, sectors permits three separate time-invariant fractions on reported smelter, downstream and other locations. all takes full survey. Sector totals may differ from the separate total by one tonne. Do not add warrants, batteries, or already-fed inputs. Sector mapping is a sensitivity, not evidence of discretionary ownership.",
+  "materials": [
+    "lfp",
+    "lmo",
+    "lco",
+    "ordinary"
+  ],
+  "intensities": [
+    "low",
+    "high",
+    "lopal_low",
+    "lopal_high"
+  ],
+  "alternative_lfp": {
+    "source": "LFP_HK_FINAL_2024",
+    "period": [
+      "2024-01",
+      "2024-06"
+    ],
+    "production_t": 6495,
+    "internal_t": 5753.3,
+    "remaining_t": 741.7,
+    "approx_lfp_t": 23000,
+    "method": "Hold the internal input/output ratio across the six contemporaneous months only, not the total. Other products and dates keep original issuer intensities. The alternative is a company scenario, not a national estimate."
+  },
+  "calendars": {
+    "quick": [
+      6,
+      7,
+      15,
+      6
+    ],
+    "typical": [
+      7,
+      7,
+      15,
+      15
+    ],
+    "wide": [
+      "month",
+      20,
+      15,
+      15
+    ]
+  },
+  "calendar_method": "Calendar days or one month. For an even completion flow, at most min(1, days / calendar length) of each product may draw on previous-month feed. The wide LMO assumption uses the procurement-to-sale period only as an intentionally broad bound. Daily uniformity and portability of typical days are not observed. Month allows the full cohort to move one month earlier.",
+  "cushions": [
+    "one",
+    "two"
+  ],
+  "cushion_method": "No assumption on the distribution of daily completions. Permit every load to be fed up to one or two months early, including before the sample. Within the two-month envelope solve separately for the smallest opening work in progress and the smallest common upper limit on the share of each month's load fed two months before completion. Do not interpret these two minima as one path.",
+  "warehouse_names": [
+    "中储临港",
+    "中物流（常州）",
+    "中远海运镇江",
+    "中远海运临港",
+    "象屿速传上海",
+    "建发上海",
+    "上海国储",
+    "五矿无锡",
+    "江苏奔牛港务",
+    "遂宁天诚"
+  ],
+  "warehouse_notice": "GFEX_DEC_MEMBER_2023",
+  "tonnes_per_lot": 1,
+  "max_rounding_t": 1,
+  "warehouse_note": "Ten labels mapped to nine operators in section II of GFEX 293. Exact name matches only. Compare with same-date survey other after allowing a tonne of displayed rounding. Exclude factories and unidentified names. Include separate omit-Wuxi and leave-one-name-out checks. Conditional falsification of assignment, not a registry of ownership.",
+  "tolerance_scaled": 1e-8,
+  "solver_feasibility": 1e-9,
+  "reference": "book output, survey no later than month-end, 0.99 inventory survival, constant fraction of survey total, contemporary trade, issuer low/high. Recompute legacy and new countrywide stock mappings, keep sensitivity counts distinct.",
+  "elapsed_days": "Within the two-month eligibility cap, find smallest whole-day common upper lead that permits zero net supply. For arbitrary within-month completions all of month j can be fed in j-2 only from day 1 + days in j-1. Separately use an even daily output flow: cumulative first-month and second-month caps are d/j_days and (d-prev_days)/j_days, each floored at 0 and capped at 1. No calendar estimate and no assumption of 60 days for two calendar boundaries.",
+  "supplement": "Added after the first calendar results. On the same 26 months, diagnose the typical calendar and the unrestricted one-month window again by minimizing the sum of arbitrary nonnegative extra monthly deliveries, with no imposed trade profile. Compare the five mappings with a separate freely varying inventory share in each period using all or smelter survey caps. The latter two allow ownership to jump and are favorable feasibility envelopes only. An extra tonne is a unit reconciliation, not an observed transaction, import allocation or discrepancy cause. For successful flexible stock checks quantify the minimum range of monthly fractions, with an earlier one-month replay where available."
+}
