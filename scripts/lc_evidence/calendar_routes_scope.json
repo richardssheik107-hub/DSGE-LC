@@ -1,0 +1,26 @@
+{
+  "design": "Additional attribution after observing the calendar comparison. No new model or parameter settings. Treat reported operating rates as accounting quantities. An inferred base is not an independent capacity observation.",
+  "levels": [
+    "2023-01",
+    "2025-09"
+  ],
+  "months": 33,
+  "columns": [
+    "sc",
+    "mica",
+    "salt",
+    "recycle"
+  ],
+  "modes": [
+    "monthly",
+    "daily"
+  ],
+  "designs": [
+    "intercept",
+    "month",
+    "month_year"
+  ],
+  "labels": "Use the ending month and year of each change. Remove the same regressors from monthly log price and output growth and the calendar-adjusted components. Output per day is a measurement sensitivity. Recompute dummies and weights for every exclusion.",
+  "sensitivity": "Monthly and per-day, all rows and each omitted month of year in turn, no connections across missing dates. Permit independent levels within +/-0.5 percentage point of each of the 3 reported utilization series, one realization per route and date even when used by adjacent changes. No rounding interval for weights or tonnage.",
+  "comparison": "No regression fitted to the simulated model. This exercise locates covariation in the observed panel. No causal attribution, structural estimation or out-of-sample claims."
+}

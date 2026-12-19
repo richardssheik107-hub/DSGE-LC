@@ -1,0 +1,25 @@
+{
+  "model": "LC_DSGE_EQCHAIN_20261126",
+  "source": "a62d6ab82cd2176cb0525b6489390161a0aaca4b0243d806f83d871c635bad41",
+  "scope": "D. New coefficients with unchanged basis, support enriched after C errors. All C tests count as prior knowledge. Never replace B or C. Transition design after looking at 964, 965, 1013; do not use conditional validation tails as training points.",
+  "prefixes": [
+    54,
+    59,
+    63,
+    63
+  ],
+  "steps_after": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "seed": 202612204761,
+  "design": "From C actual histories at seven openings and all eight fixed economic directions, use four prefix cohorts. From each cohort, eight histories per arm and direction. Use an independent random permutation of the eight economic innovations at each of five dates; keep collateral positive. Retain dates two to five. Same design for all cohorts; sample two independent sets of permutations after 63. Keep all anchors, no selection by error. 7168 added derivative records.",
+  "variant": "C",
+  "steps": 4,
+  "ridge": 2e-12,
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "freeze": "Same solver, variant and update count as stress_fit. Use all 19000 prior plus 7168 new points, last update only, freeze before re-solving and audit. Each validation state uses full 16-way expectation."
+}

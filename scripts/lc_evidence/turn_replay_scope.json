@@ -1,0 +1,46 @@
+{
+  "model": "LC_DSGE_EQCHAIN_20261126",
+  "candidate": "D. One new coefficient vector on the C functional basis with added post-turn development rows. Reload D and its re-solved first three decisions. No fitting and no replacement of B or C.",
+  "opening": [
+    0,
+    0.154,
+    0.1545,
+    0.2,
+    0.25,
+    0.35,
+    0.5
+  ],
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "scalar_match": 2e-13,
+  "identity": 1e-12,
+  "bridge": "All seven openings, h=0,1,2,3 with 1,16,256,4096 nodes. At h=2 end inventory must vanish. Use one frozen D for all subsequent choices, including every successor.",
+  "paths": "First two shocks select the bridge. Local suffix offset 0 is h=3. h=3..68 contribute 66 visits. Report each group separately and retain failures and defined later visits. Match sign histories across openings. 431 original checks with all 16 one-step branches at every valid state. Count visits, not distinct states. An incomplete experiment cannot pass.",
+  "stress": "Repeat 16 fixed and 16 h35 reversal histories per opening.",
+  "known": "Prior C discovery histories only. Verify tapes, seeds and source signatures against the C archives. Include all seven openings per history. The turn follows a fixed prefix, the first random sign may coincide with the last fixed sign.",
+  "known_ids": [
+    964,
+    965,
+    1013
+  ],
+  "C_policy": "a62d6ab82cd2176cb0525b6489390161a0aaca4b0243d806f83d871c635bad41",
+  "C_joint": "ffaac4acbd1e51e066e4dae23611a140fab1bb46af634098c68d645254289d46",
+  "C_tail": "729353131a48eec2ad943aefc8b0bf2c60a49aabdf05b86f8e3b74d63a48053b",
+  "seed": 202612204161,
+  "iid": 32,
+  "seed_release": 202612204162,
+  "lengths": [
+    50,
+    57,
+    61,
+    63,
+    64
+  ],
+  "fresh": "Use separate default_rng streams for iid panel and fixed-to-random continuations in length-major, sign-minor order. One suffix per length and direction. Keep the first draws. Report them separately from all prior evidence. No independence claim for repeated prefixes or arms.",
+  "tail": "As for C, condition on h1..63 = 5 and h64 = 10. At h65..68 enumerate 8+64+512+4096 economic nodes per arm. Check the tighter collateral sign at each state, strict slack and zero collateral multiplier. No reduction claim if slack fails. Also check the actual full-sign event 1013. Retain every rejected prefix, descendant and first-hit count without treating the tree as an independent holdout.",
+  "cut": 63,
+  "fixed": 5,
+  "turn": 10,
+  "h": 68,
+  "depth": 4
+}

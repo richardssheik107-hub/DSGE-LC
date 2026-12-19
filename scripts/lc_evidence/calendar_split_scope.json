@@ -1,0 +1,10 @@
+{
+  "purpose": "Post hoc check of same-calendar-month variation and dependence on the two sample boundaries. The original correlations are known. No fitting, de-seasonalized forecast, test of a structural break or selection of a preferred cut.",
+  "start": "2020-01",
+  "end": "2025-09",
+  "cut": 34,
+  "radius": 6,
+  "convention": "Index k is the first level of the second window. Recompute differences internally in [0,k) and [k,69); never bridge the cut. Classify each log change by its ending calendar month. Compare monthly deflated price and national production. Daily output is a real-data sensitivity only.",
+  "within": "Demean price changes and output changes separately within each of 12 month-of-year groups, by window. Decompose the observed log-change correlation into between and within terms on the original scale. Also report the within correlation on residual scales. Cross-check with all within-group pairs weighted by 1/group size. For the main split also remove each entire month group in turn without reconnecting levels.",
+  "simulation": "Repeat monthly operations on every path from the B inventory comparison in 39b, preserving all seven arms and the 12 complete balanced repetitions. Compare the late residual correlation to the corresponding observed statistic at the same cut. No independent sampling interpretation for paths across arms, cuts, or dates."
+}
