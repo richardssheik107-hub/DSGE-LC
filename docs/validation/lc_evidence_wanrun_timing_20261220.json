@@ -1,0 +1,325 @@
+{
+  "plan": {
+    "start": "2022-01-01",
+    "end": "2022-06-30",
+    "windows": [
+      5,
+      10
+    ],
+    "primary": 5,
+    "draws": 99999,
+    "seed": 202612207001,
+    "tolerance": 1e-12,
+    "threshold_wan": 5000,
+    "last_days": 7,
+    "modes": [
+      "calendar",
+      "quote_days",
+      "large",
+      "month_end",
+      "without_final_events",
+      "month_block"
+    ],
+    "extra_after_first_run": [
+      "without_final_events",
+      "month_block"
+    ],
+    "note": "One event per date, last quote strictly before that date. Log difference times 100. Within-month and weekday mean gaps weighted by matched event days. Separate checks on quoted days, >=5000 wan contracts, last seven days. No causal or industry inference. No imputation of tonnes, absent orders or plans."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/firm_orders.py": "97bc781b65e56a4b0fe1696fecdf0312e7520ff7439f6cdbf02bd7a3ab7646d4",
+    "references/lc_evidence_firm_orders_20261220.json": "171a33eb4a83328a466e4c431efca492bf1bf4bd46bb01ca297eb934dae8785e",
+    "docs/validation/lc_evidence_firm_orders_20261220.json": "41555c6cc2c13bb1530099086095c464531262fa899220b2676c7798637ef1d6",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "scripts/lc_evidence/wanrun_timing.py": "5d3881510dd04f28d6ca6e2f0244f37ce1fcf6f99482926b63913aa915ed2933"
+  },
+  "source_rows": 46,
+  "orders": 39,
+  "dates": 26,
+  "calendar": 181,
+  "not_quoted": 1,
+  "cases": {
+    "calendar": {
+      "eligible": 26,
+      "excluded": 0,
+      "unmatched": 0,
+      "events": 26,
+      "strata": 19,
+      "controls": 55,
+      "assignments": 5662310400000,
+      "horizons": {
+        "5": {
+          "event": 1.5421104925585607,
+          "comparison": 1.8466684088950467,
+          "gap": -0.304557916336486,
+          "exceed": 50438,
+          "reference_tail": 0.50439,
+          "randomization_sd": 0.4540431124109268,
+          "omit_month": {
+            "1": -0.08355273800809263,
+            "2": -0.41138909902214776,
+            "3": -0.032629602273964387,
+            "4": -0.46402105326416176,
+            "5": -0.4777248277877422,
+            "6": -0.39226573794768776
+          }
+        },
+        "10": {
+          "event": 3.099286569412718,
+          "comparison": 3.872197980943172,
+          "gap": -0.7729114115304538,
+          "exceed": 36411,
+          "reference_tail": 0.36412,
+          "randomization_sd": 0.8442262856619602,
+          "omit_month": {
+            "1": -0.30282892213447243,
+            "2": -0.6915534829437088,
+            "3": -0.25203381947403986,
+            "4": -1.0839890584168845,
+            "5": -1.4780878878972536,
+            "6": -0.9745378309114627
+          }
+        }
+      }
+    },
+    "quote_days": {
+      "eligible": 25,
+      "excluded": 1,
+      "unmatched": 0,
+      "events": 25,
+      "strata": 18,
+      "controls": 48,
+      "assignments": 212336640000,
+      "horizons": {
+        "5": {
+          "event": 1.595136900222611,
+          "comparison": 2.110137890998678,
+          "gap": -0.5150009907760669,
+          "exceed": 34675,
+          "reference_tail": 0.34676,
+          "randomization_sd": 0.5261665016855706,
+          "omit_month": {
+            "1": -0.32355615146814687,
+            "2": -0.4528667095610022,
+            "3": -0.2594090816797376,
+            "4": -0.777130330466629,
+            "5": -0.6492599950481073,
+            "6": -0.6737807212424634
+          }
+        },
+        "10": {
+          "event": 3.214600020150934,
+          "comparison": 4.591410944052911,
+          "gap": -1.376810923901977,
+          "exceed": 11544,
+          "reference_tail": 0.11545,
+          "randomization_sd": 0.8694820658623784,
+          "omit_month": {
+            "1": -0.9993720326055253,
+            "2": -0.9701860534371585,
+            "3": -0.9146070111663888,
+            "4": -1.8862583754929607,
+            "5": -1.8553768645777229,
+            "6": -1.7797543692624678
+          }
+        }
+      }
+    },
+    "large": {
+      "eligible": 18,
+      "excluded": 8,
+      "unmatched": 0,
+      "events": 18,
+      "strata": 16,
+      "controls": 46,
+      "assignments": 4976640000,
+      "horizons": {
+        "5": {
+          "event": 1.5197827664071974,
+          "comparison": 1.9324764620639057,
+          "gap": -0.4126936956567082,
+          "exceed": 43690,
+          "reference_tail": 0.43691,
+          "randomization_sd": 0.522372443681944,
+          "omit_month": {
+            "1": -0.19043929090114162,
+            "2": -0.28160960447255023,
+            "3": -0.017364103291553166,
+            "4": -0.9619441557097785,
+            "5": -0.5555672812701707,
+            "6": -0.5022081533393514
+          }
+        },
+        "10": {
+          "event": 3.2161107562374482,
+          "comparison": 4.248033002809197,
+          "gap": -1.0319222465717486,
+          "exceed": 34051,
+          "reference_tail": 0.34052,
+          "randomization_sd": 1.061341205517247,
+          "omit_month": {
+            "1": -0.41891288366286084,
+            "2": -0.918851864464757,
+            "3": -0.28504543909350644,
+            "4": -1.9086959294741876,
+            "5": -1.450678332594745,
+            "6": -1.2680864325551162
+          }
+        }
+      }
+    },
+    "month_end": {
+      "eligible": 26,
+      "excluded": 0,
+      "unmatched": 10,
+      "events": 16,
+      "strata": 12,
+      "controls": 23,
+      "assignments": 1259712,
+      "horizons": {
+        "5": {
+          "event": 1.9148763405348093,
+          "comparison": 1.721972696878942,
+          "gap": 0.19290364365586732,
+          "exceed": 84674,
+          "reference_tail": 0.84675,
+          "randomization_sd": 0.7105623648899917,
+          "omit_month": {
+            "1": 0.4802954237527229,
+            "2": -0.234449803897898,
+            "3": 0.3741118050203748,
+            "4": -0.07026851138550508,
+            "5": 0.24997179051071577,
+            "6": 0.3675121009607706
+          }
+        },
+        "10": {
+          "event": 3.672350535915912,
+          "comparison": 3.8645632561620347,
+          "gap": -0.1922127202461228,
+          "exceed": 83082,
+          "reference_tail": 0.83083,
+          "randomization_sd": 0.8632642825068991,
+          "omit_month": {
+            "1": 0.287925036831937,
+            "2": -0.5846122267248008,
+            "3": -0.07743207123779254,
+            "4": -0.6392789871894988,
+            "5": -0.05504171207284947,
+            "6": -0.09415880020112316
+          }
+        }
+      }
+    },
+    "without_final_events": {
+      "eligible": 16,
+      "excluded": 10,
+      "unmatched": 0,
+      "events": 16,
+      "strata": 12,
+      "controls": 32,
+      "assignments": 41472000,
+      "horizons": {
+        "5": {
+          "event": 1.9148763405348093,
+          "comparison": 1.6411538327564097,
+          "gap": 0.27372250777839957,
+          "exceed": 64405,
+          "reference_tail": 0.64406,
+          "randomization_sd": 0.5925113379990135,
+          "omit_month": {
+            "1": 0.5151206696744616,
+            "2": 0.17319482661939128,
+            "3": 0.4015481244790457,
+            "4": -0.20162428379781078,
+            "5": 0.3494411617384473,
+            "6": 0.3924129448858213
+          }
+        },
+        "10": {
+          "event": 3.672350535915912,
+          "comparison": 3.7505729814552415,
+          "gap": -0.07822244553932967,
+          "exceed": 94119,
+          "reference_tail": 0.9412,
+          "randomization_sd": 1.004984377820488,
+          "omit_month": {
+            "1": 0.3104708131873136,
+            "2": 0.16048957003667758,
+            "3": -0.10131077475018481,
+            "4": -0.8697998178808184,
+            "5": 0.0852540106432042,
+            "6": -0.1029530811764086
+          }
+        }
+      }
+    },
+    "month_block": {
+      "eligible": 26,
+      "excluded": 0,
+      "unmatched": 0,
+      "events": 26,
+      "strata": 11,
+      "controls": 148,
+      "assignments": 126894723528211744089600,
+      "horizons": {
+        "5": {
+          "event": 1.5421104925585607,
+          "comparison": 1.4565264104491247,
+          "gap": 0.08558408210943602,
+          "exceed": 77052,
+          "reference_tail": 0.77053,
+          "randomization_sd": 0.28862112129516343,
+          "omit_month": {
+            "1": 0.05250901334654492,
+            "2": 0.03616563437297499,
+            "3": 0.16794416335075615,
+            "4": 0.00895119709584772,
+            "5": 0.11993645591356557,
+            "6": 0.13821612000587574
+          }
+        },
+        "10": {
+          "event": 3.099286569412719,
+          "comparison": 2.8872333194662185,
+          "gap": 0.21205324994650043,
+          "exceed": 58661,
+          "reference_tail": 0.58662,
+          "randomization_sd": 0.3852445810778906,
+          "omit_month": {
+            "1": 0.2539105100584433,
+            "2": 0.15947051469995344,
+            "3": 0.24169633199623144,
+            "4": 0.0798847284006897,
+            "5": 0.22612285920393776,
+            "6": 0.3270392466678562
+          }
+        }
+      }
+    }
+  },
+  "split": {
+    "final_days": 10,
+    "earlier_days": 16,
+    "horizons": {
+      "5": {
+        "earlier": 0.2737225077783991,
+        "final": -1.229806594920302,
+        "drop_final": 0.5782804241148856,
+        "change_controls": -0.08081886412253225
+      },
+      "10": {
+        "earlier": -0.07822244553932967,
+        "final": -1.8844137571162503,
+        "drop_final": 0.6946889659911242,
+        "change_controls": -0.11399027470679313
+      }
+    }
+  },
+  "local_sha256": {
+    "dates.csv": "43b4483a3bcaad6d96e2f61738edd509c4ab5f07b325fbd1caf607f02463aa93",
+    "strata.csv": "9e095d347656b6f98ed20444c3c8600d268bbfb33dcfce79d0d65db89bd13428",
+    "differences.csv": "bc3ae18b90b91288063477dd90850fbfa496cc3eddd19453746f0160d0c81dd4"
+  }
+}
