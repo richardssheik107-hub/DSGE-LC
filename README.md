@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 48　重查排产预告、实际完工与库存口径（2026 年 12 月 20 日）
+
+[研究进度与复算入口](docs/48_lc_scheduling_20261220.md) · [当月改排](docs/48d_lc_early_schedule.md) · [版本与实物吨数](docs/48h_lc_plan_units.md) · [库存范围](docs/48b_lc_plant_coverage.md) · [原政策压力误差](docs/48c_lc_stress_channels.md)
+
+核实 2023 年 5 月产量预告单位后，可核对相邻实物吨数的样本由 16 个增至 18 个。5 月实际比预告少 174 吨，6 月多 4,141 吨。提前获得需求消息能改善部分排产响应，原创新尺度下 44 组局部解的同期价量得分仍为负。分开保留调查口径、经济机制与数值误差的检查。正式模型与参数未改动。
+
 **[价格和产量的差距集中在排产环节](docs/47_lc_production_plans_20261220.md)**　[市场拆分](docs/47b_lc_schedule_split.md) · [预测回放](docs/47d_lc_plan_price_replay.md) · [改排成本](docs/47f_lc_schedule_inertia.md) · [七阶复核](docs/47h_lc_plan_archives.md) · [财富误差](docs/47g_lc_wealth_rule.md)
 
 2026 年 12 月 20 日。28 个有预告月的价量相关 +0.429，排产预告项 +0.360。模型只保留需求创新时合计接近实测，排产项仍反向。部分改排设定能转正，却明显降低排产与实际量的相关。常规路径验算通过不代表已匹配市场或极端状态。
