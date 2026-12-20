@@ -1,0 +1,363 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+    "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+    "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+    "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+    "scripts/lc_evidence/reserved_scope.json": "178151ac7b359b0c4f2f7cb7271db3bff4403bd3b6f36ecf2407ed13d01d54a2",
+    "scripts/lc_evidence/reserved.py": "fc248eb39fb25d2aed437a7972629eed61e71f7c0037d4b881e73aa3b80ea208",
+    "scripts/lc_evidence/reserved_grid.py": "0c4c0f587a91a25bc0c54df568cc5d487afe1170227fc10defc9d059cc7f3497",
+    "scripts/lc_evidence/batch_custody.py": "2e1f162e180f4cbd738c9939cad6e9b9664f18fff9a68cb3cf979b6945d23055",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "docs/validation/lc_evidence_batch_custody_20261220.json": "7a5fb09fc6d78aa96461d63180e55b2aa926209e06c90a23d2c0658a966232d2",
+    "docs/validation/lc_evidence_production_owner_20261220.json": "1046081ab0700b83331acf8a5a8f2d8d5818745bce4ed78abac67e68bdabe829",
+    "docs/validation/lc_evidence_tolling_20261220.json": "c620aeeefa6949f7e6ed6b699b8060c8ba9a73d5f881534295567fbc145baa68",
+    "docs/validation/lc_evidence_toll_overlap_20261220.json": "e4c0ca34858c7ed34c8391b101e1cfa31911558475d480accf6faff59201f7b9",
+    "references/lc_evidence_production_owner_20261220.json": "132c4653da06a1ac05ff14e7103048d28e5d250b17cb381b9b8d815858bd12a3",
+    "references/lc_evidence_tolling_20261220.json": "ef001c647ebba46071f3f6cea477afb20ae9fbb9001f3cf8db50b681f18512f2",
+    "scripts/lc_evidence/toll_equivalence.py": "4c22eafe6b9f22d701eda1e24e70e53ab22f2a36411563a4ef8a775be9887ee8"
+  },
+  "plan": {
+    "ids": [
+      15,
+      16
+    ],
+    "levels": [
+      0.5,
+      0.75,
+      1.0
+    ],
+    "windows": [
+      1,
+      6,
+      12,
+      18
+    ],
+    "months": 69,
+    "reference": 26,
+    "rounding_t": 0.005,
+    "policy_tolerance": 1e-08,
+    "identity_tolerance": 1e-11
+  },
+  "inputs": {
+    "line": "2020-07",
+    "owner": {
+      "2020": {
+        "toll": 13.7,
+        "output": 671.35,
+        "fee_qty": 13.7
+      },
+      "2021": {
+        "toll": 139.85,
+        "output": 1723.53,
+        "fee_qty": 105.83
+      },
+      "2022": {
+        "toll": 1608.47,
+        "output": 3274.39,
+        "fee_qty": 1360.88
+      },
+      "2023H1": {
+        "toll": 1787.52,
+        "output": 3891.33,
+        "fee_qty": 1763.27
+      }
+    },
+    "buyer": {
+      "2025-10": {
+        "toll": 0.0,
+        "produced": 68.5,
+        "accepted": 30.0,
+        "own_accepted": 30.0
+      },
+      "2025-11": {
+        "toll": 360.0,
+        "produced": 277.0,
+        "accepted": 660.0,
+        "own_accepted": 300.0
+      },
+      "2025-12": {
+        "toll": 144.9,
+        "produced": 464.5,
+        "accepted": 584.9,
+        "own_accepted": 440.0
+      }
+    }
+  },
+  "experiments": [
+    {
+      "index": 15,
+      "base_before": 0.3997373956785278,
+      "base_after": 0.3970344771714217,
+      "windows": {
+        "1": [
+          0.39377246547795286,
+          0.402572761575871
+        ],
+        "6": [
+          0.3945820221556572,
+          0.40171841868823427
+        ],
+        "12": [
+          0.3952418132718834,
+          0.401050690074815
+        ],
+        "18": [
+          0.3955821476928885,
+          0.40070361340264665
+        ]
+      },
+      "trials": [
+        {
+          "tau": 0.5,
+          "routing": 1.0,
+          "guard": 0.002691042064556287,
+          "original_fail": 16,
+          "original_peak": 0.00538771270294236,
+          "ledger": 3.469446951953614e-17,
+          "policy": 0.0,
+          "anchor": 0.0,
+          "response": 0.0,
+          "client_per_q": 0.05013061580447244,
+          "identity": 3.382710778154774e-17,
+          "matching_coverage": 0.0,
+          "changed_client_toll_fee": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "tau": 0.75,
+          "routing": 0.4444444444444444,
+          "guard": 0.0026910420645549857,
+          "original_fail": 16,
+          "original_peak": 0.005387712702934144,
+          "ledger": 4.163336342344337e-17,
+          "policy": 4.912584228300432e-12,
+          "anchor": 0.0,
+          "response": 6.531450727487176e-14,
+          "client_per_q": 0.07519592370670866,
+          "identity": 5.551115123125783e-17,
+          "matching_coverage": 0.33333333333333337,
+          "changed_client_toll_fee": [
+            0.0054214157947352765,
+            0.021444204931193603,
+            0.00030124108271900596
+          ]
+        },
+        {
+          "tau": 1.0,
+          "routing": 0.25,
+          "guard": 0.002691042064556287,
+          "original_fail": 16,
+          "original_peak": 0.00538771270294236,
+          "ledger": 3.469446951953614e-17,
+          "policy": 0.0,
+          "anchor": 0.0,
+          "response": 0.0,
+          "client_per_q": 0.10026123160894489,
+          "identity": 4.163336342344337e-17,
+          "matching_coverage": 0.5,
+          "changed_client_toll_fee": [
+            0.010842831589470553,
+            0.04288840986238719,
+            0.00045186162407850894
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "base_before": 0.3997373956785278,
+      "base_after": 0.3956341122882272,
+      "windows": {
+        "1": [
+          0.3928690250492766,
+          0.40154404721326975
+        ],
+        "6": [
+          0.3936604125879773,
+          0.40070959059075
+        ],
+        "12": [
+          0.39430117934400516,
+          0.4000641596551153
+        ],
+        "18": [
+          0.39463085723374225,
+          0.399726327326831
+        ]
+      },
+      "trials": [
+        {
+          "tau": 0.5,
+          "routing": 1.0,
+          "guard": 0.001652539187136844,
+          "original_fail": 16,
+          "original_peak": 0.005394568237701569,
+          "ledger": 3.469446951953614e-17,
+          "policy": 0.0,
+          "anchor": 0.0,
+          "response": 0.0,
+          "client_per_q": 0.07193473642114374,
+          "identity": 3.165870343657673e-17,
+          "matching_coverage": 0.0,
+          "changed_client_toll_fee": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "tau": 0.75,
+          "routing": 0.4444444444444444,
+          "guard": 0.0016525391871288061,
+          "original_fail": 16,
+          "original_peak": 0.005394568237682029,
+          "ledger": 2.7755575615628914e-17,
+          "policy": 1.940533844724257e-11,
+          "anchor": 9.992007221626409e-16,
+          "response": 1.4875739529074394e-12,
+          "client_per_q": 0.1079021046317156,
+          "identity": 4.163336342344337e-17,
+          "matching_coverage": 0.33333333333333337,
+          "changed_client_toll_fee": [
+            0.007761699572780525,
+            0.021359957077879868,
+            0.00037323156616192454
+          ]
+        },
+        {
+          "tau": 1.0,
+          "routing": 0.25,
+          "guard": 0.001652539187136844,
+          "original_fail": 16,
+          "original_peak": 0.005394568237701569,
+          "ledger": 3.469446951953614e-17,
+          "policy": 0.0,
+          "anchor": 0.0,
+          "response": 0.0,
+          "client_per_q": 0.1438694728422875,
+          "identity": 4.163336342344337e-17,
+          "matching_coverage": 0.5,
+          "changed_client_toll_fee": [
+            0.015523399145561046,
+            0.04271991415575972,
+            0.0005598473492429146
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "buyer": {
+      "2025-10": {
+        "sales": 0.0,
+        "production": 0.0
+      },
+      "2025-11": {
+        "sales": 0.5454545454545454,
+        "production": 0.565149136577708
+      },
+      "2025-12": {
+        "sales": 0.24773465549666612,
+        "production": 0.23777486051854285
+      },
+      "whole": {
+        "sales": 0.3960310612597066,
+        "production": 0.3839835728952772
+      },
+      "supplier_pair": 0.6029585798816568
+    },
+    "firm": {
+      "early_high": 0.08114474695754341,
+      "prior_total": 2394.8900000000003,
+      "prior_gross": 153.56,
+      "late_high": 7165.73,
+      "fees_low": 3124.14,
+      "late_low": 0.41455371609033553,
+      "multiple_required": 5.10881765774978
+    },
+    "broad45": {
+      "count": 45,
+      "low": 0.35105966803432953,
+      "high": 0.4432554152011999,
+      "max_ratio_change": 1.2287817069804599,
+      "cap": 0.09970918067898767,
+      "past_or_outside": 2409.650932733158,
+      "gap_if_all_past": 14.76093273315746,
+      "gap_if_past_toll": 2256.090932733158
+    },
+    "positive16": {
+      "count": 16,
+      "low": 0.3569718706843614,
+      "high": 0.4432554152011999,
+      "max_ratio_change": 1.2287817069804599,
+      "cap": 0.09970918067898767,
+      "past_or_outside": 2409.650932733158,
+      "gap_if_all_past": 14.76093273315746,
+      "gap_if_past_toll": 2256.090932733158
+    },
+    "local": {
+      "15": {
+        "fixed": {
+          "max_ratio_change": 1.0138188823837981,
+          "cap": 0.08226607667181277,
+          "past_or_outside": 2534.6435064104908,
+          "gap_if_all_past": 139.75350641049044,
+          "gap_if_past_toll": 2381.083506410491
+        },
+        "early_tau_max": 0.20530405496779927,
+        "late_tau_min": 1.0345644566817809,
+        "weight_jirui_18m_tau_half": 0.4832951651979996,
+        "yongshan": {
+          "lower_tau_if_missing": 0.7434830084637045,
+          "lower_tau_if_included": 1.0593557437918695,
+          "weight_year_tau_half": 0.6725103254655067,
+          "inclusion_max": {
+            "0.5": -1.633158514069137,
+            "0.75": 0.02914174663432112,
+            "1.0": 0.8602918769860501
+          }
+        }
+      },
+      "16": {
+        "fixed": {
+          "max_ratio_change": 1.0137588936250497,
+          "cap": 0.08226120889916383,
+          "past_or_outside": 2534.6783875549945,
+          "gap_if_all_past": 139.7883875549942,
+          "gap_if_past_toll": 2381.1183875549946
+        },
+        "early_tau_max": 0.20579382261179918,
+        "late_tau_min": 1.0370938508420566,
+        "weight_jirui_18m_tau_half": 0.48211644451852714,
+        "yongshan": {
+          "lower_tau_if_missing": 0.7453163859024923,
+          "lower_tau_if_included": 1.0619680414479133,
+          "weight_year_tau_half": 0.6708560410818791,
+          "inclusion_max": {
+            "0.5": -1.6454558648886075,
+            "0.75": 0.020943512754673765,
+            "1.0": 0.8541432015763148
+          }
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "witnesses.csv": "51cc427e983cc22ea784166b840c12a198360b0efedef02223232e558e312932"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "plan": {
+    "asof": "2025-12-31",
+    "lag": "calendar month of fixing minus month of control",
+    "rounding": 0.005,
+    "masks": [
+      "since_control_012",
+      "since_control_123",
+      "calendar_123"
+    ],
+    "units": "Wet ore tonnes or initial ex-tax book value in ten thousand CNY. GC amounts and 6 percent normalized dry tonnes are separate.",
+    "note": "Condition on unpriced balance at year end. Timing only. No estimated cost shock."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_mineral_clock_20261220.json": "73f5de2086d36d02b17331e04fc8d2f5362132ce91889467dfe543d4f37e3780",
+    "references/lc_evidence_bill_check_20261219.json": "af61afaea46dbe9fddf4accf6208d2582f2c8a8b243f0602d0f2d696e4c0748a",
+    "scripts/lc_evidence/bill_check_sources.py": "90488a3b141940e224c21becbe5f2587ef5b458eeddeb44ddcc344669d3e9af8",
+    "scripts/lc_evidence/mineral_clock.py": "b2f37eed3319ce0bd53c7a28f087b4a01921fd40caac7e91917073ee10ff67e6"
+  },
+  "n_pdf": 14,
+  "n_pages": 47,
+  "contracts": {
+    "terms": [
+      {
+        "signed": "2026-04-27",
+        "first": 4,
+        "last": 6,
+        "reference": 20000,
+        "range": [
+          16000,
+          24000
+        ],
+        "price": 16000,
+        "value_cny": 320000000
+      },
+      {
+        "signed": "2026-09-15",
+        "first": 9,
+        "last": 12,
+        "reference": 60000,
+        "range": [
+          48000,
+          72000
+        ],
+        "price": 15000,
+        "value_cny": 900000000
+      }
+    ],
+    "prepaid_cny": 160000000,
+    "nominal_offset": 160000000,
+    "later_prepaid_fraction": 0.3,
+    "purchases_cny": 373924839.94,
+    "apparent_difference_cny": -39.93999993801117,
+    "relative_to_indication": 1.1685151248125,
+    "if_only_deal_same_basis": [
+      15580.201664166667,
+      23370.30249625
+    ],
+    "days_to_period_end": 64,
+    "days_to_announcement": 78
+  },
+  "window": {
+    "wet_t": {
+      "printed_sum": 50440.17,
+      "calendar": {
+        "single": [
+          [
+            0.4896591429734333,
+            0.6716715440662028
+          ],
+          [
+            0.0,
+            0.29226044817886077
+          ],
+          [
+            0.218079881110725,
+            0.5103408734275664
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_or_later": [
+          0.218079881110725,
+          0.5103408734275664
+        ]
+      },
+      "lag": {
+        "single": [
+          [
+            0.4896591429734333,
+            0.5765610635817157
+          ],
+          [
+            0.0,
+            0.18201083145503397
+          ],
+          [
+            0.218079881110725,
+            0.5103408734275664
+          ],
+          [
+            0.0,
+            0.20536009720831408
+          ]
+        ],
+        "third_or_later": [
+          0.328329124720139,
+          0.5103408734275664
+        ]
+      },
+      "tests": [
+        {
+          "rule": "since_control_012",
+          "share": [
+            0.39732013195038796,
+            0.602679868049612,
+            0.0,
+            0.0
+          ],
+          "deficient_set": [
+            1,
+            3,
+            4
+          ],
+          "moved": 0.4206693791872628,
+          "robust_lower": 0.42066864907977186
+        },
+        {
+          "rule": "since_control_123",
+          "share": [
+            0.2648800879669253,
+            0.36755995601653735,
+            0.36755995601653735,
+            0.0
+          ],
+          "deficient_set": [
+            1
+          ],
+          "moved": 0.2247798398247535,
+          "robust_lower": 0.22477933114605728
+        },
+        {
+          "rule": "calendar_123",
+          "share": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333,
+            0.0
+          ],
+          "deficient_set": [
+            1
+          ],
+          "moved": 0.15632659445834546,
+          "robust_lower": 0.15632607397947001
+        }
+      ]
+    },
+    "initial_ex_tax_10k": {
+      "printed_sum": 40691.29,
+      "calendar": {
+        "single": [
+          [
+            0.4908237209253175,
+            0.6395859060608853
+          ],
+          [
+            0.0,
+            0.24449814149233562
+          ],
+          [
+            0.2646773895077895,
+            0.5091762971154732
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_or_later": [
+          0.2646773895077895,
+          0.5091762971154732
+        ]
+      },
+      "lag": {
+        "single": [
+          [
+            0.4908237209253175,
+            0.5603451602002888
+          ],
+          [
+            0.0,
+            0.1487602371517218
+          ],
+          [
+            0.2646773895077895,
+            0.5091762971154732
+          ],
+          [
+            0.0,
+            0.17497865020121034
+          ]
+        ],
+        "third_or_later": [
+          0.36041485987309824,
+          0.5091762971154732
+        ]
+      },
+      "tests": [
+        {
+          "rule": "since_control_012",
+          "share": [
+            0.41251088377881356,
+            0.5874891162211864,
+            0.0,
+            0.0
+          ],
+          "deficient_set": [
+            1,
+            3,
+            4
+          ],
+          "moved": 0.43872927105530446,
+          "robust_lower": 0.43872834827468155
+        },
+        {
+          "rule": "since_control_123",
+          "share": [
+            0.2750072558525424,
+            0.3624963720737288,
+            0.3624963720737288,
+            0.0
+          ],
+          "deficient_set": [
+            1
+          ],
+          "moved": 0.2158174390637407,
+          "robust_lower": 0.21581681732529595
+        },
+        {
+          "rule": "calendar_123",
+          "share": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333,
+            0.0
+          ],
+          "deficient_set": [
+            1
+          ],
+          "moved": 0.15749136158294977,
+          "robust_lower": 0.15749071526211278
+        }
+      ]
+    }
+  },
+  "stock": {
+    "wet_plant": 15310.1,
+    "wet_transit": 35130.07,
+    "whole": {
+      "rows": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "cost": 10480.91
+    },
+    "split_lower": [
+      {
+        "budget": 6561.21,
+        "initial_lower": 10302.767334812861,
+        "outside_value": 3741.552334812861,
+        "retained_t_ceiling_if_cost_floor": 9913.369785767989,
+        "outside_t_if_cost_floor": 5396.725214232012,
+        "low_unit_cny": 6453.69376480774,
+        "stay_all_max_unit_cny": 4285.54819548801,
+        "unit_discount_needed": 0.3359542067432325,
+        "dilution_needed": 0.36315993686183945
+      },
+      {
+        "budget": 2701.04,
+        "initial_lower": 10302.767334812861,
+        "outside_value": 7601.722334812861,
+        "retained_t_ceiling_if_cost_floor": 4185.269860074413,
+        "outside_t_if_cost_floor": 11124.825139925588,
+        "low_unit_cny": 6453.69376480774,
+        "stay_all_max_unit_cny": 1764.2248464166942,
+        "unit_discount_needed": 0.7266333187302618,
+        "dilution_needed": 0.7378330586120081
+      }
+    ],
+    "all_transit_amount": 49865.49,
+    "arrival_floor": [
+      0.30883289136105035,
+      0.7349719480374155
+    ],
+    "by_march_exclusion_cap": 0.26502750349264625
+  },
+  "local_sha256": {
+    "scope.csv": "d35bad02f751220def3678915d64847bb496d45110ddd05399718ffccdda7f56",
+    "arrival.csv": "9d82a04c4be3b4d1234583bfa27976a1e216b73640336fb569ab72392c48bfcb"
+  }
+}
