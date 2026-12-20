@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 57–58　企业何时准备生产、旧货何时交付
+
+[排产与实绩](docs/58_lc_schedules_20261220.md) · [开机和产能](docs/58c_lc_prepared_lines.md) · [信息一致性](docs/58d_lc_forecast_variance.md) · [交货与库存](docs/57_lc_delivery_20261220.md)
+
+在 288 组基础上加入三档准备成本。价量同向的组数增加，但预告波动和执行偏差无法同时对齐全国 28 个月的样本矩。按同基数吨数核对的 18 个月，单项差距不足以排除现有候选。另以 448 组交货条件检查高库存能否来自跨月履约。
+
 ## 54–55　企业计划、月报预告和开工数据的联合核验
 
 [实验入口](docs/55_lc_announcement_20261220.md) · [短样本](docs/54_lc_joint_windows.md) · [产能与利用率](docs/54e_lc_line_aligned.md) · [公开预告](docs/55a_lc_announcement_gap.md) · [货权和交付](docs/55c_lc_title_flow.md)
