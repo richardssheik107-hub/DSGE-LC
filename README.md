@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+**[排产、履约和主动留货](docs/44_lc_operations_20261220.md)**　[预告时点](docs/44c_lc_schedule_clock.md) · [36 组比较](docs/44d_lc_operations_grid.md) · [调查库存](docs/44e_lc_stock_shape.md) · [高阶政策](docs/44f_lc_operating_risk.md) · [跨期限制](docs/44g_lc_variance_limits.md)
+
+2026 年 12 月 20 日。独立候选方案中，即使初始库存为零，企业面对提前交货的成本也会主动备货。五档库存与六条独立历史配对，2,070 次逐月原式检查都通过。后段价量关系仍与实测相反。排产适合辅助观测当月生产，提前订单与可售货权还要另行核实。保留正式模型和原合成参数，未启动历史估计。
+
 **[排产、实际交货与零库存](docs/43_lc_production_20261220.md)**　[企业产销](docs/43a_lc_plant_event.md) · [三方月报](docs/43e_lc_association_check.md) · [留货门槛](docs/43f_lc_stock_service.md) · [出货核对](docs/43g_lc_delivery_gap.md)
 
 2026 年 12 月 20 日。29 个月里，价格变化与首报产量增速相关 +0.482，其中产量预期对应 +0.363。相同时段的冻结 D 零期初库存组平均相关 −0.388。企业记录显示生产、销售和原料领用可以反向变化。七档合计 51,968 个存货决策中，多留货的边际净成本都为正。仍需查同厂订单、交货与存货处置权。保留合成基准，未改方程或启动历史估计。

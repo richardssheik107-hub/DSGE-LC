@@ -1,0 +1,35 @@
+{
+  "version": "LC_SCHEDULE_CLOCK_01",
+  "supplement": "After seeing the first fit, compare against the previous year's published growth for the same calendar month wherever available at issue, score direct outlooks on the identical dates. LFP own quoted outlook is a distinct benchmark only where explicitly recorded. No re-selection of windows or penalty.",
+  "status": "Historical nowcast experiment after the same sample and aggregate correlations were inspected. Fixed rules before the sequential fits. No live forecast, structural parameter, survey independence or causal effect.",
+  "sources": "Use only timestamped initial publications for targets. SMM LC growth as printed, outlook midpoint and sensitivity to either endpoint. Mysteel planned and surveyed quantities relative to the same prior quantity in the outlook article. Alternative original-sample numerator on explicitly expanded months only. No retrospective workbook levels or interpolated production. Prior means the current outlet report of last month.",
+  "downstream": "Extract first LFP material growth from the first sentence of the archived SMM production section. Preserve missing August 2024; mark near and approximate growth statements. Industry output is an indirect demand proxy, not a carbonate purchase or a committed order.",
+  "clock": "At release, permit the simultaneous prior LC outcome and same-issue LFP outlook where specified. Latest available lag of the target before or at issue. Never train on a label released that day. Daily nominal spot and USD SC6 proxy originally indexed by quote date; never use survey-day, later, or deflated quotes. Report date is the archived date, not verified earliest availability. Price dates are a hypothetical availability scenario, not certified vintages.",
+  "spring": [
+    "2023-01",
+    "2024-02",
+    "2025-01"
+  ],
+  "features": [
+    "days",
+    "spring",
+    "return_month",
+    "sin",
+    "cos",
+    "previous"
+  ],
+  "prices": [
+    "spot",
+    "ore"
+  ],
+  "returns": 5,
+  "quote_delay": 5,
+  "controls": "Annual sine and cosine, calendar-day count change in percent, lunar new year month and next month, source previous published domestic LC growth, and five completed changes in spot and ore. For different outcomes also latest available growth of that target. If testing alongside LFP outlook, both models include that outlook. Compare against a flat change and last target, and directly use the LC outlook for LC growth only.",
+  "training": "Expanding at each date with eight or more labels public strictly before the issue day. Also trailing eight rows. Last six eligible forecasts freeze the training information at the first of those six before issue day; dated inputs including lags still update. Standardize within training. Unit penalty on the sum of squared slopes in a regression with mean squared loss. Intercept unpenalized. Drop zero-dispersion directions. No clipping or estimation on the evaluation block.",
+  "minimum": 8,
+  "tail": 6,
+  "penalty": 1,
+  "sensitivity": "Score without January to March; without absolute reported growth of 20 percentage points or more; without provisional releases through month end; without approximate wording; without known scope changes; omit one evaluation row at a time without retraining. A separate vintage stress stops both quotes five observed quote dates earlier. Endpoint settings move all SMM intervals together. None is a confidence interval.",
+  "extreme_pp": 20,
+  "common": "On all eleven paired LC months at the later of the two outlooks check SMM first growth. Use one SMM baseline with newly aligned pre-issue price inputs and only earlier SMM history for training. Compare both direct outlooks and half-weight blends. Preserve this block separately; no splicing or independent-sample interpretation."
+}
