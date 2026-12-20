@@ -1,0 +1,200 @@
+{
+  "plan": {
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "monthly_survival": 0.99,
+    "advance": 0.25,
+    "shares": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "uncertainty": [
+      0.05,
+      0.005,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "first_opening": 0.5,
+    "final_ending": 0.5,
+    "all_rounding": 0.5,
+    "reference": 26,
+    "note": "Annual segment bridges only. Assume one stock, one scope, gross volume before stock loss and customer shipments booked as sales to test joint compatibility. Do not infer individual order volumes, free inventories or true losses."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/mica_events.py": "5c0f68cfa8941bba569e74b14aa7d2208a0fd825e869a446fabfe15bd60ce6ef",
+    "references/lc_evidence_mica_events_20261220.json": "b6c441683c8ed0a383ca66e21035ae842239bdb5e73a4d497051a6825df1ede3",
+    "docs/validation/lc_evidence_route_calendar_20261220.json": "5344cca7eb92f2183886b9acd72b2111a296f91961585e3b8acf3e8f649ac86a",
+    "references/lc_evidence_restart_event_20261220.json": "d6080c4209e56266a8595954eec9fa7d48d84e376f1c839f13b6755c91a74d54",
+    "docs/validation/lc_evidence_order_language_20261220.json": "5d1dbcf491f70420d601fa921e3c1ab85fdf5c71abad72dc3d4cd42406d30f1c",
+    "docs/validation/lc_evidence_mica_events_20261220.json": "98efe715c359a7d016377ef96687a0acef6cb91611097f5440e41f181a39b6ad",
+    "references/lc_evidence_yx_stock_20261220.json": "8067781fe3ab6a76c40de46f119543684d4f5b86503979e5c9e51878fbafd5cc",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "scripts/lc_evidence/yx_stock.py": "ee1f68c798e9e88d65b0b5f2195e750b608e6daadf7efe5a966999aa1d20fc4b"
+  },
+  "sources": {
+    "yx2021.pdf": {
+      "year": 2021,
+      "company": "永兴特种材料科技股份有限公司",
+      "frequency": "annual",
+      "unit": "tonne",
+      "pages": [
+        16,
+        19
+      ],
+      "source": "https://static.cninfo.com.cn/finalpage/2022-04-26/1213099899.PDF",
+      "bytes": 3125534,
+      "sha256": "0d9977efe1032133eb446a5bb4306531692e76434b8b0cfd29a88f40394bf3b2",
+      "retrieved_utc": "2026-12-20T14:25:36.098702+00:00"
+    },
+    "yx2025.pdf": {
+      "year": 2025,
+      "company": "永兴特种材料科技股份有限公司",
+      "frequency": "annual",
+      "unit": "tonne",
+      "pages": [
+        12,
+        21
+      ],
+      "source": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225207010.PDF",
+      "bytes": 1084816,
+      "sha256": "1a5b95453c3897e0e167fb959e06a48e62425032768c0eda2bacfa1da60ced25",
+      "retrieved_utc": "2026-12-20T14:25:27.966475+00:00"
+    }
+  },
+  "output": {
+    "years": [
+      {
+        "year": 2021,
+        "opening": 46.0,
+        "production": 11386.8,
+        "sales": 11235.2,
+        "ending": 197.6,
+        "ratio": 0.20824112129834546,
+        "cap_january": 182.16,
+        "relative": 0.19455995442893761,
+        "broad_relative": 0.19667561180758597
+      },
+      {
+        "year": 2022,
+        "opening": 197.6,
+        "production": 19742.23,
+        "sales": 19714.83,
+        "ending": 225.0,
+        "ratio": 0.1367626656157891,
+        "cap_january": 782.496,
+        "relative": 0.4762887633319688,
+        "broad_relative": 0.47749406854993637
+      },
+      {
+        "year": 2023,
+        "opening": 225.0,
+        "production": 27106.0,
+        "sales": 26898.0,
+        "ending": 433.0,
+        "ratio": 0.19169187633734228,
+        "cap_january": 891.0,
+        "relative": 0.3975016729868392,
+        "broad_relative": 0.3983924156520122
+      },
+      {
+        "year": 2024,
+        "opening": 433.0,
+        "production": 26048.0,
+        "sales": 26028.0,
+        "ending": 453.0,
+        "ratio": 0.20869164619164618,
+        "cap_january": 1714.68,
+        "relative": 0.7905394190871369,
+        "broad_relative": 0.7914674863125539
+      },
+      {
+        "year": 2025,
+        "opening": 453.0,
+        "production": 24823.0,
+        "sales": 25051.0,
+        "ending": 225.0,
+        "ratio": 0.10877009225315232,
+        "cap_january": 1793.8799999999999,
+        "relative": 0.8593094088060356,
+        "broad_relative": 0.8602750444102912
+      }
+    ],
+    "headline": [
+      {
+        "share": 0.0,
+        "exposure_min": 1353.045,
+        "loss_min": 13.530450000000013,
+        "rounding": 4.11,
+        "unexplained_min": 9.420450000000013
+      },
+      {
+        "share": 0.25,
+        "exposure_min": 6876.60827020202,
+        "loss_min": 68.76608270202027,
+        "rounding": 4.11,
+        "unexplained_min": 64.65608270202027
+      },
+      {
+        "share": 0.5,
+        "exposure_min": 13753.21654040404,
+        "loss_min": 137.53216540404054,
+        "rounding": 4.11,
+        "unexplained_min": 133.42216540404053
+      },
+      {
+        "share": 1.0,
+        "exposure_min": 27506.43308080808,
+        "loss_min": 275.0643308080811,
+        "rounding": 4.11,
+        "unexplained_min": 270.95433080808107
+      }
+    ],
+    "broad": [
+      {
+        "share": 0.0,
+        "exposure_min": 1352.1,
+        "loss_min": 13.521000000000011,
+        "rounding": 6.0,
+        "unexplained_min": 7.5210000000000115
+      },
+      {
+        "share": 0.25,
+        "exposure_min": 6876.548611111111,
+        "loss_min": 68.76548611111117,
+        "rounding": 6.0,
+        "unexplained_min": 62.76548611111117
+      },
+      {
+        "share": 0.5,
+        "exposure_min": 13753.097222222223,
+        "loss_min": 137.53097222222235,
+        "rounding": 6.0,
+        "unexplained_min": 131.53097222222235
+      },
+      {
+        "share": 1.0,
+        "exposure_min": 27506.194444444445,
+        "loss_min": 275.0619444444447,
+        "rounding": 6.0,
+        "unexplained_min": 269.0619444444447
+      }
+    ],
+    "q1": {
+      "sales": 6899.999999999999,
+      "ratio": 0.745513043478261,
+      "broad": 0.751821897810219
+    }
+  },
+  "local_sha256": {
+    "annual.csv": "6f70a9d3f2d6c35ca00adb34e9515e38033a9bc466645ae912f92f11854a785f"
+  }
+}
