@@ -1,0 +1,998 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/order_language_scope.json": "1c0d591e21afc63127a6998b3e1928638d440adaccdb730e4fb9b3b70ef23c42",
+    "scripts/lc_evidence/order_language.py": "ba1e6332ac9851b27e7756d067a09b7f1448395994b920ba787976be2e98afbb",
+    "scripts/lc_evidence/schedule_clock_scope.json": "ae269e6be31cbc9665e0d890ea08a45681804482f75422751fa3f589409e5bcc",
+    "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+    "references/lc_phase1_spring_20261216.json": "c5ad52e248a1da1d65f4e1a8d52574faa8ed4e0ffc312c81a492a69a622839ee",
+    "scripts/lc_evidence/cross_outlook_scope.json": "2639fa713d6a066979dd2cb19b9f27073d8fbdc96494c2fe5c44a7d9bd45d768",
+    "scripts/lc_evidence/cross_outlook.py": "4575c73a3ad8f01c09440c40d4ce50d8c244850ded1b02f874f996f51118d4e7",
+    "references/lc_evidence_cross_outlook_20261220.json": "5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+    "docs/validation/lc_evidence_association_check_20261220.json": "b0c77d52f8e3f9d777d8bec9a8c54ebdceb953390f049332359a1ea7f4c2dbec",
+    "references/lc_evidence_association_check_20261220.json": "0729a3d730887848eaf0b129349f4b511023b11dd00d4fc99d4cdb287e77ed41",
+    "scripts/lc_evidence/association_check.py": "aac426ea48714564afe5191160a9c19cdabc83d26729b8522b5064ade5ec029a",
+    "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+    "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+    "scripts/lc_evidence/outlook_endpoints.py": "d2e4ba3b764d419250ba0f387d8ae2550879e4790e112f23c9f5c78e7f0c2411",
+    "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+    "docs/validation/lc_evidence_cross_outlook_20261220.json": "d23167249d4db3d09abfceb49af8e80dfc6fa7df8a7ca24928924b95a8e35298",
+    "scripts/lc_evidence/outlook_scope.json": "c4cee558a81ae13af1ac5a71db251854262d6ce5b42b15f748ccb107d61bef70",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "docs/validation/lc_evidence_schedule_clock_20261220.json": "2ebd967c7d8f16a20d48b1e7cfc25dfc27e73464ffc88c82b07dee399f0ed1c7"
+  },
+  "plan": {
+    "base": "d5627e00a42ec950127dd10c274ef151c8ac2c48",
+    "unit": "One archived monthly production bulletin. The first text paragraph under 磷酸铁锂, separate from the lithium carbonate paragraph. All 35 records retained. Single manual coding after reading texts and prior studies, before the following grouped comparison. Retrospective, non-blinded.",
+    "label": "High/low level and strong/weak direction are separate labels. Some apply to a subset. A change in one group and the reverse in another, pull-forward, forecasts alone, unrelated words and insufficient evidence receive no sign. No news is never a zero order. The English archive is outside the Chinese lexicon.",
+    "breadth": {
+      "narrow": [
+        "up",
+        "down"
+      ],
+      "broad": [
+        "up",
+        "down",
+        "high",
+        "low"
+      ],
+      "conservative": [
+        "up",
+        "down",
+        "high",
+        "low"
+      ]
+    },
+    "windows": [
+      5,
+      10
+    ],
+    "measure": "Associated LC growth at reference month, next month and first fully subsequent month; same bulletin outlook, first print and difference. Quote endpoints strictly on one side of publication date. Both exact group leave-one-out and omitting Jan-Mar. No causal or point-in-time forecast claim.",
+    "coding": {
+      "2023-02": [
+        "low",
+        "新增订单偏少",
+        "market"
+      ],
+      "2023-03": [
+        "low",
+        "订单新增乏力",
+        "market"
+      ],
+      "2023-06": [
+        "high",
+        "订单充足",
+        "subset"
+      ],
+      "2023-08": [
+        "possible",
+        "低价接单",
+        "subset"
+      ],
+      "2023-12": [
+        "down",
+        "采购订单萎缩",
+        "market"
+      ],
+      "2024-01": [
+        "advance",
+        "订单前置",
+        "market"
+      ],
+      "2024-02": [
+        "forecast",
+        "订单量将会",
+        "market"
+      ],
+      "2024-03": [
+        "up",
+        "订单逐步恢复",
+        "market"
+      ],
+      "2024-04": [
+        "up",
+        "订单也有增量",
+        "subset"
+      ],
+      "2024-05": [
+        "up",
+        "获得订单增量",
+        "subset"
+      ],
+      "2024-06": [
+        "mixed",
+        "订单出现下滑",
+        "mixed"
+      ],
+      "2024-07": [
+        "up",
+        "储能订单在7月得到恢复",
+        "subset"
+      ],
+      "2024-09": [
+        "up",
+        "储能订单的增量",
+        "subset"
+      ],
+      "2024-10": [
+        "up",
+        "订单在10月持续增量",
+        "market"
+      ],
+      "2024-11": [
+        "high",
+        "订单排满",
+        "subset"
+      ],
+      "2025-01": [
+        "down",
+        "订单减少",
+        "subset"
+      ],
+      "2025-02": [
+        "shift",
+        "下游订单逐渐流向头部",
+        "mixed"
+      ],
+      "2025-03": [
+        "shift",
+        "订单由头部企业转移",
+        "mixed"
+      ],
+      "2025-04": [
+        "unclear",
+        "储能订单受到一定影响",
+        "subset"
+      ],
+      "2025-05": [
+        "mixed",
+        "逐步减少磷酸铁锂正极材料订单",
+        "mixed"
+      ],
+      "2025-07": [
+        "mixed",
+        "动力订单在本月有减少迹象",
+        "mixed"
+      ],
+      "2025-08": [
+        "up",
+        "材料厂订单顺势增加",
+        "market"
+      ],
+      "2025-09": [
+        "high",
+        "较多订单",
+        "market"
+      ]
+    }
+  },
+  "source": [
+    {
+      "month": "2022-11",
+      "issue": "2022-12-09 15:33",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/101968985",
+      "sha256": "731abd4af1f100359a7512b274c93a597489494fabba7eb5bb001764135d4522"
+    },
+    {
+      "month": "2022-12",
+      "issue": "2023-01-12 08:36",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102058233",
+      "sha256": "d1cebd9cb24bc2763ce0f16ad0df3dbde9afe99a9702ce8c9d1698076628de93"
+    },
+    {
+      "month": "2023-01",
+      "issue": "2023-02-11 07:16",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102086801",
+      "sha256": "d60106389ef3c31d08dffa8f647115ec657e055ad38429ba602ce96dd4a2cbef"
+    },
+    {
+      "month": "2023-02",
+      "issue": "2023-03-10 13:37",
+      "label": "low",
+      "breadth": "market",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102125729",
+      "sha256": "073e1c53f9cf16133de7df531396306aa2e48c912724d5100e76d8a8d183568b"
+    },
+    {
+      "month": "2023-03",
+      "issue": "2023-04-11 08:58",
+      "label": "low",
+      "breadth": "market",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102160693",
+      "sha256": "72e2857749f6d3a58aac229e1c1d6d00f340e7063be247e1ce004ada27a6d9bf"
+    },
+    {
+      "month": "2023-04",
+      "issue": "2023-05-10 10:59",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102204820",
+      "sha256": "562c23aa83e9f19744b520f47ebf26bf1f0c704e1d44364dff66c925e60c3431"
+    },
+    {
+      "month": "2023-05",
+      "issue": "2023-06-09 10:25",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102240775",
+      "sha256": "3476fd35164a348ba0df40de9f0be7dc04bfbc5b27acfdcf672a9c3dfb5c4c36"
+    },
+    {
+      "month": "2023-06",
+      "issue": "2023-07-10 16:45",
+      "label": "high",
+      "breadth": "subset",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102279038",
+      "sha256": "65d9f2abb46f04157e26e86b7237121dd689783a38f6c56e8bd497336c672a10"
+    },
+    {
+      "month": "2023-07",
+      "issue": "2023-08-09 18:00",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102321198",
+      "sha256": "3b7b942f2d82ff4ea3a3942b67a37cb19c208adf9769c5df189e1db3cda00a1d"
+    },
+    {
+      "month": "2023-08",
+      "issue": "2023-09-08 15:04",
+      "label": "possible",
+      "breadth": "subset",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102364321",
+      "sha256": "d8f82d0872abcfb2f66972ef3bdab1b1e35049c58529d6be0b8a035bfed4f2ff"
+    },
+    {
+      "month": "2023-09",
+      "issue": "2023-10-11 11:10",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102406932",
+      "sha256": "7334d9f7ad1d50d9ebabb541993cac568e25411636ca9a1be0634dc76cb2c351"
+    },
+    {
+      "month": "2023-10",
+      "issue": "2023-11-10 17:43",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102460982",
+      "sha256": "cc42df4f790553d675d7850454410e4e503740b218ab34609ed5689eaf6b4f8f"
+    },
+    {
+      "month": "2023-11",
+      "issue": "2023-12-11 17:58",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102516243",
+      "sha256": "6aa3636130c89179b7823cba4dc16026589d0884ce7326dc48dbfab489e373a7"
+    },
+    {
+      "month": "2023-12",
+      "issue": "2024-01-10 16:30",
+      "label": "down",
+      "breadth": "market",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102566297",
+      "sha256": "e74a5941202fd91e2f69e275896e31712bd2e44a9e8db01a1bf926a16cc34c86"
+    },
+    {
+      "month": "2024-01",
+      "issue": "2024-02-16 17:20",
+      "label": "advance",
+      "breadth": "market",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102614722",
+      "sha256": "638e233be27e2f8b9928975395e6303a67b54516c47601cc78562d2e57c72f82"
+    },
+    {
+      "month": "2024-02",
+      "issue": "2024-03-10 11:48",
+      "label": "forecast",
+      "breadth": "market",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102651904",
+      "sha256": "52fcc89f8d0dfdc4888bef36c2f33ebd009b47736409e5c9b6555672d8850092"
+    },
+    {
+      "month": "2024-03",
+      "issue": "2024-04-10 13:21",
+      "label": "up",
+      "breadth": "market",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/102696574",
+      "sha256": "d708fbdff0f18202aed54122b1f990f865dfb912bfaa657190e83bcfe94cf522"
+    },
+    {
+      "month": "2024-04",
+      "issue": "2024-05-11 13:12",
+      "label": "up",
+      "breadth": "subset",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102743486",
+      "sha256": "4172458307bba7013c0706ceae9deb644794af54fbdf6583fe22e8bc6b9dd7ca"
+    },
+    {
+      "month": "2024-05",
+      "issue": "2024-06-11 09:32",
+      "label": "up",
+      "breadth": "subset",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/WBFOWCRUAMRJHH5YIBSFSKNCVLQXRPJS7LKPZJA",
+      "sha256": "84668485b7bb15a42e72167c93b286ecbe55192695ed4173b737f9ecfd4bc739"
+    },
+    {
+      "month": "2024-06",
+      "issue": "2024-07-09 09:12",
+      "label": "mixed",
+      "breadth": "mixed",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102837605",
+      "sha256": "b72dfb667be4dcb998b6a26a972e192e372cc5d60c7c156d3bdf1bd6467ae652"
+    },
+    {
+      "month": "2024-07",
+      "issue": "2024-08-09 10:24",
+      "label": "up",
+      "breadth": "subset",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102892589",
+      "sha256": "bbcb4aef26493272de17c306a89eeae138fecdfd688c6ac769a764e60b8a0a95"
+    },
+    {
+      "month": "2024-08",
+      "issue": "2024-09-06 16:28",
+      "label": "english",
+      "breadth": "na",
+      "tolling_mentioned": null,
+      "url": "https://news.metal.com/newscontent/102943820-domestic-lithium-carbonate-output-remains-strong-in-august-projected-to-rise-further-in-september",
+      "sha256": "aff11ab69b036f109e5e9e683fc0750dc699e31a7b2442b13630b9248ea14f0b"
+    },
+    {
+      "month": "2024-09",
+      "issue": "2024-10-11 20:17",
+      "label": "up",
+      "breadth": "subset",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/102986065",
+      "sha256": "859f34804f45824854bb5a2570ea7a0a6a5ade6b946bc3dbac218ff56b80f124"
+    },
+    {
+      "month": "2024-10",
+      "issue": "2024-11-11 09:46",
+      "label": "up",
+      "breadth": "market",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/103031521",
+      "sha256": "055b53f322eaa44a4763165650bc66c143477d63dc2dbf25be566a8aa771becf"
+    },
+    {
+      "month": "2024-11",
+      "issue": "2024-12-09 09:15",
+      "label": "high",
+      "breadth": "subset",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/103071916",
+      "sha256": "58c7abd1a851ddd1f93f69b6fa8b4243b26e12fd639df11467bf092f8954b43b"
+    },
+    {
+      "month": "2024-12",
+      "issue": "2024-12-31 22:08",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/103115672",
+      "sha256": "8ba6987b794911f160bc720df1e638e90a20c4eb02c01b723292f6725414b5a3"
+    },
+    {
+      "month": "2025-01",
+      "issue": "2025-01-26 17:50",
+      "label": "down",
+      "breadth": "subset",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/103156212",
+      "sha256": "bd5d33d0f3e502c8f14e5c63d306c55a5980e3d59398b7d0092b97354c2d5274"
+    },
+    {
+      "month": "2025-02",
+      "issue": "2025-03-03 09:48",
+      "label": "shift",
+      "breadth": "mixed",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/C5KKKCZCTOZJCXMHCBVB4FI6ALSMO5DKUE4FDJA",
+      "sha256": "fdd82893b7d7778ec700b6ae15ea5f9233ff207076d6d5a13879f045edee86ed"
+    },
+    {
+      "month": "2025-03",
+      "issue": "2025-04-01 15:07",
+      "label": "shift",
+      "breadth": "mixed",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/103253731",
+      "sha256": "b3d990b4b8cfccbf9c9f91071270ae6c38fb2f90bba5149bb44d70d10ebbe07d"
+    },
+    {
+      "month": "2025-04",
+      "issue": "2025-05-06 09:07",
+      "label": "unclear",
+      "breadth": "subset",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/XYVFRPWDOMH7QHEMDVH7QGF6YOHO6SKXMTI4Y5Y",
+      "sha256": "394c40c6ea9c25f48e2377129a4a6cda1a983be1340781ad610e0b3d8e13be63"
+    },
+    {
+      "month": "2025-05",
+      "issue": "2025-06-03 09:01",
+      "label": "mixed",
+      "breadth": "mixed",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/103352158",
+      "sha256": "a27f0233c2bd46a7d47400956c3092e58825613f89ef14fcbd801aa8ad72f431"
+    },
+    {
+      "month": "2025-06",
+      "issue": "2025-07-01 16:11",
+      "label": "absent",
+      "breadth": "unspecified",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/R5MA6GLYNTB7AJZGEQBVJ35SP7YTW2VIDE6XJPY",
+      "sha256": "2069178e3ccd19cff822670814c68eabbdb4dd2758f30e2137872d2a40183a25"
+    },
+    {
+      "month": "2025-07",
+      "issue": "2025-08-01 09:09",
+      "label": "mixed",
+      "breadth": "mixed",
+      "tolling_mentioned": false,
+      "url": "https://news.smm.cn/news/103455139",
+      "sha256": "027827ebb569a84974e7b2ed567a79250a30a4f101fade1d0b3bfe3045d15398"
+    },
+    {
+      "month": "2025-08",
+      "issue": "2025-09-01 14:28",
+      "label": "up",
+      "breadth": "market",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/4F5HZAL3FFG7UWUVYI5RNQR3DB3L4UXUASFRMKQ",
+      "sha256": "d88bcf555c99f0db30b179fc9cb463c1ba5325c9fc5744c2ec2ad3e030be8f06"
+    },
+    {
+      "month": "2025-09",
+      "issue": "2025-10-09 09:10",
+      "label": "high",
+      "breadth": "market",
+      "tolling_mentioned": true,
+      "url": "https://news.smm.cn/news/103555875",
+      "sha256": "47daa2cde378b44b1c37d5bcbef185755883749d10ff9566e4a3be4b8ac2a477"
+    }
+  ],
+  "results": {
+    "narrow_all": {
+      "lc_now": {
+        "high": 7,
+        "low": 2,
+        "gap": 14.654285714285713,
+        "leave": [
+          8.614285714285714,
+          20.694285714285712
+        ]
+      },
+      "real_now": {
+        "high": 7,
+        "low": 2,
+        "gap": 17.720074362758822,
+        "leave": [
+          2.39695790048933,
+          33.04319082502832
+        ]
+      },
+      "lc_next": {
+        "high": 7,
+        "low": 2,
+        "gap": 9.79,
+        "leave": [
+          5.99,
+          13.59
+        ]
+      },
+      "lc_full": {
+        "high": 6,
+        "low": 2,
+        "gap": 15.398333333333333,
+        "leave": [
+          3.498333333333332,
+          27.298333333333332
+        ]
+      },
+      "plan": {
+        "high": 6,
+        "low": 2,
+        "gap": 13.043333333333335,
+        "leave": [
+          9.8,
+          15.200000000000001
+        ]
+      },
+      "next_error": {
+        "high": 6,
+        "low": 2,
+        "gap": -2.255,
+        "leave": [
+          -5.995,
+          1.4849999999999997
+        ]
+      },
+      "paired_realized": {
+        "high": 6,
+        "low": 2,
+        "gap": 10.788333333333334,
+        "leave": [
+          6.988333333333333,
+          14.588333333333333
+        ]
+      },
+      "before5": {
+        "high": 7,
+        "low": 2,
+        "gap": -0.35555818817208884,
+        "leave": [
+          -0.903916863225965,
+          0.37916445881603783
+        ]
+      },
+      "after5": {
+        "high": 7,
+        "low": 2,
+        "gap": -1.9433609638405795,
+        "leave": [
+          -2.9476931010219127,
+          -0.9390288266592461
+        ]
+      },
+      "before10": {
+        "high": 7,
+        "low": 2,
+        "gap": -1.0965927525740806,
+        "leave": [
+          -4.067565307576733,
+          1.874379802428572
+        ]
+      },
+      "after10": {
+        "high": 7,
+        "low": 2,
+        "gap": -2.617933176070143,
+        "leave": [
+          -3.9494916120840924,
+          -1.2863747400561936
+        ]
+      }
+    },
+    "narrow_outside_q1": {
+      "lc_now": {
+        "high": 6,
+        "low": 1,
+        "gap": 5.096666666666667,
+        "leave": null
+      },
+      "real_now": {
+        "high": 6,
+        "low": 1,
+        "gap": 31.144855598081378,
+        "leave": null
+      },
+      "lc_next": {
+        "high": 6,
+        "low": 1,
+        "gap": 10.921666666666667,
+        "leave": null
+      },
+      "lc_full": {
+        "high": 5,
+        "low": 1,
+        "gap": 24.798000000000002,
+        "leave": null
+      },
+      "plan": {
+        "high": 5,
+        "low": 1,
+        "gap": 9.86,
+        "leave": null
+      },
+      "next_error": {
+        "high": 5,
+        "low": 1,
+        "gap": 1.7259999999999995,
+        "leave": null
+      },
+      "paired_realized": {
+        "high": 5,
+        "low": 1,
+        "gap": 11.585999999999999,
+        "leave": null
+      },
+      "before5": {
+        "high": 6,
+        "low": 1,
+        "gap": -0.3267897141869286,
+        "leave": null
+      },
+      "after5": {
+        "high": 6,
+        "low": 1,
+        "gap": -3.0928421121910015,
+        "leave": null
+      },
+      "before10": {
+        "high": 6,
+        "low": 1,
+        "gap": 1.7555603926815513,
+        "leave": null
+      },
+      "after10": {
+        "high": 6,
+        "low": 1,
+        "gap": -4.298934418321957,
+        "leave": null
+      }
+    },
+    "broad_all": {
+      "lc_now": {
+        "high": 10,
+        "low": 4,
+        "gap": 16.516,
+        "leave": [
+          13.759333333333332,
+          19.119333333333334
+        ]
+      },
+      "real_now": {
+        "high": 10,
+        "low": 4,
+        "gap": 21.494111096909887,
+        "leave": [
+          16.789090481914304,
+          27.537091901615057
+        ]
+      },
+      "lc_next": {
+        "high": 9,
+        "low": 4,
+        "gap": 11.725555555555557,
+        "leave": [
+          9.76625,
+          13.525555555555556
+        ]
+      },
+      "lc_full": {
+        "high": 8,
+        "low": 4,
+        "gap": 6.44875,
+        "leave": [
+          0.4154166666666663,
+          12.348749999999999
+        ]
+      },
+      "plan": {
+        "high": 8,
+        "low": 4,
+        "gap": 7.892500000000001,
+        "leave": [
+          5.594285714285715,
+          12.485833333333336
+        ]
+      },
+      "next_error": {
+        "high": 8,
+        "low": 4,
+        "gap": 4.62375,
+        "leave": [
+          0.8304166666666667,
+          8.16375
+        ]
+      },
+      "paired_realized": {
+        "high": 8,
+        "low": 4,
+        "gap": 12.516250000000001,
+        "leave": [
+          10.39,
+          14.675714285714287
+        ]
+      },
+      "before5": {
+        "high": 10,
+        "low": 4,
+        "gap": 4.870268086622297,
+        "leave": [
+          2.0903231732760155,
+          6.763454340036047
+        ]
+      },
+      "after5": {
+        "high": 9,
+        "low": 4,
+        "gap": 3.098677755539061,
+        "leave": [
+          1.1909148075255516,
+          5.074505842933069
+        ]
+      },
+      "before10": {
+        "high": 10,
+        "low": 4,
+        "gap": 9.538275361350681,
+        "leave": [
+          3.651181040582944,
+          14.074517601733001
+        ]
+      },
+      "after10": {
+        "high": 9,
+        "low": 4,
+        "gap": 4.7652058801919415,
+        "leave": [
+          0.19970459484102987,
+          7.761564202544057
+        ]
+      }
+    },
+    "broad_outside_q1": {
+      "lc_now": {
+        "high": 9,
+        "low": 1,
+        "gap": 6.3711111111111105,
+        "leave": null
+      },
+      "real_now": {
+        "high": 9,
+        "low": 1,
+        "gap": 32.8534237651804,
+        "leave": null
+      },
+      "lc_next": {
+        "high": 8,
+        "low": 1,
+        "gap": 11.966249999999999,
+        "leave": null
+      },
+      "lc_full": {
+        "high": 7,
+        "low": 1,
+        "gap": 22.37,
+        "leave": null
+      },
+      "plan": {
+        "high": 7,
+        "low": 1,
+        "gap": 10.934285714285714,
+        "leave": null
+      },
+      "next_error": {
+        "high": 7,
+        "low": 1,
+        "gap": 1.6557142857142852,
+        "leave": null
+      },
+      "paired_realized": {
+        "high": 7,
+        "low": 1,
+        "gap": 12.59,
+        "leave": null
+      },
+      "before5": {
+        "high": 9,
+        "low": 1,
+        "gap": -0.12022659860885343,
+        "leave": null
+      },
+      "after5": {
+        "high": 8,
+        "low": 1,
+        "gap": -2.9228074407224116,
+        "leave": null
+      },
+      "before10": {
+        "high": 9,
+        "low": 1,
+        "gap": 1.7919601379088466,
+        "leave": null
+      },
+      "after10": {
+        "high": 8,
+        "low": 1,
+        "gap": -4.520248375890346,
+        "leave": null
+      }
+    },
+    "conservative_all": {
+      "lc_now": {
+        "high": 4,
+        "low": 3,
+        "gap": 15.006666666666666,
+        "leave": [
+          7.973333333333333,
+          18.2
+        ]
+      },
+      "real_now": {
+        "high": 4,
+        "low": 3,
+        "gap": 30.735109947761313,
+        "leave": [
+          26.699069427620525,
+          38.00830532076125
+        ]
+      },
+      "lc_next": {
+        "high": 3,
+        "low": 3,
+        "gap": 16.533333333333335,
+        "leave": [
+          10.2,
+          21.2
+        ]
+      },
+      "lc_full": {
+        "high": 2,
+        "low": 3,
+        "gap": 19.1,
+        "leave": [
+          11.0,
+          28.9
+        ]
+      },
+      "plan": {
+        "high": 2,
+        "low": 3,
+        "gap": 13.14,
+        "leave": [
+          4.04,
+          22.24
+        ]
+      },
+      "next_error": {
+        "high": 2,
+        "low": 3,
+        "gap": 8.06,
+        "leave": [
+          4.140000000000001,
+          11.4
+        ]
+      },
+      "paired_realized": {
+        "high": 2,
+        "low": 3,
+        "gap": 21.2,
+        "leave": [
+          13.2,
+          29.2
+        ]
+      },
+      "before5": {
+        "high": 4,
+        "low": 3,
+        "gap": 7.13381321221772,
+        "leave": [
+          3.91048896890517,
+          10.421516617766235
+        ]
+      },
+      "after5": {
+        "high": 3,
+        "low": 3,
+        "gap": 5.8031414610772805,
+        "leave": [
+          3.5946337036935763,
+          9.420020256804854
+        ]
+      },
+      "before10": {
+        "high": 4,
+        "low": 3,
+        "gap": 15.163522688106898,
+        "leave": [
+          8.60100232714645,
+          21.265034613868885
+        ]
+      },
+      "after10": {
+        "high": 3,
+        "low": 3,
+        "gap": 9.013932140724286,
+        "leave": [
+          3.2200065618693268,
+          14.562795973423867
+        ]
+      }
+    },
+    "conservative_outside_q1": {
+      "lc_now": {
+        "high": 3,
+        "low": 1,
+        "gap": 1.5866666666666664,
+        "leave": null
+      },
+      "real_now": {
+        "high": 3,
+        "low": 1,
+        "gap": 34.801492142402836,
+        "leave": null
+      },
+      "lc_next": {
+        "high": 2,
+        "low": 1,
+        "gap": 10.6,
+        "leave": null
+      },
+      "lc_full": {
+        "high": 1,
+        "low": 1,
+        "gap": 30.8,
+        "leave": null
+      },
+      "plan": {
+        "high": 1,
+        "low": 1,
+        "gap": 11.120000000000001,
+        "leave": null
+      },
+      "next_error": {
+        "high": 1,
+        "low": 1,
+        "gap": 2.4799999999999995,
+        "leave": null
+      },
+      "paired_realized": {
+        "high": 1,
+        "low": 1,
+        "gap": 13.6,
+        "leave": null
+      },
+      "before5": {
+        "high": 3,
+        "low": 1,
+        "gap": -0.2429630241290247,
+        "leave": null
+      },
+      "after5": {
+        "high": 2,
+        "low": 1,
+        "gap": -1.1075246785631054,
+        "leave": null
+      },
+      "before10": {
+        "high": 3,
+        "low": 1,
+        "gap": 3.0848996951403387,
+        "leave": null
+      },
+      "after10": {
+        "high": 2,
+        "low": 1,
+        "gap": -2.1992758996838653,
+        "leave": null
+      }
+    }
+  },
+  "local_sha256": {
+    "dates.csv": "c5ecf76fe34af57abe0c39658e137c1e0b84c8b705ffee5a6723d7923eabb57f"
+  }
+}

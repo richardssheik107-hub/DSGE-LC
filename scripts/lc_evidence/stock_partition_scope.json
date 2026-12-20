@@ -1,0 +1,28 @@
+{
+  "base": "d5627e00a42ec950127dd10c274ef151c8ac2c48",
+  "from": "2023-07",
+  "through": "2025-09",
+  "calendar": [
+    "prior",
+    "nearest"
+  ],
+  "survival": [
+    0.99,
+    1
+  ],
+  "owner_delivery_months": [
+    0,
+    1,
+    2
+  ],
+  "customer_holding_months": [
+    1,
+    2,
+    3,
+    6,
+    0
+  ],
+  "customer_zero_means": "No maximum holding time within the sample, initial inventory unrestricted. Owner zero instead means no separately earmarked seller goods.",
+  "share_reference": "Highest inventory to production at any realized path point in frozen R7 anchor study (8x69), not a calibrated maximum. Use total production as denominator; allow even zero free inventory. Also double this reference and report minimum rather than selecting it for fit.",
+  "stress": "Align surveyed end stock against calendar output. No interplant transfers, external stock inflows, net trade, aging exceptions or unobserved stock. Test deliberately restrictive mapping, retain infeasible cases. Separate ordered seller goods from customer-owned goods. Compare with and without nonpositive covariance of autonomous growth with price. Results are conditional lower bounds, not estimates of shares or contract tenors."
+}

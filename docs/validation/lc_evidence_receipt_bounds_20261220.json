@@ -1,0 +1,305 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/order_timing.py": "fca3c7f40e4d179e2b68e2c32c841d15cdb463147ef05f44da4bc37850a2869b",
+    "references/lc_evidence_order_timing_20261220.json": "62864e2f1782fad27b75128dd7690905769b08acfa375f7b2d642137a15c047d",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_order_timing_20261220.json": "ceeeb9be57dba360f85d64d712607cf6916ed270be91eb85e3a2bfe6538ed621",
+    "scripts/lc_evidence/receipt_bounds.py": "d87dbac888e6297f0b5c297b30c7121650a192048ca4367b66942af28f32e00c"
+  },
+  "plan": {
+    "modes": [
+      "tons_only",
+      "comparable",
+      "both_divided",
+      "market_only_divided",
+      "five_percent"
+    ],
+    "allowed": "Signing month through 2021-12. A separate Tianqi sensitivity permits Aug 2020 through Feb 2021 only. No cancellation rates, no uniform delivery, no equality between completed status and original tonnage.",
+    "precision": "Annual tonnes +/-0.005 t, amounts +/-50 yuan, independent. Face values are scenario ceilings. K is nominal face amount per contracted tonne, tax and market basis scenarios kept separate."
+  },
+  "cases": [
+    {
+      "mode": "tons_only",
+      "shipment_window": false,
+      "feasible": true,
+      "values": {
+        "jan21": [
+          0.0,
+          2040.7050000000002
+        ],
+        "q1_21": [
+          0.0,
+          2040.7050000000002
+        ],
+        "two_plus": [
+          2040.695,
+          8511.01
+        ],
+        "three_plus": [
+          40.694999999999936,
+          8511.01
+        ],
+        "exactly_one": [
+          0.0,
+          6470.305
+        ],
+        "ton_months": [
+          4162.78,
+          72999.46999999999
+        ]
+      },
+      "separation": null
+    },
+    {
+      "mode": "tons_only",
+      "shipment_window": true,
+      "feasible": true,
+      "values": {
+        "jan21": [
+          0.0,
+          2040.7050000000002
+        ],
+        "q1_21": [
+          0.0,
+          2040.7050000000002
+        ],
+        "two_plus": [
+          2040.695,
+          8511.01
+        ],
+        "three_plus": [
+          40.694999999999936,
+          8511.01
+        ],
+        "exactly_one": [
+          0.0,
+          6470.305
+        ],
+        "ton_months": [
+          5173.7699999999995,
+          72999.47
+        ]
+      },
+      "separation": null
+    },
+    {
+      "mode": "comparable",
+      "shipment_window": false,
+      "feasible": true,
+      "values": {
+        "jan21": [
+          1580.6657420249655,
+          2034.3398785032707
+        ],
+        "q1_21": [
+          1821.250031577048,
+          2040.7050000000002
+        ],
+        "two_plus": [
+          2040.695,
+          8511.01
+        ],
+        "three_plus": [
+          40.694999999999936,
+          7935.338550624133
+        ],
+        "exactly_one": [
+          0.0,
+          6470.305
+        ],
+        "ton_months": [
+          4512.591362351646,
+          44612.11842475641
+        ]
+      },
+      "separation": null
+    },
+    {
+      "mode": "comparable",
+      "shipment_window": true,
+      "feasible": true,
+      "values": {
+        "jan21": [
+          1580.6657420249655,
+          2034.3398785032705
+        ],
+        "q1_21": [
+          1821.2500315770478,
+          2040.7050000000004
+        ],
+        "two_plus": [
+          2040.695,
+          8511.01
+        ],
+        "three_plus": [
+          40.694999999999936,
+          7935.338550624134
+        ],
+        "exactly_one": [
+          0.0,
+          6470.305
+        ],
+        "ton_months": [
+          5900.35750911166,
+          44612.11842475641
+        ]
+      },
+      "separation": null
+    },
+    {
+      "mode": "both_divided",
+      "shipment_window": false,
+      "feasible": true,
+      "values": {
+        "jan21": [
+          983.1581553398065,
+          1993.0345322719827
+        ],
+        "q1_21": [
+          1536.2246093468063,
+          2040.7050000000002
+        ],
+        "two_plus": [
+          2040.6949999999997,
+          8511.01
+        ],
+        "three_plus": [
+          72.21964088670556,
+          8511.01
+        ],
+        "exactly_one": [
+          0.0,
+          6470.305
+        ],
+        "ton_months": [
+          5110.24218771824,
+          47392.15225976148
+        ]
+      },
+      "separation": null
+    },
+    {
+      "mode": "both_divided",
+      "shipment_window": true,
+      "feasible": true,
+      "values": {
+        "jan21": [
+          983.1581553398064,
+          1993.0345322719827
+        ],
+        "q1_21": [
+          1536.2246093468063,
+          2040.7050000000002
+        ],
+        "two_plus": [
+          2040.6949999999997,
+          8511.010000000002
+        ],
+        "three_plus": [
+          72.21964088670556,
+          8511.010000000002
+        ],
+        "exactly_one": [
+          0.0,
+          6470.305
+        ],
+        "ton_months": [
+          6702.80127116023,
+          47392.152259761475
+        ]
+      },
+      "separation": null
+    },
+    {
+      "mode": "market_only_divided",
+      "shipment_window": false,
+      "feasible": false,
+      "separation": 3.295391451931664,
+      "values": {}
+    },
+    {
+      "mode": "market_only_divided",
+      "shipment_window": true,
+      "feasible": false,
+      "separation": 3.295391451931664,
+      "values": {}
+    },
+    {
+      "mode": "five_percent",
+      "shipment_window": false,
+      "feasible": true,
+      "values": {
+        "jan21": [
+          996.4878020293451,
+          2040.7050000000002
+        ],
+        "q1_21": [
+          1542.5831699082603,
+          2040.7050000000002
+        ],
+        "two_plus": [
+          2040.695,
+          8511.01
+        ],
+        "three_plus": [
+          40.694999999999936,
+          8511.01
+        ],
+        "exactly_one": [
+          0.0,
+          6470.305
+        ],
+        "ton_months": [
+          4162.78,
+          49458.58675662506
+        ]
+      },
+      "separation": null
+    },
+    {
+      "mode": "five_percent",
+      "shipment_window": true,
+      "feasible": true,
+      "values": {
+        "jan21": [
+          996.4878020293447,
+          2040.7050000000002
+        ],
+        "q1_21": [
+          1542.5831699082603,
+          2040.705
+        ],
+        "two_plus": [
+          2040.695,
+          8511.010000000002
+        ],
+        "three_plus": [
+          40.694999999999936,
+          8511.01
+        ],
+        "exactly_one": [
+          0.0,
+          6470.304999999999
+        ],
+        "ton_months": [
+          5173.7699999999995,
+          49458.58675662507
+        ]
+      },
+      "separation": null
+    }
+  ],
+  "independent": {
+    "comparable": 1579.6497780859918,
+    "both_divided": 982.1421914008332,
+    "market_only_divided": 136.59819098474594,
+    "five_percent": 995.4183663041093
+  },
+  "max_duality": 1.4551915228366852e-11,
+  "local_sha256": {
+    "bounds.csv": "bb52ca39279c47348bd723f1c523dc9f661e3de4f6b6fbf43d1bcf747ed9d61d"
+  }
+}
