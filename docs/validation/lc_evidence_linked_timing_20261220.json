@@ -1,0 +1,1680 @@
+{
+  "plan": {
+    "groups": [
+      "0_0",
+      "0_1",
+      "0_3",
+      "1_0",
+      "1_1",
+      "1_3"
+    ],
+    "dates": [
+      37,
+      64
+    ],
+    "timing": [
+      "now",
+      "lag"
+    ],
+    "order": [
+      "prior",
+      "revision",
+      "execution"
+    ],
+    "signals": [
+      "first",
+      "second",
+      "investment"
+    ],
+    "keys": [
+      "P",
+      "K",
+      "now_Q",
+      "lag_Q",
+      "auto"
+    ],
+    "epsilon": 1e-09,
+    "note": "Ages are based on the quantity decision. Assign the mean subtraction to a separate term. Cross-signal comparisons at zero lag depend on information."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+    "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+    "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+    "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+    "scripts/lc_evidence/reserved_scope.json": "178151ac7b359b0c4f2f7cb7271db3bff4403bd3b6f36ecf2407ed13d01d54a2",
+    "scripts/lc_evidence/reserved.py": "fc248eb39fb25d2aed437a7972629eed61e71f7c0037d4b881e73aa3b80ea208",
+    "scripts/lc_evidence/operations_audit.py": "f5c328d994ce502aca9718c4d2486e3c867fa40d3cca4618625426573f73f494",
+    "scripts/lc_evidence/batch_audit.py": "dbc28d070ac0fa31ba924b67539c0b30c549f4c4461e4657f03c3b21af4ea2e0",
+    "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+    "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+    "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+    "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+    "scripts/lc_evidence/structure_checks.py": "26dcb7a214c84537843085c3f704c4b45328e229d013bfaf334b6cb3c243437c",
+    "docs/validation/lc_evidence_dispatch_20261217.json": "edbc1dac18813d62e9c82b42530294bc13e12f2ac2de8d18eb6ff6bb6825ab9c",
+    "scripts/lc_evidence/dispatch_scope.json": "9ea38201aed8b76f6a7efaf22234ad2b3d5e11672a4db484311e552afddc9dae",
+    "scripts/lc_evidence/dispatch.py": "0460287f8c6ca16de27fa764a90d8328915fdc8e6ee3433080d3c225647108f9",
+    "scripts/lc_evidence/load_test.py": "c0cd97292e3a3105129d86b8878adfefe1420d92db6490cf93a3f9020c775c59",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+    "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+    "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+    "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+    "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+    "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+    "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+    "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+    "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+    "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+    "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+    "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+    "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+    "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+    "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+    "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+    "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+    "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+    "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+    "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+    "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+    "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+    "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+    "scripts/lc_evidence/observability_scope.json": "cbb03225a197fc61073f1c1c8315bf7c73c09376cfdb88684ca6f9e1b62873c6",
+    "scripts/lc_evidence/observability.py": "7b3d12b407c51c601d29c1326c7d1ac38bfb2c0664b78a7cf62567a2fab613ab",
+    "scripts/lc_evidence/wealth_projection.py": "e40592a471bd8ec859e10be9d423427f4d14b60822293d56af34fa7d5af528ed",
+    "scripts/lc_evidence/buffer.py": "faec3615baff1500574b25970a03e73dba6f789e0981758fce9bb2b9bbcecb32",
+    "scripts/lc_evidence/wealth_scope.json": "106e002a5dad67ebb9b847bc1c6a376742ca0647357ed73d102fd841882fb394",
+    "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+    "scripts/lc_evidence/wealth_paths.py": "32abe2d5907df3189545ff4e263d411a1f2c835ab578b5c6fc3844459e5d8734",
+    "scripts/lc_evidence/switch_nodes.py": "029de2c8bebe9a7f06a23bc0eb5d05881c40f3b1a3c889f370c97be8a1ab90c4",
+    "scripts/lc_evidence/switch_scope.json": "1656ce0e68d2b6501ffe9c89eba49b28f58938fbf89654f1af49c901c03be268",
+    "scripts/lc_evidence/switch_fit.py": "15e943ef0d8586d76b245c9fdd19e54e9c7fa6110df5eb5ae1e8d04ecd01a945",
+    "scripts/lc_evidence/wealth_burst.py": "4ef91b13eef41b63bf901adaaf7bcb616d8c75c05586d55ebdfa3904a6a4ba72",
+    "scripts/lc_evidence/switch_check.py": "c89f3d4b574802f0caa97b4b1225985589b1ad91ee276f3c5e0b6385d08699af",
+    "scripts/lc_evidence/switch_inherited.py": "dedd367c24edf6ea511e76f0764a14093f18204d98823fccb611a49a01669498",
+    "scripts/lc_evidence/wealth_cross.py": "447a6fcfc91e7c9bad726bd360905493a25a2ddfc6e330e1a671853b4221e157",
+    "scripts/lc_evidence/horizon_scope.json": "c0b18e5a6935eec3de66566540fe96ec03f0acc8afb7bdb33593ce3c0a77e9ad",
+    "scripts/lc_evidence/horizon.py": "a9da7c20ad3c5b46681c083f7806e6ef788796523e2e7b001dc6fd67cc0816e0",
+    "scripts/lc_evidence/wealth_run.py": "e7308910ef71b02241880a82b5b1fe3e0a0add52d21ac12b495128561080426c",
+    "scripts/lc_evidence/structure_run.py": "789309623fa69cc69f0594141789cd9eefa5ce268846f6515608a472b33bf59f",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+    "scripts/lc_evidence/region_nodes.py": "97026a3479936796e80288b2a82ea59e459ef66ff9e2760028cf4d2f582059a3",
+    "scripts/lc_evidence/region_fit.py": "e692533cd19b8b6da56f4f404060c705fc9c3babcd08bab65105489621102945",
+    "scripts/lc_evidence/region_compare.py": "500c923e536a2eebf1d4033be7279dc5fee5fa351a62b2b45818a4d26ca3e6bc",
+    "scripts/lc_evidence/region_scope.json": "cd692992495d09f1b8ec2b7a014992e5db58a04b450ad4023e215413ee02f0ae",
+    "scripts/lc_evidence/region_policy.py": "05e3818d802771089a83d54c50e3b76744e3b3d60d18210d6543ad47dc35e384",
+    "scripts/lc_evidence/region_paths.py": "399e140494cc42ea7a6a78115a698ab09afd37ad89be26f79b3f2284816eeefd",
+    "scripts/lc_evidence/region_audit.py": "5d181ea469d4366478741a1ce5c324f7d58375daa112df32ee8a5cadc5972226",
+    "docs/validation/lc_evidence_scale_cost_20261219.json": "3cf359307feb31650868034eade89b5fb9d711e68ac25349acf54b8a93b3e0db",
+    "docs/validation/lc_evidence_region_20261219.json": "a854c01e8f4805390c9e5cdff1b9f6ff5cb97aaa59e799054af39420a8ec2a22",
+    "scripts/lc_evidence/scale_paths.py": "e16763fd6240e4c7be7e8903084ed3461e85ebbe62a52112348d0d98f2785034",
+    "docs/validation/lc_evidence_scale_paths_20261219.json": "94cf7f88c6ffa7cdd751c693035e2fc1c23e0c75738a5561634b2effea427b3f",
+    "scripts/lc_evidence/price_output_scope.json": "5a5cbc00daac8eba8d3e6b12ecfab04bf2566342fd2e210a87eec2480bb0a2fa",
+    "scripts/lc_evidence/price_output.py": "b2801e275c2e17d0033ad191ec61c790001be6a5334f2e0af2ce510ed5663e39",
+    "docs/validation/lc_evidence_price_output_20261219.json": "c226ffdcd5fb5bd0d311648b0388cc6e94c32002c0dcace3d02d23abe06b9be0",
+    "scripts/lc_evidence/region_states_scope.json": "38ce29b02a638d21b33c497a70f9bcb1da3bb4305de4b106edbb01a8c35faedd",
+    "scripts/lc_evidence/region_states.py": "c0181a5dc45918bc0702d89a89e79fccb0d7e985bd0ef7c8c77fa56535d9bfb2",
+    "scripts/lc_evidence/region_effects.py": "d49a937b9ef2c3b9ad706f6830937c94f885f241d13bc7c2a68dea83a320f986",
+    "docs/validation/lc_evidence_region_effects_20261219.json": "0a73095db03cc57a67c3bf7c83107575ca30d53d2daf60a7c3bc6db85e91610d",
+    "docs/validation/lc_evidence_region_states_20261219.json": "8f5676d0098afdfb59f380e95958af68dd05179f6c9d409447b2ff686c1c17a1",
+    "scripts/lc_evidence/region_comparison.py": "50dbfea023966dfd657a1486e7ce77287572a26da865bbb23ff10ba224c46afe",
+    "docs/validation/lc_evidence_region_comparison_20261219.json": "c3805e67cbbd53708191f2d39bdaf4c0c258f90d0e846e123d04f8594f159d9f",
+    "scripts/lc_evidence/pq_scope.json": "78a0f04aae7ac90133c651d039fe7467671cb6a9dd77501ed976d8e7b68407af",
+    "scripts/lc_evidence/pq_replay.py": "3db020384fe020f0338c5f6801e1263a860c28c4c86cbb21bf68b030e81ce07b",
+    "scripts/lc_evidence/pq_grid.json": "3afdb71587d9cd6273e8fd33e4b3b2c67f4113b9b3a2e951fa420a95b32b7ff3",
+    "scripts/lc_evidence/pq_grid.py": "e713da1e70a2849bb8f4ad1b2cca6a2ac7cf753b355b654f444496ea4b0fc205",
+    "docs/validation/lc_evidence_pq_grid_20261219.json": "efb1c93d2e2e89eb8ed40f5c3c0857fae5ec2f2b722f256a10741a2105903bf7",
+    "scripts/lc_evidence/pq_routes.py": "ea586a99aa20ff1e967ae12ec88207906e015bb7b55f8b7dbd5cbcb44ae7de5f",
+    "docs/validation/lc_evidence_pq_routes_20261219.json": "a4719b2f90ea096e6c2997b09c91c2dcee75268ab82424b79930d0482e6d4028",
+    "scripts/lc_evidence/pq_lag.json": "44cf7810438065b4234defec5aab1a71c7875b385b62319007dc56e72200ad7b",
+    "scripts/lc_evidence/pq_lag.py": "7f6e9b97dfd6370945d5f324503f7152386d55eda2f9c6d8e9e04c4bf3773e7d",
+    "docs/validation/lc_evidence_pq_lag_20261219.json": "273abbbc48d4289808a9f58af6f306cc9d73266bbc56c540949d56350e36502b",
+    "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+    "scripts/lc_evidence/operations_grid.py": "9e86bd978382fc330cbbf2fa92e3436b09442e8ba89840fa0e7192542f192e9d",
+    "docs/validation/lc_evidence_operations_20261220.json": "fe419ccd7050ff179ffd665e69385ec8987565d9edc4929bf5f95dcade1aef6c",
+    "docs/validation/lc_evidence_lead_test_20261219.json": "37669c35c12c4c5e6708832abb5040397253c66d0b5995727746eb663555df80",
+    "scripts/lc_evidence/operations_share.py": "f73535ddb4d9cd84cd79257823561732a7a703b106402ce0482f3896d94df1d2",
+    "scripts/lc_evidence/batch_grid.py": "04b51814bd87c006ce45a574a3470ac410459136b2fcb8ee607b30b5ea56eaeb",
+    "docs/validation/lc_evidence_batch_grid_20261220.json": "60461bbd7e7865c16e6ce54ea6db5654b5c3f61802172d1325b5f0fb019208e4",
+    "scripts/lc_evidence/reserved_grid.py": "0c4c0f587a91a25bc0c54df568cc5d487afe1170227fc10defc9d059cc7f3497",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "docs/validation/lc_evidence_operations_share_20261220.json": "8ac8d19e515c9fd79e519cd5d63610fe192339e903c8dab3846a2346ed4410bc",
+    "scripts/lc_evidence/price_sample_scope.json": "64d8d43475028c3ac6d83ca1a040c4c4cd6fa6a6c18b972e6a8fe21bd20f90ea",
+    "scripts/lc_evidence/price_sample.py": "42725e687dde964e7341872a77330e8b315d4de07f5d107d439532b8c499aa3a",
+    "docs/validation/lc_evidence_price_sample_20261219.json": "b353d13584338ac40229ec9e2c86f1033a83b5f796116d67b765e332947724be",
+    "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+    "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+    "scripts/lc_evidence/rates.py": "4812ce1d738d92094e5c56677a58e2568cf1cf056a644e88f8368da3c7456771",
+    "scripts/lc_evidence/price_window_scope.json": "25782ea1e0482eb9037d072b9d56252f6e99bbd31b2a6a0304eef95f8f0e911f",
+    "scripts/lc_evidence/price_window.py": "da5a8c42161483edb5e7757c38e76642ce7087949a8ce73128207a894415d3f2",
+    "docs/validation/lc_evidence_price_window_20261219.json": "5a1e51b1d1b09861e806c2d2821a3352e52af6895bbbeb11a34f31c46753d785",
+    "scripts/lc_evidence/operations_omit.py": "0791f9c5a8edd17207f8e661f76f6371324aecf3e1a825f787dc719e40707c8a",
+    "scripts/lc_evidence/dispatch_bounds.py": "0c6310f3b02730c02ce8e815670a170f13e44a3047fad748c8a50dd16fe0a037",
+    "docs/validation/lc_evidence_dispatch_bounds_20261220.json": "7a44d019d57a35e26bf1902c2b9289037ffddf4f902cfb2d09949d74947a7b0d",
+    "scripts/lc_evidence/lead_test_scope.json": "7d51df8539c160ff459f3c827632ad2f66ae51bcca104b95fae1d0e3640c7d6e",
+    "scripts/lc_evidence/lead_test_solver.py": "7e9f6d4df884194b614a1814ffc2300d59c46f24823083adb5c9944d70dd441b",
+    "scripts/lc_evidence/batch_news_scope.json": "d2f0ac157416207efb5cd952dc1e5e3468478e2a496eb092abea087fe4220a1f",
+    "scripts/lc_evidence/batch_news.py": "4ee20698f0d18f123df77ee3729777fede6993adbbfa8469d99ae2f2deac2fc7",
+    "docs/validation/lc_evidence_batch_news_20261220.json": "26595992d6edde267b40e1b233531cbabc484364a575da67bc60e029dfac27ee",
+    "scripts/lc_evidence/schedule_split.py": "4dbcf5f45e2f992a3d80677d4755f4a6cf4560f378811de3f0481876fc100a74",
+    "docs/validation/lc_evidence_outlook_levels_20261220.json": "d958c21a18af7b822371b083afd915dc5b8d259f2e57dd6d14498bc5bf9e17f9",
+    "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+    "docs/validation/lc_evidence_forward_orders_20261220.json": "05beb696ddbc6e38d476fedae587d72e50bd094122c4634891a225ca8ab8259e",
+    "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+    "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+    "scripts/lc_evidence/schedule_clock_scope.json": "ae269e6be31cbc9665e0d890ea08a45681804482f75422751fa3f589409e5bcc",
+    "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+    "scripts/lc_evidence/plan_innovations.py": "03ba1eaa7ad1dda6d9153c3816a0349c764fd822e24f6f24606c204c461b7177",
+    "docs/validation/lc_evidence_plan_innovations_20261220.json": "14ef466062c45f75b8a6ba95720ea698dd90aa081f3d192eaa77d17155407c4b",
+    "scripts/lc_evidence/schedule_inertia.py": "84cdac402f01a6c82fdda0dc354beed4660ce151eee23f69bb81268e326caff8",
+    "docs/validation/lc_evidence_schedule_inertia_20261220.json": "fca22236cec297970d4217e7b6c3ed4e718be137deceb38eb788370ffcff02c5",
+    "scripts/lc_evidence/early_schedule.py": "8aa8b0190b4e237f46d4e2235fff83bd881d1ff9ff9eea6b56b3db346b801546",
+    "docs/validation/lc_evidence_early_schedule_20261220.json": "b9ab0bee101d90d50a724ca2e604baa26edac29019eb4947ef9bd47d9ce9188b",
+    "scripts/lc_evidence/active_lines.py": "97da62e10bba10616a20766eded5073fb24c053f5e2244609d4c1354bf593d33",
+    "docs/validation/lc_evidence_active_lines_20261220.json": "80770fba8b86afe5b1a421f9c7aeaea556c8d406f26676f4ed2041a3233d0ddb",
+    "scripts/lc_evidence/active_revision.py": "8f6c1270e5adda53d085fb0b48aabfaf2315f82c188348525814b7277e5bae39",
+    "scripts/lc_evidence/start_rigidity.py": "328ff3d1fc347ff1a66541c289746842418a64270614f2819705c248f40ea2f2",
+    "docs/validation/lc_evidence_start_rigidity_20261220.json": "f8b040cb29d95b28b9f0d91186b144d8382c496cfc85f6e4e343a9e11a039449",
+    "scripts/lc_evidence/scheduled_commitment.py": "93eb2bb7c3be63f5233b567170278317e4c3df86c045a61789e71b26585beae4",
+    "scripts/lc_evidence/cost_calendar.py": "457224fb03b0f2abe3d97d2432f99b53d63ca1ca4aca87b98f38933a37caafb1",
+    "scripts/lc_evidence/linked_news.py": "4b063baaade1e481afc84e0d1b6ba9b5c72d954282758290b98b35ebae7026e4",
+    "scripts/lc_evidence/plan_clock.py": "66df73e5c31aa39fa297a28b379417373cd3bb4c32a5745af79d5248a7abfed6",
+    "scripts/lc_evidence/capacity.py": "ba8c71af75f28d713e5c52915e324b821f1c2eed041651ce56540a37140d568d",
+    "scripts/lc_phase1/设计.json": "61f0ed11b4ca652691020d3d0c3c0458c4191056863e2083be2eca89d24e81a6",
+    "scripts/lc_phase1/project_test.py": "630500e5fd6f31f80450ad07c0f5c3ce026421f512f69a71793deae8a4a1e65f",
+    "references/lc_evidence_line_observation_20261220.json": "ddfb32dd988096c7ad0f8ee0364d28f7041070a868b541929e91879df776b428",
+    "references/lc_phase1_sources_20261216.csv": "ca0511a2659a3af9cdbc2218ae2a466f5dbe0d9d327e28e50e054d5caa7d43ee",
+    "scripts/lc_evidence/line_observation.py": "4a9d209abcec3362f02f237c6a197d449c515d6cc14c7d67e8b8453f33a49815",
+    "docs/validation/lc_evidence_line_observation_20261220.json": "687d51558fc6469fb258c17af970deaa8b404bd63dd4114a7e449626e2903988",
+    "references/lc_evidence_line_denominator_20261220.json": "cf5c34b06f0819f85c56767af5caa9f406b5f7bf7fb0defbdd547f011764192a",
+    "scripts/lc_evidence/line_denominator.py": "6c715042363dc033b1f590c65d2d02c1d00f3bf7e5e86856a637bee78855cc6b",
+    "docs/validation/lc_evidence_line_denominator_20261220.json": "6143de19a36ce9b26d85c3351c3fc02791c98921ed1957328bda9052ff263c21",
+    "scripts/lc_evidence/line_aligned.py": "9d9dce747a6ed2561236054510ad60e1bdf37a9be5addd119c805622d113ad73",
+    "docs/validation/lc_evidence_line_aligned_20261220.json": "1222203aa9a45be3f3f62632741310d3d992da38cd09a73c407b90e6f072f1e6",
+    "scripts/lc_evidence/prepared_lines.py": "8a34e9f4ecbf1cd5560d10ff1f94330b5424df265121e42238d209f10f7cde64",
+    "docs/validation/lc_evidence_prepared_lines_20261220.json": "1ccabca6d0bda9836761ba6acf2277de8237450fadc8f97ff8fc900b3682d24a",
+    "scripts/lc_evidence/cost_review.py": "0fb5f15008302eccbe95abbf34a58347b39bee4a79c3c1fd44b45e58a6f7a7d4",
+    "docs/validation/lc_evidence_cost_review_20261220.json": "1ffca203f2e65a90268229c34db0c134ae0e2e82e1c4b1f55132c7bac799b809",
+    "scripts/lc_evidence/cost_frontier.py": "12896d1cbe5eea55a35f8a24436699643314a8878240154fd12b317d6ccf8249",
+    "docs/validation/lc_evidence_cost_frontier_20261220.json": "66a59d16066a536a8de4ececdd67bd6aa4cd0b10df0e612d5b5f15baf279d9f9",
+    "scripts/lc_evidence/cost_windows.py": "20fcadc8dbe1a7534571110fcec7db355f5510917d8483891a69503352fc8175",
+    "docs/validation/lc_evidence_cost_windows_20261220.json": "37ff6a2aa027c4d8182c546a83254411a50f49e5df571fadf5bb12f1a3855eb6",
+    "scripts/lc_evidence/linked_review.py": "2b655eaa659abc21b887d9539b0e9b95846fb48bd30eb4f79be098caa41a685f",
+    "docs/validation/lc_evidence_linked_review_20261220.json": "1f8934b1c499196bfa166f40fcabe88839badddc50480955a4ba7d1637333174",
+    "scripts/lc_evidence/linked_timing.py": "6f65b2b8ff965d2b60f151dd5dfb2ddb11d99410189ad2e4ec48a957fff92e6c"
+  },
+  "groups": {
+    "0_0": {
+      "now_total": {
+        "mean": 0.009315275063394211,
+        "low": -0.12709396810787396,
+        "high": 0.18976087049228968,
+        "above": 77
+      },
+      "now_shared": {
+        "mean": 0.2529005579242462,
+        "low": 0.13791101609466627,
+        "high": 0.39771007823336174,
+        "above": 144
+      },
+      "now_age0": {
+        "mean": 0.253680708377995,
+        "low": 0.14976248517479251,
+        "high": 0.3881185589501577,
+        "above": 144
+      },
+      "now_age1": {
+        "mean": -0.03953593171764588,
+        "low": -0.05715557126425788,
+        "high": -0.022038968464554474,
+        "above": 0
+      },
+      "now_age2": {
+        "mean": -0.007318939960704356,
+        "low": -0.021794575956578494,
+        "high": -0.0010194074401088777,
+        "above": 0
+      },
+      "now_later": {
+        "mean": 0.05332701683106308,
+        "low": 0.042164948291561206,
+        "high": 0.059918980636023696,
+        "above": 144
+      },
+      "now_demean": {
+        "mean": -0.007252295606461657,
+        "low": -0.009522754020856061,
+        "high": -0.00533811883648383,
+        "above": 0
+      },
+      "now_prior": {
+        "mean": -0.05818783064162809,
+        "low": -0.16599846998229975,
+        "high": -0.01294675298436976,
+        "above": 0
+      },
+      "now_revision": {
+        "mean": 0.05255343650304731,
+        "low": -0.013267831520615551,
+        "high": 0.19268994661797448,
+        "above": 84
+      },
+      "now_execution": {
+        "mean": 0.014949669201975,
+        "low": -0.06048322056106582,
+        "high": 0.13336710637479443,
+        "above": 94
+      },
+      "lag_total": {
+        "mean": 0.3891851125157536,
+        "low": 0.16947914658792262,
+        "high": 0.5318372849115773,
+        "above": 144
+      },
+      "lag_shared": {
+        "mean": 0.5293516637637208,
+        "low": 0.3600162706258436,
+        "high": 0.6501538806275928,
+        "above": 144
+      },
+      "lag_age0": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "above": 0
+      },
+      "lag_age1": {
+        "mean": 0.47529805779001894,
+        "low": 0.31811275425770913,
+        "high": 0.5955688029251106,
+        "above": 144
+      },
+      "lag_age2": {
+        "mean": -0.003357212883553314,
+        "low": -0.010082019643720913,
+        "high": -0.000600107219076903,
+        "above": 0
+      },
+      "lag_later": {
+        "mean": 0.06545585649635058,
+        "low": 0.05181151045018887,
+        "high": 0.07562647408305882,
+        "above": 144
+      },
+      "lag_demean": {
+        "mean": -0.008045037639095485,
+        "low": -0.010578644590600442,
+        "high": -0.005853595830729472,
+        "above": 0
+      },
+      "lag_prior": {
+        "mean": 0.3894041227830626,
+        "low": 0.17069452408948138,
+        "high": 0.5318455630577884,
+        "above": 144
+      },
+      "lag_revision": {
+        "mean": -0.0003364700380679764,
+        "low": -0.0013695720884907558,
+        "high": 0.00028013534409904173,
+        "above": 28
+      },
+      "lag_execution": {
+        "mean": 0.00011745977075899805,
+        "low": -0.001158770921240592,
+        "high": 0.0008380590538601524,
+        "above": 91
+      },
+      "p0": {
+        "mean": 0.002506233761845644,
+        "low": 0.0023904474411281453,
+        "high": 0.002733202658711744,
+        "above": 144
+      },
+      "q0": {
+        "mean": 0.0005571705635552837,
+        "low": 0.0003648734101158681,
+        "high": 0.0006777930654609374,
+        "above": 144
+      },
+      "plan0": {
+        "mean": 0.0016168119162843194,
+        "low": 0.0012010996102386857,
+        "high": 0.0018644383149172817,
+        "above": 144
+      },
+      "commit0": {
+        "mean": 0.002443528687911377,
+        "low": 0.0020849514245797696,
+        "high": 0.0026324687676374226,
+        "above": 144
+      },
+      "p1": {
+        "mean": 0.0022994055016372153,
+        "low": 0.0021765313958287767,
+        "high": 0.002536571458703007,
+        "above": 144
+      },
+      "q1": {
+        "mean": 0.0016168119162843192,
+        "low": 0.0012010996102386861,
+        "high": 0.0018644383149172782,
+        "above": 144
+      },
+      "plan1": {
+        "mean": 0.0017046101708207452,
+        "low": 0.0013459213485614453,
+        "high": 0.0018869353246218335,
+        "above": 144
+      },
+      "commit1": {
+        "mean": 0.0012561180863024613,
+        "low": 0.0010009922400997626,
+        "high": 0.0013782851463198587,
+        "above": 144
+      },
+      "p2": {
+        "mean": 0.0018752606958101017,
+        "low": 0.0017641425509845674,
+        "high": 0.0021055174589904957,
+        "above": 144
+      },
+      "q2": {
+        "mean": 0.0017046101708207478,
+        "low": 0.0013459213485614002,
+        "high": 0.0018869353246218313,
+        "above": 144
+      },
+      "plan2": {
+        "mean": 0.0015509813349664449,
+        "low": 0.0013036957408508673,
+        "high": 0.0016510101447594272,
+        "above": 144
+      },
+      "commit2": {
+        "mean": 0.0012524852807033952,
+        "low": 0.001016921255174484,
+        "high": 0.0013526324664447063,
+        "above": 144
+      },
+      "p3": {
+        "mean": 0.0014638412394492586,
+        "low": 0.0013776270560128935,
+        "high": 0.001663350931089027,
+        "above": 144
+      },
+      "q3": {
+        "mean": 0.0015509813349664457,
+        "low": 0.0013036957408509298,
+        "high": 0.0016510101447594068,
+        "above": 144
+      },
+      "plan3": {
+        "mean": 0.001339790141401564,
+        "low": 0.0011822069823036357,
+        "high": 0.0013918377535931475,
+        "above": 144
+      },
+      "commit3": {
+        "mean": 0.001015642158031083,
+        "low": 0.0008467660247130399,
+        "high": 0.0010786556706387344,
+        "above": 144
+      },
+      "q1_change": {
+        "mean": 0.0010596413527290355,
+        "low": 0.0006968297047348802,
+        "high": 0.0013861971341781268,
+        "above": 144
+      },
+      "planned_change": {
+        "mean": 0.0010596413527290357,
+        "low": 0.0006968297047348715,
+        "high": 0.001386197134178118,
+        "above": 144
+      }
+    },
+    "0_1": {
+      "now_total": {
+        "mean": 0.4199795523576305,
+        "low": 0.2269048706901895,
+        "high": 0.5723938261231125,
+        "above": 144
+      },
+      "now_shared": {
+        "mean": 0.6059291607792617,
+        "low": 0.48256209492585256,
+        "high": 0.7011118698399847,
+        "above": 144
+      },
+      "now_age0": {
+        "mean": 0.613407941163527,
+        "low": 0.5050584580004832,
+        "high": 0.6951906984230716,
+        "above": 144
+      },
+      "now_age1": {
+        "mean": -0.013683669132718623,
+        "low": -0.03706136168801406,
+        "high": 0.00640513544139593,
+        "above": 18
+      },
+      "now_age2": {
+        "mean": -0.008697632455443582,
+        "low": -0.018602508929738387,
+        "high": -0.0043868608494101085,
+        "above": 0
+      },
+      "now_later": {
+        "mean": 0.020437688177410075,
+        "low": 0.015340051395027959,
+        "high": 0.029362377566760495,
+        "above": 144
+      },
+      "now_demean": {
+        "mean": -0.005535166973513077,
+        "low": -0.0073646385145903015,
+        "high": -0.0040596134927174945,
+        "above": 0
+      },
+      "now_prior": {
+        "mean": -0.048556952714271615,
+        "low": -0.13515006610111707,
+        "high": -0.0031379751669150524,
+        "above": 0
+      },
+      "now_revision": {
+        "mean": 0.1746246420750902,
+        "low": 0.0,
+        "high": 0.34466962401104223,
+        "above": 96
+      },
+      "now_execution": {
+        "mean": 0.2939118629968119,
+        "low": 0.15805469232191607,
+        "high": 0.5674359203376483,
+        "above": 144
+      },
+      "lag_total": {
+        "mean": -0.44482007339872864,
+        "low": -0.5202270090807799,
+        "high": -0.34085107192377223,
+        "above": 0
+      },
+      "lag_shared": {
+        "mean": -0.33584368596613967,
+        "low": -0.4100063520142203,
+        "high": -0.18853862668476074,
+        "above": 0
+      },
+      "lag_age0": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "above": 0
+      },
+      "lag_age1": {
+        "mean": -0.3607122460902272,
+        "low": -0.43472229515763733,
+        "high": -0.21293049960838994,
+        "above": 0
+      },
+      "lag_age2": {
+        "mean": 0.0025177154275231226,
+        "low": -0.0034219549321813916,
+        "high": 0.006799094792259158,
+        "above": 126
+      },
+      "lag_later": {
+        "mean": 0.026903124106287438,
+        "low": 0.020066843274260098,
+        "high": 0.03767825434118,
+        "above": 144
+      },
+      "lag_demean": {
+        "mean": -0.004552279409723021,
+        "low": -0.006689551038239682,
+        "high": -0.0031005158381181308,
+        "above": 0
+      },
+      "lag_prior": {
+        "mean": -0.4406626303784338,
+        "low": -0.5158402007607944,
+        "high": -0.33691868275575443,
+        "above": 0
+      },
+      "lag_revision": {
+        "mean": -0.0015925028752298977,
+        "low": -0.0029298717127685947,
+        "high": 0.0,
+        "above": 0
+      },
+      "lag_execution": {
+        "mean": -0.0025649401450650684,
+        "low": -0.004510135719648901,
+        "high": -0.001498542446058316,
+        "above": 0
+      },
+      "p0": {
+        "mean": 0.002174461827731424,
+        "low": 0.0019211368053654579,
+        "high": 0.002546121111698928,
+        "above": 144
+      },
+      "q0": {
+        "mean": 0.0020834400435486883,
+        "low": 0.0013842925734933922,
+        "high": 0.002638407277725,
+        "above": 144
+      },
+      "plan0": {
+        "mean": 0.0008259779609263135,
+        "low": 0.0006531281734688491,
+        "high": 0.000991719481229147,
+        "above": 144
+      },
+      "commit0": {
+        "mean": 0.0026082188971829957,
+        "low": 0.0021901542351407443,
+        "high": 0.0028572515502871265,
+        "above": 144
+      },
+      "p1": {
+        "mean": 0.002243432186575598,
+        "low": 0.0020903950381505228,
+        "high": 0.002507796738074133,
+        "above": 144
+      },
+      "q1": {
+        "mean": 0.0008259779609263122,
+        "low": 0.000653128173468863,
+        "high": 0.0009917194812291406,
+        "above": 144
+      },
+      "plan1": {
+        "mean": 0.0011075212088817936,
+        "low": 0.0009036325000655311,
+        "high": 0.0012219595107732216,
+        "above": 144
+      },
+      "commit1": {
+        "mean": 0.0009867243999137053,
+        "low": 0.0007991888910352575,
+        "high": 0.0010636702440107912,
+        "above": 144
+      },
+      "p2": {
+        "mean": 0.002023074705395195,
+        "low": 0.0019262745093476784,
+        "high": 0.002224931002158694,
+        "above": 144
+      },
+      "q2": {
+        "mean": 0.0011075212088818,
+        "low": 0.0009036325000656044,
+        "high": 0.001221959510773182,
+        "above": 144
+      },
+      "plan2": {
+        "mean": 0.0011708739584791684,
+        "low": 0.0009824099160997853,
+        "high": 0.00126002637506156,
+        "above": 144
+      },
+      "commit2": {
+        "mean": 0.0010252541073379753,
+        "low": 0.0008294261555628929,
+        "high": 0.0011083141079055881,
+        "above": 144
+      },
+      "p3": {
+        "mean": 0.0016633743544601618,
+        "low": 0.0015936346277735007,
+        "high": 0.0018287414843124602,
+        "above": 144
+      },
+      "q3": {
+        "mean": 0.0011708739584791728,
+        "low": 0.0009824099160998339,
+        "high": 0.001260026375061563,
+        "above": 144
+      },
+      "plan3": {
+        "mean": 0.0010908652660468728,
+        "low": 0.0009453052796892842,
+        "high": 0.0011505867435252918,
+        "above": 144
+      },
+      "commit3": {
+        "mean": 0.0007958452051593412,
+        "low": 0.0006516039816724476,
+        "high": 0.0008496843312276939,
+        "above": 144
+      },
+      "q1_change": {
+        "mean": -0.001257462082622376,
+        "low": -0.0018170405565834024,
+        "high": -0.000587166959999208,
+        "above": 0
+      },
+      "planned_change": {
+        "mean": -0.0012574620826223746,
+        "low": -0.0018170405565833946,
+        "high": -0.0005871669599992184,
+        "above": 0
+      }
+    },
+    "0_3": {
+      "now_total": {
+        "mean": 0.05590958621914412,
+        "low": -0.15619611340089973,
+        "high": 0.3630369759564143,
+        "above": 80
+      },
+      "now_shared": {
+        "mean": 0.20725127999624035,
+        "low": 0.0074872347559511495,
+        "high": 0.4898261992805787,
+        "above": 144
+      },
+      "now_age0": {
+        "mean": 0.32489858054627846,
+        "low": 0.19393189026555852,
+        "high": 0.5000026130473169,
+        "above": 144
+      },
+      "now_age1": {
+        "mean": -0.029083542640915852,
+        "low": -0.06186656601649954,
+        "high": -0.008325517590585859,
+        "above": 0
+      },
+      "now_age2": {
+        "mean": 0.0031054906293233446,
+        "low": 0.0007288504952442372,
+        "high": 0.0060248859967249645,
+        "above": 144
+      },
+      "now_later": {
+        "mean": -0.08746467475124593,
+        "low": -0.17770364818190215,
+        "high": 0.011907171694981577,
+        "above": 22
+      },
+      "now_demean": {
+        "mean": -0.004204573787199661,
+        "low": -0.0061758131275288335,
+        "high": -0.002664660520760366,
+        "above": 0
+      },
+      "now_prior": {
+        "mean": -0.1510607313705218,
+        "low": -0.2735309360128627,
+        "high": -0.014851769834860291,
+        "above": 0
+      },
+      "now_revision": {
+        "mean": 0.08976716374940175,
+        "low": 0.0,
+        "high": 0.24730175578749394,
+        "above": 96
+      },
+      "now_execution": {
+        "mean": 0.1172031538402642,
+        "low": 0.025828797160859424,
+        "high": 0.30401461222897613,
+        "above": 144
+      },
+      "lag_total": {
+        "mean": 0.24274775534021328,
+        "low": 0.07682826983936944,
+        "high": 0.4332064601072632,
+        "above": 144
+      },
+      "lag_shared": {
+        "mean": 0.3297453894534151,
+        "low": 0.22322385331077083,
+        "high": 0.5054542138834852,
+        "above": 144
+      },
+      "lag_age0": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "above": 0
+      },
+      "lag_age1": {
+        "mean": 0.2827152299819711,
+        "low": 0.19547792094433825,
+        "high": 0.43477726111531956,
+        "above": 144
+      },
+      "lag_age2": {
+        "mean": 0.005310744485708517,
+        "low": 0.0017964845538663606,
+        "high": 0.01048176305907504,
+        "above": 144
+      },
+      "lag_later": {
+        "mean": 0.04545233943382168,
+        "low": 0.022704878659774132,
+        "high": 0.07196218701322171,
+        "above": 144
+      },
+      "lag_demean": {
+        "mean": -0.003732924448086131,
+        "low": -0.0052928737602652735,
+        "high": -0.0023324826565104353,
+        "above": 0
+      },
+      "lag_prior": {
+        "mean": 0.245670318151921,
+        "low": 0.08027645185468232,
+        "high": 0.43556608057584645,
+        "above": 144
+      },
+      "lag_revision": {
+        "mean": -0.0012188950121747781,
+        "low": -0.002708196871990587,
+        "high": 0.0,
+        "above": 0
+      },
+      "lag_execution": {
+        "mean": -0.0017036677995329258,
+        "low": -0.003388605682256564,
+        "high": -0.0009215410813534562,
+        "above": 0
+      },
+      "p0": {
+        "mean": 0.001606851945317851,
+        "low": 0.001274088469114687,
+        "high": 0.0021393664348570434,
+        "above": 144
+      },
+      "q0": {
+        "mean": 0.0018045714865857479,
+        "low": 0.0012116098015690442,
+        "high": 0.002214443241761808,
+        "above": 144
+      },
+      "plan0": {
+        "mean": 0.0034294681941250413,
+        "low": 0.0023846771129118977,
+        "high": 0.004134998976936358,
+        "above": 144
+      },
+      "commit0": {
+        "mean": 0.0037407671832141412,
+        "low": 0.0029135636978594613,
+        "high": 0.004249854271649495,
+        "above": 144
+      },
+      "p1": {
+        "mean": 0.0014502121297510155,
+        "low": 0.0011291159674792876,
+        "high": 0.001980051238477467,
+        "above": 144
+      },
+      "q1": {
+        "mean": 0.0034294681941250413,
+        "low": 0.0023846771129118977,
+        "high": 0.004134998976936365,
+        "above": 144
+      },
+      "plan1": {
+        "mean": 0.003117765524328771,
+        "low": 0.002230384124364482,
+        "high": 0.0036943101952654767,
+        "above": 144
+      },
+      "commit1": {
+        "mean": 0.001805229379915668,
+        "low": 0.0013203905578195447,
+        "high": 0.002073690111502222,
+        "above": 144
+      },
+      "p2": {
+        "mean": 0.00134956618265436,
+        "low": 0.001103596968569061,
+        "high": 0.0017823565899072827,
+        "above": 144
+      },
+      "q2": {
+        "mean": 0.0031177655243287902,
+        "low": 0.002230384124364494,
+        "high": 0.003694310195265447,
+        "above": 144
+      },
+      "plan2": {
+        "mean": -0.00017983616559202515,
+        "low": -0.0005846186525963327,
+        "high": 0.0002755357630330746,
+        "above": 48
+      },
+      "commit2": {
+        "mean": 0.0010509349706439247,
+        "low": 0.0008778729352687379,
+        "high": 0.0011760749268346954,
+        "above": 144
+      },
+      "p3": {
+        "mean": 0.0015716114131634387,
+        "low": 0.0014959863190539585,
+        "high": 0.0017596052117529555,
+        "above": 144
+      },
+      "q3": {
+        "mean": -0.00017983616559201076,
+        "low": -0.0005846186525962427,
+        "high": 0.000275535763033066,
+        "above": 48
+      },
+      "plan3": {
+        "mean": 7.494923350542859e-05,
+        "low": -0.00016691498398595676,
+        "high": 0.00034835087092852714,
+        "above": 90
+      },
+      "commit3": {
+        "mean": 0.0003992960638349192,
+        "low": 0.00030670839427741404,
+        "high": 0.0005084309079018705,
+        "above": 144
+      },
+      "q1_change": {
+        "mean": 0.0016248967075392932,
+        "low": 0.0008170813136939127,
+        "high": 0.0025116622606670995,
+        "above": 144
+      },
+      "planned_change": {
+        "mean": 0.0016248967075392935,
+        "low": 0.0008170813136939166,
+        "high": 0.002511662260667102,
+        "above": 144
+      }
+    },
+    "1_0": {
+      "now_total": {
+        "mean": 0.002372758215999881,
+        "low": -0.12709396810770562,
+        "high": 0.15924025887305523,
+        "above": 73
+      },
+      "now_shared": {
+        "mean": -0.19921147501040945,
+        "low": -0.26359622353161394,
+        "high": -0.1253504396862109,
+        "above": 0
+      },
+      "now_age0": {
+        "mean": -0.166429583483311,
+        "low": -0.22327577988850061,
+        "high": -0.1039834542875401,
+        "above": 0
+      },
+      "now_age1": {
+        "mean": -0.010162297896929788,
+        "low": -0.015370681982418399,
+        "high": -0.006757952643455712,
+        "above": 0
+      },
+      "now_age2": {
+        "mean": -0.022565100869898456,
+        "low": -0.02723208419535053,
+        "high": -0.015226140894106115,
+        "above": 0
+      },
+      "now_later": {
+        "mean": 0.0012699450187575903,
+        "low": -0.002269140531559794,
+        "high": 0.004472641553664172,
+        "above": 111
+      },
+      "now_demean": {
+        "mean": -0.001324437779027844,
+        "low": -0.0018305460386123678,
+        "high": -0.000835239311130196,
+        "above": 0
+      },
+      "now_prior": {
+        "mean": -0.05541062100089389,
+        "low": -0.16599846998264003,
+        "high": -0.01011903893198102,
+        "above": 0
+      },
+      "now_revision": {
+        "mean": 0.04458006649922349,
+        "low": -0.013267831520608807,
+        "high": 0.1634964780549354,
+        "above": 84
+      },
+      "now_execution": {
+        "mean": 0.013203312717670288,
+        "low": -0.06621029870797061,
+        "high": 0.1333671063747064,
+        "above": 91
+      },
+      "lag_total": {
+        "mean": 0.3837754611964143,
+        "low": 0.16464632693855596,
+        "high": 0.5318372849116269,
+        "above": 144
+      },
+      "lag_shared": {
+        "mean": 0.18270128873036284,
+        "low": 0.12638443081647194,
+        "high": 0.2390637649860508,
+        "above": 144
+      },
+      "lag_age0": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "above": 0
+      },
+      "lag_age1": {
+        "mean": 0.18843567614471987,
+        "low": 0.12999761326745649,
+        "high": 0.2464878008794913,
+        "above": 144
+      },
+      "lag_age2": {
+        "mean": -0.008196069209020659,
+        "low": -0.010796727506556079,
+        "high": -0.0056460361754573,
+        "above": 0
+      },
+      "lag_later": {
+        "mean": 0.004701152861820587,
+        "low": 0.0015851000842263948,
+        "high": 0.007168455459518378,
+        "above": 144
+      },
+      "lag_demean": {
+        "mean": -0.0022394710671569755,
+        "low": -0.002876644217513337,
+        "high": -0.001605236608003376,
+        "above": 0
+      },
+      "lag_prior": {
+        "mean": 0.38392854451512115,
+        "low": 0.16563582780348823,
+        "high": 0.5318455630578343,
+        "above": 144
+      },
+      "lag_revision": {
+        "mean": -0.00022379939229168335,
+        "low": -0.0009486688509768859,
+        "high": 0.0002801353440898269,
+        "above": 28
+      },
+      "lag_execution": {
+        "mean": 7.071607358484852e-05,
+        "low": -0.0011587709212408427,
+        "high": 0.000704033454065626,
+        "above": 90
+      },
+      "p0": {
+        "mean": 0.002507067562650966,
+        "low": 0.0024596252189707604,
+        "high": 0.0025744792499566545,
+        "above": 144
+      },
+      "q0": {
+        "mean": -0.0003719680672144359,
+        "low": -0.0005300722214121418,
+        "high": -0.00026023722414608556,
+        "above": 0
+      },
+      "plan0": {
+        "mean": 4.665299245761118e-05,
+        "low": 1.8356515687647287e-05,
+        "high": 7.723035639337007e-05,
+        "above": 144
+      },
+      "commit0": {
+        "mean": 0.0006454180954070752,
+        "low": 0.0005952349771859052,
+        "high": 0.0006924947022261846,
+        "above": 144
+      },
+      "p1": {
+        "mean": 0.0023721764973039534,
+        "low": 0.002345101455751598,
+        "high": 0.0024009933776175546,
+        "above": 144
+      },
+      "q1": {
+        "mean": 4.6652992457611766e-05,
+        "low": 1.8356515687644634e-05,
+        "high": 7.723035639338001e-05,
+        "above": 144
+      },
+      "plan1": {
+        "mean": 0.00038797870057366286,
+        "low": 0.00029695195764468176,
+        "high": 0.0004501985879301187,
+        "above": 144
+      },
+      "commit1": {
+        "mean": 0.00018614362178623656,
+        "low": 0.0001462978522642125,
+        "high": 0.00020944328155364706,
+        "above": 144
+      },
+      "p2": {
+        "mean": 0.002002204465669431,
+        "low": 0.001984848192282443,
+        "high": 0.002035070430022187,
+        "above": 144
+      },
+      "q2": {
+        "mean": 0.0003879787005736708,
+        "low": 0.0002969519576446606,
+        "high": 0.00045019858793011124,
+        "above": 144
+      },
+      "plan2": {
+        "mean": 0.0005055194314234911,
+        "low": 0.000392481966931687,
+        "high": 0.0005714985939756502,
+        "above": 144
+      },
+      "commit2": {
+        "mean": 0.00024021507707690237,
+        "low": 0.0001683142181427346,
+        "high": 0.00027834043686652263,
+        "above": 144
+      },
+      "p3": {
+        "mean": 0.0016048735589501062,
+        "low": 0.0015755252713492898,
+        "high": 0.001661892495635312,
+        "above": 144
+      },
+      "q3": {
+        "mean": 0.0005055194314234976,
+        "low": 0.00039248196693175783,
+        "high": 0.0005714985939756372,
+        "above": 144
+      },
+      "plan3": {
+        "mean": 0.0005094495405619922,
+        "low": 0.0004054953865550527,
+        "high": 0.0005648292285471493,
+        "above": 144
+      },
+      "commit3": {
+        "mean": 0.00021663538667496252,
+        "low": 0.00014182566303027732,
+        "high": 0.0002559171388145548,
+        "above": 144
+      },
+      "q1_change": {
+        "mean": 0.0004186210596720477,
+        "low": 0.0003194532539689262,
+        "high": 0.0005721904806419769,
+        "above": 144
+      },
+      "planned_change": {
+        "mean": 0.00041862105967204713,
+        "low": 0.0003194532539689195,
+        "high": 0.0005721904806419763,
+        "above": 144
+      }
+    },
+    "1_1": {
+      "now_total": {
+        "mean": -0.12454011553808159,
+        "low": -0.2719241425822338,
+        "high": 0.0397746837065986,
+        "above": 6
+      },
+      "now_shared": {
+        "mean": -0.3128067072754801,
+        "low": -0.4043735692902227,
+        "high": -0.2105783124175133,
+        "above": 0
+      },
+      "now_age0": {
+        "mean": -0.2692481375632594,
+        "low": -0.3437773702283576,
+        "high": -0.1833651183343608,
+        "above": 0
+      },
+      "now_age1": {
+        "mean": -0.031709593312302914,
+        "low": -0.047441765491015746,
+        "high": -0.015927785886994977,
+        "above": 0
+      },
+      "now_age2": {
+        "mean": -0.01350147763621595,
+        "low": -0.018742048894172327,
+        "high": -0.006934241144332393,
+        "above": 0
+      },
+      "now_later": {
+        "mean": 0.003508063798106981,
+        "low": -0.00046524994359116174,
+        "high": 0.006129741076534776,
+        "above": 141
+      },
+      "now_demean": {
+        "mean": -0.001855562561808841,
+        "low": -0.002532745622211845,
+        "high": -0.0012174278207567387,
+        "above": 0
+      },
+      "now_prior": {
+        "mean": -0.06627158337045107,
+        "low": -0.17257875386552032,
+        "high": -0.018977795149291214,
+        "above": 0
+      },
+      "now_revision": {
+        "mean": 0.02030783132181247,
+        "low": -0.08383154055950062,
+        "high": 0.1523131917524168,
+        "above": 50
+      },
+      "now_execution": {
+        "mean": -0.078576363489443,
+        "low": -0.17381003175147203,
+        "high": 0.03140236043745192,
+        "above": 10
+      },
+      "lag_total": {
+        "mean": 0.4399470977878178,
+        "low": 0.24103353073425632,
+        "high": 0.57441403886223,
+        "above": 144
+      },
+      "lag_shared": {
+        "mean": 0.25168313967413436,
+        "low": 0.2008395729683457,
+        "high": 0.3171900595575381,
+        "above": 144
+      },
+      "lag_age0": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "above": 0
+      },
+      "lag_age1": {
+        "mean": 0.2683002312317908,
+        "low": 0.20578408845363985,
+        "high": 0.3384728557951903,
+        "above": 144
+      },
+      "lag_age2": {
+        "mean": -0.02824614514004424,
+        "low": -0.03695117295850161,
+        "high": -0.013665919973944262,
+        "above": 0
+      },
+      "lag_later": {
+        "mean": 0.014812251925188171,
+        "low": 0.010892597374097724,
+        "high": 0.01683694918089974,
+        "above": 144
+      },
+      "lag_demean": {
+        "mean": -0.003183198342800319,
+        "low": -0.003975368429896807,
+        "high": -0.0025138608696062157,
+        "above": 0
+      },
+      "lag_prior": {
+        "mean": 0.4391690314107975,
+        "low": 0.24127051343040562,
+        "high": 0.5736148887412515,
+        "above": 144
+      },
+      "lag_revision": {
+        "mean": -3.7550733661056296e-05,
+        "low": -0.0008837791670678885,
+        "high": 0.0007946758220177541,
+        "above": 45
+      },
+      "lag_execution": {
+        "mean": 0.0008156171106813302,
+        "low": -0.00023936402883492774,
+        "high": 0.0015599218719222021,
+        "above": 138
+      },
+      "p0": {
+        "mean": 0.0023861624933356304,
+        "low": 0.0022439740747213326,
+        "high": 0.0025121089507030396,
+        "above": 144
+      },
+      "q0": {
+        "mean": -0.0006778631987983869,
+        "low": -0.0010049711005869827,
+        "high": -0.0004812891742077171,
+        "above": 0
+      },
+      "plan0": {
+        "mean": -4.954007813146129e-06,
+        "low": -7.539578546994587e-05,
+        "high": 7.875751076287193e-05,
+        "above": 69
+      },
+      "commit0": {
+        "mean": 0.0020463383212149353,
+        "low": 0.0018846072261705501,
+        "high": 0.002150860478440647,
+        "above": 144
+      },
+      "p1": {
+        "mean": 0.002106201076182919,
+        "low": 0.002051272389182055,
+        "high": 0.0021773780916740757,
+        "above": 144
+      },
+      "q1": {
+        "mean": -4.9540078131458775e-06,
+        "low": -7.539578546994379e-05,
+        "high": 7.87575107628834e-05,
+        "above": 69
+      },
+      "plan1": {
+        "mean": 0.000593719036980286,
+        "low": 0.0004713460644388725,
+        "high": 0.0007163106440572551,
+        "above": 144
+      },
+      "commit1": {
+        "mean": 0.0006505405630418027,
+        "low": 0.0005937167730251313,
+        "high": 0.0006931113882080072,
+        "above": 144
+      },
+      "p2": {
+        "mean": 0.0019708919969101024,
+        "low": 0.0019397032814009955,
+        "high": 0.0020089584997603563,
+        "above": 144
+      },
+      "q2": {
+        "mean": 0.0005937190369802695,
+        "low": 0.00047134606443885273,
+        "high": 0.0007163106440573962,
+        "above": 144
+      },
+      "plan2": {
+        "mean": 0.0008012860665220674,
+        "low": 0.0006461806929369708,
+        "high": 0.0009495323063199125,
+        "above": 144
+      },
+      "commit2": {
+        "mean": 0.000713211119999843,
+        "low": 0.0006165091161567366,
+        "high": 0.0008148518629557875,
+        "above": 144
+      },
+      "p3": {
+        "mean": 0.0016369804174487658,
+        "low": 0.001563177612245556,
+        "high": 0.001709268344658284,
+        "above": 144
+      },
+      "q3": {
+        "mean": 0.0008012860665220723,
+        "low": 0.0006461806929369704,
+        "high": 0.0009495323063197064,
+        "above": 144
+      },
+      "plan3": {
+        "mean": 0.0008194539522496794,
+        "low": 0.0006853595642622114,
+        "high": 0.0009615191746886689,
+        "above": 144
+      },
+      "commit3": {
+        "mean": 0.0005453900669912525,
+        "low": 0.0004523092578794269,
+        "high": 0.0006314894329068452,
+        "above": 144
+      },
+      "q1_change": {
+        "mean": 0.0006729091909852411,
+        "low": 0.000522856987762793,
+        "high": 0.0010078510688977156,
+        "above": 144
+      },
+      "planned_change": {
+        "mean": 0.0006729091909852408,
+        "low": 0.0005228569877627911,
+        "high": 0.0010078510688977318,
+        "above": 144
+      }
+    },
+    "1_3": {
+      "now_total": {
+        "mean": -0.18214705909118964,
+        "low": -0.37451604820911016,
+        "high": 0.05659526866029999,
+        "above": 9
+      },
+      "now_shared": {
+        "mean": -0.37053428409653144,
+        "low": -0.5171009194557753,
+        "high": -0.21338251153754118,
+        "above": 0
+      },
+      "now_age0": {
+        "mean": -0.3450107573751843,
+        "low": -0.457606516316699,
+        "high": -0.21169570017815098,
+        "above": 0
+      },
+      "now_age1": {
+        "mean": -0.004368391501596666,
+        "low": -0.01197803805243985,
+        "high": 0.0015792909671982164,
+        "above": 20
+      },
+      "now_age2": {
+        "mean": 0.016073177120850993,
+        "low": -0.008987523770522334,
+        "high": 0.0413647143968093,
+        "above": 127
+      },
+      "now_later": {
+        "mean": -0.03620677390062457,
+        "low": -0.06167725182614132,
+        "high": 0.0029096575016977206,
+        "above": 5
+      },
+      "now_demean": {
+        "mean": -0.0010215384399769286,
+        "low": -0.0024992752384487963,
+        "high": -4.4633566641080436e-05,
+        "above": 0
+      },
+      "now_prior": {
+        "mean": -0.04946460797782642,
+        "low": -0.1780207139000868,
+        "high": 0.05035343435720701,
+        "above": 23
+      },
+      "now_revision": {
+        "mean": 0.0039951620858928606,
+        "low": -0.14574878271782749,
+        "high": 0.16478223030326625,
+        "above": 48
+      },
+      "now_execution": {
+        "mean": -0.1366776131992561,
+        "low": -0.2488169766889382,
+        "high": -0.0007260786378356668,
+        "above": 0
+      },
+      "lag_total": {
+        "mean": 0.15635455739987952,
+        "low": -0.06574334899475784,
+        "high": 0.3706403886629965,
+        "above": 140
+      },
+      "lag_shared": {
+        "mean": -0.030918370960363664,
+        "low": -0.13281400409191946,
+        "high": 0.11304376784001825,
+        "above": 40
+      },
+      "lag_age0": {
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "above": 0
+      },
+      "lag_age1": {
+        "mean": -0.07094804236202605,
+        "low": -0.17445149647259692,
+        "high": 0.05962967718555049,
+        "above": 20
+      },
+      "lag_age2": {
+        "mean": 0.014615203709425076,
+        "low": 0.0003113497948197835,
+        "high": 0.02686036885790955,
+        "above": 144
+      },
+      "lag_later": {
+        "mean": 0.028183977879897466,
+        "low": -0.0023900881914939586,
+        "high": 0.06344954800837753,
+        "above": 142
+      },
+      "lag_demean": {
+        "mean": -0.0027695101876601584,
+        "low": -0.004286130801916737,
+        "high": -0.00172185738364657,
+        "above": 0
+      },
+      "lag_prior": {
+        "mean": 0.15395008150140818,
+        "low": -0.06686603688065326,
+        "high": 0.36814681165374674,
+        "above": 139
+      },
+      "lag_revision": {
+        "mean": 0.000269895575353144,
+        "low": -0.0009452572224054601,
+        "high": 0.0017601695784673077,
+        "above": 48
+      },
+      "lag_execution": {
+        "mean": 0.0021345803231182176,
+        "low": 0.0004671252073276135,
+        "high": 0.003379330596239172,
+        "above": 144
+      },
+      "p0": {
+        "mean": 0.001543159371549911,
+        "low": 0.0012749095750388176,
+        "high": 0.0018235828955466772,
+        "above": 144
+      },
+      "q0": {
+        "mean": -0.0013481613462194625,
+        "low": -0.00185206231096678,
+        "high": -0.0009941655002403498,
+        "above": 0
+      },
+      "plan0": {
+        "mean": -0.0016395914795749348,
+        "low": -0.002079359502509451,
+        "high": -0.001038336365774491,
+        "above": 0
+      },
+      "commit0": {
+        "mean": -0.002307119543652449,
+        "low": -0.002682087251065389,
+        "high": -0.0018489374162204263,
+        "above": 0
+      },
+      "p1": {
+        "mean": 0.0016111083220647538,
+        "low": 0.001342836450745691,
+        "high": 0.0018332968103597857,
+        "above": 144
+      },
+      "q1": {
+        "mean": -0.0016395914795749329,
+        "low": -0.002079359502509462,
+        "high": -0.0010383363657744925,
+        "above": 0
+      },
+      "plan1": {
+        "mean": -0.0003636494406639071,
+        "low": -0.0005114094526374152,
+        "high": -0.00015883924560186244,
+        "above": 0
+      },
+      "commit1": {
+        "mean": -0.0013941481633704099,
+        "low": -0.0015048060101334904,
+        "high": -0.0011933464831980433,
+        "above": 0
+      },
+      "p2": {
+        "mean": 0.0016883639105806237,
+        "low": 0.0015018150022397044,
+        "high": 0.001814016286710162,
+        "above": 144
+      },
+      "q2": {
+        "mean": -0.00036364944066391005,
+        "low": -0.0005114094526375163,
+        "high": -0.0001588392456017706,
+        "above": 0
+      },
+      "plan2": {
+        "mean": 0.0009192381478586066,
+        "low": 0.0006639237269324607,
+        "high": 0.001185290967856397,
+        "above": 144
+      },
+      "commit2": {
+        "mean": 0.003401692830512494,
+        "low": 0.0032768430196624654,
+        "high": 0.0034586641476461837,
+        "above": 144
+      },
+      "p3": {
+        "mean": 0.0014366023028428323,
+        "low": 0.0013985670052218619,
+        "high": 0.0014817604210783087,
+        "above": 144
+      },
+      "q3": {
+        "mean": 0.0009192381478586066,
+        "low": 0.0006639237269324938,
+        "high": 0.0011852909678564999,
+        "above": 144
+      },
+      "plan3": {
+        "mean": 0.0013286618679465094,
+        "low": 0.001007505671491908,
+        "high": 0.001635872713865185,
+        "above": 144
+      },
+      "commit3": {
+        "mean": 0.0011849279905284944,
+        "low": 0.0010160072637636903,
+        "high": 0.0013602688956674497,
+        "above": 144
+      },
+      "q1_change": {
+        "mean": -0.00029143013335547057,
+        "low": -0.0007128244963664578,
+        "high": 0.00020095523243423945,
+        "above": 20
+      },
+      "planned_change": {
+        "mean": -0.00029143013335547257,
+        "low": -0.000712824496366457,
+        "high": 0.00020095523243424595,
+        "above": 20
+      }
+    }
+  },
+  "zero": {
+    "fixed": {
+      "n": 48,
+      "peak": 9.679368417891965e-12,
+      "different": 0,
+      "maxima": [
+        1.5070167336261875e-12,
+        9.679368417891965e-12,
+        1.5248635687470369e-12,
+        1.7866264023780332e-12,
+        2.03219385763731e-12
+      ]
+    },
+    "first_only": {
+      "n": 48,
+      "peak": 0.13031085233455109,
+      "different": 48,
+      "maxima": [
+        0.08659064437685737,
+        0.13031085233455109,
+        0.03282330168967999,
+        0.025362245559435448,
+        0.015781666472979905
+      ]
+    },
+    "all_real": {
+      "n": 48,
+      "peak": 1.2012169037234344e-11,
+      "different": 0,
+      "maxima": [
+        1.496580637194711e-12,
+        1.2012169037234344e-11,
+        2.8277657992958893e-12,
+        1.5568102362806258e-12,
+        4.882871884603901e-12
+      ]
+    }
+  },
+  "local_sha256": {
+    "timing.csv": "4fc239835c3970e90338e0983ef2fe803c1e6c7b6aba94886ad96b11f8b99e55"
+  }
+}

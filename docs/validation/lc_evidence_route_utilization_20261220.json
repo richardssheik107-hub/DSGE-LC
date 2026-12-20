@@ -1,0 +1,3745 @@
+{
+  "plan": {
+    "routes": [
+      "sc",
+      "mica",
+      "salt"
+    ],
+    "levels": [
+      "2023-01",
+      "2025-04"
+    ],
+    "changes": [
+      "2023-02",
+      "2025-04"
+    ],
+    "source": "54e latest monthly flows, no recycling. Reported rates as Q/C. Capacity is statistical monthly capacity, not a plant count.",
+    "clocks": {
+      "average": 0,
+      "last": 1
+    },
+    "leave": "All 27 single-row omissions, after forming original changes and lags.",
+    "main": [
+      3,
+      0.12
+    ],
+    "rounding_tonnes": 0.5,
+    "rounding_percentage_points": 0.5,
+    "grids": [
+      "1px_0.12pt",
+      "1px_0.50pt",
+      "3px_0.12pt",
+      "3px_0.50pt",
+      "5px_0.12pt",
+      "5px_0.50pt"
+    ],
+    "examples": "Full-period capacity endpoints for each route separately, at one common feasible rounding of all quantities. Not simultaneous across columns.",
+    "method": "Log mean weights, centered price projection over shared monthly endpoints. Outer bounds for weight error and total growth norm. Composition = sum of route capacity terms minus total capacity term. Conditional descriptive ranges, not confidence intervals or causal effects."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+    "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+    "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+    "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+    "scripts/lc_evidence/reserved_scope.json": "178151ac7b359b0c4f2f7cb7271db3bff4403bd3b6f36ecf2407ed13d01d54a2",
+    "scripts/lc_evidence/reserved.py": "fc248eb39fb25d2aed437a7972629eed61e71f7c0037d4b881e73aa3b80ea208",
+    "scripts/lc_evidence/operations_audit.py": "f5c328d994ce502aca9718c4d2486e3c867fa40d3cca4618625426573f73f494",
+    "scripts/lc_evidence/batch_audit.py": "dbc28d070ac0fa31ba924b67539c0b30c549f4c4461e4657f03c3b21af4ea2e0",
+    "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+    "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+    "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+    "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+    "scripts/lc_evidence/structure_checks.py": "26dcb7a214c84537843085c3f704c4b45328e229d013bfaf334b6cb3c243437c",
+    "docs/validation/lc_evidence_dispatch_20261217.json": "edbc1dac18813d62e9c82b42530294bc13e12f2ac2de8d18eb6ff6bb6825ab9c",
+    "scripts/lc_evidence/dispatch_scope.json": "9ea38201aed8b76f6a7efaf22234ad2b3d5e11672a4db484311e552afddc9dae",
+    "scripts/lc_evidence/dispatch.py": "0460287f8c6ca16de27fa764a90d8328915fdc8e6ee3433080d3c225647108f9",
+    "scripts/lc_evidence/load_test.py": "c0cd97292e3a3105129d86b8878adfefe1420d92db6490cf93a3f9020c775c59",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+    "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+    "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+    "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+    "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+    "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+    "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+    "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+    "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+    "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+    "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+    "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+    "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+    "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+    "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+    "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+    "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+    "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+    "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+    "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+    "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+    "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+    "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+    "scripts/lc_evidence/observability_scope.json": "cbb03225a197fc61073f1c1c8315bf7c73c09376cfdb88684ca6f9e1b62873c6",
+    "scripts/lc_evidence/observability.py": "7b3d12b407c51c601d29c1326c7d1ac38bfb2c0664b78a7cf62567a2fab613ab",
+    "scripts/lc_evidence/wealth_projection.py": "e40592a471bd8ec859e10be9d423427f4d14b60822293d56af34fa7d5af528ed",
+    "scripts/lc_evidence/buffer.py": "faec3615baff1500574b25970a03e73dba6f789e0981758fce9bb2b9bbcecb32",
+    "scripts/lc_evidence/wealth_scope.json": "106e002a5dad67ebb9b847bc1c6a376742ca0647357ed73d102fd841882fb394",
+    "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+    "scripts/lc_evidence/wealth_paths.py": "32abe2d5907df3189545ff4e263d411a1f2c835ab578b5c6fc3844459e5d8734",
+    "scripts/lc_evidence/switch_nodes.py": "029de2c8bebe9a7f06a23bc0eb5d05881c40f3b1a3c889f370c97be8a1ab90c4",
+    "scripts/lc_evidence/switch_scope.json": "1656ce0e68d2b6501ffe9c89eba49b28f58938fbf89654f1af49c901c03be268",
+    "scripts/lc_evidence/switch_fit.py": "15e943ef0d8586d76b245c9fdd19e54e9c7fa6110df5eb5ae1e8d04ecd01a945",
+    "scripts/lc_evidence/wealth_burst.py": "4ef91b13eef41b63bf901adaaf7bcb616d8c75c05586d55ebdfa3904a6a4ba72",
+    "scripts/lc_evidence/switch_check.py": "c89f3d4b574802f0caa97b4b1225985589b1ad91ee276f3c5e0b6385d08699af",
+    "scripts/lc_evidence/switch_inherited.py": "dedd367c24edf6ea511e76f0764a14093f18204d98823fccb611a49a01669498",
+    "scripts/lc_evidence/wealth_cross.py": "447a6fcfc91e7c9bad726bd360905493a25a2ddfc6e330e1a671853b4221e157",
+    "scripts/lc_evidence/horizon_scope.json": "c0b18e5a6935eec3de66566540fe96ec03f0acc8afb7bdb33593ce3c0a77e9ad",
+    "scripts/lc_evidence/horizon.py": "a9da7c20ad3c5b46681c083f7806e6ef788796523e2e7b001dc6fd67cc0816e0",
+    "scripts/lc_evidence/wealth_run.py": "e7308910ef71b02241880a82b5b1fe3e0a0add52d21ac12b495128561080426c",
+    "scripts/lc_evidence/structure_run.py": "789309623fa69cc69f0594141789cd9eefa5ce268846f6515608a472b33bf59f",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+    "scripts/lc_evidence/region_nodes.py": "97026a3479936796e80288b2a82ea59e459ef66ff9e2760028cf4d2f582059a3",
+    "scripts/lc_evidence/region_fit.py": "e692533cd19b8b6da56f4f404060c705fc9c3babcd08bab65105489621102945",
+    "scripts/lc_evidence/region_compare.py": "500c923e536a2eebf1d4033be7279dc5fee5fa351a62b2b45818a4d26ca3e6bc",
+    "scripts/lc_evidence/region_scope.json": "cd692992495d09f1b8ec2b7a014992e5db58a04b450ad4023e215413ee02f0ae",
+    "scripts/lc_evidence/region_policy.py": "05e3818d802771089a83d54c50e3b76744e3b3d60d18210d6543ad47dc35e384",
+    "scripts/lc_evidence/region_paths.py": "399e140494cc42ea7a6a78115a698ab09afd37ad89be26f79b3f2284816eeefd",
+    "scripts/lc_evidence/region_audit.py": "5d181ea469d4366478741a1ce5c324f7d58375daa112df32ee8a5cadc5972226",
+    "docs/validation/lc_evidence_scale_cost_20261219.json": "3cf359307feb31650868034eade89b5fb9d711e68ac25349acf54b8a93b3e0db",
+    "docs/validation/lc_evidence_region_20261219.json": "a854c01e8f4805390c9e5cdff1b9f6ff5cb97aaa59e799054af39420a8ec2a22",
+    "scripts/lc_evidence/scale_paths.py": "e16763fd6240e4c7be7e8903084ed3461e85ebbe62a52112348d0d98f2785034",
+    "docs/validation/lc_evidence_scale_paths_20261219.json": "94cf7f88c6ffa7cdd751c693035e2fc1c23e0c75738a5561634b2effea427b3f",
+    "scripts/lc_evidence/price_output_scope.json": "5a5cbc00daac8eba8d3e6b12ecfab04bf2566342fd2e210a87eec2480bb0a2fa",
+    "scripts/lc_evidence/price_output.py": "b2801e275c2e17d0033ad191ec61c790001be6a5334f2e0af2ce510ed5663e39",
+    "docs/validation/lc_evidence_price_output_20261219.json": "c226ffdcd5fb5bd0d311648b0388cc6e94c32002c0dcace3d02d23abe06b9be0",
+    "scripts/lc_evidence/region_states_scope.json": "38ce29b02a638d21b33c497a70f9bcb1da3bb4305de4b106edbb01a8c35faedd",
+    "scripts/lc_evidence/region_states.py": "c0181a5dc45918bc0702d89a89e79fccb0d7e985bd0ef7c8c77fa56535d9bfb2",
+    "scripts/lc_evidence/region_effects.py": "d49a937b9ef2c3b9ad706f6830937c94f885f241d13bc7c2a68dea83a320f986",
+    "docs/validation/lc_evidence_region_effects_20261219.json": "0a73095db03cc57a67c3bf7c83107575ca30d53d2daf60a7c3bc6db85e91610d",
+    "docs/validation/lc_evidence_region_states_20261219.json": "8f5676d0098afdfb59f380e95958af68dd05179f6c9d409447b2ff686c1c17a1",
+    "scripts/lc_evidence/region_comparison.py": "50dbfea023966dfd657a1486e7ce77287572a26da865bbb23ff10ba224c46afe",
+    "docs/validation/lc_evidence_region_comparison_20261219.json": "c3805e67cbbd53708191f2d39bdaf4c0c258f90d0e846e123d04f8594f159d9f",
+    "scripts/lc_evidence/pq_scope.json": "78a0f04aae7ac90133c651d039fe7467671cb6a9dd77501ed976d8e7b68407af",
+    "scripts/lc_evidence/pq_replay.py": "3db020384fe020f0338c5f6801e1263a860c28c4c86cbb21bf68b030e81ce07b",
+    "scripts/lc_evidence/pq_grid.json": "3afdb71587d9cd6273e8fd33e4b3b2c67f4113b9b3a2e951fa420a95b32b7ff3",
+    "scripts/lc_evidence/pq_grid.py": "e713da1e70a2849bb8f4ad1b2cca6a2ac7cf753b355b654f444496ea4b0fc205",
+    "docs/validation/lc_evidence_pq_grid_20261219.json": "efb1c93d2e2e89eb8ed40f5c3c0857fae5ec2f2b722f256a10741a2105903bf7",
+    "scripts/lc_evidence/pq_routes.py": "ea586a99aa20ff1e967ae12ec88207906e015bb7b55f8b7dbd5cbcb44ae7de5f",
+    "docs/validation/lc_evidence_pq_routes_20261219.json": "a4719b2f90ea096e6c2997b09c91c2dcee75268ab82424b79930d0482e6d4028",
+    "scripts/lc_evidence/pq_lag.json": "44cf7810438065b4234defec5aab1a71c7875b385b62319007dc56e72200ad7b",
+    "scripts/lc_evidence/pq_lag.py": "7f6e9b97dfd6370945d5f324503f7152386d55eda2f9c6d8e9e04c4bf3773e7d",
+    "docs/validation/lc_evidence_pq_lag_20261219.json": "273abbbc48d4289808a9f58af6f306cc9d73266bbc56c540949d56350e36502b",
+    "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+    "scripts/lc_evidence/operations_grid.py": "9e86bd978382fc330cbbf2fa92e3436b09442e8ba89840fa0e7192542f192e9d",
+    "docs/validation/lc_evidence_operations_20261220.json": "fe419ccd7050ff179ffd665e69385ec8987565d9edc4929bf5f95dcade1aef6c",
+    "docs/validation/lc_evidence_lead_test_20261219.json": "37669c35c12c4c5e6708832abb5040397253c66d0b5995727746eb663555df80",
+    "scripts/lc_evidence/operations_share.py": "f73535ddb4d9cd84cd79257823561732a7a703b106402ce0482f3896d94df1d2",
+    "scripts/lc_evidence/batch_grid.py": "04b51814bd87c006ce45a574a3470ac410459136b2fcb8ee607b30b5ea56eaeb",
+    "docs/validation/lc_evidence_batch_grid_20261220.json": "60461bbd7e7865c16e6ce54ea6db5654b5c3f61802172d1325b5f0fb019208e4",
+    "scripts/lc_evidence/reserved_grid.py": "0c4c0f587a91a25bc0c54df568cc5d487afe1170227fc10defc9d059cc7f3497",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "docs/validation/lc_evidence_operations_share_20261220.json": "8ac8d19e515c9fd79e519cd5d63610fe192339e903c8dab3846a2346ed4410bc",
+    "scripts/lc_evidence/price_sample_scope.json": "64d8d43475028c3ac6d83ca1a040c4c4cd6fa6a6c18b972e6a8fe21bd20f90ea",
+    "scripts/lc_evidence/price_sample.py": "42725e687dde964e7341872a77330e8b315d4de07f5d107d439532b8c499aa3a",
+    "docs/validation/lc_evidence_price_sample_20261219.json": "b353d13584338ac40229ec9e2c86f1033a83b5f796116d67b765e332947724be",
+    "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+    "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+    "scripts/lc_evidence/rates.py": "4812ce1d738d92094e5c56677a58e2568cf1cf056a644e88f8368da3c7456771",
+    "scripts/lc_evidence/price_window_scope.json": "25782ea1e0482eb9037d072b9d56252f6e99bbd31b2a6a0304eef95f8f0e911f",
+    "scripts/lc_evidence/price_window.py": "da5a8c42161483edb5e7757c38e76642ce7087949a8ce73128207a894415d3f2",
+    "docs/validation/lc_evidence_price_window_20261219.json": "5a1e51b1d1b09861e806c2d2821a3352e52af6895bbbeb11a34f31c46753d785",
+    "scripts/lc_evidence/operations_omit.py": "0791f9c5a8edd17207f8e661f76f6371324aecf3e1a825f787dc719e40707c8a",
+    "scripts/lc_evidence/dispatch_bounds.py": "0c6310f3b02730c02ce8e815670a170f13e44a3047fad748c8a50dd16fe0a037",
+    "docs/validation/lc_evidence_dispatch_bounds_20261220.json": "7a44d019d57a35e26bf1902c2b9289037ffddf4f902cfb2d09949d74947a7b0d",
+    "scripts/lc_evidence/schedule_split.py": "4dbcf5f45e2f992a3d80677d4755f4a6cf4560f378811de3f0481876fc100a74",
+    "docs/validation/lc_evidence_outlook_levels_20261220.json": "d958c21a18af7b822371b083afd915dc5b8d259f2e57dd6d14498bc5bf9e17f9",
+    "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+    "docs/validation/lc_evidence_forward_orders_20261220.json": "05beb696ddbc6e38d476fedae587d72e50bd094122c4634891a225ca8ab8259e",
+    "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+    "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+    "scripts/lc_evidence/schedule_clock_scope.json": "ae269e6be31cbc9665e0d890ea08a45681804482f75422751fa3f589409e5bcc",
+    "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+    "scripts/lc_evidence/plan_clock.py": "66df73e5c31aa39fa297a28b379417373cd3bb4c32a5745af79d5248a7abfed6",
+    "scripts/lc_evidence/lead_test_scope.json": "7d51df8539c160ff459f3c827632ad2f66ae51bcca104b95fae1d0e3640c7d6e",
+    "scripts/lc_evidence/lead_test_solver.py": "7e9f6d4df884194b614a1814ffc2300d59c46f24823083adb5c9944d70dd441b",
+    "scripts/lc_evidence/batch_news_scope.json": "d2f0ac157416207efb5cd952dc1e5e3468478e2a496eb092abea087fe4220a1f",
+    "scripts/lc_evidence/batch_news.py": "4ee20698f0d18f123df77ee3729777fede6993adbbfa8469d99ae2f2deac2fc7",
+    "docs/validation/lc_evidence_batch_news_20261220.json": "26595992d6edde267b40e1b233531cbabc484364a575da67bc60e029dfac27ee",
+    "scripts/lc_evidence/plan_innovations.py": "03ba1eaa7ad1dda6d9153c3816a0349c764fd822e24f6f24606c204c461b7177",
+    "docs/validation/lc_evidence_plan_innovations_20261220.json": "14ef466062c45f75b8a6ba95720ea698dd90aa081f3d192eaa77d17155407c4b",
+    "scripts/lc_evidence/schedule_inertia.py": "84cdac402f01a6c82fdda0dc354beed4660ce151eee23f69bb81268e326caff8",
+    "docs/validation/lc_evidence_schedule_inertia_20261220.json": "fca22236cec297970d4217e7b6c3ed4e718be137deceb38eb788370ffcff02c5",
+    "scripts/lc_evidence/early_schedule.py": "8aa8b0190b4e237f46d4e2235fff83bd881d1ff9ff9eea6b56b3db346b801546",
+    "docs/validation/lc_evidence_early_schedule_20261220.json": "b9ab0bee101d90d50a724ca2e604baa26edac29019eb4947ef9bd47d9ce9188b",
+    "scripts/lc_evidence/active_lines.py": "97da62e10bba10616a20766eded5073fb24c053f5e2244609d4c1354bf593d33",
+    "docs/validation/lc_evidence_active_lines_20261220.json": "80770fba8b86afe5b1a421f9c7aeaea556c8d406f26676f4ed2041a3233d0ddb",
+    "scripts/lc_evidence/active_revision.py": "8f6c1270e5adda53d085fb0b48aabfaf2315f82c188348525814b7277e5bae39",
+    "scripts/lc_evidence/start_rigidity.py": "328ff3d1fc347ff1a66541c289746842418a64270614f2819705c248f40ea2f2",
+    "docs/validation/lc_evidence_start_rigidity_20261220.json": "f8b040cb29d95b28b9f0d91186b144d8382c496cfc85f6e4e343a9e11a039449",
+    "scripts/lc_evidence/capacity.py": "ba8c71af75f28d713e5c52915e324b821f1c2eed041651ce56540a37140d568d",
+    "scripts/lc_phase1/设计.json": "61f0ed11b4ca652691020d3d0c3c0458c4191056863e2083be2eca89d24e81a6",
+    "scripts/lc_phase1/project_test.py": "630500e5fd6f31f80450ad07c0f5c3ce026421f512f69a71793deae8a4a1e65f",
+    "references/lc_evidence_line_observation_20261220.json": "ddfb32dd988096c7ad0f8ee0364d28f7041070a868b541929e91879df776b428",
+    "references/lc_phase1_sources_20261216.csv": "ca0511a2659a3af9cdbc2218ae2a466f5dbe0d9d327e28e50e054d5caa7d43ee",
+    "scripts/lc_evidence/line_observation.py": "4a9d209abcec3362f02f237c6a197d449c515d6cc14c7d67e8b8453f33a49815",
+    "docs/validation/lc_evidence_line_observation_20261220.json": "687d51558fc6469fb258c17af970deaa8b404bd63dd4114a7e449626e2903988",
+    "references/lc_evidence_line_denominator_20261220.json": "cf5c34b06f0819f85c56767af5caa9f406b5f7bf7fb0defbdd547f011764192a",
+    "scripts/lc_evidence/line_denominator.py": "6c715042363dc033b1f590c65d2d02c1d00f3bf7e5e86856a637bee78855cc6b",
+    "docs/validation/lc_evidence_line_denominator_20261220.json": "6143de19a36ce9b26d85c3351c3fc02791c98921ed1957328bda9052ff263c21",
+    "scripts/lc_evidence/line_aligned.py": "9d9dce747a6ed2561236054510ad60e1bdf37a9be5addd119c805622d113ad73",
+    "docs/validation/lc_evidence_line_aligned_20261220.json": "1222203aa9a45be3f3f62632741310d3d992da38cd09a73c407b90e6f072f1e6",
+    "scripts/lc_evidence/price_overlap.py": "2cd5fadd74b164323cc876879949f8d5b21aeeeceac6c28c4b4bbd5319e64b71",
+    "docs/validation/lc_evidence_price_overlap_20261220.json": "655aa3eec2596712bbe4ab50a255de9fb6ced18937bab09191690bf8693ddb3e",
+    "scripts/lc_evidence/route_calendar.py": "eddcf85fca4c23f353ff84540cd21829216b7b87e5ddb4f7b536094487d915c2",
+    "docs/validation/lc_evidence_route_calendar_20261220.json": "5344cca7eb92f2183886b9acd72b2111a296f91961585e3b8acf3e8f649ac86a",
+    "scripts/lc_evidence/route_utilization.py": "5bc45c340295619331c0d35b5c5454d00fe9923ef7b5ee05cc9b249fff9b317c"
+  },
+  "cases": {
+    "1px_0.12pt": {
+      "average": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.09047766593289971,
+                0.09081048808636615
+              ],
+              "capacity": [
+                -0.044461402796943536,
+                -0.011623561125473842
+              ],
+              "utilization": [
+                0.10219860964151953,
+                0.13517141593751517
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.28016662159941536,
+                0.28067875639836615
+              ],
+              "capacity": [
+                -0.020458658745027697,
+                -0.0019221041541710436
+              ],
+              "utilization": [
+                0.2821497824838021,
+                0.3011138118226121
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.0926840240137634,
+                0.09300244561110713
+              ],
+              "capacity": [
+                -0.0018821826161491808,
+                0.012253034307472571
+              ],
+              "utilization": [
+                0.08061610835691521,
+                0.09484246401266211
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.463492398897561,
+                0.46430815842280676
+              ],
+              "capacity": [
+                -0.05717624687180442,
+                -0.02245866089025361
+              ],
+              "utilization": [
+                0.4859510598878155,
+                0.5214844051946116
+              ]
+            },
+            "composition": [
+              -0.0036277394987109164,
+              0.010590726370896583
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.052119559436678176,
+                0.1290009421746231
+              ],
+              "capacity": [
+                -0.07836868766570176,
+                0.004925843535810859
+              ],
+              "utilization": [
+                0.05637358047269837,
+                0.1892483297945149
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.24712444268648429,
+                0.3195924736538111
+              ],
+              "capacity": [
+                -0.03178944954595713,
+                0.01169636340964795
+              ],
+              "utilization": [
+                0.2513223964159859,
+                0.3405347221953632
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.05726970019667431,
+                0.11408443748420924
+              ],
+              "capacity": [
+                -0.00898408034578855,
+                0.018025190322736986
+              ],
+              "utilization": [
+                0.039413216780647395,
+                0.11865116656089478
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.408801069919116,
+                0.5363984118212642
+              ],
+              "capacity": [
+                -0.10115146474634347,
+                -0.005617667039242152
+              ],
+              "utilization": [
+                0.42743340853542355,
+                0.5946041803727374
+              ]
+            },
+            "composition": [
+              -0.006381276717285183,
+              0.015718033848200245
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.04438590892094048,
+              -0.011694782305054635
+            ],
+            "mica": [
+              -0.02041543401458492,
+              -0.0019685655183611763
+            ],
+            "salt": [
+              -0.0018378444059805234,
+              0.012153230652581297
+            ],
+            "total": [
+              -0.0571338510200441,
+              -0.022485542389616024
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.17276724041336922,
+                0.17314876134205634
+              ],
+              "capacity": [
+                -0.016428464136333074,
+                0.013341227602944067
+              ],
+              "utilization": [
+                0.15951905350391937,
+                0.18947781634992322
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2167510122038503,
+                0.21719621342808007
+              ],
+              "capacity": [
+                -0.009196019275987299,
+                0.007761862571937349
+              ],
+              "utilization": [
+                0.20904379587441688,
+                0.22628805570592234
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.02646764595257753,
+                0.0267232195421254
+              ],
+              "capacity": [
+                -0.004942347669212917,
+                0.0072047719639355325
+              ],
+              "utilization": [
+                0.019359510098141092,
+                0.03155392697627594
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.416136601587513,
+                0.41689106037219054
+              ],
+              "capacity": [
+                -0.01869640168081313,
+                0.013740612818543928
+              ],
+              "utilization": [
+                0.40240817777124893,
+                0.43558746195300196
+              ]
+            },
+            "composition": [
+              -0.004391944310921302,
+              0.00783623807579732
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.1468406986915078,
+                0.2010658242457445
+              ],
+              "capacity": [
+                -0.042897748842922745,
+                0.03580613232317623
+              ],
+              "utilization": [
+                0.12975323497754138,
+                0.2438579734205095
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.18599772168117876,
+                0.3359786665049342
+              ],
+              "capacity": [
+                -0.02177483665398567,
+                0.013465718713813402
+              ],
+              "utilization": [
+                0.17910113138498662,
+                0.3470058857853339
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.011495005124575132,
+                0.09066580829726355
+              ],
+              "capacity": [
+                -0.011632098330170575,
+                0.013346237311195625
+              ],
+              "utilization": [
+                -0.023142413190408752,
+                0.10222225649017658
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.36019371313884335,
+                0.6275281876913366
+              ],
+              "capacity": [
+                -0.04649600545163856,
+                0.023273850735629723
+              ],
+              "utilization": [
+                0.33769245107786117,
+                0.6740241930429728
+              ]
+            },
+            "composition": [
+              -0.009117384828421136,
+              0.015452615933121708
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.016362779128453145,
+              0.013276890159238166
+            ],
+            "mica": [
+              -0.009128717997904098,
+              0.007719583949271289
+            ],
+            "salt": [
+              -0.004875972781017193,
+              0.007146243184784574
+            ],
+            "total": [
+              -0.018580386674434703,
+              0.013723871213532609
+            ]
+          }
+        }
+      },
+      "last": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.0017398219681352017,
+                0.002013433641589806
+              ],
+              "capacity": [
+                -0.041524015756118464,
+                -0.005157748437640054
+              ],
+              "utilization": [
+                0.007020597190797365,
+                0.04342559230517611
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.22650047700310239,
+                0.22699959515544224
+              ],
+              "capacity": [
+                -0.03282237711555826,
+                -0.009812480695520162
+              ],
+              "utilization": [
+                0.23642358219624893,
+                0.2597934267888237
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.08178387628482657,
+                0.08211716314394871
+              ],
+              "capacity": [
+                -0.0007728670118634865,
+                0.014622194871594085
+              ],
+              "utilization": [
+                0.06736189779401029,
+                0.08282491045335798
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.31022241986272653,
+                0.31095317040250076
+              ],
+              "capacity": [
+                -0.06392207481100773,
+                -0.02530153142010025
+              ],
+              "utilization": [
+                0.3355239513828261,
+                0.3748752451135068
+              ]
+            },
+            "composition": [
+              -0.002230024894086342,
+              0.012320065902032235
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                -0.035150802792856886,
+                0.054009733151478986
+              ],
+              "capacity": [
+                -0.06723812675405633,
+                0.022057100186488297
+              ],
+              "utilization": [
+                -0.03635688928020071,
+                0.1211103617146164
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1798690409222122,
+                0.26475572547348025
+              ],
+              "capacity": [
+                -0.04173931960127812,
+                0.0016939152604532244
+              ],
+              "utilization": [
+                0.19545309789265192,
+                0.29918891714554574
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.027811911518853212,
+                0.09409101561186593
+              ],
+              "capacity": [
+                -0.006243867597683422,
+                0.025609052570525922
+              ],
+              "utilization": [
+                0.002369801311138276,
+                0.09528701253119874
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.23854765560524907,
+                0.3771421420068081
+              ],
+              "capacity": [
+                -0.09918272784923397,
+                -0.0045992393545533404
+              ],
+              "utilization": [
+                0.24314689505980297,
+                0.44283943502338413
+              ]
+            },
+            "composition": [
+              -0.004528404177848151,
+              0.020702822237700085
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.041438408976361224,
+              -0.005229066160055552
+            ],
+            "mica": [
+              -0.03277001579230247,
+              -0.009883583713969513
+            ],
+            "salt": [
+              -0.0007195266057216997,
+              0.014516868655942044
+            ],
+            "total": [
+              -0.06388518765989962,
+              -0.025371796834082975
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.15936719343631145,
+                0.15976132426719228
+              ],
+              "capacity": [
+                -0.033953222159727396,
+                0.0002707734382405861
+              ],
+              "utilization": [
+                0.15920023380731163,
+                0.19360472376888363
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2343802507329862,
+                0.23485852920964442
+              ],
+              "capacity": [
+                -0.0045035282841306215,
+                0.015655522756179808
+              ],
+              "utilization": [
+                0.2188118863827187,
+                0.23925714497909042
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.04999298360876872,
+                0.050281279379575175
+              ],
+              "capacity": [
+                -0.006651122239027228,
+                0.007275050131345103
+              ],
+              "utilization": [
+                0.0428592331788762,
+                0.05682909764904689
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.4438968740705059,
+                0.4447122899798942
+              ],
+              "capacity": [
+                -0.02907140345478628,
+                0.00682707598496045
+              ],
+              "utilization": [
+                0.4370758542881723,
+                0.4737836933346815
+              ]
+            },
+            "composition": [
+              -0.008223116662332537,
+              0.005151571799410989
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.13897792460480995,
+                0.18645171776442404
+              ],
+              "capacity": [
+                -0.06124408829626589,
+                0.03273742628947144
+              ],
+              "utilization": [
+                0.13614412806023127,
+                0.21977869860370186
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1974325394648751,
+                0.2768036983951149
+              ],
+              "capacity": [
+                -0.022890994362468327,
+                0.0239456348594995
+              ],
+              "utilization": [
+                0.18626095417808708,
+                0.28181993612297657
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.002284484388669238,
+                0.07603791104558044
+              ],
+              "capacity": [
+                -0.010736222487821802,
+                0.01438342624797223
+              ],
+              "utilization": [
+                -0.016522319879585214,
+                0.08571241096096359
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.3961235204696243,
+                0.5180538468401469
+              ],
+              "capacity": [
+                -0.062477180614806935,
+                0.018107422543080294
+              ],
+              "utilization": [
+                0.383727100394105,
+                0.5590328056901123
+              ]
+            },
+            "composition": [
+              -0.011301635551274062,
+              0.016842543517798885
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.033874997245350175,
+              0.00019837922737211833
+            ],
+            "mica": [
+              -0.004435880064721764,
+              0.01559886546440225
+            ],
+            "salt": [
+              -0.006586940270398297,
+              0.007197516486854575
+            ],
+            "total": [
+              -0.02894946355678059,
+              0.006810031455712247
+            ]
+          }
+        }
+      }
+    },
+    "1px_0.50pt": {
+      "average": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.09047766593289971,
+                0.09081048808636615
+              ],
+              "capacity": [
+                -0.04464411489630946,
+                -0.010867688586864621
+              ],
+              "utilization": [
+                0.10146244771215554,
+                0.13534707890237013
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.28016662159941536,
+                0.28067875639836615
+              ],
+              "capacity": [
+                -0.02045865918302255,
+                -0.0019205424718794833
+              ],
+              "utilization": [
+                0.2821482208015109,
+                0.301113812260607
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.0926840240137634,
+                0.09300244561110713
+              ],
+              "capacity": [
+                -0.0018821826161491808,
+                0.012253034307472571
+              ],
+              "utilization": [
+                0.08061610835691521,
+                0.09484246401266211
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.463492398897561,
+                0.46430815842280676
+              ],
+              "capacity": [
+                -0.07045856465138058,
+                -0.00415560139676877
+              ],
+              "utilization": [
+                0.4676480003943308,
+                0.5347667229741879
+              ]
+            },
+            "composition": [
+              -0.0036764230132466393,
+              0.01077623746226605
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.052119559436678176,
+                0.1290009421746231
+              ],
+              "capacity": [
+                -0.07940873842305661,
+                0.0058224775328426315
+              ],
+              "utilization": [
+                0.05553565032433508,
+                0.1894334137287245
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.24712444268648429,
+                0.3195924736538111
+              ],
+              "capacity": [
+                -0.03179510519715657,
+                0.011697971835421705
+              ],
+              "utilization": [
+                0.251315947172836,
+                0.340534722664538
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.05726970019667431,
+                0.11408443748420924
+              ],
+              "capacity": [
+                -0.00898408034578855,
+                0.018025190322736986
+              ],
+              "utilization": [
+                0.039413216780647395,
+                0.11865116656089478
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.408801069919116,
+                0.5363984118212642
+              ],
+              "capacity": [
+                -0.11855875082892899,
+                0.013438718014144183
+              ],
+              "utilization": [
+                0.40676796775848345,
+                0.60868034269921
+              ]
+            },
+            "composition": [
+              -0.0064281867652765355,
+              0.015917896761234607
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.04456653179696371,
+              -0.010938086896032819
+            ],
+            "mica": [
+              -0.02041543401458492,
+              -0.0019682038358364343
+            ],
+            "salt": [
+              -0.0018378444059805234,
+              0.012153230652581297
+            ],
+            "total": [
+              -0.07031301221241315,
+              -0.004337950717831233
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.17276724041336922,
+                0.17314876134205634
+              ],
+              "capacity": [
+                -0.016748281387968352,
+                0.014096867349330102
+              ],
+              "utilization": [
+                0.1587840034453062,
+                0.18978627696883538
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2167510122038503,
+                0.21719621342808007
+              ],
+              "capacity": [
+                -0.009196019318340774,
+                0.007764996432180708
+              ],
+              "utilization": [
+                0.2090406647941312,
+                0.2262880557482758
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.02646764595257753,
+                0.0267232195421254
+              ],
+              "capacity": [
+                -0.004942347669212917,
+                0.0072047719639355325
+              ],
+              "utilization": [
+                0.019359510098141092,
+                0.03155392697627594
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.416136601587513,
+                0.41689106037219054
+              ],
+              "capacity": [
+                -0.032742434916628045,
+                0.027456528844533864
+              ],
+              "utilization": [
+                0.3887044287398089,
+                0.44963349518881807
+              ]
+            },
+            "composition": [
+              -0.004444236953218601,
+              0.007981785047626647
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.1468406986915078,
+                0.2010658242457445
+              ],
+              "capacity": [
+                -0.04328090002632947,
+                0.036707319014675145
+              ],
+              "utilization": [
+                0.1289437527373025,
+                0.24422752570185546
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.18599772168117876,
+                0.3359786665049342
+              ],
+              "capacity": [
+                -0.02177483667488839,
+                0.013468932637128577
+              ],
+              "utilization": [
+                0.17909776760700882,
+                0.3470058858690915
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.011495005124575132,
+                0.09066580829726355
+              ],
+              "capacity": [
+                -0.011632098330170575,
+                0.013346237311195625
+              ],
+              "utilization": [
+                -0.023142413190408752,
+                0.10222225649017658
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.36019371313884335,
+                0.6275281876913366
+              ],
+              "capacity": [
+                -0.06411219431350468,
+                0.03817338095791824
+              ],
+              "utilization": [
+                0.3220540093481085,
+                0.6916403819048409
+              ]
+            },
+            "composition": [
+              -0.009183735023013024,
+              0.015618185873803642
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.01668015529727563,
+              0.014031088368594154
+            ],
+            "mica": [
+              -0.009128717997904098,
+              0.007720309296207014
+            ],
+            "salt": [
+              -0.004875972781017193,
+              0.007146243184784574
+            ],
+            "total": [
+              -0.03256049604975849,
+              0.027306431491294657
+            ]
+          }
+        }
+      },
+      "last": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.0017398219681352017,
+                0.002013433641589806
+              ],
+              "capacity": [
+                -0.0419878525917138,
+                -0.00498763299988552
+              ],
+              "utilization": [
+                0.006854253234147717,
+                0.04387629818287091
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.22650047700310239,
+                0.22699959515544224
+              ],
+              "capacity": [
+                -0.03282614970751074,
+                -0.009812480056081247
+              ],
+              "utilization": [
+                0.23642358155681,
+                0.2597971993807762
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.08178387628482657,
+                0.08211716314394871
+              ],
+              "capacity": [
+                -0.0007728670118634865,
+                0.014622194871594085
+              ],
+              "utilization": [
+                0.06736189779401029,
+                0.08282491045335798
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.31022241986272653,
+                0.31095317040250076
+              ],
+              "capacity": [
+                -0.08099798309298888,
+                -0.004957863883003726
+              ],
+              "utilization": [
+                0.31518028384573277,
+                0.39195115339548864
+              ]
+            },
+            "composition": [
+              -0.00227669187312208,
+              0.012383281138874139
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                -0.035150802792856886,
+                0.054009733151478986
+              ],
+              "capacity": [
+                -0.06733713657851234,
+                0.02230624485714744
+              ],
+              "utilization": [
+                -0.036540665037783596,
+                0.12120688705329831
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1798690409222122,
+                0.26475572547348025
+              ],
+              "capacity": [
+                -0.041744329680174885,
+                0.0016939159366776667
+              ],
+              "utilization": [
+                0.19544985034895035,
+                0.29919299498846336
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.027811911518853212,
+                0.09409101561186593
+              ],
+              "capacity": [
+                -0.006243867597683422,
+                0.025609052570525922
+              ],
+              "utilization": [
+                0.002369801311138276,
+                0.09528701253119874
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.23854765560524907,
+                0.3771421420068081
+              ],
+              "capacity": [
+                -0.11714547353625322,
+                0.0205712869646377
+              ],
+              "utilization": [
+                0.2179941988026379,
+                0.46167123981702013
+              ]
+            },
+            "composition": [
+              -0.00457335873747656,
+              0.02078230046397727
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.04190061950167589,
+              -0.005057077227832375
+            ],
+            "mica": [
+              -0.03277088884164604,
+              -0.009883583713969513
+            ],
+            "salt": [
+              -0.0007195266057216997,
+              0.014516868655942044
+            ],
+            "total": [
+              -0.08082321225411246,
+              -0.005163947508833002
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.15936719343631145,
+                0.15976132426719228
+              ],
+              "capacity": [
+                -0.034349118784015316,
+                0.0012099530626613363
+              ],
+              "utilization": [
+                0.15828689759047324,
+                0.1939855904261741
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2343802507329862,
+                0.23485852920964442
+              ],
+              "capacity": [
+                -0.0045035284461384965,
+                0.01565916767643363
+              ],
+              "utilization": [
+                0.21880824469576904,
+                0.23925714514109833
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.04999298360876872,
+                0.050281279379575175
+              ],
+              "capacity": [
+                -0.006651122239027228,
+                0.007275050131345103
+              ],
+              "utilization": [
+                0.0428592331788762,
+                0.05682909764904689
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.4438968740705059,
+                0.4447122899798942
+              ],
+              "capacity": [
+                -0.044162394528077395,
+                0.025897708757862695
+              ],
+              "utilization": [
+                0.41802213852501324,
+                0.48887468440797444
+              ]
+            },
+            "composition": [
+              -0.00829573090377706,
+              0.005349362928897033
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.13897792460480995,
+                0.18645171776442404
+              ],
+              "capacity": [
+                -0.062017438706266574,
+                0.03405895971964752
+              ],
+              "utilization": [
+                0.13519532442572002,
+                0.22009176426026195
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1974325394648751,
+                0.2768036983951149
+              ],
+              "capacity": [
+                -0.022890994535619078,
+                0.023949318037507453
+              ],
+              "utilization": [
+                0.1862609539620993,
+                0.28181993630631125
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.002284484388669238,
+                0.07603791104558044
+              ],
+              "capacity": [
+                -0.010736222487821802,
+                0.01438342624797223
+              ],
+              "utilization": [
+                -0.016522319879585214,
+                0.08571241096096359
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.3961235204696243,
+                0.5180538468401469
+              ],
+              "capacity": [
+                -0.08105604089926806,
+                0.04122428609669117
+              ],
+              "utilization": [
+                0.3594518613478276,
+                0.5758080474395698
+              ]
+            },
+            "composition": [
+              -0.011377921200067797,
+              0.01710672521946996
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.0342666129249657,
+              0.0011357471203490104
+            ],
+            "mica": [
+              -0.004435880064721764,
+              0.015599709072323152
+            ],
+            "salt": [
+              -0.006586940270398297,
+              0.007197516486854575
+            ],
+            "total": [
+              -0.04397304732914708,
+              0.025706292069776933
+            ]
+          }
+        }
+      }
+    },
+    "3px_0.12pt": {
+      "average": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.09047766593289971,
+                0.09081048808636615
+              ],
+              "capacity": [
+                -0.05540484466748469,
+                -0.000945765402608209
+              ],
+              "utilization": [
+                0.0916268390431454,
+                0.1460073757644638
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.28016662159941536,
+                0.28067875639836615
+              ],
+              "capacity": [
+                -0.036030711155678574,
+                0.004742940261036924
+              ],
+              "utilization": [
+                0.27559129153226075,
+                0.3166380277121074
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.0926840240137634,
+                0.09300244561110713
+              ],
+              "capacity": [
+                -0.012279316471053786,
+                0.014750197444753654
+              ],
+              "utilization": [
+                0.07815630317413313,
+                0.10507218404223016
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.463492398897561,
+                0.46430815842280676
+              ],
+              "capacity": [
+                -0.05924878809380832,
+                -0.02233498820106607
+              ],
+              "utilization": [
+                0.4858273871986276,
+                0.5235569464166127
+              ]
+            },
+            "composition": [
+              -0.00955507804946637,
+              0.017982931436488676
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.052119559436678176,
+                0.1290009421746231
+              ],
+              "capacity": [
+                -0.09137527678051507,
+                0.01617950604636604
+              ],
+              "utilization": [
+                0.045644204436152754,
+                0.20014860797181022
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.24712444268648429,
+                0.3195924736538111
+              ],
+              "capacity": [
+                -0.04913760830667799,
+                0.018600486241049274
+              ],
+              "utilization": [
+                0.2413292967079447,
+                0.3569134113040632
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.05726970019667431,
+                0.11408443748420924
+              ],
+              "capacity": [
+                -0.020889234539524928,
+                0.023227628596119047
+              ],
+              "utilization": [
+                0.03427902309361368,
+                0.12685479886030807
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.408801069919116,
+                0.5363984118212642
+              ],
+              "capacity": [
+                -0.10290736800599457,
+                -0.005311025142492773
+              ],
+              "utilization": [
+                0.42729513665361063,
+                0.5968462998259004
+              ]
+            },
+            "composition": [
+              -0.012676221187491425,
+              0.023745431663272667
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.05526149921441516,
+              -0.0010713799075480993
+            ],
+            "mica": [
+              -0.03593656176977536,
+              0.004639544895122056
+            ],
+            "salt": [
+              -0.012168493527818158,
+              0.014632143878362076
+            ],
+            "total": [
+              -0.059222405479165734,
+              -0.02235728340562192
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.17276724041336922,
+                0.17314876134205634
+              ],
+              "capacity": [
+                -0.02554556961453013,
+                0.025415907618664968
+              ],
+              "utilization": [
+                0.14751346743323823,
+                0.1984949737721226
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2167510122038503,
+                0.21719621342808007
+              ],
+              "capacity": [
+                -0.014358348302654018,
+                0.023661561765960258
+              ],
+              "utilization": [
+                0.1931787679946987,
+                0.23138970716792748
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.02646764595257753,
+                0.0267232195421254
+              ],
+              "capacity": [
+                -0.010456107860441773,
+                0.015749247095995424
+              ],
+              "utilization": [
+                0.01093392031396608,
+                0.03697759770061976
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.416136601587513,
+                0.41689106037219054
+              ],
+              "capacity": [
+                -0.020395824317937572,
+                0.016670816043299997
+              ],
+              "utilization": [
+                0.3994805738454823,
+                0.4372868845901254
+              ]
+            },
+            "composition": [
+              -0.01166585919313054,
+              0.013098069450439538
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.1468406986915078,
+                0.2010658242457445
+              ],
+              "capacity": [
+                -0.0524097190714538,
+                0.04885366162125906
+              ],
+              "utilization": [
+                0.11802653103595556,
+                0.2532652586356105
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.18599772168117876,
+                0.3359786665049342
+              ],
+              "capacity": [
+                -0.027093258864888992,
+                0.029951832377942352
+              ],
+              "utilization": [
+                0.16240477603823703,
+                0.35562716220616963
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.011495005124575132,
+                0.09066580829726355
+              ],
+              "capacity": [
+                -0.01986523087818703,
+                0.022258593217954085
+              ],
+              "utilization": [
+                -0.03102261234983197,
+                0.11032031624004
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.36019371313884335,
+                0.6275281876913366
+              ],
+              "capacity": [
+                -0.048536353100881544,
+                0.026324217171051767
+              ],
+              "utilization": [
+                0.3351164152130326,
+                0.6760645406922176
+              ]
+            },
+            "composition": [
+              -0.016200469067460203,
+              0.02040225935815759
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.025427567293599806,
+              0.02524978700267648
+            ],
+            "mica": [
+              -0.014247363686078054,
+              0.023558595020735106
+            ],
+            "salt": [
+              -0.010350747664454228,
+              0.01563397774140338
+            ],
+            "total": [
+              -0.02029962975449059,
+              0.01665975270234391
+            ]
+          }
+        }
+      },
+      "last": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.0017398219681352017,
+                0.002013433641589806
+              ],
+              "capacity": [
+                -0.05326642404043211,
+                0.006505633280964058
+              ],
+              "utilization": [
+                -0.004534675668023032,
+                0.055076394411703936
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.22650047700310239,
+                0.22699959515544224
+              ],
+              "capacity": [
+                -0.052807599294424426,
+                -0.0047172926776141814
+              ],
+              "utilization": [
+                0.23143230307439558,
+                0.2797330262204541
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.08178387628482657,
+                0.08211716314394871
+              ],
+              "capacity": [
+                -0.012112451700953939,
+                0.01825843457124119
+              ],
+              "utilization": [
+                0.06377372942456994,
+                0.09399731760179787
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.31022241986272653,
+                0.31095317040250076
+              ],
+              "capacity": [
+                -0.06615868555409707,
+                -0.02437637315615161
+              ],
+              "utilization": [
+                0.3345987931188771,
+                0.3771118558565954
+              ]
+            },
+            "composition": [
+              -0.007499225193583312,
+              0.020023300161547415
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                -0.035150802792856886,
+                0.054009733151478986
+              ],
+              "capacity": [
+                -0.0790777595018518,
+                0.03319512421561052
+              ],
+              "utilization": [
+                -0.048801668740786466,
+                0.13286902864605202
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1798690409222122,
+                0.26475572547348025
+              ],
+              "capacity": [
+                -0.05909725450467226,
+                0.006871154034614086
+              ],
+              "utilization": [
+                0.18674938262641058,
+                0.32096299900185693
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.027811911518853212,
+                0.09409101561186593
+              ],
+              "capacity": [
+                -0.019098226543961885,
+                0.03162584039832035
+              ],
+              "utilization": [
+                -0.0035731439090309143,
+                0.10737883682458102
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.23854765560524907,
+                0.3771421420068081
+              ],
+              "capacity": [
+                -0.10212794460860913,
+                -0.0028627824146211997
+              ],
+              "utilization": [
+                0.24141043811987006,
+                0.4453316605413266
+              ]
+            },
+            "composition": [
+              -0.010034098820482795,
+              0.026717066637363472
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.053091818209666186,
+              0.006375905299696151
+            ],
+            "mica": [
+              -0.05268744887150743,
+              -0.004834973080307913
+            ],
+            "salt": [
+              -0.01198472508520886,
+              0.018133142716335073
+            ],
+            "total": [
+              -0.06612791220009372,
+              -0.024435633899752483
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.15936719343631145,
+                0.15976132426719228
+              ],
+              "capacity": [
+                -0.046006898306383506,
+                0.011054437390127231
+              ],
+              "utilization": [
+                0.14848214629242812,
+                0.20554675895179567
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2343802507329862,
+                0.23485852920964442
+              ],
+              "capacity": [
+                -0.013380540166590524,
+                0.029128061812616207
+              ],
+              "utilization": [
+                0.20538792632236422,
+                0.24809042460432576
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.04999298360876872,
+                0.050281279379575175
+              ],
+              "capacity": [
+                -0.014331725931257507,
+                0.014310285983127804
+              ],
+              "utilization": [
+                0.03591326167529147,
+                0.06439494206659208
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.4438968740705059,
+                0.4447122899798942
+              ],
+              "capacity": [
+                -0.03189459691457924,
+                0.009532317601497153
+              ],
+              "utilization": [
+                0.43437301241365445,
+                0.476606886794475
+              ]
+            },
+            "composition": [
+              -0.015129653614974228,
+              0.011094479335608793
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.13897792460480995,
+                0.18645171776442404
+              ],
+              "capacity": [
+                -0.07584668476957417,
+                0.042604224181172184
+              ],
+              "utilization": [
+                0.12298854090553639,
+                0.2324729272019043
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1974325394648751,
+                0.2768036983951149
+              ],
+              "capacity": [
+                -0.031237104428160006,
+                0.038171236830931474
+              ],
+              "utilization": [
+                0.17148221283269527,
+                0.2928500454011625
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.002284484388669238,
+                0.07603791104558044
+              ],
+              "capacity": [
+                -0.018996136917414926,
+                0.019970229532245476
+              ],
+              "utilization": [
+                -0.02115592630204083,
+                0.0947892780143218
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.3961235204696243,
+                0.5180538468401469
+              ],
+              "capacity": [
+                -0.06454935877997472,
+                0.021057916795753612
+              ],
+              "utilization": [
+                0.382259793250295,
+                0.5620019367677754
+              ]
+            },
+            "composition": [
+              -0.017873895501618393,
+              0.021851365541848914
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.04587084785662838,
+              0.010884073665283664
+            ],
+            "mica": [
+              -0.013264939258969256,
+              0.029001915387377397
+            ],
+            "salt": [
+              -0.014217619132520808,
+              0.014186765582642223
+            ],
+            "total": [
+              -0.031801567872965245,
+              0.009524010123991736
+            ]
+          }
+        }
+      }
+    },
+    "3px_0.50pt": {
+      "average": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.09047766593289971,
+                0.09081048808636615
+              ],
+              "capacity": [
+                -0.055948374262306484,
+                0.0001274003044364948
+              ],
+              "utilization": [
+                0.09056849118415013,
+                0.14654055615298409
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.28016662159941536,
+                0.28067875639836615
+              ],
+              "capacity": [
+                -0.03724481528754719,
+                0.005667988070273481
+              ],
+              "utilization": [
+                0.2746670216330296,
+                0.31784245856361204
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.0926840240137634,
+                0.09300244561110713
+              ],
+              "capacity": [
+                -0.012279316471053786,
+                0.014750197444753654
+              ],
+              "utilization": [
+                0.07815630317413313,
+                0.10507218404223016
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.463492398897561,
+                0.46430815842280676
+              ],
+              "capacity": [
+                -0.10550540334112408,
+                0.015213648011815212
+              ],
+              "utilization": [
+                0.4482922465751702,
+                0.5698135616639307
+              ]
+            },
+            "composition": [
+              -0.01011597059393658,
+              0.018719801644635256
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.052119559436678176,
+                0.1290009421746231
+              ],
+              "capacity": [
+                -0.09202590636610461,
+                0.018577273982991988
+              ],
+              "utilization": [
+                0.04444569087267346,
+                0.20070932776712586
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.24712444268648429,
+                0.3195924736538111
+              ],
+              "capacity": [
+                -0.051000186718007656,
+                0.018709907680953927
+              ],
+              "utilization": [
+                0.2400244719702499,
+                0.3581211005325183
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.05726970019667431,
+                0.11408443748420924
+              ],
+              "capacity": [
+                -0.020889234539524928,
+                0.023227628596119047
+              ],
+              "utilization": [
+                0.03427902309361368,
+                0.12685479886030807
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.408801069919116,
+                0.5363984118212642
+              ],
+              "capacity": [
+                -0.15371597601801762,
+                0.038242153280150674
+              ],
+              "utilization": [
+                0.38690074687881365,
+                0.6462083296848479
+              ]
+            },
+            "composition": [
+              -0.013099819254560677,
+              0.02479998685429463
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.05581189914779064,
+              9.664134216159284e-06
+            ],
+            "mica": [
+              -0.03716676616089788,
+              0.005570589610267453
+            ],
+            "salt": [
+              -0.012168493527818158,
+              0.014632143878362076
+            ],
+            "total": [
+              -0.10536812691935472,
+              0.014944784257469066
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.17276724041336922,
+                0.17314876134205634
+              ],
+              "capacity": [
+                -0.025838485340224975,
+                0.028738814275098258
+              ],
+              "utilization": [
+                0.14425654056202888,
+                0.19878444573507023
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2167510122038503,
+                0.21719621342808007
+              ],
+              "capacity": [
+                -0.014968655726877977,
+                0.027952961219291837
+              ],
+              "utilization": [
+                0.1888911286596469,
+                0.23198779048629203
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.02646764595257753,
+                0.0267232195421254
+              ],
+              "capacity": [
+                -0.010456107860441773,
+                0.015749247095995424
+              ],
+              "utilization": [
+                0.01093392031396608,
+                0.03697759770061976
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.416136601587513,
+                0.41689106037219054
+              ],
+              "capacity": [
+                -0.05155344064091722,
+                0.06368751470920994
+              ],
+              "utilization": [
+                0.3525055823404619,
+                0.46844450091310724
+              ]
+            },
+            "composition": [
+              -0.013270424360002343,
+              0.013821208658489483
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.1468406986915078,
+                0.2010658242457445
+              ],
+              "capacity": [
+                -0.05276287957584662,
+                0.05110516738777043
+              ],
+              "utilization": [
+                0.11449079368629672,
+                0.25361417799946584
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.18599772168117876,
+                0.3359786665049342
+              ],
+              "capacity": [
+                -0.027582551195508793,
+                0.034379278104647915
+              ],
+              "utilization": [
+                0.1578135425757348,
+                0.3563502024999629
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.011495005124575132,
+                0.09066580829726355
+              ],
+              "capacity": [
+                -0.01986523087818703,
+                0.022258593217954085
+              ],
+              "utilization": [
+                -0.03102261234983197,
+                0.11032031624004
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.36019371313884335,
+                0.6275281876913366
+              ],
+              "capacity": [
+                -0.0892055872196099,
+                0.07668690951428804
+              ],
+              "utilization": [
+                0.28357445794176955,
+                0.7167337748109452
+              ]
+            },
+            "composition": [
+              -0.01716195810932554,
+              0.020939570739328405
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.025722377963984813,
+              0.02861419626530192
+            ],
+            "mica": [
+              -0.014869884843292845,
+              0.027888007224897073
+            ],
+            "salt": [
+              -0.010350747664454228,
+              0.01563397774140338
+            ],
+            "total": [
+              -0.051296270029459815,
+              0.06353991021955407
+            ]
+          }
+        }
+      },
+      "last": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.0017398219681352017,
+                0.002013433641589806
+              ],
+              "capacity": [
+                -0.055062851208250725,
+                0.007123856287223599
+              ],
+              "utilization": [
+                -0.005144085477630859,
+                0.05683788072476574
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.22650047700310239,
+                0.22699959515544224
+              ],
+              "capacity": [
+                -0.05550707950845092,
+                -0.00437813385282262
+              ],
+              "utilization": [
+                0.23109297786357938,
+                0.2824238639069795
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.08178387628482657,
+                0.08211716314394871
+              ],
+              "capacity": [
+                -0.012112451700953939,
+                0.01825843457124119
+              ],
+              "utilization": [
+                0.06377372942456994,
+                0.09399731760179787
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.31022241986272653,
+                0.31095317040250076
+              ],
+              "capacity": [
+                -0.12182427238469959,
+                0.015542221394231335
+              ],
+              "utilization": [
+                0.2946939856259156,
+                0.4327774426871996
+              ]
+            },
+            "composition": [
+              -0.008005072872692684,
+              0.021190373725429913
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                -0.035150802792856886,
+                0.054009733151478986
+              ],
+              "capacity": [
+                -0.08113813143340379,
+                0.03456384128578625
+              ],
+              "utilization": [
+                -0.04947212753080054,
+                0.13488942464923226
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1798690409222122,
+                0.26475572547348025
+              ],
+              "capacity": [
+                -0.061744147840353314,
+                0.0068713351068919225
+              ],
+              "utilization": [
+                0.18614111348074172,
+                0.3238587165356136
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.027811911518853212,
+                0.09409101561186593
+              ],
+              "capacity": [
+                -0.019098226543961885,
+                0.03162584039832035
+              ],
+              "utilization": [
+                -0.0035731439090309143,
+                0.10737883682458102
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.23854765560524907,
+                0.3771421420068081
+              ],
+              "capacity": [
+                -0.15885407716704758,
+                0.04437152125955078
+              ],
+              "utilization": [
+                0.19421459324410037,
+                0.5064762166212717
+              ]
+            },
+            "composition": [
+              -0.010654543508762944,
+              0.027162499105514815
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.054911647317757946,
+              0.006998514906968723
+            ],
+            "mica": [
+              -0.05541385775083363,
+              -0.004493638302018039
+            ],
+            "salt": [
+              -0.01198472508520886,
+              0.018133142716335073
+            ],
+            "total": [
+              -0.12167598238171375,
+              0.015224810668876399
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.15936719343631145,
+                0.15976132426719228
+              ],
+              "capacity": [
+                -0.04628389892045812,
+                0.014688325354268382
+              ],
+              "utilization": [
+                0.14491597683545696,
+                0.20582094507446666
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2343802507329862,
+                0.23485852920964442
+              ],
+              "capacity": [
+                -0.014757993493273882,
+                0.03376339012630248
+              ],
+              "utilization": [
+                0.20075682016581775,
+                0.24946172996806373
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.04999298360876872,
+                0.050281279379575175
+              ],
+              "capacity": [
+                -0.014331725931257507,
+                0.014310285983127804
+              ],
+              "utilization": [
+                0.03591326167529147,
+                0.06439494206659208
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.4438968740705059,
+                0.4447122899798942
+              ],
+              "capacity": [
+                -0.07131830496077214,
+                0.056918674529005855
+              ],
+              "utilization": [
+                0.387028690560248,
+                0.5160305948406692
+              ]
+            },
+            "composition": [
+              -0.01673185600898722,
+              0.01199144925873712
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.13897792460480995,
+                0.18645171776442404
+              ],
+              "capacity": [
+                -0.07616871188343982,
+                0.04488439322854516
+              ],
+              "utilization": [
+                0.11924346999071002,
+                0.2327692360555206
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1974325394648751,
+                0.2768036983951149
+              ],
+              "capacity": [
+                -0.03182674101766947,
+                0.042221185830107685
+              ],
+              "utilization": [
+                0.16640558699237754,
+                0.29429398245306937
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.002284484388669238,
+                0.07603791104558044
+              ],
+              "capacity": [
+                -0.018996136917414926,
+                0.019970229532245476
+              ],
+              "utilization": [
+                -0.02115592630204083,
+                0.0947892780143218
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.3961235204696243,
+                0.5180538468401469
+              ],
+              "capacity": [
+                -0.10923624127747343,
+                0.07006643310735818
+              ],
+              "utilization": [
+                0.33063515926502984,
+                0.6071173601490663
+              ]
+            },
+            "composition": [
+              -0.019559772086092428,
+              0.022349201728808103
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.04614941294450395,
+              0.014558831344701277
+            ],
+            "mica": [
+              -0.014663962251525222,
+              0.033676616944246236
+            ],
+            "salt": [
+              -0.014217619132520808,
+              0.014186765582642223
+            ],
+            "total": [
+              -0.07109196833668088,
+              0.05671343411865069
+            ]
+          }
+        }
+      }
+    },
+    "5px_0.12pt": {
+      "average": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.09047766593289971,
+                0.09081048808636615
+              ],
+              "capacity": [
+                -0.05540484466748469,
+                -0.000945765402608209
+              ],
+              "utilization": [
+                0.0916268390431454,
+                0.1460073757644638
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.28016662159941536,
+                0.28067875639836615
+              ],
+              "capacity": [
+                -0.03852209857878553,
+                0.005575324169260571
+              ],
+              "utilization": [
+                0.27477092591106206,
+                0.31912378493442073
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.0926840240137634,
+                0.09300244561110713
+              ],
+              "capacity": [
+                -0.012279316471053786,
+                0.014750197444753654
+              ],
+              "utilization": [
+                0.07815630317413313,
+                0.10507218404223016
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.463492398897561,
+                0.46430815842280676
+              ],
+              "capacity": [
+                -0.05924878809380832,
+                -0.02233498820106607
+              ],
+              "utilization": [
+                0.4858273871986276,
+                0.5235569464166127
+              ]
+            },
+            "composition": [
+              -0.009949226185838473,
+              0.01888606299905103
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.052119559436678176,
+                0.1290009421746231
+              ],
+              "capacity": [
+                -0.09137527678051507,
+                0.01617950604636604
+              ],
+              "utilization": [
+                0.045644204436152754,
+                0.20014860797181022
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.24712444268648429,
+                0.3195924736538111
+              ],
+              "capacity": [
+                -0.051214187709416034,
+                0.019607899343957114
+              ],
+              "utilization": [
+                0.2404592200915806,
+                0.35960128814165776
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.05726970019667431,
+                0.11408443748420924
+              ],
+              "capacity": [
+                -0.020889234539524928,
+                0.023227628596119047
+              ],
+              "utilization": [
+                0.03427902309361368,
+                0.12685479886030807
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.408801069919116,
+                0.5363984118212642
+              ],
+              "capacity": [
+                -0.10290736800599457,
+                -0.005311025142492773
+              ],
+              "utilization": [
+                0.42729513665361063,
+                0.5968462998259004
+              ]
+            },
+            "composition": [
+              -0.013123543551353594,
+              0.024732420950706692
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.05526149921441516,
+              -0.0010713799075480993
+            ],
+            "mica": [
+              -0.03838655849285663,
+              0.005467880462206948
+            ],
+            "salt": [
+              -0.012168493527818158,
+              0.014632143878362076
+            ],
+            "total": [
+              -0.059222405479165734,
+              -0.02235728340562192
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.17276724041336922,
+                0.17314876134205634
+              ],
+              "capacity": [
+                -0.02554556961453013,
+                0.025415907618664968
+              ],
+              "utilization": [
+                0.14751346743323823,
+                0.1984949737721226
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2167510122038503,
+                0.21719621342808007
+              ],
+              "capacity": [
+                -0.01440019959834764,
+                0.026330652537355847
+              ],
+              "utilization": [
+                0.19052690184157162,
+                0.2314288087182817
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.02646764595257753,
+                0.0267232195421254
+              ],
+              "capacity": [
+                -0.010456107860441773,
+                0.015749247095995424
+              ],
+              "utilization": [
+                0.01093392031396608,
+                0.03697759770061976
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.416136601587513,
+                0.41689106037219054
+              ],
+              "capacity": [
+                -0.020395824317937572,
+                0.016670816043299997
+              ],
+              "utilization": [
+                0.3994805738454823,
+                0.4372868845901254
+              ]
+            },
+            "composition": [
+              -0.012579376817561687,
+              0.013121765795384986
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.1468406986915078,
+                0.2010658242457445
+              ],
+              "capacity": [
+                -0.0524097190714538,
+                0.04885366162125906
+              ],
+              "utilization": [
+                0.11802653103595556,
+                0.2532652586356105
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.18599772168117876,
+                0.3359786665049342
+              ],
+              "capacity": [
+                -0.027142111364491225,
+                0.032173030475767375
+              ],
+              "utilization": [
+                0.15957911366789512,
+                0.35624577423031506
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.011495005124575132,
+                0.09066580829726355
+              ],
+              "capacity": [
+                -0.01986523087818703,
+                0.022258593217954085
+              ],
+              "utilization": [
+                -0.03102261234983197,
+                0.11032031624004
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.36019371313884335,
+                0.6275281876913366
+              ],
+              "capacity": [
+                -0.048536353100881544,
+                0.026324217171051767
+              ],
+              "utilization": [
+                0.3351164152130326,
+                0.6760645406922176
+              ]
+            },
+            "composition": [
+              -0.017149944263030938,
+              0.020429255708238205
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.025427567293599806,
+              0.02524978700267648
+            ],
+            "mica": [
+              -0.014286859922650512,
+              0.026207704841536797
+            ],
+            "salt": [
+              -0.010350747664454228,
+              0.01563397774140338
+            ],
+            "total": [
+              -0.02029962975449059,
+              0.01665975270234391
+            ]
+          }
+        }
+      },
+      "last": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.0017398219681352017,
+                0.002013433641589806
+              ],
+              "capacity": [
+                -0.05326642404043211,
+                0.006505633280964058
+              ],
+              "utilization": [
+                -0.004534675668023032,
+                0.055076394411703936
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.22650047700310239,
+                0.22699959515544224
+              ],
+              "capacity": [
+                -0.05564171474935297,
+                -0.004192089039834804
+              ],
+              "utilization": [
+                0.2309197804660465,
+                0.2825521843218136
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.08178387628482657,
+                0.08211716314394871
+              ],
+              "capacity": [
+                -0.012112451700953939,
+                0.01825843457124119
+              ],
+              "utilization": [
+                0.06377372942456994,
+                0.09399731760179787
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.31022241986272653,
+                0.31095317040250076
+              ],
+              "capacity": [
+                -0.06615868555409707,
+                -0.02437637315615161
+              ],
+              "utilization": [
+                0.3345987931188771,
+                0.3771118558565954
+              ]
+            },
+            "composition": [
+              -0.007763131333741412,
+              0.020994679235038505
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                -0.035150802792856886,
+                0.054009733151478986
+              ],
+              "capacity": [
+                -0.0790777595018518,
+                0.03319512421561052
+              ],
+              "utilization": [
+                -0.048801668740786466,
+                0.13286902864605202
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1798690409222122,
+                0.26475572547348025
+              ],
+              "capacity": [
+                -0.06164368158242437,
+                0.007417731091947857
+              ],
+              "utilization": [
+                0.1861637060268992,
+                0.3240154964428654
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.027811911518853212,
+                0.09409101561186593
+              ],
+              "capacity": [
+                -0.019098226543961885,
+                0.03162584039832035
+              ],
+              "utilization": [
+                -0.0035731439090309143,
+                0.10737883682458102
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.23854765560524907,
+                0.3771421420068081
+              ],
+              "capacity": [
+                -0.10212794460860913,
+                -0.0028627824146211997
+              ],
+              "utilization": [
+                0.24141043811987006,
+                0.4453316605413266
+              ]
+            },
+            "composition": [
+              -0.010327581997463245,
+              0.02753797763244219
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.053091818209666186,
+              0.006375905299696151
+            ],
+            "mica": [
+              -0.05547925017485396,
+              -0.004313971336663783
+            ],
+            "salt": [
+              -0.01198472508520886,
+              0.018133142716335073
+            ],
+            "total": [
+              -0.06612791220009372,
+              -0.024435633899752483
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.15936719343631145,
+                0.15976132426719228
+              ],
+              "capacity": [
+                -0.046006898306383506,
+                0.011054437390127231
+              ],
+              "utilization": [
+                0.14848214629242812,
+                0.20554675895179567
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2343802507329862,
+                0.23485852920964442
+              ],
+              "capacity": [
+                -0.013763935732608862,
+                0.03046960421514128
+              ],
+              "utilization": [
+                0.2040661363655087,
+                0.2484714057163512
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.04999298360876872,
+                0.050281279379575175
+              ],
+              "capacity": [
+                -0.014331725931257507,
+                0.014310285983127804
+              ],
+              "utilization": [
+                0.03591326167529147,
+                0.06439494206659208
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.4438968740705059,
+                0.4447122899798942
+              ],
+              "capacity": [
+                -0.03189459691457924,
+                0.009532317601497153
+              ],
+              "utilization": [
+                0.43437301241365445,
+                0.476606886794475
+              ]
+            },
+            "composition": [
+              -0.015551541291058577,
+              0.01121849748978482
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.13897792460480995,
+                0.18645171776442404
+              ],
+              "capacity": [
+                -0.07584668476957417,
+                0.042604224181172184
+              ],
+              "utilization": [
+                0.12298854090553639,
+                0.2324729272019043
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1974325394648751,
+                0.2768036983951149
+              ],
+              "capacity": [
+                -0.0317566903165109,
+                0.03983493994080034
+              ],
+              "utilization": [
+                0.1695539449162763,
+                0.2936039860582797
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.002284484388669238,
+                0.07603791104558044
+              ],
+              "capacity": [
+                -0.018996136917414926,
+                0.019970229532245476
+              ],
+              "utilization": [
+                -0.02115592630204083,
+                0.0947892780143218
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.3961235204696243,
+                0.5180538468401469
+              ],
+              "capacity": [
+                -0.06454935877997472,
+                0.021057916795753612
+              ],
+              "utilization": [
+                0.382259793250295,
+                0.5620019367677754
+              ]
+            },
+            "composition": [
+              -0.01836009583597751,
+              0.022021976565531707
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.04587084785662838,
+              0.010884073665283664
+            ],
+            "mica": [
+              -0.013638319621996388,
+              0.03033311137791204
+            ],
+            "salt": [
+              -0.014217619132520808,
+              0.014186765582642223
+            ],
+            "total": [
+              -0.031801567872965245,
+              0.009524010123991736
+            ]
+          }
+        }
+      }
+    },
+    "5px_0.50pt": {
+      "average": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.09047766593289971,
+                0.09081048808636615
+              ],
+              "capacity": [
+                -0.055948374262306484,
+                0.0001274003044364948
+              ],
+              "utilization": [
+                0.09056849118415013,
+                0.14654055615298409
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.28016662159941536,
+                0.28067875639836615
+              ],
+              "capacity": [
+                -0.044927684246664,
+                0.0072994527869236
+              ],
+              "utilization": [
+                0.2730660581617368,
+                0.3254043868042991
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.0926840240137634,
+                0.09300244561110713
+              ],
+              "capacity": [
+                -0.012279316471053786,
+                0.014750197444753654
+              ],
+              "utilization": [
+                0.07815630317413313,
+                0.10507218404223016
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.463492398897561,
+                0.46430815842280676
+              ],
+              "capacity": [
+                -0.10595720122120351,
+                0.015405502430067648
+              ],
+              "utilization": [
+                0.4481005623454534,
+                0.5702653595440104
+              ]
+            },
+            "composition": [
+              -0.010900646215268598,
+              0.02160376439898916
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.052119559436678176,
+                0.1290009421746231
+              ],
+              "capacity": [
+                -0.09202590636610461,
+                0.018577273982991988
+              ],
+              "utilization": [
+                0.04444569087267346,
+                0.20070932776712586
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.24712444268648429,
+                0.3195924736538111
+              ],
+              "capacity": [
+                -0.05798528626474637,
+                0.020150031761480804
+              ],
+              "utilization": [
+                0.2377667371162891,
+                0.36598670451151666
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.05726970019667431,
+                0.11408443748420924
+              ],
+              "capacity": [
+                -0.020889234539524928,
+                0.023227628596119047
+              ],
+              "utilization": [
+                0.03427902309361368,
+                0.12685479886030807
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.408801069919116,
+                0.5363984118212642
+              ],
+              "capacity": [
+                -0.15426109517503528,
+                0.03846259704943333
+              ],
+              "utilization": [
+                0.38668049417808675,
+                0.6466972263212365
+              ]
+            },
+            "composition": [
+              -0.013904598389973566,
+              0.02812954248775017
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.05581189914779064,
+              9.664134216159284e-06
+            ],
+            "mica": [
+              -0.04480174879681049,
+              0.007190726453187941
+            ],
+            "salt": [
+              -0.012168493527818158,
+              0.014632143878362076
+            ],
+            "total": [
+              -0.10582785389433182,
+              0.015141476317861531
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.17276724041336922,
+                0.17314876134205634
+              ],
+              "capacity": [
+                -0.025838485340224975,
+                0.028738814275098258
+              ],
+              "utilization": [
+                0.14425654056202888,
+                0.19878444573507023
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2167510122038503,
+                0.21719621342808007
+              ],
+              "capacity": [
+                -0.016421221021249603,
+                0.03571884228853549
+              ],
+              "utilization": [
+                0.18125337633978497,
+                0.23342145795798394
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.02646764595257753,
+                0.0267232195421254
+              ],
+              "capacity": [
+                -0.010456107860441773,
+                0.015749247095995424
+              ],
+              "utilization": [
+                0.01093392031396608,
+                0.03697759770061976
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.416136601587513,
+                0.41689106037219054
+              ],
+              "capacity": [
+                -0.05167149262836714,
+                0.06439930267460035
+              ],
+              "utilization": [
+                0.35179442578170045,
+                0.46856255290055715
+              ]
+            },
+            "composition": [
+              -0.0160388085799384,
+              0.014314366179792641
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.1468406986915078,
+                0.2010658242457445
+              ],
+              "capacity": [
+                -0.05276287957584662,
+                0.05110516738777043
+              ],
+              "utilization": [
+                0.11449079368629672,
+                0.25361417799946584
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.18599772168117876,
+                0.3359786665049342
+              ],
+              "capacity": [
+                -0.02905290052730446,
+                0.04185576102652394
+              ],
+              "utilization": [
+                0.14967496624670149,
+                0.3598720874734952
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.011495005124575132,
+                0.09066580829726355
+              ],
+              "capacity": [
+                -0.01986523087818703,
+                0.022258593217954085
+              ],
+              "utilization": [
+                -0.03102261234983197,
+                0.11032031624004
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.36019371313884335,
+                0.6275281876913366
+              ],
+              "capacity": [
+                -0.08934703166868915,
+                0.07751047658951836
+              ],
+              "utilization": [
+                0.28275161742842797,
+                0.7168752192600238
+              ]
+            },
+            "composition": [
+              -0.019643878334462364,
+              0.021363258896608252
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.025722377963984813,
+              0.02861419626530192
+            ],
+            "mica": [
+              -0.016312968097023827,
+              0.03559835386061946
+            ],
+            "salt": [
+              -0.010350747664454228,
+              0.01563397774140338
+            ],
+            "total": [
+              -0.05141559461142012,
+              0.06427553932644556
+            ]
+          }
+        }
+      },
+      "last": {
+        "now": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.0017398219681352017,
+                0.002013433641589806
+              ],
+              "capacity": [
+                -0.055062851208250725,
+                0.007123856287223599
+              ],
+              "utilization": [
+                -0.005144085477630859,
+                0.05683788072476574
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.22650047700310239,
+                0.22699959515544224
+              ],
+              "capacity": [
+                -0.06456814251100233,
+                -0.0034683176209195626
+              ],
+              "utilization": [
+                0.23019968321778808,
+                0.29133041721712843
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.08178387628482657,
+                0.08211716314394871
+              ],
+              "capacity": [
+                -0.012112451700953939,
+                0.01825843457124119
+              ],
+              "utilization": [
+                0.06377372942456994,
+                0.09399731760179787
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.31022241986272653,
+                0.31095317040250076
+              ],
+              "capacity": [
+                -0.12213618876967505,
+                0.015758090842245973
+              ],
+              "utilization": [
+                0.29447830766947924,
+                0.4330893590721756
+              ]
+            },
+            "composition": [
+              -0.008425424378005307,
+              0.024380016313840958
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                -0.035150802792856886,
+                0.054009733151478986
+              ],
+              "capacity": [
+                -0.08113813143340379,
+                0.03456384128578625
+              ],
+              "utilization": [
+                -0.04947212753080054,
+                0.13488942464923226
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1798690409222122,
+                0.26475572547348025
+              ],
+              "capacity": [
+                -0.07095028321358798,
+                0.007557268775005188
+              ],
+              "utilization": [
+                0.18473838012349686,
+                0.33344502994172637
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.027811911518853212,
+                0.09409101561186593
+              ],
+              "capacity": [
+                -0.019098226543961885,
+                0.03162584039832035
+              ],
+              "utilization": [
+                -0.0035731439090309143,
+                0.10737883682458102
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.23854765560524907,
+                0.3771421420068081
+              ],
+              "capacity": [
+                -0.15920724551344095,
+                0.04466302905010956
+              ],
+              "utilization": [
+                0.19392333811649104,
+                0.5068142191839212
+              ]
+            },
+            "composition": [
+              -0.011221452686046685,
+              0.028903269094790983
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.054911647317757946,
+              0.006998514906968723
+            ],
+            "mica": [
+              -0.06441033703960652,
+              -0.0035890685951975327
+            ],
+            "salt": [
+              -0.01198472508520886,
+              0.018133142716335073
+            ],
+            "total": [
+              -0.12200234188727041,
+              0.015441971462444267
+            ]
+          }
+        },
+        "lag": {
+          "full": {
+            "sc": {
+              "quantity": [
+                0.15936719343631145,
+                0.15976132426719228
+              ],
+              "capacity": [
+                -0.04628389892045812,
+                0.014688325354268382
+              ],
+              "utilization": [
+                0.14491597683545696,
+                0.20582094507446666
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.2343802507329862,
+                0.23485852920964442
+              ],
+              "capacity": [
+                -0.018373433978496077,
+                0.0394364770373343
+              ],
+              "utilization": [
+                0.1951962883351145,
+                0.2530156534147013
+              ]
+            },
+            "salt": {
+              "quantity": [
+                0.04999298360876872,
+                0.050281279379575175
+              ],
+              "capacity": [
+                -0.014331725931257507,
+                0.014310285983127804
+              ],
+              "utilization": [
+                0.03591326167529147,
+                0.06439494206659208
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.4438968740705059,
+                0.4447122899798942
+              ],
+              "capacity": [
+                -0.07144458737395282,
+                0.05734202545428151
+              ],
+              "utilization": [
+                0.3866057151774007,
+                0.5161568772538498
+              ]
+            },
+            "composition": [
+              -0.01861111154727859,
+              0.013176476242212314
+            ]
+          },
+          "leave": {
+            "sc": {
+              "quantity": [
+                0.13897792460480995,
+                0.18645171776442404
+              ],
+              "capacity": [
+                -0.07616871188343982,
+                0.04488439322854516
+              ],
+              "utilization": [
+                0.11924346999071002,
+                0.2327692360555206
+              ]
+            },
+            "mica": {
+              "quantity": [
+                0.1974325394648751,
+                0.2768036983951149
+              ],
+              "capacity": [
+                -0.0354958031705143,
+                0.04833652787337339
+              ],
+              "utilization": [
+                0.1592035609123072,
+                0.29914277799040867
+              ]
+            },
+            "salt": {
+              "quantity": [
+                -0.002284484388669238,
+                0.07603791104558044
+              ],
+              "capacity": [
+                -0.018996136917414926,
+                0.019970229532245476
+              ],
+              "utilization": [
+                -0.02115592630204083,
+                0.0947892780143218
+              ]
+            },
+            "total": {
+              "quantity": [
+                0.3961235204696243,
+                0.5180538468401469
+              ],
+              "capacity": [
+                -0.1093825420436912,
+                0.07064131131230172
+              ],
+              "utilization": [
+                0.33006078822532986,
+                0.6072500965449359
+              ]
+            },
+            "composition": [
+              -0.02179181417578862,
+              0.023516788991353253
+            ]
+          },
+          "fixed_capacity_examples": {
+            "sc": [
+              -0.04614941294450395,
+              0.014558831344701277
+            ],
+            "mica": [
+              -0.018254556591447046,
+              0.039300656698372495
+            ],
+            "salt": [
+              -0.014217619132520808,
+              0.014186765582642223
+            ],
+            "total": [
+              -0.07121979913571864,
+              0.05715049650143621
+            ]
+          }
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "bounds.csv": "98d35682dd501befdd19f63d3e209f2502d87a7cc9c26f24e253a01a6d98b5e9"
+  }
+}
