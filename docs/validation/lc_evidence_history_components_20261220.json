@@ -1,0 +1,2480 @@
+{
+  "plan": {
+    "source": {
+      "models": [
+        "R26",
+        "O114",
+        "R116"
+      ],
+      "seeds": 16,
+      "horizon": 69,
+      "seed": 202612206301,
+      "masks": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "initial": 1.0,
+      "windows": [
+        [
+          35,
+          63
+        ],
+        [
+          37,
+          64
+        ]
+      ],
+      "limit": 1e-08,
+      "settle": 1e-12,
+      "order": "R7",
+      "note": "For each independent history reverse any subset of all demand, materials and investment news at every date, retaining collateral. All eight paths per group have the specified marginal law. Not eight independent histories."
+    },
+    "windows": [
+      [
+        35,
+        63
+      ],
+      [
+        37,
+        64
+      ]
+    ],
+    "sample": [
+      4,
+      8,
+      16
+    ],
+    "order": [
+      "even",
+      "demand",
+      "material",
+      "demand_material",
+      "investment",
+      "demand_investment",
+      "material_investment",
+      "all"
+    ],
+    "identities": [
+      "output",
+      "own",
+      "toll",
+      "capacity",
+      "utilization",
+      "planned",
+      "revision",
+      "execution"
+    ],
+    "note": "Within-path time centering before any mask projections. Group means include all components invariant to the three flips. Collateral signs are common to a bundle. Each independent unit includes all eight masks."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+    "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+    "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+    "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/batch_jets.py": "85bc96d61f351efac77f164fd5589c377662cd427c123c2e326d79610ee3f793",
+    "scripts/lc_evidence/reserved_scope.json": "178151ac7b359b0c4f2f7cb7271db3bff4403bd3b6f36ecf2407ed13d01d54a2",
+    "scripts/lc_evidence/reserved.py": "fc248eb39fb25d2aed437a7972629eed61e71f7c0037d4b881e73aa3b80ea208",
+    "scripts/lc_evidence/operations_audit.py": "f5c328d994ce502aca9718c4d2486e3c867fa40d3cca4618625426573f73f494",
+    "scripts/lc_evidence/batch_audit.py": "dbc28d070ac0fa31ba924b67539c0b30c549f4c4461e4657f03c3b21af4ea2e0",
+    "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+    "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+    "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+    "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+    "scripts/lc_evidence/structure_checks.py": "26dcb7a214c84537843085c3f704c4b45328e229d013bfaf334b6cb3c243437c",
+    "docs/validation/lc_evidence_dispatch_20261217.json": "edbc1dac18813d62e9c82b42530294bc13e12f2ac2de8d18eb6ff6bb6825ab9c",
+    "scripts/lc_evidence/dispatch_scope.json": "9ea38201aed8b76f6a7efaf22234ad2b3d5e11672a4db484311e552afddc9dae",
+    "scripts/lc_evidence/dispatch.py": "0460287f8c6ca16de27fa764a90d8328915fdc8e6ee3433080d3c225647108f9",
+    "scripts/lc_evidence/load_test.py": "c0cd97292e3a3105129d86b8878adfefe1420d92db6490cf93a3f9020c775c59",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+    "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+    "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+    "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+    "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+    "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+    "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+    "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+    "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+    "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+    "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+    "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+    "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+    "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+    "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+    "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+    "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+    "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+    "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+    "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+    "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+    "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+    "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+    "scripts/lc_evidence/observability_scope.json": "cbb03225a197fc61073f1c1c8315bf7c73c09376cfdb88684ca6f9e1b62873c6",
+    "scripts/lc_evidence/observability.py": "7b3d12b407c51c601d29c1326c7d1ac38bfb2c0664b78a7cf62567a2fab613ab",
+    "scripts/lc_evidence/wealth_projection.py": "e40592a471bd8ec859e10be9d423427f4d14b60822293d56af34fa7d5af528ed",
+    "scripts/lc_evidence/buffer.py": "faec3615baff1500574b25970a03e73dba6f789e0981758fce9bb2b9bbcecb32",
+    "scripts/lc_evidence/wealth_scope.json": "106e002a5dad67ebb9b847bc1c6a376742ca0647357ed73d102fd841882fb394",
+    "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+    "scripts/lc_evidence/wealth_paths.py": "32abe2d5907df3189545ff4e263d411a1f2c835ab578b5c6fc3844459e5d8734",
+    "scripts/lc_evidence/switch_nodes.py": "029de2c8bebe9a7f06a23bc0eb5d05881c40f3b1a3c889f370c97be8a1ab90c4",
+    "scripts/lc_evidence/switch_scope.json": "1656ce0e68d2b6501ffe9c89eba49b28f58938fbf89654f1af49c901c03be268",
+    "scripts/lc_evidence/switch_fit.py": "15e943ef0d8586d76b245c9fdd19e54e9c7fa6110df5eb5ae1e8d04ecd01a945",
+    "scripts/lc_evidence/wealth_burst.py": "4ef91b13eef41b63bf901adaaf7bcb616d8c75c05586d55ebdfa3904a6a4ba72",
+    "scripts/lc_evidence/switch_check.py": "c89f3d4b574802f0caa97b4b1225985589b1ad91ee276f3c5e0b6385d08699af",
+    "scripts/lc_evidence/switch_inherited.py": "dedd367c24edf6ea511e76f0764a14093f18204d98823fccb611a49a01669498",
+    "scripts/lc_evidence/wealth_cross.py": "447a6fcfc91e7c9bad726bd360905493a25a2ddfc6e330e1a671853b4221e157",
+    "scripts/lc_evidence/horizon_scope.json": "c0b18e5a6935eec3de66566540fe96ec03f0acc8afb7bdb33593ce3c0a77e9ad",
+    "scripts/lc_evidence/horizon.py": "a9da7c20ad3c5b46681c083f7806e6ef788796523e2e7b001dc6fd67cc0816e0",
+    "scripts/lc_evidence/wealth_run.py": "e7308910ef71b02241880a82b5b1fe3e0a0add52d21ac12b495128561080426c",
+    "scripts/lc_evidence/structure_run.py": "789309623fa69cc69f0594141789cd9eefa5ce268846f6515608a472b33bf59f",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+    "scripts/lc_evidence/region_nodes.py": "97026a3479936796e80288b2a82ea59e459ef66ff9e2760028cf4d2f582059a3",
+    "scripts/lc_evidence/region_fit.py": "e692533cd19b8b6da56f4f404060c705fc9c3babcd08bab65105489621102945",
+    "scripts/lc_evidence/region_compare.py": "500c923e536a2eebf1d4033be7279dc5fee5fa351a62b2b45818a4d26ca3e6bc",
+    "scripts/lc_evidence/region_scope.json": "cd692992495d09f1b8ec2b7a014992e5db58a04b450ad4023e215413ee02f0ae",
+    "scripts/lc_evidence/region_policy.py": "05e3818d802771089a83d54c50e3b76744e3b3d60d18210d6543ad47dc35e384",
+    "scripts/lc_evidence/region_paths.py": "399e140494cc42ea7a6a78115a698ab09afd37ad89be26f79b3f2284816eeefd",
+    "scripts/lc_evidence/region_audit.py": "5d181ea469d4366478741a1ce5c324f7d58375daa112df32ee8a5cadc5972226",
+    "docs/validation/lc_evidence_scale_cost_20261219.json": "3cf359307feb31650868034eade89b5fb9d711e68ac25349acf54b8a93b3e0db",
+    "docs/validation/lc_evidence_region_20261219.json": "a854c01e8f4805390c9e5cdff1b9f6ff5cb97aaa59e799054af39420a8ec2a22",
+    "scripts/lc_evidence/scale_paths.py": "e16763fd6240e4c7be7e8903084ed3461e85ebbe62a52112348d0d98f2785034",
+    "docs/validation/lc_evidence_scale_paths_20261219.json": "94cf7f88c6ffa7cdd751c693035e2fc1c23e0c75738a5561634b2effea427b3f",
+    "scripts/lc_evidence/price_output_scope.json": "5a5cbc00daac8eba8d3e6b12ecfab04bf2566342fd2e210a87eec2480bb0a2fa",
+    "scripts/lc_evidence/price_output.py": "b2801e275c2e17d0033ad191ec61c790001be6a5334f2e0af2ce510ed5663e39",
+    "docs/validation/lc_evidence_price_output_20261219.json": "c226ffdcd5fb5bd0d311648b0388cc6e94c32002c0dcace3d02d23abe06b9be0",
+    "scripts/lc_evidence/region_states_scope.json": "38ce29b02a638d21b33c497a70f9bcb1da3bb4305de4b106edbb01a8c35faedd",
+    "scripts/lc_evidence/region_states.py": "c0181a5dc45918bc0702d89a89e79fccb0d7e985bd0ef7c8c77fa56535d9bfb2",
+    "scripts/lc_evidence/region_effects.py": "d49a937b9ef2c3b9ad706f6830937c94f885f241d13bc7c2a68dea83a320f986",
+    "docs/validation/lc_evidence_region_effects_20261219.json": "0a73095db03cc57a67c3bf7c83107575ca30d53d2daf60a7c3bc6db85e91610d",
+    "docs/validation/lc_evidence_region_states_20261219.json": "8f5676d0098afdfb59f380e95958af68dd05179f6c9d409447b2ff686c1c17a1",
+    "scripts/lc_evidence/region_comparison.py": "50dbfea023966dfd657a1486e7ce77287572a26da865bbb23ff10ba224c46afe",
+    "docs/validation/lc_evidence_region_comparison_20261219.json": "c3805e67cbbd53708191f2d39bdaf4c0c258f90d0e846e123d04f8594f159d9f",
+    "scripts/lc_evidence/pq_scope.json": "78a0f04aae7ac90133c651d039fe7467671cb6a9dd77501ed976d8e7b68407af",
+    "scripts/lc_evidence/pq_replay.py": "3db020384fe020f0338c5f6801e1263a860c28c4c86cbb21bf68b030e81ce07b",
+    "scripts/lc_evidence/pq_grid.json": "3afdb71587d9cd6273e8fd33e4b3b2c67f4113b9b3a2e951fa420a95b32b7ff3",
+    "scripts/lc_evidence/pq_grid.py": "e713da1e70a2849bb8f4ad1b2cca6a2ac7cf753b355b654f444496ea4b0fc205",
+    "docs/validation/lc_evidence_pq_grid_20261219.json": "efb1c93d2e2e89eb8ed40f5c3c0857fae5ec2f2b722f256a10741a2105903bf7",
+    "scripts/lc_evidence/pq_routes.py": "ea586a99aa20ff1e967ae12ec88207906e015bb7b55f8b7dbd5cbcb44ae7de5f",
+    "docs/validation/lc_evidence_pq_routes_20261219.json": "a4719b2f90ea096e6c2997b09c91c2dcee75268ab82424b79930d0482e6d4028",
+    "scripts/lc_evidence/pq_lag.json": "44cf7810438065b4234defec5aab1a71c7875b385b62319007dc56e72200ad7b",
+    "scripts/lc_evidence/pq_lag.py": "7f6e9b97dfd6370945d5f324503f7152386d55eda2f9c6d8e9e04c4bf3773e7d",
+    "docs/validation/lc_evidence_pq_lag_20261219.json": "273abbbc48d4289808a9f58af6f306cc9d73266bbc56c540949d56350e36502b",
+    "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+    "scripts/lc_evidence/operations_grid.py": "9e86bd978382fc330cbbf2fa92e3436b09442e8ba89840fa0e7192542f192e9d",
+    "docs/validation/lc_evidence_operations_20261220.json": "fe419ccd7050ff179ffd665e69385ec8987565d9edc4929bf5f95dcade1aef6c",
+    "docs/validation/lc_evidence_lead_test_20261219.json": "37669c35c12c4c5e6708832abb5040397253c66d0b5995727746eb663555df80",
+    "scripts/lc_evidence/operations_share.py": "f73535ddb4d9cd84cd79257823561732a7a703b106402ce0482f3896d94df1d2",
+    "scripts/lc_evidence/batch_grid.py": "04b51814bd87c006ce45a574a3470ac410459136b2fcb8ee607b30b5ea56eaeb",
+    "docs/validation/lc_evidence_batch_grid_20261220.json": "60461bbd7e7865c16e6ce54ea6db5654b5c3f61802172d1325b5f0fb019208e4",
+    "scripts/lc_evidence/reserved_grid.py": "0c4c0f587a91a25bc0c54df568cc5d487afe1170227fc10defc9d059cc7f3497",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "docs/validation/lc_evidence_operations_share_20261220.json": "8ac8d19e515c9fd79e519cd5d63610fe192339e903c8dab3846a2346ed4410bc",
+    "scripts/lc_evidence/price_sample_scope.json": "64d8d43475028c3ac6d83ca1a040c4c4cd6fa6a6c18b972e6a8fe21bd20f90ea",
+    "scripts/lc_evidence/price_sample.py": "42725e687dde964e7341872a77330e8b315d4de07f5d107d439532b8c499aa3a",
+    "docs/validation/lc_evidence_price_sample_20261219.json": "b353d13584338ac40229ec9e2c86f1033a83b5f796116d67b765e332947724be",
+    "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+    "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+    "scripts/lc_evidence/rates.py": "4812ce1d738d92094e5c56677a58e2568cf1cf056a644e88f8368da3c7456771",
+    "scripts/lc_evidence/price_window_scope.json": "25782ea1e0482eb9037d072b9d56252f6e99bbd31b2a6a0304eef95f8f0e911f",
+    "scripts/lc_evidence/price_window.py": "da5a8c42161483edb5e7757c38e76642ce7087949a8ce73128207a894415d3f2",
+    "docs/validation/lc_evidence_price_window_20261219.json": "5a1e51b1d1b09861e806c2d2821a3352e52af6895bbbeb11a34f31c46753d785",
+    "scripts/lc_evidence/operations_omit.py": "0791f9c5a8edd17207f8e661f76f6371324aecf3e1a825f787dc719e40707c8a",
+    "scripts/lc_evidence/dispatch_bounds.py": "0c6310f3b02730c02ce8e815670a170f13e44a3047fad748c8a50dd16fe0a037",
+    "docs/validation/lc_evidence_dispatch_bounds_20261220.json": "7a44d019d57a35e26bf1902c2b9289037ffddf4f902cfb2d09949d74947a7b0d",
+    "scripts/lc_evidence/lead_test_scope.json": "7d51df8539c160ff459f3c827632ad2f66ae51bcca104b95fae1d0e3640c7d6e",
+    "scripts/lc_evidence/lead_test_solver.py": "7e9f6d4df884194b614a1814ffc2300d59c46f24823083adb5c9944d70dd441b",
+    "scripts/lc_evidence/batch_news_scope.json": "d2f0ac157416207efb5cd952dc1e5e3468478e2a496eb092abea087fe4220a1f",
+    "scripts/lc_evidence/batch_news.py": "4ee20698f0d18f123df77ee3729777fede6993adbbfa8469d99ae2f2deac2fc7",
+    "docs/validation/lc_evidence_batch_news_20261220.json": "26595992d6edde267b40e1b233531cbabc484364a575da67bc60e029dfac27ee",
+    "scripts/lc_evidence/schedule_split.py": "4dbcf5f45e2f992a3d80677d4755f4a6cf4560f378811de3f0481876fc100a74",
+    "docs/validation/lc_evidence_outlook_levels_20261220.json": "d958c21a18af7b822371b083afd915dc5b8d259f2e57dd6d14498bc5bf9e17f9",
+    "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+    "docs/validation/lc_evidence_forward_orders_20261220.json": "05beb696ddbc6e38d476fedae587d72e50bd094122c4634891a225ca8ab8259e",
+    "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+    "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+    "scripts/lc_evidence/schedule_clock_scope.json": "ae269e6be31cbc9665e0d890ea08a45681804482f75422751fa3f589409e5bcc",
+    "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+    "scripts/lc_evidence/plan_innovations.py": "03ba1eaa7ad1dda6d9153c3816a0349c764fd822e24f6f24606c204c461b7177",
+    "docs/validation/lc_evidence_plan_innovations_20261220.json": "14ef466062c45f75b8a6ba95720ea698dd90aa081f3d192eaa77d17155407c4b",
+    "scripts/lc_evidence/schedule_inertia.py": "84cdac402f01a6c82fdda0dc354beed4660ce151eee23f69bb81268e326caff8",
+    "docs/validation/lc_evidence_schedule_inertia_20261220.json": "fca22236cec297970d4217e7b6c3ed4e718be137deceb38eb788370ffcff02c5",
+    "scripts/lc_evidence/early_schedule.py": "8aa8b0190b4e237f46d4e2235fff83bd881d1ff9ff9eea6b56b3db346b801546",
+    "docs/validation/lc_evidence_early_schedule_20261220.json": "b9ab0bee101d90d50a724ca2e604baa26edac29019eb4947ef9bd47d9ce9188b",
+    "scripts/lc_evidence/active_lines.py": "97da62e10bba10616a20766eded5073fb24c053f5e2244609d4c1354bf593d33",
+    "docs/validation/lc_evidence_active_lines_20261220.json": "80770fba8b86afe5b1a421f9c7aeaea556c8d406f26676f4ed2041a3233d0ddb",
+    "scripts/lc_evidence/active_revision.py": "8f6c1270e5adda53d085fb0b48aabfaf2315f82c188348525814b7277e5bae39",
+    "scripts/lc_evidence/start_rigidity.py": "328ff3d1fc347ff1a66541c289746842418a64270614f2819705c248f40ea2f2",
+    "scripts/lc_evidence/operating_jets.py": "e4ab3333c5d0912eed77e5a359a61136b457369cef9bdf57ba9b16666f9fb6ba",
+    "scripts/lc_evidence/reserved_audit.py": "6b4d0f125c7939b56c40ac652c8d4eb4cffc253559b83e4a4784765abca5c191",
+    "scripts/lc_evidence/operating_ratios.py": "c78b2310c7a28e43c33a87521bbabf6dea61294a408136dadf54b11927c9f3df",
+    "scripts/lc_evidence/operating_audit.py": "33e742a66a52ea073aeb08abc4c33d10f51515ddc80baacace23ad7be634e9b8",
+    "scripts/lc_evidence/batch_ratios.py": "74d6e31457a0b5fc7978b87b9e304fa484ec9d6ce89e7a7e941d7e194c99ca10",
+    "scripts/lc_evidence/batch_risk.py": "ffcd731b59643d8e0fcca5e2c2310b650dbd9dd997ae28b8f4abf83ea8316094",
+    "scripts/lc_evidence/reserved_jets.py": "040d7284cebdb4c2b2cf5799bb4fa8ec44db75d7950010c15b95e88952e27f0d",
+    "scripts/lc_evidence/reserved_guard.py": "426d86281790d74bbad0a589b9042c01c9bc4dc12f1492e4720ba82a3fdb1291",
+    "scripts/lc_evidence/reserved_validation_scope.json": "f328e1e352cb527a22ba4c1ac129484dc4390d21ee2002ee8bb2359537a88fd6",
+    "scripts/lc_evidence/reserved_risk.py": "381e7aa9d4a978bb48b90fec60c72e4cbee52e67041d5a3f07fc158b983e3973",
+    "scripts/lc_evidence/operating_paths.py": "7b664184fe2c69e58f570b3cddb570a90ae33b541b11ce775ecbb2a67a65bb9b",
+    "scripts/lc_evidence/revision_policy.py": "827aa40b18b2cdd3405d53e923e17ccb79fbeba7283763470ed73de045d1c4a5",
+    "scripts/lc_evidence/revision_paths.py": "26e4c0e2fb8dd8ab8cde9f9d0bbb2abc64c4357cc2018d028c656667eb09f1ab",
+    "docs/validation/lc_evidence_revision_paths_20261220.json": "7fa395daf2c5d15d9cc301b3d9679b7f851daf4f3533642a4ef7905bcdb6caea",
+    "docs/validation/lc_evidence_reserved_risk_20261220.json": "766d3b8c72a236d46cb36316ed96e5b4522027769e4b6feceeb374805c317599",
+    "scripts/lc_evidence/common_operations.py": "ef2e0399ab6ccb160db717be3adbc49a506f8f9efc98fae65eba35e5dd8a9e1f",
+    "docs/validation/lc_evidence_common_operations_20261220.json": "f6e425c929c8c7b019f89613fbbb207b5d476ae60650a8d30affce375c7b4077",
+    "scripts/lc_evidence/common_seven.py": "2a08733e887b966a75f04af9bbf84984e4db2c8aae79a13d8006176c6b95732b",
+    "scripts/lc_evidence/conditional_forks.py": "b06ff2fa6148367270a83069cf0b329d1420dbd4d3d188f81ba29910fd3dd0d0",
+    "scripts/lc_evidence/history_pairs.py": "cb849aa81568eb5df51b8100091b101ab05ef0a7a3974677148c9875e2c94192",
+    "docs/validation/lc_evidence_common_seven_20261220.json": "cc0b403e81bcf61a771dd8e89ced1cb337b209f3e0351401f98d853b3ce28a1d",
+    "scripts/lc_evidence/history_components.py": "89900416cc2981c0887a4c6f7a6dc1d40d6e6eb5088cfb946d47211f38fd9315"
+  },
+  "cases": {
+    "R26": {
+      "complete": true,
+      "records": [
+        {
+          "peak": 6.337225189056994e-10,
+          "floor": 0.0019662461901009324,
+          "bridge": 0.0,
+          "settlement": 3.549244231848548e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 4.31181867988073e-10,
+          "floor": 0.001970084988533384,
+          "bridge": 0.0,
+          "settlement": 3.552713678800501e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 4.081711635350871e-10,
+          "floor": 0.001969934225295245,
+          "bridge": 0.0,
+          "settlement": 1.7754894776622622e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 9.267567824267076e-10,
+          "floor": 0.001955039395243672,
+          "bridge": 0.0,
+          "settlement": 3.54750950837257e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 6.078347825066999e-10,
+          "floor": 0.0019613177329173273,
+          "bridge": 0.0,
+          "settlement": 3.5388358909926865e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 5.209200848454998e-10,
+          "floor": 0.001960510380827119,
+          "bridge": 0.0,
+          "settlement": 3.5453411040276e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 5.716382922571484e-10,
+          "floor": 0.0019683950659796917,
+          "bridge": 0.0,
+          "settlement": 4.891920202254596e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 4.280340526463533e-10,
+          "floor": 0.0019732412642098677,
+          "bridge": 0.0,
+          "settlement": 1.7763568394002505e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 6.238971561600692e-10,
+          "floor": 0.0019612000767264695,
+          "bridge": 0.0,
+          "settlement": 3.54750950837257e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 3.9177616706354e-10,
+          "floor": 0.0019771686885007114,
+          "bridge": 0.0,
+          "settlement": 1.7733210733172912e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 4.2533365718355753e-10,
+          "floor": 0.001977940349058999,
+          "bridge": 0.0,
+          "settlement": 1.7763568394002505e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 3.98364785603178e-10,
+          "floor": 0.001979620453286252,
+          "bridge": 0.0,
+          "settlement": 1.775055796793268e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 4.151201604685184e-10,
+          "floor": 0.0019821426048468598,
+          "bridge": 0.0,
+          "settlement": 1.752070710736575e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 4.5768566714343706e-10,
+          "floor": 0.001982714610997696,
+          "bridge": 0.0,
+          "settlement": 1.774838956358771e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 8.734384326913869e-10,
+          "floor": 0.001952940408456669,
+          "bridge": 0.0,
+          "settlement": 3.531896997088779e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 6.418601206092944e-10,
+          "floor": 0.0019688121706633722,
+          "bridge": 0.0,
+          "settlement": 3.552713678800501e-18,
+          "passed": 552,
+          "requested": 552
+        }
+      ],
+      "archive": "8694167a77b2324c296d841ba38e0d857969d826ae72c5d04399b51aa6b901f8",
+      "policy": "00c652bb90946307abeeaa9903573577ff84089e1d2cf6000f3b3d97c5d66c31",
+      "windows": {
+        "national": {
+          "price_ratio": 0.5778730482143668,
+          "capacity_ratio": 1.6013563777022426,
+          "serial": {
+            "total": 0.02761948738451336,
+            "even": 2.1367648215660202e-05,
+            "demand": -0.014643852787019525,
+            "material": 0.0005463095108049355,
+            "demand_material": -1.1595466951377817e-06,
+            "investment": 0.04168822987348698,
+            "demand_investment": 4.647756343818532e-06,
+            "material_investment": 3.945055374542608e-06,
+            "all": -1.2599791689183407e-10
+          },
+          "current": {
+            "output": {
+              "total": -0.3042509355609482,
+              "even": -0.0002363393561637157,
+              "demand": 0.14715637031951168,
+              "material": -0.23001376336413062,
+              "demand_material": -7.58260513405138e-06,
+              "investment": -0.221087911550288,
+              "demand_investment": -3.891126478533198e-05,
+              "material_investment": -2.2797875123129265e-05,
+              "all": 1.3516498398239014e-10
+            },
+            "capacity": {
+              "total": -0.704727173616857,
+              "even": -0.0002591297370518283,
+              "demand": -0.002351901033332741,
+              "material": 0.009220150566958704,
+              "demand_material": -3.774918176271196e-07,
+              "investment": -0.7113266592215229,
+              "demand_investment": -5.44858932521239e-06,
+              "material_investment": -3.8080775524992246e-06,
+              "all": -3.321289610559095e-11
+            },
+            "utilization": {
+              "total": 0.4004762380559089,
+              "even": 2.2790380888112595e-05,
+              "demand": 0.14950827135284442,
+              "material": -0.2392339139310893,
+              "demand_material": -7.205113316424271e-06,
+              "investment": 0.4902387476712349,
+              "demand_investment": -3.3462675460119605e-05,
+              "material_investment": -1.8989797570630034e-05,
+              "all": 1.6837788008811095e-10
+            },
+            "planned": {
+              "total": -0.292079006146239,
+              "even": -0.00023101795455388442,
+              "demand": -0.035151659310198605,
+              "material": -0.023486903370889295,
+              "demand_material": -2.8986658139624474e-07,
+              "investment": -0.2331460764302815,
+              "demand_investment": -4.03546886876031e-05,
+              "material_investment": -2.270466332573103e-05,
+              "all": 1.3827902635681581e-10
+            },
+            "revision": {
+              "total": 0.0,
+              "even": 0.0,
+              "demand": 0.0,
+              "material": 0.0,
+              "demand_material": 0.0,
+              "investment": 0.0,
+              "demand_investment": 0.0,
+              "material_investment": 0.0,
+              "all": 0.0
+            },
+            "execution": {
+              "total": -0.012171929414709163,
+              "even": -5.321401609831275e-06,
+              "demand": 0.18230802962971027,
+              "material": -0.20652685999324133,
+              "demand_material": -7.292738552655148e-06,
+              "investment": 0.012058164879993534,
+              "demand_investment": 1.4434239022711195e-06,
+              "material_investment": -9.32117973982412e-08,
+              "all": -3.1140423744046465e-12
+            },
+            "own": {
+              "total": -0.27210740115611015,
+              "even": -0.00021812154833302508,
+              "demand": 0.1371479743845356,
+              "material": -0.21539411548556497,
+              "demand_material": -7.014515479347318e-06,
+              "investment": -0.19358060241798172,
+              "demand_investment": -3.566459086426109e-05,
+              "material_investment": -1.9857138352086457e-05,
+              "all": 1.559296988078053e-10
+            },
+            "toll": {
+              "total": -0.03214353440483795,
+              "even": -1.8217807830691472e-05,
+              "demand": 0.010008395934976289,
+              "material": -0.014619647878565655,
+              "demand_material": -5.680896547027759e-07,
+              "investment": -0.02750730913230635,
+              "demand_investment": -3.246673921068673e-06,
+              "material_investment": -2.94073677104222e-06,
+              "all": -2.0764714811983274e-11
+            }
+          },
+          "lag": {
+            "output": {
+              "total": -0.0020890354080557528,
+              "even": -0.00012257224586443362,
+              "demand": 0.32714049565396,
+              "material": -0.17559618571269092,
+              "demand_material": -1.0004065105234037e-05,
+              "investment": -0.15345810794202905,
+              "demand_investment": -6.977391972023143e-06,
+              "material_investment": -3.568217241525564e-05,
+              "all": -1.5319388133371672e-09
+            },
+            "capacity": {
+              "total": -0.4736867912880089,
+              "even": -9.329240468277952e-05,
+              "demand": -0.004126615837143071,
+              "material": 0.007044728729548005,
+              "demand_material": -4.901878024866416e-07,
+              "investment": -0.47651257212663084,
+              "demand_investment": 2.572479355877059e-06,
+              "material_investment": -1.121913564119439e-06,
+              "all": -2.7089537552413177e-11
+            },
+            "utilization": {
+              "total": 0.47159775587995306,
+              "even": -2.927984118165406e-05,
+              "demand": 0.331267111491103,
+              "material": -0.18264091444223896,
+              "demand_material": -9.513877302747401e-06,
+              "investment": 0.3230544641846017,
+              "demand_investment": -9.549871327900224e-06,
+              "material_investment": -3.456025885113621e-05,
+              "all": -1.5048492757846745e-09
+            },
+            "planned": {
+              "total": -0.015106865677783549,
+              "even": -0.00012215969871713268,
+              "demand": 0.33664505787497856,
+              "material": -0.20010434238794716,
+              "demand_material": -1.1441721144247e-05,
+              "investment": -0.15147127819337888,
+              "demand_investment": -6.606666107010132e-06,
+              "material_investment": -3.609330678357988e-05,
+              "all": -1.5786841172634615e-09
+            },
+            "revision": {
+              "total": 0.0,
+              "even": 0.0,
+              "demand": 0.0,
+              "material": 0.0,
+              "demand_material": 0.0,
+              "investment": 0.0,
+              "demand_investment": 0.0,
+              "material_investment": 0.0,
+              "all": 0.0
+            },
+            "execution": {
+              "total": 0.013017830269727798,
+              "even": -4.125471473009718e-07,
+              "demand": -0.009504562221018586,
+              "material": 0.024508156675256194,
+              "demand_material": 1.4376560390129635e-06,
+              "investment": -0.0019868297486501296,
+              "demand_investment": -3.7072586501301886e-07,
+              "material_investment": 4.111343683242594e-07,
+              "all": 4.6745303926251404e-11
+            },
+            "own": {
+              "total": -0.005394201984527681,
+              "even": -0.00011054334950485678,
+              "demand": 0.2634326638931463,
+              "material": -0.13573565793761322,
+              "demand_material": -8.236687599066515e-06,
+              "investment": -0.1329355666587456,
+              "demand_investment": -4.753338013315574e-06,
+              "material_investment": -3.210646393164083e-05,
+              "all": -1.4422661919879038e-09
+            },
+            "toll": {
+              "total": 0.003305166576471709,
+              "even": -1.2028896359572262e-05,
+              "demand": 0.0637078317608135,
+              "material": -0.03986052777507779,
+              "demand_material": -1.7673775061688466e-06,
+              "investment": -0.02052254128328332,
+              "demand_investment": -2.2240539587062375e-06,
+              "material_investment": -3.5757084836149187e-06,
+              "all": -8.967262134735053e-11
+            }
+          },
+          "prefix": [
+            {
+              "total": -0.2700258354306411,
+              "even": -0.00027174116993973024,
+              "demand": 0.17572718550859176,
+              "material": -0.20618442251587818,
+              "demand_material": -6.674813029342973e-06,
+              "investment": -0.2392356069252888,
+              "demand_investment": -4.060233184491306e-05,
+              "material_investment": -1.3973420420516836e-05,
+              "all": 2.371686183912412e-10
+            },
+            {
+              "total": -0.3007026938727919,
+              "even": -0.00022034555663945812,
+              "demand": 0.15355343056786983,
+              "material": -0.21557200008300367,
+              "demand_material": -5.597352415071458e-06,
+              "investment": -0.2384081865306162,
+              "demand_investment": -3.462773286616027e-05,
+              "material_investment": -1.536757653183108e-05,
+              "all": 3.9141066506022956e-10
+            },
+            {
+              "total": -0.3042509355609482,
+              "even": -0.0002363393561637157,
+              "demand": 0.14715637031951168,
+              "material": -0.23001376336413062,
+              "demand_material": -7.58260513405138e-06,
+              "investment": -0.221087911550288,
+              "demand_investment": -3.891126478533198e-05,
+              "material_investment": -2.2797875123129265e-05,
+              "all": 1.3516498398239014e-10
+            }
+          ],
+          "distribution": {
+            "total": {
+              "above": 0,
+              "low": -0.4474887218639816,
+              "high": -0.138837110281157,
+              "mean": -0.30215166128102355,
+              "mc_se_mean": 0.022966440573765474
+            },
+            "demand": {
+              "above": 16,
+              "low": 0.054024559963210816,
+              "high": 0.24241359273939425,
+              "mean": 0.14585450408429887,
+              "mc_se_mean": 0.012437307342908491
+            },
+            "investment": {
+              "above": 0,
+              "low": -0.28597279800278347,
+              "high": -0.07751728220736545,
+              "mean": -0.21868475172826538,
+              "mc_se_mean": 0.014505459323309272
+            },
+            "material": {
+              "above": 0,
+              "low": -0.3196927793574935,
+              "high": -0.15124428893423916,
+              "mean": -0.2290167071435648,
+              "mc_se_mean": 0.012799479587796201
+            }
+          }
+        },
+        "three": {
+          "price_ratio": 0.5793430990746876,
+          "capacity_ratio": 1.627003444185254,
+          "serial": {
+            "total": 0.032809965727308585,
+            "even": 2.272009441114621e-05,
+            "demand": -0.01572095753520133,
+            "material": 0.0035958700902746984,
+            "demand_material": -1.169322188124778e-06,
+            "investment": 0.04490511402736846,
+            "demand_investment": 4.0361598196690786e-06,
+            "material_investment": 4.352351383193349e-06,
+            "all": -1.3855911968498033e-10
+          },
+          "current": {
+            "output": {
+              "total": -0.31824667302106746,
+              "even": -0.00023748435911846028,
+              "demand": 0.14122150238694503,
+              "material": -0.23027262742395443,
+              "demand_material": -7.051884000964854e-06,
+              "investment": -0.22889079537995657,
+              "demand_investment": -3.8015339140321506e-05,
+              "material_investment": -2.2201231370121473e-05,
+              "all": 2.0952843358517188e-10
+            },
+            "capacity": {
+              "total": -0.7294326553477274,
+              "even": -0.000251408776218617,
+              "demand": -0.0026793474858756955,
+              "material": 0.00878833812427824,
+              "demand_material": -4.2075051928497056e-07,
+              "investment": -0.735280881192067,
+              "demand_investment": -5.557372313709423e-06,
+              "material_investment": -3.3778494539655513e-06,
+              "all": -4.555734778498035e-11
+            },
+            "utilization": {
+              "total": 0.41118598232665987,
+              "even": 1.3924417100156748e-05,
+              "demand": 0.14390084987282067,
+              "material": -0.23906096554823275,
+              "demand_material": -6.631133481679884e-06,
+              "investment": 0.5063900858121105,
+              "demand_investment": -3.2457966826612094e-05,
+              "material_investment": -1.882338191615592e-05,
+              "all": 2.5508578137010646e-10
+            },
+            "planned": {
+              "total": -0.30415720007922303,
+              "even": -0.00023104799156286853,
+              "demand": -0.038960276383751,
+              "material": -0.024109647666737982,
+              "demand_material": 8.061089041646636e-08,
+              "investment": -0.24079486381030912,
+              "demand_investment": -3.936129826205229e-05,
+              "material_investment": -2.208374102886854e-05,
+              "all": 2.0153842160296418e-10
+            },
+            "revision": {
+              "total": 0.0,
+              "even": 0.0,
+              "demand": 0.0,
+              "material": 0.0,
+              "demand_material": 0.0,
+              "investment": 0.0,
+              "demand_investment": 0.0,
+              "material_investment": 0.0,
+              "all": 0.0
+            },
+            "execution": {
+              "total": -0.014089472941844445,
+              "even": -6.436367555591725e-06,
+              "demand": 0.18018177877069602,
+              "material": -0.20616297975721648,
+              "demand_material": -7.132494891381321e-06,
+              "investment": 0.01190406843035251,
+              "demand_investment": 1.3459591217308039e-06,
+              "material_investment": -1.1749034125294048e-07,
+              "all": 7.99001198216606e-12
+            },
+            "own": {
+              "total": -0.2835321268985588,
+              "even": -0.00021880189995845029,
+              "demand": 0.13214060309593603,
+              "material": -0.21498549774144238,
+              "demand_material": -6.5206742457728555e-06,
+              "investment": -0.20040774220739732,
+              "demand_investment": -3.495893348942758e-05,
+              "material_investment": -1.9208768240360653e-05,
+              "all": 2.3027888824633354e-10
+            },
+            "toll": {
+              "total": -0.03471454612250857,
+              "even": -1.868245916001186e-05,
+              "demand": 0.009080899291009081,
+              "material": -0.015287129682512116,
+              "demand_material": -5.312097551917946e-07,
+              "investment": -0.02848305317255921,
+              "demand_investment": -3.056405650891557e-06,
+              "material_investment": -2.992463129760308e-06,
+              "all": -2.07504546507844e-11
+            }
+          },
+          "lag": {
+            "output": {
+              "total": -0.018748848695817954,
+              "even": -0.00012971436006824983,
+              "demand": 0.32307800389495034,
+              "material": -0.17816112167230688,
+              "demand_material": -1.007966730824912e-05,
+              "investment": -0.1634855374579482,
+              "demand_investment": -5.114469568626037e-06,
+              "material_investment": -3.528339081640937e-05,
+              "all": -1.5727516874796947e-09
+            },
+            "capacity": {
+              "total": -0.5036593845040097,
+              "even": -9.858313570986728e-05,
+              "demand": -0.0040445415649023935,
+              "material": 0.00674084236548833,
+              "demand_material": -4.757199007664845e-07,
+              "investment": -0.5062587202152936,
+              "demand_investment": 2.423489143257325e-06,
+              "material_investment": -3.2968955690685524e-07,
+              "all": -3.327783717859188e-11
+            },
+            "utilization": {
+              "total": 0.48491053580819177,
+              "even": -3.113122435838248e-05,
+              "demand": 0.3271225454598527,
+              "material": -0.1849019640377952,
+              "demand_material": -9.603947407482665e-06,
+              "investment": 0.34277318275734525,
+              "demand_investment": -7.537958711883367e-06,
+              "material_investment": -3.495370125950254e-05,
+              "all": -1.5394738503011436e-09
+            },
+            "planned": {
+              "total": -0.02559940419988217,
+              "even": -0.00013005232315925431,
+              "demand": 0.334061911124819,
+              "material": -0.19792384411568012,
+              "demand_material": -1.1410894612529236e-05,
+              "investment": -0.16155580228590655,
+              "demand_investment": -4.725321812000901e-06,
+              "material_investment": -3.5478757446117887e-05,
+              "all": -1.626084608070903e-09
+            },
+            "revision": {
+              "total": 0.0,
+              "even": 0.0,
+              "demand": 0.0,
+              "material": 0.0,
+              "demand_material": 0.0,
+              "investment": 0.0,
+              "demand_investment": 0.0,
+              "material_investment": 0.0,
+              "all": 0.0
+            },
+            "execution": {
+              "total": 0.0068505555040642135,
+              "even": 3.3796309100450477e-07,
+              "demand": -0.010983907229868617,
+              "material": 0.01976272244337324,
+              "demand_material": 1.331227304280105e-06,
+              "investment": -0.0019297351720417037,
+              "demand_investment": -3.891477566251077e-07,
+              "material_investment": 1.953666297085114e-07,
+              "all": 5.33329205911268e-11
+            },
+            "own": {
+              "total": -0.02012946139617122,
+              "even": -0.0001168618159777939,
+              "demand": 0.25996676902786425,
+              "material": -0.13809049945465174,
+              "demand_material": -8.318577765350215e-06,
+              "investment": -0.1418456835901527,
+              "demand_investment": -3.153928829547214e-06,
+              "material_investment": -3.1711574274453276e-05,
+              "all": -1.4823839280335158e-09
+            },
+            "toll": {
+              "total": 0.0013806127003530228,
+              "even": -1.2852544090452695e-05,
+              "demand": 0.06311123486708596,
+              "material": -0.04007062221765533,
+              "demand_material": -1.7610895428992387e-06,
+              "investment": -0.021639853867795458,
+              "demand_investment": -1.9605407390775757e-06,
+              "material_investment": -3.5718165419568508e-06,
+              "all": -9.036775944490964e-11
+            }
+          },
+          "prefix": [
+            {
+              "total": -0.30258701783130465,
+              "even": -0.0002852571391923959,
+              "demand": 0.16441914063557295,
+              "material": -0.2083914253445949,
+              "demand_material": -7.0991879622382355e-06,
+              "investment": -0.2582706692733487,
+              "demand_investment": -3.905698716745353e-05,
+              "material_investment": -1.2650847388030172e-05,
+              "all": 3.12776162936965e-10
+            },
+            {
+              "total": -0.31845008940716496,
+              "even": -0.0002287358207373325,
+              "demand": 0.14721037237967213,
+              "material": -0.21792908624526952,
+              "demand_material": -5.671899780775832e-06,
+              "investment": -0.24744917908287364,
+              "demand_investment": -3.293324010538497e-05,
+              "material_investment": -1.4855986904491676e-05,
+              "all": 4.888341063057431e-10
+            },
+            {
+              "total": -0.31824667302106746,
+              "even": -0.00023748435911846028,
+              "demand": 0.14122150238694503,
+              "material": -0.23027262742395443,
+              "demand_material": -7.051884000964854e-06,
+              "investment": -0.22889079537995657,
+              "demand_investment": -3.8015339140321506e-05,
+              "material_investment": -2.2201231370121473e-05,
+              "all": 2.0952843358517188e-10
+            }
+          ],
+          "distribution": {
+            "total": {
+              "above": 0,
+              "low": -0.5047747775655645,
+              "high": -0.1676659369505652,
+              "mean": -0.31449465280496147,
+              "mc_se_mean": 0.024394541220636154
+            },
+            "demand": {
+              "above": 16,
+              "low": 0.06434752108134993,
+              "high": 0.2366256011755024,
+              "mean": 0.14031877326565922,
+              "mc_se_mean": 0.01190562998901341
+            },
+            "investment": {
+              "above": 0,
+              "low": -0.30192408490533373,
+              "high": -0.06277304620050561,
+              "mean": -0.2255260551099922,
+              "mc_se_mean": 0.016174597380129344
+            },
+            "material": {
+              "above": 0,
+              "low": -0.32569741647615214,
+              "high": -0.15200950173203118,
+              "mean": -0.22898439807101634,
+              "mc_se_mean": 0.013401934473887754
+            }
+          }
+        }
+      }
+    },
+    "O114": {
+      "complete": true,
+      "records": [
+        {
+          "peak": 1.6221468612798162e-12,
+          "floor": 0.0019925068779553653,
+          "bridge": 0.0,
+          "settlement": 8.881784197001253e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.0390356070265625e-12,
+          "floor": 0.0019825334476719293,
+          "bridge": 0.0,
+          "settlement": 3.535366444040733e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.7820189768258388e-12,
+          "floor": 0.0019898444162241465,
+          "bridge": 0.0,
+          "settlement": 1.7754894776622622e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 3.3213432004686183e-12,
+          "floor": 0.001981264480805035,
+          "bridge": 0.0,
+          "settlement": 3.540570614468663e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.2745139105495582e-12,
+          "floor": 0.0019828099666860956,
+          "bridge": 0.0,
+          "settlement": 3.5427390188136345e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.7479351299698465e-12,
+          "floor": 0.001995338727783755,
+          "bridge": 0.0,
+          "settlement": 8.881784197001253e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.350231120828994e-12,
+          "floor": 0.0019884314308430415,
+          "bridge": 0.0,
+          "settlement": 1.772887392448297e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.8783863353633024e-12,
+          "floor": 0.001990148460842227,
+          "bridge": 0.0,
+          "settlement": 1.775272637227765e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.6301404670571173e-12,
+          "floor": 0.0019947673392289164,
+          "bridge": 0.0,
+          "settlement": 8.881784197001253e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.6308066008718924e-12,
+          "floor": 0.0019929035909263372,
+          "bridge": 0.0,
+          "settlement": 8.881784197001253e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.9340085088970227e-12,
+          "floor": 0.0019890627322077924,
+          "bridge": 0.0,
+          "settlement": 1.7763568394002505e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.5308865286556284e-12,
+          "floor": 0.001992642486094085,
+          "bridge": 0.0,
+          "settlement": 8.864436962241484e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.064570736592941e-12,
+          "floor": 0.0019908840527354987,
+          "bridge": 0.0,
+          "settlement": 1.7696347859308402e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.871613974913089e-12,
+          "floor": 0.001989141340769898,
+          "bridge": 0.0,
+          "settlement": 1.7694179454963433e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.4055202274553267e-12,
+          "floor": 0.0019882149757351193,
+          "bridge": 0.0,
+          "settlement": 1.7763568394002505e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.3819834993332734e-12,
+          "floor": 0.0019906228547792236,
+          "bridge": 0.0,
+          "settlement": 1.7763568394002505e-18,
+          "passed": 552,
+          "requested": 552
+        }
+      ],
+      "archive": "21be3013bf54e6d7fb80fcf38a9aae54f6194fbe1e03c4f1165ea6852eb363c2",
+      "policy": "abdcddd63fa16d5dea7f2de8a73a1e0ea340894538e9c26b62687faf7ab8f969",
+      "windows": {
+        "national": {
+          "price_ratio": 0.954225784437629,
+          "capacity_ratio": 0.43611548905620806,
+          "serial": {
+            "total": -0.027760910017558895,
+            "even": -5.48253166048925e-06,
+            "demand": -0.022820491468042315,
+            "material": -0.008242503952772474,
+            "demand_material": -3.336040471524732e-06,
+            "investment": 0.003309512377696655,
+            "demand_investment": 9.912477757222156e-07,
+            "material_investment": 4.0034978802533564e-07,
+            "all": 1.2749321482516853e-13
+          },
+          "current": {
+            "output": {
+              "total": 0.15748420858673176,
+              "even": -2.7880524168176614e-05,
+              "demand": 0.45985895521699544,
+              "material": -0.2977892370724421,
+              "demand_material": -2.1892465083761982e-05,
+              "investment": -0.00453005868203676,
+              "demand_investment": -2.9952496065806914e-06,
+              "material_investment": -2.68228733210595e-06,
+              "all": -3.495941371460634e-10
+            },
+            "capacity": {
+              "total": -0.023987063783995368,
+              "even": -1.8961715594593767e-06,
+              "demand": -0.003661762080376524,
+              "material": 0.0037002695042893516,
+              "demand_material": -7.187108298754125e-08,
+              "investment": -0.024023345676691295,
+              "demand_investment": -1.8567042291692388e-07,
+              "material_investment": -7.182027860448119e-08,
+              "all": 2.127071899062796e-12
+            },
+            "utilization": {
+              "total": 0.18147127237072716,
+              "even": -2.59843526087172e-05,
+              "demand": 0.46352071729737204,
+              "material": -0.30148950657673157,
+              "demand_material": -2.1820594000774455e-05,
+              "investment": 0.01949328699465454,
+              "demand_investment": -2.809579183663767e-06,
+              "material_investment": -2.610467053501472e-06,
+              "all": -3.517212090451164e-10
+            },
+            "planned": {
+              "total": -0.021780475270981172,
+              "even": -1.2648709737573727e-05,
+              "demand": 0.0009891870899590134,
+              "material": -0.018228323213366003,
+              "demand_material": -2.3165165577379656e-06,
+              "investment": -0.004522532350815445,
+              "demand_investment": -2.675060084300658e-06,
+              "material_investment": -1.1662873406334512e-06,
+              "all": -2.2303850453098083e-10
+            },
+            "revision": {
+              "total": 0.0,
+              "even": 0.0,
+              "demand": 0.0,
+              "material": 0.0,
+              "demand_material": 0.0,
+              "investment": 0.0,
+              "demand_investment": 0.0,
+              "material_investment": 0.0,
+              "all": 0.0
+            },
+            "execution": {
+              "total": 0.179264683857713,
+              "even": -1.523181443060288e-05,
+              "demand": 0.45886976812703645,
+              "material": -0.2795609138590762,
+              "demand_material": -1.9575948526024013e-05,
+              "investment": -7.526331221316875e-06,
+              "demand_investment": -3.2018952228003277e-07,
+              "material_investment": -1.5159999914725002e-06,
+              "all": -1.2655563261505388e-10
+            },
+            "own": {
+              "total": 0.13491069118836885,
+              "even": -2.613014952868237e-05,
+              "demand": 0.421294189117661,
+              "material": -0.2825697717562575,
+              "demand_material": -2.058460498208772e-05,
+              "investment": -0.003761977324792585,
+              "demand_investment": -2.6402693382162233e-06,
+              "material_investment": -2.3935125229700598e-06,
+              "all": -3.1186994853001316e-10
+            },
+            "toll": {
+              "total": 0.022573517398362757,
+              "even": -1.7503746394954342e-06,
+              "demand": 0.03856476609933421,
+              "material": -0.015219465316184415,
+              "demand_material": -1.307860101667927e-06,
+              "investment": -0.0007680813572441791,
+              "demand_investment": -3.549802683643233e-07,
+              "material_investment": -2.8877480913743765e-07,
+              "all": -3.772418861761427e-11
+            },
+            "run": {
+              "total": 0.08730558491182126,
+              "even": -3.574056951153753e-06,
+              "demand": 0.16118679520327167,
+              "material": -0.09012727170957748,
+              "demand_material": 2.829477798685959e-06,
+              "investment": 0.016246984615503356,
+              "demand_investment": -1.5899356234137739e-07,
+              "material_investment": -1.9766688842120054e-08,
+              "all": 1.4202735574096443e-10
+            },
+            "intensity": {
+              "total": 0.09416568745890588,
+              "even": -2.2410295657563482e-05,
+              "demand": 0.3023339220941003,
+              "material": -0.2113622348671541,
+              "demand_material": -2.465007179946041e-05,
+              "investment": 0.0032463023791511865,
+              "demand_investment": -2.6505856213223904e-06,
+              "material_investment": -2.590700364659349e-06,
+              "all": -4.937485647861074e-10
+            }
+          },
+          "lag": {
+            "output": {
+              "total": 0.3330163413391949,
+              "even": 2.228937998856446e-05,
+              "demand": 0.44481846911587875,
+              "material": -0.1074825077947201,
+              "demand_material": -1.5530641247429256e-05,
+              "investment": -0.004320871033457072,
+              "demand_investment": -1.8163995868007566e-06,
+              "material_investment": -3.6905111321712483e-06,
+              "all": -7.765288277324623e-10
+            },
+            "capacity": {
+              "total": -0.024505911434640832,
+              "even": -1.4984979147011908e-06,
+              "demand": -0.005091689834043863,
+              "material": 0.003426802240490485,
+              "demand_material": -1.5056794237869298e-07,
+              "investment": -0.02283919094494759,
+              "demand_investment": -1.2215545339080356e-07,
+              "material_investment": -6.167720975251991e-08,
+              "all": 2.380360759721841e-12
+            },
+            "utilization": {
+              "total": 0.3575222527738357,
+              "even": 2.3787877903265655e-05,
+              "demand": 0.44991015894992253,
+              "material": -0.11090931003521058,
+              "demand_material": -1.5380073305050562e-05,
+              "investment": 0.018518319911490527,
+              "demand_investment": -1.694244133409953e-06,
+              "material_investment": -3.6288339224187234e-06,
+              "all": -7.789091884922014e-10
+            },
+            "planned": {
+              "total": 0.3238027348475452,
+              "even": 1.881307995348134e-05,
+              "demand": 0.47002768232736675,
+              "material": -0.14186897293638687,
+              "demand_material": -1.9013904824731192e-05,
+              "investment": -0.004350005790574882,
+              "demand_investment": -1.8377436351562956e-06,
+              "material_investment": -3.929351080958023e-06,
+              "all": -8.33272500361512e-10
+            },
+            "revision": {
+              "total": 0.0,
+              "even": 0.0,
+              "demand": 0.0,
+              "material": 0.0,
+              "demand_material": 0.0,
+              "investment": 0.0,
+              "demand_investment": 0.0,
+              "material_investment": 0.0,
+              "all": 0.0
+            },
+            "execution": {
+              "total": 0.009213606491649682,
+              "even": 3.476300035083121e-06,
+              "demand": -0.025209213211488068,
+              "material": 0.03438646514166674,
+              "demand_material": 3.4832635773019203e-06,
+              "investment": 2.9134757117809743e-05,
+              "demand_investment": 2.134404835553837e-08,
+              "material_investment": 2.388399487867762e-07,
+              "all": 5.6743672629052124e-11
+            },
+            "own": {
+              "total": 0.24271895623682743,
+              "even": 2.1430106696603338e-05,
+              "demand": 0.30715008020325196,
+              "material": -0.06084997144753925,
+              "demand_material": -1.1479513325519113e-05,
+              "investment": -0.003586472353846248,
+              "demand_investment": -1.4861209411106692e-06,
+              "material_investment": -3.1439309764887382e-06,
+              "all": -7.064925936730759e-10
+            },
+            "toll": {
+              "total": 0.09029738510236798,
+              "even": 8.5927329196283e-07,
+              "demand": 0.1376683889126272,
+              "material": -0.04663253634718083,
+              "demand_material": -4.05112792191216e-06,
+              "investment": -0.0007343986796108134,
+              "demand_investment": -3.3027864569022933e-07,
+              "material_investment": -5.465801556815052e-07,
+              "all": -7.003623406296169e-11
+            },
+            "run": {
+              "total": 0.10606262636267035,
+              "even": -5.430358249531534e-07,
+              "demand": 0.14423052188927316,
+              "material": -0.0535701359106618,
+              "demand_material": 1.092081742012903e-07,
+              "investment": 0.01540330539278988,
+              "demand_investment": -3.157711751965533e-07,
+              "material_investment": -3.154716823656984e-07,
+              "all": 6.177738729824385e-11
+            },
+            "intensity": {
+              "total": 0.2514596264111653,
+              "even": 2.4330913728218806e-05,
+              "demand": 0.30567963706064943,
+              "material": -0.05733917412454881,
+              "demand_material": -1.5489281479251867e-05,
+              "investment": 0.003115014518700644,
+              "demand_investment": -1.3784729582134006e-06,
+              "material_investment": -3.3133622400530257e-06,
+              "all": -8.406865757904215e-10
+            }
+          },
+          "prefix": [
+            {
+              "total": 0.23316979693900686,
+              "even": -1.654334598533725e-05,
+              "demand": 0.5045306628114704,
+              "material": -0.2683396379185642,
+              "demand_material": -2.0720019452789228e-05,
+              "investment": -0.002979781826484182,
+              "demand_investment": -2.878039683728963e-06,
+              "material_investment": -1.3044585116815408e-06,
+              "all": -2.6378165885807313e-10
+            },
+            {
+              "total": 0.18387885992271227,
+              "even": -2.270742658437794e-05,
+              "demand": 0.4744938292719088,
+              "material": -0.28671088711073917,
+              "demand_material": -1.9470586781400587e-05,
+              "investment": -0.003857884602066639,
+              "demand_investment": -2.418102537148608e-06,
+              "material_investment": -1.6012163137800252e-06,
+              "all": -3.0417406466822826e-10
+            },
+            {
+              "total": 0.15748420858673176,
+              "even": -2.7880524168176614e-05,
+              "demand": 0.45985895521699544,
+              "material": -0.2977892370724421,
+              "demand_material": -2.1892465083761982e-05,
+              "investment": -0.00453005868203676,
+              "demand_investment": -2.9952496065806914e-06,
+              "material_investment": -2.68228733210595e-06,
+              "all": -3.495941371460634e-10
+            }
+          ],
+          "distribution": {
+            "total": {
+              "above": 15,
+              "low": -0.01434693393969982,
+              "high": 0.28887136980179434,
+              "mean": 0.1528116861423542,
+              "mc_se_mean": 0.022213914606224627
+            },
+            "demand": {
+              "above": 16,
+              "low": 0.35486002249302423,
+              "high": 0.5658745505036892,
+              "mean": 0.45733090664387377,
+              "mc_se_mean": 0.013420860155075048
+            },
+            "investment": {
+              "above": 0,
+              "low": -0.009774791219353802,
+              "high": -0.0009221077997787333,
+              "mean": -0.004668733821049639,
+              "mc_se_mean": 0.0007834166620722083
+            },
+            "material": {
+              "above": 0,
+              "low": -0.37145403158817475,
+              "high": -0.2458307628785844,
+              "mean": -0.2997950149797951,
+              "mc_se_mean": 0.009879957734121956
+            }
+          }
+        },
+        "three": {
+          "price_ratio": 0.9577209512064117,
+          "capacity_ratio": 0.4337546022061138,
+          "serial": {
+            "total": -0.028444035103438292,
+            "even": -5.1360759890585426e-06,
+            "demand": -0.02977938853011763,
+            "material": -0.001804486956201945,
+            "demand_material": -3.4238762911396406e-06,
+            "investment": 0.003147084652106988,
+            "demand_investment": 8.643284787296871e-07,
+            "material_investment": 4.5134572950804967e-07,
+            "all": 8.846267582489376e-12
+          },
+          "current": {
+            "output": {
+              "total": 0.1464340655458699,
+              "even": -2.8866843868993896e-05,
+              "demand": 0.4531609012649651,
+              "material": -0.30238273349707095,
+              "demand_material": -2.1155388290401364e-05,
+              "investment": -0.004288598140166471,
+              "demand_investment": -2.819395560440936e-06,
+              "material_investment": -2.662147304115874e-06,
+              "all": -3.0683384009118985e-10
+            },
+            "capacity": {
+              "total": -0.022389314110037355,
+              "even": -1.5234270941155987e-06,
+              "demand": -0.0034364258510690775,
+              "material": 0.004114759443758123,
+              "demand_material": -1.2202603439333362e-07,
+              "investment": -0.0230657946279058,
+              "demand_investment": -1.716456929673576e-07,
+              "material_investment": -3.5977656250922277e-08,
+              "all": 1.6571304541957067e-12
+            },
+            "utilization": {
+              "total": 0.16882337965590724,
+              "even": -2.7343416774878246e-05,
+              "demand": 0.4565973271160341,
+              "material": -0.306497492940829,
+              "demand_material": -2.1033362256008055e-05,
+              "investment": 0.018777196487739335,
+              "demand_investment": -2.6477498674735776e-06,
+              "material_investment": -2.6261696478649583e-06,
+              "all": -3.0849097054540543e-10
+            },
+            "planned": {
+              "total": -0.029880084410432127,
+              "even": -1.2997003129584827e-05,
+              "demand": -0.005933008768583706,
+              "material": -0.019635024856830854,
+              "demand_material": -1.7740486355220023e-06,
+              "investment": -0.004293649182782209,
+              "demand_investment": -2.508525341935154e-06,
+              "material_investment": -1.12184147132068e-06,
+              "all": -1.8365699727884238e-10
+            },
+            "revision": {
+              "total": 0.0,
+              "even": 0.0,
+              "demand": 0.0,
+              "material": 0.0,
+              "demand_material": 0.0,
+              "investment": 0.0,
+              "demand_investment": 0.0,
+              "material_investment": 0.0,
+              "all": 0.0
+            },
+            "execution": {
+              "total": 0.176314149956302,
+              "even": -1.586984073940906e-05,
+              "demand": 0.45909391003354877,
+              "material": -0.28274770864024007,
+              "demand_material": -1.9381339654879363e-05,
+              "investment": 5.051042615738172e-06,
+              "demand_investment": -3.108702185057819e-07,
+              "material_investment": -1.540305832795194e-06,
+              "all": -1.2317684281235328e-10
+            },
+            "own": {
+              "total": 0.12680166463065617,
+              "even": -2.693354155105064e-05,
+              "demand": 0.4164255921786214,
+              "material": -0.28600172209507446,
+              "demand_material": -1.9902721265674143e-05,
+              "investment": -0.003570508072098636,
+              "demand_investment": -2.4924467024446587e-06,
+              "material_investment": -2.368400954483279e-06,
+              "all": -2.7031849657902163e-10
+            },
+            "toll": {
+              "total": 0.01963240091521388,
+              "even": -1.933302317943676e-06,
+              "demand": 0.036735309086343634,
+              "material": -0.01638101140199627,
+              "demand_material": -1.2526670247203989e-06,
+              "investment": -0.000718090068067839,
+              "demand_investment": -3.2694885799581273e-07,
+              "material_investment": -2.9374634963364135e-07,
+              "all": -3.6515343509428144e-11
+            },
+            "run": {
+              "total": 0.0801600822965481,
+              "even": -3.967814925010846e-06,
+              "demand": 0.15793225108254677,
+              "material": -0.0934923675647409,
+              "demand_material": 2.8860783184626923e-06,
+              "investment": 0.0157214687070326,
+              "demand_investment": -1.1743654204488388e-07,
+              "material_investment": -7.08999150672105e-08,
+              "all": 1.4477331136955807e-10
+            },
+            "intensity": {
+              "total": 0.08866329735935914,
+              "even": -2.3375601849867448e-05,
+              "demand": 0.29866507603348746,
+              "material": -0.21300512537608812,
+              "demand_material": -2.391944057447072e-05,
+              "investment": 0.0030557277807067257,
+              "demand_investment": -2.530313325428693e-06,
+              "material_investment": -2.5552697327977405e-06,
+              "all": -4.5326428191493354e-10
+            }
+          },
+          "lag": {
+            "output": {
+              "total": 0.3231251804864118,
+              "even": 2.086032855414751e-05,
+              "demand": 0.4414845422853052,
+              "material": -0.11426884419001983,
+              "demand_material": -1.576981737764355e-05,
+              "investment": -0.004090199939046142,
+              "demand_investment": -1.7155816966418937e-06,
+              "material_investment": -3.691842609541866e-06,
+              "all": -7.566977053328271e-10
+            },
+            "capacity": {
+              "total": -0.02310053987670663,
+              "even": -1.3701858601980526e-06,
+              "demand": -0.004938375514823458,
+              "material": 0.003732529013544563,
+              "demand_material": -1.68673304756274e-07,
+              "investment": -0.02189300913939967,
+              "demand_investment": -1.1014525498394003e-07,
+              "material_investment": -3.5233875084594087e-08,
+              "all": 2.2669579075020837e-12
+            },
+            "utilization": {
+              "total": 0.34622572036311844,
+              "even": 2.2230514414345602e-05,
+              "demand": 0.4464229178001285,
+              "material": -0.11800137320356437,
+              "demand_material": -1.560114407288728e-05,
+              "investment": 0.017802809200353525,
+              "demand_investment": -1.6054364416579535e-06,
+              "material_investment": -3.656608734457272e-06,
+              "all": -7.589646632403596e-10
+            },
+            "planned": {
+              "total": 0.3238389097571795,
+              "even": 1.8987392337554293e-05,
+              "demand": 0.47042856846424597,
+              "material": -0.14245229770482526,
+              "demand_material": -1.9134114254146475e-05,
+              "investment": -0.004131571178800124,
+              "demand_investment": -1.7637738551566804e-06,
+              "material_investment": -3.878522826779931e-06,
+              "all": -8.048425679935565e-10
+            },
+            "revision": {
+              "total": 0.0,
+              "even": 0.0,
+              "demand": 0.0,
+              "material": 0.0,
+              "demand_material": 0.0,
+              "investment": 0.0,
+              "demand_investment": 0.0,
+              "material_investment": 0.0,
+              "all": 0.0
+            },
+            "execution": {
+              "total": -0.0007137292707676937,
+              "even": 1.8729362165932502e-06,
+              "demand": -0.02894402617894081,
+              "material": 0.02818345351480543,
+              "demand_material": 3.364296876502904e-06,
+              "investment": 4.1371239753981426e-05,
+              "demand_investment": 4.8192158514787976e-08,
+              "material_investment": 1.8668021723806313e-07,
+              "all": 4.814486266072762e-11
+            },
+            "own": {
+              "total": 0.23337414661193656,
+              "even": 2.0148696708809454e-05,
+              "demand": 0.3035681934076186,
+              "material": -0.06679526558411404,
+              "demand_material": -1.1732023458507832e-05,
+              "investment": -0.003402636204909567,
+              "demand_investment": -1.411058468753342e-06,
+              "material_investment": -3.14993249050028e-06,
+              "all": -6.889495888880934e-10
+            },
+            "toll": {
+              "total": 0.08975103387447586,
+              "even": 7.116318453397336e-07,
+              "demand": 0.13791634887768695,
+              "material": -0.04747357860590567,
+              "demand_material": -4.037793919137071e-06,
+              "investment": -0.0006875637341365688,
+              "demand_investment": -3.045232278883991e-07,
+              "material_investment": -5.419101190405829e-07,
+              "all": -6.774811644674233e-11
+            },
+            "run": {
+              "total": 0.10022263346311669,
+              "even": -9.611249463180597e-07,
+              "demand": 0.14232318187696621,
+              "material": -0.0569674342969173,
+              "demand_material": 1.7842927429940818e-07,
+              "investment": 0.014868291044814859,
+              "demand_investment": -2.808968085674374e-07,
+              "material_investment": -3.4163442991450865e-07,
+              "all": 6.516343953970163e-11
+            },
+            "intensity": {
+              "total": 0.24600308690000178,
+              "even": 2.3191639360663647e-05,
+              "demand": 0.30409973592316236,
+              "material": -0.06103393890664709,
+              "demand_material": -1.577957334718671e-05,
+              "investment": 0.0029345181555386632,
+              "demand_investment": -1.3245396330905138e-06,
+              "material_investment": -3.3149743045427647e-06,
+              "all": -8.241281027800064e-10
+            }
+          },
+          "prefix": [
+            {
+              "total": 0.20770520986961172,
+              "even": -1.7936938990267176e-05,
+              "demand": 0.4872831729527278,
+              "material": -0.276480952463955,
+              "demand_material": -2.251227328509177e-05,
+              "investment": -0.0030522924529364564,
+              "demand_investment": -2.9837940239515574e-06,
+              "material_investment": -1.284945249345715e-06,
+              "all": -2.1467597645019675e-10
+            },
+            {
+              "total": 0.16990338099684912,
+              "even": -2.154512647254575e-05,
+              "demand": 0.4659501475576929,
+              "material": -0.2922803340717795,
+              "demand_material": -2.0175899874652406e-05,
+              "investment": -0.0037207552733361255,
+              "demand_investment": -2.460052211114911e-06,
+              "material_investment": -1.4958615294842348e-06,
+              "all": -2.7564030380998784e-10
+            },
+            {
+              "total": 0.1464340655458699,
+              "even": -2.8866843868993896e-05,
+              "demand": 0.4531609012649651,
+              "material": -0.30238273349707095,
+              "demand_material": -2.1155388290401364e-05,
+              "investment": -0.004288598140166471,
+              "demand_investment": -2.819395560440936e-06,
+              "material_investment": -2.662147304115874e-06,
+              "all": -3.0683384009118985e-10
+            }
+          ],
+          "distribution": {
+            "total": {
+              "above": 15,
+              "low": -0.03468806427048475,
+              "high": 0.2814188326873549,
+              "mean": 0.14335742454525163,
+              "mc_se_mean": 0.022473802977548946
+            },
+            "demand": {
+              "above": 16,
+              "low": 0.3612510521685596,
+              "high": 0.55312523806241,
+              "mean": 0.4514425824755398,
+              "mc_se_mean": 0.013196639240699018
+            },
+            "investment": {
+              "above": 0,
+              "low": -0.009897447879487068,
+              "high": -0.0010026484048126438,
+              "mean": -0.0043938002450744544,
+              "mc_se_mean": 0.0007426404794390687
+            },
+            "material": {
+              "above": 0,
+              "low": -0.3940927171648758,
+              "high": -0.2442226934898199,
+              "mean": -0.30363583807648437,
+              "mc_se_mean": 0.01024742202038097
+            }
+          }
+        }
+      }
+    },
+    "R116": {
+      "complete": true,
+      "records": [
+        {
+          "peak": 1.3653522756840175e-12,
+          "floor": 0.001991187446023194,
+          "bridge": 0.0,
+          "settlement": 8.877447388311311e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.6850965067760626e-12,
+          "floor": 0.0019807263885269484,
+          "bridge": 0.0,
+          "settlement": 3.5466421466345825e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.5858425683745736e-12,
+          "floor": 0.0019888606514958072,
+          "bridge": 0.0,
+          "settlement": 1.773754754186285e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.6934010577406298e-12,
+          "floor": 0.001978562547986585,
+          "bridge": 0.0,
+          "settlement": 3.544473742289611e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.9053647548616937e-12,
+          "floor": 0.0019806969920732015,
+          "bridge": 0.0,
+          "settlement": 3.50376195071278e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.4832579608992091e-12,
+          "floor": 0.0019946446743921427,
+          "bridge": 0.0,
+          "settlement": 8.881784197001253e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.928679438378822e-12,
+          "floor": 0.0019870531150363554,
+          "bridge": 0.0,
+          "settlement": 1.7763568394002505e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.592614928824787e-12,
+          "floor": 0.001988728030684907,
+          "bridge": 0.0,
+          "settlement": 1.7763568394002505e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.3894441153183834e-12,
+          "floor": 0.0019941576008664003,
+          "bridge": 0.0,
+          "settlement": 8.881784197001253e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.3639089857520048e-12,
+          "floor": 0.0019920292407270223,
+          "bridge": 0.0,
+          "settlement": 8.881784197001253e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.6658896484500474e-12,
+          "floor": 0.0019876538240190954,
+          "bridge": 0.0,
+          "settlement": 1.774622115924274e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.3115064589896974e-12,
+          "floor": 0.0019918127616652347,
+          "bridge": 0.0,
+          "settlement": 8.881784197001253e-19,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.7240653349404056e-12,
+          "floor": 0.001989558241235829,
+          "bridge": 0.0,
+          "settlement": 1.737867662277015e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 1.5309975509580909e-12,
+          "floor": 0.0019872303391750045,
+          "bridge": 0.0,
+          "settlement": 1.7486012637846216e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.0333734696009742e-12,
+          "floor": 0.001986811253210837,
+          "bridge": 0.0,
+          "settlement": 1.7763568394002505e-18,
+          "passed": 552,
+          "requested": 552
+        },
+        {
+          "peak": 2.049249658853114e-12,
+          "floor": 0.0019893519579117585,
+          "bridge": 0.0,
+          "settlement": 1.7680626927807365e-18,
+          "passed": 552,
+          "requested": 552
+        }
+      ],
+      "archive": "16994c846104c1a54180021280668b336429182f655b92641bb939f661cef232",
+      "policy": "f82777adf185b5635f022b8bb3a9b7215bfb18e44ef72870918fbe8ea716adf5",
+      "windows": {
+        "national": {
+          "price_ratio": 0.8671268023371477,
+          "capacity_ratio": 0.4041597745977367,
+          "serial": {
+            "total": -0.022920678679973903,
+            "even": -4.33705264561468e-06,
+            "demand": -0.0058165520408258896,
+            "material": -0.01993207003189556,
+            "demand_material": -4.580597120863891e-06,
+            "investment": 0.0028359582837747285,
+            "demand_investment": 8.068622394973208e-07,
+            "material_investment": 9.595151637700202e-08,
+            "all": -5.501658155920872e-11
+          },
+          "current": {
+            "output": {
+              "total": 0.1285765232792917,
+              "even": -3.889963675108592e-05,
+              "demand": 0.5151093735130207,
+              "material": -0.38218310365983954,
+              "demand_material": -3.513929938492086e-05,
+              "investment": -0.004268517936221917,
+              "demand_investment": -2.8983062741035603e-06,
+              "material_investment": -4.290823003268814e-06,
+              "all": -5.722541272255072e-10
+            },
+            "capacity": {
+              "total": -0.022461793275300356,
+              "even": -1.8945607150404426e-06,
+              "demand": -0.0034247630233450645,
+              "material": 0.0036408958596112874,
+              "demand_material": -6.6955092517354e-08,
+              "investment": -0.02267572238825383,
+              "demand_investment": -1.7550520296439283e-07,
+              "material_investment": -6.670426555141196e-08,
+              "all": 1.9633268575386782e-12
+            },
+            "utilization": {
+              "total": 0.15103831655459204,
+              "even": -3.700507603604549e-05,
+              "demand": 0.5185341365363658,
+              "material": -0.38582399951945096,
+              "demand_material": -3.5072344292403525e-05,
+              "investment": 0.018407204452031912,
+              "demand_investment": -2.7228010711391694e-06,
+              "material_investment": -4.224118737717404e-06,
+              "all": -5.742174540831032e-10
+            },
+            "planned": {
+              "total": -0.0034784658398119847,
+              "even": -1.0390252323815393e-05,
+              "demand": 0.02353742227230437,
+              "material": -0.022741966173672152,
+              "demand_material": -4.671315698245477e-06,
+              "investment": -0.004256437248916062,
+              "demand_investment": -1.573350887257226e-06,
+              "material_investment": -8.496247721215384e-07,
+              "all": -1.4584669598722748e-10
+            },
+            "revision": {
+              "total": 0.06602910614012894,
+              "even": -1.4254869951492044e-05,
+              "demand": 0.24578856011006056,
+              "material": -0.1797220442722975,
+              "demand_material": -1.472861126089837e-05,
+              "investment": -6.042579912729716e-06,
+              "demand_investment": -6.625556019620304e-07,
+              "material_investment": -1.7208783472922893e-06,
+              "all": -2.0255975472112804e-10
+            },
+            "execution": {
+              "total": 0.06602588297897474,
+              "even": -1.4254514475778473e-05,
+              "demand": 0.2457833911306558,
+              "material": -0.17971909321386997,
+              "demand_material": -1.5739372425777022e-05,
+              "investment": -6.038107393124558e-06,
+              "demand_investment": -6.623997848843019e-07,
+              "material_investment": -1.7203198838549873e-06,
+              "all": -2.2384767651720715e-10
+            },
+            "own": {
+              "total": 0.10543939169097055,
+              "even": -3.710576533231643e-05,
+              "demand": 0.4764944159948278,
+              "material": -0.36743316054831343,
+              "demand_material": -3.38012663575351e-05,
+              "investment": -0.0035443749765479912,
+              "demand_investment": -2.5754075404457335e-06,
+              "material_investment": -4.005803226786267e-06,
+              "all": -5.365387333491758e-10
+            },
+            "toll": {
+              "total": 0.023137131588320425,
+              "even": -1.7938714187709838e-06,
+              "demand": 0.03861495751819276,
+              "material": -0.014749943111526727,
+              "demand_material": -1.3380330273839395e-06,
+              "investment": -0.0007241429596739253,
+              "demand_investment": -3.2289873365769596e-07,
+              "material_investment": -2.850197764821432e-07,
+              "all": -3.5715393888620484e-11
+            },
+            "run": {
+              "total": 0.07283025053793107,
+              "even": -4.3544461772008615e-06,
+              "demand": 0.15644190576974307,
+              "material": -0.09894589816824467,
+              "demand_material": 3.6605040318764397e-06,
+              "investment": 0.015335057477218323,
+              "demand_investment": -1.0376162875550044e-07,
+              "material_investment": -1.7029289318495776e-08,
+              "all": 1.9227775274317187e-10
+            },
+            "intensity": {
+              "total": 0.07820806601666098,
+              "even": -3.265062985884463e-05,
+              "demand": 0.3620922307666227,
+              "material": -0.2868781013512062,
+              "demand_material": -3.8732848324279965e-05,
+              "investment": 0.0030721469748135905,
+              "demand_investment": -2.619039442383668e-06,
+              "material_investment": -4.207089448398912e-06,
+              "all": -7.664952068262542e-10
+            }
+          },
+          "lag": {
+            "output": {
+              "total": 0.2443862886600216,
+              "even": 2.141132755054398e-05,
+              "demand": 0.28522974386248373,
+              "material": -0.036786817343550285,
+              "demand_material": -3.331330971481861e-06,
+              "investment": -0.004069912771387649,
+              "demand_investment": -2.231029412605831e-06,
+              "material_investment": -2.573546749423088e-06,
+              "all": -5.079411896357619e-10
+            },
+            "capacity": {
+              "total": -0.02281265175432584,
+              "even": -1.432310191110193e-06,
+              "demand": -0.004697004499319843,
+              "material": 0.003429424009714217,
+              "demand_material": -1.4844136314160577e-07,
+              "investment": -0.021543307708125764,
+              "demand_investment": -1.2742423312761493e-07,
+              "material_investment": -5.5383503813744525e-08,
+              "all": 2.6967401621010253e-12
+            },
+            "utilization": {
+              "total": 0.2671989404143474,
+              "even": 2.2843637741654155e-05,
+              "demand": 0.28992674836180343,
+              "material": -0.04021624135326449,
+              "demand_material": -3.18288960834028e-06,
+              "investment": 0.017473394936738114,
+              "demand_investment": -2.1036051794782152e-06,
+              "material_investment": -2.5181632456093354e-06,
+              "all": -5.106379297978429e-10
+            },
+            "planned": {
+              "total": 0.2281396852802337,
+              "even": 1.6443000448201113e-05,
+              "demand": 0.3128052102444075,
+              "material": -0.0805645477356179,
+              "demand_material": -8.399562412681102e-06,
+              "investment": -0.004103726670419234,
+              "demand_investment": -2.274771086303116e-06,
+              "material_investment": -3.0185807374548445e-06,
+              "all": -6.443484492735285e-10
+            },
+            "revision": {
+              "total": 0.008123998023999338,
+              "even": 2.4844630092179277e-06,
+              "demand": -0.013788943627048415,
+              "material": 0.021890701178702322,
+              "demand_material": 2.6132859265930116e-06,
+              "investment": 1.6897979068824323e-05,
+              "demand_investment": 2.202758739434522e-08,
+              "material_investment": 2.226461608753182e-07,
+              "all": 7.059251956253747e-11
+            },
+            "execution": {
+              "total": 0.008122605355788525,
+              "even": 2.4838640931249206e-06,
+              "demand": -0.013786522754875484,
+              "material": 0.021887029213365317,
+              "demand_material": 2.454945514606223e-06,
+              "investment": 1.6915919962760786e-05,
+              "demand_investment": 2.1714086302942607e-08,
+              "material_investment": 2.2238782715644148e-07,
+              "all": 6.581474007523231e-11
+            },
+            "own": {
+              "total": 0.17298833225560142,
+              "even": 2.228202822504186e-05,
+              "demand": 0.1617310212920713,
+              "material": 0.01461289593238143,
+              "demand_material": 1.2404844858415657e-06,
+              "investment": -0.003375411482853152,
+              "demand_investment": -1.8274773579127837e-06,
+              "material_investment": -1.8680986610216814e-06,
+              "all": -4.2269007889864077e-10
+            },
+            "toll": {
+              "total": 0.07139795640442022,
+              "even": -8.70700674496333e-07,
+              "demand": 0.1234987225704123,
+              "material": -0.05139971327593154,
+              "demand_material": -4.571815457329424e-06,
+              "investment": -0.0006945012885344904,
+              "demand_investment": -4.0355205469210323e-07,
+              "material_investment": -7.054480884034505e-07,
+              "all": -8.525111071455786e-11
+            },
+            "run": {
+              "total": 0.08736331624291797,
+              "even": -6.447048410617808e-07,
+              "demand": 0.12367042339891293,
+              "material": -0.05083199360071282,
+              "demand_material": 1.3220419474426067e-07,
+              "investment": 0.014526022957771969,
+              "demand_investment": -3.120953667119764e-07,
+              "material_investment": -3.1197138515903256e-07,
+              "all": 5.434407308177007e-11
+            },
+            "intensity": {
+              "total": 0.17983562417142945,
+              "even": 2.3488342582715938e-05,
+              "demand": 0.16625632496289056,
+              "material": 0.010615752247448327,
+              "demand_material": -3.315093803084501e-06,
+              "investment": 0.0029473719789661424,
+              "demand_investment": -1.7915098127662367e-06,
+              "material_investment": -2.2061918604503076e-06,
+              "all": -5.649820028796106e-10
+            }
+          },
+          "prefix": [
+            {
+              "total": 0.18923405936916374,
+              "even": -2.735528576121063e-05,
+              "demand": 0.5450397040022626,
+              "material": -0.35291838930929476,
+              "demand_material": -3.4940814045548174e-05,
+              "investment": -0.0028191696069171527,
+              "demand_investment": -2.8639862410975384e-06,
+              "material_investment": -2.9251026810762635e-06,
+              "all": -5.28158089232458e-10
+            },
+            {
+              "total": 0.14725811722890644,
+              "even": -3.489487981365357e-05,
+              "demand": 0.5234335187306559,
+              "material": -0.37246672444305046,
+              "demand_material": -3.442693493052932e-05,
+              "investment": -0.0036340019723459026,
+              "demand_investment": -2.386587542918226e-06,
+              "material_investment": -2.9661383286272855e-06,
+              "all": -5.457373808767211e-10
+            },
+            {
+              "total": 0.1285765232792917,
+              "even": -3.889963675108592e-05,
+              "demand": 0.5151093735130207,
+              "material": -0.38218310365983954,
+              "demand_material": -3.513929938492086e-05,
+              "investment": -0.004268517936221917,
+              "demand_investment": -2.8983062741035603e-06,
+              "material_investment": -4.290823003268814e-06,
+              "all": -5.722541272255072e-10
+            }
+          ],
+          "distribution": {
+            "total": {
+              "above": 15,
+              "low": -0.01872904071931823,
+              "high": 0.23407206083283566,
+              "mean": 0.12516736996791686,
+              "mc_se_mean": 0.01822535254093421
+            },
+            "demand": {
+              "above": 16,
+              "low": 0.43758415436561077,
+              "high": 0.5760495245870504,
+              "mean": 0.5141809141883613,
+              "mc_se_mean": 0.009330465727413938
+            },
+            "investment": {
+              "above": 0,
+              "low": -0.009149634313711968,
+              "high": -0.0008470573647256589,
+              "mean": -0.004365501909467909,
+              "mc_se_mean": 0.000729770167226636
+            },
+            "material": {
+              "above": 0,
+              "low": -0.45211766214947247,
+              "high": -0.3362599320624651,
+              "mean": -0.38456659722285724,
+              "mc_se_mean": 0.008932111820207382
+            }
+          }
+        },
+        "three": {
+          "price_ratio": 0.8707531805460931,
+          "capacity_ratio": 0.40225776633853444,
+          "serial": {
+            "total": -0.022028908995252536,
+            "even": -3.7810096262721676e-06,
+            "demand": -0.010776439019834359,
+            "material": -0.013944130135907385,
+            "demand_material": -4.742276021264543e-06,
+            "investment": 0.0026993573109701133,
+            "demand_investment": 6.782892915981361e-07,
+            "material_investment": 1.4789430749140517e-07,
+            "all": -4.8432456963560255e-11
+          },
+          "current": {
+            "output": {
+              "total": 0.12033107866861353,
+              "even": -3.9405756422782145e-05,
+              "demand": 0.5106807388036332,
+              "material": -0.38622655805015327,
+              "demand_material": -3.45491689862683e-05,
+              "investment": -0.004042173083936489,
+              "demand_investment": -2.719586059211665e-06,
+              "material_investment": -4.253964388265456e-06,
+              "all": -5.250734005122989e-10
+            },
+            "capacity": {
+              "total": -0.020960643397306505,
+              "even": -1.5009645592246134e-06,
+              "demand": -0.0032207728295844404,
+              "material": 0.0040490504417008384,
+              "demand_material": -1.2229592040414843e-07,
+              "investment": -0.021787107138401596,
+              "demand_investment": -1.615878101571958e-07,
+              "material_investment": -2.902420022610736e-08,
+              "all": 1.4687068829216665e-12
+            },
+            "utilization": {
+              "total": 0.14129172206592006,
+              "even": -3.7904791863557536e-05,
+              "demand": 0.5139015116332177,
+              "material": -0.39027560849185416,
+              "demand_material": -3.442687306586415e-05,
+              "investment": 0.017744934054465103,
+              "demand_investment": -2.5579982490544712e-06,
+              "material_investment": -4.2249401880393486e-06,
+              "all": -5.265421073952353e-10
+            },
+            "planned": {
+              "total": -0.008387268689032093,
+              "even": -1.0176275449101003e-05,
+              "demand": 0.018514216830427116,
+              "material": -0.022840122275844258,
+              "demand_material": -4.337346479838693e-06,
+              "investment": -0.004044669586756431,
+              "demand_investment": -1.4052043163614208e-06,
+              "material_investment": -7.747238563796185e-07,
+              "all": -1.0675684780029487e-10
+            },
+            "revision": {
+              "total": 0.06436079875250782,
+              "even": -1.4614911396352057e-05,
+              "demand": 0.2460857690527438,
+              "material": -0.18169462511548942,
+              "demand_material": -1.4576436330420614e-05,
+              "investment": 1.2436089563510872e-06,
+              "demand_investment": -6.572965551604412e-07,
+              "material_investment": -1.7399509828838896e-06,
+              "all": -1.9843805763787428e-10
+            },
+            "execution": {
+              "total": 0.06435754860513782,
+              "even": -1.4614569577329093e-05,
+              "demand": 0.24608075292046236,
+              "material": -0.18169181065881956,
+              "demand_material": -1.5635386176008996e-05,
+              "investment": 1.2528938635888787e-06,
+              "demand_investment": -6.570851876898035e-07,
+              "material_investment": -1.7392895490019477e-06,
+              "all": -2.1987849507412677e-10
+            },
+            "own": {
+              "total": 0.0999182607926159,
+              "even": -3.741654741465407e-05,
+              "demand": 0.47366390627773963,
+              "material": -0.3703036829964529,
+              "demand_material": -3.328336213615376e-05,
+              "investment": -0.003364872498077989,
+              "demand_investment": -2.4262274158995894e-06,
+              "material_investment": -3.9633623214406605e-06,
+              "all": -4.913047662004302e-10
+            },
+            "toll": {
+              "total": 0.020412817875996882,
+              "even": -1.9892090081267077e-06,
+              "demand": 0.03701683252589344,
+              "material": -0.015922875053701047,
+              "demand_material": -1.2658068501127938e-06,
+              "investment": -0.0006773005858585015,
+              "demand_investment": -2.933586433117644e-07,
+              "material_investment": -2.906020668237723e-07,
+              "all": -3.376863431391304e-11
+            },
+            "run": {
+              "total": 0.06630785853816289,
+              "even": -4.792895423356972e-06,
+              "demand": 0.15372446741579268,
+              "material": -0.10226545167364895,
+              "demand_material": 3.73027373593454e-06,
+              "investment": 0.014850038493598658,
+              "demand_investment": -6.129616205548905e-08,
+              "material_investment": -7.197420351154926e-08,
+              "all": 1.944735029067321e-10
+            },
+            "intensity": {
+              "total": 0.07498386352775716,
+              "even": -3.3111896440200576e-05,
+              "demand": 0.360177044217425,
+              "material": -0.28801015681820524,
+              "demand_material": -3.81571468017987e-05,
+              "investment": 0.0028948955608664516,
+              "demand_investment": -2.496702086998982e-06,
+              "material_investment": -4.1529659845278e-06,
+              "all": -7.210156103019748e-10
+            }
+          },
+          "lag": {
+            "output": {
+              "total": 0.23267091434702936,
+              "even": 1.957090359485875e-05,
+              "demand": 0.2808750681665936,
+              "material": -0.0443615831087819,
+              "demand_material": -3.577477905078013e-06,
+              "investment": -0.0038538324246372227,
+              "demand_investment": -2.1100012965553747e-06,
+              "material_investment": -2.6212079346057986e-06,
+              "all": -5.026036864195576e-10
+            },
+            "capacity": {
+              "total": -0.02150360638654689,
+              "even": -1.219588518027727e-06,
+              "demand": -0.0045497261688019035,
+              "material": 0.0037113061205844996,
+              "demand_material": -1.6930463453184242e-07,
+              "investment": -0.020663653104494504,
+              "demand_investment": -1.1803417209297879e-07,
+              "material_investment": -2.6308613702113693e-08,
+              "all": 2.1033727056654264e-12
+            },
+            "utilization": {
+              "total": 0.25417452073357627,
+              "even": 2.079049211288647e-05,
+              "demand": 0.28542479433539547,
+              "material": -0.04807288922936641,
+              "demand_material": -3.4081732705461957e-06,
+              "investment": 0.01680982067985728,
+              "demand_investment": -1.991967124462396e-06,
+              "material_investment": -2.594899320903685e-06,
+              "all": -5.04707059125253e-10
+            },
+            "planned": {
+              "total": 0.2279035842600515,
+              "even": 1.675519811206194e-05,
+              "demand": 0.3124169482321008,
+              "material": -0.08061438294532224,
+              "demand_material": -8.68292058707649e-06,
+              "investment": -0.0039018473984240324,
+              "demand_investment": -2.230033964535574e-06,
+              "material_investment": -2.9752447042004333e-06,
+              "all": -6.271592260989617e-10
+            },
+            "revision": {
+              "total": 0.0023842694927604007,
+              "even": 1.4081474794283205e-06,
+              "demand": -0.01577216513417202,
+              "material": 0.01812819665727831,
+              "demand_material": 2.596242843410865e-06,
+              "investment": 2.3996043556530963e-05,
+              "demand_investment": 6.019344324496129e-08,
+              "material_investment": 1.7727804831869665e-07,
+              "all": 6.428317842126466e-11
+            },
+            "execution": {
+              "total": 0.002383060594217485,
+              "even": 1.4075580033684808e-06,
+              "demand": -0.01576971493133514,
+              "material": 0.018124603179262025,
+              "demand_material": 2.509199838587595e-06,
+              "investment": 2.4018930230278257e-05,
+              "demand_investment": 5.983922473523757e-08,
+              "material_investment": 1.7675872127593858e-07,
+              "all": 6.027236125814323e-11
+            },
+            "own": {
+              "total": 0.16176920151082858,
+              "even": 2.058336281418675e-05,
+              "demand": 0.15704745995916725,
+              "material": 0.007906980870676629,
+              "demand_material": 9.729487971641007e-07,
+              "investment": -0.003203144239693583,
+              "demand_investment": -1.729818073394071e-06,
+              "material_investment": -1.921152787344925e-06,
+              "all": -4.2007233557454915e-10
+            },
+            "toll": {
+              "total": 0.07090171283620114,
+              "even": -1.012459219327373e-06,
+              "demand": 0.1238276082074264,
+              "material": -0.052268563979458255,
+              "demand_material": -4.550426702249109e-06,
+              "investment": -0.0006506881849436337,
+              "demand_investment": -3.801832231604418e-07,
+              "material_investment": -7.000551472627021e-07,
+              "all": -8.253135082045265e-11
+            },
+            "run": {
+              "total": 0.08165702673291089,
+              "even": -1.1091023752523683e-06,
+              "demand": 0.1219176737176783,
+              "material": -0.05428915867271206,
+              "demand_material": 1.868728923146268e-07,
+              "investment": 0.01403005067895112,
+              "demand_investment": -2.7558596485580166e-07,
+              "material_investment": -3.412332569007552e-07,
+              "all": 5.769825553636216e-11
+            },
+            "intensity": {
+              "total": 0.17251749400066538,
+              "even": 2.1899594488138823e-05,
+              "demand": 0.1635071206177172,
+              "material": 0.006216269443345658,
+              "demand_material": -3.5950461628607933e-06,
+              "investment": 0.002779770000906158,
+              "demand_investment": -1.7163811596065954e-06,
+              "material_investment": -2.253666064002927e-06,
+              "all": -5.624053146615873e-10
+            }
+          },
+          "prefix": [
+            {
+              "total": 0.1683055633500235,
+              "even": -2.897951458680254e-05,
+              "demand": 0.5317664124137789,
+              "material": -0.3604964144651772,
+              "demand_material": -3.7779335474725194e-05,
+              "investment": -0.00289166965817779,
+              "demand_investment": -2.967067586196095e-06,
+              "material_investment": -3.0384895268743893e-06,
+              "all": -5.332258307547882e-10
+            },
+            {
+              "total": 0.13739275584928456,
+              "even": -3.25455603601541e-05,
+              "demand": 0.5177843248400007,
+              "material": -0.3768106391549274,
+              "demand_material": -3.561406124853814e-05,
+              "investment": -0.003507495605892357,
+              "demand_investment": -2.434906762630826e-06,
+              "material_investment": -2.8391683408241933e-06,
+              "all": -5.331843439985556e-10
+            },
+            {
+              "total": 0.12033107866861353,
+              "even": -3.9405756422782145e-05,
+              "demand": 0.5106807388036332,
+              "material": -0.38622655805015327,
+              "demand_material": -3.45491689862683e-05,
+              "investment": -0.004042173083936489,
+              "demand_investment": -2.719586059211665e-06,
+              "material_investment": -4.253964388265456e-06,
+              "all": -5.250734005122989e-10
+            }
+          ],
+          "distribution": {
+            "total": {
+              "above": 14,
+              "low": -0.01827790361139357,
+              "high": 0.2350578644662241,
+              "mean": 0.11786550636806836,
+              "mc_se_mean": 0.017907691150560075
+            },
+            "demand": {
+              "above": 16,
+              "low": 0.44524308034588805,
+              "high": 0.5710584717500591,
+              "mean": 0.5100939642563388,
+              "mc_se_mean": 0.009200380687734214
+            },
+            "investment": {
+              "above": 0,
+              "low": -0.009324917974311812,
+              "high": -0.0009532775055372218,
+              "mean": -0.004109305900010766,
+              "mc_se_mean": 0.0006904990231561795
+            },
+            "material": {
+              "above": 0,
+              "low": -0.46174447851203293,
+              "high": -0.33384936992666686,
+              "mean": -0.38803800780352904,
+              "mc_se_mean": 0.00881352019405926
+            }
+          }
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "effects.csv": "7aa47da1aa4091482258e08ff1c87fa431ac58952210d60ce6ca52ffe2719845"
+  }
+}
