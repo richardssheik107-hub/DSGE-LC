@@ -1,0 +1,3715 @@
+{
+  "plan": {
+    "tolerance": 1e-11,
+    "signals": [
+      "demand",
+      "material"
+    ],
+    "labels": [
+      "demand",
+      "material",
+      "construction",
+      "collateral"
+    ],
+    "clocks": [
+      "current",
+      "next"
+    ],
+    "key": [
+      "spot",
+      "forward",
+      "q",
+      "c",
+      "inv",
+      "physical",
+      "capacity",
+      "j",
+      "risk"
+    ],
+    "note": "Only an omitted file writer import changed after the first run. Verify every packet, decision and realized transition from the archived four-sign kernel."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+    "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+    "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+    "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/batch_jets.py": "85bc96d61f351efac77f164fd5589c377662cd427c123c2e326d79610ee3f793",
+    "scripts/lc_evidence/reserved_scope.json": "178151ac7b359b0c4f2f7cb7271db3bff4403bd3b6f36ecf2407ed13d01d54a2",
+    "scripts/lc_evidence/reserved.py": "fc248eb39fb25d2aed437a7972629eed61e71f7c0037d4b881e73aa3b80ea208",
+    "scripts/lc_evidence/operations_audit.py": "f5c328d994ce502aca9718c4d2486e3c867fa40d3cca4618625426573f73f494",
+    "scripts/lc_evidence/batch_audit.py": "dbc28d070ac0fa31ba924b67539c0b30c549f4c4461e4657f03c3b21af4ea2e0",
+    "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+    "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+    "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+    "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+    "scripts/lc_evidence/structure_checks.py": "26dcb7a214c84537843085c3f704c4b45328e229d013bfaf334b6cb3c243437c",
+    "docs/validation/lc_evidence_dispatch_20261217.json": "edbc1dac18813d62e9c82b42530294bc13e12f2ac2de8d18eb6ff6bb6825ab9c",
+    "scripts/lc_evidence/dispatch_scope.json": "9ea38201aed8b76f6a7efaf22234ad2b3d5e11672a4db484311e552afddc9dae",
+    "scripts/lc_evidence/dispatch.py": "0460287f8c6ca16de27fa764a90d8328915fdc8e6ee3433080d3c225647108f9",
+    "scripts/lc_evidence/load_test.py": "c0cd97292e3a3105129d86b8878adfefe1420d92db6490cf93a3f9020c775c59",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+    "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+    "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+    "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+    "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+    "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+    "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+    "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+    "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+    "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+    "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+    "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+    "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+    "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+    "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+    "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+    "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+    "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+    "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+    "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+    "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+    "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+    "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+    "scripts/lc_evidence/observability_scope.json": "cbb03225a197fc61073f1c1c8315bf7c73c09376cfdb88684ca6f9e1b62873c6",
+    "scripts/lc_evidence/observability.py": "7b3d12b407c51c601d29c1326c7d1ac38bfb2c0664b78a7cf62567a2fab613ab",
+    "scripts/lc_evidence/wealth_projection.py": "e40592a471bd8ec859e10be9d423427f4d14b60822293d56af34fa7d5af528ed",
+    "scripts/lc_evidence/buffer.py": "faec3615baff1500574b25970a03e73dba6f789e0981758fce9bb2b9bbcecb32",
+    "scripts/lc_evidence/wealth_scope.json": "106e002a5dad67ebb9b847bc1c6a376742ca0647357ed73d102fd841882fb394",
+    "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+    "scripts/lc_evidence/wealth_paths.py": "32abe2d5907df3189545ff4e263d411a1f2c835ab578b5c6fc3844459e5d8734",
+    "scripts/lc_evidence/switch_nodes.py": "029de2c8bebe9a7f06a23bc0eb5d05881c40f3b1a3c889f370c97be8a1ab90c4",
+    "scripts/lc_evidence/switch_scope.json": "1656ce0e68d2b6501ffe9c89eba49b28f58938fbf89654f1af49c901c03be268",
+    "scripts/lc_evidence/switch_fit.py": "15e943ef0d8586d76b245c9fdd19e54e9c7fa6110df5eb5ae1e8d04ecd01a945",
+    "scripts/lc_evidence/wealth_burst.py": "4ef91b13eef41b63bf901adaaf7bcb616d8c75c05586d55ebdfa3904a6a4ba72",
+    "scripts/lc_evidence/switch_check.py": "c89f3d4b574802f0caa97b4b1225985589b1ad91ee276f3c5e0b6385d08699af",
+    "scripts/lc_evidence/switch_inherited.py": "dedd367c24edf6ea511e76f0764a14093f18204d98823fccb611a49a01669498",
+    "scripts/lc_evidence/wealth_cross.py": "447a6fcfc91e7c9bad726bd360905493a25a2ddfc6e330e1a671853b4221e157",
+    "scripts/lc_evidence/horizon_scope.json": "c0b18e5a6935eec3de66566540fe96ec03f0acc8afb7bdb33593ce3c0a77e9ad",
+    "scripts/lc_evidence/horizon.py": "a9da7c20ad3c5b46681c083f7806e6ef788796523e2e7b001dc6fd67cc0816e0",
+    "scripts/lc_evidence/wealth_run.py": "e7308910ef71b02241880a82b5b1fe3e0a0add52d21ac12b495128561080426c",
+    "scripts/lc_evidence/structure_run.py": "789309623fa69cc69f0594141789cd9eefa5ce268846f6515608a472b33bf59f",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+    "scripts/lc_evidence/region_nodes.py": "97026a3479936796e80288b2a82ea59e459ef66ff9e2760028cf4d2f582059a3",
+    "scripts/lc_evidence/region_fit.py": "e692533cd19b8b6da56f4f404060c705fc9c3babcd08bab65105489621102945",
+    "scripts/lc_evidence/region_compare.py": "500c923e536a2eebf1d4033be7279dc5fee5fa351a62b2b45818a4d26ca3e6bc",
+    "scripts/lc_evidence/region_scope.json": "cd692992495d09f1b8ec2b7a014992e5db58a04b450ad4023e215413ee02f0ae",
+    "scripts/lc_evidence/region_policy.py": "05e3818d802771089a83d54c50e3b76744e3b3d60d18210d6543ad47dc35e384",
+    "scripts/lc_evidence/region_paths.py": "399e140494cc42ea7a6a78115a698ab09afd37ad89be26f79b3f2284816eeefd",
+    "scripts/lc_evidence/region_audit.py": "5d181ea469d4366478741a1ce5c324f7d58375daa112df32ee8a5cadc5972226",
+    "docs/validation/lc_evidence_scale_cost_20261219.json": "3cf359307feb31650868034eade89b5fb9d711e68ac25349acf54b8a93b3e0db",
+    "docs/validation/lc_evidence_region_20261219.json": "a854c01e8f4805390c9e5cdff1b9f6ff5cb97aaa59e799054af39420a8ec2a22",
+    "scripts/lc_evidence/scale_paths.py": "e16763fd6240e4c7be7e8903084ed3461e85ebbe62a52112348d0d98f2785034",
+    "docs/validation/lc_evidence_scale_paths_20261219.json": "94cf7f88c6ffa7cdd751c693035e2fc1c23e0c75738a5561634b2effea427b3f",
+    "scripts/lc_evidence/price_output_scope.json": "5a5cbc00daac8eba8d3e6b12ecfab04bf2566342fd2e210a87eec2480bb0a2fa",
+    "scripts/lc_evidence/price_output.py": "b2801e275c2e17d0033ad191ec61c790001be6a5334f2e0af2ce510ed5663e39",
+    "docs/validation/lc_evidence_price_output_20261219.json": "c226ffdcd5fb5bd0d311648b0388cc6e94c32002c0dcace3d02d23abe06b9be0",
+    "scripts/lc_evidence/region_states_scope.json": "38ce29b02a638d21b33c497a70f9bcb1da3bb4305de4b106edbb01a8c35faedd",
+    "scripts/lc_evidence/region_states.py": "c0181a5dc45918bc0702d89a89e79fccb0d7e985bd0ef7c8c77fa56535d9bfb2",
+    "scripts/lc_evidence/region_effects.py": "d49a937b9ef2c3b9ad706f6830937c94f885f241d13bc7c2a68dea83a320f986",
+    "docs/validation/lc_evidence_region_effects_20261219.json": "0a73095db03cc57a67c3bf7c83107575ca30d53d2daf60a7c3bc6db85e91610d",
+    "docs/validation/lc_evidence_region_states_20261219.json": "8f5676d0098afdfb59f380e95958af68dd05179f6c9d409447b2ff686c1c17a1",
+    "scripts/lc_evidence/region_comparison.py": "50dbfea023966dfd657a1486e7ce77287572a26da865bbb23ff10ba224c46afe",
+    "docs/validation/lc_evidence_region_comparison_20261219.json": "c3805e67cbbd53708191f2d39bdaf4c0c258f90d0e846e123d04f8594f159d9f",
+    "scripts/lc_evidence/pq_scope.json": "78a0f04aae7ac90133c651d039fe7467671cb6a9dd77501ed976d8e7b68407af",
+    "scripts/lc_evidence/pq_replay.py": "3db020384fe020f0338c5f6801e1263a860c28c4c86cbb21bf68b030e81ce07b",
+    "scripts/lc_evidence/pq_grid.json": "3afdb71587d9cd6273e8fd33e4b3b2c67f4113b9b3a2e951fa420a95b32b7ff3",
+    "scripts/lc_evidence/pq_grid.py": "e713da1e70a2849bb8f4ad1b2cca6a2ac7cf753b355b654f444496ea4b0fc205",
+    "docs/validation/lc_evidence_pq_grid_20261219.json": "efb1c93d2e2e89eb8ed40f5c3c0857fae5ec2f2b722f256a10741a2105903bf7",
+    "scripts/lc_evidence/pq_routes.py": "ea586a99aa20ff1e967ae12ec88207906e015bb7b55f8b7dbd5cbcb44ae7de5f",
+    "docs/validation/lc_evidence_pq_routes_20261219.json": "a4719b2f90ea096e6c2997b09c91c2dcee75268ab82424b79930d0482e6d4028",
+    "scripts/lc_evidence/pq_lag.json": "44cf7810438065b4234defec5aab1a71c7875b385b62319007dc56e72200ad7b",
+    "scripts/lc_evidence/pq_lag.py": "7f6e9b97dfd6370945d5f324503f7152386d55eda2f9c6d8e9e04c4bf3773e7d",
+    "docs/validation/lc_evidence_pq_lag_20261219.json": "273abbbc48d4289808a9f58af6f306cc9d73266bbc56c540949d56350e36502b",
+    "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+    "scripts/lc_evidence/operations_grid.py": "9e86bd978382fc330cbbf2fa92e3436b09442e8ba89840fa0e7192542f192e9d",
+    "docs/validation/lc_evidence_operations_20261220.json": "fe419ccd7050ff179ffd665e69385ec8987565d9edc4929bf5f95dcade1aef6c",
+    "docs/validation/lc_evidence_lead_test_20261219.json": "37669c35c12c4c5e6708832abb5040397253c66d0b5995727746eb663555df80",
+    "scripts/lc_evidence/operations_share.py": "f73535ddb4d9cd84cd79257823561732a7a703b106402ce0482f3896d94df1d2",
+    "scripts/lc_evidence/batch_grid.py": "04b51814bd87c006ce45a574a3470ac410459136b2fcb8ee607b30b5ea56eaeb",
+    "docs/validation/lc_evidence_batch_grid_20261220.json": "60461bbd7e7865c16e6ce54ea6db5654b5c3f61802172d1325b5f0fb019208e4",
+    "scripts/lc_evidence/reserved_grid.py": "0c4c0f587a91a25bc0c54df568cc5d487afe1170227fc10defc9d059cc7f3497",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "docs/validation/lc_evidence_operations_share_20261220.json": "8ac8d19e515c9fd79e519cd5d63610fe192339e903c8dab3846a2346ed4410bc",
+    "scripts/lc_evidence/price_sample_scope.json": "64d8d43475028c3ac6d83ca1a040c4c4cd6fa6a6c18b972e6a8fe21bd20f90ea",
+    "scripts/lc_evidence/price_sample.py": "42725e687dde964e7341872a77330e8b315d4de07f5d107d439532b8c499aa3a",
+    "docs/validation/lc_evidence_price_sample_20261219.json": "b353d13584338ac40229ec9e2c86f1033a83b5f796116d67b765e332947724be",
+    "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+    "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+    "scripts/lc_evidence/rates.py": "4812ce1d738d92094e5c56677a58e2568cf1cf056a644e88f8368da3c7456771",
+    "scripts/lc_evidence/price_window_scope.json": "25782ea1e0482eb9037d072b9d56252f6e99bbd31b2a6a0304eef95f8f0e911f",
+    "scripts/lc_evidence/price_window.py": "da5a8c42161483edb5e7757c38e76642ce7087949a8ce73128207a894415d3f2",
+    "docs/validation/lc_evidence_price_window_20261219.json": "5a1e51b1d1b09861e806c2d2821a3352e52af6895bbbeb11a34f31c46753d785",
+    "scripts/lc_evidence/operations_omit.py": "0791f9c5a8edd17207f8e661f76f6371324aecf3e1a825f787dc719e40707c8a",
+    "scripts/lc_evidence/dispatch_bounds.py": "0c6310f3b02730c02ce8e815670a170f13e44a3047fad748c8a50dd16fe0a037",
+    "docs/validation/lc_evidence_dispatch_bounds_20261220.json": "7a44d019d57a35e26bf1902c2b9289037ffddf4f902cfb2d09949d74947a7b0d",
+    "scripts/lc_evidence/lead_test_scope.json": "7d51df8539c160ff459f3c827632ad2f66ae51bcca104b95fae1d0e3640c7d6e",
+    "scripts/lc_evidence/lead_test_solver.py": "7e9f6d4df884194b614a1814ffc2300d59c46f24823083adb5c9944d70dd441b",
+    "scripts/lc_evidence/batch_news_scope.json": "d2f0ac157416207efb5cd952dc1e5e3468478e2a496eb092abea087fe4220a1f",
+    "scripts/lc_evidence/batch_news.py": "4ee20698f0d18f123df77ee3729777fede6993adbbfa8469d99ae2f2deac2fc7",
+    "docs/validation/lc_evidence_batch_news_20261220.json": "26595992d6edde267b40e1b233531cbabc484364a575da67bc60e029dfac27ee",
+    "scripts/lc_evidence/schedule_split.py": "4dbcf5f45e2f992a3d80677d4755f4a6cf4560f378811de3f0481876fc100a74",
+    "docs/validation/lc_evidence_outlook_levels_20261220.json": "d958c21a18af7b822371b083afd915dc5b8d259f2e57dd6d14498bc5bf9e17f9",
+    "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+    "docs/validation/lc_evidence_forward_orders_20261220.json": "05beb696ddbc6e38d476fedae587d72e50bd094122c4634891a225ca8ab8259e",
+    "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+    "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+    "scripts/lc_evidence/schedule_clock_scope.json": "ae269e6be31cbc9665e0d890ea08a45681804482f75422751fa3f589409e5bcc",
+    "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+    "scripts/lc_evidence/plan_innovations.py": "03ba1eaa7ad1dda6d9153c3816a0349c764fd822e24f6f24606c204c461b7177",
+    "docs/validation/lc_evidence_plan_innovations_20261220.json": "14ef466062c45f75b8a6ba95720ea698dd90aa081f3d192eaa77d17155407c4b",
+    "scripts/lc_evidence/schedule_inertia.py": "84cdac402f01a6c82fdda0dc354beed4660ce151eee23f69bb81268e326caff8",
+    "docs/validation/lc_evidence_schedule_inertia_20261220.json": "fca22236cec297970d4217e7b6c3ed4e718be137deceb38eb788370ffcff02c5",
+    "scripts/lc_evidence/early_schedule.py": "8aa8b0190b4e237f46d4e2235fff83bd881d1ff9ff9eea6b56b3db346b801546",
+    "docs/validation/lc_evidence_early_schedule_20261220.json": "b9ab0bee101d90d50a724ca2e604baa26edac29019eb4947ef9bd47d9ce9188b",
+    "scripts/lc_evidence/active_lines.py": "97da62e10bba10616a20766eded5073fb24c053f5e2244609d4c1354bf593d33",
+    "docs/validation/lc_evidence_active_lines_20261220.json": "80770fba8b86afe5b1a421f9c7aeaea556c8d406f26676f4ed2041a3233d0ddb",
+    "scripts/lc_evidence/active_revision.py": "8f6c1270e5adda53d085fb0b48aabfaf2315f82c188348525814b7277e5bae39",
+    "scripts/lc_evidence/start_rigidity.py": "328ff3d1fc347ff1a66541c289746842418a64270614f2819705c248f40ea2f2",
+    "scripts/lc_evidence/operating_jets.py": "e4ab3333c5d0912eed77e5a359a61136b457369cef9bdf57ba9b16666f9fb6ba",
+    "scripts/lc_evidence/reserved_audit.py": "6b4d0f125c7939b56c40ac652c8d4eb4cffc253559b83e4a4784765abca5c191",
+    "scripts/lc_evidence/operating_ratios.py": "c78b2310c7a28e43c33a87521bbabf6dea61294a408136dadf54b11927c9f3df",
+    "scripts/lc_evidence/operating_audit.py": "33e742a66a52ea073aeb08abc4c33d10f51515ddc80baacace23ad7be634e9b8",
+    "scripts/lc_evidence/batch_ratios.py": "74d6e31457a0b5fc7978b87b9e304fa484ec9d6ce89e7a7e941d7e194c99ca10",
+    "scripts/lc_evidence/batch_risk.py": "ffcd731b59643d8e0fcca5e2c2310b650dbd9dd997ae28b8f4abf83ea8316094",
+    "scripts/lc_evidence/reserved_jets.py": "040d7284cebdb4c2b2cf5799bb4fa8ec44db75d7950010c15b95e88952e27f0d",
+    "scripts/lc_evidence/reserved_guard.py": "426d86281790d74bbad0a589b9042c01c9bc4dc12f1492e4720ba82a3fdb1291",
+    "scripts/lc_evidence/reserved_validation_scope.json": "f328e1e352cb527a22ba4c1ac129484dc4390d21ee2002ee8bb2359537a88fd6",
+    "scripts/lc_evidence/reserved_risk.py": "381e7aa9d4a978bb48b90fec60c72e4cbee52e67041d5a3f07fc158b983e3973",
+    "scripts/lc_evidence/operating_paths.py": "7b664184fe2c69e58f570b3cddb570a90ae33b541b11ce775ecbb2a67a65bb9b",
+    "scripts/lc_evidence/revision_policy.py": "827aa40b18b2cdd3405d53e923e17ccb79fbeba7283763470ed73de045d1c4a5",
+    "scripts/lc_evidence/revision_paths.py": "26e4c0e2fb8dd8ab8cde9f9d0bbb2abc64c4357cc2018d028c656667eb09f1ab",
+    "docs/validation/lc_evidence_revision_paths_20261220.json": "7fa395daf2c5d15d9cc301b3d9679b7f851daf4f3533642a4ef7905bcdb6caea",
+    "docs/validation/lc_evidence_reserved_risk_20261220.json": "766d3b8c72a236d46cb36316ed96e5b4522027769e4b6feceeb374805c317599",
+    "scripts/lc_evidence/common_operations.py": "ef2e0399ab6ccb160db717be3adbc49a506f8f9efc98fae65eba35e5dd8a9e1f",
+    "docs/validation/lc_evidence_common_operations_20261220.json": "f6e425c929c8c7b019f89613fbbb207b5d476ae60650a8d30affce375c7b4077",
+    "scripts/lc_evidence/operating_response.py": "60b197bec6b14b4c6fd0768c2ad4a3ae13eda36043a4c05f77b5842f117d545d",
+    "scripts/lc_evidence/operating_report.py": "e3f2de6ea3d3bda2e240adc40c77d07edc824acc160a5f1de1f8214537a31e53"
+  },
+  "reports": {
+    "R116": {
+      "design": {
+        "order": 6,
+        "models": [
+          "R116",
+          "O114"
+        ],
+        "initial": {
+          "R116": [
+            1.0,
+            0.0,
+            1.5
+          ],
+          "O114": [
+            1.0
+          ]
+        },
+        "dates": 61,
+        "blocks": 16,
+        "at": [
+          4,
+          8,
+          16
+        ],
+        "seed": 202612205901,
+        "kernel": 16,
+        "limit": 1e-08,
+        "settlement": 1e-12,
+        "columns": [
+          "demand",
+          "material"
+        ],
+        "checkpoints": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          12,
+          24,
+          36,
+          48,
+          60
+        ],
+        "note": "All current signs crossed with independent future tapes shared by both shocks and all initial stocks. Impact is after the shock. Level differences only. A failed full sample has no accepted conditional means."
+      },
+      "case": "R116",
+      "weights": "c63be36b1eb77adb9878a1828cae8e44e2aeed53df8c15740de1c6fb0b17f1d9",
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+        "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+        "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+        "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+        "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+        "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+        "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+        "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+        "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+        "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+        "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+        "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+        "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+        "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_evidence/batch_jets.py": "85bc96d61f351efac77f164fd5589c377662cd427c123c2e326d79610ee3f793",
+        "scripts/lc_evidence/reserved_scope.json": "178151ac7b359b0c4f2f7cb7271db3bff4403bd3b6f36ecf2407ed13d01d54a2",
+        "scripts/lc_evidence/reserved.py": "fc248eb39fb25d2aed437a7972629eed61e71f7c0037d4b881e73aa3b80ea208",
+        "scripts/lc_evidence/operations_audit.py": "f5c328d994ce502aca9718c4d2486e3c867fa40d3cca4618625426573f73f494",
+        "scripts/lc_evidence/batch_audit.py": "dbc28d070ac0fa31ba924b67539c0b30c549f4c4461e4657f03c3b21af4ea2e0",
+        "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+        "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+        "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+        "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+        "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+        "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+        "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+        "scripts/lc_evidence/structure_checks.py": "26dcb7a214c84537843085c3f704c4b45328e229d013bfaf334b6cb3c243437c",
+        "docs/validation/lc_evidence_dispatch_20261217.json": "edbc1dac18813d62e9c82b42530294bc13e12f2ac2de8d18eb6ff6bb6825ab9c",
+        "scripts/lc_evidence/dispatch_scope.json": "9ea38201aed8b76f6a7efaf22234ad2b3d5e11672a4db484311e552afddc9dae",
+        "scripts/lc_evidence/dispatch.py": "0460287f8c6ca16de27fa764a90d8328915fdc8e6ee3433080d3c225647108f9",
+        "scripts/lc_evidence/load_test.py": "c0cd97292e3a3105129d86b8878adfefe1420d92db6490cf93a3f9020c775c59",
+        "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+        "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+        "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+        "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+        "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+        "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+        "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+        "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+        "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+        "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+        "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+        "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+        "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+        "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+        "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+        "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+        "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+        "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+        "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+        "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+        "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+        "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+        "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+        "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+        "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+        "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+        "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+        "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+        "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+        "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+        "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+        "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+        "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+        "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+        "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+        "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+        "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+        "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+        "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+        "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+        "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+        "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+        "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+        "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+        "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+        "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+        "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+        "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+        "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+        "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+        "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+        "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+        "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+        "scripts/lc_evidence/observability_scope.json": "cbb03225a197fc61073f1c1c8315bf7c73c09376cfdb88684ca6f9e1b62873c6",
+        "scripts/lc_evidence/observability.py": "7b3d12b407c51c601d29c1326c7d1ac38bfb2c0664b78a7cf62567a2fab613ab",
+        "scripts/lc_evidence/wealth_projection.py": "e40592a471bd8ec859e10be9d423427f4d14b60822293d56af34fa7d5af528ed",
+        "scripts/lc_evidence/buffer.py": "faec3615baff1500574b25970a03e73dba6f789e0981758fce9bb2b9bbcecb32",
+        "scripts/lc_evidence/wealth_scope.json": "106e002a5dad67ebb9b847bc1c6a376742ca0647357ed73d102fd841882fb394",
+        "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+        "scripts/lc_evidence/wealth_paths.py": "32abe2d5907df3189545ff4e263d411a1f2c835ab578b5c6fc3844459e5d8734",
+        "scripts/lc_evidence/switch_nodes.py": "029de2c8bebe9a7f06a23bc0eb5d05881c40f3b1a3c889f370c97be8a1ab90c4",
+        "scripts/lc_evidence/switch_scope.json": "1656ce0e68d2b6501ffe9c89eba49b28f58938fbf89654f1af49c901c03be268",
+        "scripts/lc_evidence/switch_fit.py": "15e943ef0d8586d76b245c9fdd19e54e9c7fa6110df5eb5ae1e8d04ecd01a945",
+        "scripts/lc_evidence/wealth_burst.py": "4ef91b13eef41b63bf901adaaf7bcb616d8c75c05586d55ebdfa3904a6a4ba72",
+        "scripts/lc_evidence/switch_check.py": "c89f3d4b574802f0caa97b4b1225985589b1ad91ee276f3c5e0b6385d08699af",
+        "scripts/lc_evidence/switch_inherited.py": "dedd367c24edf6ea511e76f0764a14093f18204d98823fccb611a49a01669498",
+        "scripts/lc_evidence/wealth_cross.py": "447a6fcfc91e7c9bad726bd360905493a25a2ddfc6e330e1a671853b4221e157",
+        "scripts/lc_evidence/horizon_scope.json": "c0b18e5a6935eec3de66566540fe96ec03f0acc8afb7bdb33593ce3c0a77e9ad",
+        "scripts/lc_evidence/horizon.py": "a9da7c20ad3c5b46681c083f7806e6ef788796523e2e7b001dc6fd67cc0816e0",
+        "scripts/lc_evidence/wealth_run.py": "e7308910ef71b02241880a82b5b1fe3e0a0add52d21ac12b495128561080426c",
+        "scripts/lc_evidence/structure_run.py": "789309623fa69cc69f0594141789cd9eefa5ce268846f6515608a472b33bf59f",
+        "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+        "scripts/lc_evidence/region_nodes.py": "97026a3479936796e80288b2a82ea59e459ef66ff9e2760028cf4d2f582059a3",
+        "scripts/lc_evidence/region_fit.py": "e692533cd19b8b6da56f4f404060c705fc9c3babcd08bab65105489621102945",
+        "scripts/lc_evidence/region_compare.py": "500c923e536a2eebf1d4033be7279dc5fee5fa351a62b2b45818a4d26ca3e6bc",
+        "scripts/lc_evidence/region_scope.json": "cd692992495d09f1b8ec2b7a014992e5db58a04b450ad4023e215413ee02f0ae",
+        "scripts/lc_evidence/region_policy.py": "05e3818d802771089a83d54c50e3b76744e3b3d60d18210d6543ad47dc35e384",
+        "scripts/lc_evidence/region_paths.py": "399e140494cc42ea7a6a78115a698ab09afd37ad89be26f79b3f2284816eeefd",
+        "scripts/lc_evidence/region_audit.py": "5d181ea469d4366478741a1ce5c324f7d58375daa112df32ee8a5cadc5972226",
+        "docs/validation/lc_evidence_scale_cost_20261219.json": "3cf359307feb31650868034eade89b5fb9d711e68ac25349acf54b8a93b3e0db",
+        "docs/validation/lc_evidence_region_20261219.json": "a854c01e8f4805390c9e5cdff1b9f6ff5cb97aaa59e799054af39420a8ec2a22",
+        "scripts/lc_evidence/scale_paths.py": "e16763fd6240e4c7be7e8903084ed3461e85ebbe62a52112348d0d98f2785034",
+        "docs/validation/lc_evidence_scale_paths_20261219.json": "94cf7f88c6ffa7cdd751c693035e2fc1c23e0c75738a5561634b2effea427b3f",
+        "scripts/lc_evidence/price_output_scope.json": "5a5cbc00daac8eba8d3e6b12ecfab04bf2566342fd2e210a87eec2480bb0a2fa",
+        "scripts/lc_evidence/price_output.py": "b2801e275c2e17d0033ad191ec61c790001be6a5334f2e0af2ce510ed5663e39",
+        "docs/validation/lc_evidence_price_output_20261219.json": "c226ffdcd5fb5bd0d311648b0388cc6e94c32002c0dcace3d02d23abe06b9be0",
+        "scripts/lc_evidence/region_states_scope.json": "38ce29b02a638d21b33c497a70f9bcb1da3bb4305de4b106edbb01a8c35faedd",
+        "scripts/lc_evidence/region_states.py": "c0181a5dc45918bc0702d89a89e79fccb0d7e985bd0ef7c8c77fa56535d9bfb2",
+        "scripts/lc_evidence/region_effects.py": "d49a937b9ef2c3b9ad706f6830937c94f885f241d13bc7c2a68dea83a320f986",
+        "docs/validation/lc_evidence_region_effects_20261219.json": "0a73095db03cc57a67c3bf7c83107575ca30d53d2daf60a7c3bc6db85e91610d",
+        "docs/validation/lc_evidence_region_states_20261219.json": "8f5676d0098afdfb59f380e95958af68dd05179f6c9d409447b2ff686c1c17a1",
+        "scripts/lc_evidence/region_comparison.py": "50dbfea023966dfd657a1486e7ce77287572a26da865bbb23ff10ba224c46afe",
+        "docs/validation/lc_evidence_region_comparison_20261219.json": "c3805e67cbbd53708191f2d39bdaf4c0c258f90d0e846e123d04f8594f159d9f",
+        "scripts/lc_evidence/pq_scope.json": "78a0f04aae7ac90133c651d039fe7467671cb6a9dd77501ed976d8e7b68407af",
+        "scripts/lc_evidence/pq_replay.py": "3db020384fe020f0338c5f6801e1263a860c28c4c86cbb21bf68b030e81ce07b",
+        "scripts/lc_evidence/pq_grid.json": "3afdb71587d9cd6273e8fd33e4b3b2c67f4113b9b3a2e951fa420a95b32b7ff3",
+        "scripts/lc_evidence/pq_grid.py": "e713da1e70a2849bb8f4ad1b2cca6a2ac7cf753b355b654f444496ea4b0fc205",
+        "docs/validation/lc_evidence_pq_grid_20261219.json": "efb1c93d2e2e89eb8ed40f5c3c0857fae5ec2f2b722f256a10741a2105903bf7",
+        "scripts/lc_evidence/pq_routes.py": "ea586a99aa20ff1e967ae12ec88207906e015bb7b55f8b7dbd5cbcb44ae7de5f",
+        "docs/validation/lc_evidence_pq_routes_20261219.json": "a4719b2f90ea096e6c2997b09c91c2dcee75268ab82424b79930d0482e6d4028",
+        "scripts/lc_evidence/pq_lag.json": "44cf7810438065b4234defec5aab1a71c7875b385b62319007dc56e72200ad7b",
+        "scripts/lc_evidence/pq_lag.py": "7f6e9b97dfd6370945d5f324503f7152386d55eda2f9c6d8e9e04c4bf3773e7d",
+        "docs/validation/lc_evidence_pq_lag_20261219.json": "273abbbc48d4289808a9f58af6f306cc9d73266bbc56c540949d56350e36502b",
+        "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+        "scripts/lc_evidence/operations_grid.py": "9e86bd978382fc330cbbf2fa92e3436b09442e8ba89840fa0e7192542f192e9d",
+        "docs/validation/lc_evidence_operations_20261220.json": "fe419ccd7050ff179ffd665e69385ec8987565d9edc4929bf5f95dcade1aef6c",
+        "docs/validation/lc_evidence_lead_test_20261219.json": "37669c35c12c4c5e6708832abb5040397253c66d0b5995727746eb663555df80",
+        "scripts/lc_evidence/operations_share.py": "f73535ddb4d9cd84cd79257823561732a7a703b106402ce0482f3896d94df1d2",
+        "scripts/lc_evidence/batch_grid.py": "04b51814bd87c006ce45a574a3470ac410459136b2fcb8ee607b30b5ea56eaeb",
+        "docs/validation/lc_evidence_batch_grid_20261220.json": "60461bbd7e7865c16e6ce54ea6db5654b5c3f61802172d1325b5f0fb019208e4",
+        "scripts/lc_evidence/reserved_grid.py": "0c4c0f587a91a25bc0c54df568cc5d487afe1170227fc10defc9d059cc7f3497",
+        "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+        "docs/validation/lc_evidence_operations_share_20261220.json": "8ac8d19e515c9fd79e519cd5d63610fe192339e903c8dab3846a2346ed4410bc",
+        "scripts/lc_evidence/price_sample_scope.json": "64d8d43475028c3ac6d83ca1a040c4c4cd6fa6a6c18b972e6a8fe21bd20f90ea",
+        "scripts/lc_evidence/price_sample.py": "42725e687dde964e7341872a77330e8b315d4de07f5d107d439532b8c499aa3a",
+        "docs/validation/lc_evidence_price_sample_20261219.json": "b353d13584338ac40229ec9e2c86f1033a83b5f796116d67b765e332947724be",
+        "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+        "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+        "scripts/lc_evidence/rates.py": "4812ce1d738d92094e5c56677a58e2568cf1cf056a644e88f8368da3c7456771",
+        "scripts/lc_evidence/price_window_scope.json": "25782ea1e0482eb9037d072b9d56252f6e99bbd31b2a6a0304eef95f8f0e911f",
+        "scripts/lc_evidence/price_window.py": "da5a8c42161483edb5e7757c38e76642ce7087949a8ce73128207a894415d3f2",
+        "docs/validation/lc_evidence_price_window_20261219.json": "5a1e51b1d1b09861e806c2d2821a3352e52af6895bbbeb11a34f31c46753d785",
+        "scripts/lc_evidence/operations_omit.py": "0791f9c5a8edd17207f8e661f76f6371324aecf3e1a825f787dc719e40707c8a",
+        "scripts/lc_evidence/dispatch_bounds.py": "0c6310f3b02730c02ce8e815670a170f13e44a3047fad748c8a50dd16fe0a037",
+        "docs/validation/lc_evidence_dispatch_bounds_20261220.json": "7a44d019d57a35e26bf1902c2b9289037ffddf4f902cfb2d09949d74947a7b0d",
+        "scripts/lc_evidence/lead_test_scope.json": "7d51df8539c160ff459f3c827632ad2f66ae51bcca104b95fae1d0e3640c7d6e",
+        "scripts/lc_evidence/lead_test_solver.py": "7e9f6d4df884194b614a1814ffc2300d59c46f24823083adb5c9944d70dd441b",
+        "scripts/lc_evidence/batch_news_scope.json": "d2f0ac157416207efb5cd952dc1e5e3468478e2a496eb092abea087fe4220a1f",
+        "scripts/lc_evidence/batch_news.py": "4ee20698f0d18f123df77ee3729777fede6993adbbfa8469d99ae2f2deac2fc7",
+        "docs/validation/lc_evidence_batch_news_20261220.json": "26595992d6edde267b40e1b233531cbabc484364a575da67bc60e029dfac27ee",
+        "scripts/lc_evidence/schedule_split.py": "4dbcf5f45e2f992a3d80677d4755f4a6cf4560f378811de3f0481876fc100a74",
+        "docs/validation/lc_evidence_outlook_levels_20261220.json": "d958c21a18af7b822371b083afd915dc5b8d259f2e57dd6d14498bc5bf9e17f9",
+        "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+        "docs/validation/lc_evidence_forward_orders_20261220.json": "05beb696ddbc6e38d476fedae587d72e50bd094122c4634891a225ca8ab8259e",
+        "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+        "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+        "scripts/lc_evidence/schedule_clock_scope.json": "ae269e6be31cbc9665e0d890ea08a45681804482f75422751fa3f589409e5bcc",
+        "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+        "scripts/lc_evidence/plan_innovations.py": "03ba1eaa7ad1dda6d9153c3816a0349c764fd822e24f6f24606c204c461b7177",
+        "docs/validation/lc_evidence_plan_innovations_20261220.json": "14ef466062c45f75b8a6ba95720ea698dd90aa081f3d192eaa77d17155407c4b",
+        "scripts/lc_evidence/schedule_inertia.py": "84cdac402f01a6c82fdda0dc354beed4660ce151eee23f69bb81268e326caff8",
+        "docs/validation/lc_evidence_schedule_inertia_20261220.json": "fca22236cec297970d4217e7b6c3ed4e718be137deceb38eb788370ffcff02c5",
+        "scripts/lc_evidence/early_schedule.py": "8aa8b0190b4e237f46d4e2235fff83bd881d1ff9ff9eea6b56b3db346b801546",
+        "docs/validation/lc_evidence_early_schedule_20261220.json": "b9ab0bee101d90d50a724ca2e604baa26edac29019eb4947ef9bd47d9ce9188b",
+        "scripts/lc_evidence/active_lines.py": "97da62e10bba10616a20766eded5073fb24c053f5e2244609d4c1354bf593d33",
+        "docs/validation/lc_evidence_active_lines_20261220.json": "80770fba8b86afe5b1a421f9c7aeaea556c8d406f26676f4ed2041a3233d0ddb",
+        "scripts/lc_evidence/active_revision.py": "8f6c1270e5adda53d085fb0b48aabfaf2315f82c188348525814b7277e5bae39",
+        "scripts/lc_evidence/start_rigidity.py": "328ff3d1fc347ff1a66541c289746842418a64270614f2819705c248f40ea2f2",
+        "scripts/lc_evidence/operating_jets.py": "e4ab3333c5d0912eed77e5a359a61136b457369cef9bdf57ba9b16666f9fb6ba",
+        "scripts/lc_evidence/reserved_audit.py": "6b4d0f125c7939b56c40ac652c8d4eb4cffc253559b83e4a4784765abca5c191",
+        "scripts/lc_evidence/operating_ratios.py": "c78b2310c7a28e43c33a87521bbabf6dea61294a408136dadf54b11927c9f3df",
+        "scripts/lc_evidence/operating_audit.py": "33e742a66a52ea073aeb08abc4c33d10f51515ddc80baacace23ad7be634e9b8",
+        "scripts/lc_evidence/batch_ratios.py": "74d6e31457a0b5fc7978b87b9e304fa484ec9d6ce89e7a7e941d7e194c99ca10",
+        "scripts/lc_evidence/batch_risk.py": "ffcd731b59643d8e0fcca5e2c2310b650dbd9dd997ae28b8f4abf83ea8316094",
+        "scripts/lc_evidence/reserved_jets.py": "040d7284cebdb4c2b2cf5799bb4fa8ec44db75d7950010c15b95e88952e27f0d",
+        "scripts/lc_evidence/reserved_guard.py": "426d86281790d74bbad0a589b9042c01c9bc4dc12f1492e4720ba82a3fdb1291",
+        "scripts/lc_evidence/reserved_validation_scope.json": "f328e1e352cb527a22ba4c1ac129484dc4390d21ee2002ee8bb2359537a88fd6",
+        "scripts/lc_evidence/reserved_risk.py": "381e7aa9d4a978bb48b90fec60c72e4cbee52e67041d5a3f07fc158b983e3973",
+        "scripts/lc_evidence/operating_paths.py": "7b664184fe2c69e58f570b3cddb570a90ae33b541b11ce775ecbb2a67a65bb9b",
+        "scripts/lc_evidence/revision_policy.py": "827aa40b18b2cdd3405d53e923e17ccb79fbeba7283763470ed73de045d1c4a5",
+        "scripts/lc_evidence/revision_paths.py": "26e4c0e2fb8dd8ab8cde9f9d0bbb2abc64c4357cc2018d028c656667eb09f1ab",
+        "docs/validation/lc_evidence_revision_paths_20261220.json": "7fa395daf2c5d15d9cc301b3d9679b7f851daf4f3533642a4ef7905bcdb6caea",
+        "docs/validation/lc_evidence_reserved_risk_20261220.json": "766d3b8c72a236d46cb36316ed96e5b4522027769e4b6feceeb374805c317599",
+        "scripts/lc_evidence/common_operations.py": "ef2e0399ab6ccb160db717be3adbc49a506f8f9efc98fae65eba35e5dd8a9e1f",
+        "docs/validation/lc_evidence_common_operations_20261220.json": "f6e425c929c8c7b019f89613fbbb207b5d476ae60650a8d30affce375c7b4077",
+        "scripts/lc_evidence/operating_response.py": "60b197bec6b14b4c6fd0768c2ad4a3ae13eda36043a4c05f77b5842f117d545d"
+      },
+      "fields": [
+        "spot",
+        "q",
+        "c",
+        "due",
+        "toll",
+        "own",
+        "planned",
+        "inv",
+        "earmarked",
+        "client",
+        "physical",
+        "forward",
+        "fee",
+        "capacity",
+        "ds",
+        "j",
+        "U",
+        "extra",
+        "active",
+        "line_expense",
+        "R",
+        "S",
+        "delta_R",
+        "execution",
+        "ratio",
+        "run",
+        "intensity",
+        "expected",
+        "variance",
+        "risk",
+        "basis",
+        "producer",
+        "service",
+        "wallet"
+      ],
+      "states": [
+        {
+          "complete": true,
+          "packets": [
+            "0910b96bb7e4e4600892127ce36e335b8951a9cf18639cff019229ff2807de41",
+            "ef3532be1233f3fb071b43f1ef65e52a42b6dc5024f66224a8cf135b33ce73d3",
+            "c2b7cdeb7f57825ca9b84d9daec34422ab1163a662a853459e7c656b8dcac886",
+            "66c8e97df2c5b1c1698038612060f50c05cdc2ae068cdd4216e81f6ace1c2b8e",
+            "9e7e9e2edfe2fbb9efc7386b2f07483e88a08b6aa43044e868b4d2e9a7153c12",
+            "44c0559418bdfb11869f7de9db35c4c58d929b7930833838ba44d20195301d56",
+            "f44dc9540ba2db8a29cc06345e43e89a0d558e0ca298137bbc565fe75944c699",
+            "bfded75c1d37d81b843ac7192f0d255b4358cdd2e72a71c486fe9c4bcb94fb53",
+            "bcd2c694c910d774aa31442dec6ff33f691e69c4291dbbf1764c111486b46cb8",
+            "ae904729dbddfcfc472eb8cea8a35245ea0acf66fe4c940bece37741351b5492",
+            "4a0c903164899048f5b56a495bc0d422e8f594f27c43291d7b88f98d5a4233ab",
+            "fd84d8965061561d79e86a630c32f7af32f5d4904b4032dfb3fda75149347d56",
+            "33beb368555b22ae065673e517ff7e81a9d325db4d205ec1c8a93aba1f9d2169",
+            "951433880f84054385dae0367f66a59bd91e4a755292eb5abf943fc5cd26120d",
+            "b6f4356bd8ae79ec7bd8cf9a7587c922dd25c80399036c117833cb65c75ed9dc",
+            "bf33521cdf374d9d22fd07de37bbd3d17908149a0ba016f78e8e49840b52af61"
+          ],
+          "initial": 1.0,
+          "attempted": 15616,
+          "requested": 15616,
+          "failed": 0,
+          "peak": 7.49988959825032e-11,
+          "minimum": 0.001985612444544484,
+          "settlement": 6.272760089132135e-18,
+          "minimum_variance": 1.3866519640139706e-06,
+          "response": {
+            "demand": {
+              "spot": {
+                "impact": 0.0009209048377502582,
+                "peak": 0,
+                "extreme": 0.0009209048377502582,
+                "end": -2.2329917834934543e-07,
+                "max_se": 6.869002891369222e-07,
+                "se_end": 1.91497683871892e-09,
+                "half_gap": 6.685934158187634e-07
+              },
+              "q": {
+                "impact": 0.00036507633369842196,
+                "peak": 1,
+                "extreme": 0.0005478855621430922,
+                "end": 2.503194641686503e-06,
+                "max_se": 4.998278108765745e-07,
+                "se_end": 6.371971478161204e-09,
+                "half_gap": 6.082712269272345e-07
+              },
+              "c": {
+                "impact": 0.00030562866974256225,
+                "peak": 0,
+                "extreme": 0.00030562866974256225,
+                "end": 9.924787235673048e-07,
+                "max_se": 1.4142891900150538e-07,
+                "se_end": 2.51662901421692e-09,
+                "half_gap": 1.5856913797209632e-07
+              },
+              "due": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.00022922150230691996,
+                "end": 9.92474866889307e-07,
+                "max_se": 1.1400459752063504e-07,
+                "se_end": 2.34890878798632e-09,
+                "half_gap": 1.4020835560667536e-07
+              },
+              "toll": {
+                "impact": 2.8942108877140493e-05,
+                "peak": 1,
+                "extreme": 0.00011128066568824309,
+                "end": 4.974774976090716e-07,
+                "max_se": 5.222811301215156e-08,
+                "se_end": 1.176924988250727e-09,
+                "half_gap": 6.230064525727941e-08
+              },
+              "own": {
+                "impact": 0.00033613422482127453,
+                "peak": 1,
+                "extreme": 0.0004366048964548454,
+                "end": 2.005717144083069e-06,
+                "max_se": 4.5129929643336573e-07,
+                "se_end": 5.2095058748882074e-09,
+                "half_gap": 5.459705816656182e-07
+              },
+              "planned": {
+                "impact": 0.0005481272727605457,
+                "peak": 0,
+                "extreme": 0.0005481272727605457,
+                "end": 2.5110100074559813e-06,
+                "max_se": 3.8003669194116316e-07,
+                "se_end": 6.399565462920965e-09,
+                "half_gap": 4.3600186520973555e-07
+              },
+              "inv": {
+                "impact": -0.00016775263968353202,
+                "peak": 1,
+                "extreme": -0.00021666412741981438,
+                "end": 5.392893075103784e-07,
+                "max_se": 4.0160575291760636e-07,
+                "se_end": 1.0581445404015573e-09,
+                "half_gap": 4.2430381590988393e-07
+              },
+              "earmarked": {
+                "impact": 2.8942108877134422e-05,
+                "peak": 0,
+                "extreme": 2.8942108877134422e-05,
+                "end": 1.2529942252563573e-07,
+                "max_se": 1.4394519888872192e-08,
+                "se_end": 3.087627948139331e-10,
+                "half_gap": 1.7703075202925474e-08
+              },
+              "client": {
+                "impact": 2.8942108877134422e-05,
+                "peak": 0,
+                "extreme": 2.8942108877134422e-05,
+                "end": 1.2529942252563573e-07,
+                "max_se": 1.4394519888872192e-08,
+                "se_end": 3.087627948139331e-10,
+                "half_gap": 1.7703075202925474e-08
+              },
+              "physical": {
+                "impact": -0.0001098684219292597,
+                "peak": 1,
+                "extreme": -0.00016601892277351513,
+                "end": 7.89888152561433e-07,
+                "max_se": 4.2086760980593485e-07,
+                "se_end": 1.4345956482691654e-09,
+                "half_gap": 4.597099663163854e-07
+              },
+              "forward": {
+                "impact": 0.0008444741439835868,
+                "peak": 0,
+                "extreme": 0.0008444741439835868,
+                "end": -2.2412700608279157e-07,
+                "max_se": 5.065064898000041e-07,
+                "se_end": 1.502901990163189e-09,
+                "half_gap": 4.6904039936734865e-07
+              },
+              "fee": {
+                "impact": 0.0008086505580824077,
+                "peak": 1,
+                "extreme": 0.0008491086903430825,
+                "end": -2.3052205991129504e-07,
+                "max_se": 7.616823992427112e-07,
+                "se_end": 1.5188204624516092e-09,
+                "half_gap": 7.088328767800023e-07
+              },
+              "capacity": {
+                "impact": 0.0,
+                "peak": 13,
+                "extreme": 0.00010886588391740767,
+                "end": 7.990494371112877e-06,
+                "max_se": 1.8420047999133085e-07,
+                "se_end": 1.4639698513640662e-08,
+                "half_gap": 3.5815541352471336e-07
+              },
+              "ds": {
+                "impact": 0.00047494475562767646,
+                "peak": 0,
+                "extreme": 0.00047494475562767646,
+                "end": 1.5028552950314272e-06,
+                "max_se": 1.9201306271331617e-07,
+                "se_end": 4.058353396243807e-09,
+                "half_gap": 2.277879473560132e-07
+              },
+              "j": {
+                "impact": 8.525183940510939e-06,
+                "peak": 3,
+                "extreme": 1.897792411264393e-05,
+                "end": 2.456187979326622e-07,
+                "max_se": 4.778451838024121e-08,
+                "se_end": 1.312407957956102e-09,
+                "half_gap": 9.254946100462069e-08
+              },
+              "U": {
+                "impact": 9.688006708086228e-05,
+                "peak": 2,
+                "extreme": 0.0002681513947178644,
+                "end": 2.2762655220573066e-08,
+                "max_se": 2.9457984106622436e-07,
+                "se_end": 1.0805863883271847e-09,
+                "half_gap": 3.007955100442928e-07
+              },
+              "extra": {
+                "impact": 3.836403949312973e-06,
+                "peak": 2,
+                "extreme": 1.0561693883424703e-05,
+                "end": 9.04438382565468e-10,
+                "max_se": 3.438355353282579e-08,
+                "se_end": 4.567395086194744e-11,
+                "half_gap": 4.7163482752974635e-08
+              },
+              "active": {
+                "impact": 0.00016784756285156965,
+                "peak": 3,
+                "extreme": 0.00035540055691862804,
+                "end": 3.3588445039339776e-06,
+                "max_se": 2.437283699750402e-07,
+                "se_end": 6.941691917336348e-09,
+                "half_gap": 1.5620984023662077e-07
+              },
+              "line_expense": {
+                "impact": 2.95979865951616e-05,
+                "peak": 1,
+                "extreme": 4.452671555849958e-05,
+                "end": 6.548057119781987e-08,
+                "max_se": 1.3283695684177217e-07,
+                "se_end": 3.9623532780841604e-10,
+                "half_gap": 1.3408973345560636e-07
+              },
+              "R": {
+                "impact": 0.00018253816684921098,
+                "peak": 1,
+                "extreme": 0.0005480064174518164,
+                "end": 2.507052363249704e-06,
+                "max_se": 4.2584890304719187e-07,
+                "se_end": 6.212620730771541e-09,
+                "half_gap": 5.221365460689187e-07
+              },
+              "S": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.0005481272727605457,
+                "end": 2.5109100847998944e-06,
+                "max_se": 3.8003669194116316e-07,
+                "se_end": 6.1223846573966295e-09,
+                "half_gap": 4.3600186520973555e-07
+              },
+              "delta_R": {
+                "impact": 0.00018253816684921445,
+                "peak": 0,
+                "extreme": 0.00018253816684921445,
+                "end": -3.8577215599484155e-09,
+                "max_se": 1.78504053840264e-07,
+                "se_end": 6.679452553655049e-10,
+                "half_gap": 1.645260190804871e-07
+              },
+              "execution": {
+                "impact": 0.00018253816684921445,
+                "peak": 0,
+                "extreme": 0.00018253816684921445,
+                "end": -3.857721558864213e-09,
+                "max_se": 1.785040538396246e-07,
+                "se_end": 6.679452552583938e-10,
+                "half_gap": 1.6452601908027026e-07
+              },
+              "ratio": {
+                "impact": 0.0005427470943902557,
+                "peak": 1,
+                "extreme": 0.0008145236200305626,
+                "end": -5.805475046700981e-08,
+                "max_se": 7.430777265107772e-07,
+                "se_end": 2.5751722796211167e-09,
+                "half_gap": 9.042970210374618e-07
+              },
+              "run": {
+                "impact": 0.00024953350472017854,
+                "peak": 3,
+                "extreme": 0.0005259464750164231,
+                "end": -3.942248363517087e-08,
+                "max_se": 3.6109857326975086e-07,
+                "se_end": 2.736034084618163e-09,
+                "half_gap": 2.3223208157029107e-07
+              },
+              "intensity": {
+                "impact": 0.0008383327674504892,
+                "peak": 1,
+                "extreme": 0.0011631358668859997,
+                "end": -6.716657521138591e-08,
+                "max_se": 3.2885557961672826e-06,
+                "se_end": 1.926994353314143e-09,
+                "half_gap": 3.5913795436472162e-06
+              },
+              "expected": {
+                "impact": 0.0008444703873919379,
+                "peak": 0,
+                "extreme": 0.0008444703873919379,
+                "end": -2.2360580058042312e-07,
+                "max_se": 5.065055861274795e-07,
+                "se_end": 1.504294939928607e-09,
+                "half_gap": 4.690373651625168e-07
+              },
+              "variance": {
+                "impact": -5.141993615342472e-09,
+                "peak": 0,
+                "extreme": -5.141993615342472e-09,
+                "end": 8.969490181543628e-12,
+                "max_se": 1.3337970274548687e-11,
+                "se_end": 2.2641810811986474e-14,
+                "half_gap": 1.9405302520955535e-11
+              },
+              "risk": {
+                "impact": -3.756591621106864e-09,
+                "peak": 0,
+                "extreme": -3.756591621106864e-09,
+                "end": 5.212055041031727e-10,
+                "max_se": 2.665823714277479e-12,
+                "se_end": 2.1337553430693203e-12,
+                "half_gap": 3.2508570488309907e-12
+              },
+              "basis": {
+                "impact": -7.643069376667144e-05,
+                "peak": 1,
+                "extreme": -0.0001814410618920471,
+                "end": -8.278277317114169e-10,
+                "max_se": 3.410372518125303e-07,
+                "se_end": 5.999874801685001e-10,
+                "half_gap": 5.194087950239137e-07
+              },
+              "producer": {
+                "impact": -0.0015745278164168153,
+                "peak": 0,
+                "extreme": -0.0015745278164168153,
+                "end": -0.00024929655679191073,
+                "max_se": 7.516912002408672e-06,
+                "se_end": 1.441632564433461e-06,
+                "half_gap": 1.2691889718943056e-05
+              },
+              "service": {
+                "impact": 0.002430493859009397,
+                "peak": 0,
+                "extreme": 0.002430493859009397,
+                "end": 0.0002545900813407682,
+                "max_se": 7.49020150979365e-06,
+                "se_end": 1.5079053005481031e-06,
+                "half_gap": 1.2516552636687023e-05
+              },
+              "wallet": {
+                "impact": -0.0008559660425926027,
+                "peak": 0,
+                "extreme": -0.0008559660425926027,
+                "end": -5.293524548856572e-06,
+                "max_se": 1.2080403274247146e-06,
+                "se_end": 8.069938336478719e-08,
+                "half_gap": 1.4165279121499362e-06
+              }
+            },
+            "material": {
+              "spot": {
+                "impact": 0.0007551786660540682,
+                "peak": 0,
+                "extreme": 0.0007551786660540682,
+                "end": 1.0827528747203718e-07,
+                "max_se": 2.277407865484056e-06,
+                "se_end": 6.247443366395944e-10,
+                "half_gap": 1.7771232942928594e-06
+              },
+              "q": {
+                "impact": -0.0003282941405951395,
+                "peak": 1,
+                "extreme": -0.00037157447851801726,
+                "end": -4.770084868731261e-07,
+                "max_se": 8.854614510781607e-07,
+                "se_end": 1.029153165184633e-09,
+                "half_gap": 8.772800022746607e-07
+              },
+              "c": {
+                "impact": -0.0001607031625700528,
+                "peak": 0,
+                "extreme": -0.0001607031625700528,
+                "end": -1.8909619693306332e-07,
+                "max_se": 2.3327603697385845e-07,
+                "se_end": 4.1629577954870036e-10,
+                "half_gap": 2.8041231137651904e-07
+              },
+              "due": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": -0.0001205273719275396,
+                "end": -1.889490078535623e-07,
+                "max_se": 2.062993013465073e-07,
+                "se_end": 3.724763904410389e-10,
+                "half_gap": 2.0174932106268445e-07
+              },
+              "toll": {
+                "impact": -1.5218102516100646e-05,
+                "peak": 1,
+                "extreme": -6.0121317225305705e-05,
+                "end": -9.472550232137583e-08,
+                "max_se": 9.771067182363388e-08,
+                "se_end": 1.864438052715125e-10,
+                "half_gap": 9.82559660005905e-08
+              },
+              "own": {
+                "impact": -0.0003130760380790215,
+                "peak": 0,
+                "extreme": -0.0003130760380790215,
+                "end": -3.822829845474135e-07,
+                "max_se": 8.074401575224684e-07,
+                "se_end": 8.468269272767192e-10,
+                "half_gap": 8.570002452829018e-07
+              },
+              "planned": {
+                "impact": -0.000372036600889164,
+                "peak": 0,
+                "extreme": -0.000372036600889164,
+                "end": -4.853634926124673e-07,
+                "max_se": 5.504402498288586e-07,
+                "se_end": 1.0171731035028984e-09,
+                "half_gap": 6.991126626273297e-07
+              },
+              "inv": {
+                "impact": -0.00012416242737085456,
+                "peak": 2,
+                "extreme": -0.00019791988614535822,
+                "end": -1.0475578625748251e-07,
+                "max_se": 8.288143704002646e-07,
+                "se_end": 2.4630066208166635e-10,
+                "half_gap": 6.64409429987356e-07
+              },
+              "earmarked": {
+                "impact": -1.5218102516104115e-05,
+                "peak": 0,
+                "extreme": -1.5218102516104115e-05,
+                "end": -2.3869624375531025e-08,
+                "max_se": 2.604789158416945e-08,
+                "se_end": 4.989190738620745e-11,
+                "half_gap": 2.547339912416886e-08
+              },
+              "client": {
+                "impact": -1.5218102516104115e-05,
+                "peak": 0,
+                "extreme": -1.5218102516104115e-05,
+                "end": -2.3869624375531025e-08,
+                "max_se": 2.604789158416945e-08,
+                "se_end": 4.989190738620745e-11,
+                "half_gap": 2.547339912416886e-08
+              },
+              "physical": {
+                "impact": -0.0001545986324030628,
+                "peak": 2,
+                "extreme": -0.00022328189736431478,
+                "end": -1.5249503500843614e-07,
+                "max_se": 8.72346657689543e-07,
+                "se_end": 3.078812688465251e-10,
+                "half_gap": 7.096093711904394e-07
+              },
+              "forward": {
+                "impact": 0.0007409401149196526,
+                "peak": 0,
+                "extreme": 0.0007409401149196526,
+                "end": 1.0894923099455389e-07,
+                "max_se": 1.8100494691869745e-06,
+                "se_end": 5.860528030608251e-10,
+                "half_gap": 1.6769997539523018e-06
+              },
+              "fee": {
+                "impact": -0.00011633556077667029,
+                "peak": 4,
+                "extreme": 0.0001570579491570797,
+                "end": 1.0980777836316902e-07,
+                "max_se": 8.497572162509844e-07,
+                "se_end": 6.066690716696319e-10,
+                "half_gap": 7.629974691798075e-07
+              },
+              "capacity": {
+                "impact": 0.0,
+                "peak": 11,
+                "extreme": -0.00014066433078181034,
+                "end": -1.6840722448542567e-06,
+                "max_se": 1.1751064776353002e-07,
+                "se_end": 2.6601983737263096e-09,
+                "half_gap": 2.0598743794356111e-07
+              },
+              "ds": {
+                "impact": -0.00017369550819208712,
+                "peak": 1,
+                "extreme": -0.00018591624431410752,
+                "end": -2.862078680460761e-07,
+                "max_se": 3.471800532010111e-07,
+                "se_end": 6.811698321199832e-10,
+                "half_gap": 3.1786730361488963e-07
+              },
+              "j": {
+                "impact": -1.7049667780502653e-05,
+                "peak": 2,
+                "extreme": -2.893637282352186e-05,
+                "end": -5.142204688218712e-08,
+                "max_se": 2.4496436197103266e-08,
+                "se_end": 3.532623352127597e-10,
+                "half_gap": 4.180338877759083e-08
+              },
+              "U": {
+                "impact": -3.543071543774326e-05,
+                "peak": 3,
+                "extreme": 0.0001140986902328587,
+                "end": -2.9159061292914276e-09,
+                "max_se": 5.915299212124874e-07,
+                "se_end": 1.9914249612651385e-10,
+                "half_gap": 4.80946541156187e-07
+              },
+              "extra": {
+                "impact": -1.4184300551719673e-06,
+                "peak": 3,
+                "extreme": 4.490663772258345e-06,
+                "end": -1.162314432730043e-10,
+                "max_se": 2.826448634714632e-08,
+                "se_end": 7.865251555438292e-12,
+                "half_gap": 4.183789623884423e-08
+              },
+              "active": {
+                "impact": -0.0001166954747533755,
+                "peak": 2,
+                "extreme": -0.0001984044063732416,
+                "end": -6.667645827476698e-07,
+                "max_se": 2.2302516642775272e-07,
+                "se_end": 1.0342552084414942e-09,
+                "half_gap": 3.6389488269374104e-07
+              },
+              "line_expense": {
+                "impact": -2.661739366708769e-05,
+                "peak": 1,
+                "extreme": -3.019189538062313e-05,
+                "end": -9.706221523920902e-09,
+                "max_se": 6.401077518082029e-08,
+                "se_end": 6.485751374130072e-11,
+                "half_gap": 9.378555054364115e-08
+              },
+              "R": {
+                "impact": -0.0001641470702975767,
+                "peak": 1,
+                "extreme": -0.00037180553970360755,
+                "end": -4.810648233256193e-07,
+                "max_se": 6.846415826365793e-07,
+                "se_end": 9.74946384328414e-10,
+                "half_gap": 7.032842345355492e-07
+              },
+              "S": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": -0.000372036600889164,
+                "end": -4.851211597729083e-07,
+                "max_se": 5.504402498288586e-07,
+                "se_end": 9.366569803867331e-10,
+                "half_gap": 6.991126626273297e-07
+              },
+              "delta_R": {
+                "impact": -0.00016414707029756628,
+                "peak": 0,
+                "extreme": -0.00016414707029756628,
+                "end": 4.056336450975265e-09,
+                "max_se": 3.920085284122698e-07,
+                "se_end": 1.3311955882799869e-10,
+                "half_gap": 4.659915136654997e-07
+              },
+              "execution": {
+                "impact": -0.00016414707029757322,
+                "peak": 0,
+                "extreme": -0.00016414707029757322,
+                "end": 4.056336451625786e-09,
+                "max_se": 3.9200852841179955e-07,
+                "se_end": 1.3311955905772086e-10,
+                "half_gap": 4.659915136661502e-07
+              },
+              "ratio": {
+                "impact": -0.00048806420593819344,
+                "peak": 1,
+                "extreme": -0.0005524076746421351,
+                "end": 8.743598177603229e-08,
+                "max_se": 1.3163866989071905e-06,
+                "se_end": 7.305617406448154e-10,
+                "half_gap": 1.3030347028528122e-06
+              },
+              "run": {
+                "impact": -0.0001734873614218646,
+                "peak": 2,
+                "extreme": -0.0002949613687154174,
+                "end": 6.949714938947471e-08,
+                "max_se": 3.316037347848668e-07,
+                "se_end": 6.549621578921524e-10,
+                "half_gap": 5.250666187638087e-07
+              },
+              "intensity": {
+                "impact": -0.0008440903350679929,
+                "peak": 0,
+                "extreme": -0.0008440903350679929,
+                "end": 8.319788683333607e-08,
+                "max_se": 3.2955627153034536e-06,
+                "se_end": 7.962784483499273e-10,
+                "half_gap": 2.0828230082939325e-06
+              },
+              "expected": {
+                "impact": 0.000740936032462558,
+                "peak": 0,
+                "extreme": 0.000740936032462558,
+                "end": 1.0885611385555438e-07,
+                "max_se": 1.8100411718978596e-06,
+                "se_end": 5.861907886977157e-10,
+                "half_gap": 1.676990139556217e-06
+              },
+              "variance": {
+                "impact": 6.1801780323041726e-09,
+                "peak": 0,
+                "extreme": 6.1801780323041726e-09,
+                "end": -1.3904008397933133e-12,
+                "max_se": 3.319500360332288e-11,
+                "se_end": 5.361080794447665e-15,
+                "half_gap": 3.362720058346586e-11
+              },
+              "risk": {
+                "impact": -4.082457039089604e-09,
+                "peak": 0,
+                "extreme": -4.082457039089604e-09,
+                "end": -9.311712512172221e-11,
+                "max_se": 8.370502986907817e-12,
+                "se_end": 3.5649809255600796e-13,
+                "half_gap": 9.614398686907943e-12
+              },
+              "basis": {
+                "impact": -1.4238551134360122e-05,
+                "peak": 3,
+                "extreme": -9.67730232718858e-05,
+                "end": 6.739435034347485e-10,
+                "max_se": 5.768669643981431e-07,
+                "se_end": 1.238379599468063e-10,
+                "half_gap": 3.036120231223946e-07
+              },
+              "producer": {
+                "impact": 0.007049756859375866,
+                "peak": 0,
+                "extreme": 0.007049756859375866,
+                "end": 0.0002999544530454864,
+                "max_se": 5.572360141414305e-06,
+                "se_end": 1.6247816139683154e-06,
+                "half_gap": 7.86581810975108e-06
+              },
+              "service": {
+                "impact": -0.00710785964275068,
+                "peak": 0,
+                "extreme": -0.00710785964275068,
+                "end": -0.0003058089148528509,
+                "max_se": 6.750315410622066e-06,
+                "se_end": 1.6567737166232743e-06,
+                "half_gap": 9.692148721417507e-06
+              },
+              "wallet": {
+                "impact": 5.8102783374792966e-05,
+                "peak": 0,
+                "extreme": 5.8102783374792966e-05,
+                "end": 5.854461807363633e-06,
+                "max_se": 1.2690664233395665e-06,
+                "se_end": 8.725057265340719e-08,
+                "half_gap": 1.8263306116751005e-06
+              }
+            }
+          }
+        },
+        {
+          "complete": true,
+          "packets": [
+            "907058a47f79f9c86190d9e567985148215b59b2087bd4083b4d95d4b0be9f3c",
+            "1f1372511846ec83099196b71480fa443fc00f29dc406b10144762eae8ab4a14",
+            "a841de71b8e84fcfcd1a41eb1c890a228c63d14e9cc8f5597728634f28304b32",
+            "2dac038f5a430520004366fd05809c5e1bbc4ab7c72373fde6e3a488b2cf2643",
+            "5c7f53c3a8a581f6b4a6deadcfea3bbd28629758cb8acdf298b54c479bfdbca2",
+            "ebb4b09d5e5bc00c1b2bfd9d365c32e14f783f672d2354ac051c908e4f5a84a0",
+            "ef7ccffee62bb563b5ff72b9e9afffe9fcb4ec3b50260388284edf54ba2afcec",
+            "98e19f104aa501186b30a5da0daadf35d41baeb796fbe369cee9d2350e3bd0fe",
+            "61d4de2ffdd77e32b0f5c77110f0612b19a61bfcea3e12a5612853e88ff23bd9",
+            "a1a86c76f63b498f4b27f2798994d1ce2afb6b904da8237a1c7c78142eaf665c",
+            "96de43a2117fde2bbc548e13c638a7aedba40ff9e64587e4a4962833fb2f5d85",
+            "5a92ab121b0188b7650295ceeb5c6d54c7d287f9e0fedb7bcc1bae428228cf4e",
+            "5c6d392eef066497af260a39690244fa2ab2f60d85a1a13512cf29b0c63d5f77",
+            "94c120b0a24af05fd3524b3873f01e7f1e254cf2ebd015436b9f194c943422cf",
+            "1b5d1788efafa036870d0531209bd1f6e9cca3c27f74cd4a013623f0f5882de9",
+            "da09a940ab32f511449b8daf7e2f965ebbf83295d640d150d96efb0dfc45e09c"
+          ],
+          "initial": 0.0,
+          "attempted": 15616,
+          "requested": 15616,
+          "failed": 0,
+          "peak": 1.453376308191423e-10,
+          "minimum": 0.0019813885946994765,
+          "settlement": 7.68829444552921e-18,
+          "minimum_variance": 1.3866448782144782e-06,
+          "response": {
+            "demand": {
+              "spot": {
+                "impact": 0.0009203674471033874,
+                "peak": 0,
+                "extreme": 0.0009203674471033874,
+                "end": -2.254070833665467e-07,
+                "max_se": 6.792519986388697e-07,
+                "se_end": 1.914336762333188e-09,
+                "half_gap": 6.845800279049741e-07
+              },
+              "q": {
+                "impact": 0.0003598430471102865,
+                "peak": 1,
+                "extreme": 0.0005428597668936004,
+                "end": 2.5022712779373263e-06,
+                "max_se": 4.913371261521046e-07,
+                "se_end": 6.362210557379425e-09,
+                "half_gap": 5.992436836084469e-07
+              },
+              "c": {
+                "impact": 0.00030419170268900647,
+                "peak": 0,
+                "extreme": 0.00030419170268900647,
+                "end": 9.9211109127334e-07,
+                "max_se": 1.3829512173979513e-07,
+                "se_end": 2.5127766616519977e-09,
+                "half_gap": 1.5579014793574292e-07
+              },
+              "due": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.00022814377701674965,
+                "end": 9.92107189276125e-07,
+                "max_se": 1.127191228982287e-07,
+                "se_end": 2.3447359550694887e-09,
+                "half_gap": 1.3889462809101374e-07
+              },
+              "toll": {
+                "impact": 2.880603245161359e-05,
+                "peak": 1,
+                "extreme": 0.00011078370949670654,
+                "end": 4.972932008467587e-07,
+                "max_se": 5.141434348382029e-08,
+                "se_end": 1.1748438092963903e-09,
+                "half_gap": 6.135317962355225e-08
+              },
+              "own": {
+                "impact": 0.00033103701465869717,
+                "peak": 1,
+                "extreme": 0.0004320760573968919,
+                "end": 2.004978077099241e-06,
+                "max_se": 4.4376921981171504e-07,
+                "se_end": 5.2018460100654726e-09,
+                "half_gap": 5.378905039874968e-07
+              },
+              "planned": {
+                "impact": 0.0005430921786218762,
+                "peak": 0,
+                "extreme": 0.0005430921786218762,
+                "end": 2.5103029597812326e-06,
+                "max_se": 3.7362420966597404e-07,
+                "se_end": 6.388394045479779e-09,
+                "half_gap": 4.297931872152688e-07
+              },
+              "inv": {
+                "impact": -0.00016854625432113565,
+                "peak": 1,
+                "extreme": -0.0002194771368996518,
+                "end": 5.391736434099022e-07,
+                "max_se": 3.966092812937714e-07,
+                "se_end": 1.0566490851469545e-09,
+                "half_gap": 4.1697930021041343e-07
+              },
+              "earmarked": {
+                "impact": 2.8806032451610987e-05,
+                "peak": 0,
+                "extreme": 2.8806032451610987e-05,
+                "end": 1.2525300486826603e-07,
+                "max_se": 1.4232212487186133e-08,
+                "se_end": 3.0826209364176096e-10,
+                "half_gap": 1.7537200516597445e-08
+              },
+              "client": {
+                "impact": 2.8806032451610987e-05,
+                "peak": 0,
+                "extreme": 2.8806032451610987e-05,
+                "end": 1.2525300486826603e-07,
+                "max_se": 1.4232212487186133e-08,
+                "se_end": 3.0826209364176096e-10,
+                "half_gap": 1.7537200516597445e-08
+              },
+              "physical": {
+                "impact": -0.00011093418941791368,
+                "peak": 1,
+                "extreme": -0.00016901755066880953,
+                "end": 7.896796531467595e-07,
+                "max_se": 4.158020237938704e-07,
+                "se_end": 1.4321801194796172e-09,
+                "half_gap": 4.520537012434999e-07
+              },
+              "forward": {
+                "impact": 0.000846553218574353,
+                "peak": 0,
+                "extreme": 0.000846553218574353,
+                "end": -2.2623599973958797e-07,
+                "max_se": 5.011730052824277e-07,
+                "se_end": 1.50284363088061e-09,
+                "half_gap": 4.698628826675655e-07
+              },
+              "fee": {
+                "impact": 0.0008104331890411431,
+                "peak": 1,
+                "extreme": 0.0008524698334871003,
+                "end": -2.3262931539771992e-07,
+                "max_se": 7.510620046750243e-07,
+                "se_end": 1.519412493286276e-09,
+                "half_gap": 7.112314059903174e-07
+              },
+              "capacity": {
+                "impact": 0.0,
+                "peak": 13,
+                "extreme": 0.00010884337403895342,
+                "end": 7.992647031856981e-06,
+                "max_se": 1.8443203991318342e-07,
+                "se_end": 1.4597957906774708e-08,
+                "half_gap": 3.5873223806770493e-07
+              },
+              "ds": {
+                "impact": 0.00047077723652821923,
+                "peak": 0,
+                "extreme": 0.00047077723652821923,
+                "end": 1.502301939535454e-06,
+                "max_se": 1.8783692597648466e-07,
+                "se_end": 4.052670276225372e-09,
+                "half_gap": 2.2367749854049213e-07
+              },
+              "j": {
+                "impact": 8.490605393729825e-06,
+                "peak": 3,
+                "extreme": 1.896656295193727e-05,
+                "end": 2.456876440630647e-07,
+                "max_se": 4.784357094783272e-08,
+                "se_end": 1.3133353549822611e-09,
+                "half_gap": 9.266311972865472e-08
+              },
+              "U": {
+                "impact": 9.602996920077614e-05,
+                "peak": 2,
+                "extreme": 0.000270108821109914,
+                "end": 2.2686750299227322e-08,
+                "max_se": 2.9067812541905974e-07,
+                "se_end": 1.079719836943336e-09,
+                "half_gap": 2.953872433389404e-07
+              },
+              "extra": {
+                "impact": 5.372059830128226e-06,
+                "peak": 2,
+                "extreme": 1.1229886732872588e-05,
+                "end": 9.014388130226586e-10,
+                "max_se": 3.463631317673062e-08,
+                "se_end": 4.5614257729364256e-11,
+                "half_gap": 4.7381156904834055e-08
+              },
+              "active": {
+                "impact": 0.00016892596467182885,
+                "peak": 3,
+                "extreme": 0.00035613436810623227,
+                "end": 3.3584901168014908e-06,
+                "max_se": 2.402383082913717e-07,
+                "se_end": 6.92320752062844e-09,
+                "half_gap": 1.521504234634069e-07
+              },
+              "line_expense": {
+                "impact": 3.078254962318467e-05,
+                "peak": 1,
+                "extreme": 4.513386685590652e-05,
+                "end": 6.536882946075431e-08,
+                "max_se": 1.322751464281341e-07,
+                "se_end": 3.9574842370994025e-10,
+                "half_gap": 1.3352910714997343e-07
+              },
+              "R": {
+                "impact": 0.00017992152355514324,
+                "peak": 1,
+                "extreme": 0.00054297597275774,
+                "end": 2.506236992528242e-06,
+                "max_se": 4.185866360538305e-07,
+                "se_end": 6.201932695828001e-09,
+                "half_gap": 5.145184354127252e-07
+              },
+              "S": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.0005430921786218762,
+                "end": 2.510202707114821e-06,
+                "max_se": 3.7362420966597404e-07,
+                "se_end": 6.110818220758616e-09,
+                "half_gap": 4.297931872152688e-07
+              },
+              "delta_R": {
+                "impact": 0.00017992152355515365,
+                "peak": 0,
+                "extreme": 0.00017992152355515365,
+                "end": -3.965714587880059e-09,
+                "max_se": 1.7181071090580516e-07,
+                "se_end": 6.677889513724662e-10,
+                "half_gap": 1.596804135646935e-07
+              },
+              "execution": {
+                "impact": 0.00017992152355515018,
+                "peak": 0,
+                "extreme": 0.00017992152355515018,
+                "end": -3.965714587446378e-09,
+                "max_se": 1.718107109065719e-07,
+                "se_end": 6.677889512431666e-10,
+                "half_gap": 1.5968041356447665e-07
+              },
+              "ratio": {
+                "impact": 0.000534966937673298,
+                "peak": 1,
+                "extreme": 0.0008070519339285591,
+                "end": -6.045401329014821e-08,
+                "max_se": 7.304549020850799e-07,
+                "se_end": 2.57255253991591e-09,
+                "half_gap": 8.908760664241844e-07
+              },
+              "run": {
+                "impact": 0.00025113672958168576,
+                "peak": 3,
+                "extreme": 0.0005270487779751483,
+                "end": -4.131151705270841e-08,
+                "max_se": 3.559196646465784e-07,
+                "se_end": 2.7315447556026574e-09,
+                "half_gap": 2.261970788661194e-07
+              },
+              "intensity": {
+                "impact": 0.0008132727529623351,
+                "peak": 1,
+                "extreme": 0.0011371920037600777,
+                "end": -6.948129738573727e-08,
+                "max_se": 3.235905352869537e-06,
+                "se_end": 1.936370383044159e-09,
+                "half_gap": 3.536902886538268e-06
+              },
+              "expected": {
+                "impact": 0.0008465494529608653,
+                "peak": 0,
+                "extreme": 0.0008465494529608653,
+                "end": -2.2571476120114564e-07,
+                "max_se": 5.011721089725152e-07,
+                "se_end": 1.5042384777766399e-09,
+                "half_gap": 4.6985984484063104e-07
+              },
+              "variance": {
+                "impact": -5.179799148621946e-09,
+                "peak": 0,
+                "extreme": -5.179799148621946e-09,
+                "end": 8.955518964261344e-12,
+                "max_se": 1.3260022331915621e-11,
+                "se_end": 2.2683945023796002e-14,
+                "half_gap": 1.930933129945165e-11
+              },
+              "risk": {
+                "impact": -3.765613501571785e-09,
+                "peak": 0,
+                "extreme": -3.765613501571785e-09,
+                "end": 5.212385427791344e-10,
+                "max_se": 2.6652395120438408e-12,
+                "se_end": 2.133620097511678e-12,
+                "half_gap": 3.2517790543584724e-12
+              },
+              "basis": {
+                "impact": -7.381422852904829e-05,
+                "peak": 1,
+                "extreme": -0.00018170462211974155,
+                "end": -8.289163739086391e-10,
+                "max_se": 3.4527488125787213e-07,
+                "se_end": 5.996573331957465e-10,
+                "half_gap": 5.257348514057722e-07
+              },
+              "producer": {
+                "impact": -0.0015114905833194803,
+                "peak": 0,
+                "extreme": -0.0015114905833194803,
+                "end": -0.0002483024725890501,
+                "max_se": 7.5422110521664295e-06,
+                "se_end": 1.4346117974146217e-06,
+                "half_gap": 1.2708308016386866e-05
+              },
+              "service": {
+                "impact": 0.0023679660494433374,
+                "peak": 0,
+                "extreme": 0.0023679660494433374,
+                "end": 0.00025382975082755867,
+                "max_se": 7.5149188957748415e-06,
+                "se_end": 1.5020325615573716e-06,
+                "half_gap": 1.2531988771517441e-05
+              },
+              "wallet": {
+                "impact": -0.0008564754661238572,
+                "peak": 0,
+                "extreme": -0.0008564754661238572,
+                "end": -5.527278238498176e-06,
+                "max_se": 1.2084426848760154e-06,
+                "se_end": 8.167407607993383e-08,
+                "half_gap": 1.416354259107036e-06
+              }
+            },
+            "material": {
+              "spot": {
+                "impact": 0.0007557766109117514,
+                "peak": 0,
+                "extreme": 0.0007557766109117514,
+                "end": 1.1275761528997674e-07,
+                "max_se": 2.2673597666933185e-06,
+                "se_end": 6.612044531423449e-10,
+                "half_gap": 1.7797395153555662e-06
+              },
+              "q": {
+                "impact": -0.00032269146809539573,
+                "peak": 1,
+                "extreme": -0.00036731839481242336,
+                "end": -4.854719676218242e-07,
+                "max_se": 8.788975933744841e-07,
+                "se_end": 1.0429998554673691e-09,
+                "half_gap": 8.756848937701775e-07
+              },
+              "c": {
+                "impact": -0.00015864724230165578,
+                "peak": 0,
+                "extreme": -0.00015864724230165578,
+                "end": -1.924499229057769e-07,
+                "max_se": 2.3015637076087348e-07,
+                "se_end": 4.219936019350666e-10,
+                "half_gap": 2.8019360262792475e-07
+              },
+              "due": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": -0.00011898543172625398,
+                "end": -1.9230245443908542e-07,
+                "max_se": 2.0507159850569688e-07,
+                "se_end": 3.7683046561100077e-10,
+                "half_gap": 2.0176801203419803e-07
+              },
+              "toll": {
+                "impact": -1.5023413096750676e-05,
+                "peak": 1,
+                "extreme": -5.945508492885012e-05,
+                "end": -9.640643663889545e-08,
+                "max_se": 9.722336296807857e-08,
+                "se_end": 1.8864605512377705e-10,
+                "half_gap": 9.826250548026876e-08
+              },
+              "own": {
+                "impact": -0.00030766805499866934,
+                "peak": 1,
+                "extreme": -0.00030786330988355655,
+                "end": -3.890655309712193e-07,
+                "max_se": 8.017460717173955e-07,
+                "se_end": 8.58577418479847e-10,
+                "half_gap": 8.550791034331318e-07
+              },
+              "planned": {
+                "impact": -0.000367771234085032,
+                "peak": 0,
+                "extreme": -0.000367771234085032,
+                "end": -4.942270448405825e-07,
+                "max_se": 5.46351685193349e-07,
+                "se_end": 1.031072388128504e-09,
+                "half_gap": 6.980133271930131e-07
+              },
+              "inv": {
+                "impact": -0.0001241112552627481,
+                "peak": 2,
+                "extreme": -0.0001980719010203297,
+                "end": -1.0672582185632801e-07,
+                "max_se": 8.2581126788184e-07,
+                "se_end": 2.5198532090429914e-10,
+                "half_gap": 6.656511515696836e-07
+              },
+              "earmarked": {
+                "impact": -1.5023413096748074e-05,
+                "peak": 0,
+                "extreme": -1.5023413096748074e-05,
+                "end": -2.4293016223100004e-08,
+                "max_se": 2.589287859906406e-08,
+                "se_end": 5.053967497427128e-11,
+                "half_gap": 2.5475759094840435e-08
+              },
+              "client": {
+                "impact": -1.5023413096748074e-05,
+                "peak": 0,
+                "extreme": -1.5023413096748074e-05,
+                "end": -2.4293016223100004e-08,
+                "max_se": 2.589287859906406e-08,
+                "se_end": 5.053967497427128e-11,
+                "half_gap": 2.5475759094840435e-08
+              },
+              "physical": {
+                "impact": -0.00015415808145624425,
+                "peak": 2,
+                "extreme": -0.00022341075696815954,
+                "end": -1.5531185430231118e-07,
+                "max_se": 8.692853955292052e-07,
+                "se_end": 3.144944578741717e-10,
+                "half_gap": 7.108501535073915e-07
+              },
+              "forward": {
+                "impact": 0.0007409142270511371,
+                "peak": 0,
+                "extreme": 0.0007409142270511371,
+                "end": 1.134334232620604e-07,
+                "max_se": 1.8059942355552378e-06,
+                "se_end": 6.232765400078611e-10,
+                "half_gap": 1.6781483377949213e-06
+              },
+              "fee": {
+                "impact": -0.00011809643405799597,
+                "peak": 4,
+                "extreme": 0.00015742869187689024,
+                "end": 1.1431726265782871e-07,
+                "max_se": 8.465651759539224e-07,
+                "se_end": 6.445407169780213e-10,
+                "half_gap": 7.561024984361481e-07
+              },
+              "capacity": {
+                "impact": 0.0,
+                "peak": 11,
+                "extreme": -0.0001408608380101435,
+                "end": -1.7198082842076468e-06,
+                "max_se": 1.1779414018020792e-07,
+                "se_end": 2.7630435582944716e-09,
+                "half_gap": 2.0608232334864973e-07
+              },
+              "ds": {
+                "impact": -0.0001685333866391775,
+                "peak": 1,
+                "extreme": -0.00018329778841663993,
+                "end": -2.912909605164507e-07,
+                "max_se": 3.429496822866392e-07,
+                "se_end": 6.908492078369729e-10,
+                "half_gap": 3.17912661623905e-07
+              },
+              "j": {
+                "impact": -1.7085350881792388e-05,
+                "peak": 2,
+                "extreme": -2.898597762151611e-05,
+                "end": -5.251847088878596e-08,
+                "max_se": 2.45042735655115e-08,
+                "se_end": 3.6468484617904494e-10,
+                "half_gap": 4.1808734903801825e-08
+              },
+              "U": {
+                "impact": -3.437773679885667e-05,
+                "peak": 3,
+                "extreme": 0.00011427012321191731,
+                "end": -2.8735010898506275e-09,
+                "max_se": 5.892014036907574e-07,
+                "se_end": 2.0275800516719252e-10,
+                "half_gap": 4.819480154884693e-07
+              },
+              "extra": {
+                "impact": -2.3677824148976004e-06,
+                "peak": 3,
+                "extreme": 4.607896969978495e-06,
+                "end": -1.145767150386866e-10,
+                "max_se": 2.8357581113675918e-08,
+                "se_end": 7.984644732566563e-12,
+                "half_gap": 4.201654562202708e-08
+              },
+              "active": {
+                "impact": -0.00011757354692989996,
+                "peak": 2,
+                "extreme": -0.00019889647892375704,
+                "end": -6.796315708008233e-07,
+                "max_se": 2.23573021462407e-07,
+                "se_end": 1.0502835414911869e-09,
+                "half_gap": 3.6254977309538305e-07
+              },
+              "line_expense": {
+                "impact": -2.7569327873030666e-05,
+                "peak": 1,
+                "extreme": -3.0535590838755544e-05,
+                "end": -9.777864938239397e-09,
+                "max_se": 6.367850660414694e-08,
+                "se_end": 6.573838129763597e-11,
+                "half_gap": 9.396132950956833e-08
+              },
+              "R": {
+                "impact": -0.0001613457340477048,
+                "peak": 1,
+                "extreme": -0.00036754481444872984,
+                "end": -4.897276494201033e-07,
+                "max_se": 6.794942756075306e-07,
+                "se_end": 9.872833348343302e-10,
+                "half_gap": 7.02218806536252e-07
+              },
+              "S": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": -0.000367771234085032,
+                "end": -4.939833312227193e-07,
+                "max_se": 5.46351685193349e-07,
+                "se_end": 9.479062031109433e-10,
+                "half_gap": 6.980133271930131e-07
+              },
+              "delta_R": {
+                "impact": -0.00016134573404770133,
+                "peak": 0,
+                "extreme": -0.00016134573404770133,
+                "end": 4.255681805651751e-09,
+                "max_se": 3.8506140149082344e-07,
+                "se_end": 1.358641075379845e-10,
+                "half_gap": 4.6503304246031836e-07
+              },
+              "execution": {
+                "impact": -0.00016134573404771174,
+                "peak": 0,
+                "extreme": -0.00016134573404771174,
+                "end": 4.255681805651751e-09,
+                "max_se": 3.8506140149057065e-07,
+                "se_end": 1.3586410678150495e-10,
+                "half_gap": 4.650330424611857e-07
+              },
+              "ratio": {
+                "impact": -0.00047973489521777046,
+                "peak": 1,
+                "extreme": -0.0005460802936221344,
+                "end": 9.176088567632024e-08,
+                "max_se": 1.3066284254533477e-06,
+                "se_end": 7.651575783888619e-10,
+                "half_gap": 1.3006710909303082e-06
+              },
+              "run": {
+                "impact": -0.0001747927627268886,
+                "peak": 2,
+                "extreme": -0.00029569291694895444,
+                "end": 7.288017934113655e-08,
+                "max_se": 3.3245776794335526e-07,
+                "se_end": 6.804008256393065e-10,
+                "half_gap": 5.230659557500794e-07
+              },
+              "intensity": {
+                "impact": -0.0008190638106865267,
+                "peak": 0,
+                "extreme": -0.0008190638106865267,
+                "end": 8.740963901646137e-08,
+                "max_se": 3.2511220445009895e-06,
+                "se_end": 8.385980109436565e-10,
+                "half_gap": 2.07870800341195e-06
+              },
+              "expected": {
+                "impact": 0.0007409101391435136,
+                "peak": 0,
+                "extreme": 0.0007409101391435136,
+                "end": 1.1333881235961463e-07,
+                "max_se": 1.8059859132679923e-06,
+                "se_end": 6.234098044956626e-10,
+                "half_gap": 1.6781386886800809e-06
+              },
+              "variance": {
+                "impact": 6.1569716481342794e-09,
+                "peak": 0,
+                "extreme": 6.1569716481342794e-09,
+                "end": -1.4028265972817161e-12,
+                "max_se": 3.3158894803031423e-11,
+                "se_end": 5.53167018765267e-15,
+                "half_gap": 3.363561436101529e-11
+              },
+              "risk": {
+                "impact": -4.087907637395638e-09,
+                "peak": 0,
+                "extreme": -4.087907637395638e-09,
+                "end": -9.461089810897105e-11,
+                "max_se": 8.395554019660124e-12,
+                "se_end": 3.620233521208376e-13,
+                "half_gap": 9.649113973109191e-12
+              },
+              "basis": {
+                "impact": -1.4862383860628214e-05,
+                "peak": 3,
+                "extreme": -9.689606901089505e-05,
+                "end": 6.758079625426849e-10,
+                "max_se": 5.735603600297592e-07,
+                "se_end": 1.2660361776977686e-10,
+                "half_gap": 3.04450520352377e-07
+              },
+              "producer": {
+                "impact": 0.007047452137915106,
+                "peak": 0,
+                "extreme": 0.007047452137915106,
+                "end": 0.0003043872440291664,
+                "max_se": 5.554948895745141e-06,
+                "se_end": 1.6431794447035057e-06,
+                "half_gap": 7.83145741348884e-06
+              },
+              "service": {
+                "impact": -0.007105213351844775,
+                "peak": 0,
+                "extreme": -0.007105213351844775,
+                "end": -0.0003101859152528832,
+                "max_se": 6.721674703888993e-06,
+                "se_end": 1.6746400030929447e-06,
+                "half_gap": 9.655599019817163e-06
+              },
+              "wallet": {
+                "impact": 5.7761213929655164e-05,
+                "peak": 0,
+                "extreme": 5.7761213929655164e-05,
+                "end": 5.7986712237168e-06,
+                "max_se": 1.26135650456602e-06,
+                "se_end": 8.666441507188465e-08,
+                "half_gap": 1.8241416063226844e-06
+              }
+            }
+          }
+        },
+        {
+          "complete": true,
+          "packets": [
+            "15f86c5e1e0c7c692435b61b2ee4eb4e49f184ea238d13fe6d28bea4c7d62f4d",
+            "94d180bdca3d1237c46ce9b8370ca900cd6fca8ad448b00ed46fb83e91d20519",
+            "205fbc181eff1b664e0d8398dd9cbbb7f73938eaba56458597ea4b9787fd7b1f",
+            "41b063f94dbef8a6fa382992fad6c0b9c92f5b9be8870e96ee135d4e7d96ec00",
+            "976233a8d3c8fa225fce369d5424074632942cd91517864ee274649cd2de5802",
+            "98fd0db74176be7c6474920d6bea62af85c49b112b93920a0e228b799d2222a3",
+            "1043ca8c43049b81a1813349f62885bdfc467e696434149c4cfdd5fd2bb1cfd1",
+            "6625f0b8ac4cc81872b2e44dda6eae07e33216447c62e8739d3b721495fb988b",
+            "dc98c0aea3b9cf2c317ed491e1caa88376ecab4c98662ff41bdd8e8f6dcf5641",
+            "6c037e70dad7808316cf37b8bcc5f77c6bbdf3532d429cc0ba560560eb3df39c",
+            "3ff5d1896722213126517e6b2ada8525d88fc269bda1f2ce5e167e075d44a69a",
+            "5d608344102bba04f43aee4c4a2e2635e629ed8a8643dd5eb62ca8ba13eebce5",
+            "e1bd76a98949a687f2dbe7c44e3b7cbf5bfb27a3cd14d93623f4c0cd72804318",
+            "8f0debc70caf75b3bb46c17195ed326de2a289c1ac51e38899721fc94faf2b0a",
+            "17b7190467259221e3b67d98726b5257669d26f5da813af2690c8298c56cc288",
+            "f36a7f64e54d00ae679241b1a3fdd4b1bfab3a3e788e94a48838c7ec2facc55a"
+          ],
+          "initial": 1.5,
+          "attempted": 15616,
+          "requested": 15616,
+          "failed": 0,
+          "peak": 5.8185123386067517e-11,
+          "minimum": 0.0019877095936416296,
+          "settlement": 6.8911890083178664e-18,
+          "minimum_variance": 1.3866554349877676e-06,
+          "response": {
+            "demand": {
+              "spot": {
+                "impact": 0.0009210586061579873,
+                "peak": 0,
+                "extreme": 0.0009210586061579873,
+                "end": -2.2230384034982453e-07,
+                "max_se": 6.908626871547387e-07,
+                "se_end": 1.9154143189287497e-09,
+                "half_gap": 6.604930402505371e-07
+              },
+              "q": {
+                "impact": 0.0003677581173518185,
+                "peak": 1,
+                "extreme": 0.0005504476239929579,
+                "end": 2.503651694878671e-06,
+                "max_se": 5.040810583505816e-07,
+                "se_end": 6.376706882981991e-09,
+                "half_gap": 6.127934173557822e-07
+              },
+              "c": {
+                "impact": 0.00030636569756825605,
+                "peak": 0,
+                "extreme": 0.00030636569756825605,
+                "end": 9.926606652790014e-07,
+                "max_se": 1.430204993962027e-07,
+                "se_end": 2.5184959195237602e-09,
+                "half_gap": 1.5997998566641067e-07
+              },
+              "due": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.0002297742731762059,
+                "end": 9.926568332128266e-07,
+                "max_se": 1.1465323139149311e-07,
+                "se_end": 2.350933221232981e-09,
+                "half_gap": 1.4087050002062687e-07
+              },
+              "toll": {
+                "impact": 2.9011903178808446e-05,
+                "peak": 1,
+                "extreme": 0.00011153521736026722,
+                "end": 4.975687071374999e-07,
+                "max_se": 5.275376164246706e-08,
+                "se_end": 1.1779342375821014e-09,
+                "half_gap": 6.278105026233556e-08
+              },
+              "own": {
+                "impact": 0.00033874621417301354,
+                "peak": 1,
+                "extreme": 0.00043891240663268376,
+                "end": 2.006082987741388e-06,
+                "max_se": 4.550654083904673e-07,
+                "se_end": 5.213222791372902e-09,
+                "half_gap": 5.500123671006024e-07
+              },
+              "planned": {
+                "impact": 0.0005506941042171531,
+                "peak": 0,
+                "extreme": 0.0005506941042171531,
+                "end": 2.5113647944812606e-06,
+                "max_se": 3.832497328270616e-07,
+                "se_end": 6.4049582123435225e-09,
+                "half_gap": 4.39112507359847e-07
+              },
+              "inv": {
+                "impact": -0.00016732062250300259,
+                "peak": 1,
+                "extreme": -0.00021520653048256511,
+                "end": 5.393484180436867e-07,
+                "max_se": 4.041306710735776e-07,
+                "se_end": 1.0588917544341987e-09,
+                "half_gap": 4.280223936086857e-07
+              },
+              "earmarked": {
+                "impact": 2.9011903178815385e-05,
+                "peak": 0,
+                "extreme": 2.9011903178815385e-05,
+                "end": 1.25322394681931e-07,
+                "max_se": 1.4476418105088199e-08,
+                "se_end": 3.090054227899061e-10,
+                "half_gap": 1.778667929499926e-08
+              },
+              "client": {
+                "impact": 2.9011903178815385e-05,
+                "peak": 0,
+                "extreme": 2.9011903178815385e-05,
+                "end": 1.25322394681931e-07,
+                "max_se": 1.4476418105088199e-08,
+                "se_end": 3.090054227899061e-10,
+                "half_gap": 1.778667929499926e-08
+              },
+              "physical": {
+                "impact": -0.00010929681614537876,
+                "peak": 1,
+                "extreme": -0.00016446680064417926,
+                "end": 7.899932074070066e-07,
+                "max_se": 4.234277435486164e-07,
+                "se_end": 1.4357917753302552e-09,
+                "half_gap": 4.635957521985758e-07
+              },
+              "forward": {
+                "impact": 0.0008433515385565804,
+                "peak": 0,
+                "extreme": 0.0008433515385565804,
+                "end": -2.231311347668241e-07,
+                "max_se": 5.092166171604005e-07,
+                "se_end": 1.5030841707306496e-09,
+                "half_gap": 4.6862196598218553e-07
+              },
+              "fee": {
+                "impact": 0.0008076155965091869,
+                "peak": 1,
+                "extreme": 0.0008473355970858333,
+                "end": -2.2952708170209668e-07,
+                "max_se": 7.671229955930639e-07,
+                "se_end": 1.5187028266622416e-09,
+                "half_gap": 7.076177259354721e-07
+              },
+              "capacity": {
+                "impact": 0.0,
+                "peak": 13,
+                "extreme": 0.00010887518532330318,
+                "end": 7.989540596584771e-06,
+                "max_se": 1.8408473735690577e-07,
+                "se_end": 1.4659936564168931e-08,
+                "half_gap": 3.5786649783819957e-07
+              },
+              "ds": {
+                "impact": 0.00047705493349720074,
+                "peak": 0,
+                "extreme": 0.00047705493349720074,
+                "end": 1.50312922497179e-06,
+                "max_se": 1.9412126854289662e-07,
+                "se_end": 4.061110446102439e-09,
+                "half_gap": 2.2986099325848774e-07
+              },
+              "j": {
+                "impact": 8.542022901882051e-06,
+                "peak": 3,
+                "extreme": 1.898320153142824e-05,
+                "end": 2.4558820861816065e-07,
+                "max_se": 4.775501452141563e-08,
+                "se_end": 1.3119971975408997e-09,
+                "half_gap": 9.249250079008085e-08
+              },
+              "U": {
+                "impact": 9.731050487626208e-05,
+                "peak": 2,
+                "extreme": 0.0002671341607331781,
+                "end": 2.2798714975581433e-08,
+                "max_se": 2.9655107371430253e-07,
+                "se_end": 1.0810067172528964e-09,
+                "half_gap": 3.035419170495379e-07
+              },
+              "extra": {
+                "impact": 3.053228074913596e-06,
+                "peak": 2,
+                "extreme": 1.0233192811329157e-05,
+                "end": 9.058634058491143e-10,
+                "max_se": 3.4254601616348e-08,
+                "se_end": 4.5702621162825045e-11,
+                "half_gap": 4.7054164415223285e-08
+              },
+              "active": {
+                "impact": 0.0001672883438438577,
+                "peak": 3,
+                "extreme": 0.00035501823600086503,
+                "end": 3.3590393371651234e-06,
+                "max_se": 2.454965428233324e-07,
+                "se_end": 6.9506159969016954e-09,
+                "half_gap": 1.5825770163443997e-07
+              },
+              "line_expense": {
+                "impact": 2.9010598536846274e-05,
+                "peak": 1,
+                "extreme": 4.4222895640563516e-05,
+                "end": 6.553396219059152e-08,
+                "max_se": 1.331197349504485e-07,
+                "se_end": 3.964700915201181e-10,
+                "half_gap": 1.343715247201368e-07
+              },
+              "R": {
+                "impact": 0.00018387905867592313,
+                "peak": 1,
+                "extreme": 0.0005505708641050586,
+                "end": 2.50745836377457e-06,
+                "max_se": 4.294871541487374e-07,
+                "se_end": 6.217795961803999e-09,
+                "half_gap": 5.259529623552125e-07
+              },
+              "S": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.0005506941042171531,
+                "end": 2.511265032660928e-06,
+                "max_se": 3.832497328270616e-07,
+                "se_end": 6.127976512383718e-09,
+                "half_gap": 4.39112507359847e-07
+              },
+              "delta_R": {
+                "impact": 0.0001838790586759162,
+                "peak": 0,
+                "extreme": 0.0001838790586759162,
+                "end": -3.806668890694864e-09,
+                "max_se": 1.8193637559412355e-07,
+                "se_end": 6.680245455216867e-10,
+                "half_gap": 1.6701075767635264e-07
+              },
+              "execution": {
+                "impact": 0.00018387905867589885,
+                "peak": 0,
+                "extreme": 0.00018387905867589885,
+                "end": -3.8066688917790664e-09,
+                "max_se": 1.8193637559527753e-07,
+                "se_end": 6.680245460019408e-10,
+                "half_gap": 1.6701075767591896e-07
+              },
+              "ratio": {
+                "impact": 0.0005467340147992383,
+                "peak": 1,
+                "extreme": 0.0008183325539337233,
+                "end": -5.692017916204828e-08,
+                "max_se": 7.494008909994449e-07,
+                "se_end": 2.576506939235183e-09,
+                "half_gap": 9.1102001426209e-07
+              },
+              "run": {
+                "impact": 0.00024870213203581626,
+                "peak": 3,
+                "extreme": 0.0005253725424524229,
+                "end": -3.8529096593742373e-08,
+                "max_se": 3.637225196632988e-07,
+                "se_end": 2.738213110293514e-09,
+                "half_gap": 2.352765704049381e-07
+              },
+              "intensity": {
+                "impact": 0.0008511639792230241,
+                "peak": 1,
+                "extreme": 0.0011763577085153604,
+                "end": -6.607214680584561e-08,
+                "max_se": 3.314910598882793e-06,
+                "se_end": 1.9227109205287473e-09,
+                "half_gap": 3.6186364068060972e-06
+              },
+              "expected": {
+                "impact": 0.0008433477868718398,
+                "peak": 0,
+                "extreme": 0.0008433477868718398,
+                "end": -2.2260994555003966e-07,
+                "max_se": 5.09215709556856e-07,
+                "se_end": 1.5044760785958225e-09,
+                "half_gap": 4.686189334045243e-07
+              },
+              "variance": {
+                "impact": -5.122963436824033e-09,
+                "peak": 0,
+                "extreme": -5.122963436824033e-09,
+                "end": 8.976176109746052e-12,
+                "max_se": 1.3376784619900744e-11,
+                "se_end": 2.2621339518223735e-14,
+                "half_gap": 1.945265941147695e-11
+              },
+              "risk": {
+                "impact": -3.75168475452714e-09,
+                "peak": 0,
+                "extreme": -3.75168475452714e-09,
+                "end": 5.211892219886272e-10,
+                "max_se": 2.6658453265019675e-12,
+                "se_end": 2.1337053658324336e-12,
+                "half_gap": 3.2504068880889747e-12
+              },
+              "basis": {
+                "impact": -7.770706760135138e-05,
+                "peak": 1,
+                "extreme": -0.00018126115021681061,
+                "end": -8.272943996523452e-10,
+                "max_se": 3.389194366013704e-07,
+                "se_end": 6.001499213024571e-10,
+                "half_gap": 5.162108442898286e-07
+              },
+              "producer": {
+                "impact": -0.0016058904314449063,
+                "peak": 0,
+                "extreme": -0.0016058904314449063,
+                "end": -0.00024978245140124845,
+                "max_se": 7.504337271619757e-06,
+                "se_end": 1.4450928498262973e-06,
+                "half_gap": 1.268372787331662e-05
+              },
+              "service": {
+                "impact": 0.0024616134869737127,
+                "peak": 0,
+                "extreme": 0.0024616134869737127,
+                "end": 0.00025496302863033116,
+                "max_se": 7.477849070092324e-06,
+                "se_end": 1.5108074307156728e-06,
+                "half_gap": 1.2508862147153632e-05
+              },
+              "wallet": {
+                "impact": -0.000855723055528862,
+                "peak": 0,
+                "extreme": -0.000855723055528862,
+                "end": -5.1805772290792335e-06,
+                "max_se": 1.2078637881742269e-06,
+                "se_end": 8.022268259950263e-08,
+                "half_gap": 1.4166436555552477e-06
+              }
+            },
+            "material": {
+              "spot": {
+                "impact": 0.0007549181444387321,
+                "peak": 0,
+                "extreme": 0.0007549181444387321,
+                "end": 1.061473017087422e-07,
+                "max_se": 2.2825250226601056e-06,
+                "se_end": 6.078323159861624e-10,
+                "half_gap": 1.7757926279934888e-06
+              },
+              "q": {
+                "impact": -0.0003311786685953194,
+                "peak": 1,
+                "extreme": -0.00037375096990328264,
+                "end": -4.7282366423886946e-07,
+                "max_se": 8.887538130973062e-07,
+                "se_end": 1.0224602790990169e-09,
+                "half_gap": 8.780869658366053e-07
+              },
+              "c": {
+                "impact": -0.00016174236883501059,
+                "peak": 0,
+                "extreme": -0.00016174236883501059,
+                "end": -1.8743786751439923e-07,
+                "max_se": 2.34856563847034e-07,
+                "se_end": 4.135360015801538e-10,
+                "half_gap": 2.8052035357583813e-07
+              },
+              "due": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": -0.00012130677662625794,
+                "end": -1.8729081829047325e-07,
+                "max_se": 2.069172737680248e-07,
+                "se_end": 3.703848373855469e-10,
+                "half_gap": 2.017389130479566e-07
+              },
+              "toll": {
+                "impact": -1.5316512200290455e-05,
+                "peak": 1,
+                "extreme": -6.0457913578087835e-05,
+                "end": -9.38943250053826e-08,
+                "max_se": 9.795601594137551e-08,
+                "se_end": 1.853854772222404e-10,
+                "half_gap": 9.825238080291357e-08
+              },
+              "own": {
+                "impact": -0.00031586215639500814,
+                "peak": 0,
+                "extreme": -0.00031586215639500814,
+                "end": -3.78929339231969e-07,
+                "max_se": 8.102926049193622e-07,
+                "se_end": 8.41140847616806e-10,
+                "half_gap": 8.57971610220172e-07
+              },
+              "planned": {
+                "impact": -0.0003742178690924747,
+                "peak": 0,
+                "extreme": -0.0003742178690924747,
+                "end": -4.809897086472531e-07,
+                "max_se": 5.524907849375965e-07,
+                "se_end": 1.0104812537354997e-09,
+                "half_gap": 6.996718145881736e-07
+              },
+              "inv": {
+                "impact": -0.0001241933435445937,
+                "peak": 2,
+                "extreme": -0.00019786268375393133,
+                "end": -1.0378510386147531e-07,
+                "max_se": 8.30346688773869e-07,
+                "se_end": 2.436293730599272e-10,
+                "half_gap": 6.637882470044831e-07
+              },
+              "earmarked": {
+                "impact": -1.5316512200284384e-05,
+                "peak": 0,
+                "extreme": -1.5316512200284384e-05,
+                "end": -2.3660268146346707e-08,
+                "max_se": 2.6125918405090892e-08,
+                "se_end": 4.9578984663428e-11,
+                "half_gap": 2.5472084980225455e-08
+              },
+              "client": {
+                "impact": -1.5316512200284384e-05,
+                "peak": 0,
+                "extreme": -1.5316512200284384e-05,
+                "end": -2.3660268146346707e-08,
+                "max_se": 2.6125918405090892e-08,
+                "se_end": 4.9578984663428e-11,
+                "half_gap": 2.5472084980225455e-08
+              },
+              "physical": {
+                "impact": -0.0001548263679451642,
+                "peak": 2,
+                "extreme": -0.00022323630753212339,
+                "end": -1.5110564015449399e-07,
+                "max_se": 8.739082117530699e-07,
+                "se_end": 3.047901205036935e-10,
+                "half_gap": 7.089888238256438e-07
+              },
+              "forward": {
+                "impact": 0.0007409962857485297,
+                "peak": 0,
+                "extreme": 0.0007409962857485297,
+                "end": 1.0682033744699448e-07,
+                "max_se": 1.8121171665898115e-06,
+                "se_end": 5.68778817303618e-10,
+                "half_gap": 1.6764240326587465e-06
+              },
+              "fee": {
+                "impact": -0.00011537699261743306,
+                "peak": 4,
+                "extreme": 0.00015687109181811675,
+                "end": 1.076664375553732e-07,
+                "max_se": 8.51380604528833e-07,
+                "se_end": 5.890815497025723e-10,
+                "half_gap": 7.665628564360732e-07
+              },
+              "capacity": {
+                "impact": 0.0,
+                "peak": 11,
+                "extreme": -0.00014056536041803444,
+                "end": -1.666608292264643e-06,
+                "max_se": 1.1737103064082775e-07,
+                "se_end": 2.613660781162573e-09,
+                "half_gap": 2.0594024355627405e-07
+              },
+              "ds": {
+                "impact": -0.00017635230065016216,
+                "peak": 1,
+                "extreme": -0.00018724124739375164,
+                "end": -2.836945446182265e-07,
+                "max_se": 3.4931378221330926e-07,
+                "se_end": 6.764689458129112e-10,
+                "half_gap": 3.1784245258653643e-07
+              },
+              "j": {
+                "impact": -1.7031594711596626e-05,
+                "peak": 2,
+                "extreme": -2.891143686411851e-05,
+                "end": -5.0886331580206855e-08,
+                "max_se": 2.4492934813113204e-08,
+                "se_end": 3.4784510754146244e-10,
+                "half_gap": 4.180108043158517e-08
+              },
+              "U": {
+                "impact": -3.597265263887567e-05,
+                "peak": 3,
+                "extreme": 0.00011402808755256704,
+                "end": -2.934098382333973e-09,
+                "max_se": 5.927187613538637e-07,
+                "se_end": 1.9737043381312402e-10,
+                "half_gap": 4.804454687928981e-07
+              },
+              "extra": {
+                "impact": -9.268450208965153e-07,
+                "peak": 3,
+                "extreme": 4.433579665333921e-06,
+                "end": -1.1694003538336643e-10,
+                "max_se": 2.8219163591365143e-08,
+                "se_end": 7.806259329081784e-12,
+                "half_gap": 4.1750020263620085e-08
+              },
+              "active": {
+                "impact": -0.00011624158926781814,
+                "peak": 2,
+                "extreme": -0.0001981444132714942,
+                "end": -6.60438182307696e-07,
+                "max_se": 2.2276716180182616e-07,
+                "se_end": 1.027062018162351e-09,
+                "half_gap": 3.6457515531843065e-07
+              },
+              "line_expense": {
+                "impact": -2.6144847694919114e-05,
+                "peak": 1,
+                "extreme": -3.001950846367348e-05,
+                "end": -9.667259215687639e-09,
+                "max_se": 6.418968851718213e-08,
+                "se_end": 6.441983163531278e-11,
+                "half_gap": 9.37005647886084e-08
+              },
+              "R": {
+                "impact": -0.00016558933429766665,
+                "peak": 1,
+                "extreme": -0.0003739844194978652,
+                "end": -4.7678585690831554e-07,
+                "max_se": 6.872230223203547e-07,
+                "se_end": 9.69012636255251e-10,
+                "half_gap": 7.038262744398296e-07
+              },
+              "S": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": -0.0003742178690924747,
+                "end": -4.807480495873026e-07,
+                "max_se": 5.524907849375965e-07,
+                "se_end": 9.312778547353003e-10,
+                "half_gap": 6.996718145881736e-07
+              },
+              "delta_R": {
+                "impact": -0.0001655893342976597,
+                "peak": 0,
+                "extreme": -0.0001655893342976597,
+                "end": 3.962192670313447e-09,
+                "max_se": 3.955668484705646e-07,
+                "se_end": 1.3178103609813504e-10,
+                "half_gap": 4.664689944714785e-07
+              },
+              "execution": {
+                "impact": -0.00016558933429765624,
+                "peak": 0,
+                "extreme": -0.00016558933429765624,
+                "end": 3.962192674433415e-09,
+                "max_se": 3.95566848470902e-07,
+                "se_end": 1.3178103621706647e-10,
+                "half_gap": 4.664689944719122e-07
+              },
+              "ratio": {
+                "impact": -0.0004923525397639572,
+                "peak": 1,
+                "extreme": -0.0005556433934940201,
+                "end": 8.539505742290177e-08,
+                "max_se": 1.3212813462870608e-06,
+                "se_end": 7.145120404474244e-10,
+                "half_gap": 1.3042305627465611e-06
+              },
+              "run": {
+                "impact": -0.00017281258465390303,
+                "peak": 2,
+                "extreme": -0.0002945748454393146,
+                "end": 6.790104604276204e-08,
+                "max_se": 3.312001485808647e-07,
+                "se_end": 6.431282650052408e-10,
+                "half_gap": 5.260787663153438e-07
+              },
+              "intensity": {
+                "impact": -0.0008569515652643855,
+                "peak": 0,
+                "extreme": -0.0008569515652643855,
+                "end": 8.12097322687444e-08,
+                "max_se": 3.3178516377205864e-06,
+                "se_end": 7.765279676646992e-10,
+                "half_gap": 2.0848687494121054e-06
+              },
+              "expected": {
+                "impact": 0.0007409922057861063,
+                "peak": 0,
+                "extreme": 0.0007409922057861063,
+                "end": 1.0672796444885502e-07,
+                "max_se": 1.8121088817511182e-06,
+                "se_end": 5.689190105265936e-10,
+                "half_gap": 1.6764144356966326e-06
+              },
+              "variance": {
+                "impact": 6.192365919441434e-09,
+                "peak": 0,
+                "extreme": 6.192365919441434e-09,
+                "end": -1.3838333799614678e-12,
+                "max_se": 3.321304902360676e-11,
+                "se_end": 5.279427959308267e-15,
+                "half_gap": 3.362326872511452e-11
+              },
+              "risk": {
+                "impact": -4.079962465097786e-09,
+                "peak": 0,
+                "extreme": -4.079962465097786e-09,
+                "end": -9.237299640474372e-11,
+                "max_se": 8.35803608418938e-12,
+                "se_end": 3.536777927472908e-13,
+                "half_gap": 9.596960379165687e-12
+              },
+              "basis": {
+                "impact": -1.3921858690119082e-05,
+                "peak": 3,
+                "extreme": -9.671924054237366e-05,
+                "end": 6.730357313133872e-10,
+                "max_se": 5.785465597483692e-07,
+                "se_end": 1.2250212078164052e-10,
+                "half_gap": 3.0318722608370374e-07
+              },
+              "producer": {
+                "impact": 0.007051460456731273,
+                "peak": 0,
+                "extreme": 0.007051460456731273,
+                "end": 0.00029774654422538675,
+                "max_se": 5.5812304060918035e-06,
+                "se_end": 1.6156560785920427e-06,
+                "half_gap": 7.882491360798258e-06
+              },
+              "service": {
+                "impact": -0.007109788458479621,
+                "peak": 0,
+                "extreme": -0.007109788458479621,
+                "end": -0.0003036307571934755,
+                "max_se": 6.76481456188396e-06,
+                "se_end": 1.6479248621805647e-06,
+                "half_gap": 9.709916332359056e-06
+              },
+              "wallet": {
+                "impact": 5.8328001748361724e-05,
+                "peak": 0,
+                "extreme": 5.8328001748361724e-05,
+                "end": 5.884212968097855e-06,
+                "max_se": 1.2729740792266533e-06,
+                "se_end": 8.755233152075484e-08,
+                "half_gap": 1.8274249715512572e-06
+              }
+            }
+          }
+        }
+      ],
+      "signals": "920a8287e32b9587279ed6f5059c27c37111fff45d29dfb14f7303469a94274a",
+      "generator": "a75ee1a820f0722907640ed79a4358d8c14baf9c80657f14bf7019df77c349b9",
+      "decision": 0.0,
+      "transition": 0.0
+    },
+    "O114": {
+      "design": {
+        "order": 6,
+        "models": [
+          "R116",
+          "O114"
+        ],
+        "initial": {
+          "R116": [
+            1.0,
+            0.0,
+            1.5
+          ],
+          "O114": [
+            1.0
+          ]
+        },
+        "dates": 61,
+        "blocks": 16,
+        "at": [
+          4,
+          8,
+          16
+        ],
+        "seed": 202612205901,
+        "kernel": 16,
+        "limit": 1e-08,
+        "settlement": 1e-12,
+        "columns": [
+          "demand",
+          "material"
+        ],
+        "checkpoints": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          12,
+          24,
+          36,
+          48,
+          60
+        ],
+        "note": "All current signs crossed with independent future tapes shared by both shocks and all initial stocks. Impact is after the shock. Level differences only. A failed full sample has no accepted conditional means."
+      },
+      "case": "O114",
+      "weights": "431786c57c3e4d81a67b204a883d512b388ff993c4ea416a2b161a04b37adf40",
+      "sha256_lf": {
+        "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+        "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+        "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+        "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+        "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+        "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+        "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+        "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+        "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+        "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+        "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+        "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+        "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+        "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+        "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+        "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+        "scripts/lc_evidence/batch_jets.py": "85bc96d61f351efac77f164fd5589c377662cd427c123c2e326d79610ee3f793",
+        "scripts/lc_evidence/reserved_scope.json": "178151ac7b359b0c4f2f7cb7271db3bff4403bd3b6f36ecf2407ed13d01d54a2",
+        "scripts/lc_evidence/reserved.py": "fc248eb39fb25d2aed437a7972629eed61e71f7c0037d4b881e73aa3b80ea208",
+        "scripts/lc_evidence/operations_audit.py": "f5c328d994ce502aca9718c4d2486e3c867fa40d3cca4618625426573f73f494",
+        "scripts/lc_evidence/batch_audit.py": "dbc28d070ac0fa31ba924b67539c0b30c549f4c4461e4657f03c3b21af4ea2e0",
+        "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+        "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+        "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+        "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+        "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+        "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+        "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+        "scripts/lc_evidence/structure_checks.py": "26dcb7a214c84537843085c3f704c4b45328e229d013bfaf334b6cb3c243437c",
+        "docs/validation/lc_evidence_dispatch_20261217.json": "edbc1dac18813d62e9c82b42530294bc13e12f2ac2de8d18eb6ff6bb6825ab9c",
+        "scripts/lc_evidence/dispatch_scope.json": "9ea38201aed8b76f6a7efaf22234ad2b3d5e11672a4db484311e552afddc9dae",
+        "scripts/lc_evidence/dispatch.py": "0460287f8c6ca16de27fa764a90d8328915fdc8e6ee3433080d3c225647108f9",
+        "scripts/lc_evidence/load_test.py": "c0cd97292e3a3105129d86b8878adfefe1420d92db6490cf93a3f9020c775c59",
+        "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+        "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+        "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+        "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+        "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+        "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+        "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+        "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+        "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+        "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+        "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+        "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+        "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+        "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+        "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+        "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+        "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+        "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+        "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+        "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+        "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+        "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+        "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+        "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+        "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+        "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+        "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+        "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+        "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+        "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+        "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+        "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+        "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+        "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+        "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+        "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+        "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+        "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+        "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+        "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+        "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+        "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+        "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+        "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+        "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+        "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+        "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+        "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+        "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+        "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+        "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+        "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+        "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+        "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+        "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+        "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+        "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+        "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+        "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+        "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+        "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+        "scripts/lc_evidence/observability_scope.json": "cbb03225a197fc61073f1c1c8315bf7c73c09376cfdb88684ca6f9e1b62873c6",
+        "scripts/lc_evidence/observability.py": "7b3d12b407c51c601d29c1326c7d1ac38bfb2c0664b78a7cf62567a2fab613ab",
+        "scripts/lc_evidence/wealth_projection.py": "e40592a471bd8ec859e10be9d423427f4d14b60822293d56af34fa7d5af528ed",
+        "scripts/lc_evidence/buffer.py": "faec3615baff1500574b25970a03e73dba6f789e0981758fce9bb2b9bbcecb32",
+        "scripts/lc_evidence/wealth_scope.json": "106e002a5dad67ebb9b847bc1c6a376742ca0647357ed73d102fd841882fb394",
+        "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+        "scripts/lc_evidence/wealth_paths.py": "32abe2d5907df3189545ff4e263d411a1f2c835ab578b5c6fc3844459e5d8734",
+        "scripts/lc_evidence/switch_nodes.py": "029de2c8bebe9a7f06a23bc0eb5d05881c40f3b1a3c889f370c97be8a1ab90c4",
+        "scripts/lc_evidence/switch_scope.json": "1656ce0e68d2b6501ffe9c89eba49b28f58938fbf89654f1af49c901c03be268",
+        "scripts/lc_evidence/switch_fit.py": "15e943ef0d8586d76b245c9fdd19e54e9c7fa6110df5eb5ae1e8d04ecd01a945",
+        "scripts/lc_evidence/wealth_burst.py": "4ef91b13eef41b63bf901adaaf7bcb616d8c75c05586d55ebdfa3904a6a4ba72",
+        "scripts/lc_evidence/switch_check.py": "c89f3d4b574802f0caa97b4b1225985589b1ad91ee276f3c5e0b6385d08699af",
+        "scripts/lc_evidence/switch_inherited.py": "dedd367c24edf6ea511e76f0764a14093f18204d98823fccb611a49a01669498",
+        "scripts/lc_evidence/wealth_cross.py": "447a6fcfc91e7c9bad726bd360905493a25a2ddfc6e330e1a671853b4221e157",
+        "scripts/lc_evidence/horizon_scope.json": "c0b18e5a6935eec3de66566540fe96ec03f0acc8afb7bdb33593ce3c0a77e9ad",
+        "scripts/lc_evidence/horizon.py": "a9da7c20ad3c5b46681c083f7806e6ef788796523e2e7b001dc6fd67cc0816e0",
+        "scripts/lc_evidence/wealth_run.py": "e7308910ef71b02241880a82b5b1fe3e0a0add52d21ac12b495128561080426c",
+        "scripts/lc_evidence/structure_run.py": "789309623fa69cc69f0594141789cd9eefa5ce268846f6515608a472b33bf59f",
+        "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+        "scripts/lc_evidence/region_nodes.py": "97026a3479936796e80288b2a82ea59e459ef66ff9e2760028cf4d2f582059a3",
+        "scripts/lc_evidence/region_fit.py": "e692533cd19b8b6da56f4f404060c705fc9c3babcd08bab65105489621102945",
+        "scripts/lc_evidence/region_compare.py": "500c923e536a2eebf1d4033be7279dc5fee5fa351a62b2b45818a4d26ca3e6bc",
+        "scripts/lc_evidence/region_scope.json": "cd692992495d09f1b8ec2b7a014992e5db58a04b450ad4023e215413ee02f0ae",
+        "scripts/lc_evidence/region_policy.py": "05e3818d802771089a83d54c50e3b76744e3b3d60d18210d6543ad47dc35e384",
+        "scripts/lc_evidence/region_paths.py": "399e140494cc42ea7a6a78115a698ab09afd37ad89be26f79b3f2284816eeefd",
+        "scripts/lc_evidence/region_audit.py": "5d181ea469d4366478741a1ce5c324f7d58375daa112df32ee8a5cadc5972226",
+        "docs/validation/lc_evidence_scale_cost_20261219.json": "3cf359307feb31650868034eade89b5fb9d711e68ac25349acf54b8a93b3e0db",
+        "docs/validation/lc_evidence_region_20261219.json": "a854c01e8f4805390c9e5cdff1b9f6ff5cb97aaa59e799054af39420a8ec2a22",
+        "scripts/lc_evidence/scale_paths.py": "e16763fd6240e4c7be7e8903084ed3461e85ebbe62a52112348d0d98f2785034",
+        "docs/validation/lc_evidence_scale_paths_20261219.json": "94cf7f88c6ffa7cdd751c693035e2fc1c23e0c75738a5561634b2effea427b3f",
+        "scripts/lc_evidence/price_output_scope.json": "5a5cbc00daac8eba8d3e6b12ecfab04bf2566342fd2e210a87eec2480bb0a2fa",
+        "scripts/lc_evidence/price_output.py": "b2801e275c2e17d0033ad191ec61c790001be6a5334f2e0af2ce510ed5663e39",
+        "docs/validation/lc_evidence_price_output_20261219.json": "c226ffdcd5fb5bd0d311648b0388cc6e94c32002c0dcace3d02d23abe06b9be0",
+        "scripts/lc_evidence/region_states_scope.json": "38ce29b02a638d21b33c497a70f9bcb1da3bb4305de4b106edbb01a8c35faedd",
+        "scripts/lc_evidence/region_states.py": "c0181a5dc45918bc0702d89a89e79fccb0d7e985bd0ef7c8c77fa56535d9bfb2",
+        "scripts/lc_evidence/region_effects.py": "d49a937b9ef2c3b9ad706f6830937c94f885f241d13bc7c2a68dea83a320f986",
+        "docs/validation/lc_evidence_region_effects_20261219.json": "0a73095db03cc57a67c3bf7c83107575ca30d53d2daf60a7c3bc6db85e91610d",
+        "docs/validation/lc_evidence_region_states_20261219.json": "8f5676d0098afdfb59f380e95958af68dd05179f6c9d409447b2ff686c1c17a1",
+        "scripts/lc_evidence/region_comparison.py": "50dbfea023966dfd657a1486e7ce77287572a26da865bbb23ff10ba224c46afe",
+        "docs/validation/lc_evidence_region_comparison_20261219.json": "c3805e67cbbd53708191f2d39bdaf4c0c258f90d0e846e123d04f8594f159d9f",
+        "scripts/lc_evidence/pq_scope.json": "78a0f04aae7ac90133c651d039fe7467671cb6a9dd77501ed976d8e7b68407af",
+        "scripts/lc_evidence/pq_replay.py": "3db020384fe020f0338c5f6801e1263a860c28c4c86cbb21bf68b030e81ce07b",
+        "scripts/lc_evidence/pq_grid.json": "3afdb71587d9cd6273e8fd33e4b3b2c67f4113b9b3a2e951fa420a95b32b7ff3",
+        "scripts/lc_evidence/pq_grid.py": "e713da1e70a2849bb8f4ad1b2cca6a2ac7cf753b355b654f444496ea4b0fc205",
+        "docs/validation/lc_evidence_pq_grid_20261219.json": "efb1c93d2e2e89eb8ed40f5c3c0857fae5ec2f2b722f256a10741a2105903bf7",
+        "scripts/lc_evidence/pq_routes.py": "ea586a99aa20ff1e967ae12ec88207906e015bb7b55f8b7dbd5cbcb44ae7de5f",
+        "docs/validation/lc_evidence_pq_routes_20261219.json": "a4719b2f90ea096e6c2997b09c91c2dcee75268ab82424b79930d0482e6d4028",
+        "scripts/lc_evidence/pq_lag.json": "44cf7810438065b4234defec5aab1a71c7875b385b62319007dc56e72200ad7b",
+        "scripts/lc_evidence/pq_lag.py": "7f6e9b97dfd6370945d5f324503f7152386d55eda2f9c6d8e9e04c4bf3773e7d",
+        "docs/validation/lc_evidence_pq_lag_20261219.json": "273abbbc48d4289808a9f58af6f306cc9d73266bbc56c540949d56350e36502b",
+        "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+        "scripts/lc_evidence/operations_grid.py": "9e86bd978382fc330cbbf2fa92e3436b09442e8ba89840fa0e7192542f192e9d",
+        "docs/validation/lc_evidence_operations_20261220.json": "fe419ccd7050ff179ffd665e69385ec8987565d9edc4929bf5f95dcade1aef6c",
+        "docs/validation/lc_evidence_lead_test_20261219.json": "37669c35c12c4c5e6708832abb5040397253c66d0b5995727746eb663555df80",
+        "scripts/lc_evidence/operations_share.py": "f73535ddb4d9cd84cd79257823561732a7a703b106402ce0482f3896d94df1d2",
+        "scripts/lc_evidence/batch_grid.py": "04b51814bd87c006ce45a574a3470ac410459136b2fcb8ee607b30b5ea56eaeb",
+        "docs/validation/lc_evidence_batch_grid_20261220.json": "60461bbd7e7865c16e6ce54ea6db5654b5c3f61802172d1325b5f0fb019208e4",
+        "scripts/lc_evidence/reserved_grid.py": "0c4c0f587a91a25bc0c54df568cc5d487afe1170227fc10defc9d059cc7f3497",
+        "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+        "docs/validation/lc_evidence_operations_share_20261220.json": "8ac8d19e515c9fd79e519cd5d63610fe192339e903c8dab3846a2346ed4410bc",
+        "scripts/lc_evidence/price_sample_scope.json": "64d8d43475028c3ac6d83ca1a040c4c4cd6fa6a6c18b972e6a8fe21bd20f90ea",
+        "scripts/lc_evidence/price_sample.py": "42725e687dde964e7341872a77330e8b315d4de07f5d107d439532b8c499aa3a",
+        "docs/validation/lc_evidence_price_sample_20261219.json": "b353d13584338ac40229ec9e2c86f1033a83b5f796116d67b765e332947724be",
+        "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+        "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+        "scripts/lc_evidence/rates.py": "4812ce1d738d92094e5c56677a58e2568cf1cf056a644e88f8368da3c7456771",
+        "scripts/lc_evidence/price_window_scope.json": "25782ea1e0482eb9037d072b9d56252f6e99bbd31b2a6a0304eef95f8f0e911f",
+        "scripts/lc_evidence/price_window.py": "da5a8c42161483edb5e7757c38e76642ce7087949a8ce73128207a894415d3f2",
+        "docs/validation/lc_evidence_price_window_20261219.json": "5a1e51b1d1b09861e806c2d2821a3352e52af6895bbbeb11a34f31c46753d785",
+        "scripts/lc_evidence/operations_omit.py": "0791f9c5a8edd17207f8e661f76f6371324aecf3e1a825f787dc719e40707c8a",
+        "scripts/lc_evidence/dispatch_bounds.py": "0c6310f3b02730c02ce8e815670a170f13e44a3047fad748c8a50dd16fe0a037",
+        "docs/validation/lc_evidence_dispatch_bounds_20261220.json": "7a44d019d57a35e26bf1902c2b9289037ffddf4f902cfb2d09949d74947a7b0d",
+        "scripts/lc_evidence/lead_test_scope.json": "7d51df8539c160ff459f3c827632ad2f66ae51bcca104b95fae1d0e3640c7d6e",
+        "scripts/lc_evidence/lead_test_solver.py": "7e9f6d4df884194b614a1814ffc2300d59c46f24823083adb5c9944d70dd441b",
+        "scripts/lc_evidence/batch_news_scope.json": "d2f0ac157416207efb5cd952dc1e5e3468478e2a496eb092abea087fe4220a1f",
+        "scripts/lc_evidence/batch_news.py": "4ee20698f0d18f123df77ee3729777fede6993adbbfa8469d99ae2f2deac2fc7",
+        "docs/validation/lc_evidence_batch_news_20261220.json": "26595992d6edde267b40e1b233531cbabc484364a575da67bc60e029dfac27ee",
+        "scripts/lc_evidence/schedule_split.py": "4dbcf5f45e2f992a3d80677d4755f4a6cf4560f378811de3f0481876fc100a74",
+        "docs/validation/lc_evidence_outlook_levels_20261220.json": "d958c21a18af7b822371b083afd915dc5b8d259f2e57dd6d14498bc5bf9e17f9",
+        "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+        "docs/validation/lc_evidence_forward_orders_20261220.json": "05beb696ddbc6e38d476fedae587d72e50bd094122c4634891a225ca8ab8259e",
+        "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+        "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+        "scripts/lc_evidence/schedule_clock_scope.json": "ae269e6be31cbc9665e0d890ea08a45681804482f75422751fa3f589409e5bcc",
+        "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+        "scripts/lc_evidence/plan_innovations.py": "03ba1eaa7ad1dda6d9153c3816a0349c764fd822e24f6f24606c204c461b7177",
+        "docs/validation/lc_evidence_plan_innovations_20261220.json": "14ef466062c45f75b8a6ba95720ea698dd90aa081f3d192eaa77d17155407c4b",
+        "scripts/lc_evidence/schedule_inertia.py": "84cdac402f01a6c82fdda0dc354beed4660ce151eee23f69bb81268e326caff8",
+        "docs/validation/lc_evidence_schedule_inertia_20261220.json": "fca22236cec297970d4217e7b6c3ed4e718be137deceb38eb788370ffcff02c5",
+        "scripts/lc_evidence/early_schedule.py": "8aa8b0190b4e237f46d4e2235fff83bd881d1ff9ff9eea6b56b3db346b801546",
+        "docs/validation/lc_evidence_early_schedule_20261220.json": "b9ab0bee101d90d50a724ca2e604baa26edac29019eb4947ef9bd47d9ce9188b",
+        "scripts/lc_evidence/active_lines.py": "97da62e10bba10616a20766eded5073fb24c053f5e2244609d4c1354bf593d33",
+        "docs/validation/lc_evidence_active_lines_20261220.json": "80770fba8b86afe5b1a421f9c7aeaea556c8d406f26676f4ed2041a3233d0ddb",
+        "scripts/lc_evidence/active_revision.py": "8f6c1270e5adda53d085fb0b48aabfaf2315f82c188348525814b7277e5bae39",
+        "scripts/lc_evidence/start_rigidity.py": "328ff3d1fc347ff1a66541c289746842418a64270614f2819705c248f40ea2f2",
+        "scripts/lc_evidence/operating_jets.py": "e4ab3333c5d0912eed77e5a359a61136b457369cef9bdf57ba9b16666f9fb6ba",
+        "scripts/lc_evidence/reserved_audit.py": "6b4d0f125c7939b56c40ac652c8d4eb4cffc253559b83e4a4784765abca5c191",
+        "scripts/lc_evidence/operating_ratios.py": "c78b2310c7a28e43c33a87521bbabf6dea61294a408136dadf54b11927c9f3df",
+        "scripts/lc_evidence/operating_audit.py": "33e742a66a52ea073aeb08abc4c33d10f51515ddc80baacace23ad7be634e9b8",
+        "scripts/lc_evidence/batch_ratios.py": "74d6e31457a0b5fc7978b87b9e304fa484ec9d6ce89e7a7e941d7e194c99ca10",
+        "scripts/lc_evidence/batch_risk.py": "ffcd731b59643d8e0fcca5e2c2310b650dbd9dd997ae28b8f4abf83ea8316094",
+        "scripts/lc_evidence/reserved_jets.py": "040d7284cebdb4c2b2cf5799bb4fa8ec44db75d7950010c15b95e88952e27f0d",
+        "scripts/lc_evidence/reserved_guard.py": "426d86281790d74bbad0a589b9042c01c9bc4dc12f1492e4720ba82a3fdb1291",
+        "scripts/lc_evidence/reserved_validation_scope.json": "f328e1e352cb527a22ba4c1ac129484dc4390d21ee2002ee8bb2359537a88fd6",
+        "scripts/lc_evidence/reserved_risk.py": "381e7aa9d4a978bb48b90fec60c72e4cbee52e67041d5a3f07fc158b983e3973",
+        "scripts/lc_evidence/operating_paths.py": "7b664184fe2c69e58f570b3cddb570a90ae33b541b11ce775ecbb2a67a65bb9b",
+        "scripts/lc_evidence/revision_policy.py": "827aa40b18b2cdd3405d53e923e17ccb79fbeba7283763470ed73de045d1c4a5",
+        "scripts/lc_evidence/revision_paths.py": "26e4c0e2fb8dd8ab8cde9f9d0bbb2abc64c4357cc2018d028c656667eb09f1ab",
+        "docs/validation/lc_evidence_revision_paths_20261220.json": "7fa395daf2c5d15d9cc301b3d9679b7f851daf4f3533642a4ef7905bcdb6caea",
+        "docs/validation/lc_evidence_reserved_risk_20261220.json": "766d3b8c72a236d46cb36316ed96e5b4522027769e4b6feceeb374805c317599",
+        "scripts/lc_evidence/common_operations.py": "ef2e0399ab6ccb160db717be3adbc49a506f8f9efc98fae65eba35e5dd8a9e1f",
+        "docs/validation/lc_evidence_common_operations_20261220.json": "f6e425c929c8c7b019f89613fbbb207b5d476ae60650a8d30affce375c7b4077",
+        "scripts/lc_evidence/operating_response.py": "60b197bec6b14b4c6fd0768c2ad4a3ae13eda36043a4c05f77b5842f117d545d"
+      },
+      "fields": [
+        "spot",
+        "q",
+        "c",
+        "due",
+        "toll",
+        "own",
+        "planned",
+        "inv",
+        "earmarked",
+        "client",
+        "physical",
+        "forward",
+        "fee",
+        "capacity",
+        "ds",
+        "j",
+        "U",
+        "extra",
+        "active",
+        "line_expense",
+        "R",
+        "S",
+        "delta_R",
+        "execution",
+        "ratio",
+        "run",
+        "intensity",
+        "expected",
+        "variance",
+        "risk",
+        "basis",
+        "producer",
+        "service",
+        "wallet"
+      ],
+      "states": [
+        {
+          "complete": true,
+          "packets": [
+            "b710b64241dd9c08ffe749161fa15a8dab131458c14edd6b26deaddc659b658a",
+            "394e61d4d5313b28b768f7066a37a18a233b04d1c9bdb42db508c3a987b418d4",
+            "51da79c207d98ef8498d710efa8ae39b8724437c660db4b2b40b7fbb033b7251",
+            "46ca2b5423be8e433d0228384d83ee2ee63c772bcab1c668a3ca2c4aa6ce7576",
+            "17029796a270660e27c7290b8039d999465bf32ad7afe3299e3b1c5db1da2403",
+            "b8ed4f6d77388b44ca8daa923444cc84f2d34cc0ed95dcd88631ba4715a96788",
+            "9f09cb7ec113caaf0156309a99eefd5501df497f2aa5e8544fcf7a2cbbf98ff9",
+            "7ed30a27ce9743ceb2d6c67afa102cc86f7914b3c20ac0787138806390294556",
+            "59b1028b6305df86035cc7412437107c03c4ca9bc21f6183b30416b0a3d454b6",
+            "9ee4bc6c2881563a56f81c59f1215b20fc9caf01e0fa990270fe693272b6bba1",
+            "6c79b2c90b5d6c10c6073c07fac99b13d2b008999a61d966ca2b23c39a317281",
+            "5baa373d2266b11c04a59beb8248095da1c3ec2bffd039ccd0dd9a73ed28bb56",
+            "b419fadcc94ec172c939df23c76278725cb8385324347afce221ba78b7289993",
+            "d391f67896462987063b8d85c1cd3e6e3b140155a997056eba3be1ebe923e4b7",
+            "1d27936d2d1a99f6c3cb39f05269d4641ef44f988a423fa93f79d437260e7db7",
+            "5942f898a8b9a52bf54d5edc1966a500211d8f4bf2f83d8068f080b9d3410f0d"
+          ],
+          "initial": 1.0,
+          "attempted": 15616,
+          "requested": 15616,
+          "failed": 0,
+          "peak": 7.657752210121771e-11,
+          "minimum": 0.0019870101811811217,
+          "settlement": 5.700301342059788e-18,
+          "minimum_variance": 1.4369203400378669e-06,
+          "response": {
+            "demand": {
+              "spot": {
+                "impact": 0.0009974382114947278,
+                "peak": 0,
+                "extreme": 0.0009974382114947278,
+                "end": -2.2205338519667994e-07,
+                "max_se": 6.16136638633289e-07,
+                "se_end": 2.1764356851462986e-09,
+                "half_gap": 8.06105521385797e-07
+              },
+              "q": {
+                "impact": 0.0002967504559578671,
+                "peak": 1,
+                "extreme": 0.0005515035632748157,
+                "end": 2.520356464600672e-06,
+                "max_se": 4.878754811186005e-07,
+                "se_end": 6.306785740646105e-09,
+                "half_gap": 5.790273307510613e-07
+              },
+              "c": {
+                "impact": 0.0002952663594739946,
+                "peak": 0,
+                "extreme": 0.0002952663594739946,
+                "end": 9.992913325247363e-07,
+                "max_se": 1.3015656416589712e-07,
+                "se_end": 2.4933396519727086e-09,
+                "half_gap": 1.4716198843117007e-07
+              },
+              "due": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.000221449769605489,
+                "end": 9.993312112470225e-07,
+                "max_se": 1.0786128150360041e-07,
+                "se_end": 2.344444773818798e-09,
+                "half_gap": 1.336785385589248e-07
+              },
+              "toll": {
+                "impact": 2.7960829495646267e-05,
+                "peak": 1,
+                "extreme": 0.00010786832454179069,
+                "end": 5.009115545489239e-07,
+                "max_se": 4.950759298918312e-08,
+                "se_end": 1.1748375919913284e-09,
+                "half_gap": 5.826791259883578e-08
+              },
+              "own": {
+                "impact": 0.00026878962646220694,
+                "peak": 1,
+                "extreme": 0.00044363523873301464,
+                "end": 2.019444910058253e-06,
+                "max_se": 4.403281988983993e-07,
+                "se_end": 5.1405925138066225e-09,
+                "half_gap": 5.207594181459371e-07
+              },
+              "planned": {
+                "impact": 0.0005516484480337924,
+                "peak": 0,
+                "extreme": 0.0005516484480337924,
+                "end": 2.5263148239283023e-06,
+                "max_se": 4.2722258699135026e-07,
+                "se_end": 6.442545475876505e-09,
+                "half_gap": 4.752777544077963e-07
+              },
+              "inv": {
+                "impact": -0.00021491169950337008,
+                "peak": 1,
+                "extreme": -0.0002417042681172924,
+                "end": 5.428029639462789e-07,
+                "max_se": 3.51953031667245e-07,
+                "se_end": 1.1942142760210348e-09,
+                "half_gap": 3.642689547296747e-07
+              },
+              "earmarked": {
+                "impact": 2.7960829495643665e-05,
+                "peak": 0,
+                "extreme": 2.7960829495643665e-05,
+                "end": 1.2616235032977255e-07,
+                "max_se": 1.3618848674663735e-08,
+                "se_end": 3.0683358286546876e-10,
+                "half_gap": 1.6878603353246823e-08
+              },
+              "client": {
+                "impact": 2.7960829495643665e-05,
+                "peak": 0,
+                "extreme": 2.7960829495643665e-05,
+                "end": 1.2616235032977255e-07,
+                "max_se": 1.3618848674663735e-08,
+                "se_end": 3.0683358286546876e-10,
+                "half_gap": 1.6878603353246823e-08
+              },
+              "physical": {
+                "impact": -0.00015899004051208275,
+                "peak": 1,
+                "extreme": -0.00019205494623783547,
+                "end": 7.951276646056072e-07,
+                "max_se": 3.704333146097495e-07,
+                "se_end": 1.496694778200581e-09,
+                "half_gap": 3.784836214891984e-07
+              },
+              "forward": {
+                "impact": 0.000886364915258453,
+                "peak": 0,
+                "extreme": 0.000886364915258453,
+                "end": -2.2281921602251842e-07,
+                "max_se": 4.546778644599454e-07,
+                "se_end": 1.6053951408578288e-09,
+                "half_gap": 4.238666488805276e-07
+              },
+              "fee": {
+                "impact": 0.0009175021002387762,
+                "peak": 0,
+                "extreme": 0.0009175021002387762,
+                "end": -2.2926620604941939e-07,
+                "max_se": 6.670989079203022e-07,
+                "se_end": 1.8663400672776854e-09,
+                "half_gap": 7.333323329954816e-07
+              },
+              "capacity": {
+                "impact": 0.0,
+                "peak": 13,
+                "extreme": 0.00010829034748725472,
+                "end": 8.029482474310179e-06,
+                "max_se": 1.845791467002092e-07,
+                "se_end": 1.4746705992498908e-08,
+                "half_gap": 3.5944391249195795e-07
+              },
+              "ds": {
+                "impact": 0.00045574049646994463,
+                "peak": 0,
+                "extreme": 0.00045574049646994463,
+                "end": 1.5132223998111025e-06,
+                "max_se": 1.7201571904884816e-07,
+                "se_end": 3.995658606891228e-09,
+                "half_gap": 2.059690626318722e-07
+              },
+              "j": {
+                "impact": 8.512546512563085e-06,
+                "peak": 3,
+                "extreme": 1.879324276400662e-05,
+                "end": 2.4682433503054463e-07,
+                "max_se": 4.7862452036870637e-08,
+                "se_end": 1.31998504301689e-09,
+                "half_gap": 9.266270173228803e-08
+              },
+              "U": {
+                "impact": 9.296274850139133e-05,
+                "peak": 2,
+                "extreme": 0.00028663182798318383,
+                "end": 2.2999509520851835e-08,
+                "max_se": 2.555706746188829e-07,
+                "se_end": 1.2027354959425872e-09,
+                "half_gap": 2.674719081277848e-07
+              },
+              "extra": {
+                "impact": 3.676306101596527e-06,
+                "peak": 2,
+                "extreme": 1.129399557675868e-05,
+                "end": 9.142187987240915e-10,
+                "max_se": 3.614636056904387e-08,
+                "se_end": 5.070648933009773e-11,
+                "half_gap": 4.8431709335031994e-08
+              },
+              "active": {
+                "impact": 0.00015802160662392595,
+                "peak": 3,
+                "extreme": 0.00035440997682908114,
+                "end": 3.3784566192442134e-06,
+                "max_se": 2.27716494211916e-07,
+                "se_end": 6.974146980526747e-09,
+                "half_gap": 1.4201869858593286e-07
+              },
+              "line_expense": {
+                "impact": 2.405788431878624e-05,
+                "peak": 1,
+                "extreme": 4.48042505799776e-05,
+                "end": 6.620010510323231e-08,
+                "max_se": 1.2732863048939152e-07,
+                "se_end": 3.933614279463057e-10,
+                "half_gap": 1.2920240396427406e-07
+              },
+              "R": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.0005516484480337924,
+                "end": 2.526227979825213e-06,
+                "max_se": 4.2722258699135026e-07,
+                "se_end": 6.160586257456326e-09,
+                "half_gap": 4.752777544077963e-07
+              },
+              "S": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": 0.0005516484480337924,
+                "end": 2.526227979825213e-06,
+                "max_se": 4.2722258699135026e-07,
+                "se_end": 6.160586257456326e-09,
+                "half_gap": 4.752777544077963e-07
+              },
+              "delta_R": {
+                "impact": 0.0,
+                "peak": 0,
+                "extreme": 0.0,
+                "end": 0.0,
+                "max_se": 0.0,
+                "se_end": 0.0,
+                "half_gap": 0.0
+              },
+              "execution": {
+                "impact": 0.00029675045595784627,
+                "peak": 0,
+                "extreme": 0.00029675045595784627,
+                "end": -5.871515210012848e-09,
+                "max_se": 2.2103905122991018e-07,
+                "se_end": 9.517082702816775e-10,
+                "half_gap": 2.1252378185304503e-07
+              },
+              "ratio": {
+                "impact": 0.00044116923739884184,
+                "peak": 1,
+                "extreme": 0.0008199023844709993,
+                "end": -5.096689981859415e-08,
+                "max_se": 7.25308587160661e-07,
+                "se_end": 2.516172819645933e-09,
+                "half_gap": 8.608210730915583e-07
+              },
+              "run": {
+                "impact": 0.00023492557563831173,
+                "peak": 3,
+                "extreme": 0.0005244774559894222,
+                "end": -3.4849443573958805e-08,
+                "max_se": 3.3732179662689063e-07,
+                "se_end": 2.7393488610450794e-09,
+                "half_gap": 2.1113457350160902e-07
+              },
+              "intensity": {
+                "impact": 0.0006245528842854231,
+                "peak": 1,
+                "extreme": 0.0011891039381242106,
+                "end": -5.854043176600765e-08,
+                "max_se": 3.134672784540066e-06,
+                "se_end": 1.902319385103101e-09,
+                "half_gap": 3.390550998065567e-06
+              },
+              "expected": {
+                "impact": 0.0008863607406963125,
+                "peak": 0,
+                "extreme": 0.0008863607406963125,
+                "end": -2.2228151475012226e-07,
+                "max_se": 4.5467709999911057e-07,
+                "se_end": 1.606857821282427e-09,
+                "half_gap": 4.2386323375817603e-07
+              },
+              "variance": {
+                "impact": -5.468448325906399e-09,
+                "peak": 0,
+                "extreme": -5.468448325906399e-09,
+                "end": 1.0956140874190426e-11,
+                "max_se": 1.3607141421096013e-11,
+                "se_end": 2.343324346842588e-14,
+                "half_gap": 2.0709762564360598e-11
+              },
+              "risk": {
+                "impact": -4.174562209802168e-09,
+                "peak": 0,
+                "extreme": -4.174562209802168e-09,
+                "end": 5.377012723961627e-10,
+                "max_se": 2.8395109760325266e-12,
+                "se_end": 2.2355314304178935e-12,
+                "half_gap": 3.4151249536651385e-12
+              },
+              "basis": {
+                "impact": -0.00011107329623627482,
+                "peak": 1,
+                "extreme": -0.00020242727574807176,
+                "end": -7.658308136954117e-10,
+                "max_se": 3.9822924805145197e-07,
+                "se_end": 7.524133435126236e-10,
+                "half_gap": 5.961129146917626e-07
+              },
+              "producer": {
+                "impact": -0.0015571845606510148,
+                "peak": 0,
+                "extreme": -0.0015571845606510148,
+                "end": -0.00022532997583306694,
+                "max_se": 6.925233204555296e-06,
+                "se_end": 1.3719156133266313e-06,
+                "half_gap": 1.1614392667185294e-05
+              },
+              "service": {
+                "impact": 0.0024303423724067463,
+                "peak": 0,
+                "extreme": 0.0024303423724067463,
+                "end": 0.00022755788368960042,
+                "max_se": 6.902162901675053e-06,
+                "se_end": 1.4240992255430245e-06,
+                "half_gap": 1.1178739480741107e-05
+              },
+              "wallet": {
+                "impact": -0.0008731578117557176,
+                "peak": 0,
+                "extreme": -0.0008731578117557176,
+                "end": -2.2279078565317495e-06,
+                "max_se": 1.2233351516436956e-06,
+                "se_end": 6.909432177151853e-08,
+                "half_gap": 1.5141996363376119e-06
+              }
+            },
+            "material": {
+              "spot": {
+                "impact": 0.0006863648294014868,
+                "peak": 1,
+                "extreme": 0.0007023828272040775,
+                "end": 1.2039477338340876e-07,
+                "max_se": 2.0522435878426596e-06,
+                "se_end": 7.202931694578195e-10,
+                "half_gap": 1.5585007959867392e-06
+              },
+              "q": {
+                "impact": -0.0002668520025206622,
+                "peak": 1,
+                "extreme": -0.0003748643759387861,
+                "end": -4.982101763388244e-07,
+                "max_se": 8.206679052563037e-07,
+                "se_end": 1.0453990668829092e-09,
+                "half_gap": 7.225328477371631e-07
+              },
+              "c": {
+                "impact": -0.00015138764088800521,
+                "peak": 0,
+                "extreme": -0.00015138764088800521,
+                "end": -1.974969824096104e-07,
+                "max_se": 2.1453801117012384e-07,
+                "se_end": 4.256656659324912e-10,
+                "half_gap": 2.575635434740736e-07
+              },
+              "due": {
+                "impact": 0.0,
+                "peak": 2,
+                "extreme": -0.00011465306228963671,
+                "end": -1.9735960319700388e-07,
+                "max_se": 1.9346499115736468e-07,
+                "se_end": 3.8550758273819574e-10,
+                "half_gap": 1.8531170512025089e-07
+              },
+              "toll": {
+                "impact": -1.4335950841666556e-05,
+                "peak": 1,
+                "extreme": -5.705417075349984e-05,
+                "end": -9.894070817349256e-08,
+                "max_se": 9.197768229300714e-08,
+                "se_end": 1.9300251267609533e-10,
+                "half_gap": 9.088224099738744e-08
+              },
+              "own": {
+                "impact": -0.0002525160516789887,
+                "peak": 1,
+                "extreme": -0.0003178102051852767,
+                "end": -3.992694681629466e-07,
+                "max_se": 7.446457847318862e-07,
+                "se_end": 8.553092705773448e-10,
+                "half_gap": 6.362931619582901e-07
+              },
+              "planned": {
+                "impact": -0.00037521115349234413,
+                "peak": 0,
+                "extreme": -0.00037521115349234413,
+                "end": -5.056700896500371e-07,
+                "max_se": 5.874083781682894e-07,
+                "se_end": 1.071185960542969e-09,
+                "half_gap": 7.148012503600809e-07
+              },
+              "inv": {
+                "impact": -8.175172596746466e-05,
+                "peak": 2,
+                "extreme": -0.00018669177541306048,
+                "end": -1.0955858994673995e-07,
+                "max_se": 7.356771811063603e-07,
+                "se_end": 2.8459057434884613e-10,
+                "half_gap": 5.952654197065484e-07
+              },
+              "earmarked": {
+                "impact": -1.4335950841669158e-05,
+                "peak": 1,
+                "extreme": -1.4476396753742085e-05,
+                "end": -2.4930856975103992e-08,
+                "max_se": 2.4427397873323985e-08,
+                "se_end": 5.1240886894954683e-11,
+                "half_gap": 2.339794256581802e-08
+              },
+              "client": {
+                "impact": -1.4335950841669158e-05,
+                "peak": 1,
+                "extreme": -1.4476396753742085e-05,
+                "end": -2.4930856975103992e-08,
+                "max_se": 2.4427397873323985e-08,
+                "se_end": 5.1240886894954683e-11,
+                "half_gap": 2.339794256581802e-08
+              },
+              "physical": {
+                "impact": -0.00011042362765080298,
+                "peak": 2,
+                "extreme": -0.00021165571013547738,
+                "end": -1.594203038962974e-07,
+                "max_se": 7.76800540772761e-07,
+                "se_end": 3.384109373658654e-10,
+                "half_gap": 6.380461228631951e-07
+              },
+              "forward": {
+                "impact": 0.0007032823599104066,
+                "peak": 0,
+                "extreme": 0.0007032823599104066,
+                "end": 1.2105608470508455e-07,
+                "max_se": 1.6994649814813632e-06,
+                "se_end": 6.62951713340019e-10,
+                "half_gap": 1.557371343972186e-06
+              },
+              "fee": {
+                "impact": -0.0002142122301753424,
+                "peak": 0,
+                "extreme": -0.0002142122301753424,
+                "end": 1.2198424711312716e-07,
+                "max_se": 7.749525301850476e-07,
+                "se_end": 6.993728270608224e-10,
+                "half_gap": 7.415731839571782e-07
+              },
+              "capacity": {
+                "impact": 0.0,
+                "peak": 11,
+                "extreme": -0.00014007877744779546,
+                "end": -1.7644557062795885e-06,
+                "max_se": 1.1690923096281594e-07,
+                "se_end": 2.963355141914667e-09,
+                "half_gap": 2.0456905278770643e-07
+              },
+              "ds": {
+                "impact": -0.00015642837486988526,
+                "peak": 1,
+                "extreme": -0.00017585160382218266,
+                "end": -2.989591651346088e-07,
+                "max_se": 3.1282038390640395e-07,
+                "se_end": 6.902119564539672e-10,
+                "half_gap": 2.924326777224706e-07
+              },
+              "j": {
+                "impact": -1.704182003790626e-05,
+                "peak": 2,
+                "extreme": -2.8745957900158225e-05,
+                "end": -5.389924841419768e-08,
+                "max_se": 2.4182710123784908e-08,
+                "se_end": 3.806835598907432e-10,
+                "half_gap": 4.1203235057359067e-08
+              },
+              "U": {
+                "impact": -3.190853519524639e-05,
+                "peak": 3,
+                "extreme": 0.00010577389318393001,
+                "end": -2.901209552978734e-09,
+                "max_se": 5.209763794452766e-07,
+                "se_end": 2.33126065246602e-10,
+                "half_gap": 4.259314117333003e-07
+              },
+              "extra": {
+                "impact": -1.2745097697634583e-06,
+                "peak": 4,
+                "extreme": 4.165021219218672e-06,
+                "end": -1.1575950886806466e-10,
+                "max_se": 2.5325976015487177e-08,
+                "se_end": 9.242037973886527e-12,
+                "half_gap": 3.870862278811533e-08
+              },
+              "active": {
+                "impact": -0.0001078632067505747,
+                "peak": 2,
+                "extreme": -0.00019635665646778114,
+                "end": -6.965662036791109e-07,
+                "max_se": 2.149370990245606e-07,
+                "se_end": 1.1134385650768847e-09,
+                "half_gap": 3.507129333005926e-07
+              },
+              "line_expense": {
+                "impact": -2.163549843487095e-05,
+                "peak": 1,
+                "extreme": -3.0448885338281938e-05,
+                "end": -1.0042616253023474e-08,
+                "max_se": 5.8303325619001113e-08,
+                "se_end": 6.613746908806857e-11,
+                "half_gap": 8.274002624188148e-08
+              },
+              "R": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": -0.00037521115349234413,
+                "end": -5.054284109738336e-07,
+                "max_se": 5.874083781682894e-07,
+                "se_end": 9.854722282304482e-10,
+                "half_gap": 7.148012503600809e-07
+              },
+              "S": {
+                "impact": 0.0,
+                "peak": 1,
+                "extreme": -0.00037521115349234413,
+                "end": -5.054284109738336e-07,
+                "max_se": 5.874083781682894e-07,
+                "se_end": 9.854722282304482e-10,
+                "half_gap": 7.148012503600809e-07
+              },
+              "delta_R": {
+                "impact": 0.0,
+                "peak": 0,
+                "extreme": 0.0,
+                "end": 0.0,
+                "max_se": 0.0,
+                "se_end": 0.0,
+                "half_gap": 0.0
+              },
+              "execution": {
+                "impact": -0.00026685200252066915,
+                "peak": 0,
+                "extreme": -0.00026685200252066915,
+                "end": 7.2182346395627955e-09,
+                "max_se": 6.041976002395358e-07,
+                "se_end": 1.9168970318354453e-10,
+                "half_gap": 7.387912479147555e-07
+              },
+              "ratio": {
+                "impact": -0.0003967201804977727,
+                "peak": 1,
+                "extreme": -0.0005572986579821769,
+                "end": 9.393665995061085e-08,
+                "max_se": 1.22006024473026e-06,
+                "se_end": 7.721673634842971e-10,
+                "half_gap": 1.0615226761941099e-06
+              },
+              "run": {
+                "impact": -0.00016035671625824754,
+                "peak": 2,
+                "extreme": -0.0002919170456283388,
+                "end": 7.583103978255068e-08,
+                "max_se": 3.196560067421077e-07,
+                "se_end": 6.94290741260659e-10,
+                "half_gap": 5.05592584918238e-07
+              },
+              "intensity": {
+                "impact": -0.0006518386995468806,
+                "peak": 1,
+                "extreme": -0.0008490086977172677,
+                "end": 8.731561318420233e-08,
+                "max_se": 3.0666307295493665e-06,
+                "se_end": 8.512655844215974e-10,
+                "half_gap": 1.59382398794497e-06
+              },
+              "expected": {
+                "impact": 0.0007032784421666105,
+                "peak": 0,
+                "extreme": 0.0007032784421666105,
+                "end": 1.2095714968865523e-07,
+                "max_se": 1.6994568279577882e-06,
+                "se_end": 6.630811620984627e-10,
+                "half_gap": 1.55736195172132e-06
+              },
+              "variance": {
+                "impact": 4.495353598883526e-09,
+                "peak": 0,
+                "extreme": 4.495353598883526e-09,
+                "end": -1.733240284400527e-12,
+                "max_se": 2.3776412134561694e-11,
+                "se_end": 5.814762743796863e-15,
+                "half_gap": 2.4816097323373737e-11
+              },
+              "risk": {
+                "impact": -3.91774375441134e-09,
+                "peak": 0,
+                "extreme": -3.91774375441134e-09,
+                "end": -9.893502510294194e-11,
+                "max_se": 8.226754457107705e-12,
+                "se_end": 3.8455530022877294e-13,
+                "half_gap": 9.392255202744781e-12
+              },
+              "basis": {
+                "impact": 1.6917530508891998e-05,
+                "peak": 3,
+                "extreme": -9.200472944184777e-05,
+                "end": 6.613113303494123e-10,
+                "max_se": 5.009098265699883e-07,
+                "se_end": 1.5959586255062529e-10,
+                "half_gap": 2.95162624485909e-07
+              },
+              "producer": {
+                "impact": 0.006510379608329231,
+                "peak": 0,
+                "extreme": 0.006510379608329231,
+                "end": 0.0003208263081553725,
+                "max_se": 7.802167636303348e-06,
+                "se_end": 1.6960331812864868e-06,
+                "half_gap": 1.1860001149194277e-05
+              },
+              "service": {
+                "impact": -0.00646528376844327,
+                "peak": 0,
+                "extreme": -0.00646528376844327,
+                "end": -0.0003234294292612308,
+                "max_se": 8.641568443638725e-06,
+                "se_end": 1.7125839365287543e-06,
+                "half_gap": 1.3104652707101802e-05
+              },
+              "wallet": {
+                "impact": -4.5095839885878064e-05,
+                "peak": 1,
+                "extreme": -4.9166770607356365e-05,
+                "end": 2.6031211058439967e-06,
+                "max_se": 8.429659424411677e-07,
+                "se_end": 6.670834022824607e-08,
+                "half_gap": 1.2446515579174998e-06
+              }
+            }
+          }
+        }
+      ],
+      "signals": "920a8287e32b9587279ed6f5059c27c37111fff45d29dfb14f7303469a94274a",
+      "generator": "a75ee1a820f0722907640ed79a4358d8c14baf9c80657f14bf7019df77c349b9",
+      "decision": 0.0,
+      "transition": 0.0
+    }
+  },
+  "passed": true,
+  "contrast": {
+    "demand": {
+      "spot": {
+        "R116": {
+          "impact": 0.0009209048377502582,
+          "next": 0.000844581591023387,
+          "end": -2.2329917834934543e-07,
+          "peak": 0
+        },
+        "O114": {
+          "impact": 0.0009974382114947278,
+          "next": 0.0008863611138597606,
+          "end": -2.2205338519667994e-07,
+          "peak": 0
+        },
+        "change": -7.653337374446956e-05
+      },
+      "forward": {
+        "R116": {
+          "impact": 0.0008444741439835868,
+          "next": 0.0006631405291313668,
+          "end": -2.2412700608279157e-07,
+          "peak": 0
+        },
+        "O114": {
+          "impact": 0.000886364915258453,
+          "next": 0.0006839338381116923,
+          "end": -2.2281921602251842e-07,
+          "peak": 0
+        },
+        "change": -4.189077127486618e-05
+      },
+      "q": {
+        "R116": {
+          "impact": 0.00036507633369842196,
+          "next": 0.0005478855621430922,
+          "end": 2.503194641686503e-06,
+          "peak": 1
+        },
+        "O114": {
+          "impact": 0.0002967504559578671,
+          "next": 0.0005515035632748157,
+          "end": 2.520356464600672e-06,
+          "peak": 1
+        },
+        "change": 6.832587774055487e-05
+      },
+      "c": {
+        "R116": {
+          "impact": 0.00030562866974256225,
+          "next": 0.00016553045728494135,
+          "end": 9.924787235673048e-07,
+          "peak": 0
+        },
+        "O114": {
+          "impact": 0.0002952663594739946,
+          "next": 0.00016372629969887975,
+          "end": 9.992913325247363e-07,
+          "peak": 0
+        },
+        "change": 1.0362310268567654e-05
+      },
+      "inv": {
+        "R116": {
+          "impact": -0.00016775263968353202,
+          "next": -0.00021666412741981438,
+          "end": 5.392893075103784e-07,
+          "peak": 1
+        },
+        "O114": {
+          "impact": -0.00021491169950337008,
+          "next": -0.0002417042681172924,
+          "end": 5.428029639462789e-07,
+          "peak": 1
+        },
+        "change": 4.715905981983806e-05
+      },
+      "physical": {
+        "R116": {
+          "impact": -0.0001098684219292597,
+          "next": -0.00016601892277351513,
+          "end": 7.89888152561433e-07,
+          "peak": 1
+        },
+        "O114": {
+          "impact": -0.00015899004051208275,
+          "next": -0.00019205494623783547,
+          "end": 7.951276646056072e-07,
+          "peak": 1
+        },
+        "change": 4.9121618582823046e-05
+      },
+      "capacity": {
+        "R116": {
+          "impact": 0.0,
+          "next": 0.0,
+          "end": 7.990494371112877e-06,
+          "peak": 13
+        },
+        "O114": {
+          "impact": 0.0,
+          "next": 0.0,
+          "end": 8.029482474310179e-06,
+          "peak": 13
+        },
+        "change": 0.0
+      },
+      "j": {
+        "R116": {
+          "impact": 8.525183940510939e-06,
+          "next": 1.479604805559604e-05,
+          "end": 2.456187979326622e-07,
+          "peak": 3
+        },
+        "O114": {
+          "impact": 8.512546512563085e-06,
+          "next": 1.4607514853567471e-05,
+          "end": 2.4682433503054463e-07,
+          "peak": 3
+        },
+        "change": 1.2637427947853608e-08
+      },
+      "risk": {
+        "R116": {
+          "impact": -3.756591621106864e-09,
+          "next": -2.9415409569938378e-09,
+          "end": 5.212055041031727e-10,
+          "peak": 0
+        },
+        "O114": {
+          "impact": -4.174562209802168e-09,
+          "next": -3.237711067999305e-09,
+          "end": 5.377012723961627e-10,
+          "peak": 0
+        },
+        "change": 4.1797058869530446e-10
+      }
+    },
+    "material": {
+      "spot": {
+        "R116": {
+          "impact": 0.0007551786660540682,
+          "next": 0.0007398908617442593,
+          "end": 1.0827528747203718e-07,
+          "peak": 0
+        },
+        "O114": {
+          "impact": 0.0006863648294014868,
+          "next": 0.0007023828272040775,
+          "end": 1.2039477338340876e-07,
+          "peak": 1
+        },
+        "change": 6.881383665258145e-05
+      },
+      "forward": {
+        "R116": {
+          "impact": 0.0007409401149196526,
+          "next": 0.000672284222586729,
+          "end": 1.0894923099455389e-07,
+          "peak": 0
+        },
+        "O114": {
+          "impact": 0.0007032823599104066,
+          "next": 0.0006536259636433124,
+          "end": 1.2105608470508455e-07,
+          "peak": 0
+        },
+        "change": 3.765775500924606e-05
+      },
+      "q": {
+        "R116": {
+          "impact": -0.0003282941405951395,
+          "next": -0.00037157447851801726,
+          "end": -4.770084868731261e-07,
+          "peak": 1
+        },
+        "O114": {
+          "impact": -0.0002668520025206622,
+          "next": -0.0003748643759387861,
+          "end": -4.982101763388244e-07,
+          "peak": 1
+        },
+        "change": -6.144213807447729e-05
+      },
+      "c": {
+        "R116": {
+          "impact": -0.0001607031625700528,
+          "next": -0.00010402499620946852,
+          "end": -1.8909619693306332e-07,
+          "peak": 0
+        },
+        "O114": {
+          "impact": -0.00015138764088800521,
+          "next": -0.00010240820275684084,
+          "end": -1.974969824096104e-07,
+          "peak": 0
+        },
+        "change": -9.315521682047578e-06
+      },
+      "inv": {
+        "R116": {
+          "impact": -0.00012416242737085456,
+          "next": -0.00018833640285044733,
+          "end": -1.0475578625748251e-07,
+          "peak": 2
+        },
+        "O114": {
+          "impact": -8.175172596746466e-05,
+          "next": -0.00016583863931738394,
+          "end": -1.0955858994673995e-07,
+          "peak": 2
+        },
+        "change": -4.24107014033899e-05
+      },
+      "physical": {
+        "R116": {
+          "impact": -0.0001545986324030628,
+          "next": -0.00021818350835539992,
+          "end": -1.5249503500843614e-07,
+          "peak": 2
+        },
+        "O114": {
+          "impact": -0.00011042362765080298,
+          "next": -0.00019479143282486887,
+          "end": -1.594203038962974e-07,
+          "peak": 2
+        },
+        "change": -4.4175004752259814e-05
+      },
+      "capacity": {
+        "R116": {
+          "impact": 0.0,
+          "next": 0.0,
+          "end": -1.6840722448542567e-06,
+          "peak": 11
+        },
+        "O114": {
+          "impact": 0.0,
+          "next": 0.0,
+          "end": -1.7644557062795885e-06,
+          "peak": 11
+        },
+        "change": 0.0
+      },
+      "j": {
+        "R116": {
+          "impact": -1.7049667780502653e-05,
+          "next": -2.607821353999202e-05,
+          "end": -5.142204688218712e-08,
+          "peak": 2
+        },
+        "O114": {
+          "impact": -1.704182003790626e-05,
+          "next": -2.5914200801479105e-05,
+          "end": -5.389924841419768e-08,
+          "peak": 2
+        },
+        "change": -7.847742596392426e-09
+      },
+      "risk": {
+        "R116": {
+          "impact": -4.082457039089604e-09,
+          "next": -3.1712755442503404e-09,
+          "end": -9.311712512172221e-11,
+          "peak": 0
+        },
+        "O114": {
+          "impact": -3.91774375441134e-09,
+          "next": -3.0870011304140466e-09,
+          "end": -9.893502510294194e-11,
+          "peak": 0
+        },
+        "change": -1.6471328467826396e-10
+      }
+    }
+  },
+  "local_sha256": {
+    "girf.csv": "596302f9b5da305dc6705d71a5aef685f729e6c8fd33d12ef71d98e427dd7366"
+  }
+}
