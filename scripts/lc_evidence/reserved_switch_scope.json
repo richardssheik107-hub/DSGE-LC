@@ -1,0 +1,17 @@
+{
+  "base": "d6123cfb6619edefc4ca1288eb01f9099e616a17",
+  "purpose": "Independent first-order stochastic complementarity check. Resolve each active set for all decisions jointly. Terminal continuation is the original unconstrained tangent; not the nonlinear frozen policy.",
+  "horizons": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "max_iter": 16,
+  "limit": 1e-10,
+  "months": 69,
+  "grid_id": 44,
+  "seed": 202612200467,
+  "independent_paths": 8,
+  "extra_test": "On each first active node and the preceding node and on dates 0,34,68, update future decisions with a fresh horizon to check terminal dependence. Keep any residual with rolling decisions separate from in-tree error."
+}

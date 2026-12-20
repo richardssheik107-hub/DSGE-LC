@@ -1,0 +1,54 @@
+{
+  "version": "LC_FORWARD_ORDERS_01",
+  "base": "d6123cfb6619edefc4ca1288eb01f9099e616a17",
+  "scope": "Exploratory dated historical comparison. Same series seen previously, new test design fixed before scoring. Forecasts are production proxies, not observed orders, innovations, causal effects or estimates of the DSGE.",
+  "sources": "Follow archived SMM releases in 44c and daily nominal quotes in 45d. No daily revision history. Original SHA256 checked on the local run. The previous 22 quantitative LFP outlooks plus two later numeric outlooks in the same SMM section. Flat words, open bounds, ambiguous and directional statements excluded.",
+  "extended": {
+    "2024-11": {
+      "url": "https://news.smm.cn/news/103031521",
+      "published": "2024-11-11 09:46",
+      "sha256": "055b53f322eaa44a4763165650bc66c143477d63dc2dbf25be566a8aa771becf"
+    },
+    "2025-01": {
+      "url": "https://news.smm.cn/news/103115672",
+      "published": "2024-12-31 22:08",
+      "sha256": "8ba6987b794911f160bc720df1e638e90a20c4eb02c01b723292f6725414b5a3"
+    }
+  },
+  "time": "Origin at release of the LC projection for m, reporting m-1. All inputs known then. No survey-day quotes. Realized initial publication or last quote of a target must predate the retraining day. Never bridge a missing material outlook or release.",
+  "signals": {
+    "plan": "Main. Add same-release LFP projection to controls including reported previous LFP growth.",
+    "surprise": "Add m-1 LFP first reported growth minus its earlier projection. Controls include the earlier projection. An alternative adds raw m-1 growth to that same base. Neither is identified news.",
+    "joint": "Add m LFP projection conditional on m-1 reported LFP growth and m-1 earlier projection on their complete intersection.",
+    "published": "Add m-1 LFP growth alone on all LC projection dates with an m-1 initial release."
+  },
+  "targets": {
+    "now": "LC first reported month-on-month growth for m. Model the deviation from its own same-issue projection midpoint, then add the projection back.",
+    "next": "LC first reported month-on-month growth for m+1. This month starts strictly after the issue date.",
+    "spot5": "100 log change between first and sixth nominal battery spot quotes strictly after the issue date.",
+    "spot10": "Likewise first to eleventh. No extrapolation or zero fill.",
+    "lfp": "Auxiliary positive control, LFP first reported growth m. Compare against direct plan on plan and joint and zero otherwise."
+  },
+  "common": "Same available calendar and LC outlook for both fits. Lag LC release, LC plan, prior five common quote returns of spot and USD SC6, seasonal harmonics, month length ratio and Spring Festival indicators for the target month (m on price targets). Standardization within training vintages only.",
+  "fit": "44c ridge with unpenalized intercept and unit mean-loss penalty. 8 released training labels minimum. No tuning or retrospective interpolation. Compare with direct same-issue projection for LC now and zero change for next and prices. Score each target on its own dates then check identical evaluation dates for the four LC outcomes.",
+  "minimum": 8,
+  "penalty": 1,
+  "tail": 6,
+  "winter": [
+    "12",
+    "01",
+    "02",
+    "03"
+  ],
+  "sensitivity": "Last eight labels, last six frozen fits, quote inputs lagged five more quotes, penalties 0.25 and 4, original 22 outlook versions only, no-winter score (m-1,m,issue month and actual target month all outside December-March), omit each evaluation once, scoring only final releases after month-end for production. Refit without winter records among all train and test observations, retaining minimum 8. Retain empty checks. Scores are in pp or 100 log units, never confidence bounds.",
+  "additional": {
+    "reason": "Post-hoc after the first pass found an improvement using released material output at m-1 for SMM LC m+1. Reuse the same dated SMM-trained predictions. No causal or holdout claims.",
+    "targets": "Score forecasts for the identical m+1 months on later workbook LC growth and on published Mysteel tonnages, using both total and original-sample numerator when expanded. Show matched months only. Cross-source values never enter training.",
+    "transport": "An extra comparison across all numeric material releases: omit same-edition LC plan in both models to include subsequent nonnumeric plan months. Freeze training before the first omitted SMM-plan report for subsequent eligible months. Continue reporting full expanding results. No imputations.",
+    "checks": "Within each run recompute the response to one extra percentage point of the material signal on the same dated fit. Compare omission of every block of 3 successive evaluation observations. Rerun after deleting each one training or test issue on common retained dates with at least 8 training values available. Sensitivity with both lagged LC and material growth measured per calendar day. All forecast quantities remain ordinary monthly percentages.",
+    "freeze_from": "2025-04",
+    "news": "After inspecting the lagged realized-growth gain, separate a forecast for m-1 published earlier and the subsequently printed error. On exactly the primary surprise dates, hold LC growth, LC projection, calendar and prices fixed. Compare additions of prior plan, prior release, prior miss and both components. The unrestricted OLS information spans agree for plan plus release versus plan plus miss, ridge penalties differ. A material forecast dated before the test issue is not a historical LC forecast made that early.",
+    "horizon": "After splitting first news, move the origin back to the date of the material outlook. Forecast LC first growth m+1, m+2 and m+3 from the m report using only information visible at that time. Hold controls fixed to reported m-1 LC growth, m LC plan, m-1 LFP release, preissue quotes and target calendar. Compare with extra source-month Spring Festival and following-month indicators, and a delayed-quote check. No data from later issues. Common evaluation support, leave-one scores, winter exclusion and tail freezing are diagnostics only. No direct comparison of levels across unequal samples."
+  },
+  "privacy": "Suppress all numerical scores for any panel with fewer than four evaluation dates."
+}

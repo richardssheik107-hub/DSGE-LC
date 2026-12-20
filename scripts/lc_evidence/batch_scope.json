@@ -1,0 +1,66 @@
+{
+  "base": "d6123cfb6619edefc4ca1288eb01f9099e616a17",
+  "type": "Exploratory re-solved scenarios. No estimated parameters. Do not substitute any policy into the official system.",
+  "fixed": {
+    "plan": 1,
+    "rush": 0.08,
+    "share": 0.25
+  },
+  "second": [
+    0,
+    0.25,
+    0.5
+  ],
+  "processing": [
+    0,
+    0.5,
+    1
+  ],
+  "routing": [
+    0,
+    1,
+    4
+  ],
+  "notice": [
+    0,
+    1
+  ],
+  "chosen": {
+    "second": 0.25,
+    "processing": 0.5,
+    "routing": 1,
+    "notice": 0
+  },
+  "selection": "Before comparing moments, choose interior two-batch, half of due input processed, unit line-mix cost, no news. Same schedule, urgency and technological parameters as 44 case 10. A half material-cost allocation is an accounting convention.",
+  "raw": 1e-8,
+  "settlement": 1e-12,
+  "linear": 1e-8,
+  "portfolio": 1e-7,
+  "months": 69,
+  "paths": 8,
+  "seed": 202612200461,
+  "sensitivity_seed": 202612200462,
+  "paired_seed": 202612200463,
+  "grid_paths": 512,
+  "grid_seed": 20261221044,
+  "windows": [
+    [
+      0,
+      34
+    ],
+    [
+      34,
+      69
+    ]
+  ],
+  "kernel": 16,
+  "degree": 7,
+  "initial_stock": [
+    0,
+    1,
+    1.5
+  ],
+  "response_months": 12,
+  "paired_histories": 16,
+  "guard": "Compare seven finite-window price/output moments with the frozen market benchmark plus processing and feasible reserves. Preserve all cases, including boundary failures. No phase switch or calibration on the basis of a sign."
+}

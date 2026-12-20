@@ -1,0 +1,42 @@
+{
+  "base": "d6123cfb6619edefc4ca1288eb01f9099e616a17",
+  "panel": [
+    "2023-07",
+    "2025-09"
+  ],
+  "calendar": [
+    "prior",
+    "nearest"
+  ],
+  "survival": [
+    0.99,
+    1
+  ],
+  "life": [
+    2,
+    3,
+    6
+  ],
+  "r7": "Replay each of the eight frozen synthetic R7 ratios I/Q on the last corresponding production rows. No alignment to observed shocks or selection by fit. The pooled maximum over all 552 anchors-path observations defines the cap.",
+  "bounds": [
+    "zero",
+    "R7x8",
+    "up_to_cap",
+    "up_to_double"
+  ],
+  "modes": [
+    "fresh",
+    "roll"
+  ],
+  "targets": [
+    "uniform_error",
+    "max_step"
+  ],
+  "rules": "Fractions of gross output already committed or customer-owned at end of cohort month and each following age. Nonincreasing by age. Latest release within life months. No new earmarking of prior free goods. Fresh requires free goods to be newly produced too. Roll allows free to persist. Test both constant age curves and minimum month-to-month changes in the age curves necessary for the entire stock sample.",
+  "holdout_starts": [
+    "2025-01",
+    "2024-07"
+  ],
+  "holdout": "Retrospective conditional reconstruction given actual same-month output. Only the prior survey and survival 0.99. Fit once per split, flat capped retention curves by least squares on S/Q in the training dates. No free goods or each of the eight R7 ratio sequences. Benchmark carry previous stock, carry stock to output ratio. Neither actual operational forecast nor causal inference.",
+  "caveats": "Stock location, survey clock and monthly output may not cover identical plants, products or periods. Contractual and customer stocks share a deadline in these scenarios. Scenarios do not assert rights, observe duration, or re-solve equilibrium."
+}

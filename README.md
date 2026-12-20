@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+**[订单、生产和库存的联合检验](docs/46_lc_contracts_20261220.md)**　[价量诊断](docs/46i_lc_dispatch_bounds.md) · [企业统计](docs/46m_lc_title_filing.md) · [需求信号](docs/46c_lc_forward_orders.md) · [库存分账](docs/46g_lc_reserved.md) · [政策边界](docs/46j_lc_frozen_stock.md)
+
+2026 年 12 月 20 日。分批交货方案通过 2,976 个时点的数值检查。备货方案可同时出现低机动库存和较高厂内货量，库存边界及压力下的金融条件仍有失败。市场价量同向与相对波动尚未同时解释。
+
 **[生产决策、订单执行与货权](docs/45_lc_ownership_20261220.md)**　[受托加工](docs/45a_lc_production_owner.md) · [入库时点](docs/45g_lc_receipt_bounds.md) · [排产与价格](docs/45d_lc_order_language.md) · [全国口径](docs/45e_lc_owner_mix.md) · [厂内库存](docs/45f_lc_stock_partition.md)
 
 2026 年 12 月 20 日。公开企业资料证实受托生产、跨年入库和履约备货均会改变观察到的量。若仅靠划分客户指令产量消除后段价量正号，至少一个月要分出 10.99% 的行业产量。订单描述与排产增速同向，价格差受分类和季节影响，尚不能归因。保留正式方程、合成参数与冻结政策。

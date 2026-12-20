@@ -1,0 +1,4932 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+    "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+    "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+    "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+    "scripts/lc_evidence/operations_audit.py": "f5c328d994ce502aca9718c4d2486e3c867fa40d3cca4618625426573f73f494",
+    "scripts/lc_evidence/batch_audit.py": "dbc28d070ac0fa31ba924b67539c0b30c549f4c4461e4657f03c3b21af4ea2e0",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/batch_jets.py": "85bc96d61f351efac77f164fd5589c377662cd427c123c2e326d79610ee3f793",
+    "scripts/lc_evidence/batch_ratios.py": "74d6e31457a0b5fc7978b87b9e304fa484ec9d6ce89e7a7e941d7e194c99ca10",
+    "scripts/lc_evidence/batch_risk.py": "ffcd731b59643d8e0fcca5e2c2310b650dbd9dd997ae28b8f4abf83ea8316094"
+  },
+  "plan": {
+    "base": "d6123cfb6619edefc4ca1288eb01f9099e616a17",
+    "type": "Exploratory re-solved scenarios. No estimated parameters. Do not substitute any policy into the official system.",
+    "fixed": {
+      "plan": 1,
+      "rush": 0.08,
+      "share": 0.25
+    },
+    "second": [
+      0,
+      0.25,
+      0.5
+    ],
+    "processing": [
+      0,
+      0.5,
+      1
+    ],
+    "routing": [
+      0,
+      1,
+      4
+    ],
+    "notice": [
+      0,
+      1
+    ],
+    "chosen": {
+      "second": 0.25,
+      "processing": 0.5,
+      "routing": 1,
+      "notice": 0
+    },
+    "selection": "Before comparing moments, choose interior two-batch, half of due input processed, unit line-mix cost, no news. Same schedule, urgency and technological parameters as 44 case 10. A half material-cost allocation is an accounting convention.",
+    "raw": 1e-08,
+    "settlement": 1e-12,
+    "linear": 1e-08,
+    "portfolio": 1e-07,
+    "months": 69,
+    "paths": 8,
+    "seed": 202612200461,
+    "sensitivity_seed": 202612200462,
+    "paired_seed": 202612200463,
+    "grid_paths": 512,
+    "grid_seed": 20261221044,
+    "windows": [
+      [
+        0,
+        34
+      ],
+      [
+        34,
+        69
+      ]
+    ],
+    "kernel": 16,
+    "degree": 7,
+    "initial_stock": [
+      0,
+      1,
+      1.5
+    ],
+    "response_months": 12,
+    "paired_histories": 16,
+    "guard": "Compare seven finite-window price/output moments with the frozen market benchmark plus processing and feasible reserves. Preserve all cases, including boundary failures. No phase switch or calibration on the basis of a sign."
+  },
+  "weights": {
+    "2": "1e5c40418300cb9a218fdd8082db91a11cda959e58fb5af46ffc00ce58073a06",
+    "3": "bd4f3a661be1018d75a27ffedcecfa905a8151ebd2aabe276ba55bed32be7cd0",
+    "4": "c45d605fa1160af7aed59f3da5c122e03d38236dbe918f1e5075f37a0d199b95",
+    "5": "fa50ffe66022e9c0a03f96142fcca23920a8b78ab49802cc4d92c61fa52f6045",
+    "6": "ac5df487ec0252d2b660d4d2aec0eaa528cd2d7e528c7610d34ca3cc6fae3e93",
+    "7": "c7c7913a07c036c3cce6663d30e6b7ef284a695299194d1a22b85f80a64e595a"
+  },
+  "case": {
+    "second": 0.25,
+    "processing": 0.5,
+    "routing": 1,
+    "notice": 0
+  },
+  "reexpansion": {
+    "coefficient_gap": 2.3981620319137378e-20,
+    "odd_risk_max": 0.0
+  },
+  "impact": {
+    "T2": {
+      "n": 16,
+      "failed": 16,
+      "peak": 9.884657031111743e-06,
+      "worst": [
+        4,
+        -1,
+        "E35.bond_euler_F"
+      ],
+      "first": [
+        0,
+        -1,
+        "E35.bond_euler_F"
+      ],
+      "settlement": 2.185751579730777e-19,
+      "floor": 0.0019953307929702698,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 6.547903495454643e-17,
+        "E09.production_foc": 4.0734313654783305e-08,
+        "book_flow": 0.0,
+        "book_transition": 0.0,
+        "due_shadow": 1.3189554859773835e-07,
+        "E23.procurement_foc": 1.1542929207814445e-09,
+        "stock_interior": 3.3369722086673548e-06,
+        "E25.LC_market": 0.0,
+        "E33.budget_I": 3.121147004042646e-17,
+        "E33.budget_D": 1.0451708942760263e-16,
+        "E38.final_resources_redundant_audit": 1.007089990632485e-06
+      }
+    },
+    "T3": {
+      "n": 16,
+      "failed": 16,
+      "peak": 8.013504541048988e-07,
+      "worst": [
+        4,
+        -1,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": [
+        0,
+        -1,
+        "E35.bond_euler_WID[1]"
+      ],
+      "settlement": 2.1640675362810668e-19,
+      "floor": 0.0019953285828095734,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 5.046961112920023e-17,
+        "E09.production_foc": 3.3268361798038937e-09,
+        "book_flow": 1.3877787807814457e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 2.671142062095691e-09,
+        "E23.procurement_foc": 6.812281697809097e-11,
+        "stock_interior": 4.6739419257146864e-07,
+        "E25.LC_market": 0.0,
+        "E33.budget_I": 2.0057740190981832e-17,
+        "E33.budget_D": 7.578573185673676e-17,
+        "E38.final_resources_redundant_audit": 1.2123300186764503e-08
+      }
+    },
+    "T4": {
+      "n": 16,
+      "failed": 14,
+      "peak": 7.734521312308118e-08,
+      "worst": [
+        4,
+        -1,
+        "E35.bond_euler_F"
+      ],
+      "first": [
+        0,
+        -1,
+        "E35.bond_euler_F"
+      ],
+      "settlement": 2.1608149297636105e-19,
+      "floor": 0.001995329082128603,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 8.079339064090418e-17,
+        "E09.production_foc": 7.592753162311006e-11,
+        "book_flow": 1.3877787807814457e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 9.997304780892668e-10,
+        "E23.procurement_foc": 1.2266629403315417e-11,
+        "stock_interior": 1.671738047992477e-08,
+        "E25.LC_market": 2.7755575615628914e-17,
+        "E33.budget_I": 2.959871930885427e-17,
+        "E33.budget_D": 7.546047120499111e-17,
+        "E38.final_resources_redundant_audit": 7.912144450467756e-09
+      }
+    },
+    "T5": {
+      "n": 16,
+      "failed": 0,
+      "peak": 6.572571931151572e-09,
+      "worst": [
+        12,
+        -1,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 1.3912482277333994e-18,
+      "floor": 0.001995329072823852,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 6.646159317336142e-17,
+        "E09.production_foc": 2.8682409745905968e-11,
+        "book_flow": 1.3877787807814457e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 8.032431317306354e-11,
+        "E23.procurement_foc": 1.4137558650346473e-12,
+        "stock_interior": 3.855781027795047e-09,
+        "E25.LC_market": 2.7755575615628914e-17,
+        "E33.budget_I": 2.883977778811442e-17,
+        "E33.budget_D": 7.784571598445922e-17,
+        "E38.final_resources_redundant_audit": 2.4096111683660076e-10
+      }
+    },
+    "T6": {
+      "n": 16,
+      "failed": 0,
+      "peak": 6.408845676375563e-10,
+      "worst": [
+        4,
+        -1,
+        "E35.bond_euler_F"
+      ],
+      "first": null,
+      "settlement": 2.271674601900253e-19,
+      "floor": 0.0019953290678889385,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 8.201989434852841e-17,
+        "E09.production_foc": 9.892277968992502e-13,
+        "book_flow": 1.3877787807814457e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 1.0772307308323792e-11,
+        "E23.procurement_foc": 1.2152107933208894e-13,
+        "stock_interior": 1.8999368744943013e-10,
+        "E25.LC_market": 0.0,
+        "E33.budget_I": 2.799952110443815e-17,
+        "E33.budget_D": 1.1796119636642288e-16,
+        "E38.final_resources_redundant_audit": 6.60565180029063e-11
+      }
+    },
+    "T7": {
+      "n": 16,
+      "failed": 0,
+      "peak": 8.081280089555776e-11,
+      "worst": [
+        12,
+        -1,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 1.2125717097077883e-18,
+      "floor": 0.0019953290679891305,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 7.540626109636683e-17,
+        "E09.production_foc": 3.602439527239376e-13,
+        "book_flow": 1.3877787807814457e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 1.2391749952544995e-12,
+        "E23.procurement_foc": 2.3133526886633116e-14,
+        "stock_interior": 4.743494486092459e-11,
+        "E25.LC_market": 0.0,
+        "E33.budget_I": 4.846383711010205e-17,
+        "E33.budget_D": 6.345293214471415e-17,
+        "E38.final_resources_redundant_audit": 3.2526773158583766e-12
+      }
+    },
+    "R7": {
+      "n": 16,
+      "failed": 0,
+      "peak": 1.6130385915857914e-10,
+      "worst": [
+        12,
+        -1,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 2.203098814490545e-19,
+      "floor": 0.001995329067989732,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 6.732895491134983e-17,
+        "E09.production_foc": 3.6813087300746616e-13,
+        "book_flow": 1.3877787807814457e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 1.1193249018631724e-12,
+        "E23.procurement_foc": 4.164501859679759e-15,
+        "stock_interior": 9.458234195847126e-11,
+        "E25.LC_market": 2.7755575615628914e-17,
+        "E33.budget_I": 3.768618988923833e-17,
+        "E33.budget_D": 8.066464163292153e-17,
+        "E38.final_resources_redundant_audit": 1.1174445700354307e-12
+      }
+    }
+  },
+  "paths": {
+    "anchor": {
+      "n": 552,
+      "failed": 0,
+      "peak": 2.9811431101478547e-10,
+      "worst": [
+        2,
+        34,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 3.544040061420617e-18,
+      "floor": 0.0019459225281803136,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 8.313120157532605e-17,
+        "E09.production_foc": 7.446031638491668e-13,
+        "book_flow": 2.7755575615628914e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 2.162283590026459e-12,
+        "E23.procurement_foc": 1.2929485973078685e-13,
+        "stock_interior": 1.7457724155178767e-10,
+        "E25.LC_market": 4.85722573273506e-17,
+        "E33.budget_I": 5.866550192683284e-17,
+        "E33.budget_D": 1.6653345369377348e-16,
+        "E38.final_resources_redundant_audit": 1.459536105256204e-11
+      },
+      "pooled": -0.43619327834638444,
+      "own": -0.44066743045955603,
+      "corr": [
+        -0.5315172510671968,
+        -0.4604751230544008,
+        -0.5714705714338254,
+        -0.41536817471465964,
+        -0.19122643036877204,
+        -0.39033281473638703,
+        -0.5371356254438057,
+        -0.34622684285398514
+      ],
+      "p_leads": -0.027651515092238645,
+      "q_leads": -0.30508527002628655,
+      "p_sd": 0.0025921210260907526,
+      "q_sd": 0.004591907397360498,
+      "stock_mean": 0.06593466993372629,
+      "stock_peak": 0.08044941270009352,
+      "order_peak": 0.40466358995556384,
+      "toll_peak": 0.20162449889162207,
+      "initial_stock": [
+        0.06387583574829772,
+        0.06814409461415499
+      ]
+    },
+    "other0": {
+      "n": 552,
+      "failed": 0,
+      "peak": 1.0668235184141395e-09,
+      "worst": [
+        6,
+        68,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 3.521488656232919e-18,
+      "floor": 0.001972417902757017,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 8.326672684688674e-17,
+        "E09.production_foc": 1.4759461014479669e-12,
+        "book_flow": 2.7755575615628914e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 5.395210753850188e-12,
+        "E23.procurement_foc": 1.862314962615061e-13,
+        "stock_interior": 6.146420039598866e-10,
+        "E25.LC_market": 4.85722573273506e-17,
+        "E33.budget_I": 6.006480035569695e-17,
+        "E33.budget_D": 1.5571853702323057e-16,
+        "E38.final_resources_redundant_audit": 2.601871582769144e-11
+      },
+      "pooled": -0.34822810701944557,
+      "own": -0.3541291031787364,
+      "corr": [
+        -0.5182726959713871,
+        -0.2626595986360431,
+        -0.5456070515606138,
+        -0.23192548185698844,
+        -0.12270018590749922,
+        -0.441285682709484,
+        -0.26590135337619675,
+        -0.448298731261596
+      ],
+      "p_leads": -0.08051287403635311,
+      "q_leads": -0.22040659847558208,
+      "p_sd": 0.0024353081352799246,
+      "q_sd": 0.004874504735124194,
+      "stock_mean": 0.06568647275005657,
+      "stock_peak": 0.08016316645307901,
+      "order_peak": 0.4047631150775835,
+      "toll_peak": 0.20143705091625044,
+      "initial_stock": [
+        0.024528034819092333,
+        0.02739123213255206
+      ]
+    },
+    "other1": {
+      "n": 552,
+      "failed": 0,
+      "peak": 7.203201368710666e-10,
+      "worst": [
+        6,
+        68,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 3.530162273612803e-18,
+      "floor": 0.001973042870265381,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 8.294146619514109e-17,
+        "E09.production_foc": 9.613377802142331e-13,
+        "book_flow": 2.7755575615628914e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 3.8156862652155565e-12,
+        "E23.procurement_foc": 1.5726773995496796e-13,
+        "stock_interior": 4.151771149096817e-10,
+        "E25.LC_market": 4.85722573273506e-17,
+        "E33.budget_I": 6.722053469410127e-17,
+        "E33.budget_D": 1.4550670781113273e-16,
+        "E38.final_resources_redundant_audit": 1.6241414138064292e-11
+      },
+      "pooled": -0.3482234536237484,
+      "own": -0.35412361568088585,
+      "corr": [
+        -0.5182669522176075,
+        -0.2626605515071386,
+        -0.5456070474371948,
+        -0.23191543621279392,
+        -0.12269428105600289,
+        -0.441289370811485,
+        -0.26590160009139063,
+        -0.4482802772299879
+      ],
+      "p_leads": -0.08049924852860263,
+      "q_leads": -0.22040507678262067,
+      "p_sd": 0.002435308350127474,
+      "q_sd": 0.0048745134466855015,
+      "stock_mean": 0.06569145853652195,
+      "stock_peak": 0.08016784696901275,
+      "order_peak": 0.40476314235720845,
+      "toll_peak": 0.20143720579016294,
+      "initial_stock": [
+        0.06322394964620706,
+        0.06594817684974325
+      ]
+    },
+    "other1.5": {
+      "n": 552,
+      "failed": 0,
+      "peak": 5.921015899801318e-10,
+      "worst": [
+        6,
+        68,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 3.5388358909926865e-18,
+      "floor": 0.001973374403439671,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 8.310409652101391e-17,
+        "E09.production_foc": 8.10482757296338e-13,
+        "book_flow": 2.7755575615628914e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 3.199902148809386e-12,
+        "E23.procurement_foc": 1.4621386512560924e-13,
+        "stock_interior": 3.414004634549883e-10,
+        "E25.LC_market": 4.85722573273506e-17,
+        "E33.budget_I": 5.854691731421724e-17,
+        "E33.budget_D": 1.57968256531138e-16,
+        "E38.final_resources_redundant_audit": 1.2792099953091995e-11
+      },
+      "pooled": -0.34822113449462094,
+      "own": -0.3541208972097788,
+      "corr": [
+        -0.518264150978979,
+        -0.26266084918640137,
+        -0.5456069034722881,
+        -0.2319105603202773,
+        -0.12269146270399613,
+        -0.4412908830936395,
+        -0.26590158433582306,
+        -0.4482714866141437
+      ],
+      "p_leads": -0.08049271980317357,
+      "q_leads": -0.2204042848779718,
+      "p_sd": 0.0024353083284093767,
+      "q_sd": 0.004874516900346735,
+      "stock_mean": 0.06569382244293029,
+      "stock_peak": 0.08544115353673078,
+      "order_peak": 0.4059004987300868,
+      "toll_peak": 0.20269145251432516,
+      "initial_stock": [
+        0.0827895265401198,
+        0.08544115353673078
+      ]
+    },
+    "demand": {
+      "n": 384,
+      "failed": 0,
+      "peak": 2.6080027026864627e-10,
+      "worst": [
+        28,
+        7,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 1.7722368711448056e-18,
+      "floor": 0.0019789666107965847,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 8.310409652101391e-17,
+        "E09.production_foc": 9.772686132558661e-13,
+        "book_flow": 2.7755575615628914e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 2.568599629867996e-12,
+        "E23.procurement_foc": 1.245977672707961e-13,
+        "stock_interior": 1.5195722458116734e-10,
+        "E25.LC_market": 4.85722573273506e-17,
+        "E33.budget_I": 5.084908188957016e-17,
+        "E33.budget_D": 1.7900177867735678e-16,
+        "E38.final_resources_redundant_audit": 1.2466232039709535e-11
+      }
+    },
+    "material": {
+      "n": 384,
+      "failed": 0,
+      "peak": 2.445107449844386e-10,
+      "worst": [
+        12,
+        7,
+        "E35.bond_euler_WID[1]"
+      ],
+      "first": null,
+      "settlement": 1.7722368711448056e-18,
+      "floor": 0.001980143836067844,
+      "maximum": {
+        "E03.downstream_technology": 0.0,
+        "processing_market": 0.0,
+        "processing_foc": 8.310409652101391e-17,
+        "E09.production_foc": 7.697002757378613e-13,
+        "book_flow": 2.7755575615628914e-17,
+        "book_transition": 1.3877787807814457e-17,
+        "due_shadow": 2.0877175856137686e-12,
+        "E23.procurement_foc": 1.2174035244521056e-13,
+        "stock_interior": 1.4211420928944563e-10,
+        "E25.LC_market": 4.85722573273506e-17,
+        "E33.budget_I": 5.308524887032151e-17,
+        "E33.budget_D": 1.3953681959888442e-16,
+        "E38.final_resources_redundant_audit": 1.2466232039709535e-11
+      }
+    }
+  },
+  "direct": [
+    {
+      "t": 0,
+      "path": 0,
+      "branches": 256,
+      "absolute": 9.75441234539855e-13
+    },
+    {
+      "t": 34,
+      "path": 0,
+      "branches": 256,
+      "absolute": 3.461145690257343e-13
+    },
+    {
+      "t": 68,
+      "path": 0,
+      "branches": 256,
+      "absolute": 9.271306595712292e-13
+    }
+  ],
+  "responses": [
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "spot",
+      "plus": 0.564881158023247,
+      "minus": 0.56343973039015,
+      "base": 0.5641604442066985,
+      "response": 0.0007207138165484517,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "forward",
+      "plus": 0.5647250174349399,
+      "minus": 0.563596843154113,
+      "base": 0.5641609302945264,
+      "response": 0.0005640871404134495,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "q",
+      "plus": 0.2152478185472989,
+      "minus": 0.21462496404181614,
+      "base": 0.21493639129455752,
+      "response": 0.0003114272527413864,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "own",
+      "plus": 0.1722891150912949,
+      "minus": 0.17166626058581214,
+      "base": 0.17197768783855352,
+      "response": 0.0003114272527413864,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "toll",
+      "plus": 0.04295870345600397,
+      "minus": 0.04295870345600397,
+      "base": 0.04295870345600397,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "planned",
+      "plus": 0.21574640457860245,
+      "minus": 0.21410615930593185,
+      "base": 0.21492628194226715,
+      "response": 0.0008201226363353069,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "c",
+      "plus": 0.08629605102111158,
+      "minus": 0.0855304244312109,
+      "base": 0.08591323772616125,
+      "response": 0.00038281329495034287,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "due",
+      "plus": 0.08591740691200794,
+      "minus": 0.08591740691200794,
+      "base": 0.08591740691200794,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "open_book",
+      "plus": 0.10777540274911357,
+      "minus": 0.10700977615921288,
+      "base": 0.10739258945416322,
+      "response": 0.00038281329495034287,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "inv",
+      "plus": 0.013902599967313606,
+      "minus": 0.014334914521895179,
+      "base": 0.014118757244604391,
+      "response": -0.00021615727729078628,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "delivered",
+      "plus": 0.21531480196323297,
+      "minus": 0.2142596329031686,
+      "base": 0.21478721743320078,
+      "response": 0.000527584530032179,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "ds",
+      "plus": 0.12939739505122502,
+      "minus": 0.12834222599116066,
+      "base": 0.12886981052119284,
+      "response": 0.000527584530032179,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "j",
+      "plus": 0.020735213765383887,
+      "minus": 0.020429316320892392,
+      "base": 0.02058226504313814,
+      "response": 0.00015294872224574712,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "capacity",
+      "plus": 0.6751053856407757,
+      "minus": 0.6751053856407757,
+      "base": 0.6751053856407757,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "fee",
+      "plus": 0.46471654799203405,
+      "minus": 0.4635925392285059,
+      "base": 0.46415454361027,
+      "response": 0.0005620043817640696,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "consumption_i",
+      "plus": 0.002994964546699442,
+      "minus": 0.0029876150792639954,
+      "base": 0.0029912898129817187,
+      "response": 3.6747337177233568e-06,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "consumption_d",
+      "plus": 0.07220205449989954,
+      "minus": 0.07221321968718689,
+      "base": 0.07220763709354322,
+      "response": -5.5825936436781215e-06,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 0,
+      "variable": "mix_cost",
+      "plus": 1.0042855136551996e-08,
+      "minus": 9.91120757614764e-09,
+      "base": 9.977031356349819e-09,
+      "response": 6.58237802021778e-11,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "spot",
+      "plus": 0.5652632744062946,
+      "minus": 0.5641366433201183,
+      "base": 0.5646999588632065,
+      "response": 0.0005633155430881491,
+      "mc_se": 4.884439827350706e-07
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "forward",
+      "plus": 0.5649704346006462,
+      "minus": 0.5641717397787569,
+      "base": 0.5645710871897016,
+      "response": 0.00039934741094471357,
+      "mc_se": 3.8450699012202307e-07
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "q",
+      "plus": 0.21588279790432757,
+      "minus": 0.21424277664147479,
+      "base": 0.21506278727290118,
+      "response": 0.0008200106314264011,
+      "mc_se": 5.406310904643777e-08
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "own",
+      "plus": 0.17278210290740975,
+      "minus": 0.1714291916157697,
+      "base": 0.17210564726158972,
+      "response": 0.0006764556458200193,
+      "mc_se": 5.406310904643777e-08
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "toll",
+      "plus": 0.043100694996917835,
+      "minus": 0.04281358502570508,
+      "base": 0.04295714001131146,
+      "response": 0.00014355498560637836,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "planned",
+      "plus": 0.21597221293322433,
+      "minus": 0.21458818999562512,
+      "base": 0.21528020146442473,
+      "response": 0.0006920114687996052,
+      "mc_se": 1.4753707135083618e-07
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "c",
+      "plus": 0.08629179280779829,
+      "minus": 0.08585800744579461,
+      "base": 0.08607490012679644,
+      "response": 0.00021689268100184367,
+      "mc_se": 5.584435706139396e-08
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "due",
+      "plus": 0.08620138999383567,
+      "minus": 0.08562717005141016,
+      "base": 0.08591428002262291,
+      "response": 0.0002871099712127567,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "open_book",
+      "plus": 0.10786580556307618,
+      "minus": 0.10724061355359733,
+      "base": 0.10755320955833675,
+      "response": 0.0003125960047394294,
+      "mc_se": 5.584435706205277e-08
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "inv",
+      "plus": 0.013925807478026533,
+      "minus": 0.014192537429356436,
+      "base": 0.014059172453691485,
+      "response": -0.00013336497566495081,
+      "mc_se": 1.1772359355748348e-07
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "delivered",
+      "plus": 0.21572056439394152,
+      "minus": 0.21424180458879458,
+      "base": 0.21498118449136805,
+      "response": 0.0007393799025734718,
+      "mc_se": 1.2531252062830494e-07
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "ds",
+      "plus": 0.12951917440010585,
+      "minus": 0.12861463453738442,
+      "base": 0.12906690446874514,
+      "response": 0.00045226993136071245,
+      "mc_se": 1.2531252062775047e-07
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "j",
+      "plus": 0.01908661248665247,
+      "minus": 0.019000497281215785,
+      "base": 0.019043554883934128,
+      "response": 4.3057602718343595e-05,
+      "mc_se": 1.3202150781012487e-06
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "capacity",
+      "plus": 0.6751053856407756,
+      "minus": 0.6751053856407756,
+      "base": 0.6751053856407756,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "fee",
+      "plus": 0.46500648167229064,
+      "minus": 0.46398357261594214,
+      "base": 0.4644950271441164,
+      "response": 0.0005114545281742402,
+      "mc_se": 4.617832115622645e-07
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "consumption_i",
+      "plus": 0.003000747876767155,
+      "minus": 0.002992814022571493,
+      "base": 0.002996780949669324,
+      "response": 3.966927097831158e-06,
+      "mc_se": 1.0340428707781187e-08
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "consumption_d",
+      "plus": 0.07221347784085372,
+      "minus": 0.0722111304347056,
+      "base": 0.07221230413777965,
+      "response": 1.1737030740565854e-06,
+      "mc_se": 2.500639832477751e-08
+    },
+    {
+      "shock": "demand",
+      "month": 1,
+      "variable": "mix_cost",
+      "plus": 1.6739416717130365e-08,
+      "minus": 1.393801307273458e-08,
+      "base": 1.5338714894932473e-08,
+      "response": 1.400701822197892e-09,
+      "mc_se": 1.0333549443452882e-09
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "spot",
+      "plus": 0.5644954159147476,
+      "minus": 0.5636957593632005,
+      "base": 0.564095587638974,
+      "response": 0.0003998282757734922,
+      "mc_se": 6.989894882275219e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "forward",
+      "plus": 0.5644529222109482,
+      "minus": 0.5638811747055699,
+      "base": 0.564167048458259,
+      "response": 0.0002858737526891565,
+      "mc_se": 5.280475341127303e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "q",
+      "plus": 0.21587048636476786,
+      "minus": 0.21448627632247985,
+      "base": 0.21517838134362385,
+      "response": 0.0006921050211439999,
+      "mc_se": 1.2107361334887078e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "own",
+      "plus": 0.1727240576842045,
+      "minus": 0.1715982204764055,
+      "base": 0.172161139080305,
+      "response": 0.0005629186038995154,
+      "mc_se": 1.085837405642334e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "toll",
+      "plus": 0.043146428680563315,
+      "minus": 0.042888055846074344,
+      "base": 0.04301724226331883,
+      "response": 0.0001291864172444845,
+      "mc_se": 2.0941633897820535e-08
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "planned",
+      "plus": 0.21552680671725863,
+      "minus": 0.21442994602584226,
+      "base": 0.21497837637155043,
+      "response": 0.0005484303457081955,
+      "mc_se": 1.70336880079523e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "c",
+      "plus": 0.08609841777047933,
+      "minus": 0.08569043750001337,
+      "base": 0.08589442763524635,
+      "response": 0.00020399013523297784,
+      "mc_se": 6.955596812639666e-08
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "due",
+      "plus": 0.08629285736112663,
+      "minus": 0.08577611169214869,
+      "base": 0.08603448452663766,
+      "response": 0.000258372834488969,
+      "mc_se": 4.188326779564107e-08
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "open_book",
+      "plus": 0.1076713659724289,
+      "minus": 0.10715493936146203,
+      "base": 0.10741315266694547,
+      "response": 0.0002582133054834391,
+      "mc_se": 7.309186341802072e-08
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "inv",
+      "plus": 0.014037836230782311,
+      "minus": 0.014189433952757406,
+      "base": 0.014113635091769858,
+      "response": -7.579886098754663e-05,
+      "mc_se": 2.2025735582878842e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "delivered",
+      "plus": 0.2156191995372318,
+      "minus": 0.2143474544247853,
+      "base": 0.21498332698100855,
+      "response": 0.0006358725562232454,
+      "mc_se": 1.8434622143935698e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "ds",
+      "plus": 0.12932634217610517,
+      "minus": 0.12857134273263662,
+      "base": 0.12894884245437088,
+      "response": 0.00037749972173427467,
+      "mc_se": 1.590993697692793e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "j",
+      "plus": 0.02272759676317635,
+      "minus": 0.02273232691556428,
+      "base": 0.022729961839370316,
+      "response": -2.3650761939656827e-06,
+      "mc_se": 1.237547316624933e-06
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "capacity",
+      "plus": 0.6751053856407756,
+      "minus": 0.6751053856407756,
+      "base": 0.6751053856407756,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "fee",
+      "plus": 0.4645148445638333,
+      "minus": 0.4637618167744254,
+      "base": 0.46413833066912935,
+      "response": 0.00037651389470392746,
+      "mc_se": 7.201595327954436e-07
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "consumption_i",
+      "plus": 0.0029938835145455122,
+      "minus": 0.0029854935959153623,
+      "base": 0.002989688555230437,
+      "response": 4.194959315074895e-06,
+      "mc_se": 1.4575044991332836e-08
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "consumption_d",
+      "plus": 0.07220610802655669,
+      "minus": 0.07219233441321932,
+      "base": 0.072199221219888,
+      "response": 6.8868066686869275e-06,
+      "mc_se": 2.7610764819416188e-08
+    },
+    {
+      "shock": "demand",
+      "month": 2,
+      "variable": "mix_cost",
+      "plus": 7.987549310345929e-09,
+      "minus": 8.474270646261114e-09,
+      "base": 8.230909978303521e-09,
+      "response": -2.433606679575924e-10,
+      "mc_se": 5.63253681925056e-10
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "spot",
+      "plus": 0.5646957897137357,
+      "minus": 0.5641248937464576,
+      "base": 0.5644103417300966,
+      "response": 0.00028544798363908455,
+      "mc_se": 6.445567193026576e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "forward",
+      "plus": 0.5648678476400786,
+      "minus": 0.5644503504044123,
+      "base": 0.5646590990222454,
+      "response": 0.00020874861783315088,
+      "mc_se": 4.297732906653944e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "q",
+      "plus": 0.2153039960223661,
+      "minus": 0.21420718337798625,
+      "base": 0.21475558970017616,
+      "response": 0.0005484063221899366,
+      "mc_se": 1.8243979936387304e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "own",
+      "plus": 0.17223061525746158,
+      "minus": 0.1713410183847569,
+      "base": 0.17178581682110924,
+      "response": 0.00044479843635234113,
+      "mc_se": 1.590589143333141e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "toll",
+      "plus": 0.04307338076490454,
+      "minus": 0.042866164993229344,
+      "base": 0.04296977287906694,
+      "response": 0.00010360788583759699,
+      "mc_se": 2.8055357087057057e-08
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "planned",
+      "plus": 0.21487119429057822,
+      "minus": 0.21398892365570843,
+      "base": 0.21443005897314332,
+      "response": 0.0004411353174349009,
+      "mc_se": 3.4801583467543185e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "c",
+      "plus": 0.08591817091989887,
+      "minus": 0.08559981053224586,
+      "base": 0.08575899072607236,
+      "response": 0.00015918019382651308,
+      "mc_se": 1.0396635017246642e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "due",
+      "plus": 0.08614676152980907,
+      "minus": 0.08573232998645869,
+      "base": 0.08593954575813388,
+      "response": 0.00020721577167519397,
+      "mc_se": 5.6110714174114114e-08
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "open_book",
+      "plus": 0.1074427753625187,
+      "minus": 0.1070224199072492,
+      "base": 0.10723259763488395,
+      "response": 0.00021017772763475646,
+      "mc_se": 1.1406577729967746e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "inv",
+      "plus": 0.013939049392974417,
+      "minus": 0.014028470939659449,
+      "base": 0.013983760166316934,
+      "response": -4.471077334251578e-05,
+      "mc_se": 3.0117066790459347e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "delivered",
+      "plus": 0.21526240449786618,
+      "minus": 0.21422625205155665,
+      "base": 0.2147443282747114,
+      "response": 0.0005180762231547812,
+      "mc_se": 1.9727606953852222e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "ds",
+      "plus": 0.1291156429680571,
+      "minus": 0.12849392206509794,
+      "base": 0.1288047825165775,
+      "response": 0.00031086045147958943,
+      "mc_se": 1.4818722253939573e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "j",
+      "plus": 0.02470571551669403,
+      "minus": 0.024698380786411393,
+      "base": 0.024702048151552712,
+      "response": 3.6673651413175225e-06,
+      "mc_se": 8.371667385582811e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "capacity",
+      "plus": 0.6751142423231387,
+      "minus": 0.6749765884731176,
+      "base": 0.6750454153981281,
+      "response": 6.882692501058996e-05,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "fee",
+      "plus": 0.46431154389197354,
+      "minus": 0.46377125218353943,
+      "base": 0.46404139803775646,
+      "response": 0.0002701458542170663,
+      "mc_se": 6.470539921813613e-07
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "consumption_i",
+      "plus": 0.0029813039791612324,
+      "minus": 0.00297260524391895,
+      "base": 0.002976954611540091,
+      "response": 4.349367621141165e-06,
+      "mc_se": 1.708752932858348e-08
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "consumption_d",
+      "plus": 0.07219957832667467,
+      "minus": 0.07217750686575002,
+      "base": 0.07218854259621235,
+      "response": 1.1035730462323392e-05,
+      "mc_se": 2.314716181150428e-08
+    },
+    {
+      "shock": "demand",
+      "month": 3,
+      "variable": "mix_cost",
+      "plus": 1.676701365804118e-08,
+      "minus": 1.8201304747712034e-08,
+      "base": 1.7484159202876607e-08,
+      "response": -7.171455448354268e-10,
+      "mc_se": 4.5331374489908406e-10
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "spot",
+      "plus": 0.5642097802582242,
+      "minus": 0.5637911899006347,
+      "base": 0.5640004850794295,
+      "response": 0.00020929517879478277,
+      "mc_se": 6.256243622969196e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "forward",
+      "plus": 0.5641294083644866,
+      "minus": 0.5638216763430897,
+      "base": 0.5639755423537881,
+      "response": 0.0001538660106984481,
+      "mc_se": 4.356253382097716e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "q",
+      "plus": 0.2149411091708535,
+      "minus": 0.21405868766491093,
+      "base": 0.2144998984178822,
+      "response": 0.0004412107529712982,
+      "mc_se": 3.6536752063989935e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "own",
+      "plus": 0.1719594928545815,
+      "minus": 0.17124745402781705,
+      "base": 0.17160347344119928,
+      "response": 0.0003560194133822329,
+      "mc_se": 3.232119176464491e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "toll",
+      "plus": 0.042981616316271995,
+      "minus": 0.04281123363709387,
+      "base": 0.04289642497668293,
+      "response": 8.51913395890642e-05,
+      "mc_se": 4.4179060524169644e-08
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "planned",
+      "plus": 0.21497078473392595,
+      "minus": 0.2142567621514391,
+      "base": 0.2146137734426825,
+      "response": 0.00035701129124342257,
+      "mc_se": 4.7053191748062855e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "c",
+      "plus": 0.08595714801246404,
+      "minus": 0.08569429410038322,
+      "base": 0.08582572105642364,
+      "response": 0.0001314269560404079,
+      "mc_se": 1.3947391684360263e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "due",
+      "plus": 0.08596323263254399,
+      "minus": 0.08562246727418774,
+      "base": 0.08579284995336586,
+      "response": 0.0001703826791781284,
+      "mc_se": 8.835812104833929e-08
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "open_book",
+      "plus": 0.10743669074243875,
+      "minus": 0.10709424673344467,
+      "base": 0.10726546873794171,
+      "response": 0.00017122200449703638,
+      "mc_se": 1.6305724392273862e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "inv",
+      "plus": 0.013836506850455772,
+      "minus": 0.013891455226877587,
+      "base": 0.013863981038666678,
+      "response": -2.7474188210907134e-05,
+      "mc_se": 2.6296395141813046e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "delivered",
+      "plus": 0.2149042612194424,
+      "minus": 0.21405541866829617,
+      "base": 0.21447983994386927,
+      "response": 0.00042442127557311415,
+      "mc_se": 2.532932574107542e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "ds",
+      "plus": 0.1289410285868984,
+      "minus": 0.12843295139410843,
+      "base": 0.12868698999050343,
+      "response": 0.00025403859639498705,
+      "mc_se": 1.7090640547853563e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "j",
+      "plus": 0.022270591511193108,
+      "minus": 0.022272653769509865,
+      "base": 0.022271622640351485,
+      "response": -1.031129158379166e-06,
+      "mc_se": 9.109870273152996e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "capacity",
+      "plus": 0.6743876446044068,
+      "minus": 0.674111516345035,
+      "base": 0.6742495804747208,
+      "response": 0.00013806412968594972,
+      "mc_se": 5.940967851457237e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "fee",
+      "plus": 0.46439096687343856,
+      "minus": 0.4639876388343923,
+      "base": 0.46418930285391546,
+      "response": 0.00020166401952313208,
+      "mc_se": 6.092806498773119e-07
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "consumption_i",
+      "plus": 0.002983025295705683,
+      "minus": 0.0029740408770210004,
+      "base": 0.0029785330863633416,
+      "response": 4.492209342341148e-06,
+      "mc_se": 1.9506971741127307e-08
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "consumption_d",
+      "plus": 0.07221845803852076,
+      "minus": 0.07218969262005412,
+      "base": 0.07220407532928744,
+      "response": 1.4382709233316023e-05,
+      "mc_se": 1.6705655293299485e-08
+    },
+    {
+      "shock": "demand",
+      "month": 4,
+      "variable": "mix_cost",
+      "plus": 1.5869902589818434e-08,
+      "minus": 1.6226601548927992e-08,
+      "base": 1.6048252069373213e-08,
+      "response": -1.7834947955477957e-10,
+      "mc_se": 2.0589808878157935e-10
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "spot",
+      "plus": 0.5641141621519112,
+      "minus": 0.5638063816514177,
+      "base": 0.5639602719016645,
+      "response": 0.00015389025024678885,
+      "mc_se": 4.653388896439832e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "forward",
+      "plus": 0.5638814332146613,
+      "minus": 0.5636545838961835,
+      "base": 0.5637680085554224,
+      "response": 0.00011342465923892472,
+      "mc_se": 3.2959604654456557e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "q",
+      "plus": 0.2147900666366407,
+      "minus": 0.214076066887239,
+      "base": 0.21443306676193985,
+      "response": 0.00035699987470082933,
+      "mc_se": 4.775146687871125e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "own",
+      "plus": 0.1718163647669793,
+      "minus": 0.17124073028306458,
+      "base": 0.17152854752502195,
+      "response": 0.00028781724195736224,
+      "mc_se": 4.1527544173354756e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "toll",
+      "plus": 0.042973701869661374,
+      "minus": 0.042835336604174434,
+      "base": 0.042904519236917904,
+      "response": 6.918263274346753e-05,
+      "mc_se": 6.415256566414318e-08
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "planned",
+      "plus": 0.21472066180749796,
+      "minus": 0.21414461622922798,
+      "base": 0.21443263901836296,
+      "response": 0.000288022789135001,
+      "mc_se": 4.685597601315001e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "c",
+      "plus": 0.08580528295052182,
+      "minus": 0.08559269696830316,
+      "base": 0.0856989899594125,
+      "response": 0.00010629299110932917,
+      "mc_se": 1.5794945076792242e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "due",
+      "plus": 0.08594740373932275,
+      "minus": 0.08567067320834887,
+      "base": 0.08580903847383581,
+      "response": 0.00013836526548693506,
+      "mc_se": 1.2830513132828637e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "open_book",
+      "plus": 0.10729456995363783,
+      "minus": 0.10701627049339897,
+      "base": 0.1071554202235184,
+      "response": 0.00013914973011943006,
+      "mc_se": 1.88211418718184e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "inv",
+      "plus": 0.013888424933824053,
+      "minus": 0.013919134026419184,
+      "base": 0.013903779480121618,
+      "response": -1.535454629756597e-05,
+      "mc_se": 1.9477927173826542e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "delivered",
+      "plus": 0.21459978348476785,
+      "minus": 0.21390947353542866,
+      "base": 0.21425462851009824,
+      "response": 0.00034515497466959793,
+      "mc_se": 3.4077075207548e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "ds",
+      "plus": 0.12865237974544508,
+      "minus": 0.12823880032707977,
+      "base": 0.12844559003626244,
+      "response": 0.00020678970918266027,
+      "mc_se": 2.1486993046800643e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "j",
+      "plus": 0.019508981618150303,
+      "minus": 0.019530433553629066,
+      "base": 0.019519707585889685,
+      "response": -1.0725967739380713e-05,
+      "mc_se": 4.280926691017485e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "capacity",
+      "plus": 0.6747652912752925,
+      "minus": 0.6744127755389261,
+      "base": 0.6745890334071093,
+      "response": 0.00017625786818317724,
+      "mc_se": 1.2419667134828365e-06
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "fee",
+      "plus": 0.4640718504121096,
+      "minus": 0.46377513830531736,
+      "base": 0.4639234943587135,
+      "response": 0.00014835605339611098,
+      "mc_se": 4.830880004923259e-07
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "consumption_i",
+      "plus": 0.0029825205600127543,
+      "minus": 0.002973331882569112,
+      "base": 0.002977926221290933,
+      "response": 4.594338721821171e-06,
+      "mc_se": 1.782761732737301e-08
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "consumption_d",
+      "plus": 0.07223332955465443,
+      "minus": 0.07219932053360154,
+      "base": 0.07221632504412798,
+      "response": 1.7004510526444187e-05,
+      "mc_se": 1.2486975333543616e-08
+    },
+    {
+      "shock": "demand",
+      "month": 5,
+      "variable": "mix_cost",
+      "plus": 1.7737292186632516e-08,
+      "minus": 1.8205096621565195e-08,
+      "base": 1.7971194404098857e-08,
+      "response": -2.339022174663389e-10,
+      "mc_se": 1.7701920643287702e-10
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "spot",
+      "plus": 0.5641128624239615,
+      "minus": 0.563886272105549,
+      "base": 0.5639995672647553,
+      "response": 0.00011329515920626212,
+      "mc_se": 3.5326425387174624e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "forward",
+      "plus": 0.5638831892612371,
+      "minus": 0.5637157524464744,
+      "base": 0.5637994708538558,
+      "response": 8.371840738139943e-05,
+      "mc_se": 2.861132977168456e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "q",
+      "plus": 0.21464668222404776,
+      "minus": 0.21407068194045126,
+      "base": 0.2143586820822495,
+      "response": 0.0002880001417982468,
+      "mc_se": 4.876930227148675e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "own",
+      "plus": 0.17172505761604406,
+      "minus": 0.1712616338147897,
+      "base": 0.17149334571541688,
+      "response": 0.00023171190062719858,
+      "mc_se": 4.146022927754066e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "toll",
+      "plus": 0.04292162460800369,
+      "minus": 0.042809048125661595,
+      "base": 0.04286533636683264,
+      "response": 5.628824117104845e-05,
+      "mc_se": 7.44880038588243e-08
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "planned",
+      "plus": 0.21490801541445148,
+      "minus": 0.21444287565074518,
+      "base": 0.21467544553259832,
+      "response": 0.00023256988185313757,
+      "mc_se": 5.463014659109623e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "c",
+      "plus": 0.08588655401852399,
+      "minus": 0.08571372450007175,
+      "base": 0.08580013925929787,
+      "response": 8.64147592261168e-05,
+      "mc_se": 1.8032710669033673e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "due",
+      "plus": 0.08584324921600738,
+      "minus": 0.08561809625132319,
+      "base": 0.08573067273366528,
+      "response": 0.0001125764823420969,
+      "mc_se": 1.489760077176486e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "open_book",
+      "plus": 0.10733787475615444,
+      "minus": 0.10711189874214755,
+      "base": 0.107224886749151,
+      "response": 0.00011298800700344867,
+      "mc_se": 2.179740856977311e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "inv",
+      "plus": 0.013856389898732554,
+      "minus": 0.013872425387131316,
+      "base": 0.013864407642931936,
+      "response": -8.017744199380642e-06,
+      "mc_se": 1.3275397578122824e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "delivered",
+      "plus": 0.214539833009801,
+      "minus": 0.21397819923947492,
+      "base": 0.21425901612463796,
+      "response": 0.0002808168851630337,
+      "mc_se": 4.201856323070227e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "ds",
+      "plus": 0.12869658379379365,
+      "minus": 0.12836010298815176,
+      "base": 0.1285283433909727,
+      "response": 0.000168240402820939,
+      "mc_se": 2.7368052506244756e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "j",
+      "plus": 0.01999682211029149,
+      "minus": 0.02002275726656273,
+      "base": 0.020009789688427107,
+      "response": -1.2967578135621096e-05,
+      "mc_se": 3.81067945500582e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "capacity",
+      "plus": 0.6769476423583827,
+      "minus": 0.6765878021928566,
+      "base": 0.6767677222756197,
+      "response": 0.00017992008276297364,
+      "mc_se": 1.6255180619668e-06
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "fee",
+      "plus": 0.46379431739876814,
+      "minus": 0.46357422375737256,
+      "base": 0.4636842705780704,
+      "response": 0.00011004682069781085,
+      "mc_se": 3.6397188710140415e-07
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "consumption_i",
+      "plus": 0.002980547803374322,
+      "minus": 0.0029711977630604075,
+      "base": 0.0029758727832173647,
+      "response": 4.675020156957367e-06,
+      "mc_se": 1.8965012846980053e-08
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "consumption_d",
+      "plus": 0.07222840634194291,
+      "minus": 0.07219033747081408,
+      "base": 0.0722093719063785,
+      "response": 1.9034435564430248e-05,
+      "mc_se": 1.8415993764035357e-08
+    },
+    {
+      "shock": "demand",
+      "month": 6,
+      "variable": "mix_cost",
+      "plus": 1.472394051913162e-08,
+      "minus": 1.4844265371406484e-08,
+      "base": 1.4784102945269052e-08,
+      "response": -6.01624261374326e-11,
+      "mc_se": 1.0462906747512557e-10
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "spot",
+      "plus": 0.5635056640800453,
+      "minus": 0.5633378647225811,
+      "base": 0.5634217644013132,
+      "response": 8.389967873216608e-05,
+      "mc_se": 3.379981094842439e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "forward",
+      "plus": 0.5633677537478162,
+      "minus": 0.5632435255086592,
+      "base": 0.5633056396282377,
+      "response": 6.211411957853658e-05,
+      "mc_se": 2.308418610795608e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "q",
+      "plus": 0.21491867021652492,
+      "minus": 0.21445349207926856,
+      "base": 0.21468608114789672,
+      "response": 0.00023258906862817785,
+      "mc_se": 5.543446036523829e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "own",
+      "plus": 0.17198555209076322,
+      "minus": 0.17161175827070374,
+      "base": 0.17179865518073348,
+      "response": 0.000186896910029718,
+      "mc_se": 4.698845871841702e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "toll",
+      "plus": 0.04293311812576173,
+      "minus": 0.042841733808564805,
+      "base": 0.042887425967163266,
+      "response": 4.569215859846049e-05,
+      "mc_se": 8.649745620005277e-08
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "planned",
+      "plus": 0.21502026165764915,
+      "minus": 0.21464421045179272,
+      "base": 0.21483223605472093,
+      "response": 0.0001880256029282018,
+      "mc_se": 4.4002677803894834e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "c",
+      "plus": 0.08587646268916346,
+      "minus": 0.08573631933126868,
+      "base": 0.08580639101021607,
+      "response": 7.007167894738714e-05,
+      "mc_se": 1.529975762395922e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "due",
+      "plus": 0.08586623625152345,
+      "minus": 0.08568346761712961,
+      "base": 0.08577485193432653,
+      "response": 9.138431719692098e-05,
+      "mc_se": 1.7299491240010554e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "open_book",
+      "plus": 0.10734810119379445,
+      "minus": 0.10716475045628662,
+      "base": 0.10725642582504054,
+      "response": 9.167536875391612e-05,
+      "mc_se": 1.968580224279635e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "inv",
+      "plus": 0.014072963152177907,
+      "minus": 0.014079851232741983,
+      "base": 0.014076407192459945,
+      "response": -3.444040282037325e-06,
+      "mc_se": 1.6398061101050197e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "delivered",
+      "plus": 0.21456353306409226,
+      "minus": 0.2141073419797866,
+      "base": 0.21433543752193943,
+      "response": 0.00022809554215282891,
+      "mc_se": 4.3381964168057194e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "ds",
+      "plus": 0.1286972968125688,
+      "minus": 0.12842387436265698,
+      "base": 0.1285605855876129,
+      "response": 0.0001367112249559075,
+      "mc_se": 2.621991826187602e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "j",
+      "plus": 0.019547879279613795,
+      "minus": 0.0195722987842833,
+      "base": 0.019560089031948547,
+      "response": -1.2209752334754178e-05,
+      "mc_se": 2.782017566754873e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "capacity",
+      "plus": 0.6793254488444802,
+      "minus": 0.6789757318793079,
+      "base": 0.6791505903618941,
+      "response": 0.00017485848258612033,
+      "mc_se": 1.8172863200045355e-06
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "fee",
+      "plus": 0.46341694524876687,
+      "minus": 0.4632532006186941,
+      "base": 0.4633350729337305,
+      "response": 8.187231503636004e-05,
+      "mc_se": 3.6427369874234294e-07
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "consumption_i",
+      "plus": 0.0029838138602510003,
+      "minus": 0.0029743308758311176,
+      "base": 0.0029790723680410587,
+      "response": 4.741492209941466e-06,
+      "mc_se": 1.953325402909998e-08
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "consumption_d",
+      "plus": 0.07223154913683144,
+      "minus": 0.07219027026729292,
+      "base": 0.07221090970206218,
+      "response": 2.0639434769262072e-05,
+      "mc_se": 1.9156912501464048e-08
+    },
+    {
+      "shock": "demand",
+      "month": 7,
+      "variable": "mix_cost",
+      "plus": 1.798469645394076e-08,
+      "minus": 1.7875824066229752e-08,
+      "base": 1.7930260260085258e-08,
+      "response": 5.4436193855505346e-11,
+      "mc_se": 6.720597119353138e-11
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "spot",
+      "plus": 0.5640411886361968,
+      "minus": 0.563917405390153,
+      "base": 0.563979297013175,
+      "response": 6.18916230218855e-05,
+      "mc_se": 2.8979332706509893e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "forward",
+      "plus": 0.563969823090624,
+      "minus": 0.5638778781181604,
+      "base": 0.5639238506043922,
+      "response": 4.59724862318725e-05,
+      "mc_se": 1.9191672936099494e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "q",
+      "plus": 0.21504125892769654,
+      "minus": 0.21466527568968638,
+      "base": 0.21485326730869148,
+      "response": 0.00018799161900509564,
+      "mc_se": 4.3620003251752936e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "own",
+      "plus": 0.17210176616694475,
+      "minus": 0.17179994037795165,
+      "base": 0.1719508532724482,
+      "response": 0.0001509128944965606,
+      "mc_se": 3.577339414680203e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "toll",
+      "plus": 0.04293949276075179,
+      "minus": 0.042865335311734726,
+      "base": 0.04290241403624326,
+      "response": 3.70787245085357e-05,
+      "mc_se": 7.934710762661077e-08
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "planned",
+      "plus": 0.21509534433779232,
+      "minus": 0.21479189421563932,
+      "base": 0.21494361927671582,
+      "response": 0.00015172506107649208,
+      "mc_se": 3.32256260119889e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "c",
+      "plus": 0.085976515161938,
+      "minus": 0.08586302370723639,
+      "base": 0.08591976943458719,
+      "response": 5.6745727350794584e-05,
+      "mc_se": 1.2907385929074758e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "due",
+      "plus": 0.08587898552150358,
+      "minus": 0.08573067062346945,
+      "base": 0.08580482807248652,
+      "response": 7.41574490170714e-05,
+      "mc_se": 1.5869421525322155e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "open_book",
+      "plus": 0.10744563083422885,
+      "minus": 0.10729710354005358,
+      "base": 0.10737136718714121,
+      "response": 7.426364708764017e-05,
+      "mc_se": 1.6676298086676146e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "inv",
+      "plus": 0.014213292110095954,
+      "minus": 0.014214270309979257,
+      "base": 0.014213781210037605,
+      "response": -4.89099941651419e-07,
+      "mc_se": 1.9030891504916497e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "delivered",
+      "plus": 0.21476020033825674,
+      "minus": 0.21439005810012168,
+      "base": 0.2145751292191892,
+      "response": 0.00018507111906752773,
+      "mc_se": 3.863806757322799e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "ds",
+      "plus": 0.12888121481675313,
+      "minus": 0.12865938747665223,
+      "base": 0.12877030114670268,
+      "response": 0.0001109136700504559,
+      "mc_se": 2.2850077273609353e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "j",
+      "plus": 0.01825037895144882,
+      "minus": 0.018275515778866186,
+      "base": 0.018262947365157503,
+      "response": -1.2568413708682403e-05,
+      "mc_se": 2.6380543277797655e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "capacity",
+      "plus": 0.6799347144712949,
+      "minus": 0.6796044622731973,
+      "base": 0.6797695883722461,
+      "response": 0.000165126099048854,
+      "mc_se": 1.9965449263028808e-06
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "fee",
+      "plus": 0.4635340188585868,
+      "minus": 0.4634127594563518,
+      "base": 0.4634733891574693,
+      "response": 6.0629701117514284e-05,
+      "mc_se": 3.0356598321318617e-07
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "consumption_i",
+      "plus": 0.0029868422214191083,
+      "minus": 0.0029772551911417897,
+      "base": 0.0029820487062804492,
+      "response": 4.7935151386594105e-06,
+      "mc_se": 1.9733451049408574e-08
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "consumption_d",
+      "plus": 0.07223205776648621,
+      "minus": 0.072188266951174,
+      "base": 0.0722101623588301,
+      "response": 2.1895407656100357e-05,
+      "mc_se": 2.013318635254262e-08
+    },
+    {
+      "shock": "demand",
+      "month": 8,
+      "variable": "mix_cost",
+      "plus": 2.797085634266573e-08,
+      "minus": 2.78592929425483e-08,
+      "base": 2.7915074642607014e-08,
+      "response": 5.578170005871417e-11,
+      "mc_se": 4.3862171456159286e-11
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "spot",
+      "plus": 0.5641080250041445,
+      "minus": 0.5640161403243055,
+      "base": 0.564062082664225,
+      "response": 4.594233991952676e-05,
+      "mc_se": 2.0413500910201758e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "forward",
+      "plus": 0.5640115113451103,
+      "minus": 0.5639430336402226,
+      "base": 0.5639772724926664,
+      "response": 3.423885244382627e-05,
+      "mc_se": 1.2673812120398856e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "q",
+      "plus": 0.21531571641465821,
+      "minus": 0.21501226352742087,
+      "base": 0.21516398997103953,
+      "response": 0.00015172644361866657,
+      "mc_se": 3.354308560821953e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "own",
+      "plus": 0.172339965392786,
+      "minus": 0.17209658972079867,
+      "base": 0.17221827755679234,
+      "response": 0.00012168783599369667,
+      "mc_se": 2.694418684224922e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "toll",
+      "plus": 0.04297575102187218,
+      "minus": 0.042915673806622236,
+      "base": 0.0429457124142472,
+      "response": 3.0038607624970765e-05,
+      "mc_se": 6.726702648967106e-08
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "planned",
+      "plus": 0.2155126966030203,
+      "minus": 0.21526777507141118,
+      "base": 0.21539023583721573,
+      "response": 0.0001224607658045539,
+      "mc_se": 2.679271007993271e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "c",
+      "plus": 0.08613107511408459,
+      "minus": 0.08603911042466914,
+      "base": 0.08608509276937687,
+      "response": 4.5982344707734546e-05,
+      "mc_se": 1.0801762899137114e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "due",
+      "plus": 0.08595150204374435,
+      "minus": 0.08583134761324447,
+      "base": 0.0858914248284944,
+      "response": 6.007721524994153e-05,
+      "mc_se": 1.3453405297934212e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "open_book",
+      "plus": 0.10762520390456909,
+      "minus": 0.10750486635147823,
+      "base": 0.10756503512802365,
+      "response": 6.0168776545433626e-05,
+      "mc_se": 1.3914244153834402e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "inv",
+      "plus": 0.014314766042664646,
+      "minus": 0.01431228527873773,
+      "base": 0.014313525660701189,
+      "response": 1.2403819634582126e-06,
+      "mc_se": 1.647796124035456e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "delivered",
+      "plus": 0.21507210956098854,
+      "minus": 0.2147721058555626,
+      "base": 0.21492210770827558,
+      "response": 0.00015000185271297518,
+      "mc_se": 3.406450689091653e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "ds",
+      "plus": 0.1291206075172442,
+      "minus": 0.12894075824231815,
+      "base": 0.12903068287978117,
+      "response": 8.992463746303365e-05,
+      "mc_se": 2.067589094659804e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "j",
+      "plus": 0.01752889365106868,
+      "minus": 0.01755261718466061,
+      "base": 0.017540755417864644,
+      "response": -1.186176679596673e-05,
+      "mc_se": 3.3350881561395427e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "capacity",
+      "plus": 0.6793494221567256,
+      "minus": 0.679048419352758,
+      "base": 0.6791989207547418,
+      "response": 0.00015050140198382203,
+      "mc_se": 2.0196386092268336e-06
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "fee",
+      "plus": 0.46389594950583884,
+      "minus": 0.4638055271665898,
+      "base": 0.4638507383362143,
+      "response": 4.52111696245313e-05,
+      "mc_se": 1.907411476685496e-07
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "consumption_i",
+      "plus": 0.002996799514903279,
+      "minus": 0.0029871225750809543,
+      "base": 0.0029919610449921164,
+      "response": 4.83846991116232e-06,
+      "mc_se": 2.0564626071297082e-08
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "consumption_d",
+      "plus": 0.0722354370731631,
+      "minus": 0.07218964775492032,
+      "base": 0.07221254241404171,
+      "response": 2.289465912139535e-05,
+      "mc_se": 2.418079944808259e-08
+    },
+    {
+      "shock": "demand",
+      "month": 9,
+      "variable": "mix_cost",
+      "plus": 2.4638265058129886e-08,
+      "minus": 2.4553816224204996e-08,
+      "base": 2.4596040641167443e-08,
+      "response": 4.222441696244503e-11,
+      "mc_se": 2.2441127693521596e-11
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "spot",
+      "plus": 0.5636943506215013,
+      "minus": 0.5636257052945555,
+      "base": 0.5636600279580284,
+      "response": 3.4322663472953485e-05,
+      "mc_se": 1.7371965588171137e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "forward",
+      "plus": 0.5638311595796577,
+      "minus": 0.5637799593576209,
+      "base": 0.5638055594686393,
+      "response": 2.5600111018399957e-05,
+      "mc_se": 1.346235635066511e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "q",
+      "plus": 0.21545562203411694,
+      "minus": 0.21521069884269098,
+      "base": 0.21533316043840395,
+      "response": 0.0001224615957129754,
+      "mc_se": 2.70125728146189e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "own",
+      "plus": 0.17240940447109296,
+      "minus": 0.1722131544700355,
+      "base": 0.17231127947056424,
+      "response": 9.812500052872562e-05,
+      "mc_se": 2.1526910133791912e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "toll",
+      "plus": 0.04304621756302397,
+      "minus": 0.042997544372655475,
+      "base": 0.043021880967839723,
+      "response": 2.433659518425021e-05,
+      "mc_se": 5.6109410308989455e-08
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "planned",
+      "plus": 0.21506365542469835,
+      "minus": 0.2148658456175303,
+      "base": 0.21496475052111433,
+      "response": 9.890490358401526e-05,
+      "mc_se": 1.879459801551126e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "c",
+      "plus": 0.0859017433621343,
+      "minus": 0.08582727899980556,
+      "base": 0.08586451118096994,
+      "response": 3.723218116436552e-05,
+      "mc_se": 7.310563409689754e-08
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "due",
+      "plus": 0.08609243512604794,
+      "minus": 0.08599508874531095,
+      "base": 0.08604376193567945,
+      "response": 4.867319036850042e-05,
+      "mc_se": 1.1221882061797891e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "open_book",
+      "plus": 0.10743451214065544,
+      "minus": 0.10733705660597284,
+      "base": 0.10738578437331414,
+      "response": 4.8727767341300455e-05,
+      "mc_se": 9.971024608309128e-08
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "inv",
+      "plus": 0.01460307014396177,
+      "minus": 0.014598787458461028,
+      "base": 0.014600928801211398,
+      "response": 2.141342750371859e-06,
+      "mc_se": 1.137108988927713e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "delivered",
+      "plus": 0.21502417027239315,
+      "minus": 0.2147810738101803,
+      "base": 0.21490262204128674,
+      "response": 0.00012154823110642476,
+      "mc_se": 2.932451827720857e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "ds",
+      "plus": 0.1289317351463452,
+      "minus": 0.12878598506486935,
+      "base": 0.12885886010560726,
+      "response": 7.287504073792347e-05,
+      "mc_se": 1.8131255698590536e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "j",
+      "plus": 0.018379931587260645,
+      "minus": 0.018400410112281766,
+      "base": 0.018390170849771206,
+      "response": -1.0239262510559671e-05,
+      "mc_se": 2.9951578221595695e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "capacity",
+      "plus": 0.6782256064351975,
+      "minus": 0.6779574643032227,
+      "base": 0.6780915353692101,
+      "response": 0.00013407106598741989,
+      "mc_se": 1.8904712497658401e-06
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "fee",
+      "plus": 0.4637314789899768,
+      "minus": 0.4636635457862322,
+      "base": 0.4636975123881045,
+      "response": 3.3966601872308794e-05,
+      "mc_se": 1.6231198439725173e-07
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "consumption_i",
+      "plus": 0.0030005307610260477,
+      "minus": 0.0029907906371776333,
+      "base": 0.0029956606991018405,
+      "response": 4.870061924207216e-06,
+      "mc_se": 2.082374025747005e-08
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "consumption_d",
+      "plus": 0.07223573471619744,
+      "minus": 0.07218834812938155,
+      "base": 0.0722120414227895,
+      "response": 2.3693293407943752e-05,
+      "mc_se": 2.7900935729575592e-08
+    },
+    {
+      "shock": "demand",
+      "month": 10,
+      "variable": "mix_cost",
+      "plus": 1.0665444446877658e-08,
+      "minus": 1.0655300981490482e-08,
+      "base": 1.066037271418407e-08,
+      "response": 5.071732693587361e-12,
+      "mc_se": 1.0616463881129254e-11
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "spot",
+      "plus": 0.5635742475946561,
+      "minus": 0.56352295824339,
+      "base": 0.5635486029190231,
+      "response": 2.5644675632985336e-05,
+      "mc_se": 1.4942366295410518e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "forward",
+      "plus": 0.5639211097341159,
+      "minus": 0.5638827790706755,
+      "base": 0.5639019444023957,
+      "response": 1.9165331720197992e-05,
+      "mc_se": 1.24057451992289e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "q",
+      "plus": 0.21521984888768783,
+      "minus": 0.2150220188166723,
+      "base": 0.21512093385218006,
+      "response": 9.89150355077701e-05,
+      "mc_se": 1.8363631874803828e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "own",
+      "plus": 0.1722403107376269,
+      "minus": 0.17208190038866158,
+      "base": 0.17216110556314423,
+      "response": 7.920517448266502e-05,
+      "mc_se": 1.4411516844106776e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "toll",
+      "plus": 0.042979538150060934,
+      "minus": 0.04294011842801073,
+      "base": 0.04295982828903583,
+      "response": 1.970986102510443e-05,
+      "mc_se": 4.073336487926767e-08
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "planned",
+      "plus": 0.21508779540976522,
+      "minus": 0.21492796153376584,
+      "base": 0.21500787847176553,
+      "response": 7.991693799968246e-05,
+      "mc_se": 1.2088680730338936e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "c",
+      "plus": 0.0860116422722915,
+      "minus": 0.08595132294339286,
+      "base": 0.08598148260784218,
+      "response": 3.0159664449317704e-05,
+      "mc_se": 4.780701911914172e-08
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "due",
+      "plus": 0.08595907630012187,
+      "minus": 0.08588023685602146,
+      "base": 0.08591965657807166,
+      "response": 3.941972205020886e-05,
+      "mc_se": 8.146672975853534e-08
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "open_book",
+      "plus": 0.10748707811282507,
+      "minus": 0.10740814269334426,
+      "base": 0.10744761040308466,
+      "response": 3.94677097404093e-05,
+      "mc_se": 6.476961689110037e-08
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "inv",
+      "plus": 0.014643285613814854,
+      "minus": 0.014638187030472127,
+      "base": 0.01464073632214349,
+      "response": 2.549291671363242e-06,
+      "mc_se": 9.204353110778872e-08
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "delivered",
+      "plus": 0.21503360271639516,
+      "minus": 0.21483663137007658,
+      "base": 0.21493511704323587,
+      "response": 9.848567315927544e-05,
+      "mc_se": 1.9095113783832076e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "ds",
+      "plus": 0.12907452641627326,
+      "minus": 0.12895639451405513,
+      "base": 0.1290154604651642,
+      "response": 5.9065951109066143e-05,
+      "mc_se": 1.0996918481412077e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "j",
+      "plus": 0.02063790605846022,
+      "minus": 0.020656213987866004,
+      "base": 0.020647060023163112,
+      "response": -9.153964702892194e-06,
+      "mc_se": 2.1815551571072433e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "capacity",
+      "plus": 0.676491015770437,
+      "minus": 0.6762554003743017,
+      "base": 0.6763732080723693,
+      "response": 0.00011780769806769148,
+      "mc_se": 1.6699138343984914e-06
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "fee",
+      "plus": 0.4639122676656417,
+      "minus": 0.46386128509436797,
+      "base": 0.46388677638000486,
+      "response": 2.5491285636876013e-05,
+      "mc_se": 1.4614169863705602e-07
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "consumption_i",
+      "plus": 0.0030036707230112853,
+      "minus": 0.0029938766561756107,
+      "base": 0.002998773689593448,
+      "response": 4.897033417837214e-06,
+      "mc_se": 2.0437845765927317e-08
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "consumption_d",
+      "plus": 0.0722239852301413,
+      "minus": 0.0721753408612951,
+      "base": 0.0721996630457182,
+      "response": 2.4322184423101155e-05,
+      "mc_se": 2.7788283673608167e-08
+    },
+    {
+      "shock": "demand",
+      "month": 11,
+      "variable": "mix_cost",
+      "plus": 2.2074628174026954e-08,
+      "minus": 2.206658831817394e-08,
+      "base": 2.2070608246100447e-08,
+      "response": 4.019927926507185e-12,
+      "mc_se": 4.596413076769094e-12
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "spot",
+      "plus": 0.5650737701044429,
+      "minus": 0.5632471183089541,
+      "base": 0.5641604442066985,
+      "response": 0.0009133258977443992,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "forward",
+      "plus": 0.5651035808666517,
+      "minus": 0.5632182797224012,
+      "base": 0.5641609302945265,
+      "response": 0.0009426505721252532,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "q",
+      "plus": 0.2146293233406453,
+      "minus": 0.21524345924846972,
+      "base": 0.2149363912945575,
+      "response": -0.00030706795391221425,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "own",
+      "plus": 0.17167061988464133,
+      "minus": 0.17228475579246574,
+      "base": 0.17197768783855355,
+      "response": -0.00030706795391221425,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "toll",
+      "plus": 0.04295870345600397,
+      "minus": 0.04295870345600397,
+      "base": 0.04295870345600397,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "planned",
+      "plus": 0.2143551354266563,
+      "minus": 0.215497428457878,
+      "base": 0.21492628194226715,
+      "response": -0.0005711465156108368,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "c",
+      "plus": 0.08570293189803906,
+      "minus": 0.08612354355428342,
+      "base": 0.08591323772616125,
+      "response": -0.00021030582812218458,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "due",
+      "plus": 0.08591740691200794,
+      "minus": 0.08591740691200794,
+      "base": 0.08591740691200794,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "open_book",
+      "plus": 0.10718228362604104,
+      "minus": 0.10760289528228541,
+      "base": 0.10739258945416322,
+      "response": -0.00021030582812218458,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "inv",
+      "plus": 0.014029229917936762,
+      "minus": 0.014208284571272023,
+      "base": 0.014118757244604391,
+      "response": -8.95273266676292e-05,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "delivered",
+      "plus": 0.21456967680595618,
+      "minus": 0.2150047580604454,
+      "base": 0.21478721743320078,
+      "response": -0.0002175406272445883,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "ds",
+      "plus": 0.12865226989394823,
+      "minus": 0.12908735114843745,
+      "base": 0.12886981052119284,
+      "response": -0.0002175406272445883,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "j",
+      "plus": 0.02028456177500845,
+      "minus": 0.02087996831126783,
+      "base": 0.02058226504313814,
+      "response": -0.0002977032681296906,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "capacity",
+      "plus": 0.6751053856407757,
+      "minus": 0.6751053856407757,
+      "base": 0.6751053856407757,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "fee",
+      "plus": 0.4642243406918838,
+      "minus": 0.46408474652865617,
+      "base": 0.46415454361027,
+      "response": 6.979708161382325e-05,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "consumption_i",
+      "plus": 0.002983619965223703,
+      "minus": 0.0029989596607397336,
+      "base": 0.0029912898129817182,
+      "response": -7.669847758015234e-06,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "consumption_d",
+      "plus": 0.07220533407647928,
+      "minus": 0.07220994011060716,
+      "base": 0.07220763709354322,
+      "response": -2.303017063951321e-06,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 0,
+      "variable": "mix_cost",
+      "plus": 9.913622426051867e-09,
+      "minus": 1.0040440286647769e-08,
+      "base": 9.977031356349819e-09,
+      "response": -6.340893029794992e-11,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "spot",
+      "plus": 0.5656398509586889,
+      "minus": 0.563754056325714,
+      "base": 0.5646969536422014,
+      "response": 0.0009428973164874802,
+      "mc_se": 2.0148136671276787e-06
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "forward",
+      "plus": 0.5654110817223138,
+      "minus": 0.5637245630105219,
+      "base": 0.5645678223664179,
+      "response": 0.0008432593558959367,
+      "mc_se": 1.857575437680642e-06
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "q",
+      "plus": 0.21449228066840326,
+      "minus": 0.21563522690874443,
+      "base": 0.21506375378857384,
+      "response": -0.0005714731201705743,
+      "mc_se": 6.692662300188923e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "own",
+      "plus": 0.17161400534263763,
+      "minus": 0.17259922221188714,
+      "base": 0.17210661377726238,
+      "response": -0.0004926084346247583,
+      "mc_se": 6.692662300188923e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "toll",
+      "plus": 0.042878275325765644,
+      "minus": 0.043036004696857276,
+      "base": 0.04295714001131146,
+      "response": -7.88646855458177e-05,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "planned",
+      "plus": 0.21489741449195798,
+      "minus": 0.2156657918811076,
+      "base": 0.21528160318653278,
+      "response": -0.00038418869457480364,
+      "mc_se": 7.944691564435721e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "c",
+      "plus": 0.08594850526144539,
+      "minus": 0.08620190132337277,
+      "base": 0.08607520329240909,
+      "response": -0.0001266980309636988,
+      "mc_se": 2.3781359760805042e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "due",
+      "plus": 0.08575655065153129,
+      "minus": 0.08607200939371455,
+      "base": 0.08591428002262291,
+      "response": -0.0001577293710916354,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "open_book",
+      "plus": 0.10737423823595516,
+      "minus": 0.10773278721194364,
+      "base": 0.10755351272394939,
+      "response": -0.00017927448799424537,
+      "mc_se": 2.3781359760804605e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "inv",
+      "plus": 0.013798449680405951,
+      "minus": 0.014320623074816076,
+      "base": 0.014059536377611013,
+      "response": -0.0002610866972050628,
+      "mc_se": 4.0887072118060214e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "delivered",
+      "plus": 0.21458276860675474,
+      "minus": 0.21538080555948763,
+      "base": 0.21498178708312118,
+      "response": -0.00039901847636646375,
+      "mc_se": 2.720015181034259e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "ds",
+      "plus": 0.12882621795522342,
+      "minus": 0.1293087961657731,
+      "base": 0.12906750706049824,
+      "response": -0.00024128910527482575,
+      "mc_se": 2.7200151810409617e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "j",
+      "plus": 0.01895827648518731,
+      "minus": 0.019125810026362537,
+      "base": 0.019042043255774924,
+      "response": -8.37667705876128e-05,
+      "mc_se": 2.2418568912659707e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "capacity",
+      "plus": 0.6751053856407756,
+      "minus": 0.6751053856407756,
+      "base": 0.6751053856407756,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "fee",
+      "plus": 0.4647764041423906,
+      "minus": 0.4642122797396395,
+      "base": 0.464494341941015,
+      "response": 0.00028206220137552,
+      "mc_se": 4.169983612916042e-07
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "consumption_i",
+      "plus": 0.0029891038150787596,
+      "minus": 0.0030044164185639797,
+      "base": 0.0029967601168213696,
+      "response": -7.656301742610034e-06,
+      "mc_se": 7.597206120616686e-09
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "consumption_d",
+      "plus": 0.07220981436513177,
+      "minus": 0.07221485263528386,
+      "base": 0.07221233350020781,
+      "response": -2.5191350760474414e-06,
+      "mc_se": 2.025604433613325e-08
+    },
+    {
+      "shock": "material",
+      "month": 1,
+      "variable": "mix_cost",
+      "plus": 6.5144901998881226e-09,
+      "minus": 1.1355424135102474e-08,
+      "base": 8.934957167495299e-09,
+      "response": -2.4204669676071757e-09,
+      "mc_se": 1.7942442586390753e-09
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "spot",
+      "plus": 0.5649343122492905,
+      "minus": 0.5632486405676811,
+      "base": 0.5640914764084858,
+      "response": 0.0008428358408046725,
+      "mc_se": 2.94597147831227e-06
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "forward",
+      "plus": 0.5648650563051039,
+      "minus": 0.5634623801950932,
+      "base": 0.5641637182500985,
+      "response": 0.0007013380550052566,
+      "mc_se": 2.3412250576658355e-06
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "q",
+      "plus": 0.21479600235648494,
+      "minus": 0.21556391210493264,
+      "base": 0.2151799572307088,
+      "response": -0.00038395487422386663,
+      "mc_se": 1.0546053630930441e-06
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "own",
+      "plus": 0.17185244639618802,
+      "minus": 0.17247275616438243,
+      "base": 0.1721626012802852,
+      "response": -0.00031015488409720775,
+      "mc_se": 9.780050132732544e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "toll",
+      "plus": 0.042943555960296906,
+      "minus": 0.04309115594055022,
+      "base": 0.043017355950423566,
+      "response": -7.379999012666039e-05,
+      "mc_se": 8.918009910303001e-08
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "planned",
+      "plus": 0.21471552072544658,
+      "minus": 0.21524211201860732,
+      "base": 0.21497881637202695,
+      "response": -0.00026329564658036844,
+      "mc_se": 6.57018947190112e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "c",
+      "plus": 0.08577873551728629,
+      "minus": 0.08601046809289489,
+      "base": 0.08589460180509059,
+      "response": -0.00011586628780431039,
+      "mc_se": 2.2076723142070228e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "due",
+      "plus": 0.08588711192059381,
+      "minus": 0.08618231188110044,
+      "base": 0.08603471190084713,
+      "response": -0.00014759998025332078,
+      "mc_se": 1.7836019820606003e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "open_book",
+      "plus": 0.10726586183264762,
+      "minus": 0.10756094342373809,
+      "base": 0.10741340262819285,
+      "response": -0.00014754079554523541,
+      "mc_se": 2.6333015287841815e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "inv",
+      "plus": 0.013836942174927657,
+      "minus": 0.014393069659245437,
+      "base": 0.014115005917086547,
+      "response": -0.0002780637421588898,
+      "mc_se": 9.416963765919879e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "delivered",
+      "plus": 0.21461952536515916,
+      "minus": 0.21534825928975515,
+      "base": 0.21498389232745715,
+      "response": -0.00036436696229798747,
+      "mc_se": 5.037034032359602e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "ds",
+      "plus": 0.12873241344456537,
+      "minus": 0.1291659474086547,
+      "base": 0.12894918042661002,
+      "response": -0.00021676698204466625,
+      "mc_se": 3.5128848104233467e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "j",
+      "plus": 0.022728380243296178,
+      "minus": 0.02272995324454647,
+      "base": 0.022729166743921322,
+      "response": -7.865006251485569e-07,
+      "mc_se": 3.4975021666012894e-07
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "capacity",
+      "plus": 0.6751053856407756,
+      "minus": 0.6751053856407756,
+      "base": 0.6751053856407756,
+      "response": 0.0,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "fee",
+      "plus": 0.46442393290601325,
+      "minus": 0.4638480290107914,
+      "base": 0.46413598095840236,
+      "response": 0.00028795194761091145,
+      "mc_se": 1.1171590660018478e-06
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "consumption_i",
+      "plus": 0.002981981660289034,
+      "minus": 0.0029973435143901676,
+      "base": 0.0029896625873396007,
+      "response": -7.680927050566922e-06,
+      "mc_se": 9.53512022716073e-09
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "consumption_d",
+      "plus": 0.07219643073549284,
+      "minus": 0.07220204535342618,
+      "base": 0.07219923804445952,
+      "response": -2.8073089666674246e-06,
+      "mc_se": 2.7165899657133875e-08
+    },
+    {
+      "shock": "material",
+      "month": 2,
+      "variable": "mix_cost",
+      "plus": 7.570810458881518e-09,
+      "minus": 7.2911539412306125e-09,
+      "base": 7.430982200056065e-09,
+      "response": 1.398282588254532e-10,
+      "mc_se": 1.8905431394318583e-10
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "spot",
+      "plus": 0.5651113356032336,
+      "minus": 0.5637050136040476,
+      "base": 0.5644081746036406,
+      "response": 0.0007031609995930069,
+      "mc_se": 2.67447999684745e-06
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "forward",
+      "plus": 0.5652257154066491,
+      "minus": 0.5640895475719381,
+      "base": 0.5646576314892936,
+      "response": 0.0005680839173554282,
+      "mc_se": 1.957120932881862e-06
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "q",
+      "plus": 0.21449172138366143,
+      "minus": 0.21501968916344455,
+      "base": 0.21475570527355298,
+      "response": -0.00026398388989156557,
+      "mc_se": 8.008520892017718e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "own",
+      "plus": 0.1715811324069984,
+      "minus": 0.17199052596318737,
+      "base": 0.1717858291850929,
+      "response": -0.00020469677809448715,
+      "mc_se": 7.164544521663257e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "toll",
+      "plus": 0.04291058897666303,
+      "minus": 0.04302916320025719,
+      "base": 0.042969876088460104,
+      "response": -5.928711179707864e-05,
+      "mc_se": 1.0458530820966061e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "planned",
+      "plus": 0.21422951812479413,
+      "minus": 0.2146312845061162,
+      "base": 0.21443040131545515,
+      "response": -0.0002008831906610371,
+      "mc_se": 4.366832522297357e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "c",
+      "plus": 0.08566975529315628,
+      "minus": 0.08584870619680501,
+      "base": 0.08575923074498065,
+      "response": -8.94754518243621e-05,
+      "mc_se": 1.7291846110708288e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "due",
+      "plus": 0.08582117795332606,
+      "minus": 0.08605832640051438,
+      "base": 0.08593975217692021,
+      "response": -0.00011857422359415727,
+      "mc_se": 2.0917061641932122e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "open_book",
+      "plus": 0.10711443917247784,
+      "minus": 0.10735132322002873,
+      "base": 0.1072328811962533,
+      "response": -0.0001184420237754411,
+      "mc_se": 2.1832879719622773e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "inv",
+      "plus": 0.013745048733987542,
+      "minus": 0.014224716300153772,
+      "base": 0.013984882517070658,
+      "response": -0.00023983378308311485,
+      "mc_se": 1.0702779749003895e-06
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "delivered",
+      "plus": 0.21444524540285226,
+      "minus": 0.2150441118259438,
+      "base": 0.21474467861439803,
+      "response": -0.00029943321154575486,
+      "mc_se": 5.375555853460569e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "ds",
+      "plus": 0.1286240674495262,
+      "minus": 0.12898578542542938,
+      "base": 0.1288049264374778,
+      "response": -0.00018085898795159542,
+      "mc_se": 3.356283762896241e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "j",
+      "plus": 0.02469395312934587,
+      "minus": 0.024712551857313404,
+      "base": 0.024703252493329636,
+      "response": -9.299363983768683e-06,
+      "mc_se": 3.266721361047943e-07
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "capacity",
+      "plus": 0.6749114489274698,
+      "minus": 0.6751793818687865,
+      "base": 0.6750454153981281,
+      "response": -0.00013396647065835876,
+      "mc_se": 0.0
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "fee",
+      "plus": 0.46430225421875226,
+      "minus": 0.4637770707130347,
+      "base": 0.46403966246589345,
+      "response": 0.00026259175285880086,
+      "mc_se": 1.1520430088001087e-06
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "consumption_i",
+      "plus": 0.0029692906719509986,
+      "minus": 0.0029845843970540973,
+      "base": 0.002976937534502548,
+      "response": -7.646862551549446e-06,
+      "mc_se": 1.1507600680763845e-08
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "consumption_d",
+      "plus": 0.07218655134062742,
+      "minus": 0.07219058174242739,
+      "base": 0.0721885665415274,
+      "response": -2.0152008999903964e-06,
+      "mc_se": 3.2740861201390706e-08
+    },
+    {
+      "shock": "material",
+      "month": 3,
+      "variable": "mix_cost",
+      "plus": 1.673003962204778e-08,
+      "minus": 1.817125873640243e-08,
+      "base": 1.7450649179225103e-08,
+      "response": -7.206095571773264e-10,
+      "mc_se": 5.049779657427583e-10
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "spot",
+      "plus": 0.5645648204971253,
+      "minus": 0.563431356054735,
+      "base": 0.5639980882759301,
+      "response": 0.0005667322211951563,
+      "mc_se": 2.5481903827353966e-06
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "forward",
+      "plus": 0.5644270106324702,
+      "minus": 0.5635203203623351,
+      "base": 0.5639736654974027,
+      "response": 0.00045334513506759683,
+      "mc_se": 1.8258791952007197e-06
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "q",
+      "plus": 0.21430004504425076,
+      "minus": 0.21470080112557893,
+      "base": 0.21450042308491485,
+      "response": -0.00020037804066409207,
+      "mc_se": 5.844851098240445e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "own",
+      "plus": 0.17145154486965636,
+      "minus": 0.1717562277901652,
+      "base": 0.17160388632991078,
+      "response": -0.0001523414602544156,
+      "mc_se": 5.22406928859012e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "toll",
+      "plus": 0.04284850017459439,
+      "minus": 0.042944573335413745,
+      "base": 0.04289653675500407,
+      "response": -4.8036580409674965e-05,
+      "mc_se": 8.790013192045281e-08
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "planned",
+      "plus": 0.21445590943226758,
+      "minus": 0.21477260139442508,
+      "base": 0.21461425541334633,
+      "response": -0.00015834598107875367,
+      "mc_se": 3.3469117327358366e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "c",
+      "plus": 0.08575382271453068,
+      "minus": 0.08589801867022573,
+      "base": 0.08582592069237821,
+      "response": -7.209797784753181e-05,
+      "mc_se": 1.4273570703743717e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "due",
+      "plus": 0.08569700034918878,
+      "minus": 0.08588914667082749,
+      "base": 0.08579307351000814,
+      "response": -9.607316081934993e-05,
+      "mc_se": 1.7580026384090562e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "open_book",
+      "plus": 0.10717126153781975,
+      "minus": 0.10736019521942698,
+      "base": 0.10726572837862336,
+      "response": -9.446684080362255e-05,
+      "mc_se": 1.8077010921562997e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "inv",
+      "plus": 0.013669225606200538,
+      "minus": 0.014061067487960183,
+      "base": 0.01386514654708036,
+      "response": -0.00019592094087982157,
+      "mc_se": 1.0223425286107536e-06
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "delivered",
+      "plus": 0.21423841768469787,
+      "minus": 0.214722202774771,
+      "base": 0.21448031022973443,
+      "response": -0.0002418925450365537,
+      "mc_se": 4.614865120598133e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "ds",
+      "plus": 0.1285414173355091,
+      "minus": 0.12883305610394352,
+      "base": 0.12868723671972632,
+      "response": -0.00014581938421720075,
+      "mc_se": 2.953757503364381e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "j",
+      "plus": 0.02228471877895833,
+      "minus": 0.02226083696116092,
+      "base": 0.022272777870059626,
+      "response": 1.194090889870288e-05,
+      "mc_se": 5.175180389392931e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "capacity",
+      "plus": 0.6739801874592162,
+      "minus": 0.6745176130248824,
+      "base": 0.6742489002420493,
+      "response": -0.00026871278283307,
+      "mc_se": 1.0088356010804358e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "fee",
+      "plus": 0.46441821532371863,
+      "minus": 0.4639574891141788,
+      "base": 0.4641878522189487,
+      "response": 0.00023036310476994871,
+      "mc_se": 9.900272697744718e-07
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "consumption_i",
+      "plus": 0.0029708856468854874,
+      "minus": 0.0029861308379828867,
+      "base": 0.002978508242434187,
+      "response": -7.622595548699781e-06,
+      "mc_se": 1.1703534724160613e-08
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "consumption_d",
+      "plus": 0.07220287801496214,
+      "minus": 0.07220532538712307,
+      "base": 0.0722041017010426,
+      "response": -1.2236860804622565e-06,
+      "mc_se": 3.251009903230629e-08
+    },
+    {
+      "shock": "material",
+      "month": 4,
+      "variable": "mix_cost",
+      "plus": 1.6023802918990932e-08,
+      "minus": 1.6960380959231034e-08,
+      "base": 1.6492091939110983e-08,
+      "response": -4.682890201200515e-10,
+      "mc_se": 5.352770115387329e-10
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "spot",
+      "plus": 0.5644123424203613,
+      "minus": 0.5635041196691851,
+      "base": 0.5639582310447733,
+      "response": 0.00045411137558813014,
+      "mc_se": 1.8144201638685748e-06
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "forward",
+      "plus": 0.5641282272654945,
+      "minus": 0.5634052135700427,
+      "base": 0.5637667204177685,
+      "response": 0.00036150684772596337,
+      "mc_se": 1.2487271768745275e-06
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "q",
+      "plus": 0.21427507263517503,
+      "minus": 0.21459194440496238,
+      "base": 0.2144335085200687,
+      "response": -0.00015843588489367847,
+      "mc_se": 2.752838392823845e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "own",
+      "plus": 0.17140866970558147,
+      "minus": 0.1716490991290271,
+      "base": 0.1715288844173043,
+      "response": -0.00012021471172280786,
+      "mc_se": 2.449746875466237e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "toll",
+      "plus": 0.04286640292959354,
+      "minus": 0.042942845275935275,
+      "base": 0.04290462410276441,
+      "response": -3.822117317086931e-05,
+      "mc_se": 7.272473154231056e-08
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "planned",
+      "plus": 0.21430860462494825,
+      "minus": 0.2145566940985567,
+      "base": 0.2144326493617525,
+      "response": -0.00012404473680422204,
+      "mc_se": 2.2620269466866298e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "c",
+      "plus": 0.08564193139396224,
+      "minus": 0.08575629174374103,
+      "base": 0.08569911156885163,
+      "response": -5.718017488938812e-05,
+      "mc_se": 1.031407490607458e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "due",
+      "plus": 0.08573280585918708,
+      "minus": 0.08588569055187055,
+      "base": 0.08580924820552882,
+      "response": -7.644234634173862e-05,
+      "mc_se": 1.454494630846211e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "open_book",
+      "plus": 0.10708038707259493,
+      "minus": 0.10723079641129746,
+      "base": 0.1071555917419462,
+      "response": -7.520466935127161e-05,
+      "mc_se": 1.3257802877466076e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "inv",
+      "plus": 0.013745466126491045,
+      "minus": 0.014064515893731972,
+      "base": 0.013904991010111507,
+      "response": -0.0001595248836204641,
+      "mc_se": 7.946832845067375e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "delivered",
+      "plus": 0.21406213985882253,
+      "minus": 0.21444788532431097,
+      "base": 0.21425501259156676,
+      "response": -0.00019287273274423786,
+      "mc_se": 3.8063336323099394e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "ds",
+      "plus": 0.12832933399963542,
+      "minus": 0.1285621947724404,
+      "base": 0.12844576438603791,
+      "response": -0.0001164303864025001,
+      "mc_se": 2.394533303452033e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "j",
+      "plus": 0.01955214664598149,
+      "minus": 0.01948772622732046,
+      "base": 0.019519936436650974,
+      "response": 3.221020933051366e-05,
+      "mc_se": 3.8836674578637324e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "capacity",
+      "plus": 0.6742420366464652,
+      "minus": 0.6749329685349462,
+      "base": 0.6745875025907058,
+      "response": -0.0003454659442405257,
+      "mc_se": 2.592790180368683e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "fee",
+      "plus": 0.46412175135657685,
+      "minus": 0.4637222930361704,
+      "base": 0.46392202219637363,
+      "response": 0.0001997291602032214,
+      "mc_se": 8.03540515899206e-07
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "consumption_i",
+      "plus": 0.0029703053264067006,
+      "minus": 0.0029854999891000596,
+      "base": 0.00297790265775338,
+      "response": -7.597331346679575e-06,
+      "mc_se": 1.1992320041703035e-08
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "consumption_d",
+      "plus": 0.07221578816845331,
+      "minus": 0.0722168738714782,
+      "base": 0.07221633101996575,
+      "response": -5.428515124352926e-07,
+      "mc_se": 3.03822838329934e-08
+    },
+    {
+      "shock": "material",
+      "month": 5,
+      "variable": "mix_cost",
+      "plus": 1.7094632918306743e-08,
+      "minus": 1.8604816073326128e-08,
+      "base": 1.7849724495816436e-08,
+      "response": -7.550915775096915e-10,
+      "mc_se": 5.328370836078959e-10
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "spot",
+      "plus": 0.5643607482651776,
+      "minus": 0.5636369086814326,
+      "base": 0.5639988284733051,
+      "response": 0.0003619197918725073,
+      "mc_se": 1.4853284993210576e-06
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "forward",
+      "plus": 0.5640861523356584,
+      "minus": 0.5635122344780199,
+      "base": 0.5637991934068391,
+      "response": 0.0002869589288192684,
+      "mc_se": 1.0784096421921644e-06
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "q",
+      "plus": 0.2142343891532812,
+      "minus": 0.21448270523247462,
+      "base": 0.2143585471928779,
+      "response": -0.00012415803959670534,
+      "mc_se": 1.906151651459074e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "own",
+      "plus": 0.17139943704122904,
+      "minus": 0.17158684349479353,
+      "base": 0.17149314026801127,
+      "response": -9.370322678224109e-05,
+      "mc_se": 1.8097744368050708e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "toll",
+      "plus": 0.042834952112052176,
+      "minus": 0.042895861737681104,
+      "base": 0.042865406924866636,
+      "response": -3.0454812814462726e-05,
+      "mc_se": 5.363396380970284e-08
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "planned",
+      "plus": 0.21457759864004539,
+      "minus": 0.21477278585655496,
+      "base": 0.21467519224830017,
+      "response": -9.759360825479287e-05,
+      "mc_se": 1.146471985190756e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "c",
+      "plus": 0.08575477883305771,
+      "minus": 0.08584560584921958,
+      "base": 0.08580019234113864,
+      "response": -4.541350808093562e-05,
+      "mc_se": 7.483323656353583e-08
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "due",
+      "plus": 0.08566990422410435,
+      "minus": 0.08579172347536221,
+      "base": 0.08573081384973327,
+      "response": -6.090962562892545e-05,
+      "mc_se": 1.0726792761940569e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "open_book",
+      "plus": 0.10716526168154827,
+      "minus": 0.10728467878515484,
+      "base": 0.10722497023335156,
+      "response": -5.9708551803283084e-05,
+      "mc_se": 9.91522155823829e-08
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "inv",
+      "plus": 0.013736931173458408,
+      "minus": 0.013993499694276762,
+      "base": 0.013865215433867584,
+      "response": -0.0001282842604091775,
+      "mc_se": 5.861740537377218e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "delivered",
+      "plus": 0.21410546944504893,
+      "minus": 0.2144130762729925,
+      "base": 0.21425927285902072,
+      "response": -0.0001538034139717927,
+      "mc_se": 2.866635471178632e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "ds",
+      "plus": 0.12843556522094457,
+      "minus": 0.12862135279763032,
+      "base": 0.12852845900928744,
+      "response": -9.289378834286682e-05,
+      "mc_se": 1.825893953533782e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "j",
+      "plus": 0.02004391653437338,
+      "minus": 0.019976933860130865,
+      "base": 0.020010425197252123,
+      "response": 3.34913371212585e-05,
+      "mc_se": 4.0734719553343223e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "capacity",
+      "plus": 0.6764109080168584,
+      "minus": 0.6771215418719734,
+      "base": 0.676766224944416,
+      "response": -0.00035531692755743846,
+      "mc_se": 4.621729965246758e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "fee",
+      "plus": 0.4638525412101209,
+      "minus": 0.4635147373842138,
+      "base": 0.4636836392971673,
+      "response": 0.0001689019129535365,
+      "mc_se": 6.368475289209674e-07
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "consumption_i",
+      "plus": 0.002968278908445838,
+      "minus": 0.0029834198339439193,
+      "base": 0.0029758493711948787,
+      "response": -7.570462749040648e-06,
+      "mc_se": 1.2632012896488977e-08
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "consumption_d",
+      "plus": 0.07220942360164326,
+      "minus": 0.07220930748656804,
+      "base": 0.07220936554410565,
+      "response": 5.805753761339155e-08,
+      "mc_se": 2.9574773702225907e-08
+    },
+    {
+      "shock": "material",
+      "month": 6,
+      "variable": "mix_cost",
+      "plus": 1.4441431291358706e-08,
+      "minus": 1.5027642487538227e-08,
+      "base": 1.4734536889448466e-08,
+      "response": -2.931055980897614e-10,
+      "mc_se": 4.600372952502727e-10
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "spot",
+      "plus": 0.5637086514207608,
+      "minus": 0.5631351658765871,
+      "base": 0.5634219086486739,
+      "response": 0.0002867427720868593,
+      "mc_se": 1.2471041832733567e-06
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "forward",
+      "plus": 0.5635323696687486,
+      "minus": 0.5630794430232333,
+      "base": 0.563305906345991,
+      "response": 0.0002264633227576779,
+      "mc_se": 9.457471369960148e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "q",
+      "plus": 0.21458832549834153,
+      "minus": 0.21478324624235906,
+      "base": 0.2146857858703503,
+      "response": -9.746037200877682e-05,
+      "mc_se": 1.3051532470441447e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "own",
+      "plus": 0.17172504201169964,
+      "minus": 0.17187160758093412,
+      "base": 0.17179832479631688,
+      "response": -7.328278461725141e-05,
+      "mc_se": 1.0758177527434798e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "toll",
+      "plus": 0.04286328348664192,
+      "minus": 0.04291163866142497,
+      "base": 0.04288746107403345,
+      "response": -2.4177587391524102e-05,
+      "mc_se": 4.0278989153496286e-08
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "planned",
+      "plus": 0.21475530326581718,
+      "minus": 0.2149087869803141,
+      "base": 0.21483204512306564,
+      "response": -7.674185724846315e-05,
+      "mc_se": 1.3884425851009264e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "c",
+      "plus": 0.08577058037752107,
+      "minus": 0.08584220907191015,
+      "base": 0.0858063947247156,
+      "response": -3.581434719454341e-05,
+      "mc_se": 7.473007685742209e-08
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "due",
+      "plus": 0.08572656697328385,
+      "minus": 0.08582327732284994,
+      "base": 0.0857749221480669,
+      "response": -4.8355174783048203e-05,
+      "mc_se": 8.055797830699257e-08
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "open_book",
+      "plus": 0.1072092750857855,
+      "minus": 0.10730361053421505,
+      "base": 0.10725644281000027,
+      "response": -4.716772421477656e-05,
+      "mc_se": 9.190282137712518e-08
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "inv",
+      "plus": 0.013974282379541313,
+      "minus": 0.014179016805364715,
+      "base": 0.014076649592453014,
+      "response": -0.00010236721291170055,
+      "mc_se": 4.603580461789009e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "delivered",
+      "plus": 0.21421360498052405,
+      "minus": 0.21445779413432836,
+      "base": 0.2143356995574262,
+      "response": -0.00012209457690216113,
+      "mc_se": 2.38311516139617e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "ds",
+      "plus": 0.1284870380072402,
+      "minus": 0.12863451681147842,
+      "base": 0.1285607774093593,
+      "response": -7.37394021191112e-05,
+      "mc_se": 1.5931853595610073e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "j",
+      "plus": 0.01959171386710251,
+      "minus": 0.01952870344931895,
+      "base": 0.01956020865821073,
+      "response": 3.1505208891780586e-05,
+      "mc_se": 2.9618362371087347e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "capacity",
+      "plus": 0.6788073279084803,
+      "minus": 0.6794925062054531,
+      "base": 0.6791499170569667,
+      "response": -0.0003425891484864253,
+      "mc_se": 7.660978571205669e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "fee",
+      "plus": 0.4634762775896185,
+      "minus": 0.46319380440385416,
+      "base": 0.46333504099673634,
+      "response": 0.00014123659288214213,
+      "mc_se": 5.802650577899447e-07
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "consumption_i",
+      "plus": 0.0029714985897181683,
+      "minus": 0.0029865992853901355,
+      "base": 0.002979048937554152,
+      "response": -7.550347835983345e-06,
+      "mc_se": 1.3711401394160547e-08
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "consumption_d",
+      "plus": 0.07221144269003406,
+      "minus": 0.0722103120995164,
+      "base": 0.07221087739477522,
+      "response": 5.652952588348567e-07,
+      "mc_se": 3.098431960048313e-08
+    },
+    {
+      "shock": "material",
+      "month": 7,
+      "variable": "mix_cost",
+      "plus": 1.7806165882400097e-08,
+      "minus": 1.724304458460366e-08,
+      "base": 1.752460523350188e-08,
+      "response": 2.8156064889821766e-10,
+      "mc_se": 4.0148660462821256e-10
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "spot",
+      "plus": 0.5642068309731192,
+      "minus": 0.5637532454650878,
+      "base": 0.5639800382191035,
+      "response": 0.0002267927540157283,
+      "mc_se": 9.59985772097522e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "forward",
+      "plus": 0.5641030635909048,
+      "minus": 0.5637457868431928,
+      "base": 0.5639244252170488,
+      "response": 0.0001786383738559376,
+      "mc_se": 7.065557416652408e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "q",
+      "plus": 0.2147761437566295,
+      "minus": 0.21492984194441433,
+      "base": 0.21485299285052192,
+      "response": -7.684909389240723e-05,
+      "mc_se": 1.3401553643725348e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "own",
+      "plus": 0.17189282876092687,
+      "minus": 0.17200831281129556,
+      "base": 0.1719505707861112,
+      "response": -5.7742025184335036e-05,
+      "mc_se": 1.0692440775941269e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "toll",
+      "plus": 0.042883314995702616,
+      "minus": 0.04292152913311876,
+      "base": 0.04290242206441069,
+      "response": -1.9107068708070678e-05,
+      "mc_se": 3.6657151648597454e-08
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "planned",
+      "plus": 0.21488325514377804,
+      "minus": 0.21500376527363407,
+      "base": 0.21494351020870606,
+      "response": -6.025506492803815e-05,
+      "mc_se": 1.2653808987068838e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "c",
+      "plus": 0.08589150878507457,
+      "minus": 0.08594802267487803,
+      "base": 0.0859197657299763,
+      "response": -2.8256944901729718e-05,
+      "mc_se": 6.015300793900518e-08
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "due",
+      "plus": 0.08576662999140523,
+      "minus": 0.08584305826623752,
+      "base": 0.08580484412882138,
+      "response": -3.8214137416141356e-05,
+      "mc_se": 7.331430329719491e-08
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "open_book",
+      "plus": 0.10733415387945483,
+      "minus": 0.10740857494285556,
+      "base": 0.10737136441115519,
+      "response": -3.7210531700365354e-05,
+      "mc_se": 7.752428434336851e-08
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "inv",
+      "plus": 0.014132077918795078,
+      "minus": 0.014295275560501131,
+      "base": 0.014213676739648105,
+      "response": -8.15988208530264e-05,
+      "mc_se": 3.6755875213556933e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "delivered",
+      "plus": 0.21447860539358032,
+      "minus": 0.21467179302122427,
+      "base": 0.2145751992074023,
+      "response": -9.659381382196627e-05,
+      "mc_se": 1.9837959813555233e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "ds",
+      "plus": 0.1287119754021751,
+      "minus": 0.12882873475498674,
+      "base": 0.12877035507858092,
+      "response": -5.8379676405825344e-05,
+      "mc_se": 1.2614672509646994e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "j",
+      "plus": 0.018292977879756638,
+      "minus": 0.01823288555106703,
+      "base": 0.018262931715411834,
+      "response": 3.004616434480403e-05,
+      "mc_se": 1.9426115341095346e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "capacity",
+      "plus": 0.6794541441872542,
+      "minus": 0.6800851699784072,
+      "base": 0.6797696570828307,
+      "response": -0.00031551289557643983,
+      "mc_se": 1.0841331516596553e-06
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "fee",
+      "plus": 0.46359039891264786,
+      "minus": 0.46335695871928717,
+      "base": 0.4634736788159675,
+      "response": 0.00011672009668030683,
+      "mc_se": 5.58034438650105e-07
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "consumption_i",
+      "plus": 0.002974496402820738,
+      "minus": 0.002989558792058362,
+      "base": 0.00298202759743955,
+      "response": -7.531194618812066e-06,
+      "mc_se": 1.3810546239707893e-08
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "consumption_d",
+      "plus": 0.07221107329038216,
+      "minus": 0.07220916457487267,
+      "base": 0.07221011893262741,
+      "response": 9.543577547473266e-07,
+      "mc_se": 2.70388645757754e-08
+    },
+    {
+      "shock": "material",
+      "month": 8,
+      "variable": "mix_cost",
+      "plus": 2.8084185983805235e-08,
+      "minus": 2.7288468624253663e-08,
+      "base": 2.768632730402945e-08,
+      "response": 3.9785867977578424e-10,
+      "mc_se": 3.3737996775433967e-10
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "spot",
+      "plus": 0.5642414601199439,
+      "minus": 0.5638844800209182,
+      "base": 0.564062970070431,
+      "response": 0.00017849004951287287,
+      "mc_se": 7.924800377847927e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "forward",
+      "plus": 0.5641179764730043,
+      "minus": 0.5638377163714259,
+      "base": 0.5639778464222152,
+      "response": 0.00014013005078918409,
+      "mc_se": 5.691665202895134e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "q",
+      "plus": 0.21510365034912435,
+      "minus": 0.21522406887219636,
+      "base": 0.21516385961066037,
+      "response": -6.0209261536017106e-05,
+      "mc_se": 1.4911417673872546e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "own",
+      "plus": 0.1721730120075312,
+      "minus": 0.17226328423512835,
+      "base": 0.1722181481213298,
+      "response": -4.5136113798549884e-05,
+      "mc_se": 1.253472674761072e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "toll",
+      "plus": 0.042930638341593094,
+      "minus": 0.042960784637068025,
+      "base": 0.04294571148933056,
+      "response": -1.5073147737466354e-05,
+      "mc_se": 3.129026629827335e-08
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "planned",
+      "plus": 0.21534330394417134,
+      "minus": 0.21543726070781477,
+      "base": 0.21539028232599305,
+      "response": -4.697838182171274e-05,
+      "mc_se": 1.287198310405376e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "c",
+      "plus": 0.08606290449913076,
+      "minus": 0.08610727493912476,
+      "base": 0.08608508971912776,
+      "response": -2.2185219996999003e-05,
+      "mc_se": 4.8169602730251316e-08
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "due",
+      "plus": 0.08586127668318619,
+      "minus": 0.08592156927413605,
+      "base": 0.08589142297866112,
+      "response": -3.0146295474932708e-05,
+      "mc_se": 6.25805325965467e-08
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "open_book",
+      "plus": 0.1075357816953994,
+      "minus": 0.10759428060784426,
+      "base": 0.10756503115162183,
+      "response": -2.9249456222431216e-05,
+      "mc_se": 6.250169965666927e-08
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "inv",
+      "plus": 0.014248463575178368,
+      "minus": 0.014378015372678547,
+      "base": 0.014313239473928457,
+      "response": -6.477589875008877e-05,
+      "mc_se": 3.022516810499774e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "delivered",
+      "plus": 0.2148459439135531,
+      "minus": 0.21499837630441396,
+      "base": 0.21492216010898352,
+      "response": -7.621619543042406e-05,
+      "mc_se": 1.531320448196154e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "ds",
+      "plus": 0.1289846672303669,
+      "minus": 0.1290768070302779,
+      "base": 0.1290307371303224,
+      "response": -4.606989995549482e-05,
+      "mc_se": 9.202702127914702e-08
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "j",
+      "plus": 0.017567918856464228,
+      "minus": 0.017513854370851102,
+      "base": 0.017540886613657665,
+      "response": 2.703224280656215e-05,
+      "mc_se": 2.737319372541619e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "capacity",
+      "plus": 0.6789217744682396,
+      "minus": 0.6794773624696403,
+      "base": 0.67919956846894,
+      "response": -0.00027779400070030574,
+      "mc_se": 1.40169337425651e-06
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "fee",
+      "plus": 0.46394676919911315,
+      "minus": 0.4637555498802452,
+      "base": 0.46385115953967915,
+      "response": 9.560965943398135e-05,
+      "mc_se": 4.78342838011081e-07
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "consumption_i",
+      "plus": 0.002984423880122956,
+      "minus": 0.00299945586811622,
+      "base": 0.002991939874119588,
+      "response": -7.5159939966319776e-06,
+      "mc_se": 1.3772919973213122e-08
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "consumption_d",
+      "plus": 0.07221376350827555,
+      "minus": 0.07221121554320747,
+      "base": 0.07221248952574151,
+      "response": 1.2739825340467303e-06,
+      "mc_se": 2.5426047957455134e-08
+    },
+    {
+      "shock": "material",
+      "month": 9,
+      "variable": "mix_cost",
+      "plus": 2.5057894700817476e-08,
+      "minus": 2.414057391501696e-08,
+      "base": 2.4599234307917218e-08,
+      "response": 4.586603929002573e-10,
+      "mc_se": 2.381528229863431e-10
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "spot",
+      "plus": 0.5638006328982964,
+      "minus": 0.5635203727541669,
+      "base": 0.5636605028262316,
+      "response": 0.00014013007206473485,
+      "mc_se": 5.995358016598412e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "forward",
+      "plus": 0.5639154591574564,
+      "minus": 0.5636961079688876,
+      "base": 0.563805783563172,
+      "response": 0.00010967559428447932,
+      "mc_se": 4.069077844246457e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "q",
+      "plus": 0.21528629980492972,
+      "minus": 0.21538014950172246,
+      "base": 0.2153332246533261,
+      "response": -4.692484839637252e-05,
+      "mc_se": 1.2126690104422717e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "own",
+      "plus": 0.17227627201962137,
+      "minus": 0.17234641856519095,
+      "base": 0.17231134529240616,
+      "response": -3.507327278478179e-05,
+      "mc_se": 1.047175641327572e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "toll",
+      "plus": 0.04301002778530836,
+      "minus": 0.04303373093653154,
+      "base": 0.043021879360919946,
+      "response": -1.1851575611590299e-05,
+      "mc_se": 2.5255325468444737e-08
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "planned",
+      "plus": 0.2149283810199093,
+      "minus": 0.21500141532791786,
+      "base": 0.21496489817391357,
+      "response": -3.651715400427788e-05,
+      "mc_se": 1.038505021983213e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "c",
+      "plus": 0.08584718158046113,
+      "minus": 0.08588186823354552,
+      "base": 0.08586452490700333,
+      "response": -1.734332654219732e-05,
+      "mc_se": 3.172376667835528e-08
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "due",
+      "plus": 0.08602005557061672,
+      "minus": 0.08606746187306308,
+      "base": 0.08604375872183989,
+      "response": -2.3703151223180598e-05,
+      "mc_se": 5.0510650936889474e-08
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "open_book",
+      "plus": 0.10736290770524382,
+      "minus": 0.10740868696832671,
+      "base": 0.10738579733678527,
+      "response": -2.2889631541448373e-05,
+      "mc_se": 4.279207999100205e-08
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "inv",
+      "plus": 0.014549537417292794,
+      "minus": 0.014651870864361583,
+      "base": 0.01460070414082719,
+      "response": -5.1166723534394295e-05,
+      "mc_se": 2.3923948952850813e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "delivered",
+      "plus": 0.2148427413270635,
+      "minus": 0.21496251385631265,
+      "base": 0.21490262759168807,
+      "response": -5.988626462456997e-05,
+      "mc_se": 1.2290482141673678e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "ds",
+      "plus": 0.1288226857564468,
+      "minus": 0.12889505198324958,
+      "base": 0.12885886886984818,
+      "response": -3.6183113401391104e-05,
+      "mc_se": 7.378160861887892e-08
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "j",
+      "plus": 0.01841306892837593,
+      "minus": 0.018367010611426614,
+      "base": 0.01839003976990127,
+      "response": 2.3029158474658132e-05,
+      "mc_se": 1.5936945489426788e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "capacity",
+      "plus": 0.6778546250936492,
+      "minus": 0.6783303275147162,
+      "base": 0.6780924763041827,
+      "response": -0.00023785121053351843,
+      "mc_se": 1.619685057207951e-06
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "fee",
+      "plus": 0.4637752766047295,
+      "minus": 0.4636201641863599,
+      "base": 0.4636977203955447,
+      "response": 7.755620918483037e-05,
+      "mc_se": 3.9551008835672557e-07
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "consumption_i",
+      "plus": 0.0029881366025375886,
+      "minus": 0.0030031432013298085,
+      "base": 0.0029956399019336983,
+      "response": -7.503299396110076e-06,
+      "mc_se": 1.3746876953602256e-08
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "consumption_d",
+      "plus": 0.07221352454077376,
+      "minus": 0.0722104458870922,
+      "base": 0.07221198521393299,
+      "response": 1.5393268407754186e-06,
+      "mc_se": 2.514941244696171e-08
+    },
+    {
+      "shock": "material",
+      "month": 10,
+      "variable": "mix_cost",
+      "plus": 1.088290983044511e-08,
+      "minus": 1.0671757798970637e-08,
+      "base": 1.0777333814707873e-08,
+      "response": 1.0557601573723616e-10,
+      "mc_se": 1.686256036695894e-10
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "spot",
+      "plus": 0.5636582792562299,
+      "minus": 0.5634392231645851,
+      "base": 0.5635487512104075,
+      "response": 0.00010952804582240946,
+      "mc_se": 3.8732587815837715e-07
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "forward",
+      "plus": 0.5639875163049001,
+      "minus": 0.5638164202222999,
+      "base": 0.5639019682636,
+      "response": 8.554804130007226e-05,
+      "mc_se": 2.600340251123353e-07
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "q",
+      "plus": 0.21508461871068965,
+      "minus": 0.21515757150389442,
+      "base": 0.21512109510729205,
+      "response": -3.647639660237217e-05,
+      "mc_se": 1.1774261180842642e-07
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "own",
+      "plus": 0.1721340625556254,
+      "minus": 0.17218846154892425,
+      "base": 0.17216126205227483,
+      "response": -2.7199496649419827e-05,
+      "mc_se": 1.0540357774900094e-07
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "toll",
+      "plus": 0.04295055615506427,
+      "minus": 0.042969109954970164,
+      "base": 0.042959833055017216,
+      "response": -9.276899952949521e-06,
+      "mc_se": 1.747088240944314e-08
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "planned",
+      "plus": 0.2149795954661065,
+      "minus": 0.2150364965871039,
+      "base": 0.2150080460266052,
+      "response": -2.845056049870058e-05,
+      "mc_se": 1.2008990627862137e-07
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "c",
+      "plus": 0.08596797217917743,
+      "minus": 0.0859950736321236,
+      "base": 0.0859815229056505,
+      "response": -1.3550726473085441e-05,
+      "mc_se": 3.289750582163211e-08
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "due",
+      "plus": 0.08590111231012854,
+      "minus": 0.08593821990994033,
+      "base": 0.08591966611003443,
+      "response": -1.8553799905899043e-05,
+      "mc_se": 3.494176481888628e-08
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "open_book",
+      "plus": 0.1074297675742927,
+      "minus": 0.10746554069050998,
+      "base": 0.10744765413240134,
+      "response": -1.7886558108635205e-05,
+      "mc_se": 4.0483706341594305e-08
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "inv",
+      "plus": 0.01460044347531398,
+      "minus": 0.014680853821729102,
+      "base": 0.014640648648521541,
+      "response": -4.020517320756117e-05,
+      "mc_se": 1.7458563134110685e-07
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "delivered",
+      "plus": 0.21488821727849555,
+      "minus": 0.21498206983788326,
+      "base": 0.2149351435581894,
+      "response": -4.692627969386364e-05,
+      "mc_se": 8.853946206851805e-08
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "ds",
+      "plus": 0.12898710496836702,
+      "minus": 0.12904384992794293,
+      "base": 0.12901547744815497,
+      "response": -2.8372479787964165e-05,
+      "mc_se": 5.428832574385283e-08
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "j",
+      "plus": 0.020666070902039476,
+      "minus": 0.02062763339471762,
+      "base": 0.020646852148378546,
+      "response": 1.921875366093042e-05,
+      "mc_se": 2.5563810107575823e-07
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "capacity",
+      "plus": 0.6761740774580498,
+      "minus": 0.676574470422098,
+      "base": 0.6763742739400739,
+      "response": -0.00020019648202410437,
+      "mc_se": 1.6671610769206036e-06
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "fee",
+      "plus": 0.46394918924605655,
+      "minus": 0.4638243698350034,
+      "base": 0.46388677954053,
+      "response": 6.24097055265671e-05,
+      "mc_se": 2.642257148905443e-07
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "consumption_i",
+      "plus": 0.002991259868394023,
+      "minus": 0.0030062463233014266,
+      "base": 0.0029987530958477246,
+      "response": -7.493227453701779e-06,
+      "mc_se": 1.4005309243065694e-08
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "consumption_d",
+      "plus": 0.0722013547011949,
+      "minus": 0.07219785736384748,
+      "base": 0.0721996060325212,
+      "response": 1.748668673712088e-06,
+      "mc_se": 2.3721290038596027e-08
+    },
+    {
+      "shock": "material",
+      "month": 11,
+      "variable": "mix_cost",
+      "plus": 2.2368414426770614e-08,
+      "minus": 2.1978952768442685e-08,
+      "base": 2.217368359760665e-08,
+      "response": 1.9473082916396373e-10,
+      "mc_se": 1.1673374164204694e-10
+    }
+  ],
+  "selected_pass": true,
+  "local_sha256": {
+    "paths.csv": "6028ad59478cb60882eff873262602a653e7f551984bc2edd0914aa4a2be50ff",
+    "paired.csv": "38a543138c1e2cef9253a2a63514c97fa706778df33da53fddce1a5a5d055719"
+  }
+}

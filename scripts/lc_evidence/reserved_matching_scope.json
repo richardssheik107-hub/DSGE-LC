@@ -1,0 +1,46 @@
+{
+  "base": "d6123cfb6619edefc4ca1288eb01f9099e616a17",
+  "source": "reserved_grid. Aggregate stock matching after the 46d checks and inspection of the primary no-orders bound. Exploratory, not prospective. No equations, kernel, historical series or formal parameters changed.",
+  "panel": [
+    "2023-07",
+    "2025-09"
+  ],
+  "calendar": [
+    "prior",
+    "nearest"
+  ],
+  "survival": 0.99,
+  "scales": [
+    "selected",
+    "no_order_cap",
+    "no_order_cap_zero_free"
+  ],
+  "stress": "Exact 27 aligned levels, and common central 25 levels with the output clock shifted minus one, zero or plus one month. No interpolation. For each compute minimum peak and cumulative one-way unmatched survey stocks, symmetric stock error, joint stock and output error, and the required free-stock peak on exact levels (unbounded orders guarantee a trivial feasible allocation to free inventory).",
+  "fixed_output_errors": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "profile": "Maximum voluntary share and new-order ratio from separate 69-month linear bounds in each design. Satisfying a bound is not a dynamic solution. Survey stock not mapped is excluded from both sides of the resource equation. Initial delivery before the first survey and after the last is unrestricted.",
+  "extension": "Alternative necessary test for longer delivery. Split each order among reservation dates p and due dates d, i<=p<d<=i+H. Physical delivery requires signed amount at d and e share prepared earlier. No ratio between tranches. Existing order ceiling and no ceiling. Endpoints have open shipment tails. No calibration or implied logistics estimates.",
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "advanced": [
+    0.5,
+    1
+  ],
+  "holiday_block": [
+    "2024-01",
+    "2024-02",
+    "2024-03"
+  ]
+}
