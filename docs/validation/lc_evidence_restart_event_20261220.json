@@ -1,0 +1,369 @@
+{
+  "plan": {
+    "event": "2023-06",
+    "cutoff": "2023-06-09 10:25",
+    "prior": "2023-05",
+    "selection": "Influential month already selected in 48h. No tuning, no price inputs.",
+    "plan": "One published national total only. No observed route-level forecast.",
+    "floors": {
+      "nonnegative": "0",
+      "daily": "30/31",
+      "monthly": "1"
+    },
+    "unit": "monthly tonnes",
+    "assumption": "Treat the later May route allocation as the forecast base for sensitivity only.",
+    "rate_note": "Rates rounded to integer percent, independent half-point rounding stress. No recycling rate. A ratio is not engineering capacity."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_restart_event_20261220.json": "d6080c4209e56266a8595954eec9fa7d48d84e376f1c839f13b6755c91a74d54",
+    "docs/validation/lc_evidence_plan_units_20261220.json": "0a6257ab3046cb2f785e0bc85611175f532c7e6fd561037da4be91c6e9005727",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "scripts/lc_evidence/restart_event.py": "4be84cc1976ec41e301fbc05d2be59e43c555063e2409e8ef82d97c00db6cedc"
+  },
+  "facts": {
+    "totals": [
+      33382,
+      41123
+    ],
+    "plan": 36982,
+    "q": [
+      [
+        11319,
+        8452,
+        7678,
+        5933
+      ],
+      [
+        12579,
+        10489,
+        9299,
+        8756
+      ]
+    ],
+    "rates": [
+      [
+        55,
+        37,
+        63
+      ],
+      [
+        61,
+        43,
+        76
+      ]
+    ],
+    "parallel": [
+      32500,
+      35500
+    ],
+    "recycling_nameplate": 2500
+  },
+  "results": {
+    "national": {
+      "prior": 33382,
+      "plan": 36982,
+      "actual": 41123,
+      "announced_change": 3600,
+      "change": 7741,
+      "surprise": 4141,
+      "pct_surprise": 11.197339246119734,
+      "parallel_change": 3000,
+      "annual_to_monthly_scale_only": 208.33333333333334
+    },
+    "routes": {
+      "sc": {
+        "may": 11319,
+        "june": 12579,
+        "change": 1260,
+        "share_of_change": 0.16276966800155018,
+        "rates": [
+          55,
+          61
+        ],
+        "operating": {
+          "load": 1236.0393442622953,
+          "residual": 23.960655737704826,
+          "load_bounds": [
+            1029.658253294617,
+            1442.7863056612216
+          ],
+          "residual_bounds": [
+            -182.7863056612216,
+            230.341746705383
+          ],
+          "monthly_constant_possible": true,
+          "daily_constant_possible": false,
+          "monthly_intensity_ratio": [
+            0.9848258593903193,
+            1.0194728530029593
+          ],
+          "daily_intensity_ratio": [
+            1.0176533880366632,
+            1.0534552814363913
+          ]
+        }
+      },
+      "mica": {
+        "may": 8452,
+        "june": 10489,
+        "change": 2037,
+        "share_of_change": 0.26314429660250616,
+        "rates": [
+          37,
+          43
+        ],
+        "operating": {
+          "load": 1417.087994971716,
+          "residual": 619.912005028284,
+          "load_bounds": [
+            1180.4666666666667,
+            1654.4082821602897
+          ],
+          "residual_bounds": [
+            382.5917178397103,
+            856.5333333333333
+          ],
+          "monthly_constant_possible": false,
+          "daily_constant_possible": false,
+          "monthly_intensity_ratio": [
+            1.0413056013403614,
+            1.0950070989115004
+          ],
+          "daily_intensity_ratio": [
+            1.0760157880517067,
+            1.1315073355418837
+          ]
+        }
+      },
+      "salt": {
+        "may": 7678,
+        "june": 9299,
+        "change": 1621,
+        "share_of_change": 0.20940446970675625,
+        "rates": [
+          63,
+          76
+        ],
+        "operating": {
+          "load": 1587.483813700919,
+          "residual": 33.51618629908121,
+          "load_bounds": [
+            1464.4736924440735,
+            1710.8248888888888
+          ],
+          "residual_bounds": [
+            -89.82488888888884,
+            156.52630755592645
+          ],
+          "monthly_constant_possible": true,
+          "daily_constant_possible": false,
+          "monthly_intensity_ratio": [
+            0.9894793204248792,
+            1.0186263668967326
+          ],
+          "daily_intensity_ratio": [
+            1.0224619644390418,
+            1.0525805791266236
+          ]
+        }
+      },
+      "recycle": {
+        "may": 5933,
+        "june": 8756,
+        "change": 2823,
+        "share_of_change": 0.36468156568918747,
+        "rates": null,
+        "operating": null
+      }
+    },
+    "cases": {
+      "nonnegative": {
+        "ore_floor_only": {
+          "min_other_net": -18927.0,
+          "implied_ore_forecast_if_other_on_target": 18927,
+          "may_ore_break_even": null,
+          "shift_to_break_even": null
+        },
+        "possible_singles": [
+          "sc",
+          "mica",
+          "salt",
+          "recycle"
+        ],
+        "sufficient_pairs": [
+          "sc+mica",
+          "sc+salt",
+          "sc+recycle",
+          "mica+salt",
+          "mica+recycle",
+          "salt+recycle"
+        ],
+        "net_ranges": {
+          "sc": [
+            -24403.0,
+            12579.0
+          ],
+          "mica": [
+            -26493.0,
+            10489.0
+          ],
+          "salt": [
+            -27683.0,
+            9299.0
+          ],
+          "recycle": [
+            -28226.0,
+            8756.0
+          ],
+          "sc+mica": [
+            -13914.0,
+            23068.0
+          ],
+          "sc+salt": [
+            -15104.0,
+            21878.0
+          ],
+          "sc+recycle": [
+            -15647.0,
+            21335.0
+          ],
+          "mica+salt": [
+            -17194.0,
+            19788.0
+          ],
+          "mica+recycle": [
+            -17737.0,
+            19245.0
+          ],
+          "salt+recycle": [
+            -18927.0,
+            18055.0
+          ]
+        }
+      },
+      "daily": {
+        "ore_floor_only": {
+          "min_other_net": 206.2258064516129,
+          "implied_ore_forecast_if_other_on_target": 18927,
+          "may_ore_break_even": 19557.9,
+          "shift_to_break_even": 213.1
+        },
+        "possible_singles": [],
+        "sufficient_pairs": [
+          "sc+recycle",
+          "mica+salt",
+          "mica+recycle",
+          "salt+recycle"
+        ],
+        "net_ranges": {
+          "sc": [
+            -3051.7096774193546,
+            1625.1290322580646
+          ],
+          "mica": [
+            -2367.1935483870966,
+            2309.6451612903224
+          ],
+          "salt": [
+            -2808.1612903225805,
+            1868.6774193548388
+          ],
+          "recycle": [
+            -1662.4516129032259,
+            3014.3870967741937
+          ],
+          "sc+mica": [
+            -742.0645161290323,
+            3934.7741935483873
+          ],
+          "sc+salt": [
+            -1183.032258064516,
+            3493.8064516129034
+          ],
+          "sc+recycle": [
+            -37.32258064516129,
+            4639.5161290322585
+          ],
+          "mica+salt": [
+            -498.51612903225805,
+            4178.322580645161
+          ],
+          "mica+recycle": [
+            647.1935483870968,
+            5324.032258064516
+          ],
+          "salt+recycle": [
+            206.2258064516129,
+            4883.064516129032
+          ]
+        }
+      },
+      "monthly": {
+        "ore_floor_only": {
+          "min_other_net": 844.0,
+          "implied_ore_forecast_if_other_on_target": 18927,
+          "may_ore_break_even": 18927.0,
+          "shift_to_break_even": 844.0
+        },
+        "possible_singles": [],
+        "sufficient_pairs": [
+          "mica+recycle",
+          "salt+recycle"
+        ],
+        "net_ranges": {
+          "sc": [
+            -2340.0,
+            1260.0
+          ],
+          "mica": [
+            -1563.0,
+            2037.0
+          ],
+          "salt": [
+            -1979.0,
+            1621.0
+          ],
+          "recycle": [
+            -777.0,
+            2823.0
+          ],
+          "sc+mica": [
+            -303.0,
+            3297.0
+          ],
+          "sc+salt": [
+            -719.0,
+            2881.0
+          ],
+          "sc+recycle": [
+            483.0,
+            4083.0
+          ],
+          "mica+salt": [
+            58.0,
+            3658.0
+          ],
+          "mica+recycle": [
+            1260.0,
+            4860.0
+          ],
+          "salt+recycle": [
+            844.0,
+            4444.0
+          ]
+        }
+      }
+    }
+  },
+  "table_sizes": {
+    "bounds.csv": 45,
+    "existence_only.csv": 31,
+    "sources.csv": 20
+  },
+  "local_sha256": {
+    "bounds.csv": "a4dcd90464f6c7f0e1e30c202ad0e0e181e222cb1129a237c5ec8a765928a1b7",
+    "existence_only.csv": "f4784d4cc8b3457574fd7d48f04378ab3cf2db94e7f595a6cb3c6b32a366b3ba",
+    "sources.csv": "d0ae4a3d4127b4a9c347b0a7b452023bad9f9ec318be093da7404d28e6db058e"
+  }
+}

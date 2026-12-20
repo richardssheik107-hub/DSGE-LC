@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 48j　企业交货与厂库实物核对（2026 年 12 月 20 日）
+
+[证据与边界](docs/48j_lc_enterprise_20261220.md) · [订单批次](docs/48e_lc_firm_orders.md) · [锂盐产销存](docs/48g_lc_firm_stock_clearance.md) · [2023 年 6 月复产](docs/48i_lc_restart_event.md)
+
 ## 48　重查排产预告、实际完工与库存口径（2026 年 12 月 20 日）
 
 [研究进度与复算入口](docs/48_lc_scheduling_20261220.md) · [当月改排](docs/48d_lc_early_schedule.md) · [版本与实物吨数](docs/48h_lc_plan_units.md) · [库存范围](docs/48b_lc_plant_coverage.md) · [原政策压力误差](docs/48c_lc_stress_channels.md)
