@@ -1,0 +1,1546 @@
+{
+  "plan": {
+    "seed": 202612205301,
+    "paths": 32,
+    "months": 69,
+    "level": 7,
+    "window": [
+      35,
+      63
+    ],
+    "cases": [
+      "R26",
+      "O114",
+      "R116"
+    ],
+    "kernel": 16,
+    "limit": 1e-08,
+    "settle": 1e-12,
+    "note": "Same random tapes, order and dates, model-specific stationary portfolios. Use original T6 levels, no denominator re-expansion, no numerical root corrections.",
+    "policy": "R7",
+    "reference": {
+      "limit": 1e-08,
+      "settlement": 1e-12,
+      "first_seed": 202612205301,
+      "paths": 32,
+      "horizon": 69,
+      "times": [
+        0,
+        34,
+        68
+      ],
+      "orders": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "kernel": 16,
+      "turns": [
+        34,
+        54
+      ],
+      "note": "Test current news without an interim revision. Upper running-cost and elasticity settings from the previous sign screen, unit project friction. Conditional scenario, not an independent selection or estimation. Old stress tapes plus fresh paths."
+    }
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "scripts/lc_evidence/operations_scope.json": "f5390e6eac2bcc700fabd9423ba901aaa74bcc02b28b2bee7c7666cd8bfa624e",
+    "scripts/lc_evidence/operations.py": "830e3b82e21292191a045812d57e1bbfdc493800603a4ba84906faae8c7328b4",
+    "scripts/lc_evidence/batch_scope.json": "3bd9f1da3d7852e18453cfeebf0f1445423735319370b2da27af62a9efab959f",
+    "scripts/lc_evidence/batch.py": "472e1f7ca5f58d87a6b93d471cf746d86aae02dc10a88842cdf554a526dbc226",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/batch_jets.py": "85bc96d61f351efac77f164fd5589c377662cd427c123c2e326d79610ee3f793",
+    "scripts/lc_evidence/reserved_scope.json": "178151ac7b359b0c4f2f7cb7271db3bff4403bd3b6f36ecf2407ed13d01d54a2",
+    "scripts/lc_evidence/reserved.py": "fc248eb39fb25d2aed437a7972629eed61e71f7c0037d4b881e73aa3b80ea208",
+    "scripts/lc_evidence/operations_audit.py": "f5c328d994ce502aca9718c4d2486e3c867fa40d3cca4618625426573f73f494",
+    "scripts/lc_evidence/batch_audit.py": "dbc28d070ac0fa31ba924b67539c0b30c549f4c4461e4657f03c3b21af4ea2e0",
+    "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+    "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+    "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+    "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+    "scripts/lc_evidence/structure_checks.py": "26dcb7a214c84537843085c3f704c4b45328e229d013bfaf334b6cb3c243437c",
+    "docs/validation/lc_evidence_dispatch_20261217.json": "edbc1dac18813d62e9c82b42530294bc13e12f2ac2de8d18eb6ff6bb6825ab9c",
+    "scripts/lc_evidence/dispatch_scope.json": "9ea38201aed8b76f6a7efaf22234ad2b3d5e11672a4db484311e552afddc9dae",
+    "scripts/lc_evidence/dispatch.py": "0460287f8c6ca16de27fa764a90d8328915fdc8e6ee3433080d3c225647108f9",
+    "scripts/lc_evidence/load_test.py": "c0cd97292e3a3105129d86b8878adfefe1420d92db6490cf93a3f9020c775c59",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+    "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+    "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+    "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+    "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+    "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+    "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+    "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+    "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+    "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+    "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+    "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+    "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+    "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+    "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+    "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+    "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+    "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+    "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+    "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+    "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+    "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+    "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+    "scripts/lc_evidence/observability_scope.json": "cbb03225a197fc61073f1c1c8315bf7c73c09376cfdb88684ca6f9e1b62873c6",
+    "scripts/lc_evidence/observability.py": "7b3d12b407c51c601d29c1326c7d1ac38bfb2c0664b78a7cf62567a2fab613ab",
+    "scripts/lc_evidence/wealth_projection.py": "e40592a471bd8ec859e10be9d423427f4d14b60822293d56af34fa7d5af528ed",
+    "scripts/lc_evidence/buffer.py": "faec3615baff1500574b25970a03e73dba6f789e0981758fce9bb2b9bbcecb32",
+    "scripts/lc_evidence/wealth_scope.json": "106e002a5dad67ebb9b847bc1c6a376742ca0647357ed73d102fd841882fb394",
+    "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+    "scripts/lc_evidence/wealth_paths.py": "32abe2d5907df3189545ff4e263d411a1f2c835ab578b5c6fc3844459e5d8734",
+    "scripts/lc_evidence/switch_nodes.py": "029de2c8bebe9a7f06a23bc0eb5d05881c40f3b1a3c889f370c97be8a1ab90c4",
+    "scripts/lc_evidence/switch_scope.json": "1656ce0e68d2b6501ffe9c89eba49b28f58938fbf89654f1af49c901c03be268",
+    "scripts/lc_evidence/switch_fit.py": "15e943ef0d8586d76b245c9fdd19e54e9c7fa6110df5eb5ae1e8d04ecd01a945",
+    "scripts/lc_evidence/wealth_burst.py": "4ef91b13eef41b63bf901adaaf7bcb616d8c75c05586d55ebdfa3904a6a4ba72",
+    "scripts/lc_evidence/switch_check.py": "c89f3d4b574802f0caa97b4b1225985589b1ad91ee276f3c5e0b6385d08699af",
+    "scripts/lc_evidence/switch_inherited.py": "dedd367c24edf6ea511e76f0764a14093f18204d98823fccb611a49a01669498",
+    "scripts/lc_evidence/wealth_cross.py": "447a6fcfc91e7c9bad726bd360905493a25a2ddfc6e330e1a671853b4221e157",
+    "scripts/lc_evidence/horizon_scope.json": "c0b18e5a6935eec3de66566540fe96ec03f0acc8afb7bdb33593ce3c0a77e9ad",
+    "scripts/lc_evidence/horizon.py": "a9da7c20ad3c5b46681c083f7806e6ef788796523e2e7b001dc6fd67cc0816e0",
+    "scripts/lc_evidence/wealth_run.py": "e7308910ef71b02241880a82b5b1fe3e0a0add52d21ac12b495128561080426c",
+    "scripts/lc_evidence/structure_run.py": "789309623fa69cc69f0594141789cd9eefa5ce268846f6515608a472b33bf59f",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+    "scripts/lc_evidence/region_nodes.py": "97026a3479936796e80288b2a82ea59e459ef66ff9e2760028cf4d2f582059a3",
+    "scripts/lc_evidence/region_fit.py": "e692533cd19b8b6da56f4f404060c705fc9c3babcd08bab65105489621102945",
+    "scripts/lc_evidence/region_compare.py": "500c923e536a2eebf1d4033be7279dc5fee5fa351a62b2b45818a4d26ca3e6bc",
+    "scripts/lc_evidence/region_scope.json": "cd692992495d09f1b8ec2b7a014992e5db58a04b450ad4023e215413ee02f0ae",
+    "scripts/lc_evidence/region_policy.py": "05e3818d802771089a83d54c50e3b76744e3b3d60d18210d6543ad47dc35e384",
+    "scripts/lc_evidence/region_paths.py": "399e140494cc42ea7a6a78115a698ab09afd37ad89be26f79b3f2284816eeefd",
+    "scripts/lc_evidence/region_audit.py": "5d181ea469d4366478741a1ce5c324f7d58375daa112df32ee8a5cadc5972226",
+    "docs/validation/lc_evidence_scale_cost_20261219.json": "3cf359307feb31650868034eade89b5fb9d711e68ac25349acf54b8a93b3e0db",
+    "docs/validation/lc_evidence_region_20261219.json": "a854c01e8f4805390c9e5cdff1b9f6ff5cb97aaa59e799054af39420a8ec2a22",
+    "scripts/lc_evidence/scale_paths.py": "e16763fd6240e4c7be7e8903084ed3461e85ebbe62a52112348d0d98f2785034",
+    "docs/validation/lc_evidence_scale_paths_20261219.json": "94cf7f88c6ffa7cdd751c693035e2fc1c23e0c75738a5561634b2effea427b3f",
+    "scripts/lc_evidence/price_output_scope.json": "5a5cbc00daac8eba8d3e6b12ecfab04bf2566342fd2e210a87eec2480bb0a2fa",
+    "scripts/lc_evidence/price_output.py": "b2801e275c2e17d0033ad191ec61c790001be6a5334f2e0af2ce510ed5663e39",
+    "docs/validation/lc_evidence_price_output_20261219.json": "c226ffdcd5fb5bd0d311648b0388cc6e94c32002c0dcace3d02d23abe06b9be0",
+    "scripts/lc_evidence/region_states_scope.json": "38ce29b02a638d21b33c497a70f9bcb1da3bb4305de4b106edbb01a8c35faedd",
+    "scripts/lc_evidence/region_states.py": "c0181a5dc45918bc0702d89a89e79fccb0d7e985bd0ef7c8c77fa56535d9bfb2",
+    "scripts/lc_evidence/region_effects.py": "d49a937b9ef2c3b9ad706f6830937c94f885f241d13bc7c2a68dea83a320f986",
+    "docs/validation/lc_evidence_region_effects_20261219.json": "0a73095db03cc57a67c3bf7c83107575ca30d53d2daf60a7c3bc6db85e91610d",
+    "docs/validation/lc_evidence_region_states_20261219.json": "8f5676d0098afdfb59f380e95958af68dd05179f6c9d409447b2ff686c1c17a1",
+    "scripts/lc_evidence/region_comparison.py": "50dbfea023966dfd657a1486e7ce77287572a26da865bbb23ff10ba224c46afe",
+    "docs/validation/lc_evidence_region_comparison_20261219.json": "c3805e67cbbd53708191f2d39bdaf4c0c258f90d0e846e123d04f8594f159d9f",
+    "scripts/lc_evidence/pq_scope.json": "78a0f04aae7ac90133c651d039fe7467671cb6a9dd77501ed976d8e7b68407af",
+    "scripts/lc_evidence/pq_replay.py": "3db020384fe020f0338c5f6801e1263a860c28c4c86cbb21bf68b030e81ce07b",
+    "scripts/lc_evidence/pq_grid.json": "3afdb71587d9cd6273e8fd33e4b3b2c67f4113b9b3a2e951fa420a95b32b7ff3",
+    "scripts/lc_evidence/pq_grid.py": "e713da1e70a2849bb8f4ad1b2cca6a2ac7cf753b355b654f444496ea4b0fc205",
+    "docs/validation/lc_evidence_pq_grid_20261219.json": "efb1c93d2e2e89eb8ed40f5c3c0857fae5ec2f2b722f256a10741a2105903bf7",
+    "scripts/lc_evidence/pq_routes.py": "ea586a99aa20ff1e967ae12ec88207906e015bb7b55f8b7dbd5cbcb44ae7de5f",
+    "docs/validation/lc_evidence_pq_routes_20261219.json": "a4719b2f90ea096e6c2997b09c91c2dcee75268ab82424b79930d0482e6d4028",
+    "scripts/lc_evidence/pq_lag.json": "44cf7810438065b4234defec5aab1a71c7875b385b62319007dc56e72200ad7b",
+    "scripts/lc_evidence/pq_lag.py": "7f6e9b97dfd6370945d5f324503f7152386d55eda2f9c6d8e9e04c4bf3773e7d",
+    "docs/validation/lc_evidence_pq_lag_20261219.json": "273abbbc48d4289808a9f58af6f306cc9d73266bbc56c540949d56350e36502b",
+    "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+    "scripts/lc_evidence/operations_grid.py": "9e86bd978382fc330cbbf2fa92e3436b09442e8ba89840fa0e7192542f192e9d",
+    "docs/validation/lc_evidence_operations_20261220.json": "fe419ccd7050ff179ffd665e69385ec8987565d9edc4929bf5f95dcade1aef6c",
+    "docs/validation/lc_evidence_lead_test_20261219.json": "37669c35c12c4c5e6708832abb5040397253c66d0b5995727746eb663555df80",
+    "scripts/lc_evidence/operations_share.py": "f73535ddb4d9cd84cd79257823561732a7a703b106402ce0482f3896d94df1d2",
+    "scripts/lc_evidence/batch_grid.py": "04b51814bd87c006ce45a574a3470ac410459136b2fcb8ee607b30b5ea56eaeb",
+    "docs/validation/lc_evidence_batch_grid_20261220.json": "60461bbd7e7865c16e6ce54ea6db5654b5c3f61802172d1325b5f0fb019208e4",
+    "scripts/lc_evidence/reserved_grid.py": "0c4c0f587a91a25bc0c54df568cc5d487afe1170227fc10defc9d059cc7f3497",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "docs/validation/lc_evidence_operations_share_20261220.json": "8ac8d19e515c9fd79e519cd5d63610fe192339e903c8dab3846a2346ed4410bc",
+    "scripts/lc_evidence/price_sample_scope.json": "64d8d43475028c3ac6d83ca1a040c4c4cd6fa6a6c18b972e6a8fe21bd20f90ea",
+    "scripts/lc_evidence/price_sample.py": "42725e687dde964e7341872a77330e8b315d4de07f5d107d439532b8c499aa3a",
+    "docs/validation/lc_evidence_price_sample_20261219.json": "b353d13584338ac40229ec9e2c86f1033a83b5f796116d67b765e332947724be",
+    "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+    "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+    "scripts/lc_evidence/rates.py": "4812ce1d738d92094e5c56677a58e2568cf1cf056a644e88f8368da3c7456771",
+    "scripts/lc_evidence/price_window_scope.json": "25782ea1e0482eb9037d072b9d56252f6e99bbd31b2a6a0304eef95f8f0e911f",
+    "scripts/lc_evidence/price_window.py": "da5a8c42161483edb5e7757c38e76642ce7087949a8ce73128207a894415d3f2",
+    "docs/validation/lc_evidence_price_window_20261219.json": "5a1e51b1d1b09861e806c2d2821a3352e52af6895bbbeb11a34f31c46753d785",
+    "scripts/lc_evidence/operations_omit.py": "0791f9c5a8edd17207f8e661f76f6371324aecf3e1a825f787dc719e40707c8a",
+    "scripts/lc_evidence/dispatch_bounds.py": "0c6310f3b02730c02ce8e815670a170f13e44a3047fad748c8a50dd16fe0a037",
+    "docs/validation/lc_evidence_dispatch_bounds_20261220.json": "7a44d019d57a35e26bf1902c2b9289037ffddf4f902cfb2d09949d74947a7b0d",
+    "scripts/lc_evidence/lead_test_scope.json": "7d51df8539c160ff459f3c827632ad2f66ae51bcca104b95fae1d0e3640c7d6e",
+    "scripts/lc_evidence/lead_test_solver.py": "7e9f6d4df884194b614a1814ffc2300d59c46f24823083adb5c9944d70dd441b",
+    "scripts/lc_evidence/batch_news_scope.json": "d2f0ac157416207efb5cd952dc1e5e3468478e2a496eb092abea087fe4220a1f",
+    "scripts/lc_evidence/batch_news.py": "4ee20698f0d18f123df77ee3729777fede6993adbbfa8469d99ae2f2deac2fc7",
+    "docs/validation/lc_evidence_batch_news_20261220.json": "26595992d6edde267b40e1b233531cbabc484364a575da67bc60e029dfac27ee",
+    "scripts/lc_evidence/schedule_split.py": "4dbcf5f45e2f992a3d80677d4755f4a6cf4560f378811de3f0481876fc100a74",
+    "docs/validation/lc_evidence_outlook_levels_20261220.json": "d958c21a18af7b822371b083afd915dc5b8d259f2e57dd6d14498bc5bf9e17f9",
+    "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+    "docs/validation/lc_evidence_forward_orders_20261220.json": "05beb696ddbc6e38d476fedae587d72e50bd094122c4634891a225ca8ab8259e",
+    "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+    "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+    "scripts/lc_evidence/schedule_clock_scope.json": "ae269e6be31cbc9665e0d890ea08a45681804482f75422751fa3f589409e5bcc",
+    "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+    "scripts/lc_evidence/plan_innovations.py": "03ba1eaa7ad1dda6d9153c3816a0349c764fd822e24f6f24606c204c461b7177",
+    "docs/validation/lc_evidence_plan_innovations_20261220.json": "14ef466062c45f75b8a6ba95720ea698dd90aa081f3d192eaa77d17155407c4b",
+    "scripts/lc_evidence/schedule_inertia.py": "84cdac402f01a6c82fdda0dc354beed4660ce151eee23f69bb81268e326caff8",
+    "docs/validation/lc_evidence_schedule_inertia_20261220.json": "fca22236cec297970d4217e7b6c3ed4e718be137deceb38eb788370ffcff02c5",
+    "scripts/lc_evidence/early_schedule.py": "8aa8b0190b4e237f46d4e2235fff83bd881d1ff9ff9eea6b56b3db346b801546",
+    "docs/validation/lc_evidence_early_schedule_20261220.json": "b9ab0bee101d90d50a724ca2e604baa26edac29019eb4947ef9bd47d9ce9188b",
+    "scripts/lc_evidence/active_lines.py": "97da62e10bba10616a20766eded5073fb24c053f5e2244609d4c1354bf593d33",
+    "docs/validation/lc_evidence_active_lines_20261220.json": "80770fba8b86afe5b1a421f9c7aeaea556c8d406f26676f4ed2041a3233d0ddb",
+    "scripts/lc_evidence/active_revision.py": "8f6c1270e5adda53d085fb0b48aabfaf2315f82c188348525814b7277e5bae39",
+    "scripts/lc_evidence/start_rigidity.py": "328ff3d1fc347ff1a66541c289746842418a64270614f2819705c248f40ea2f2",
+    "scripts/lc_evidence/operating_jets.py": "e4ab3333c5d0912eed77e5a359a61136b457369cef9bdf57ba9b16666f9fb6ba",
+    "scripts/lc_evidence/reserved_audit.py": "6b4d0f125c7939b56c40ac652c8d4eb4cffc253559b83e4a4784765abca5c191",
+    "scripts/lc_evidence/operating_ratios.py": "c78b2310c7a28e43c33a87521bbabf6dea61294a408136dadf54b11927c9f3df",
+    "scripts/lc_evidence/operating_audit.py": "33e742a66a52ea073aeb08abc4c33d10f51515ddc80baacace23ad7be634e9b8",
+    "scripts/lc_evidence/batch_ratios.py": "74d6e31457a0b5fc7978b87b9e304fa484ec9d6ce89e7a7e941d7e194c99ca10",
+    "scripts/lc_evidence/batch_risk.py": "ffcd731b59643d8e0fcca5e2c2310b650dbd9dd997ae28b8f4abf83ea8316094",
+    "scripts/lc_evidence/reserved_jets.py": "040d7284cebdb4c2b2cf5799bb4fa8ec44db75d7950010c15b95e88952e27f0d",
+    "scripts/lc_evidence/reserved_guard.py": "426d86281790d74bbad0a589b9042c01c9bc4dc12f1492e4720ba82a3fdb1291",
+    "scripts/lc_evidence/reserved_validation_scope.json": "f328e1e352cb527a22ba4c1ac129484dc4390d21ee2002ee8bb2359537a88fd6",
+    "scripts/lc_evidence/reserved_risk.py": "381e7aa9d4a978bb48b90fec60c72e4cbee52e67041d5a3f07fc158b983e3973",
+    "scripts/lc_evidence/operating_paths.py": "7b664184fe2c69e58f570b3cddb570a90ae33b541b11ce775ecbb2a67a65bb9b",
+    "scripts/lc_evidence/revision_policy.py": "827aa40b18b2cdd3405d53e923e17ccb79fbeba7283763470ed73de045d1c4a5",
+    "scripts/lc_evidence/revision_paths.py": "26e4c0e2fb8dd8ab8cde9f9d0bbb2abc64c4357cc2018d028c656667eb09f1ab",
+    "docs/validation/lc_evidence_revision_paths_20261220.json": "7fa395daf2c5d15d9cc301b3d9679b7f851daf4f3533642a4ef7905bcdb6caea",
+    "docs/validation/lc_evidence_reserved_risk_20261220.json": "766d3b8c72a236d46cb36316ed96e5b4522027769e4b6feceeb374805c317599",
+    "scripts/lc_evidence/common_operations.py": "ef2e0399ab6ccb160db717be3adbc49a506f8f9efc98fae65eba35e5dd8a9e1f",
+    "docs/validation/lc_evidence_common_operations_20261220.json": "f6e425c929c8c7b019f89613fbbb207b5d476ae60650a8d30affce375c7b4077",
+    "scripts/lc_evidence/common_seven.py": "2a08733e887b966a75f04af9bbf84984e4db2c8aae79a13d8006176c6b95732b"
+  },
+  "cases": {
+    "R26": {
+      "paths": {
+        "fresh": {
+          "requested": 2208,
+          "attempted": 2208,
+          "audited": 2208,
+          "passed": 2208,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 9.000463707664608e-10,
+          "settlement": 3.5509789553245244e-18,
+          "minimum_slack": 0.001942423752817971,
+          "resource": 3.205539674845659e-11,
+          "descriptive": {
+            "pooled": -0.3370556505989069,
+            "p_leads": -0.011128520700251133,
+            "q_leads": -0.33779667033804,
+            "inventory": {
+              "physical": 0.14139146808916833,
+              "inv": 0.04111978791350934,
+              "earmarked": 0.05013584008782949,
+              "client": 0.05013584008782949
+            },
+            "peak_stock": 0.1591782723587614,
+            "peak_order": 0.40180925557453967,
+            "min_stock": 0.00494532919560145
+          }
+        }
+      },
+      "direct": [],
+      "observations": {
+        "spot": 0.0026718991598716378,
+        "quantity": 0.004592440025122926,
+        "price_ratio": 0.5818038222067187,
+        "now": {
+          "total": -0.3340085324808206,
+          "plan": -0.31802514272663723,
+          "miss": -0.015983389754183338,
+          "effective": -0.7392268976871796,
+          "load": 0.4052183652063591,
+          "toll_log": -0.19099582443679522,
+          "positive": 1
+        },
+        "lag": {
+          "total": 0.013440984329691168,
+          "plan": 0.014803813134779686,
+          "miss": -0.0013628288050885208,
+          "effective": -0.41648267133589756,
+          "load": 0.4299236556655887,
+          "toll_log": 0.006180637482409415,
+          "positive": 18
+        },
+        "inventory": {
+          "physical": 0.14140102211714778,
+          "inv": 0.041127746869311546,
+          "earmarked": 0.05013663762391812,
+          "client": 0.05013663762391812
+        },
+        "minimum": 0.00494532919560145,
+        "lag_residual": -0.000792271767209131
+      },
+      "policy": "00c652bb90946307abeeaa9903573577ff84089e1d2cf6000f3b3d97c5d66c31",
+      "reexpansion": {
+        "coefficient_gap": 5.3429250126025164e-20,
+        "odd_risk_max": 0.0
+      },
+      "replay": {
+        "n": 3,
+        "failures": 0,
+        "peak": 5.074893838497019e-10
+      },
+      "archive": "b1c110d3e2994c5b5396703d93a2f9e73ace38d189a4f15b58dcf3d6771a27e2"
+    },
+    "O114": {
+      "paths": {
+        "impact": {
+          "requested": 16,
+          "attempted": 16,
+          "audited": 16,
+          "passed": 16,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 1.1541878564003127e-12,
+          "settlement": 5.551115123125783e-20,
+          "minimum_slack": 0.001998791543553714,
+          "resource": 2.455003554267777e-15
+        },
+        "anchor": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 1.5171197631502764e-12,
+          "settlement": 3.4993709319142145e-18,
+          "minimum_slack": 0.001989581514835249,
+          "resource": 2.5019610491603056e-14,
+          "descriptive": {
+            "pooled": 0.08504881821583939,
+            "p_leads": 0.2932779623217557,
+            "q_leads": -0.16495787190832348,
+            "inventory": {
+              "physical": 0.1419732115586875,
+              "inv": 0.04172220397805201,
+              "earmarked": 0.05012550379031774,
+              "client": 0.05012550379031774
+            },
+            "peak_stock": 0.14940166685842032,
+            "peak_order": 0.39945319614754077,
+            "min_stock": 0.007249668010200688
+          },
+          "now": {
+            "total": 0.072883759922824,
+            "ratio": 0.8625238056181304,
+            "parts": {
+              "previous": -0.090872583444724,
+              "execution": 0.163756343367548
+            },
+            "positive": [
+              7,
+              1,
+              7
+            ],
+            "median": [
+              0.07546660031861488,
+              -0.09334074423787107,
+              0.1676569272486554
+            ]
+          },
+          "lag": {
+            "total": 0.31335147637660377,
+            "ratio": 0.865404616793949,
+            "parts": {
+              "previous": 0.3097983676542568,
+              "execution": 0.0035531087223470595
+            },
+            "positive": [
+              8,
+              8,
+              5
+            ],
+            "median": [
+              0.3347931998501036,
+              0.3397274157447929,
+              0.03361606140376453
+            ]
+          },
+          "window": {
+            "total": 0.08135681671436129,
+            "ratio": 0.8832572698526652,
+            "parts": {
+              "capacity": -0.01884518465991357,
+              "running": 0.06823560546987348,
+              "intensity": 0.031966395904401396
+            },
+            "positive": [
+              8,
+              3,
+              6,
+              5
+            ],
+            "median": [
+              0.08693710151597248,
+              -0.041560456207869204,
+              0.08982008651287347,
+              0.04566337250306875
+            ]
+          },
+          "volatility": {
+            "capacity": 0.3424119113936647,
+            "running": 0.469470739435103,
+            "intensity": 0.6800390167854562
+          },
+          "q_over_K": 1.054186894773488,
+          "floor": 0.007249668010200688,
+          "low_run": 0.4198705338391999,
+          "high_run": 0.4294553661420152
+        },
+        "initial_0": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 2.894129380592858e-12,
+          "settlement": 1.7763568394002505e-18,
+          "minimum_slack": 0.001983847414296167,
+          "resource": 6.922558915871077e-14,
+          "descriptive": {
+            "pooled": 0.18450920871609272,
+            "p_leads": 0.33337749850330706,
+            "q_leads": -0.09572276882900493,
+            "inventory": {
+              "physical": 0.14231945203304577,
+              "inv": 0.042057922995002744,
+              "earmarked": 0.05013076451902151,
+              "client": 0.05013076451902151
+            },
+            "peak_stock": 0.14998059368836253,
+            "peak_order": 0.3995042686755928,
+            "min_stock": 0.003471872839075435
+          },
+          "now": {
+            "total": 0.1727232722549284,
+            "ratio": 0.8806893503777657,
+            "parts": {
+              "previous": -0.022721910523088133,
+              "execution": 0.1954451827780165
+            },
+            "positive": [
+              7,
+              4,
+              8
+            ],
+            "median": [
+              0.16529454988812553,
+              -0.009316962068221208,
+              0.19710036317745736
+            ]
+          },
+          "lag": {
+            "total": 0.32223590246381695,
+            "ratio": 0.8730306970629548,
+            "parts": {
+              "previous": 0.316623106417101,
+              "execution": 0.005612796046715893
+            },
+            "positive": [
+              8,
+              8,
+              3
+            ],
+            "median": [
+              0.27506710690603814,
+              0.3205403106803352,
+              -0.0687268091676952
+            ]
+          },
+          "window": {
+            "total": 0.17354961517375955,
+            "ratio": 0.8651936719385211,
+            "parts": {
+              "capacity": -0.02657902623495657,
+              "running": 0.08757510480899122,
+              "intensity": 0.11255353659972493
+            },
+            "positive": [
+              7,
+              4,
+              7,
+              7
+            ],
+            "median": [
+              0.17314177932569924,
+              -0.007811083818551781,
+              0.11556122964777893,
+              0.11493239108235892
+            ]
+          },
+          "volatility": {
+            "capacity": 0.413120127144891,
+            "running": 0.46325930886995254,
+            "intensity": 0.6841793272450919
+          },
+          "q_over_K": 1.0462693722855487,
+          "floor": 0.003471872839075435,
+          "low_run": 0.41918811408362777,
+          "high_run": 0.42978733823421367
+        },
+        "initial_1": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 2.2547519407112304e-12,
+          "settlement": 1.7763568394002505e-18,
+          "minimum_slack": 0.0019883401238548087,
+          "resource": 3.726802793438725e-14,
+          "descriptive": {
+            "pooled": 0.18451125120445552,
+            "p_leads": 0.3333819159835882,
+            "q_leads": -0.09572408785995679,
+            "inventory": {
+              "physical": 0.14232149591352233,
+              "inv": 0.04205996912754213,
+              "earmarked": 0.05013076339299011,
+              "client": 0.05013076339299011
+            },
+            "peak_stock": 0.14998245117590792,
+            "peak_order": 0.3995042815152123,
+            "min_stock": 0.007251382584222782
+          },
+          "now": {
+            "total": 0.17272546774969613,
+            "ratio": 0.8806921111138993,
+            "parts": {
+              "previous": -0.02272274441800131,
+              "execution": 0.19544821216769742
+            },
+            "positive": [
+              7,
+              4,
+              8
+            ],
+            "median": [
+              0.16529554771487281,
+              -0.009318267487989725,
+              0.19710450141841748
+            ]
+          },
+          "lag": {
+            "total": 0.3222410619996212,
+            "ratio": 0.8730334177135299,
+            "parts": {
+              "previous": 0.3166279115357191,
+              "execution": 0.00561315046390208
+            },
+            "positive": [
+              8,
+              8,
+              3
+            ],
+            "median": [
+              0.27507487568928646,
+              0.3205460656465394,
+              -0.06872452669735134
+            ]
+          },
+          "window": {
+            "total": 0.17355149570881212,
+            "ratio": 0.8651956847497854,
+            "parts": {
+              "capacity": -0.026577746827378384,
+              "running": 0.08757509635739763,
+              "intensity": 0.11255414617879289
+            },
+            "positive": [
+              7,
+              4,
+              7,
+              7
+            ],
+            "median": [
+              0.17314248674995725,
+              -0.007811359733039199,
+              0.11556176571960972,
+              0.11493272698515436
+            ]
+          },
+          "volatility": {
+            "capacity": 0.4131143432633765,
+            "running": 0.46325677298223294,
+            "intensity": 0.6841808427755117
+          },
+          "q_over_K": 1.0462686924680733,
+          "floor": 0.007251382584222782,
+          "low_run": 0.41918767911132815,
+          "high_run": 0.4297868234703833
+        },
+        "initial_1.5": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 2.0103918529912335e-12,
+          "settlement": 1.773754754186285e-18,
+          "minimum_slack": 0.0019905730393074634,
+          "resource": 2.5470671417883732e-14,
+          "descriptive": {
+            "pooled": 0.18451225498388402,
+            "p_leads": 0.33338406336883897,
+            "q_leads": -0.09572472307772951,
+            "inventory": {
+              "physical": 0.14232248618556861,
+              "inv": 0.04206096048589296,
+              "earmarked": 0.05013076284983784,
+              "client": 0.05013076284983784
+            },
+            "peak_stock": 0.15580077118912578,
+            "peak_order": 0.40122615292062885,
+            "min_stock": 0.007250964456560871
+          },
+          "now": {
+            "total": 0.17272654946173174,
+            "ratio": 0.8806934696236539,
+            "parts": {
+              "previous": -0.022723142269775017,
+              "execution": 0.19544969173150678
+            },
+            "positive": [
+              7,
+              4,
+              8
+            ],
+            "median": [
+              0.16529604099555678,
+              -0.009318893049238433,
+              0.1971065197525102
+            ]
+          },
+          "lag": {
+            "total": 0.322243573663514,
+            "ratio": 0.8730347560373111,
+            "parts": {
+              "previous": 0.31663024477063484,
+              "execution": 0.005613328892879152
+            },
+            "positive": [
+              8,
+              8,
+              3
+            ],
+            "median": [
+              0.27507865844185897,
+              0.32054886205328714,
+              -0.06872340565146039
+            ]
+          },
+          "window": {
+            "total": 0.17355242106251426,
+            "ratio": 0.8651966742609954,
+            "parts": {
+              "capacity": -0.02657711922546357,
+              "running": 0.0875750922753331,
+              "intensity": 0.11255444801264475
+            },
+            "positive": [
+              7,
+              4,
+              7,
+              7
+            ],
+            "median": [
+              0.1731428336233073,
+              -0.007811495410492912,
+              0.11556202856458905,
+              0.11493289371742149
+            ]
+          },
+          "volatility": {
+            "capacity": 0.41311151023613,
+            "running": 0.4632555606829127,
+            "intensity": 0.68418156516695
+          },
+          "q_over_K": 1.0462683703619315,
+          "floor": 0.007250964456560871,
+          "low_run": 0.4191874719231534,
+          "high_run": 0.4297865783383793
+        },
+        "stress": {
+          "requested": 1173,
+          "attempted": 1173,
+          "audited": 1173,
+          "passed": 1173,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 3.2073943501131907e-10,
+          "settlement": 1.4193507480442236e-17,
+          "minimum_slack": 0.0016535538215976477,
+          "resource": 1.2962420453399977e-11,
+          "descriptive": {
+            "pooled": 0.11069488729467808,
+            "p_leads": 0.2825353687597066,
+            "q_leads": -0.15186635534487664,
+            "inventory": {
+              "physical": 0.14079608823786513,
+              "inv": 0.040506443306357644,
+              "earmarked": 0.050144822465753754,
+              "client": 0.050144822465753754
+            },
+            "peak_stock": 0.1549558495155755,
+            "peak_order": 0.3999520016931169,
+            "min_stock": 0.005553172730407924
+          },
+          "now": {
+            "total": 0.10211377675381246,
+            "ratio": 0.9122905835423684,
+            "parts": {
+              "previous": -0.031328127720996274,
+              "execution": 0.13344190447480872
+            },
+            "positive": [
+              7,
+              3,
+              11
+            ],
+            "median": [
+              -0.09320980729460615,
+              -0.18139224506625234,
+              0.03504638032470406
+            ]
+          },
+          "lag": {
+            "total": 0.3134191880934769,
+            "ratio": 0.9079226262311638,
+            "parts": {
+              "previous": 0.31806349445688714,
+              "execution": -0.004644306363410241
+            },
+            "positive": [
+              9,
+              9,
+              6
+            ],
+            "median": [
+              0.00015377231349001294,
+              0.2357268019115898,
+              -0.03236444087412795
+            ]
+          },
+          "window": {
+            "total": 0.11633622612216789,
+            "ratio": 0.9617220549220852,
+            "parts": {
+              "capacity": -0.026976530158517108,
+              "running": 0.0603748970472916,
+              "intensity": 0.08293785923339339
+            },
+            "positive": [
+              8,
+              4,
+              14,
+              16
+            ],
+            "median": [
+              -0.11084589259525335,
+              -0.25349616697049027,
+              0.23831044218005368,
+              0.39454042766340547
+            ]
+          },
+          "volatility": {
+            "capacity": 0.5423960006075369,
+            "running": 0.4579636893386204,
+            "intensity": 0.6312407537594552
+          },
+          "q_over_K": 0.9884138052482954,
+          "floor": 0.005553172730407924,
+          "low_run": 0.4105574887673519,
+          "high_run": 0.43706369933977846
+        },
+        "fresh": {
+          "requested": 2208,
+          "attempted": 2208,
+          "audited": 2208,
+          "passed": 2208,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 2.409072941134127e-12,
+          "settlement": 3.545774784896594e-18,
+          "minimum_slack": 0.001976269331887332,
+          "resource": 4.679581917278741e-14,
+          "descriptive": {
+            "pooled": 0.1426178861850766,
+            "p_leads": 0.29963372231229246,
+            "q_leads": -0.09301942964863019,
+            "inventory": {
+              "physical": 0.14160483885232844,
+              "inv": 0.04133981377856178,
+              "earmarked": 0.050132512536883334,
+              "client": 0.050132512536883334
+            },
+            "peak_stock": 0.15159436790762007,
+            "peak_order": 0.3996821260255934,
+            "min_stock": 0.006748611778908148
+          },
+          "now": {
+            "total": 0.13860797798251454,
+            "ratio": 0.951041363546129,
+            "parts": {
+              "previous": -0.01697232472013169,
+              "execution": 0.15558030270264628
+            },
+            "positive": [
+              29,
+              12,
+              32
+            ],
+            "median": [
+              0.1451692169163631,
+              -0.01960710324824677,
+              0.1542058913643108
+            ]
+          },
+          "lag": {
+            "total": 0.3144873668960874,
+            "ratio": 0.9464085950350892,
+            "parts": {
+              "previous": 0.32019624845787126,
+              "execution": -0.005708881561783815
+            },
+            "positive": [
+              30,
+              32,
+              14
+            ],
+            "median": [
+              0.3231961948647071,
+              0.32135301158400453,
+              -0.02784315828485328
+            ]
+          },
+          "window": {
+            "total": 0.1487891956024421,
+            "ratio": 0.9611894498990031,
+            "parts": {
+              "capacity": -0.05602970170474385,
+              "running": 0.10542851353766368,
+              "intensity": 0.09939038376952224
+            },
+            "positive": [
+              29,
+              7,
+              28,
+              28
+            ],
+            "median": [
+              0.14003509934500652,
+              -0.04486693936717294,
+              0.10394957453531264,
+              0.09999959557893129
+            ]
+          },
+          "volatility": {
+            "capacity": 0.47268476475722043,
+            "running": 0.533261614429995,
+            "intensity": 0.6783347631359397
+          },
+          "q_over_K": 1.0987523462775681,
+          "floor": 0.006748611778908148,
+          "low_run": 0.4163994591450451,
+          "high_run": 0.4294964433439602
+        },
+        "turn_34": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 3.414935001444519e-11,
+          "settlement": 7.103692634125025e-18,
+          "minimum_slack": 0.001960607757903141,
+          "resource": 2.226352672571731e-12,
+          "descriptive": {
+            "pooled": 0.18796191187562758,
+            "p_leads": 0.20284578718853108,
+            "q_leads": 0.0780891443875891,
+            "inventory": {
+              "physical": 0.14135509196857765,
+              "inv": 0.04108816096481378,
+              "earmarked": 0.05013346550188193,
+              "client": 0.05013346550188193
+            },
+            "peak_stock": 0.15514469424463156,
+            "peak_order": 0.40043702195235786,
+            "min_stock": 0.00587135279033249
+          },
+          "now": {
+            "total": 0.21182463442464972,
+            "ratio": 0.6151562691875673,
+            "parts": {
+              "previous": 0.2120998398482663,
+              "execution": -0.0002752054236165798
+            },
+            "positive": [
+              7,
+              7,
+              3
+            ],
+            "median": [
+              0.3316523182531557,
+              0.32443931476142185,
+              -0.0034593520198222764
+            ]
+          },
+          "lag": {
+            "total": 0.2958880308894159,
+            "ratio": 0.716709120732947,
+            "parts": {
+              "previous": 0.29621161869128776,
+              "execution": -0.00032358780187187594
+            },
+            "positive": [
+              8,
+              8,
+              4
+            ],
+            "median": [
+              0.534148791324088,
+              0.5342867755052427,
+              -0.003368428117304125
+            ]
+          },
+          "window": {
+            "total": 0.06698769456094435,
+            "ratio": 0.548568880482652,
+            "parts": {
+              "capacity": -0.4996970258498334,
+              "running": 0.4021675709163113,
+              "intensity": 0.16451714949446644
+            },
+            "positive": [
+              4,
+              0,
+              8,
+              6
+            ],
+            "median": [
+              0.05607963287403078,
+              -0.7750357878951564,
+              0.46473178243519353,
+              0.19645345720732527
+            ]
+          },
+          "volatility": {
+            "capacity": 1.2765028318563767,
+            "running": 1.047581008895958,
+            "intensity": 0.40203043864645244
+          },
+          "q_over_K": 1.409754228390671,
+          "floor": 0.00587135279033249,
+          "low_run": 0.4107113436164895,
+          "high_run": 0.4371298842332573
+        },
+        "turn_54": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 3.217908162156391e-10,
+          "settlement": 1.4154476202232757e-17,
+          "minimum_slack": 0.0019220558416941753,
+          "resource": 7.116840794528338e-12,
+          "descriptive": {
+            "pooled": 0.15610757465793093,
+            "p_leads": 0.24280323028092968,
+            "q_leads": 0.02711977585163484,
+            "inventory": {
+              "physical": 0.14134220790107668,
+              "inv": 0.04107527974096095,
+              "earmarked": 0.05013346408005787,
+              "client": 0.05013346408005787
+            },
+            "peak_stock": 0.15516911749302334,
+            "peak_order": 0.40043639118458674,
+            "min_stock": 0.005890871100402512
+          },
+          "now": {
+            "total": 0.19698379700072455,
+            "ratio": 0.6621236602071423,
+            "parts": {
+              "previous": 0.18518608711132106,
+              "execution": 0.011797709889403473
+            },
+            "positive": [
+              6,
+              8,
+              6
+            ],
+            "median": [
+              0.5644460835566828,
+              0.32930989425261564,
+              0.1382061423997788
+            ]
+          },
+          "lag": {
+            "total": 0.2883928100876733,
+            "ratio": 0.6627305613595685,
+            "parts": {
+              "previous": 0.2655578571272108,
+              "execution": 0.022834952960462517
+            },
+            "positive": [
+              7,
+              8,
+              6
+            ],
+            "median": [
+              0.7610552144506912,
+              0.5209992242475385,
+              0.1346597442712994
+            ]
+          },
+          "window": {
+            "total": 0.15684643301560075,
+            "ratio": 0.676080303593594,
+            "parts": {
+              "capacity": -0.2429166486976642,
+              "running": 0.23660686883129065,
+              "intensity": 0.1631562128819743
+            },
+            "positive": [
+              6,
+              0,
+              8,
+              8
+            ],
+            "median": [
+              0.40478191731333457,
+              -0.3949573229640428,
+              0.4500379624985669,
+              0.27118705870452275
+            ]
+          },
+          "volatility": {
+            "capacity": 0.974017452502729,
+            "running": 0.8096883887914099,
+            "intensity": 0.5381473216508013
+          },
+          "q_over_K": 1.2474992699590601,
+          "floor": 0.005890871100402512,
+          "low_run": 0.4107713739154807,
+          "high_run": 0.43706369933977846
+        }
+      },
+      "complete": true,
+      "direct": [
+        {
+          "t": 0,
+          "branches": 256,
+          "absolute": 1.8041124150158794e-16
+        },
+        {
+          "t": 34,
+          "branches": 256,
+          "absolute": 3.885780586188048e-16
+        },
+        {
+          "t": 68,
+          "branches": 256,
+          "absolute": 1.096345236817342e-15
+        }
+      ],
+      "observations": {
+        "spot": 0.00234175280095342,
+        "quantity": 0.002462303839468951,
+        "price_ratio": 0.951041363546129,
+        "now": {
+          "total": 0.13860797798251454,
+          "plan": -0.01697232472013169,
+          "miss": 0.15558030270264628,
+          "effective": -0.04128972594185572,
+          "load": 0.1798977039243703,
+          "toll_log": 0.09643786861986647,
+          "positive": 29
+        },
+        "lag": {
+          "total": 0.3144873668960874,
+          "plan": 0.32019624845787126,
+          "miss": -0.005708881561783815,
+          "effective": -0.04017575350454296,
+          "load": 0.3546631204006304,
+          "toll_log": 0.42326424084426173,
+          "positive": 30
+        },
+        "inventory": {
+          "physical": 0.14157337383576754,
+          "inv": 0.04130938104433336,
+          "earmarked": 0.05013199639571708,
+          "client": 0.05013199639571708
+        },
+        "minimum": 0.006748611778908148,
+        "lag_residual": -0.005402934578109547
+      },
+      "policy": "abdcddd63fa16d5dea7f2de8a73a1e0ea340894538e9c26b62687faf7ab8f969",
+      "reexpansion": {
+        "coefficient_gap": 5.202759257805406e-21,
+        "odd_risk_max": 0.0
+      },
+      "archive": "c2645837e9fda5a7625c635ee52b40b033791a59b25de25fcef6cf2f46e85cea"
+    },
+    "R116": {
+      "paths": {
+        "impact": {
+          "requested": 16,
+          "attempted": 16,
+          "audited": 16,
+          "passed": 16,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 9.685585666829866e-13,
+          "settlement": 5.377642775528102e-20,
+          "minimum_slack": 0.001998503791388901,
+          "resource": 2.8385717306409278e-15
+        },
+        "anchor": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 1.2433387652777128e-12,
+          "settlement": 3.526692826660849e-18,
+          "minimum_slack": 0.0019886028615170004,
+          "resource": 6.25766359031981e-14,
+          "descriptive": {
+            "pooled": 0.07533295782002987,
+            "p_leads": 0.20591186589035335,
+            "q_leads": -0.13717727381130063,
+            "inventory": {
+              "physical": 0.14198119741002288,
+              "inv": 0.041729996442411973,
+              "earmarked": 0.050125600483805446,
+              "client": 0.050125600483805446
+            },
+            "peak_stock": 0.14927645525774438,
+            "peak_order": 0.3993975922542354,
+            "min_stock": 0.007339327932310374
+          }
+        },
+        "initial_0": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 2.176481217475157e-12,
+          "settlement": 1.7694179454963433e-18,
+          "minimum_slack": 0.001982406427375053,
+          "resource": 6.989065211208229e-14,
+          "descriptive": {
+            "pooled": 0.15568565158709477,
+            "p_leads": 0.2402748435034767,
+            "q_leads": -0.05094113410641116,
+            "inventory": {
+              "physical": 0.14235337558948907,
+              "inv": 0.04209225302765726,
+              "earmarked": 0.05013056128091589,
+              "client": 0.05013056128091589
+            },
+            "peak_stock": 0.1499604573423496,
+            "peak_order": 0.39927858826448454,
+            "min_stock": 0.0037626657454869206
+          }
+        },
+        "initial_1": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 1.7756907055854754e-12,
+          "settlement": 1.7650811368064013e-18,
+          "minimum_slack": 0.001986632476979377,
+          "resource": 4.15297185661932e-14,
+          "descriptive": {
+            "pooled": 0.15568869120619247,
+            "p_leads": 0.2402775707429013,
+            "q_leads": -0.05094209684998621,
+            "inventory": {
+              "physical": 0.1423554430115085,
+              "inv": 0.042094322678581625,
+              "earmarked": 0.05013056016646343,
+              "client": 0.05013056016646343
+            },
+            "peak_stock": 0.14996234094366068,
+            "peak_order": 0.3992786008793443,
+            "min_stock": 0.0073072455260395075
+          }
+        },
+        "initial_1.5": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 1.6193713037182533e-12,
+          "settlement": 1.775923158531256e-18,
+          "minimum_slack": 0.0019887306838516057,
+          "resource": 3.1616521195803465e-14,
+          "descriptive": {
+            "pooled": 0.15569018487329914,
+            "p_leads": 0.24027890353922385,
+            "q_leads": -0.050942561786054316,
+            "inventory": {
+              "physical": 0.1423564472350485,
+              "inv": 0.04209532798031822,
+              "earmarked": 0.05013055962736515,
+              "client": 0.05013055962736515
+            },
+            "peak_stock": 0.15538183348184356,
+            "peak_order": 0.4012491441372458,
+            "min_stock": 0.007306791548823133
+          }
+        },
+        "stress": {
+          "requested": 1173,
+          "attempted": 1173,
+          "audited": 1173,
+          "passed": 1173,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 2.969016144049874e-10,
+          "settlement": 1.8623991238087002e-17,
+          "minimum_slack": 0.0016645154744359544,
+          "resource": 2.0866656914590012e-11,
+          "descriptive": {
+            "pooled": 0.1034207404632822,
+            "p_leads": 0.20799783103383998,
+            "q_leads": -0.12477009924993326,
+            "inventory": {
+              "physical": 0.1407303447250302,
+              "inv": 0.04043973850845229,
+              "earmarked": 0.05014530310828896,
+              "client": 0.05014530310828896
+            },
+            "peak_stock": 0.154905436298581,
+            "peak_order": 0.39985749330319925,
+            "min_stock": 0.005561567392492112
+          }
+        },
+        "fresh": {
+          "requested": 2208,
+          "attempted": 2208,
+          "audited": 2208,
+          "passed": 2208,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 2.0409229861684253e-12,
+          "settlement": 3.549677912717542e-18,
+          "minimum_slack": 0.001973924935793495,
+          "resource": 8.224092039633437e-14,
+          "descriptive": {
+            "pooled": 0.12058609025432204,
+            "p_leads": 0.21754926783741896,
+            "q_leads": -0.05373856324482951,
+            "inventory": {
+              "physical": 0.14160649374012066,
+              "inv": 0.041341681281856446,
+              "earmarked": 0.050132406229132113,
+              "client": 0.050132406229132113
+            },
+            "peak_stock": 0.15154380006138735,
+            "peak_order": 0.3994554142600732,
+            "min_stock": 0.006836157741816229
+          }
+        },
+        "turn_34": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 3.267741632839716e-11,
+          "settlement": 8.368306048112117e-18,
+          "minimum_slack": 0.001955716071277031,
+          "resource": 3.40287616564544e-12,
+          "descriptive": {
+            "pooled": 0.16150675411635282,
+            "p_leads": 0.1802154120335815,
+            "q_leads": 0.06523102929784225,
+            "inventory": {
+              "physical": 0.14132778399712298,
+              "inv": 0.04106044093592851,
+              "earmarked": 0.05013367153059724,
+              "client": 0.05013367153059724
+            },
+            "peak_stock": 0.15508784196967135,
+            "peak_order": 0.40019437151842063,
+            "min_stock": 0.005877846339245041
+          }
+        },
+        "turn_54": {
+          "requested": 552,
+          "attempted": 552,
+          "audited": 552,
+          "passed": 552,
+          "failed_rows": 0,
+          "failed_paths": [],
+          "domain_stops": 0,
+          "after_stop": 0,
+          "first": null,
+          "peak": 3.3839231416976645e-10,
+          "settlement": 1.4182231777848386e-17,
+          "minimum_slack": 0.0019294259874429258,
+          "resource": 7.66451401056988e-12,
+          "descriptive": {
+            "pooled": 0.12817301855000646,
+            "p_leads": 0.19943562461443656,
+            "q_leads": 0.020870475404565936,
+            "inventory": {
+              "physical": 0.14131498602097908,
+              "inv": 0.04104765289618444,
+              "earmarked": 0.05013366656239732,
+              "client": 0.05013366656239732
+            },
+            "peak_stock": 0.1551123968321539,
+            "peak_order": 0.40019372123929137,
+            "min_stock": 0.005897420257228364
+          }
+        }
+      },
+      "direct": [
+        {
+          "t": 0,
+          "branches": 256,
+          "absolute": 1.2351231148954867e-15
+        },
+        {
+          "t": 34,
+          "branches": 256,
+          "absolute": 4.524158825347513e-15
+        },
+        {
+          "t": 68,
+          "branches": 256,
+          "absolute": 5.551115123125783e-16
+        }
+      ],
+      "observations": {
+        "spot": 0.002297326012217459,
+        "quantity": 0.002620204035458489,
+        "price_ratio": 0.8767737096532896,
+        "now": {
+          "total": 0.11914666264338014,
+          "plan": 0.06055808404732231,
+          "miss": 0.05858857859605782,
+          "effective": -0.038904583687077936,
+          "load": 0.15805124633045808,
+          "toll_log": 0.09614809049944305,
+          "positive": 29
+        },
+        "lag": {
+          "total": 0.22737808806830953,
+          "plan": 0.23172330745466302,
+          "miss": -0.004345219386353422,
+          "effective": -0.03850838614556607,
+          "load": 0.2658864742138756,
+          "toll_log": 0.34115752239204783,
+          "positive": 27
+        },
+        "inventory": {
+          "physical": 0.1415738449972312,
+          "inv": 0.04130994663677915,
+          "earmarked": 0.050131949180226024,
+          "client": 0.050131949180226024
+        },
+        "minimum": 0.006836157741816229,
+        "lag_residual": -0.0037894340389220777
+      },
+      "policy": "f82777adf185b5635f022b8bb3a9b7215bfb18e44ef72870918fbe8ea716adf5",
+      "reexpansion": {
+        "coefficient_gap": 2.10182716240603e-21,
+        "odd_risk_max": 0.0
+      },
+      "replay": {
+        "n": 259,
+        "failures": 0,
+        "peak": 3.383933133704886e-10
+      },
+      "complete": true,
+      "archive": "c00aa79379a5cf531aceae5b111aa6f76f6245ead40e7815f67c2835f0a23813"
+    }
+  },
+  "matched": true,
+  "pairs": {
+    "O114_R26": {
+      "now": {
+        "n": 32,
+        "max": 0.6242759400616709,
+        "min": 0.19900925787888185,
+        "mean": 0.47107951270456994,
+        "median": 0.48447182623975377,
+        "higher": 32,
+        "mcse": 0.017487349623669175
+      },
+      "lag": {
+        "n": 32,
+        "max": 0.6819731833179117,
+        "min": -0.20389549568451315,
+        "mean": 0.29133033345302295,
+        "median": 0.28252079542637953,
+        "higher": 31,
+        "mcse": 0.03306886944439086
+      }
+    },
+    "R116_O114": {
+      "now": {
+        "n": 32,
+        "max": 0.03801666086559939,
+        "min": -0.1560913869597246,
+        "mean": -0.02196374283273539,
+        "median": -0.01526011850454008,
+        "higher": 9,
+        "mcse": 0.007202757731354468
+      },
+      "lag": {
+        "n": 32,
+        "max": -0.016651267221689192,
+        "min": -0.15643116496319068,
+        "mean": -0.08983048353969565,
+        "median": -0.09000301736914884,
+        "higher": 0,
+        "mcse": 0.006322132280896794
+      }
+    },
+    "R116_R26": {
+      "now": {
+        "n": 32,
+        "max": 0.6007325768259226,
+        "min": 0.10574302527339217,
+        "mean": 0.44911576987183455,
+        "median": 0.4655886782671822,
+        "higher": 32,
+        "mcse": 0.018089142266008582
+      },
+      "lag": {
+        "n": 32,
+        "max": 0.5914326729463478,
+        "min": -0.2845972272361327,
+        "mean": 0.2014998499133273,
+        "median": 0.1842396390990966,
+        "higher": 28,
+        "mcse": 0.035543050740447044
+      }
+    }
+  },
+  "local_sha256": {
+    "paths.csv": "098578fef0b1f95a427737c2aa8b35af6a8aab511f54ed5055b5cea8cd1e537f"
+  }
+}
