@@ -1,0 +1,1024 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/plant_event.py": "1bb3f432a315377d8ce61c58d1e0e42d566a78c27e537beb42d8e6f22200760c",
+    "references/lc_evidence_plant_event_20261220.json": "ebd18c3ba4cce5b217bc7e5cbf66a95060ca2ab7a6e8045f0df45a467a93ba49",
+    "scripts/lc_evidence/plant_event_scope.json": "2f22414a65234fa505b03f345c3b98c017f8d9e06589d791e63a9ea10c0f21bb",
+    "docs/validation/lc_evidence_grade_match_20261220.json": "118290386eff157605aad3bd409a02da91192bc4e8bbf0e4861789d0abec7310"
+  },
+  "plan": {
+    "origin": "Additional diagnostic after reading the 2024Q3 and 2024Q4 releases. Preserve all quarterly product observations found in 2020Q1-2025Q3 and label the subsequent 2025Q4 inspection separately. Annual 2019 stock is an opening anchor only. No extra observations in the main monthly panel.",
+    "identity": "Product volumes in tonnes. Compare the firm's own quarterly production and sales, not national primary supply. No quarterly inventory reports inferred from annual endpoints. Keep flows distinct from tonnes already committed and from shipment and payment dates.",
+    "tests": "Reconcile published quarters to annual production and sales, independently check year-end stock. For a closed accounting counterfactual, allow any monthly nonnegative production and sales within the quarterly totals and annual constraints. Joint across 60 months. For the synthetic 1 percent loss also minimize additional nonnegative monthly inflows, allowing free disposals. These are required balancing items conditional on our test, not actual transfers.",
+    "alpha": [
+      1,
+      0.99
+    ],
+    "tonnage_half_width": [
+      0,
+      0.5
+    ],
+    "revenue_half_width_10k": 0.5,
+    "quote_half_width": 0.005,
+    "rounding": "Relax all tonnages independently by half a tonne in either direction even for rows with decimals (subject to nonnegativity). A sales price times tonnage reconciliation uses these bounds and +/-0.5 ten thousand yuan, +/-0.005 yuan per tonne. Do not replace inconsistent rows.",
+    "capacity": "Use only 2020, 2021, 2022 where the dated issuer reply reports design capacity and realized utilization jointly. No backfill of 2023-2025 capacities. Quarter annualization compares to an equal fourth of that annual denominator, not to running days or rated monthly capacity.",
+    "precision": "LP primal residual and dual certificate tolerance of 1e-7 tonne; compare direct aggregate accounting with a closed and a relaxed path. No actual cost parameter, ordering lag or survival probability is estimated."
+  },
+  "source": {
+    "quarters": [
+      {
+        "period": "2020Q1",
+        "production": 0.0,
+        "sales": 10.0,
+        "income": 42.0,
+        "price": 41580.08,
+        "prior_price": 65790.23
+      },
+      {
+        "period": "2020Q2",
+        "production": 43.0,
+        "sales": 60.0,
+        "income": 210.0,
+        "price": 34070.8,
+        "prior_price": 65649.26
+      },
+      {
+        "period": "2020Q3",
+        "production": 374.0,
+        "sales": 372.0,
+        "income": 1262.0,
+        "price": 33933.38,
+        "prior_price": 56658.19
+      },
+      {
+        "period": "2020Q4",
+        "production": 660.0,
+        "sales": 702.0,
+        "income": 2407.0,
+        "price": 34285.42,
+        "prior_price": 46703.05
+      },
+      {
+        "period": "2021Q1",
+        "production": 696.0,
+        "sales": 491.5,
+        "income": 2059.0,
+        "price": 41892.56,
+        "prior_price": 41580.08
+      },
+      {
+        "period": "2021Q2",
+        "production": 550.0,
+        "sales": 510.0,
+        "income": 3544.0,
+        "price": 69540.78,
+        "prior_price": 34070.8
+      },
+      {
+        "period": "2021Q3",
+        "production": 691.0,
+        "sales": 422.0,
+        "income": 2927.0,
+        "price": 69356.98,
+        "prior_price": 33933.38
+      },
+      {
+        "period": "2021Q4",
+        "production": 176.0,
+        "sales": 630.5,
+        "income": 10137.0,
+        "price": 160620.27,
+        "prior_price": 34285.42
+      },
+      {
+        "period": "2022Q1",
+        "production": 367.0,
+        "sales": 424.0,
+        "income": 10278.0,
+        "price": 242365.15,
+        "prior_price": 41892.56
+      },
+      {
+        "period": "2022Q2",
+        "production": 330.0,
+        "sales": 193.0,
+        "income": 8125.0,
+        "price": 420967.49,
+        "prior_price": 69540.78
+      },
+      {
+        "period": "2022Q3",
+        "production": 370.0,
+        "sales": 519.0,
+        "income": 21746.0,
+        "price": 419238.37,
+        "prior_price": 69356.98
+      },
+      {
+        "period": "2022Q4",
+        "production": 375.0,
+        "sales": 375.0,
+        "income": 16506.0,
+        "price": 440037.98,
+        "prior_price": 160620.27
+      },
+      {
+        "period": "2023Q1",
+        "production": 97.0,
+        "sales": 144.0,
+        "income": 5908.0,
+        "price": 410275.63,
+        "prior_price": 242365.15
+      },
+      {
+        "period": "2023Q2",
+        "production": 105.0,
+        "sales": 173.0,
+        "income": 3868.0,
+        "price": 224101.19,
+        "prior_price": 420967.49
+      },
+      {
+        "period": "2023Q3",
+        "production": 177.0,
+        "sales": 210.0,
+        "income": 5513.0,
+        "price": 262509.18,
+        "prior_price": 419238.37
+      },
+      {
+        "period": "2023Q4",
+        "production": 335.0,
+        "sales": 325.0,
+        "income": 4685.0,
+        "price": 144129.75,
+        "prior_price": 440037.98
+      },
+      {
+        "period": "2024Q1",
+        "production": 585.0,
+        "sales": 590.0,
+        "income": 5096.0,
+        "price": 86307.49,
+        "prior_price": 410275.63
+      },
+      {
+        "period": "2024Q2",
+        "production": 173.0,
+        "sales": 103.0,
+        "income": 946.0,
+        "price": 92335.47,
+        "prior_price": 224101.19
+      },
+      {
+        "period": "2024Q3",
+        "production": 0.0,
+        "sales": 80.0,
+        "income": 773.0,
+        "price": 96564.76,
+        "prior_price": 262509.18
+      },
+      {
+        "period": "2024Q4",
+        "production": 32.0,
+        "sales": 0.0,
+        "income": 0.0,
+        "price": null,
+        "prior_price": 144129.75
+      },
+      {
+        "period": "2025Q1",
+        "production": null,
+        "sales": null,
+        "income": null,
+        "price": null,
+        "prior_price": null
+      },
+      {
+        "period": "2025Q2",
+        "production": null,
+        "sales": null,
+        "income": null,
+        "price": null,
+        "prior_price": null
+      },
+      {
+        "period": "2025Q3",
+        "production": null,
+        "sales": null,
+        "income": null,
+        "price": null,
+        "prior_price": null
+      },
+      {
+        "period": "2025Q4",
+        "production": null,
+        "sales": null,
+        "income": null,
+        "price": null,
+        "prior_price": null
+      }
+    ],
+    "annual": [
+      {
+        "year": 2019,
+        "production": 1441.0,
+        "sales": 1247.0,
+        "stock": 230.0
+      },
+      {
+        "year": 2020,
+        "production": 1077.0,
+        "sales": 1144.0,
+        "stock": 163.0
+      },
+      {
+        "year": 2021,
+        "production": 2113.0,
+        "sales": 2054.0,
+        "stock": 222.0
+      },
+      {
+        "year": 2022,
+        "production": 1442.0,
+        "sales": 1511.0,
+        "stock": 153.0
+      },
+      {
+        "year": 2023,
+        "production": 714.0,
+        "sales": 852.0,
+        "stock": 15.0
+      },
+      {
+        "year": 2024,
+        "production": 790.0,
+        "sales": 773.0,
+        "stock": 32.0
+      }
+    ],
+    "transactions": [
+      {
+        "date": "2021-03-17",
+        "tonnes": 28,
+        "unit_10k": 7.12,
+        "benchmark_10k": 7.12
+      },
+      {
+        "date": "2021-09-15",
+        "tonnes": 44.99,
+        "unit_10k": 13.13,
+        "benchmark_10k": 13.27
+      },
+      {
+        "date": "2022-04-12",
+        "tonnes": 21.06,
+        "unit_10k": 38.82,
+        "benchmark_10k": 40.71
+      }
+    ],
+    "capacity": [
+      {
+        "year": 2020,
+        "tonnes": 6000,
+        "utilization_pct": 17.95,
+        "purchase_yuan": 30427,
+        "sales_yuan": 34272.53,
+        "revenue_10k": 3920.78,
+        "gross_margin_pct": -19.2
+      },
+      {
+        "year": 2021,
+        "tonnes": 6000,
+        "utilization_pct": 35.22,
+        "purchase_yuan": 79038,
+        "sales_yuan": 90881.01,
+        "revenue_10k": 18666.96,
+        "gross_margin_pct": 19.83
+      },
+      {
+        "year": 2022,
+        "tonnes": 6000,
+        "utilization_pct": 24.03,
+        "purchase_yuan": 367253,
+        "sales_yuan": 374979.01,
+        "revenue_10k": 56654.83,
+        "gross_margin_pct": 7.37
+      }
+    ],
+    "orders_2022_10k": 12.49,
+    "inventory_value_2022_10k": 3680.24,
+    "subsequent_pct": 100.0
+  },
+  "years": [
+    {
+      "year": 2020,
+      "opening": 230.0,
+      "produced": 1077.0,
+      "sold": 1144.0,
+      "closing": 163.0,
+      "net": 0.0
+    },
+    {
+      "year": 2021,
+      "opening": 163.0,
+      "produced": 2113.0,
+      "sold": 2054.0,
+      "closing": 222.0,
+      "net": 0.0
+    },
+    {
+      "year": 2022,
+      "opening": 222.0,
+      "produced": 1442.0,
+      "sold": 1511.0,
+      "closing": 153.0,
+      "net": 0.0
+    },
+    {
+      "year": 2023,
+      "opening": 153.0,
+      "produced": 714.0,
+      "sold": 852.0,
+      "closing": 15.0,
+      "net": 0.0
+    },
+    {
+      "year": 2024,
+      "opening": 15.0,
+      "produced": 790.0,
+      "sold": 773.0,
+      "closing": 32.0,
+      "net": 0.0
+    }
+  ],
+  "flows": [
+    {
+      "period": "2020Q1",
+      "production": 0.0,
+      "sales": 10.0,
+      "income": 42.0,
+      "price": 41580.08,
+      "prior_price": 65790.23,
+      "closed_end": 220.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 9.0,
+      "load_pct": 0.0
+    },
+    {
+      "period": "2020Q2",
+      "production": 43.0,
+      "sales": 60.0,
+      "income": 210.0,
+      "price": 34070.8,
+      "prior_price": 65649.26,
+      "closed_end": 203.0,
+      "arithmetic_gap_yuan": 33716.29749999987,
+      "required_prior_t": 16.0,
+      "load_pct": 2.8666666666666667
+    },
+    {
+      "period": "2020Q3",
+      "production": 374.0,
+      "sales": 372.0,
+      "income": 1262.0,
+      "price": 33933.38,
+      "prior_price": 56658.19,
+      "closed_end": 205.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 0.0,
+      "load_pct": 24.933333333333334
+    },
+    {
+      "period": "2020Q4",
+      "production": 660.0,
+      "sales": 702.0,
+      "income": 2407.0,
+      "price": 34285.42,
+      "prior_price": 46703.05,
+      "closed_end": 163.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 41.0,
+      "load_pct": 44.0
+    },
+    {
+      "period": "2021Q1",
+      "production": 696.0,
+      "sales": 491.5,
+      "income": 2059.0,
+      "price": 41892.56,
+      "prior_price": 41580.08,
+      "closed_end": 367.5,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 0.0,
+      "load_pct": 46.4
+    },
+    {
+      "period": "2021Q2",
+      "production": 550.0,
+      "sales": 510.0,
+      "income": 3544.0,
+      "price": 69540.78,
+      "prior_price": 34070.8,
+      "closed_end": 407.5,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 0.0,
+      "load_pct": 36.666666666666664
+    },
+    {
+      "period": "2021Q3",
+      "production": 691.0,
+      "sales": 422.0,
+      "income": 2927.0,
+      "price": 69356.98,
+      "prior_price": 33933.38,
+      "closed_end": 676.5,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 0.0,
+      "load_pct": 46.06666666666667
+    },
+    {
+      "period": "2021Q4",
+      "production": 176.0,
+      "sales": 630.5,
+      "income": 10137.0,
+      "price": 160620.27,
+      "prior_price": 34285.42,
+      "closed_end": 222.0,
+      "arithmetic_gap_yuan": 13606.47500000894,
+      "required_prior_t": 453.5,
+      "load_pct": 11.733333333333333
+    },
+    {
+      "period": "2022Q1",
+      "production": 367.0,
+      "sales": 424.0,
+      "income": 10278.0,
+      "price": 242365.15,
+      "prior_price": 41892.56,
+      "closed_end": 165.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 56.0,
+      "load_pct": 24.466666666666665
+    },
+    {
+      "period": "2022Q2",
+      "production": 330.0,
+      "sales": 193.0,
+      "income": 8125.0,
+      "price": 420967.49,
+      "prior_price": 69540.78,
+      "closed_end": 302.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 0.0,
+      "load_pct": 22.0
+    },
+    {
+      "period": "2022Q3",
+      "production": 370.0,
+      "sales": 519.0,
+      "income": 21746.0,
+      "price": 419238.37,
+      "prior_price": 69356.98,
+      "closed_end": 153.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 148.0,
+      "load_pct": 24.666666666666668
+    },
+    {
+      "period": "2022Q4",
+      "production": 375.0,
+      "sales": 375.0,
+      "income": 16506.0,
+      "price": 440037.98,
+      "prior_price": 160620.27,
+      "closed_end": 153.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 0.0,
+      "load_pct": 25.0
+    },
+    {
+      "period": "2023Q1",
+      "production": 97.0,
+      "sales": 144.0,
+      "income": 5908.0,
+      "price": 410275.63,
+      "prior_price": 242365.15,
+      "closed_end": 106.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 46.0,
+      "load_pct": null
+    },
+    {
+      "period": "2023Q2",
+      "production": 105.0,
+      "sales": 173.0,
+      "income": 3868.0,
+      "price": 224101.19,
+      "prior_price": 420967.49,
+      "closed_end": 38.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 67.0,
+      "load_pct": null
+    },
+    {
+      "period": "2023Q3",
+      "production": 177.0,
+      "sales": 210.0,
+      "income": 5513.0,
+      "price": 262509.18,
+      "prior_price": 419238.37,
+      "closed_end": 5.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 32.0,
+      "load_pct": null
+    },
+    {
+      "period": "2023Q4",
+      "production": 335.0,
+      "sales": 325.0,
+      "income": 4685.0,
+      "price": 144129.75,
+      "prior_price": 440037.98,
+      "closed_end": 15.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 0.0,
+      "load_pct": null
+    },
+    {
+      "period": "2024Q1",
+      "production": 585.0,
+      "sales": 590.0,
+      "income": 5096.0,
+      "price": 86307.49,
+      "prior_price": 410275.63,
+      "closed_end": 10.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 4.0,
+      "load_pct": null
+    },
+    {
+      "period": "2024Q2",
+      "production": 173.0,
+      "sales": 103.0,
+      "income": 946.0,
+      "price": 92335.47,
+      "prior_price": 224101.19,
+      "closed_end": 80.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 0.0,
+      "load_pct": null
+    },
+    {
+      "period": "2024Q3",
+      "production": 0.0,
+      "sales": 80.0,
+      "income": 773.0,
+      "price": 96564.76,
+      "prior_price": 262509.18,
+      "closed_end": 0.0,
+      "arithmetic_gap_yuan": 0.0,
+      "required_prior_t": 79.0,
+      "load_pct": null
+    },
+    {
+      "period": "2024Q4",
+      "production": 32.0,
+      "sales": 0.0,
+      "income": 0.0,
+      "price": null,
+      "prior_price": 144129.75,
+      "closed_end": 32.0,
+      "arithmetic_gap_yuan": null,
+      "required_prior_t": 0.0,
+      "load_pct": null
+    }
+  ],
+  "lp": [
+    {
+      "alpha": 1,
+      "half_width": 0,
+      "minimum_inflow_t": 0.0
+    },
+    {
+      "alpha": 1,
+      "half_width": 0.5,
+      "minimum_inflow_t": 0.0
+    },
+    {
+      "alpha": 0.99,
+      "half_width": 0,
+      "minimum_inflow_t": 44.611828510982335
+    },
+    {
+      "alpha": 0.99,
+      "half_width": 0.5,
+      "minimum_inflow_t": 38.46510106697272
+    }
+  ],
+  "market": [
+    {
+      "window": "full",
+      "x": "spot",
+      "y": "price",
+      "log_x": true,
+      "log_y": true,
+      "sample": "as_reported",
+      "n": 18,
+      "same": 14,
+      "opposite": 4,
+      "corr": 0.8182267158741474,
+      "loo_min": 0.7719698856978435,
+      "loo_max": 0.8444914501640033
+    },
+    {
+      "window": "full",
+      "x": "spot",
+      "y": "price",
+      "log_x": true,
+      "log_y": true,
+      "sample": "amount_consistent",
+      "n": 14,
+      "same": 10,
+      "opposite": 4,
+      "corr": 0.7599411217856269,
+      "loo_min": 0.6932798955115383,
+      "loo_max": 0.8079378256007997
+    },
+    {
+      "window": "full",
+      "x": "price",
+      "y": "plant",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 18,
+      "same": 6,
+      "opposite": 12,
+      "corr": -0.45104135783988203,
+      "loo_min": -0.5258412805265581,
+      "loo_max": -0.2310178339188986
+    },
+    {
+      "window": "full",
+      "x": "price",
+      "y": "plant",
+      "log_x": true,
+      "log_y": false,
+      "sample": "amount_consistent",
+      "n": 14,
+      "same": 5,
+      "opposite": 9,
+      "corr": -0.35356327133787185,
+      "loo_min": -0.40683605442944415,
+      "loo_max": -0.23844233373734644
+    },
+    {
+      "window": "full",
+      "x": "price",
+      "y": "sales",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 18,
+      "same": 6,
+      "opposite": 12,
+      "corr": -0.21511159302081598,
+      "loo_min": -0.3941266506549597,
+      "loo_max": -0.125663268844703
+    },
+    {
+      "window": "full",
+      "x": "price",
+      "y": "sales",
+      "log_x": true,
+      "log_y": false,
+      "sample": "amount_consistent",
+      "n": 14,
+      "same": 5,
+      "opposite": 9,
+      "corr": -0.37504406362621157,
+      "loo_min": -0.43747763875574575,
+      "loo_max": -0.2716605114560058
+    },
+    {
+      "window": "full",
+      "x": "real",
+      "y": "national",
+      "log_x": true,
+      "log_y": true,
+      "sample": "as_reported",
+      "n": 19,
+      "same": 10,
+      "opposite": 9,
+      "corr": 0.09608248367642606,
+      "loo_min": 0.024394674487968067,
+      "loo_max": 0.18424213961351993
+    },
+    {
+      "window": "full",
+      "x": "real",
+      "y": "battery",
+      "log_x": true,
+      "log_y": true,
+      "sample": "as_reported",
+      "n": 19,
+      "same": 8,
+      "opposite": 11,
+      "corr": -0.07137702239433104,
+      "loo_min": -0.1488120498942253,
+      "loo_max": 0.061982090095807164
+    },
+    {
+      "window": "full",
+      "x": "real",
+      "y": "national",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 19,
+      "same": 10,
+      "opposite": 9,
+      "corr": 0.0946820824508349,
+      "loo_min": 0.023551602503321025,
+      "loo_max": 0.16006064504773554
+    },
+    {
+      "window": "full",
+      "x": "real",
+      "y": "battery",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 19,
+      "same": 8,
+      "opposite": 11,
+      "corr": -0.06115895815022168,
+      "loo_min": -0.13820001739900512,
+      "loo_max": 0.020819795610109396
+    },
+    {
+      "window": "full",
+      "x": "real",
+      "y": "plant",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 19,
+      "same": 8,
+      "opposite": 11,
+      "corr": -0.17965820458535828,
+      "loo_min": -0.32231660625404707,
+      "loo_max": 0.07655201974727688
+    },
+    {
+      "window": "full",
+      "x": "real",
+      "y": "sales",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 19,
+      "same": 7,
+      "opposite": 12,
+      "corr": -0.21815605146852954,
+      "loo_min": -0.35644727306641066,
+      "loo_max": -0.13090501523688158
+    },
+    {
+      "window": "full",
+      "x": "battery",
+      "y": "plant",
+      "log_x": false,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 19,
+      "same": 7,
+      "opposite": 12,
+      "corr": -0.3985711657796651,
+      "loo_min": -0.5394711860574525,
+      "loo_max": -0.1356233148410323
+    },
+    {
+      "window": "full",
+      "x": "plant",
+      "y": "sales",
+      "log_x": false,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 19,
+      "same": 12,
+      "opposite": 7,
+      "corr": 0.44437515237155284,
+      "loo_min": 0.27684252450499985,
+      "loo_max": 0.703328521264867
+    },
+    {
+      "window": "late",
+      "x": "spot",
+      "y": "price",
+      "log_x": true,
+      "log_y": true,
+      "sample": "as_reported",
+      "n": 6,
+      "same": 4,
+      "opposite": 2,
+      "corr": 0.8783955585499045,
+      "loo_min": 0.8388466977837921,
+      "loo_max": 0.9594655725920144
+    },
+    {
+      "window": "late",
+      "x": "spot",
+      "y": "price",
+      "log_x": true,
+      "log_y": true,
+      "sample": "amount_consistent",
+      "n": 6,
+      "same": 4,
+      "opposite": 2,
+      "corr": 0.8783955585499045,
+      "loo_min": 0.8388466977837921,
+      "loo_max": 0.9594655725920144
+    },
+    {
+      "window": "late",
+      "x": "price",
+      "y": "plant",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 6,
+      "same": 1,
+      "opposite": 5,
+      "corr": -0.6233006055344695,
+      "loo_min": -0.8642930762972681,
+      "loo_max": -0.5381743200874297
+    },
+    {
+      "window": "late",
+      "x": "price",
+      "y": "plant",
+      "log_x": true,
+      "log_y": false,
+      "sample": "amount_consistent",
+      "n": 6,
+      "same": 1,
+      "opposite": 5,
+      "corr": -0.6233006055344695,
+      "loo_min": -0.8642930762972681,
+      "loo_max": -0.5381743200874297
+    },
+    {
+      "window": "late",
+      "x": "price",
+      "y": "sales",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 6,
+      "same": 1,
+      "opposite": 5,
+      "corr": -0.571390325158923,
+      "loo_min": -0.7369860590334116,
+      "loo_max": -0.4793177959385316
+    },
+    {
+      "window": "late",
+      "x": "price",
+      "y": "sales",
+      "log_x": true,
+      "log_y": false,
+      "sample": "amount_consistent",
+      "n": 6,
+      "same": 1,
+      "opposite": 5,
+      "corr": -0.571390325158923,
+      "loo_min": -0.7369860590334116,
+      "loo_max": -0.4793177959385316
+    },
+    {
+      "window": "late",
+      "x": "real",
+      "y": "national",
+      "log_x": true,
+      "log_y": true,
+      "sample": "as_reported",
+      "n": 7,
+      "same": 3,
+      "opposite": 4,
+      "corr": 0.7392996628803654,
+      "loo_min": 0.5876561795970862,
+      "loo_max": 0.8603540565330321
+    },
+    {
+      "window": "late",
+      "x": "real",
+      "y": "battery",
+      "log_x": true,
+      "log_y": true,
+      "sample": "as_reported",
+      "n": 7,
+      "same": 3,
+      "opposite": 4,
+      "corr": 0.6693078066918696,
+      "loo_min": 0.47820043726645534,
+      "loo_max": 0.8898572235120595
+    },
+    {
+      "window": "late",
+      "x": "real",
+      "y": "national",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 7,
+      "same": 3,
+      "opposite": 4,
+      "corr": 0.7618449173382381,
+      "loo_min": 0.6708198065355094,
+      "loo_max": 0.8623876738962898
+    },
+    {
+      "window": "late",
+      "x": "real",
+      "y": "battery",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 7,
+      "same": 3,
+      "opposite": 4,
+      "corr": 0.7979684894231258,
+      "loo_min": 0.6859255934999257,
+      "loo_max": 0.9096814678865238
+    },
+    {
+      "window": "late",
+      "x": "real",
+      "y": "plant",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 7,
+      "same": 1,
+      "opposite": 6,
+      "corr": -0.5446875169330244,
+      "loo_min": -0.6539063853480163,
+      "loo_max": -0.18804410316742515
+    },
+    {
+      "window": "late",
+      "x": "real",
+      "y": "sales",
+      "log_x": true,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 7,
+      "same": 2,
+      "opposite": 5,
+      "corr": -0.6814385724559664,
+      "loo_min": -0.775803529694971,
+      "loo_max": -0.47521085453166106
+    },
+    {
+      "window": "late",
+      "x": "battery",
+      "y": "plant",
+      "log_x": false,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 7,
+      "same": 3,
+      "opposite": 4,
+      "corr": -0.697789423180655,
+      "loo_min": -0.9063129783182464,
+      "loo_max": -0.26408442381605585
+    },
+    {
+      "window": "late",
+      "x": "plant",
+      "y": "sales",
+      "log_x": false,
+      "log_y": false,
+      "sample": "as_reported",
+      "n": 7,
+      "same": 6,
+      "opposite": 1,
+      "corr": 0.9311676166522108,
+      "loo_min": 0.7923736348141285,
+      "loo_max": 0.9836856058668985
+    }
+  ],
+  "local_sha256": {
+    "quarters.csv": "8d186e3030b7ef4f4f2218bb2ef58e4cb1c17f251d285c4bbb3a6b1770b1a116",
+    "yearly.csv": "da73e68ff08f78609f109ebc1d948ee58e5c055085ae76e5ac590efa3efe6f1f",
+    "coverage.csv": "b4522ce064d8b7fc201441eb6415b97eb7069abba4986d93c71b36be8bf1973c",
+    "purchases.csv": "f2343506282c20a79f3c29a2577b4989ea7e713cf8b5c8c68f1c834ff09b5c01",
+    "capacity.csv": "d8c29c6072ebb3ec2d435f352aaee665f8673c12362287ab2cdd7e9692ed99b8",
+    "monthly_lp_witness_not_data.csv": "1fe5fcbbb3cb36c9b73170000e35f2cad7b2571b71dfc910d58555791f368288",
+    "bounds.csv": "d7ce5d285d71b10a5c46f5a4fc74164f4144471591619fd6a6c03a7d6163edef",
+    "market.csv": "2d411f55a35b5bddd0ee75f5d204cfbe86ea391b8eff36af42e397dc4169d34d",
+    "moments.csv": "afffb2ea5520a32fcc841f94c8005a231630e69c66bc65c8f600a951e6e4f2af"
+  }
+}

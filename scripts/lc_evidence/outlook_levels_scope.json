@@ -1,0 +1,21 @@
+{
+  "version": "LC_OUTLOOK_LEVELS_01",
+  "status": "Retrospective sensitivity. The 2023-05 issue and indicative estimates were known before defining this check. No new model, estimation, price, or date selection by sign.",
+  "source": "Require the same SMM articles and archived dates as outlook. Parse first quantity, lagged quantity and forecast directly from prose. Never fill the initial report with the later workbook. Reserve later lagged levels for a compatibility check.",
+  "support": [
+    "2022-11",
+    "2024-07"
+  ],
+  "omitted_unit": "2023-05",
+  "contradictory_unit": "2024-06",
+  "coverage": "Only these 21 months have an outlook, current and previous figures. Exclude conflicting units everywhere. Omitted unit is never in the main panel. Include only as sensitivity if the stated growth is compatible with an interpretation in tonnes.",
+  "panels": {
+    "clear": "Explicit coherent units only.",
+    "conditional": "Include missing unit on the assumption it is tonnes.",
+    "compatible": "From clear keep only where printed actual growth is compatible with the earlier base up to last-digit rounding. An ex post diagnostic.",
+    "tonnes": "From clear keep only lag, forecast and actual printed at tonne precision."
+  },
+  "comparison": "Separate differences in published log growth rates, differences in log levels and implied base/rounding. For each month compare actual and outlook against the same original lag. No literal revision inferred without the denominator. Follow last-digit uncertainties as arithmetic sensitivity only.",
+  "nested": "After seeing the restricted panels, partition the original 29 and 25 observation covariances into two within-group terms and the between-group term. Keep the original scale and split only the fully documented group's contribution into levels and residuals. Repeat for the conditional panel.",
+  "price": "Monthly real spot and two-endpoint weighted pre, bridge, post, CPI each normalized by norms of full monthly price and printed log production growth. Also test unweighted strictly post-release nominal returns (first quote strictly after to last), and two and four successive changes on the same four-change support. Normalize each unweighted case by its own price norm and printed output norm. Center in each panel. Single-month omissions do not bridge gaps."
+}

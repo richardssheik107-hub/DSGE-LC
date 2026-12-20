@@ -1,0 +1,15 @@
+{
+  "price": "same CPI-deflated monthly battery-grade spot log change as outlook",
+  "start": "2024-05",
+  "end": "2025-09",
+  "panels": [
+    "published",
+    "outlook_overlap",
+    "direct",
+    "levels",
+    "without_tail"
+  ],
+  "quantity": "log1p(rate/100) or log of adjacent printed total ratio; do not splice or smooth. Keep estimate and third party reports distinct.",
+  "influence": "all one and two deletions after log changes. Also fix months and explore bounds for convex combinations of the two published log changes by month, retaining common normalization. No statistical identification.",
+  "version": "Retrospective sensitivity after seeing individual source disagreements. No tuning or first-release claim."
+}

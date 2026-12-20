@@ -1,0 +1,18 @@
+{
+  "origin": "Additional diagnostic after reading the 2024Q3 and 2024Q4 releases. Preserve all quarterly product observations found in 2020Q1-2025Q3 and label the subsequent 2025Q4 inspection separately. Annual 2019 stock is an opening anchor only. No extra observations in the main monthly panel.",
+  "identity": "Product volumes in tonnes. Compare the firm's own quarterly production and sales, not national primary supply. No quarterly inventory reports inferred from annual endpoints. Keep flows distinct from tonnes already committed and from shipment and payment dates.",
+  "tests": "Reconcile published quarters to annual production and sales, independently check year-end stock. For a closed accounting counterfactual, allow any monthly nonnegative production and sales within the quarterly totals and annual constraints. Joint across 60 months. For the synthetic 1 percent loss also minimize additional nonnegative monthly inflows, allowing free disposals. These are required balancing items conditional on our test, not actual transfers.",
+  "alpha": [
+    1,
+    0.99
+  ],
+  "tonnage_half_width": [
+    0,
+    0.5
+  ],
+  "revenue_half_width_10k": 0.5,
+  "quote_half_width": 0.005,
+  "rounding": "Relax all tonnages independently by half a tonne in either direction even for rows with decimals (subject to nonnegativity). A sales price times tonnage reconciliation uses these bounds and +/-0.5 ten thousand yuan, +/-0.005 yuan per tonne. Do not replace inconsistent rows.",
+  "capacity": "Use only 2020, 2021, 2022 where the dated issuer reply reports design capacity and realized utilization jointly. No backfill of 2023-2025 capacities. Quarter annualization compares to an equal fourth of that annual denominator, not to running days or rated monthly capacity.",
+  "precision": "LP primal residual and dual certificate tolerance of 1e-7 tonne; compare direct aggregate accounting with a closed and a relaxed path. No actual cost parameter, ordering lag or survival probability is estimated."
+}

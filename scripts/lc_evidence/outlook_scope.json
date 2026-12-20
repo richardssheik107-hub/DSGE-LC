@@ -1,0 +1,29 @@
+{
+  "version": "LC_PRODUCTION_OUTLOOK_01",
+  "model": "LC_DSGE_EQCHAIN_20261126",
+  "base": "75b3b5f57a4884a055961500355e02a17a516cd7",
+  "scope": "Supplementary after reading past prices and published projections. No structural estimation, trading rule, selection by sign or real-time claim. Public SMM monthly reports for the prior observation month. Keep survey projections distinct from firm decisions, realized growth, signed orders, SMM later revisions and rational expectations.",
+  "target": [
+    "2022-11",
+    "2025-09"
+  ],
+  "numeric": [
+    "2022-11",
+    "2025-03"
+  ],
+  "lfp_common": [
+    "2022-11",
+    "2024-08"
+  ],
+  "coverage": "Earliest continuous signed quantitative outlook through the end of 2025Q1. Leave unsigned magnitude, narrative outlook and missing values empty. No absolute forecasts converted. Compare a second, contiguous early block with explicit LFP rates for both products. August 2024's brief is LC only. Do not patch holes with other products.",
+  "first": "Use published month-on-month growth, not levels from a second vintage. For a printed interval use arithmetic midpoint in percentage points only as display baseline and carry exact endpoints. Test spread across intervals plus half last digit on point statements and release values as reporting sensitivities, not probability bands.",
+  "decompose": "Each path x is CPI-deflated change in log of monthly arithmetic average spot. y is reported first LC log gross change. f is the prior report outlook in the same units, r=y-f. Split x into the previous closing quote minus previous average, contributions of daily repricing strictly before, on, and after the outlook's date, and a CPI term. Normalize the centered inner products of price terms vs f,r by the centered norms of x,y. Also run with month-of-year controls. Never use a missing day as a zero market return.",
+  "diagnostics": "All numeric months; separately only realized releases after month-end and an outlook inside the month with a quote strictly on either side. Repeat every leave-one-out with no gap bridging. Repeat with revised monthly output and decompose changes to the score on exactly the original denominator. LFP comparator on the prespecified joint block.",
+  "source_2210": {
+    "key": "SMM2210",
+    "url": "https://news.smm.cn/news/101996438",
+    "time": "2022-11-10 17:41",
+    "sha256": "36281b6cad7729d4f9e7e59427f6e79f310847c98b4b1e6a3684d24ccfa43ef8"
+  },
+  "vintage_note": "Titles are the production month, not the forecast month. One outlook per source, even when statements end up wrong. 2024-06 has contradictory units on the forecast level. Retain explicit rate, show sensitivity dropping that event. January 2025 outcome was already issued before month end."
+}
