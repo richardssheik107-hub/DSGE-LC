@@ -1,0 +1,700 @@
+{
+  "plan": {
+    "cases": 288,
+    "windows": {
+      "all": [],
+      "june": [
+        "2023-06"
+      ],
+      "both": [
+        "2023-05",
+        "2023-06"
+      ]
+    },
+    "first": "2020-01",
+    "last": "2025-09",
+    "plan": [
+      "2022-12",
+      "2025-03"
+    ],
+    "rates": [
+      "2023-01",
+      "2025-09"
+    ],
+    "selected": [
+      133,
+      142
+    ],
+    "tape_seed": 202612205402,
+    "paths": 32768,
+    "block": 128,
+    "cushion": 1e-07,
+    "rate_source": "latest_aggregate_monthly",
+    "note": "Verify published moment certificates directly on unwhitened matrices. Replay only the named maxima of five and five_K from the existing counts. No search, no new historical observation, no structure estimation."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "docs/validation/lc_evidence_operating_moments_20261220.json": "d38787bac7ad129ef39deaafbe6ea5519c1c6f945e55dac4070f754183359fd3",
+    "docs/validation/lc_evidence_operating_sample_20261220.json": "72f51042f8a348a2d1a9c44497c85cb034293fb5e6622369755f74a34b1dd8ea",
+    "docs/validation/lc_evidence_start_rigidity_20261220.json": "f8b040cb29d95b28b9f0d91186b144d8382c496cfc85f6e4e343a9e11a039449",
+    "docs/validation/lc_evidence_line_observation_20261220.json": "687d51558fc6469fb258c17af970deaa8b404bd63dd4114a7e449626e2903988",
+    "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+    "scripts/lc_evidence/moment_review.py": "a5fb82d34337a7ab35595f673c8a344e0fee8ad5e2f3fa6ee12eeca0718b3f2d"
+  },
+  "clock": {
+    "outside": [
+      "2025-01",
+      "2025-02"
+    ],
+    "release_in_month": [
+      "2024-12",
+      "2025-01"
+    ],
+    "ranges": 4
+  },
+  "windows": {
+    "all": {
+      "records": {
+        "price": {
+          "safe": 0.009946561315130796,
+          "low": 0.009946661315130077,
+          "high": 0.009946672812155166,
+          "dual_gap": 7.181755190543981e-16,
+          "primal_gap": 1.0518148851890174e-13
+        },
+        "price_plan": {
+          "safe": 0.0901501476019802,
+          "low": 0.09015024760197167,
+          "high": 0.09015094841893105,
+          "dual_gap": 8.534839501805891e-15,
+          "primal_gap": 3.606837051250977e-14
+        },
+        "price_plan_error": {
+          "safe": 0.09118288618082426,
+          "low": 0.09118298618081519,
+          "high": 0.09118358821586013,
+          "dual_gap": 9.076073226310655e-15,
+          "primal_gap": 1.4085954624931674e-14
+        },
+        "price_utilization": {
+          "safe": 0.00994656030184397,
+          "low": 0.009946660301855332,
+          "high": 0.009946670200549845,
+          "dual_gap": 1.1362438767648086e-14,
+          "primal_gap": 1.3322676295501878e-14
+        },
+        "all_utilization": {
+          "safe": 0.09572736406033655,
+          "low": 0.09572746406032609,
+          "high": 0.09572861106712557,
+          "dual_gap": 1.04638520070921e-14,
+          "primal_gap": 2.0899948438568572e-14
+        },
+        "price_running": {
+          "safe": 0.09127584593838156,
+          "low": 0.09127594593836548,
+          "high": 0.09127684697853741,
+          "dual_gap": 1.6084356069256955e-14,
+          "primal_gap": 2.914335439641036e-15
+        },
+        "all_running": {
+          "safe": 0.12503868170032714,
+          "low": 0.1250387817003326,
+          "high": 0.1250403596977348,
+          "dual_gap": 5.467848396278896e-15,
+          "primal_gap": 4.829470157119431e-15
+        },
+        "drop_lag_variance_price": {
+          "safe": 0.0,
+          "low": 0.0,
+          "high": 9.039297088619946e-14,
+          "dual_gap": 0.0,
+          "primal_gap": 9.036174586363188e-14
+        },
+        "drop_lag_variance_plus_plan": {
+          "safe": 0.0901501476019789,
+          "low": 0.09015024760197062,
+          "high": 0.09015094841891406,
+          "dual_gap": 8.28503932126523e-15,
+          "primal_gap": 3.4958147487884617e-14
+        },
+        "drop_lag_variance_plus_scales": {
+          "safe": 0.09118288618082457,
+          "low": 0.09118298618081525,
+          "high": 0.09118358821586174,
+          "dual_gap": 9.325873406851315e-15,
+          "primal_gap": 2.0136670109138777e-14
+        },
+        "drop_lag_variance_plus_utilization": {
+          "safe": 0.09572736406033598,
+          "low": 0.09572746406032506,
+          "high": 0.09572861106713444,
+          "dual_gap": 1.0921819004749977e-14,
+          "primal_gap": 2.238487173400472e-14
+        },
+        "drop_both_variances_price": {
+          "safe": 0.0,
+          "low": 0.0,
+          "high": 3.058664432842306e-14,
+          "dual_gap": 0.0,
+          "primal_gap": 3.019806626980426e-14
+        },
+        "drop_both_variances_plus_plan": {
+          "safe": 0.08710272375494939,
+          "low": 0.08710282375494066,
+          "high": 0.08710337000086095,
+          "dual_gap": 8.729128531115293e-15,
+          "primal_gap": 2.7353119769202294e-14,
+          "constraint": {
+            "weights": [
+              -0.009547216200394287,
+              -0.4923605689108002,
+              0.0056881642530540654,
+              0.49240405063565157
+            ],
+            "at_least": 0.17487268652534899,
+            "if_three": 0.17689278478214632,
+            "lag_error_cap": 0.024101677315889858,
+            "lag_error_cap_01": 0.051164994746712045
+          }
+        },
+        "drop_both_variances_plus_scales": {
+          "safe": 0.08758145885424332,
+          "low": 0.08758155885423582,
+          "high": 0.08758205976405564,
+          "dual_gap": 7.494005416219807e-15,
+          "primal_gap": 2.3370194668359545e-14
+        },
+        "drop_both_variances_plus_utilization": {
+          "safe": 0.09571861268027165,
+          "low": 0.09571871268026252,
+          "high": 0.09571986213989818,
+          "dual_gap": 9.131584377541913e-15,
+          "primal_gap": 2.954581024283698e-14
+        }
+      },
+      "leaders": {
+        "five": {
+          "count": 6,
+          "ids": [
+            133
+          ]
+        },
+        "five_K": {
+          "count": 3,
+          "ids": [
+            142
+          ]
+        },
+        "five_B": {
+          "count": 0,
+          "ids": []
+        }
+      },
+      "first_three": {
+        "atoms": [
+          [
+            "price",
+            0
+          ],
+          [
+            "price",
+            1
+          ],
+          [
+            "price",
+            2
+          ],
+          [
+            "plus_plan",
+            1
+          ]
+        ],
+        "weights": [
+          0.06367111870840235,
+          0.015642877603809596,
+          0.06522566923401503,
+          0.8554603344537731
+        ],
+        "first_three": 1.1102230246251565e-16,
+        "last": 0.17911640884670793,
+        "lag_error": 0.021138456513779824
+      },
+      "min_q_eigenvalue": 7.3222899836544784e-09
+    },
+    "june": {
+      "records": {
+        "price": {
+          "safe": 0.04842518637881754,
+          "low": 0.04842528637881259,
+          "high": 0.04842641022708668,
+          "dual_gap": 4.954370247389761e-15,
+          "primal_gap": 7.78543896018391e-15
+        },
+        "price_plan": {
+          "safe": 0.0596468883820036,
+          "low": 0.059646988381998105,
+          "high": 0.05964809568112877,
+          "dual_gap": 5.495603971894525e-15,
+          "primal_gap": 4.766326222593875e-14
+        },
+        "price_plan_error": {
+          "safe": 0.06301982150452494,
+          "low": 0.06301992150451821,
+          "high": 0.06302068691874275,
+          "dual_gap": 6.7307270867900115e-15,
+          "primal_gap": 1.1014800183062334e-13
+        },
+        "price_utilization": {
+          "safe": 0.048450188961127585,
+          "low": 0.048450288961123036,
+          "high": 0.0484508588388982,
+          "dual_gap": 4.551914400963142e-15,
+          "primal_gap": 1.078998002057574e-13
+        },
+        "all_utilization": {
+          "safe": 0.08228711426400559,
+          "low": 0.08228721426399732,
+          "high": 0.0822881361432663,
+          "dual_gap": 8.271161533457416e-15,
+          "primal_gap": 7.965850201685498e-15
+        },
+        "price_running": {
+          "safe": 0.10143809834413406,
+          "low": 0.10143819834411685,
+          "high": 0.10143918840463462,
+          "dual_gap": 1.7208456881689926e-14,
+          "primal_gap": 9.71445146547012e-15
+        },
+        "all_running": {
+          "safe": 0.15087902334040815,
+          "low": 0.15087912334039366,
+          "high": 0.1508805263868589,
+          "dual_gap": 1.4488410471358293e-14,
+          "primal_gap": 7.882583474838611e-15
+        },
+        "drop_lag_variance_price": {
+          "safe": 0.0,
+          "low": 0.0,
+          "high": 1.1511624986582092e-14,
+          "dual_gap": 0.0,
+          "primal_gap": 1.1463052729254741e-14
+        },
+        "drop_lag_variance_plus_plan": {
+          "safe": 0.05920220732546211,
+          "low": 0.059202307325458815,
+          "high": 0.059203509698189424,
+          "dual_gap": 3.2959746043559335e-15,
+          "primal_gap": 4.6428139111043265e-14
+        },
+        "drop_lag_variance_plus_scales": {
+          "safe": 0.062019633431879544,
+          "low": 0.06201973343187306,
+          "high": 0.06202112150386288,
+          "dual_gap": 6.4878658001532585e-15,
+          "primal_gap": 1.1293743717999405e-13
+        },
+        "drop_lag_variance_plus_utilization": {
+          "safe": 0.07827824461187369,
+          "low": 0.07827834461187276,
+          "high": 0.0782799826814468,
+          "dual_gap": 9.298117831235686e-16,
+          "primal_gap": 5.093148125467906e-15
+        },
+        "drop_both_variances_price": {
+          "safe": 0.0,
+          "low": 0.0,
+          "high": 2.0483614804334138e-14,
+          "dual_gap": 0.0,
+          "primal_gap": 2.0421164759198973e-14
+        },
+        "drop_both_variances_plus_plan": {
+          "safe": 0.056137230960706885,
+          "low": 0.05613733096070662,
+          "high": 0.056138119518940016,
+          "dual_gap": 2.706168622523819e-16,
+          "primal_gap": 2.8782531913407183e-14,
+          "constraint": {
+            "weights": [
+              -0.010208253143024777,
+              -0.4917138968364534,
+              0.006041742371709626,
+              0.4920361076487121
+            ],
+            "at_least": 0.11270774429821603,
+            "if_three": 0.11409168979278635,
+            "lag_error_cap": 0.025680152185822896,
+            "lag_error_cap_01": 0.05103174130633005
+          }
+        },
+        "drop_both_variances_plus_scales": {
+          "safe": 0.05698899808691899,
+          "low": 0.05698909808691502,
+          "high": 0.05699046662274654,
+          "dual_gap": 3.975986206938842e-15,
+          "primal_gap": 2.516042929556761e-14
+        },
+        "drop_both_variances_plus_utilization": {
+          "safe": 0.07827813704217984,
+          "low": 0.07827823704217926,
+          "high": 0.0782801342513363,
+          "dual_gap": 5.828670879282072e-16,
+          "primal_gap": 1.164346397075633e-14
+        }
+      },
+      "leaders": {
+        "five": {
+          "count": 39,
+          "ids": [
+            133
+          ]
+        },
+        "five_K": {
+          "count": 28,
+          "ids": [
+            142
+          ]
+        },
+        "five_B": {
+          "count": 0,
+          "ids": []
+        }
+      },
+      "first_three": {
+        "atoms": [
+          [
+            "price",
+            0
+          ],
+          [
+            "price",
+            1
+          ],
+          [
+            "price",
+            2
+          ],
+          [
+            "plus_plan",
+            2
+          ]
+        ],
+        "weights": [
+          0.052886372371913286,
+          0.03596360231573269,
+          0.06507275508358885,
+          0.8460772702287652
+        ],
+        "first_three": 1.1102230246251565e-16,
+        "last": 0.11681581748640658,
+        "lag_error": 0.022282103295690164
+      },
+      "min_q_eigenvalue": 7.334786237024829e-09
+    },
+    "both": {
+      "records": {
+        "price": {
+          "safe": 0.0996891127846521,
+          "low": 0.09968921278464155,
+          "high": 0.09969086507124254,
+          "dual_gap": 1.0560996521746802e-14,
+          "primal_gap": 1.887379141862766e-14
+        },
+        "price_plan": {
+          "safe": 0.09969098125116359,
+          "low": 0.09969108125115377,
+          "high": 0.09969190985417255,
+          "dual_gap": 9.825473767932635e-15,
+          "primal_gap": 4.418687638008123e-14
+        },
+        "price_plan_error": {
+          "safe": 0.09969215343313959,
+          "low": 0.09969225343312933,
+          "high": 0.09969405801358572,
+          "dual_gap": 1.0255685189974884e-14,
+          "primal_gap": 4.8433479449272454e-14
+        },
+        "price_utilization": {
+          "safe": 0.09971770837116689,
+          "low": 0.09971780837115686,
+          "high": 0.0997182531528516,
+          "dual_gap": 1.0033640585049852e-14,
+          "primal_gap": 9.46465128492946e-15
+        },
+        "all_utilization": {
+          "safe": 0.09971768990391902,
+          "low": 0.09971778990390864,
+          "high": 0.09971828406890923,
+          "dual_gap": 1.0380585280245214e-14,
+          "primal_gap": 7.702172233337023e-14
+        },
+        "price_running": {
+          "safe": 0.0997165791548819,
+          "low": 0.09971667915487094,
+          "high": 0.09971810627512873,
+          "dual_gap": 1.0963452368173421e-14,
+          "primal_gap": 2.3175905639050143e-15
+        },
+        "all_running": {
+          "safe": 0.11261157938977369,
+          "low": 0.11261167938975462,
+          "high": 0.11261236938217623,
+          "dual_gap": 1.9068080447937064e-14,
+          "primal_gap": 5.4137250238284196e-14
+        },
+        "drop_lag_variance_price": {
+          "safe": 0.0,
+          "low": 0.0,
+          "high": 5.928590951498336e-14,
+          "dual_gap": 0.0,
+          "primal_gap": 5.918876500032866e-14
+        },
+        "drop_lag_variance_plus_plan": {
+          "safe": 0.03320368737753128,
+          "low": 0.03320378737752811,
+          "high": 0.03320473293988746,
+          "dual_gap": 3.1710745140856034e-15,
+          "primal_gap": 4.1619485635635556e-14
+        },
+        "drop_lag_variance_plus_scales": {
+          "safe": 0.035973083899563545,
+          "low": 0.0359731838995601,
+          "high": 0.03597447369416709,
+          "dual_gap": 3.4486302702418925e-15,
+          "primal_gap": 2.0039525594484076e-14
+        },
+        "drop_lag_variance_plus_utilization": {
+          "safe": 0.04090599004381501,
+          "low": 0.04090609004381017,
+          "high": 0.040906960869721336,
+          "dual_gap": 4.8433479449272454e-15,
+          "primal_gap": 2.3044066654875905e-14
+        },
+        "drop_both_variances_price": {
+          "safe": 0.0,
+          "low": 0.0,
+          "high": 2.2870594307278225e-14,
+          "dual_gap": 0.0,
+          "primal_gap": 2.275957200481571e-14
+        },
+        "drop_both_variances_plus_plan": {
+          "safe": 0.0275916979804065,
+          "low": 0.02759179798041089,
+          "high": 0.02759374637061862,
+          "dual_gap": 4.388850394221322e-15,
+          "primal_gap": 2.273181642920008e-14,
+          "constraint": {
+            "weights": [
+              -0.011419346561970491,
+              -0.49085027969406386,
+              0.007059770677793489,
+              0.4906706030660723
+            ],
+            "at_least": 0.055435029558001836,
+            "if_three": 0.05623262899385697,
+            "lag_error_cap": 0.02589312099170514,
+            "lag_error_cap_01": 0.047234355955626424
+          }
+        },
+        "drop_both_variances_plus_scales": {
+          "safe": 0.02917645736691775,
+          "low": 0.029176557366913353,
+          "high": 0.02917726416289452,
+          "dual_gap": 4.395789288125229e-15,
+          "primal_gap": 8.444633881055097e-15
+        },
+        "drop_both_variances_plus_utilization": {
+          "safe": 0.03974031070944852,
+          "low": 0.03974041070944914,
+          "high": 0.0397423445837326,
+          "dual_gap": 6.175615574477433e-16,
+          "primal_gap": 9.020562075079397e-15
+        }
+      },
+      "leaders": {
+        "five": {
+          "count": 148,
+          "ids": [
+            142
+          ]
+        },
+        "five_K": {
+          "count": 99,
+          "ids": [
+            142
+          ]
+        },
+        "five_B": {
+          "count": 0,
+          "ids": []
+        }
+      },
+      "first_three": {
+        "atoms": [
+          [
+            "price",
+            0
+          ],
+          [
+            "price",
+            1
+          ],
+          [
+            "price",
+            2
+          ],
+          [
+            "plus_plan",
+            1
+          ]
+        ],
+        "weights": [
+          0.12159318064873507,
+          0.19675136556209302,
+          0.02797816093489253,
+          0.6536772928542793
+        ],
+        "first_three": 5.898059818321144e-17,
+        "last": 0.06610654415780065,
+        "lag_error": 0.015553634307536576
+      },
+      "min_q_eigenvalue": 7.304449348860764e-09
+    }
+  },
+  "replays": {
+    "133": {
+      "all": {
+        "counts": {
+          "now": 2882,
+          "lag": 2551,
+          "price": 3866,
+          "plan": 3197,
+          "lag_miss": 405,
+          "pq": 391,
+          "strength": 29,
+          "four": 24,
+          "five": 6,
+          "K": 0,
+          "B": 0,
+          "five_K": 0,
+          "five_B": 0,
+          "five_K_and_rate": 0,
+          "five_B_and_rate": 0
+        },
+        "quantiles": 4.440892098500626e-16,
+        "boundary": 4.943826568071241e-06
+      },
+      "june": {
+        "counts": {
+          "now": 6191,
+          "lag": 6237,
+          "price": 4267,
+          "plan": 3508,
+          "lag_miss": 2278,
+          "pq": 1790,
+          "strength": 167,
+          "four": 126,
+          "five": 39,
+          "K": 0,
+          "B": 0,
+          "five_K": 0,
+          "five_B": 0,
+          "five_K_and_rate": 0,
+          "five_B_and_rate": 0
+        },
+        "quantiles": 7.216449660063518e-16,
+        "boundary": 1.2733529967112744e-06
+      },
+      "both": {
+        "counts": {
+          "now": 9622,
+          "lag": 554,
+          "price": 9884,
+          "plan": 12665,
+          "lag_miss": 7609,
+          "pq": 298,
+          "strength": 72,
+          "four": 70,
+          "five": 64,
+          "K": 0,
+          "B": 0,
+          "five_K": 0,
+          "five_B": 0,
+          "five_K_and_rate": 0,
+          "five_B_and_rate": 0
+        },
+        "quantiles": 3.3306690738754696e-16,
+        "boundary": 4.124765272284225e-06
+      }
+    },
+    "142": {
+      "all": {
+        "counts": {
+          "now": 3549,
+          "lag": 6453,
+          "price": 3513,
+          "plan": 6015,
+          "lag_miss": 297,
+          "pq": 875,
+          "strength": 45,
+          "four": 45,
+          "five": 4,
+          "K": 16186,
+          "B": 0,
+          "five_K": 3,
+          "five_B": 0,
+          "five_K_and_rate": 3,
+          "five_B_and_rate": 0
+        },
+        "quantiles": 1.1102230246251565e-15,
+        "boundary": 3.41400088199606e-08
+      },
+      "june": {
+        "counts": {
+          "now": 7869,
+          "lag": 12341,
+          "price": 3878,
+          "plan": 6514,
+          "lag_miss": 2117,
+          "pq": 3435,
+          "strength": 271,
+          "four": 263,
+          "five": 38,
+          "K": 16186,
+          "B": 0,
+          "five_K": 28,
+          "five_B": 0,
+          "five_K_and_rate": 28,
+          "five_B_and_rate": 0
+        },
+        "quantiles": 1.2212453270876722e-15,
+        "boundary": 9.917195591402361e-07
+      },
+      "both": {
+        "counts": {
+          "now": 12348,
+          "lag": 1878,
+          "price": 9343,
+          "plan": 19474,
+          "lag_miss": 7761,
+          "pq": 942,
+          "strength": 173,
+          "four": 173,
+          "five": 148,
+          "K": 16186,
+          "B": 0,
+          "five_K": 99,
+          "five_B": 0,
+          "five_K_and_rate": 88,
+          "five_B_and_rate": 0
+        },
+        "quantiles": 6.106226635438361e-16,
+        "boundary": 2.543171042090897e-07
+      }
+    }
+  },
+  "tape": "99d9b2b3f7bfcfc781b89dc034f337fa6baa87b45e9016abe0c9624165b7ac0e",
+  "local_sha256": {
+    "hits.csv": "8f8de011b0ec7a102ac0af3e634fd557dc70fdcc3a76e18c3b5c2ffce9a6489c"
+  }
+}

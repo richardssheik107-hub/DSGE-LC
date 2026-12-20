@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 54–55　企业计划、月报预告和开工数据的联合核验
+
+[实验入口](docs/55_lc_announcement_20261220.md) · [短样本](docs/54_lc_joint_windows.md) · [产能与利用率](docs/54e_lc_line_aligned.md) · [公开预告](docs/55a_lc_announcement_gap.md) · [货权和交付](docs/55c_lc_title_flow.md)
+
+现有局部规则能产生价量同向。但在同口径三工艺窗口，能对齐产能和利用率波动的同向方案仍低估利用率与价格的协动。全国月报的公开预告也不能直接当作企业内部指令。
+
 ## 50–52　开机、月内改排、建设节奏与两期备货（2026 年 12 月 20 日）
 
 [配对结果与复算](docs/52_lc_production_20261220.md) · [开机选择](docs/50a_lc_active_lines.md) · [改排时点](docs/50b_lc_active_revision.md) · [调查分母](docs/50c_lc_line_observation.md) · [备货与厂库](docs/51_lc_custody.md)
