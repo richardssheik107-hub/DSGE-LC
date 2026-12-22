@@ -1,0 +1,304 @@
+{
+  "plan": {
+    "sample": [
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08"
+    ],
+    "maturity": [
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07"
+    ],
+    "sessions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "quote": 10,
+    "leads": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "control": 0,
+    "unit": "lots; 1 tonne per lot per rule article 8; no model inputs",
+    "daily": "Sina archive, open_interest and volume. Do not anchor or reset the intraday sum.",
+    "hypothesis": "Sum signed cjbs from observed issue with opening stock zero, separately for snapshots and 5min. Include all updates, even after 15:00:00.",
+    "check": "Compare the two reconstructions with the daily field by contract and date. Verify missing bars independently with snapshots. No fill of a missing daily field.",
+    "limitation": "The pyTSL sources share a vendor. No exchange certification or trader matching."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/lc_evidence_supplement_20261217.json": "272953ff62c4988eb75745ac31704ffe6800d89c5714d0b9a80ff253bf5f218c",
+    "docs/validation/lc_evidence_contract_target_sources_20261223.json": "7f16e2e110fdc514c39d3463ab97b791947e4668ac15bbbfed0c4f3a9fd108ed",
+    "scripts/lc_evidence/position_bars.py": "17a53bf5d3d39a5b423a0a920d6fada9f6ff33806aa28429456865e943fa1479"
+  },
+  "coverage": {
+    "contracts": 26,
+    "files": 52,
+    "prior": 32,
+    "sessions": 502,
+    "tick_rows": 42442168,
+    "bar_rows": 221805,
+    "all_days": {
+      "cells": 4936,
+      "daily": 4929,
+      "bars": 4929,
+      "positive": 4929,
+      "no_trade_change": 6,
+      "final_positive": 4622,
+      "late_volume": 193,
+      "late_net": 368,
+      "late_without_trade": 233,
+      "odd": 2437,
+      "early_match": 4553,
+      "tick_match": 4912,
+      "volume_match": 4911,
+      "cross": 4922,
+      "matched": 4905,
+      "joint": 4904
+    },
+    "pre_delivery": {
+      "cells": 4786,
+      "daily": 4785,
+      "bars": 4785,
+      "positive": 4785,
+      "no_trade_change": 0,
+      "final_positive": 4567,
+      "late_volume": 190,
+      "late_net": 219,
+      "late_without_trade": 87,
+      "odd": 2368,
+      "early_match": 4552,
+      "tick_match": 4768,
+      "volume_match": 4767,
+      "cross": 4785,
+      "matched": 4768,
+      "joint": 4767
+    },
+    "absent_bars_with_flat_tape": 1,
+    "bar_tick_difference": 0
+  },
+  "windows": {
+    "next": {
+      "first_ten": {
+        "cells": 150,
+        "daily": 150,
+        "bars": 150,
+        "positive": 150,
+        "no_trade_change": 0,
+        "final_positive": 150,
+        "late_volume": 60,
+        "late_net": 81,
+        "late_without_trade": 26,
+        "odd": 65,
+        "early_match": 69,
+        "tick_match": 150,
+        "volume_match": 150,
+        "cross": 150,
+        "matched": 150,
+        "joint": 150
+      },
+      "tenth": {
+        "cells": 15,
+        "daily": 15,
+        "bars": 15,
+        "positive": 15,
+        "no_trade_change": 0,
+        "final_positive": 15,
+        "late_volume": 0,
+        "late_net": 4,
+        "late_without_trade": 4,
+        "odd": 8,
+        "early_match": 11,
+        "tick_match": 15,
+        "volume_match": 15,
+        "cross": 15,
+        "matched": 15,
+        "joint": 15
+      }
+    },
+    "strip": {
+      "first_ten": {
+        "cells": 1650,
+        "daily": 1650,
+        "bars": 1650,
+        "positive": 1650,
+        "no_trade_change": 0,
+        "final_positive": 1596,
+        "late_volume": 93,
+        "late_net": 108,
+        "late_without_trade": 37,
+        "odd": 805,
+        "early_match": 1541,
+        "tick_match": 1649,
+        "volume_match": 1649,
+        "cross": 1650,
+        "matched": 1649,
+        "joint": 1649
+      },
+      "tenth": {
+        "cells": 165,
+        "daily": 165,
+        "bars": 165,
+        "positive": 165,
+        "no_trade_change": 0,
+        "final_positive": 161,
+        "late_volume": 6,
+        "late_net": 8,
+        "late_without_trade": 5,
+        "odd": 77,
+        "early_match": 157,
+        "tick_match": 165,
+        "volume_match": 165,
+        "cross": 165,
+        "matched": 165,
+        "joint": 165
+      }
+    },
+    "expiring": {
+      "first_ten": {
+        "cells": 150,
+        "daily": 144,
+        "bars": 144,
+        "positive": 144,
+        "no_trade_change": 6,
+        "final_positive": 55,
+        "late_volume": 3,
+        "late_net": 149,
+        "late_without_trade": 146,
+        "odd": 69,
+        "early_match": 1,
+        "tick_match": 144,
+        "volume_match": 144,
+        "cross": 137,
+        "matched": 137,
+        "joint": 137
+      },
+      "tenth": {
+        "cells": 15,
+        "daily": 13,
+        "bars": 13,
+        "positive": 13,
+        "no_trade_change": 2,
+        "final_positive": 6,
+        "late_volume": 3,
+        "late_net": 15,
+        "late_without_trade": 12,
+        "odd": 0,
+        "early_match": 0,
+        "tick_match": 13,
+        "volume_match": 13,
+        "cross": 9,
+        "matched": 9,
+        "joint": 9
+      }
+    }
+  },
+  "rules": {
+    "old": {
+      "sha256": "f37b2ca95fb7bd2a18803df694ced652cb3614dd547e405a7f3ab0184ab7feda",
+      "url": "https://www.cnstock.com/image/202307/11/20230711153418761.pdf",
+      "unit_page": 2,
+      "limit_note_page": 4
+    },
+    "new": {
+      "sha256": "6ed4f07b212df8a443824b1964c44e1a264524d6c611f66459b3e0d5508aa81a",
+      "url": "https://np-newsimg.dfcfw.com/download/A2_cms_f_20241206154415210337?abc694.pdf=&direct=1",
+      "unit_page": 2,
+      "limit_note_page": 4
+    }
+  },
+  "odd_months": 15,
+  "cutoff_gap_percent": {
+    "near_cutoff_gap": 5.7768,
+    "total_cutoff_gap": 0.1624
+  },
+  "supported": {
+    "next_supported": 15,
+    "all_supported": 15,
+    "next_ten": 15,
+    "all_ten": 14,
+    "next_no_late": 11,
+    "all_no_late": 8
+  },
+  "incomplete_full": [
+    "2024-09"
+  ],
+  "exceptions": [
+    {
+      "contract": "LC2504",
+      "date": "2024-09-02",
+      "lead": 7,
+      "session": 1
+    }
+  ],
+  "max_abs_lot_gap": 1,
+  "max_abs_volume_gap": 1,
+  "control": {
+    "missing_days": 6,
+    "silent": 6,
+    "late_reduction": 6,
+    "missing_tenth": 2,
+    "still_open": 4,
+    "final_zero": 15
+  },
+  "local_sha256": {
+    "sources.csv": "284b81c2d432b1059134a180f99fec85b57ce067b93bd221c8ca198d9c131669",
+    "history.csv": "3a4ed5493bb02d66c92e4c7944bb38e0d58ae362499d4a60aede3563d514225c",
+    "window.csv": "261c2e300d6703b5710e53613be69191fb62808b45473d31a302967c5f59d810",
+    "monthly.csv": "c49091060b85453aa32f5d6101b88298ef26a69b03291100218726bdacd04b52"
+  }
+}
