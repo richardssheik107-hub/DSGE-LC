@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-23 凌晨　联合短样本与工艺开工
+
+[同长模拟](docs/133_lc_joint_distance.md)发现，短历史有时重现相关方向，加入相对波动后仍有明显偏差。[分工艺开工](docs/118_lc_independent_plants.md)与[两期需求](docs/112_lc_queued_release.md)分别完成冻结检查。需求时点能改变升贴水方向，工艺分化的幅度仍不足。[设备可用性检验](docs/135_lc_availability_mix.md)说明只增加设备冲击还会牵动总量和价格。暂缓正式估计。
+
 ## 2026-12-23 凌晨　厂线实量、仓单与月内报价
 
 [检修与切换日历](docs/131_lc_plant_actuals.md) · [仓单和期限价差](docs/130_lc_warrant_clock.md) · [期货重新报价与涨跌窗口](docs/127_lc_within_quote.md)

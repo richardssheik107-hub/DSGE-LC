@@ -1,0 +1,96 @@
+{
+  "calendar": {
+    "short": [
+      53,
+      64
+    ],
+    "extended": [
+      53,
+      68
+    ]
+  },
+  "clock": "tenth",
+  "sources": [
+    "common_last",
+    "monthly"
+  ],
+  "features": [
+    "pq",
+    "ps",
+    "now",
+    "future",
+    "lag",
+    "qs",
+    "relative",
+    "relative_q",
+    "log_q_p",
+    "log_s_p",
+    "log_mix_p",
+    "log_b_p"
+  ],
+  "groups": {
+    "four": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "aggregate": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "correlations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scale": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "joint": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "pcg64": [
+    20261223012001,
+    20261223012002
+  ],
+  "train": 8192,
+  "eval": 32768,
+  "chunk": 2048,
+  "ridge": 0.1,
+  "secondary": [
+    0.02,
+    0.5
+  ],
+  "bands": [
+    0.025,
+    0.5,
+    0.975
+  ],
+  "test": "Mahalanobis rank conditional on a disjoint scale-training sample. Use equal-weight diagonal shrinkage in standardized coordinates. Report raw counts with equality, Monte Carlo plus one, first half and maximum standardized discrepancy. No fitting, outcome screening or pooling across surveyed stock definitions.",
+  "designs": "All m,p,q,r,t rules on policy_calendar plus two joint activation/three-stage variants at inventory coefficient four. Independent local linear solutions, not new nonlinear verification. Within each policy hypotheses refer to its specified iid primitive signs. Historical exploratory checks only."
+}
