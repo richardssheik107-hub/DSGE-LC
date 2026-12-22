@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-22 夜间　工艺切换、停产与履约备货
+
+[混线转用需要多少设备](docs/128_lc_mixed_lines.md) · [检修预告与库存](docs/121_lc_outage_news.md) · [事件日期与外部证据](docs/121b_lc_outage_evidence.md) · [长路径的债务边界](docs/111_lc_wealth_atlas.md)
+
+改用上月调查推算的设备构成后，六套方案只要允许足够多的设备切换原料，就能逐月覆盖工艺份额。转用量以一家公司的全部锂盐设计能力作比较尺度时，至少仍有 8/32 个月不合。生产受限的消息到来时，自由库存和实物总库存有时方向相反。保留长路径中债务触界和原始方程超差的案例。
+
 ## 2026-12-22 夜间　价格观测日与需求分期
 
 [同一批月份](docs/122_lc_target_precision.md) · [连续分期](docs/125_lc_timing_simplex.md) · [联合二阶矩](docs/123_lc_news_span.md) · [报价偏差的短样本核验](docs/124_lc_forecast_boundary.md)
