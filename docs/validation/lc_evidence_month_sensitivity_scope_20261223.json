@@ -1,0 +1,30 @@
+{
+  "stage": 138,
+  "scope": "After sections 122/133/135, before computing changes in days, quotes or deletions. Exploratory measurement checks on the seven section 135 tangents only. No changes to a previous archive, nonlinear solve or estimated parameter.",
+  "short": [
+    "2024-06",
+    "2025-04"
+  ],
+  "extended": [
+    "2024-06",
+    "2025-08"
+  ],
+  "sessions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "quote": "Same numbered trading day every month for both endpoints. CPI-deflated spot using the existing monthly CPI chain. Same quoted next-month close for spread. Evolving time-to-expiry and within-month information sets not modeled, so all non-10 dates are measurement sensitivities rather than new model forecasts.",
+  "flow": "Retain raw three-route monthly totals excluding recycling. Calendar comparison uses 30 times monthly tonnes divided by days in the civil month. Relative log changes invariant. In the intensity interpretation the unadjusted model q represents a constant-length month. Additional check for a literal monthly-flow model applies the same deterministic day correction to both sides. In the latter check only, fix model price variance at the observed one and remove the known day-length variance from the target adjusted variance before comparing stochastic components.",
+  "deletions": "For each panel keep all changes, delete each single change, or exclude all changes touching each original level. For internal levels the latter removes two neighboring changes; endpoint-only cases duplicate existing one-change cases and are counted once. Recenter without closing a gap or skipping any past structural innovation. Use the same observed month and data mask in model and market. For cross-window comparisons impose each long-window removal on the corresponding short-window dates.",
+  "comparisons": "For every deletion recompute per-innovation expected centered price, quantity, relative quantity, price-quantity and price-basis cross-products. Test quantity volatility conditional on nonnegative p-q and on nonnegative p-b. For fixed Hq, and jointly fixed Hq and Hr, compute attainable upper p-q correlation, and check whether p-q and p-b nonnegative are jointly possible. Compare signs of observed p-q and p-b separately and together with the model. Infeasible scales are distinct from negative conditional bounds.",
+  "cross_window": "Independent variances common to dates and both windows. Recompute bounds for Hq-short/long and Hr-short/long by the prior two-column argument and separately for raw sigma-short/long of p, q and r using single-column extrema. Use quantities in monthly and constant-length conventions, no annualization. Bound diagnostics on expected sample cross-products only. This is not a probability statement about an individual short realized history.",
+  "precision": "Finite support checks with explicit feasible weights and dual upper/outer inequalities. Reuse 135 guard 1e-9, tolerance 1e-7. Dates and samples not optimized. Guarded near-zero cases stay visible. No structural interpretation of more favorable dates."
+}

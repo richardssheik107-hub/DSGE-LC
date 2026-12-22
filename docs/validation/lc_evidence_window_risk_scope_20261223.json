@@ -1,0 +1,57 @@
+{
+  "coverage": "Retrospective stress of the 11/15 overlapping window comparison in 135/136, specified before this new simulation. No empirical estimation or change to a frozen rule.",
+  "families": [
+    "plants",
+    "joint"
+  ],
+  "policies": [
+    "same_all_peak_4",
+    "214_buffer_peak_4",
+    "same_all_peak_1",
+    "214_buffer_peak_1"
+  ],
+  "laws": [
+    "native",
+    "balanced",
+    "rare"
+  ],
+  "unit": "Original first three signs and shocks. Each of the 48 standardized equipment columns has coefficient 1/4 under both equipment laws. 16 columns per route. No multiplication of calendar dates.",
+  "rare_denominator": 256,
+  "sample_sizes": [
+    8192,
+    32768,
+    32768
+  ],
+  "seeds": [
+    20261223013901,
+    20261223013902,
+    20261223013903
+  ],
+  "chunk": 256,
+  "times": [
+    [
+      53,
+      64
+    ],
+    [
+      53,
+      68
+    ]
+  ],
+  "ridges": [
+    0.1,
+    0.5
+  ],
+  "features": "As in 133. Compare short, extended and stacked both from the very same path, retaining all correlations plus log scale ratios. No threshold chosen for model selection.",
+  "directions": "Exceed the observed short/extended ratio of Hq; same for Hr; both; both and positive price-quantity covariance in each window. Also check four signs separately in both windows, plus the observed pair of Hq/Hr ratios.",
+  "sources": [
+    "common_last",
+    "monthly"
+  ],
+  "levels": [
+    0.025,
+    0.5,
+    0.975
+  ],
+  "ref": "batch 1 fixes mean, SD and covariance, 2 and 3 separately for evaluation"
+}
