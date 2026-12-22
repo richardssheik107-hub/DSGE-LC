@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-22　工艺分化与可用产能
+
+[跨月生产规则](docs/90_lc_route_margin.md)与[统计产能中可用的比例](docs/91_lc_route_capacity.md)接续[完整实验进度](docs/89_lc_mechanism_decision.md)。2024 年至 2025 年 9 月，同月外购成本差与分工艺利用率的 77 组可比月对中有 42 组方向相反。允许分别延迟计价后，单看相邻月份可消除冲突，整段仍有每吨约 5,334 元的条件偏差下界。单独改变一种工艺的年度可用比例仍不够。保持原方程，继续核对矿源、订单与可用产能，暂缓正式估计。
+
 ## 2026-12-22　分工艺产量、采购结算与价格波动
 
 [实验判断与后续安排](docs/89_lc_mechanism_decision.md) · [矿料定价条款](docs/81_lc_ore_terms.md) · [计价滞后](docs/83_lc_lag_invoice.md) · [冲击支持条件](docs/85_lc_innovation_capacity.md) · [2025 年 8 月合约](docs/87_lc_expiry_tail.md) · [分工艺核算](docs/88_lc_summer_routes.md)
