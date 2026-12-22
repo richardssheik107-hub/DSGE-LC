@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-22 夜间　价格与产量何时可以同向
+
+[七组冻结政策的联合核对](docs/106_lc_marginal_report.md) · [工艺增产](docs/101_lc_marginal_routes.md) · [排产与披露时间](docs/102_lc_plan_composition.md) · [库存提货](docs/103_lc_pickup_bridge.md) · [工艺份额限制](docs/105_lc_marginal_region.md)
+
+不同工艺追加产量的成本和采购价传递可以改变相对产量的方向。一组对照的同期价量相关达到 +0.436，观测为 +0.464。但 28 组共同开工内点规则至少有 15/28 个月覆盖不了工艺份额。厂库规模与升贴水仍有偏差。保留合成实验，暂缓正式估计。
+
 ## 2026-12-22　分工艺生产、签约交货与库存的联合检验
 
 [本轮判断、结果与复算](docs/97_lc_dispatch_review.md) · [生产与分批定价](docs/92_lc_dispatch_equilibrium.md) · [订单时点](docs/93_lc_route_news.md) · [库存货权](docs/94_lc_advance_limit.md) · [短样本](docs/98_lc_dispatch_sampling.md) · [相对产量](docs/100_lc_dispatch_contrast.md)
