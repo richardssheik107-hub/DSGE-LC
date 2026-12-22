@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-22　库存调整和逐合约升贴水
+
+[本轮判断](docs/79a_lc_mechanism_status.md) · [厂库流向](docs/74_lc_flow_scope.md) · [价格共动](docs/75_lc_quote_scale.md) · [库存调整](docs/76_lc_stock_adjustment.md) · [交付节奏](docs/77_lc_delivery_timing.md) · [持仓与留货核对](docs/78_lc_basis_service.md) · [到期日对齐](docs/79_lc_expiry_clock.md)
+
+减缓机动货调整可以改善价库关系。价格振幅、库存水平和逐合约升贴水仍有较大偏差，正式估计暂缓。
+
 ## 2026-12-20　企业排产、订单时点和库存核验
 
 [实验进度与下一步](docs/73_lc_experiment_status.md) · [连续厂库](docs/69_lc_stock_bridge.md) · [实际签约日](docs/70_lc_wanrun_timing.md) · [调查与价库关系](docs/71_lc_stock_comovement.md) · [两类冲击的区别](docs/72_lc_stock_channels.md)
