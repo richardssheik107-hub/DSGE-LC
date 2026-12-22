@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-22　分工艺产量、采购结算与价格波动
+
+[实验判断与后续安排](docs/89_lc_mechanism_decision.md) · [矿料定价条款](docs/81_lc_ore_terms.md) · [计价滞后](docs/83_lc_lag_invoice.md) · [冲击支持条件](docs/85_lc_innovation_capacity.md) · [2025 年 8 月合约](docs/87_lc_expiry_tail.md) · [分工艺核算](docs/88_lc_summer_routes.md)
+
+三工艺总产量增加可以与锂云母减产同时发生。原料挂钩当月锂盐价格会削弱模型中的增产反应。正式估计前，优先核实工艺间原料供应与生产安排的差异。
+
 ## 2026-12-22　库存调整和逐合约升贴水
 
 [本轮判断](docs/79a_lc_mechanism_status.md) · [厂库流向](docs/74_lc_flow_scope.md) · [价格共动](docs/75_lc_quote_scale.md) · [库存调整](docs/76_lc_stock_adjustment.md) · [交付节奏](docs/77_lc_delivery_timing.md) · [持仓与留货核对](docs/78_lc_basis_service.md) · [到期日对齐](docs/79_lc_expiry_clock.md)
