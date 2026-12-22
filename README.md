@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-22 夜间　把交货、结算与库存统计分开
+
+[等待期与可行范围](docs/115_lc_settlement_bridge.md) · [排产预告](docs/113_lc_revision_clock.md) · [企业开停工](docs/114_lc_plant_availability.md) · [期货终值](docs/116_lc_contract_target.md) · [企业产销存](docs/117_lc_settlement_stock.md)
+
+企业披露显示，有的报表将代加工未结算量与自产库存合列，有的企业销量包括从未入库的货。放宽统计覆盖与结算等待后，期现同期相关达到实测的 46 组设计仍不能同时匹配两项库存协动。已按交割月成交重构 20 份合约终值，保留官方逐约记录缺口。
+
 ## 2026-12-22 夜间　需求消息与升贴水
 
 [495 组时点和短样本比较](docs/110_lc_marginal_timing.md) · [报价对齐](docs/107_lc_quote_alignment.md) · [停机与满产](docs/108_lc_marginal_bounds.md) · [统计日期](docs/109_lc_stock_cutoff.md) · [财富尾部](docs/104_lc_wealth_tail.md)

@@ -1,0 +1,398 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/plant_availability.py": "a9b8489010f5c102e0258092f0409aaefbaf729e44f5e98c6c6602bfaf2e377a",
+    "scripts/lc_evidence/plant_availability_sources.py": "37152f7aa6f7a0e7743c751fd973c9ba7681c4c8284a186679413dde29444e6b",
+    "scripts/lc_evidence/summer_routes.py": "68fc578374c185f50e1eefaa7f05114cbfbd0d42aaaac8b4bc9514cce850b2f6",
+    "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+    "docs/validation/lc_evidence_summer_routes_20261222.json": "e7c8eed923da8e2cd9f5c0bcef6c6c5f233b2090b6b13c3a1e2626f9ef325850"
+  },
+  "plan": {
+    "months": [
+      "2023-01",
+      "2025-09"
+    ],
+    "first_qualified": "2025-07-31",
+    "rated": "2025-10-26",
+    "full_stop_month": "2024-07",
+    "stop_day": null,
+    "route_t": 5,
+    "route_pp": 0.5,
+    "corporate_t": 50,
+    "corporate_stress_t": 100,
+    "annual_design_t": {
+      "dea_carbonate": 15000,
+      "jh_second_site": 20000
+    },
+    "rate_denominator": 365,
+    "design_is_daily_cap": false,
+    "no_restart_is_conditional": true,
+    "other_production_constant_per_calendar_day_is_counterfactual": true,
+    "link_to_survey_is_conditional": true,
+    "causal": false,
+    "no_estimation": true
+  },
+  "public_sources": 30,
+  "distinct_bodies": 30,
+  "unmatched": 2,
+  "company": {
+    "ledgers": {
+      "salt": {
+        "2024": {
+          "closing_missing": false,
+          "residual_t": 200,
+          "net_other_uses_t": [
+            0,
+            400
+          ]
+        },
+        "2025": {
+          "closing_missing": false,
+          "residual_t": 0,
+          "net_other_uses_t": [
+            -200,
+            200
+          ]
+        }
+      },
+      "concentrate": {
+        "2024": {
+          "closing_missing": false,
+          "residual_t": 10800,
+          "net_other_uses_t": [
+            10600,
+            11000
+          ]
+        },
+        "2025": {
+          "closing_missing": true,
+          "stock_plus_other_uses_t": [
+            15650,
+            15950
+          ]
+        }
+      },
+      "salt_wide": {
+        "2024": {
+          "closing_missing": false,
+          "residual_t": 200,
+          "net_other_uses_t": [
+            -200,
+            600
+          ]
+        },
+        "2025": {
+          "closing_missing": false,
+          "residual_t": 0,
+          "net_other_uses_t": [
+            -400,
+            400
+          ]
+        }
+      },
+      "concentrate_wide": {
+        "2024": {
+          "closing_missing": false,
+          "residual_t": 10800,
+          "net_other_uses_t": [
+            10400,
+            11200
+          ]
+        },
+        "2025": {
+          "closing_missing": true,
+          "stock_plus_other_uses_t": [
+            15500,
+            16100
+          ]
+        }
+      }
+    },
+    "third_party_share_of_2024_concentrate": 0.711340206185567,
+    "extraction_per_calendar_day_to_4200": {
+      "H1": [
+        0.4558668771375954,
+        0.4559984214680347
+      ],
+      "Q3": [
+        0.7474120082815735,
+        0.7479296066252588
+      ]
+    },
+    "designed_days_at_4200": 250.0,
+    "q3_raw_extracted_t": 288900,
+    "q3_raw_sold_t": 21600,
+    "q3_concentrate_sold_t": 35100,
+    "loss_minus_judged_principal_yuan": 240.0,
+    "receipt_date_known": false
+  },
+  "events": {
+    "calendar": {
+      "mica": {
+        "2023": {
+          "6-7": {
+            "daily_change": [
+              0.20852468691787007,
+              0.2106004849171088
+            ],
+            "utilization_change_pp": [
+              8,
+              10
+            ]
+          },
+          "7-8": {
+            "daily_change": [
+              -0.11086542127335108,
+              -0.10942388401373526
+            ],
+            "utilization_change_pp": [
+              -8,
+              -6
+            ]
+          },
+          "6-8": {
+            "daily_change": [
+              0.07536103579925846,
+              0.0773098177253202
+            ],
+            "utilization_change_pp": [
+              1,
+              3
+            ]
+          },
+          "8-9": {
+            "daily_change": [
+              -0.06839745237483219,
+              -0.06671240316725269
+            ],
+            "utilization_change_pp": [
+              -7,
+              -5
+            ]
+          }
+        },
+        "2024": {
+          "6-7": {
+            "daily_change": [
+              -0.1514233632909211,
+              -0.15040152443174082
+            ],
+            "utilization_change_pp": [
+              -6,
+              -4
+            ]
+          },
+          "7-8": {
+            "daily_change": [
+              -0.06600448574174944,
+              -0.06476434754729077
+            ],
+            "utilization_change_pp": [
+              -2,
+              0
+            ]
+          },
+          "6-8": {
+            "daily_change": [
+              -0.20692500929561886,
+              -0.20593439499115285
+            ],
+            "utilization_change_pp": [
+              -7,
+              -5
+            ]
+          },
+          "8-9": {
+            "daily_change": [
+              -0.1948005942178037,
+              -0.19353916523727843
+            ],
+            "utilization_change_pp": [
+              -11,
+              -9
+            ]
+          }
+        },
+        "2025": {
+          "6-7": {
+            "daily_change": [
+              -0.10626039881794924,
+              -0.10530456747691419
+            ],
+            "utilization_change_pp": [
+              -6,
+              -4
+            ]
+          },
+          "7-8": {
+            "daily_change": [
+              -0.23937795056928635,
+              -0.23839955543206448
+            ],
+            "utilization_change_pp": [
+              -14,
+              -12
+            ]
+          },
+          "6-8": {
+            "daily_change": [
+              -0.31982418237353794,
+              -0.3189780115118639
+            ],
+            "utilization_change_pp": [
+              -19,
+              -17
+            ]
+          },
+          "8-9": {
+            "daily_change": [
+              -0.12726498844703882,
+              -0.1258731897286114
+            ],
+            "utilization_change_pp": [
+              -6,
+              -4
+            ]
+          }
+        }
+      },
+      "sc": {
+        "2023": {
+          "6-7": {
+            "daily_change": [
+              -0.03210425937698669,
+              -0.030564862465815246
+            ],
+            "utilization_change_pp": [
+              -3,
+              -1
+            ]
+          },
+          "7-8": {
+            "daily_change": [
+              0.13242299142584946,
+              0.1341172731606548
+            ],
+            "utilization_change_pp": [
+              -1,
+              1
+            ]
+          },
+          "8-9": {
+            "daily_change": [
+              -0.06989865022651909,
+              -0.06852215367358383
+            ],
+            "utilization_change_pp": [
+              -12,
+              -10
+            ]
+          }
+        },
+        "2024": {
+          "6-7": {
+            "daily_change": [
+              -0.015786829076008146,
+              -0.01513132665596384
+            ],
+            "utilization_change_pp": [
+              -8,
+              -6
+            ]
+          },
+          "7-8": {
+            "daily_change": [
+              -0.03992740471869327,
+              -0.03928040930846677
+            ],
+            "utilization_change_pp": [
+              -10,
+              -8
+            ]
+          },
+          "8-9": {
+            "daily_change": [
+              -0.0007501574758059792,
+              -5.155525004296724e-05
+            ],
+            "utilization_change_pp": [
+              -5,
+              -3
+            ]
+          }
+        },
+        "2025": {
+          "6-7": {
+            "daily_change": [
+              0.09896533821707876,
+              0.09948928479426233
+            ],
+            "utilization_change_pp": [
+              5,
+              7
+            ]
+          },
+          "7-8": {
+            "daily_change": [
+              0.18989177730670526,
+              0.19038053788639653
+            ],
+            "utilization_change_pp": [
+              7,
+              9
+            ]
+          },
+          "8-9": {
+            "daily_change": [
+              0.08390050310927788,
+              0.08429754649163934
+            ],
+            "utilization_change_pp": [
+              1,
+              3
+            ]
+          }
+        }
+      }
+    },
+    "jh": {
+      "required_daily_loss_to_site2_design": [
+        2.2267943548387095,
+        2.238764784946237
+      ],
+      "equivalent_july_active_days": [
+        8.255042404534864,
+        8.419248516809485
+      ],
+      "max_share_if_design_daily_ceiling": 0.4490760441470725
+    },
+    "dea": {
+      "gap_days": 87,
+      "potential_days_q3": 62,
+      "conditional_envelopes": {
+        "h2": {
+          "company_ceiling_t": 6551.5,
+          "share_aug": 0.7698589894242068,
+          "share_aug_sep": 0.31070901316443694
+        },
+        "h2_wide": {
+          "company_ceiling_t": 6602,
+          "share_aug": 0.7757931844888367,
+          "share_aug_sep": 0.3131040074657121
+        },
+        "all_year_wide": {
+          "company_ceiling_t": 9800,
+          "share_aug": 1.1515863689776733,
+          "share_aug_sep": 0.46477117133656143
+        }
+      },
+      "design_scale_july_one_day": 0.010185275825757085,
+      "design_scale_aug": 0.14970300854755886,
+      "design_scale_aug_sep": 0.11888890740088166
+    }
+  },
+  "local_sha256": {
+    "exposure.csv": "4cdc0a9e30871c73903331d18e31122b3ac350addd98ba509c31c7bf97e1b908",
+    "sources.csv": "722c232044b88ca1730ba753946c41ff88d6f086d80128c56d4b9d9ee53c09c8"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": "LC_REVISION_CLOCK_01",
+  "source": "7ecc1dbf895376cc6291c2b683882b22ffa3fecf",
+  "fixed": "2026-12-22 21:58 +08:00",
+  "status": "Exploratory. Prior chapters and publication calendars inspected. Scope fixed before event returns joined. Not externally registered.",
+  "first": [
+    "2023-12",
+    "2025-03"
+  ],
+  "paired": [
+    "2024-05",
+    "2025-03"
+  ],
+  "clock": "Earliest quantitative forecast per agency and output month from 48a. First across agencies in the archive, second is the other agency. SMM only before May 2024. Distinct agencies are not revisions of one survey. No claim of first market knowledge.",
+  "units": "All rates are 100 log changes. Adjust each monthly production growth to calendar days. LC delivery month is output month plus one, kept throughout each event. Nominal spot and closing futures. Log premium change is futures minus spot change.",
+  "signals": {
+    "first": "Earlier daily growth forecast (16).",
+    "gap": "Second minus earlier daily growth forecast (11).",
+    "current": "Second minus latest forecast by earlier agency as of second release (same months).",
+    "within": "Gap restricted to pairs with both announcements within the output month."
+  },
+  "quantities": [
+    "smm",
+    "steel",
+    "original"
+  ],
+  "outcomes": "Next same-month SMM and Mysteel first results, including Mysteel original scope at declared expansions. First signal scored against SMM alone. Do not correlate the gap with an outcome minus the same early forecast. Partial comparison adjusts both sides for the earlier daily growth forecast and a first-agency indicator, whenever degrees of freedom allow.",
+  "windows": [
+    "lead",
+    "cross",
+    "after"
+  ],
+  "daily": "On actual trading dates L,R strictly before and after the event. Width w=R-L in session steps. If A is the last session strictly before the first agency date, pre control [A-w-1,A-1]. Event [L,R]. After [R+1,R+w+1]. No shared endpoints across these three windows or across months within a specification. Flag crossings containing the other agency or other same-month versions. Never pool first and second windows. Strict separation requires L strictly later than the previous agency date and no other forecast in the crossing.",
+  "bar": "Last active 5-minute close strictly before each publication minute to first active close at least six minutes later. Flag intervals containing any other known forecast (including another article). Pair control uses identical clock labels and trading-day span, shifted so its end is the trading day before A. Missing exact clocks remain unscored in the matched contrast. No cash intraday imputation.",
+  "metrics": [
+    "spot",
+    "future",
+    "premium"
+  ],
+  "checks": "Pearson, Spearman and delete-one-month range for the event, pre, post, cross minus pre, 5-minute return and forecasts versus volumes. Separate strict crossings and within-month pairs. Require at least 4 observations and nonzero variance for correlations. Partial correlations require 4 residual degrees before a deletion. No omitted row replaced.",
+  "permutation": "For 11 paired months and the gap: center signed gaps by which agency led. Swap cross and lead returns within each month in all 2^n ways. For each market score the absolute centered cross-product divided by the square root sum of squared row contributions. Use joint swaps to compare max over the three equal-session daily contrasts. Separately repeat for matched 5-minute returns. Descriptive randomization ranks, no exchangeability or causal claim.",
+  "rules": "Keep all disagreements, gaps and overlaps. No model changes. Live full run requires licensed originals. Private prices, response paths, announcement values, hashes and timestamps stay local except audit receipts and public date information."
+}
