@@ -1,0 +1,231 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_toll_overlap_20261220.json": "3090b692486bcd9e3b64a3ae245441baa62b9aca3e93948d1ea34f1172ded796",
+    "scripts/lc_evidence/advance_contracts.py": "d3afdb03fa5ac517ac618d34cb0d0122e2c4e317ad00f897c09eb79011968ccd"
+  },
+  "plan": {
+    "year": 2022,
+    "common_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "lags": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "units": [
+      "t",
+      "CNY 10k",
+      "CNY/kg",
+      "CNY/kg"
+    ],
+    "rounding": 0.005,
+    "prices": "Cathode maker's Li2CO3 purchasing cost and same filing's monthly SMM series.",
+    "interpretation": "Timing screen only. No receipt-day, title, or pre-built tonnes imputed.",
+    "source": {
+      "kh": {
+        "file": "kh.pdf",
+        "date": "2023-02-14",
+        "pages": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "url": "https://static.cninfo.com.cn/finalpage/2023-02-14/1215864987.PDF",
+        "retrieved": "2026-12-22T23:01:08.659411+00:00",
+        "size": 1357875,
+        "sha256": "867cac6b822ca0784f9cafa07d8b55445c545f40c5b57d2928fe809448cb8cba"
+      },
+      "rj": {
+        "file": "rj.pdf",
+        "date": "2017-12-26",
+        "pages": [
+          1,
+          2
+        ],
+        "url": "https://static.cninfo.com.cn/finalpage/2017-12-26/1204254223.PDF",
+        "retrieved": "2026-12-22T23:01:08.595315+00:00",
+        "size": 151787,
+        "sha256": "7cd17c5e384151f7f5e0056426ea278526ae12204790d17179799d4652cc8983"
+      },
+      "trade1": {
+        "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202306/001266_20230630_W9V9.pdf",
+        "file": "trade1.pdf",
+        "sha256": "4bbab0bb2e5f634d657fb1387d13054f7c7fbf2ccf34f68ab08f6c32d3aa0d20",
+        "size": 6615470,
+        "retrieved": "2026-12-20T12:09:19.275931+00:00",
+        "date": "2023-06-30",
+        "title": "蜂巢能源｜首轮问询回复，更新全年口径",
+        "pages": [
+          768
+        ],
+        "scope": "Capacity reservation and delayed construction, note 6"
+      }
+    }
+  },
+  "quality": {
+    "annual": [
+      3025.27,
+      125460.78,
+      414.71
+    ],
+    "monthly_tonnes": 3025.27,
+    "monthly_amount_10k": 125460.76000000001,
+    "max_discrepancy_per_kg": 0.012799681854289702
+  },
+  "terms": {
+    "rj": {
+      "tonnes": 300.0,
+      "price_10k_per_t": 16.16,
+      "value_10k": 4848.0,
+      "prepayment_10k": 700.0,
+      "advance_fraction": 0.1443894389438944,
+      "balance_if_fully_offset_10k": 4148.0,
+      "gross_lot_percent": [
+        35,
+        45,
+        20
+      ],
+      "realised_delivery": null,
+      "prepared_tonnes": null
+    },
+    "trade1": {
+      "reservation_10k": 8000,
+      "pilot_percent": 100,
+      "commercial_percent": 50,
+      "on_schedule": false,
+      "prepared_tonnes": null
+    }
+  },
+  "periods": {
+    "early": {
+      "months": 4,
+      "tonnes": 836.67,
+      "amount_10k": 27214.19,
+      "cost": 325.26790729917406,
+      "below_market": 4,
+      "relative_shortfall": 0.14920004860586755,
+      "mae": 49.58500000000001
+    },
+    "later": {
+      "months": 8,
+      "tonnes": 2188.6000000000004,
+      "amount_10k": 98246.57,
+      "cost": 448.9014438453806,
+      "below_market": 6,
+      "relative_shortfall": 0.001657975369826148,
+      "mae": 6.359999999999999
+    },
+    "year": {
+      "months": 12,
+      "tonnes": 3025.27,
+      "amount_10k": 125460.76000000001,
+      "cost": 414.70929867416794,
+      "below_market": 10,
+      "relative_shortfall": 0.037850468178347585,
+      "mae": 20.768333333333334
+    }
+  },
+  "screen": {
+    "0": {
+      "fixed": {
+        "gap": 14.605461824420575,
+        "dual": 14.605461824420502,
+        "outside_unadjusted": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "flexible": {
+        "gap": 14.605461824420575,
+        "dual": 14.605461824420502,
+        "outside_unadjusted": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    "1": {
+      "fixed": {
+        "gap": 14.605461824420443,
+        "dual": 14.605461824420452,
+        "outside_unadjusted": [
+          4,
+          5,
+          7
+        ]
+      },
+      "flexible": {
+        "gap": 14.262797558494356,
+        "dual": 14.262797558494356,
+        "outside_unadjusted": [
+          4,
+          5,
+          7
+        ]
+      }
+    },
+    "2": {
+      "fixed": {
+        "gap": 11.425278343531794,
+        "dual": 11.425278343531545,
+        "outside_unadjusted": [
+          5,
+          7
+        ]
+      },
+      "flexible": {
+        "gap": 5.146084441489393,
+        "dual": 5.1460844414893,
+        "outside_unadjusted": [
+          5,
+          7
+        ]
+      }
+    },
+    "3": {
+      "fixed": {
+        "gap": 7.019895362275801,
+        "dual": 7.0198953622756335,
+        "outside_unadjusted": [
+          7
+        ]
+      },
+      "flexible": {
+        "gap": 0.0,
+        "dual": 0.0,
+        "outside_unadjusted": [
+          7
+        ]
+      }
+    }
+  },
+  "local_sha256": {
+    "purchases.csv": "b1112a51d8464b93894e6f53141f2c7a5702a05a6744ff31af1e90eb17f8353f"
+  }
+}
