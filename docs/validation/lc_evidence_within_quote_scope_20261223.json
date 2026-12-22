@@ -1,0 +1,33 @@
+{
+  "stage": "127",
+  "kind": "Exploratory decomposition after section 122. No date changes to primary results or policy selection.",
+  "origins": {
+    "full": [
+      "2024-01",
+      "2025-08"
+    ],
+    "strict": [
+      "2024-04",
+      "2025-08"
+    ],
+    "joint": [
+      "2024-06",
+      "2025-08"
+    ]
+  },
+  "unit": "Log nominal at each session number. Replicate real common results with ex post CPI. Fixed next and second following contracts. No chained continuous price series.",
+  "identity": "Centered covariance change, direct spread repricing, direct current and previous-month growth windows, interaction with signed individual updates and rescaling. First to tenth, every adjacent pair, first to third, third to sixth, sixth to tenth, first to fifth then fifth to tenth. Delete one or three raw months together with every touched growth observation.",
+  "checks": [
+    "close",
+    "settlement_in_range",
+    "vwap",
+    "09:55",
+    "10:15",
+    "11:30",
+    "next_plus_one"
+  ],
+  "timing": "For minute proxies require active positive-volume bars with exact timestamp. Exclude missing timestamp or invalid settlement from a common ten-date subset and retain rejections. Decompose fixed 10:15 proxy and subsequent move for next delivery month. Report issue-date label evidence separately from actual simultaneous execution.",
+  "liquidity": "By session compare volume and end-of-day open interest for three expiries, positive volume, last five-minute bar, staleness, activity leadership changes. Sum only reported active contracts. Test leadership transitions and share changes by fixed date cohorts, not inferred dealer trades. Keep missing front values unavailable.",
+  "measurement": "Run first date lagged by a single spot trading session, and one-session-ahead sensitivity separately without changing original futures or expiry. Never use shifted price as ex ante evidence.",
+  "interpretation": "Temporal accounting, not identification of causal timing, a physical inventory or an equilibrium risk premium."
+}
