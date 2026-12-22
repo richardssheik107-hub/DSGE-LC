@@ -1,0 +1,73 @@
+{
+  "batch": "20261223",
+  "kind": "Calendar and endpoint sensitivity. Exploratory reuse of existing history. No estimation or new model.",
+  "original": {
+    "route": [
+      "2023-02",
+      "2025-04"
+    ],
+    "inventory": [
+      "2024-06",
+      "2025-09"
+    ],
+    "futures": [
+      "2024-01",
+      "2025-08"
+    ]
+  },
+  "joint": {
+    "core": [
+      "2024-06",
+      "2025-04"
+    ],
+    "extended": [
+      "2024-06",
+      "2025-08"
+    ]
+  },
+  "clocks": [
+    "monthly",
+    "tenth"
+  ],
+  "surveys": [
+    "common_last",
+    "common_nearest",
+    "monthly"
+  ],
+  "no_lead": [
+    "common_last",
+    "monthly"
+  ],
+  "market": "Keep survey-specific output with inventory. Show route output separately. Compare CPI-realized monthly and tenth-day growth. CPI and monthly surveys are never issue-time instruments.",
+  "joint_pairs": [
+    "pq",
+    "lag",
+    "rise",
+    "output",
+    "ps",
+    "qs",
+    "qs_route",
+    "now",
+    "future",
+    "gap"
+  ],
+  "delete_levels": [
+    1,
+    3
+  ],
+  "mask": "Delete each contiguous span of level months within origins and its neighbors. Retain only tuples whose complete t-2 through t+1 footprint remains. Include the fringe months, recenter without bridging.",
+  "blocks": {
+    "15": [
+      3,
+      5
+    ],
+    "20": [
+      5
+    ]
+  },
+  "resample": "Exact ordered draws of contiguous, nonwrapping blocks with replacement of already formed tuples. Retain repeated observations and report degeneracies. Descriptive support only.",
+  "time_control": "Monthly snapshots of preceding weekly smelter survey and production at last joint date with spot and same contract close strictly before the tenth session. Also allow exact date ties. Label order does not guarantee release. Report stale cases beyond seven days. Verify dated prior-month output growth released strictly before each quote.",
+  "endpoint": "Nominal, close, same contract. Day ten spread vs already ended growth through day nine, remaining growth after day eleven, and realized error. Include all 20 quotes and delete contiguous months as levels. Origin spot not shared across g-minus and y-plus.",
+  "rules": "Keep all 495 local designs. Compare same-month leading-order expected moments. Check positive price-output, negative price-inventory, positive contemporaneous spot-spread and ordering vs subsequent spot. Separately report point demands on spread and inventory envelope, not fitted cutoffs. Compare deterministic maximum dispersion vs historical.",
+  "estimation": false
+}

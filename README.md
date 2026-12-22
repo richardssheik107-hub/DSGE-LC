@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-22 夜间　价格观测日与需求分期
+
+[同一批月份](docs/122_lc_target_precision.md) · [连续分期](docs/125_lc_timing_simplex.md) · [联合二阶矩](docs/123_lc_news_span.md) · [报价偏差的短样本核验](docs/124_lc_forecast_boundary.md)
+
+15 个共同月份里，第 1 至第 10 个交易日的价量同向、价库反向。升贴水与现货的联系在月内发生变化。固定第十日、允许需求分三月兑现时，45 组生产和排产规则中有 5 组一阶响应能同时给出四个方向，但至少一项不超过 0.066，实测最小项为 0.203。短样本会放大差异。继续检查冻结政策和月内报价时点，暂缓正式估计。
+
 ## 2026-12-22 夜间　把交货、结算与库存统计分开
 
 [等待期与可行范围](docs/115_lc_settlement_bridge.md) · [排产预告](docs/113_lc_revision_clock.md) · [企业开停工](docs/114_lc_plant_availability.md) · [期货终值](docs/116_lc_contract_target.md) · [企业产销存](docs/117_lc_settlement_stock.md)

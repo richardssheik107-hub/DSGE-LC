@@ -1,0 +1,6 @@
+{
+  "kind": "Post-hoc diagnosis of the change across early sessions. Retrospective only. Distinct traded legs, no synthetic F.",
+  "legs": "At the same issue date split log(next/spot)=log(delivery-month/spot)+log(next/delivery-month). This calendar spread uses two futures with no spot endpoint. Keep both expiries and compare the realized log spot move from one expiry to the next. No cash-settlement identity assumed.",
+  "eligibility": "All twenty origin months and first ten sessions, fresh positive volume and valid closes for each of two legs. Keep missing months in the audit. Compare each session with its own available set and a balanced subset with both legs available every session. Never roll missing prices or splice growth periods. Require earliest nine sessions before expiration. Day ten reported as simultaneous close not strictly preceding adjacent expiry.",
+  "transport": "Normalize covariance terms by the same original spread and current change standard deviations. Delete each 1- or 3-month block of raw levels before recentering, with precomputed intact growth tuples."
+}
