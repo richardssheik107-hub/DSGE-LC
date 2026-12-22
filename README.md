@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-22 夜间　需求消息与升贴水
+
+[495 组时点和短样本比较](docs/110_lc_marginal_timing.md) · [报价对齐](docs/107_lc_quote_alignment.md) · [停机与满产](docs/108_lc_marginal_bounds.md) · [统计日期](docs/109_lc_stock_cutoff.md) · [财富尾部](docs/104_lc_wealth_tail.md)
+
+在 46 组当期涨跌与升贴水相关达到观测值的局部设计中，价格和厂库均同向变动，与三种调查口径相反。单独提前需求消息不能解决这两项偏差。另用原系数改善持续冲击下的求值精度，保留长路径失效记录。
+
 ## 2026-12-22 夜间　价格与产量何时可以同向
 
 [七组冻结政策的联合核对](docs/106_lc_marginal_report.md) · [工艺增产](docs/101_lc_marginal_routes.md) · [排产与披露时间](docs/102_lc_plan_composition.md) · [库存提货](docs/103_lc_pickup_bridge.md) · [工艺份额限制](docs/105_lc_marginal_region.md)

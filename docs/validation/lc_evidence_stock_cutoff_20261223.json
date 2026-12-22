@@ -1,0 +1,402 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_plant_coverage_20261220.json": "4979679b7fc52c2dc1515c64e57108c5ae3ce9edcdc199a1ff1798ea8ecb6afb",
+    "references/lc_evidence_inventory_title_20261220.json": "48cba15be66361ad2168714a975025f5ee4fcda776415be673a454386729bd13",
+    "references/trade_inventory_bridge_20261210.json": "410985a135dd080294c6d6f20d021de484757b4b3d85f5c7cebdd16155b2cd6b",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "references/lc_evidence_cross_outlook_20261220.json": "5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+    "scripts/lc_evidence/survey_rounding.py": "b437c2febce153348d34b2c02861e4ba5a10590cf6aff7b17ce16f09c22fb5a9",
+    "scripts/lc_evidence/plant_coverage.py": "4851fe6788dd04ad20f1de18726175229b0deff1dc49f977e39106b1fe338ab4",
+    "docs/validation/lc_evidence_plant_coverage_20261220.json": "031927ae1851b5d5d26bc54e64bf0c0411171d095b9cff64636a9d41d3514032",
+    "scripts/lc_evidence/pickup_bridge.py": "c63c72ac84d71d5fb371187051001621433df2714281590eb9f59a583a237451",
+    "docs/validation/lc_evidence_pickup_bridge_20261223.json": "14bf90d1b512f8cc15195d5125954abcfd97c8770cd6f5fe1ca8eb164616adac",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "scripts/lc_evidence/stock_cutoff.py": "abc0b84c6144a023883fa25bbf476279355e8959ff5bfb5010f2eae4f83548af"
+  },
+  "methods": {
+    "first": "2024-05",
+    "last": "2025-09",
+    "regular_days": 7,
+    "shifts": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "first_issue": [
+      6,
+      8
+    ],
+    "weekly_stock_tags": [
+      "2025-04-30",
+      "2025-05-08"
+    ],
+    "inventory_in_reports": [
+      "2025-04-30",
+      "2025-05-09"
+    ],
+    "interpretation": "Conditional alignment. Published stock label need not be count day. Three named production routes plus nonnegative unassigned remainder. No inferred transaction cutoff or conversion to sellable stock.",
+    "tolerance": 1e-07
+  },
+  "archive": [
+    {
+      "file": "103332975.html",
+      "url": "https://news.smm.cn/news/103332975",
+      "date": "2025-05-19",
+      "place": "notice paragraphs 1 and 2",
+      "sha256": "e560fad4bb80a948855ceb55613d6860e64b37a1e87a8de9e6404cee3c66b6db"
+    },
+    {
+      "file": "wk_0505.pdf",
+      "url": "https://www.wkjyqh.com/ueditor/jsp/upload/file/20250505/1746450790169033623.pdf",
+      "date": "2025-05-05",
+      "pages": [
+        1,
+        4,
+        12,
+        24
+      ],
+      "sha256": "6b6ef50bb082c4a80345e0c657b916d8529ea32afef73f603d4ae030aab925c2"
+    },
+    {
+      "file": "wk_0510.pdf",
+      "url": "https://www.wkjyqh.com/ueditor/jsp/upload/file/20250510/1746889322190074368.pdf",
+      "date": "2025-05-10",
+      "pages": [
+        1,
+        4,
+        12,
+        24
+      ],
+      "sha256": "b23dd6b3b9c75e0ad0227b459b4c9be40f88b5ef5682e93b1a0ee9f5397f8913"
+    }
+  ],
+  "source_checks": {
+    "reports": 2,
+    "matching_week_totals": 2,
+    "matching_stock_totals": 2,
+    "matching_month_totals": 1,
+    "stock_labels_equal": [
+      true,
+      false
+    ]
+  },
+  "closed": {
+    "days": 92,
+    "weeks": 13,
+    "months": 3,
+    "relative": {
+      "brine": 0.0021226415094339622,
+      "mica": 0.06674485745218332,
+      "spodumene": -0.042564745196324145,
+      "remainder": 0.11091205211726385,
+      "total": 0.0031419939577039275
+    },
+    "additive_share": {
+      "brine": 0.0003495899870522227,
+      "mica": 0.01596460940871817,
+      "spodumene": -0.021989641778161415,
+      "remainder": 0.00881743634009495,
+      "total": 0.0031419939577039275
+    },
+    "transfer_floor": 0.023487313682329813,
+    "remaining_excess_floor": 0.014549402823018458,
+    "total_relaxation": 0.003097733491661934,
+    "mica_relaxation": 0.06243339704663475,
+    "july_floor": 0.030694444444444444,
+    "july_relaxation": 0.02977634060900027
+  },
+  "trials": [
+    {
+      "shift": -3,
+      "holiday": "none",
+      "violations": {
+        "brine": 0,
+        "mica": 9,
+        "spodumene": 0,
+        "remainder": 3,
+        "total": 0
+      },
+      "rates": {
+        "brine": 0.0,
+        "mica": 0.03851717155019215,
+        "spodumene": 0.0025591516488905914,
+        "total": 0.0,
+        "joint": 0.03851717155019218,
+        "scales": 0.001913669069911795
+      }
+    },
+    {
+      "shift": -2,
+      "holiday": "none",
+      "violations": {
+        "brine": 0,
+        "mica": 8,
+        "spodumene": 0,
+        "remainder": 2,
+        "total": 0
+      },
+      "rates": {
+        "brine": 0.0,
+        "mica": 0.03851717155019215,
+        "spodumene": 0.01633586158173276,
+        "total": 0.0,
+        "joint": 0.03851717155019216,
+        "scales": 0.0066915575866205185
+      }
+    },
+    {
+      "shift": -1,
+      "holiday": "none",
+      "violations": {
+        "brine": 0,
+        "mica": 4,
+        "spodumene": 0,
+        "remainder": 2,
+        "total": 0
+      },
+      "rates": {
+        "brine": 0.0,
+        "mica": 0.029776340609000265,
+        "spodumene": 0.01633586158173276,
+        "total": 0.0,
+        "joint": 0.029776340609000248,
+        "scales": 0.001102109698061432
+      }
+    },
+    {
+      "shift": 0,
+      "holiday": "none",
+      "violations": {
+        "brine": 0,
+        "mica": 6,
+        "spodumene": 0,
+        "remainder": 2,
+        "total": 0
+      },
+      "rates": {
+        "brine": 0.0,
+        "mica": 0.029776340609000265,
+        "spodumene": 0.029703998826750132,
+        "total": 0.0,
+        "joint": 0.029776340609000248,
+        "scales": 0.0011704654955409202
+      }
+    },
+    {
+      "shift": 1,
+      "holiday": "none",
+      "violations": {
+        "brine": 2,
+        "mica": 6,
+        "spodumene": 0,
+        "remainder": 1,
+        "total": 0
+      },
+      "rates": {
+        "brine": 0.018636043114737648,
+        "mica": 0.015011063430333923,
+        "spodumene": 0.029703998826750132,
+        "total": 0.0,
+        "joint": 0.02970399882675008,
+        "scales": 0.0011226751883494988
+      }
+    },
+    {
+      "shift": 2,
+      "holiday": "none",
+      "violations": {
+        "brine": 3,
+        "mica": 11,
+        "spodumene": 0,
+        "remainder": 4,
+        "total": 0
+      },
+      "rates": {
+        "brine": 0.018636043114737648,
+        "mica": 0.08979693445712864,
+        "spodumene": 0.029703998826750132,
+        "total": 0.0,
+        "joint": 0.08979693445712864,
+        "scales": 0.020021599771499667
+      }
+    },
+    {
+      "shift": 3,
+      "holiday": "none",
+      "violations": {
+        "brine": 3,
+        "mica": 11,
+        "spodumene": 0,
+        "remainder": 4,
+        "total": 0
+      },
+      "rates": {
+        "brine": 0.03851640513552076,
+        "mica": 0.08979693445712864,
+        "spodumene": 0.0433180948330852,
+        "total": 0.0,
+        "joint": 0.08979693445712861,
+        "scales": 0.020021599771499695
+      }
+    },
+    {
+      "shift": 0,
+      "holiday": "april",
+      "violations": {},
+      "rates": {
+        "brine": 0.0,
+        "mica": 0.029954329721500833,
+        "spodumene": 0.029703998826750132,
+        "total": 0.0,
+        "joint": 0.029954329721500885,
+        "scales": 0.029865324392068293
+      }
+    },
+    {
+      "shift": 0,
+      "holiday": "both",
+      "violations": {},
+      "rates": {
+        "brine": 0.0019089458957663055,
+        "mica": 0.06243339704663476,
+        "spodumene": 0.04438724313947909,
+        "total": 0.0030977334916619586,
+        "joint": 0.06243339704663476,
+        "scales": 0.04619584679223495
+      }
+    }
+  ],
+  "stocks": [
+    {
+      "tag": "earlier",
+      "variant": "omit",
+      "monthly": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "at_most_13": 0.0
+    },
+    {
+      "tag": "earlier",
+      "variant": "april",
+      "monthly": [
+        0.016151531826651404,
+        0.016151531826651334,
+        0.0
+      ],
+      "at_most_13": 0.0
+    },
+    {
+      "tag": "earlier",
+      "variant": "both_soft",
+      "monthly": [
+        0.015760274422590516,
+        0.015760274422590516,
+        0.0
+      ],
+      "at_most_13": 0.0
+    },
+    {
+      "tag": "label",
+      "variant": "omit",
+      "monthly": [
+        0.07718712173200416,
+        0.07718712173200416,
+        0.043995078776483475
+      ],
+      "at_most_13": 0.04844300677219909
+    },
+    {
+      "tag": "label",
+      "variant": "april",
+      "monthly": [
+        0.07718712173200416,
+        0.07718712173200416,
+        0.043995078776483475
+      ],
+      "at_most_13": 0.04844300677219909
+    },
+    {
+      "tag": "label",
+      "variant": "both_soft",
+      "monthly": [
+        0.06483239261580469,
+        0.06425101390603571,
+        0.013334182813794776
+      ],
+      "at_most_13": 0.04425474134113405
+    },
+    {
+      "tag": "later",
+      "variant": "omit",
+      "monthly": [
+        0.04074499911849255,
+        0.04074499911849255,
+        0.04074499911849255
+      ],
+      "at_most_13": 0.0
+    },
+    {
+      "tag": "later",
+      "variant": "april",
+      "monthly": [
+        0.04074499911849255,
+        0.04074499911849255,
+        0.04074499911849255
+      ],
+      "at_most_13": 0.0
+    },
+    {
+      "tag": "later",
+      "variant": "both_soft",
+      "monthly": [
+        0.03468535611556628,
+        0.03468535611556628,
+        0.03468535611556628
+      ],
+      "at_most_13": 0.0
+    },
+    {
+      "tag": "May9",
+      "variant": "omit",
+      "monthly": [
+        0.07718712173200416,
+        0.07718712173200416,
+        0.043995078776483475
+      ],
+      "at_most_13": 0.04844300677219909
+    },
+    {
+      "tag": "May9",
+      "variant": "april",
+      "monthly": [
+        0.07718712173200416,
+        0.07718712173200416,
+        0.043995078776483475
+      ],
+      "at_most_13": 0.04844300677219909
+    },
+    {
+      "tag": "May9",
+      "variant": "both_soft",
+      "monthly": [
+        0.06483239261580469,
+        0.06425101390603571,
+        0.013334182813794776
+      ],
+      "at_most_13": 0.04425474134113405
+    }
+  ],
+  "solves": 114,
+  "max_certificate_error": 1.3322676295501878e-15,
+  "local_sha256": {
+    "subwindows.csv": "a8bb0bff75d15cbb65ccec2971b7b3d4b963f20a551d0deaffb61b8d4b37089c"
+  }
+}
