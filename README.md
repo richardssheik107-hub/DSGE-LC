@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-23　高库存随机均衡延续与四量市场检验
+
+[本轮结论与主模型取舍](docs/213_lc_selection.md)汇总数值检查与市场对照。[原有延续规则](docs/205_lc_paired_exit.md)覆盖同一高库存开局的 32 条 60 个月路径，[推至 120 个月](docs/210_lc_extension.md)后 23 条全程通过。扩大训练范围并[重算全部决策](docs/214_lc_long_rule.md)后，原两批 31/32、独立追加 15/16 条路径全程通过，前 60 个月合计 48/48 条通过。[等长市场检验](docs/215_lc_long_market.md)仍显示厂库与期货升贴水联动偏强。保留共同加工成本、原料储备和履约分账版本作为比较基准，暂不启动正式参数估计。
+
 ## 2026-12-23　高库存、货权与连续供给限制
 
 [最新模型取舍与复现入口](docs/200_lc_model_choice.md)汇总[货权证据](docs/190_lc_title_scope.md)、[八个月工艺替代](docs/192_lc_supply_frontier.md)和[持续降载](docs/193_lc_duration_read.md)。[库存与供料联合实验](docs/197_lc_robust_read.md)及[等值扣款对照](docs/198_lc_funding_read.md)显示，额外可售货明显缓冲短期减产。52 组短期树通过，[第四个月全面核验仍未通过](docs/199b_lc_terminal_census.md)。保留共同加工成本储备版为总量研究基准，暂不进入估计。
