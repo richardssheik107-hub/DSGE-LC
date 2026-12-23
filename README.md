@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-23　库存、生产线与多期随机均衡
+
+[模型取舍与证据](docs/189_lc_operating_choice.md)保留共同加工成本、分工艺开动并可储备原料的 G6 为研究基准。[联合求解](docs/184_lc_notice_extension.md)与[完整后继核验](docs/187_lc_terminal_sweep.md)覆盖 12 组有限日历。高库存续期仍有失败。[产线和到货约束](docs/179_lc_line_availability.md)、[可售库存下界](docs/186_lc_free_stock_floor.md)与[提货期限](docs/188_lc_custody_clock.md)列出可用同厂台账核查的条件。尚未确定最终估计模型。
+
 ## 2026-12-23　主模型候选与双窗核验
 
 [主模型选择、适用范围与复算](docs/177_lc_main_candidate.md)固定共同加工成本、可储备原料的 G6 为后续实验基准，分工艺成本储备组作重点对照。[生产调度](docs/170_lc_line_recourse.md)、[工艺分化和取价日](docs/176_lc_route_calendar_split.md)、[可售与履约库存](docs/173_lc_stock_branch.md)、[到期价格与采购支出](docs/171_lc_quote_use.md)分别核验。四套规则仍有压力路径超差，库存和升贴水的联合解释尚不充分，暂缓正式参数估计。

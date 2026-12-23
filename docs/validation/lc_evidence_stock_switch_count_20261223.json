@@ -1,0 +1,2926 @@
+{
+  "plan": {
+    "windows": {
+      "all": [
+        "2024-05",
+        "2025-09"
+      ],
+      "short": [
+        "2024-05",
+        "2025-04"
+      ],
+      "extended": [
+        "2024-05",
+        "2025-08"
+      ],
+      "late": [
+        "2025-02",
+        "2025-09"
+      ]
+    },
+    "roles": {
+      "reference": "same_all_peak_4_joint_buffer",
+      "alternative": "214_buffer_peak_4_joint_buffer"
+    },
+    "labels": [
+      -1,
+      0,
+      1
+    ],
+    "routes": true,
+    "books": [
+      "partial",
+      "seller",
+      "wide",
+      "wide_panel",
+      "single"
+    ],
+    "no_wait": "single: Y only. Also partial without waiting in late window only.",
+    "variable": [
+      "urgent",
+      "early"
+    ],
+    "fraction_steps": 14,
+    "tolerance": 1e-07,
+    "note": "Stock and throughput feasibility only. Each optional sign can vary alone. Extrema are attained jointly only when checked by a simultaneous witness. No initial regime or forced clearing at the end."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_plant_coverage_20261220.json": "4979679b7fc52c2dc1515c64e57108c5ae3ce9edcdc199a1ff1798ea8ecb6afb",
+    "references/lc_evidence_inventory_title_20261220.json": "48cba15be66361ad2168714a975025f5ee4fcda776415be673a454386729bd13",
+    "references/trade_inventory_bridge_20261210.json": "410985a135dd080294c6d6f20d021de484757b4b3d85f5c7cebdd16155b2cd6b",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "references/lc_evidence_cross_outlook_20261220.json": "5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+    "scripts/lc_evidence/survey_rounding.py": "b437c2febce153348d34b2c02861e4ba5a10590cf6aff7b17ce16f09c22fb5a9",
+    "scripts/lc_evidence/plant_coverage.py": "4851fe6788dd04ad20f1de18726175229b0deff1dc49f977e39106b1fe338ab4",
+    "docs/validation/lc_evidence_plant_coverage_20261220.json": "031927ae1851b5d5d26bc54e64bf0c0411171d095b9cff64636a9d41d3514032",
+    "scripts/lc_evidence/pickup_bridge.py": "c63c72ac84d71d5fb371187051001621433df2714281590eb9f59a583a237451",
+    "docs/validation/lc_evidence_pickup_bridge_20261223.json": "14bf90d1b512f8cc15195d5125954abcfd97c8770cd6f5fe1ca8eb164616adac",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "scripts/lc_evidence/stock_cutoff.py": "abc0b84c6144a023883fa25bbf476279355e8959ff5bfb5010f2eae4f83548af",
+    "docs/validation/lc_evidence_stock_cutoff_20261223.json": "5573af8427cf760ae06e32e48e0f77f2a0199d379b95d48244a1fd65958f6f39",
+    "docs/validation/lc_evidence_feed_window_read_20261223.json": "ab12bacc1db4cc47a533d687912cf074273b206ad788605283d01fda20b6aff2",
+    "scripts/lc_evidence/feed_audit.py": "2ba4ee35848ef9687ff62047ac8664854431b8f31714dae8e284bbb00fea6bd2",
+    "scripts/lc_evidence/stock_branch.py": "27494f55b4321eab4c993581ba149396a6bba856a3b87fc195373d89c011c660",
+    "docs/validation/lc_evidence_stock_branch_20261223.json": "4754a41f9b274f05b59a0bfcefe321eb4d1e4f341d1de2e432ef6d617d93f579",
+    "docs/validation/lc_evidence_main_candidate_20261223.json": "8a6241670ba0765f651733d5151651f0b6146b23a9a5f5187719bb2b1a223361",
+    "scripts/lc_evidence/stock_switch_count.py": "85c206ef48c0dd62163bb1f486d9cd1913c107b1e985c957f08cf24ff531688a"
+  },
+  "bands": {
+    "same_all_peak_4_joint_direct": [
+      0.036193251114730936,
+      0.046232161319676036,
+      0.09985856645992924,
+      0.10066826800726762
+    ],
+    "same_all_peak_4_joint_buffer": [
+      0.03624197594475877,
+      0.046205287931546705,
+      0.09984868566468989,
+      0.10068259833410709
+    ],
+    "214_buffer_peak_4_joint_direct": [
+      0.0370477744137197,
+      0.04589588495909833,
+      0.09981760622430173,
+      0.10069538344508933
+    ],
+    "214_buffer_peak_4_joint_buffer": [
+      0.03710934886373866,
+      0.045857249287137324,
+      0.09982031501070514,
+      0.10069477727994106
+    ]
+  },
+  "by": {
+    "all": {
+      "-1": {
+        "signs": {
+          "partial": {
+            "steps": 16,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 9,
+            "max_off": 16,
+            "changes_min_off": 4,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.13454254689798917,
+            "joint_margin": [
+              0.010035194297190575,
+              0.15011433469661517
+            ],
+            "min_peak": 0.10369811150590275,
+            "peak_min_off": 0.1961602922168998,
+            "peak_max_off": 0.10369811150590275,
+            "max_gap": 3.219646771412954e-15
+          },
+          "seller": {
+            "steps": 16,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 14,
+            "max_off": 16,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.22816083113093152,
+            "joint_margin": [
+              0.0029397817955163497,
+              0.10670921196880157
+            ],
+            "min_peak": 0.2340159724824437,
+            "peak_min_off": 0.2396619844028373,
+            "peak_max_off": 0.2340159724824437,
+            "max_gap": 2.1094237467877974e-15
+          },
+          "wide": {
+            "steps": 16,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 16,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20572407580234264,
+              0.15156391213093867
+            ],
+            "min_peak": 0.10369811150590275,
+            "peak_min_off": 0.38051286239453774,
+            "peak_max_off": 0.10369811150590276,
+            "max_gap": 3.4416913763379853e-15
+          },
+          "wide_panel": {
+            "steps": 16,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08",
+              "2025-09"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20572407580234264,
+              0.20572407580234264
+            ],
+            "min_peak": 0.5277453666406469,
+            "peak_min_off": 0.5277453666406469,
+            "peak_max_off": 0.5277453666406469,
+            "max_gap": 1.0547118733938987e-15
+          },
+          "single": {
+            "steps": 16,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2025-01",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 9,
+            "max_off": 16,
+            "changes_min_off": 5,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.3783724775435684,
+            "joint_margin": [
+              0.0020982144359886767,
+              0.5400622064611582
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 8.881784197001252e-16
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.814377445752413e-05,
+            "right_gap": 1.654534444917033e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -5.283289336466268e-05,
+            "right_gap": 5.1234463358085236e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.25248047670547935,
+            "right_gap": -0.020859343865972102,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 1.7763568394002505e-15
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.25248047670547935,
+            "right_gap": -0.08881041585211191,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 1.7763568394002505e-15
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.21856689453125,
+            "high": 0.21875,
+            "left_gap": -3.8044507129297855e-05,
+            "right_gap": 2.5398000218057604e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 3.6637359812630166e-15
+          },
+          "wide_panel": {
+            "low": 0.37060546875,
+            "high": 0.37078857421875,
+            "left_gap": -7.427000357362878e-05,
+            "right_gap": 6.300029924366513e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.6653345369377348e-15
+          },
+          "reference": {
+            "low": 0.48358154296875,
+            "high": 0.4837646484375,
+            "left_gap": -8.564909808539412e-05,
+            "right_gap": 7.611654080541541e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 3.469446951953614e-16,
+            "min_peak": 0.6875042778656922
+          },
+          "alternative": {
+            "low": 0.4837646484375,
+            "high": 0.48394775390625,
+            "left_gap": -0.00010696570935930794,
+            "right_gap": 5.486486766681509e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.6878164036967218
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 17,
+            "half": 0,
+            "bound": 0.4836784907406038,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          },
+          "alternative": {
+            "positive": 17,
+            "half": 0,
+            "bound": 0.4838856762847237,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          }
+        }
+      },
+      "0": {
+        "signs": {
+          "partial": {
+            "steps": 16,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 9,
+            "max_off": 16,
+            "changes_min_off": 4,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.13454254689798917,
+            "joint_margin": [
+              0.010035194297190575,
+              0.15011433469661517
+            ],
+            "min_peak": 0.07618713477636185,
+            "peak_min_off": 0.1961602922168998,
+            "peak_max_off": 0.07618713477636185,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller": {
+            "steps": 16,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 14,
+            "max_off": 16,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.2281608311309314,
+            "joint_margin": [
+              0.0029397817955163497,
+              0.10670921196880157
+            ],
+            "min_peak": 0.1977667253980236,
+            "peak_min_off": 0.2396619844028373,
+            "peak_max_off": 0.19776672539802354,
+            "max_gap": 8.881784197001252e-16
+          },
+          "wide": {
+            "steps": 16,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 16,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20572407580234264,
+              0.15156391213093867
+            ],
+            "min_peak": 0.07618713477636185,
+            "peak_min_off": 0.35991853600554763,
+            "peak_max_off": 0.07618713477636185,
+            "max_gap": 3.497202527569243e-15
+          },
+          "wide_panel": {
+            "steps": 16,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08",
+              "2025-09"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20572407580234264,
+              0.20572407580234264
+            ],
+            "min_peak": 0.500234389911106,
+            "peak_min_off": 0.500234389911106,
+            "peak_max_off": 0.500234389911106,
+            "max_gap": 8.326672684688674e-16
+          },
+          "single": {
+            "steps": 16,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-01",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 12,
+            "max_off": 16,
+            "changes_min_off": 5,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.35789399424051654,
+            "joint_margin": [
+              0.026260653866318595,
+              0.34025976372989675
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 5.551115123125783e-16
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.814377445752413e-05,
+            "right_gap": 1.654534444961442e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.5543122344752192e-15
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -5.283289336466268e-05,
+            "right_gap": 5.1234463358085236e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.25248047670547935,
+            "right_gap": -0.020859343865972102,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 4.440892098500626e-16
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.25248047670547935,
+            "right_gap": -0.24372349927784742,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 4.440892098500626e-16
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.39599609375,
+            "high": 0.39617919921875,
+            "left_gap": -1.3479924614756555e-05,
+            "right_gap": 2.543832367063459e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "wide_panel": {
+            "low": 0.60516357421875,
+            "high": 0.6053466796875,
+            "left_gap": -4.1826527179988915e-05,
+            "right_gap": 4.224837036259643e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16
+          },
+          "reference": {
+            "low": 0.7430419921875,
+            "high": 0.74322509765625,
+            "left_gap": -6.914584093986598e-05,
+            "right_gap": 3.613744037300748e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 2.220446049250313e-16,
+            "min_peak": 0.6507324474069671
+          },
+          "alternative": {
+            "low": 0.74322509765625,
+            "high": 0.743408203125,
+            "left_gap": -5.4927471715204845e-05,
+            "right_gap": 5.04207477334262e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.651044568433141
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 17,
+            "half": 6,
+            "bound": 0.7431622485231646,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          },
+          "alternative": {
+            "positive": 17,
+            "half": 6,
+            "bound": 0.7433205669532954,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          }
+        }
+      },
+      "1": {
+        "signs": {
+          "partial": {
+            "steps": 16,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 9,
+            "max_off": 16,
+            "changes_min_off": 4,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.13454254689798917,
+            "joint_margin": [
+              0.010035194297191019,
+              0.15011433469661517
+            ],
+            "min_peak": 0.16202080343683933,
+            "peak_min_off": 0.30255430304628,
+            "peak_max_off": 0.16202080343683933,
+            "max_gap": 2.3314683517128287e-15
+          },
+          "seller": {
+            "steps": 16,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 14,
+            "max_off": 16,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.2281608311309315,
+            "joint_margin": [
+              0.0029397817955167937,
+              0.10670921196880157
+            ],
+            "min_peak": 0.32848748563725383,
+            "peak_min_off": 0.32848748563725383,
+            "peak_max_off": 0.32954583518245856,
+            "max_gap": 4.440892098500626e-16
+          },
+          "wide": {
+            "steps": 16,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 16,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20572407580234264,
+              0.15156391213093867
+            ],
+            "min_peak": 0.15870695541214852,
+            "peak_min_off": 0.2129987749810781,
+            "peak_max_off": 0.15870695541214846,
+            "max_gap": 1.6375789613221059e-15
+          },
+          "wide_panel": {
+            "steps": 16,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08",
+              "2025-09"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20572407580234264,
+              0.20572407580234264
+            ],
+            "min_peak": 0.409763567219627,
+            "peak_min_off": 0.409763567219627,
+            "peak_max_off": 0.409763567219627,
+            "max_gap": 9.992007221626409e-16
+          },
+          "single": {
+            "steps": 16,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2025-03"
+            ],
+            "positive": [],
+            "min_off": 5,
+            "max_off": 16,
+            "changes_min_off": 3,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.21140128416872003,
+            "joint_margin": [
+              0.01810697689390217,
+              0.34025976372989675
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 8.881784197001252e-16
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.8143774457746176e-05,
+            "right_gap": 1.654534444917033e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -5.2832893364884725e-05,
+            "right_gap": 5.123446335764115e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.25248047670547935,
+            "right_gap": -0.020859343865972324,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 1.7763568394002505e-15
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.25248047670547935,
+            "right_gap": -0.15654193307266384,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 1.7763568394002505e-15
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.2574462890625,
+            "high": 0.25762939453125,
+            "left_gap": -3.4431529774447966e-05,
+            "right_gap": 2.0638637860947995e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.773959005888173e-15
+          },
+          "wide_panel": {
+            "low": 0.46728515625,
+            "high": 0.46746826171875,
+            "left_gap": -4.8675809181775165e-05,
+            "right_gap": 5.723883918262729e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16
+          },
+          "reference": {
+            "low": 0.68499755859375,
+            "high": 0.6851806640625,
+            "left_gap": -2.7125149191231657e-05,
+            "right_gap": 5.230310074555433e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 6.661338147750939e-16,
+            "min_peak": 0.6075152530555659
+          },
+          "alternative": {
+            "low": 0.6851806640625,
+            "high": 0.68536376953125,
+            "left_gap": -4.471976368458641e-05,
+            "right_gap": 3.476491676712712e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15,
+            "min_peak": 0.6078157415260032
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 17,
+            "half": 4,
+            "bound": 0.685060090037682,
+            "month": "2024-11",
+            "max_gap": 2.220446049250313e-16
+          },
+          "alternative": {
+            "positive": 17,
+            "half": 4,
+            "bound": 0.6852836830750361,
+            "month": "2024-11",
+            "max_gap": 2.220446049250313e-16
+          }
+        }
+      }
+    },
+    "short": {
+      "-1": {
+        "signs": {
+          "partial": {
+            "steps": 11,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04"
+            ],
+            "positive": [],
+            "min_off": 6,
+            "max_off": 11,
+            "changes_min_off": 3,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.08399677216257802,
+            "joint_margin": [
+              0.010735259947571407,
+              0.16058646769559104
+            ],
+            "min_peak": 0.11093220022652461,
+            "peak_min_off": 0.20984463937378492,
+            "peak_max_off": 0.11093220022652461,
+            "max_gap": 5.551115123125783e-16
+          },
+          "seller": {
+            "steps": 11,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04"
+            ],
+            "positive": [],
+            "min_off": 10,
+            "max_off": 11,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.1705809534029185,
+            "joint_margin": [
+              0.003144864048406415,
+              0.11415335820714478
+            ],
+            "min_peak": 0.2503411714894115,
+            "peak_min_off": 0.25638105510675974,
+            "peak_max_off": 0.2503411714894115,
+            "max_gap": 4.440892098500626e-16
+          },
+          "wide": {
+            "steps": 11,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 11,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.2200756025052888,
+              0.16213716916790366
+            ],
+            "min_peak": 0.11093220022652461,
+            "peak_min_off": 0.40705783766868425,
+            "peak_max_off": 0.11093220022652461,
+            "max_gap": 8.881784197001252e-16
+          },
+          "wide_panel": {
+            "steps": 11,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03"
+            ],
+            "min_off": 0,
+            "max_off": 1,
+            "changes_min_off": 0,
+            "changes_max_off": 1,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.22007560250528924,
+              0.036888535216526464
+            ],
+            "min_peak": 0.5645614354073212,
+            "peak_min_off": 0.5645614354073212,
+            "peak_max_off": 0.5645614354073211,
+            "max_gap": 7.771561172376096e-16
+          },
+          "single": {
+            "steps": 11,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2025-01"
+            ],
+            "positive": [],
+            "min_off": 5,
+            "max_off": 11,
+            "changes_min_off": 3,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.40476813733179773,
+            "joint_margin": [
+              0.0022445880696495557,
+              0.577737510856382
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 4.440892098500626e-16
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.369354248046875,
+            "high": 0.3694000244140625,
+            "left_gap": -2.0371778002958862e-05,
+            "right_gap": 1.1835995092912555e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.9984014443252818e-15
+          },
+          "partial/early": {
+            "low": 0.369293212890625,
+            "high": 0.3694305419921875,
+            "left_gap": -6.331547546278848e-05,
+            "right_gap": 3.330784382393759e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 2.220446049250313e-15
+          },
+          "seller/urgent": {
+            "low": 0.4837493896484375,
+            "high": 0.483795166015625,
+            "left_gap": -1.5641795465537456e-05,
+            "right_gap": 2.3190550201945825e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.18984635609905753,
+            "right_gap": -0.0610461554748416,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 1.4365241306672805e-10
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.135986328125,
+            "high": 0.13616943359375,
+            "left_gap": -2.2033134863930215e-05,
+            "right_gap": 3.880104411324581e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 5.995204332975845e-15
+          },
+          "wide_panel": {
+            "low": 0.31512451171875,
+            "high": 0.3153076171875,
+            "left_gap": -5.823452567121912e-05,
+            "right_gap": 6.755536172953214e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.887379141862766e-15
+          },
+          "reference": {
+            "low": 0.48358154296875,
+            "high": 0.4837646484375,
+            "left_gap": -9.162406875162787e-05,
+            "right_gap": 8.142651030507153e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.7354652953776109
+          },
+          "alternative": {
+            "low": 0.4837646484375,
+            "high": 0.48394775390625,
+            "left_gap": -0.00011442774912406861,
+            "right_gap": 5.86922982206417e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.7357991954330777
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 12,
+            "half": 0,
+            "bound": 0.4836784907406039,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          },
+          "alternative": {
+            "positive": 12,
+            "half": 0,
+            "bound": 0.4838856762847237,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          }
+        }
+      },
+      "0": {
+        "signs": {
+          "partial": {
+            "steps": 11,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04"
+            ],
+            "positive": [],
+            "min_off": 6,
+            "max_off": 11,
+            "changes_min_off": 3,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.08399677216257795,
+            "joint_margin": [
+              0.010735259947571407,
+              0.16058646769559104
+            ],
+            "min_peak": 0.08150202898550857,
+            "peak_min_off": 0.20984463937378497,
+            "peak_max_off": 0.08150202898550857,
+            "max_gap": 4.440892098500626e-16
+          },
+          "seller": {
+            "steps": 11,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04"
+            ],
+            "positive": [],
+            "min_off": 10,
+            "max_off": 11,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.1705809534029185,
+            "joint_margin": [
+              0.003144864048406415,
+              0.11415335820714478
+            ],
+            "min_peak": 0.21156313901385615,
+            "peak_min_off": 0.25638105510675974,
+            "peak_max_off": 0.21156313901385615,
+            "max_gap": 6.661338147750939e-16
+          },
+          "wide": {
+            "steps": 11,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 11,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.22007560250528924,
+              0.16213716916790366
+            ],
+            "min_peak": 0.08150202898550857,
+            "peak_min_off": 0.3850268295303749,
+            "peak_max_off": 0.08150202898550857,
+            "max_gap": 9.71445146547012e-16
+          },
+          "wide_panel": {
+            "steps": 11,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.22007560250528924,
+              0.22007560250528924
+            ],
+            "min_peak": 0.5351312641663051,
+            "peak_min_off": 0.5351312641663051,
+            "peak_max_off": 0.5351312641663051,
+            "max_gap": 7.216449660063518e-16
+          },
+          "single": {
+            "steps": 11,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-01",
+              "2025-04"
+            ],
+            "positive": [],
+            "min_off": 8,
+            "max_off": 11,
+            "changes_min_off": 4,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.3828610536142666,
+            "joint_margin": [
+              0.02809262454709316,
+              0.3639966407388844
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 2.0816681711721685e-15
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.369354248046875,
+            "high": 0.3694000244140625,
+            "left_gap": -2.0371778002958862e-05,
+            "right_gap": 1.1835995092468465e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.9984014443252818e-15
+          },
+          "partial/early": {
+            "low": 0.369293212890625,
+            "high": 0.3694305419921875,
+            "left_gap": -6.331547546323257e-05,
+            "right_gap": 3.33078438234935e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.7763568394002505e-15
+          },
+          "seller/urgent": {
+            "low": 0.4837493896484375,
+            "high": 0.483795166015625,
+            "left_gap": -1.5641795465537456e-05,
+            "right_gap": 2.3190550201945825e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.18984635609905753,
+            "right_gap": -0.1008265051417021,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 3.1086244689504383e-15
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.132568359375,
+            "high": 0.13275146484375,
+            "left_gap": -3.390361659749708e-05,
+            "right_gap": 2.836689402352377e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 7.105427357601002e-15
+          },
+          "wide_panel": {
+            "low": 0.49725341796875,
+            "high": 0.4974365234375,
+            "left_gap": -2.8253878761930196e-05,
+            "right_gap": 3.1617322875820975e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 2.1371793224034263e-15
+          },
+          "reference": {
+            "low": 0.7430419921875,
+            "high": 0.74322509765625,
+            "left_gap": -7.396952712634963e-05,
+            "right_gap": 3.865842601102898e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.6961282235649682
+          },
+          "alternative": {
+            "low": 0.74322509765625,
+            "high": 0.743408203125,
+            "left_gap": -5.8759269593089414e-05,
+            "right_gap": 5.393815183207806e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.6964621184803876
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 12,
+            "half": 3,
+            "bound": 0.7431622485231646,
+            "month": "2025-04",
+            "max_gap": 3.3306690738754696e-16
+          },
+          "alternative": {
+            "positive": 12,
+            "half": 3,
+            "bound": 0.7433205669532953,
+            "month": "2025-04",
+            "max_gap": 3.3306690738754696e-16
+          }
+        }
+      },
+      "1": {
+        "signs": {
+          "partial": {
+            "steps": 11,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04"
+            ],
+            "positive": [],
+            "min_off": 6,
+            "max_off": 11,
+            "changes_min_off": 3,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.08399677216257805,
+            "joint_margin": [
+              0.010735259947570963,
+              0.16058646769559104
+            ],
+            "min_peak": 0.1733235441485813,
+            "peak_min_off": 0.3236608076803408,
+            "peak_max_off": 0.1733235441485813,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller": {
+            "steps": 11,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04"
+            ],
+            "positive": [],
+            "min_off": 10,
+            "max_off": 11,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.1705809534029185,
+            "joint_margin": [
+              0.003144864048405971,
+              0.11415335820714478
+            ],
+            "min_peak": 0.3514031162134058,
+            "peak_min_off": 0.3514031162134058,
+            "peak_max_off": 0.35253529732985384,
+            "max_gap": 4.440892098500626e-16
+          },
+          "wide": {
+            "steps": 11,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 11,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.22007560250528924,
+              0.1621371691679041
+            ],
+            "min_peak": 0.16977851861960286,
+            "peak_min_off": 0.22785779230762965,
+            "peak_max_off": 0.1697785186196028,
+            "max_gap": 8.881784197001252e-16
+          },
+          "wide_panel": {
+            "steps": 11,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03"
+            ],
+            "min_off": 0,
+            "max_off": 1,
+            "changes_min_off": 0,
+            "changes_max_off": 1,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.2200756025052888,
+              0.042118728775774716
+            ],
+            "min_peak": 0.43834910225684454,
+            "peak_min_off": 0.43834910225684454,
+            "peak_max_off": 0.43834910225684454,
+            "max_gap": 4.440892098500626e-15
+          },
+          "single": {
+            "steps": 11,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2025-03"
+            ],
+            "positive": [],
+            "min_off": 5,
+            "max_off": 11,
+            "changes_min_off": 3,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.22614885886532246,
+            "joint_margin": [
+              0.056242630094847534,
+              0.3639966407388844
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 1.6930901125533637e-15
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.369354248046875,
+            "high": 0.3694000244140625,
+            "left_gap": -2.0371778002958862e-05,
+            "right_gap": 1.1835995092468465e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.9984014443252818e-15
+          },
+          "partial/early": {
+            "low": 0.369293212890625,
+            "high": 0.3694305419921875,
+            "left_gap": -6.331547546301053e-05,
+            "right_gap": 3.33078438234935e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller/urgent": {
+            "low": 0.4837493896484375,
+            "high": 0.483795166015625,
+            "left_gap": -1.5641795465537456e-05,
+            "right_gap": 2.3190550202389915e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 9.992007221626409e-16
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.18984635609905864,
+            "right_gap": -0.0764576920125446,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 8.881784197001252e-16
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.132568359375,
+            "high": 0.13275146484375,
+            "left_gap": -3.390361659749708e-05,
+            "right_gap": 2.836689402352377e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-15
+          },
+          "wide_panel": {
+            "low": 0.37200927734375,
+            "high": 0.3721923828125,
+            "left_gap": -2.2461311465660216e-05,
+            "right_gap": 2.015766211593828e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16
+          },
+          "reference": {
+            "low": 0.68499755859375,
+            "high": 0.6851806640625,
+            "left_gap": -2.9017427970234877e-05,
+            "right_gap": 5.595181975959207e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15,
+            "min_peak": 0.6498961525330345
+          },
+          "alternative": {
+            "low": 0.6851806640625,
+            "high": 0.68536376953125,
+            "left_gap": -4.7839461173371234e-05,
+            "right_gap": 3.719015372283252e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15,
+            "min_peak": 0.6502176033934622
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 12,
+            "half": 2,
+            "bound": 0.6850600900376822,
+            "month": "2024-11",
+            "max_gap": 3.3306690738754696e-16
+          },
+          "alternative": {
+            "positive": 12,
+            "half": 2,
+            "bound": 0.6852836830750361,
+            "month": "2024-11",
+            "max_gap": 3.3306690738754696e-16
+          }
+        }
+      }
+    },
+    "extended": {
+      "-1": {
+        "signs": {
+          "partial": {
+            "steps": 15,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 9,
+            "max_off": 15,
+            "changes_min_off": 4,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.13666385818420057,
+            "joint_margin": [
+              0.01019341763555337,
+              0.1524811639246626
+            ],
+            "min_peak": 0.10533310340525398,
+            "peak_min_off": 0.19925312085274946,
+            "peak_max_off": 0.10533310340525398,
+            "max_gap": 1.915134717478395e-15
+          },
+          "seller": {
+            "steps": 15,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 14,
+            "max_off": 15,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.2317582072569862,
+            "joint_margin": [
+              0.002986132875123726,
+              0.10839167941802996
+            ],
+            "min_peak": 0.2377056657060837,
+            "peak_min_off": 0.24344069741304258,
+            "peak_max_off": 0.2377056657060837,
+            "max_gap": 4.440892098500626e-16
+          },
+          "wide": {
+            "steps": 15,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 15,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.2089676951176207,
+              0.15395359661959018
+            ],
+            "min_peak": 0.10533310340525398,
+            "peak_min_off": 0.38651234916029814,
+            "peak_max_off": 0.10533310340525398,
+            "max_gap": 1.0547118733938987e-15
+          },
+          "wide_panel": {
+            "steps": 15,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20896769511762026,
+              0.20896769511762026
+            ],
+            "min_peak": 0.5360662452646369,
+            "peak_min_off": 0.5360662452646369,
+            "peak_max_off": 0.5360662452646369,
+            "max_gap": 8.049116928532385e-16
+          },
+          "single": {
+            "steps": 15,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2025-01",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 9,
+            "max_off": 15,
+            "changes_min_off": 5,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.38433821719627154,
+            "joint_margin": [
+              0.0021312966547117895,
+              0.5485772827714861
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 6.661338147750939e-16
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.8429844510503557e-05,
+            "right_gap": 1.680621230759627e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -5.366590132838134e-05,
+            "right_gap": 5.2042269125252005e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.25646129687822006,
+            "right_gap": -0.02118822987702229,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.25646129687822006,
+            "right_gap": -0.0900742619512116,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 8.881784197001252e-16
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.21856689453125,
+            "high": 0.21875,
+            "left_gap": -3.864434892064672e-05,
+            "right_gap": 2.5798446513292106e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 3.2751579226442118e-15
+          },
+          "wide_panel": {
+            "low": 0.37060546875,
+            "high": 0.37078857421875,
+            "left_gap": -7.54410070991085e-05,
+            "right_gap": 6.399361510567303e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 3.2751579226442118e-15
+          },
+          "reference": {
+            "low": 0.48358154296875,
+            "high": 0.4837646484375,
+            "left_gap": -8.69995140142521e-05,
+            "right_gap": 7.731665839472157e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.6983440502468482
+          },
+          "alternative": {
+            "low": 0.4837646484375,
+            "high": 0.48394775390625,
+            "left_gap": -0.00010865222096301252,
+            "right_gap": 5.572991345115241e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.69866109731702
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 16,
+            "half": 0,
+            "bound": 0.4836784907406039,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          },
+          "alternative": {
+            "positive": 16,
+            "half": 0,
+            "bound": 0.4838856762847236,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          }
+        }
+      },
+      "0": {
+        "signs": {
+          "partial": {
+            "steps": 15,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 9,
+            "max_off": 15,
+            "changes_min_off": 4,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.13666385818420057,
+            "joint_margin": [
+              0.01019341763555337,
+              0.1524811639246626
+            ],
+            "min_peak": 0.07738836541002708,
+            "peak_min_off": 0.19925312085274946,
+            "peak_max_off": 0.07738836541002708,
+            "max_gap": 4.996003610813204e-16
+          },
+          "seller": {
+            "steps": 15,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 14,
+            "max_off": 15,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.2317582072569862,
+            "joint_margin": [
+              0.002986132875123726,
+              0.10839167941802996
+            ],
+            "min_peak": 0.20088488241449515,
+            "peak_min_off": 0.24344069741304258,
+            "peak_max_off": 0.20088488241449515,
+            "max_gap": 1.0547118733938987e-15
+          },
+          "wide": {
+            "steps": 15,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 15,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20896769511762026,
+              0.15395359661959018
+            ],
+            "min_peak": 0.07738836541002708,
+            "peak_min_off": 0.36559331524935207,
+            "peak_max_off": 0.07738836541002708,
+            "max_gap": 1.7208456881689926e-15
+          },
+          "wide_panel": {
+            "steps": 15,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20896769511762026,
+              0.20896769511762026
+            ],
+            "min_peak": 0.5081215072694101,
+            "peak_min_off": 0.5081215072694101,
+            "peak_max_off": 0.5081215072694101,
+            "max_gap": 2.7200464103316335e-15
+          },
+          "single": {
+            "steps": 15,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-01",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 11,
+            "max_off": 15,
+            "changes_min_off": 5,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.3635368528510746,
+            "joint_margin": [
+              0.00970402057740527,
+              0.34562458618707215
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 1.6792123247455493e-15
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.8429844510503557e-05,
+            "right_gap": 1.680621230759627e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 2.220446049250313e-15
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -5.366590132815929e-05,
+            "right_gap": 5.2042269125252005e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.25646129687822006,
+            "right_gap": -0.02118822987702229,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 4.440892098500626e-16
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.25646129687822006,
+            "right_gap": -0.2475662495576163,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 4.440892098500626e-16
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.39599609375,
+            "high": 0.39617919921875,
+            "left_gap": -1.3692460477221502e-05,
+            "right_gap": 2.5839405739969123e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.124100812432971e-14
+          },
+          "wide_panel": {
+            "low": 0.60516357421875,
+            "high": 0.6053466796875,
+            "left_gap": -4.2485999489638715e-05,
+            "right_gap": 4.2914493807888476e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16
+          },
+          "reference": {
+            "low": 0.7430419921875,
+            "high": 0.74322509765625,
+            "left_gap": -7.023605259548482e-05,
+            "right_gap": 3.670721374104957e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.6609924440906562
+          },
+          "alternative": {
+            "low": 0.74322509765625,
+            "high": 0.743408203125,
+            "left_gap": -5.5793504567969165e-05,
+            "right_gap": 5.121572377353445e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.6613094862802147
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 16,
+            "half": 6,
+            "bound": 0.7431622485231645,
+            "month": "2025-04",
+            "max_gap": 5.551115123125783e-16
+          },
+          "alternative": {
+            "positive": 16,
+            "half": 6,
+            "bound": 0.7433205669532953,
+            "month": "2025-04",
+            "max_gap": 5.551115123125783e-16
+          }
+        }
+      },
+      "1": {
+        "signs": {
+          "partial": {
+            "steps": 15,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 9,
+            "max_off": 15,
+            "changes_min_off": 4,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.13666385818420054,
+            "joint_margin": [
+              0.010193417635552926,
+              0.1524811639246626
+            ],
+            "min_peak": 0.1645753600946096,
+            "peak_min_off": 0.3073246294043097,
+            "peak_max_off": 0.1645753600946096,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller": {
+            "steps": 15,
+            "forced": [
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 14,
+            "max_off": 15,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.2317582072569862,
+            "joint_margin": [
+              0.002986132875123726,
+              0.10839167941802996
+            ],
+            "min_peak": 0.3336666964276508,
+            "peak_min_off": 0.3336666964276508,
+            "peak_max_off": 0.3347417328045438,
+            "max_gap": 4.440892098500626e-16
+          },
+          "wide": {
+            "steps": 15,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 15,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20896769511762026,
+              0.15395359661959018
+            ],
+            "min_peak": 0.16120926314660305,
+            "peak_min_off": 0.2163570933400965,
+            "peak_max_off": 0.16120926314660305,
+            "max_gap": 7.216449660063518e-16
+          },
+          "wide_panel": {
+            "steps": 15,
+            "forced": [],
+            "positive": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2024-10",
+              "2024-11",
+              "2024-12",
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.20896769511762026,
+              0.20896769511762026
+            ],
+            "min_peak": 0.41622424527175533,
+            "peak_min_off": 0.41622424527175533,
+            "peak_max_off": 0.41622424527175533,
+            "max_gap": 1.5543122344752192e-15
+          },
+          "single": {
+            "steps": 15,
+            "forced": [
+              "2024-06",
+              "2024-07",
+              "2024-08",
+              "2024-09",
+              "2025-03"
+            ],
+            "positive": [],
+            "min_off": 5,
+            "max_off": 15,
+            "changes_min_off": 3,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.21473441514004565,
+            "joint_margin": [
+              0.01839246676554307,
+              0.3456245861870717
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 1.970645868709653e-15
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.8429844510503557e-05,
+            "right_gap": 1.680621230715218e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.1102230246251565e-15
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -5.366590132838134e-05,
+            "right_gap": 5.2042269125252005e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.25646129687822006,
+            "right_gap": -0.021188229877022513,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.25646129687822006,
+            "right_gap": -0.1590101052386348,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 8.881784197001252e-16
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.2574462890625,
+            "high": 0.25762939453125,
+            "left_gap": -3.4974406317500595e-05,
+            "right_gap": 2.0964044034954554e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 3.3306690738754696e-15
+          },
+          "wide_panel": {
+            "low": 0.46728515625,
+            "high": 0.46746826171875,
+            "left_gap": -4.944327304934326e-05,
+            "right_gap": 5.8141315004256455e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "reference": {
+            "low": 0.68499755859375,
+            "high": 0.6851806640625,
+            "left_gap": -2.755282717403773e-05,
+            "right_gap": 5.312775555177396e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.6170938509977436
+          },
+          "alternative": {
+            "low": 0.6851806640625,
+            "high": 0.68536376953125,
+            "left_gap": -4.542485320158107e-05,
+            "right_gap": 3.5313049770113736e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.6173990772228793
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 16,
+            "half": 4,
+            "bound": 0.685060090037682,
+            "month": "2024-11",
+            "max_gap": 2.220446049250313e-16
+          },
+          "alternative": {
+            "positive": 16,
+            "half": 4,
+            "bound": 0.6852836830750361,
+            "month": "2024-11",
+            "max_gap": 2.220446049250313e-16
+          }
+        }
+      }
+    },
+    "late": {
+      "-1": {
+        "signs": {
+          "partial": {
+            "steps": 7,
+            "forced": [
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 4,
+            "max_off": 7,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.12112900871723924,
+            "joint_margin": [
+              0.0398271485375008,
+              0.17723742450633395
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 4.440892098500626e-16
+          },
+          "seller": {
+            "steps": 7,
+            "forced": [
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 6,
+            "max_off": 7,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.205413796157327,
+            "joint_margin": [
+              0.020978533872213934,
+              0.134221238102604
+            ],
+            "min_peak": 0.015205888746276264,
+            "peak_min_off": 0.015205888746276264,
+            "peak_max_off": 0.015205888746276264,
+            "max_gap": 4.440892098500626e-16
+          },
+          "wide": {
+            "steps": 7,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 7,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.2320965989132615,
+              0.17786866087620012
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.17063209776162158,
+            "peak_max_off": 0.0,
+            "max_gap": 8.881784197001252e-16
+          },
+          "wide_panel": {
+            "steps": 7,
+            "forced": [],
+            "positive": [
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08",
+              "2025-09"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.2320965989132615,
+              0.2320965989132615
+            ],
+            "min_peak": 0.3021302996592541,
+            "peak_min_off": 0.3021302996592541,
+            "peak_max_off": 0.3021302996592541,
+            "max_gap": 2.0261570199409107e-15
+          },
+          "single": {
+            "steps": 7,
+            "forced": [
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 4,
+            "max_off": 7,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.16967229221171248,
+            "joint_margin": [
+              0.023642535721473568,
+              0.6082636023344739
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 5.967448757360216e-16
+          },
+          "partial_closed": {
+            "steps": 7,
+            "forced": [
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 4,
+            "max_off": 7,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.16967229221171248,
+            "joint_margin": [
+              0.020417094134185465,
+              0.17723742450633306
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 8.881784197001252e-16
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.6334887848357127e-05,
+            "right_gap": 1.4895817110449627e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -4.756559280671979e-05,
+            "right_gap": 4.612652206903434e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.22730883701033822,
+            "right_gap": -0.01877972212680734,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 5.551115123125783e-16
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.22730883701033822,
+            "right_gap": -0.07995625089577452,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 4.440892098500626e-16
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.21856689453125,
+            "high": 0.21875,
+            "left_gap": -3.425156979708355e-05,
+            "right_gap": 2.286588637412379e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 2.6645352591003757e-15
+          },
+          "wide_panel": {
+            "low": 0.37060546875,
+            "high": 0.37078857421875,
+            "left_gap": -6.686547949086297e-05,
+            "right_gap": 5.671933505269067e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.4988010832439613e-15
+          },
+          "reference": {
+            "low": 0.48358154296875,
+            "high": 0.4837646484375,
+            "left_gap": -7.71101081986636e-05,
+            "right_gap": 6.852792181577527e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.5114906212768375
+          },
+          "alternative": {
+            "low": 0.4837646484375,
+            "high": 0.48394775390625,
+            "left_gap": -9.630150937534054e-05,
+            "right_gap": 4.9394984613204684e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.5118284270555984
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 8,
+            "half": 0,
+            "bound": 0.4836784907406038,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          },
+          "alternative": {
+            "positive": 8,
+            "half": 0,
+            "bound": 0.4838856762847237,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          }
+        }
+      },
+      "0": {
+        "signs": {
+          "partial": {
+            "steps": 7,
+            "forced": [
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 4,
+            "max_off": 7,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.1211290087172392,
+            "joint_margin": [
+              0.03982714853749991,
+              0.17198397097917661
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.12189954790537089,
+            "peak_max_off": 0.0,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller": {
+            "steps": 7,
+            "forced": [
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 6,
+            "max_off": 7,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.205413796157327,
+            "joint_margin": [
+              0.020978533872213934,
+              0.13422123810260445
+            ],
+            "min_peak": 0.030061475305486307,
+            "peak_min_off": 0.05404723871438214,
+            "peak_max_off": 0.030061475305486363,
+            "max_gap": 3.608224830031759e-16
+          },
+          "wide": {
+            "steps": 7,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 7,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.23209659891326284,
+              0.17198397097917661
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.21348062323299477,
+            "peak_max_off": 0.0,
+            "max_gap": 5.551115123125783e-16
+          },
+          "wide_panel": {
+            "steps": 7,
+            "forced": [],
+            "positive": [
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08",
+              "2025-09"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.23209659891326284,
+              0.23209659891326284
+            ],
+            "min_peak": 0.3595140764347029,
+            "peak_min_off": 0.35951407643470296,
+            "peak_max_off": 0.35951407643470296,
+            "max_gap": 5.828670879282072e-16
+          },
+          "single": {
+            "steps": 7,
+            "forced": [
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 5,
+            "max_off": 7,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.2122797947273091,
+            "joint_margin": [
+              0.023642535721473124,
+              0.3602197625276715
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 4.440892098500626e-16
+          },
+          "partial_closed": {
+            "steps": 7,
+            "forced": [
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 5,
+            "max_off": 7,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.2122797947273091,
+            "joint_margin": [
+              0.020417094134185465,
+              0.16604698974318177
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 4.440892098500626e-16
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.633488784746895e-05,
+            "right_gap": 1.4895817110005538e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.7763568394002505e-15
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -4.756559280649775e-05,
+            "right_gap": 4.6126522069478426e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.7763568394002505e-15
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.22730883701033755,
+            "right_gap": -0.018779722126807785,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.22730883701033755,
+            "right_gap": -0.21942490720802343,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 8.881784197001252e-16
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.39599609375,
+            "high": 0.39617919921875,
+            "left_gap": -1.2136011572794203e-05,
+            "right_gap": 2.290218968425961e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 1.3322676295501878e-15
+          },
+          "wide_panel": {
+            "low": 0.60516357421875,
+            "high": 0.6053466796875,
+            "left_gap": -3.765653239229394e-05,
+            "right_gap": 3.803631891896586e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16
+          },
+          "reference": {
+            "low": 0.7430419921875,
+            "high": 0.74322509765625,
+            "left_gap": -6.225218239963581e-05,
+            "right_gap": 3.253463258179323e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.5176495123627477
+          },
+          "alternative": {
+            "low": 0.74322509765625,
+            "high": 0.743408203125,
+            "left_gap": -4.945134720335531e-05,
+            "right_gap": 4.5393931752180094e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.5179688036137094
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 8,
+            "half": 4,
+            "bound": 0.7431622485231645,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          },
+          "alternative": {
+            "positive": 8,
+            "half": 4,
+            "bound": 0.7433205669532952,
+            "month": "2025-04",
+            "max_gap": 4.440892098500626e-16
+          }
+        }
+      },
+      "1": {
+        "signs": {
+          "partial": {
+            "steps": 7,
+            "forced": [
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 4,
+            "max_off": 7,
+            "changes_min_off": 2,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.12112900871723929,
+            "joint_margin": [
+              0.0398271485375008,
+              0.17198397097917661
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.07922806645250596,
+            "peak_max_off": 0.0,
+            "max_gap": 4.440892098500626e-16
+          },
+          "seller": {
+            "steps": 7,
+            "forced": [
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08"
+            ],
+            "positive": [],
+            "min_off": 6,
+            "max_off": 7,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.20541379615732697,
+            "joint_margin": [
+              0.020978533872214378,
+              0.13422123810260445
+            ],
+            "min_peak": 0.07890166052712777,
+            "peak_min_off": 0.07890166052712777,
+            "peak_max_off": 0.07890166052712777,
+            "max_gap": 4.440892098500626e-16
+          },
+          "wide": {
+            "steps": 7,
+            "forced": [],
+            "positive": [],
+            "min_off": 0,
+            "max_off": 7,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.2320965989132624,
+              0.17198397097917661
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.12181421366912801,
+            "peak_max_off": 0.0,
+            "max_gap": 4.996003610813204e-16
+          },
+          "wide_panel": {
+            "steps": 7,
+            "forced": [],
+            "positive": [
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08",
+              "2025-09"
+            ],
+            "min_off": 0,
+            "max_off": 0,
+            "changes_min_off": 0,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.0,
+            "joint_margin": [
+              0.2320965989132624,
+              0.2320965989132624
+            ],
+            "min_peak": 0.25020253011596333,
+            "peak_min_off": 0.25020253011596333,
+            "peak_max_off": 0.25020253011596333,
+            "max_gap": 7.771561172376096e-16
+          },
+          "single": {
+            "steps": 7,
+            "forced": [
+              "2025-03"
+            ],
+            "positive": [],
+            "min_off": 1,
+            "max_off": 7,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.011097107567185807,
+            "joint_margin": [
+              0.016301758905213237,
+              0.3602197625276715
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 8.881784197001252e-16
+          },
+          "partial_closed": {
+            "steps": 7,
+            "forced": [
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07"
+            ],
+            "positive": [],
+            "min_off": 5,
+            "max_off": 7,
+            "changes_min_off": 1,
+            "changes_max_off": 0,
+            "forced_shortfall": 0.12112900871723929,
+            "joint_margin": [
+              0.0398271485375008,
+              0.17198397097917661
+            ],
+            "min_peak": 0.0,
+            "peak_min_off": 0.0,
+            "peak_max_off": 0.0,
+            "max_gap": 4.440892098500626e-16
+          }
+        },
+        "thresholds": {
+          "partial/urgent": {
+            "low": 0.427520751953125,
+            "high": 0.4275665283203125,
+            "left_gap": -1.6334887848357127e-05,
+            "right_gap": 1.4895817110449627e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "partial/early": {
+            "low": 0.4274749755859375,
+            "high": 0.4276123046875,
+            "left_gap": -4.756559280760797e-05,
+            "right_gap": 4.612652206859025e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 8.881784197001252e-16
+          },
+          "seller/urgent": {
+            "low": 0.25,
+            "high": 0.5,
+            "left_gap": -0.22730883701033777,
+            "right_gap": -0.01877972212680734,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 7.771561172376096e-16
+          },
+          "seller/early": {
+            "low": 0.25,
+            "high": 1.0,
+            "left_gap": -0.22730883701033777,
+            "right_gap": -0.14093511393201985,
+            "exists": false,
+            "calls": 2,
+            "max_gap": 4.440892098500626e-16
+          }
+        },
+        "shares": {
+          "wide": {
+            "low": 0.2574462890625,
+            "high": 0.25762939453125,
+            "left_gap": -3.0998796785031146e-05,
+            "right_gap": 1.858101992979755e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 5.10702591327572e-15
+          },
+          "wide_panel": {
+            "low": 0.46728515625,
+            "high": 0.46746826171875,
+            "left_gap": -4.382295898675004e-05,
+            "right_gap": 5.153227741061528e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 5.551115123125783e-16
+          },
+          "reference": {
+            "low": 0.6134033203125,
+            "high": 0.61358642578125,
+            "left_gap": -4.2026112787363346e-05,
+            "right_gap": 7.780098957743675e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 4.440892098500626e-16,
+            "min_peak": 0.4555380310339045
+          },
+          "alternative": {
+            "low": 0.61358642578125,
+            "high": 0.61376953125,
+            "left_gap": -4.2685689949140126e-05,
+            "right_gap": 7.719850608767231e-05,
+            "exists": true,
+            "calls": 18,
+            "max_gap": 6.661338147750939e-16,
+            "min_peak": 0.4558151022401654
+          }
+        },
+        "bounds": {
+          "reference": {
+            "positive": 8,
+            "half": 3,
+            "bound": 0.6134675395995378,
+            "month": "2025-05",
+            "max_gap": 4.440892098500626e-16
+          },
+          "alternative": {
+            "positive": 8,
+            "half": 3,
+            "bound": 0.613651621891542,
+            "month": "2025-05",
+            "max_gap": 4.440892098500626e-16
+          }
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "monthly.csv": "00458114859edaaae2c1059268937560bb5433e4136070b01e82079cd3b3ed86",
+    "primal.csv": "d0e6f646df655f53a643158c5c81ecbbe42ccb222d36e72292448c6231c19cd0",
+    "bounds.csv": "630ca4b13ebbfbbf2b3b02186e02cb33ccd5ec7d424e193597096df789e36b9b"
+  }
+}
