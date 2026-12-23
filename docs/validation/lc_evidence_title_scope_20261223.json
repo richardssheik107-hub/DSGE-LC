@@ -1,0 +1,469 @@
+{
+  "plan": {
+    "labels": [
+      -1,
+      0,
+      1
+    ],
+    "clocks": [
+      "range",
+      "2",
+      "1",
+      "0"
+    ],
+    "grid": [
+      "raw",
+      "output"
+    ],
+    "half": 50.0,
+    "window": [
+      "2024-05",
+      "2025-09"
+    ],
+    "sources": {
+      "smm24.html": [
+        "2024-03-07",
+        "SMM 光储峰会供需分析 · 库存样本与库位范围"
+      ],
+      "monthly.html": [
+        "2026-06-11",
+        "SMM 月度指标更名及新增指标通知"
+      ],
+      "reform.html": [
+        "2026-09-03",
+        "SMM 周度库存体系修正及优化公告"
+      ],
+      "split.html": [
+        "2026-09-04",
+        "SMM 库存估算分类调整说明"
+      ],
+      "mj.html": [
+        "2024-07-18",
+        "Mysteel 碳酸锂跌到位了吗 · 表1"
+      ],
+      "mys24.html": [
+        "2024-08-21",
+        "Mysteel 碳酸锂行情反转了吗 · 表1"
+      ],
+      "ms.html": [
+        "2024-09-29",
+        "Mysteel 国庆节后碳酸锂价格震荡偏弱运行 · 表2"
+      ],
+      "m25.html": [
+        "2025-09-02",
+        "Mysteel 价格异动点评 · 三分项勾稽，未并入周度样本"
+      ],
+      "jl.pdf": [
+        "2025-06-30",
+        "九岭锂业招股说明书（申报稿） · 147–149、369 页"
+      ],
+      "firm1.pdf": [
+        "2026-06-11",
+        "南华生物年报问询回复 2026-033 · 5、22–23、32 页"
+      ],
+      "firm1a.pdf": [
+        "2026-06-11",
+        "中审众环同一事项问询回复 · 14–15、35 页"
+      ]
+    },
+    "excluded": {
+      "mdepot.html": "login_required",
+      "smmmay.html": "http_404",
+      "smmdec.html": "http_404",
+      "mmkt.html": "price_setting",
+      "smm25.html": "no_target_table",
+      "smm25e.html": "production",
+      "firm2.pdf": "non_lithium_shipment",
+      "gf.pdf": "tls_failure",
+      "gfe.pdf": "tls_failure"
+    },
+    "tol": 1e-07,
+    "scope": "Necessary conditions only. Same stocks, same plants, no additions other than production. Range uses heterogeneous Wed opening through Friday close. Scaling by same-month production is a sensitivity, not verified weekly coverage."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_plant_coverage_20261220.json": "4979679b7fc52c2dc1515c64e57108c5ae3ce9edcdc199a1ff1798ea8ecb6afb",
+    "references/lc_evidence_inventory_title_20261220.json": "48cba15be66361ad2168714a975025f5ee4fcda776415be673a454386729bd13",
+    "references/trade_inventory_bridge_20261210.json": "410985a135dd080294c6d6f20d021de484757b4b3d85f5c7cebdd16155b2cd6b",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "references/lc_evidence_cross_outlook_20261220.json": "5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+    "scripts/lc_evidence/survey_rounding.py": "b437c2febce153348d34b2c02861e4ba5a10590cf6aff7b17ce16f09c22fb5a9",
+    "scripts/lc_evidence/plant_coverage.py": "4851fe6788dd04ad20f1de18726175229b0deff1dc49f977e39106b1fe338ab4",
+    "docs/validation/lc_evidence_plant_coverage_20261220.json": "031927ae1851b5d5d26bc54e64bf0c0411171d095b9cff64636a9d41d3514032",
+    "scripts/lc_evidence/pickup_bridge.py": "c63c72ac84d71d5fb371187051001621433df2714281590eb9f59a583a237451",
+    "docs/validation/lc_evidence_pickup_bridge_20261223.json": "14bf90d1b512f8cc15195d5125954abcfd97c8770cd6f5fe1ca8eb164616adac",
+    "docs/validation/lc_evidence_stock_switch_count_20261223.json": "7611023c7e4c45d10e748854e0e66cb1fab654374a38698ee0f0cba369d111a7",
+    "docs/validation/lc_evidence_free_stock_floor_20261223.json": "7e31820885388eb9e39f408443d713ee0235c30b1f464586ce6e3a178a3abc4a",
+    "docs/validation/lc_evidence_custody_clock_20261223.json": "954dc978a8bded8e183049868efd943c4432cd73467e077893b88897fb3304a8",
+    "scripts/lc_evidence/title_scope.py": "b1d36ded4f669d54f04cb5470eeb36b4c300bd4978c0f433f79260f5218462ba"
+  },
+  "source": {
+    "smm24.html": {
+      "url": "https://news.smm.cn/news/64WODXH6WGS3RTW656CWIVSP5DAAWQRI6QI7LQQ",
+      "sha256": "d25faf9c0b751b3358722a4901a51f74a92f60d3852a5df9b69fcc29c4231534",
+      "at": "2026-12-23T02:38:01.803532+00:00",
+      "status": 200,
+      "length": 119100
+    },
+    "mys24.html": {
+      "url": "https://xny.mysteel.com/a/24082119/6A19EE87BF1790C4.html",
+      "sha256": "182c1e7b9722b6b520690590add1790df92721b6a686977af9a2d941cf0e7dc1",
+      "at": "2026-12-23T02:38:01.690854+00:00",
+      "status": 200,
+      "length": 118510
+    },
+    "smm25.html": {
+      "url": "https://news.smm.cn/news/103625600",
+      "sha256": "8350c82262ce9891b30b983984b92bb32bf3276b9e4377c8fb548dd070b74a30",
+      "at": "2026-12-23T02:38:01.865073+00:00",
+      "status": 200,
+      "length": 155615
+    },
+    "smm25e.html": {
+      "url": "https://news.metal.com/newscontent/FBG6NUYEE3WW67BR5RYOBJOKNN2B3D3GZPI5BTA-smm-metal-production-data-for-august-2025-released",
+      "sha256": "467ca3ae3e391368822a87ce29009473190945ee6f07d4fdef5682ec28d461ec",
+      "at": "2026-12-23T02:38:03.064916+00:00",
+      "status": 200,
+      "length": 570769
+    },
+    "mj.html": {
+      "url": "https://xny.m.mysteel.com/a/24071819/77648E3B7AC17C19_abc.html",
+      "sha256": "c2185fa14a3dfe79858e4c83daefa56e52780dc13a9c81a6ff6909d84e1ce894",
+      "at": "2026-12-23T02:38:29.220922+00:00",
+      "status": 200,
+      "length": 40560
+    },
+    "ms.html": {
+      "url": "https://mri.mysteel.com/a/24092915/AFEC56ECEF65823C.html",
+      "sha256": "85e73709441513c04dfbb5bddf6e6b9c7a0d93587dadd5c2e0de85abf7631fc9",
+      "at": "2026-12-23T02:38:29.151278+00:00",
+      "status": 200,
+      "length": 34228
+    },
+    "firm1.pdf": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-06-11/1225363929.PDF",
+      "sha256": "2aacbe21e30836a0628b349107333c1d00ed139cea9530a6680b40be83315157",
+      "at": "2026-12-23T02:38:29.345267+00:00",
+      "status": 200,
+      "length": 557666
+    },
+    "jl.pdf": {
+      "url": "https://dataclouds.cninfo.com.cn/sjother/documents/2025/20250630/023134d7111343baa83713d42cfdc927.pdf",
+      "sha256": "ca9bbd23351ca2de6c39cab7cb8c1e6671656eedbe0963bce930f719ab68d9d2",
+      "at": "2026-12-23T02:38:31.095154+00:00",
+      "status": 200,
+      "length": 12236998
+    },
+    "firm2.pdf": {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-06-27/1223998689.PDF",
+      "sha256": "4f2e47b4dd34e41b3eb88de0c101bfaae50799ed4b861b8e0c683b07687bd7b7",
+      "at": "2026-12-23T02:38:29.951066+00:00",
+      "status": 200,
+      "length": 372518
+    },
+    "firm1a.pdf": {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-06-11/1225363930.PDF",
+      "sha256": "29f4b810132a365230974029b3dedb3d1eb11da71e86026205b1603cec2760d3",
+      "at": "2026-12-23T02:40:21.954630+00:00",
+      "status": 200,
+      "length": 573067
+    },
+    "smmmay.html": {
+      "url": "https://news.metal.com/id/newscontent/FTBUPGRGLWXFRI37RGBDP7RKTXKYSLHRDKDZLCQ-smm-analysis-of-lithium-carbonate-inventories",
+      "sha256": "d074237338322847db603fe721f5b731d080cd188451e541b70251412d7bf191",
+      "at": "2026-12-23T02:40:23.143462+00:00",
+      "status": 404,
+      "length": 105079
+    },
+    "smmdec.html": {
+      "url": "https://news.smm.cn/news/103128116",
+      "sha256": "1c28e8b915df97e6405f6eb3c1a2446e8e208ebf239a745296a4efe7ff45929c",
+      "at": "2026-12-23T02:40:22.535514+00:00",
+      "status": 404,
+      "length": 23957
+    },
+    "mmkt.html": {
+      "url": "https://news.smm.cn/news/102617819",
+      "sha256": "2ad5fd0e275a69bd87dfcebdf32dc2608f129841addf9cfa13f801b1aa304d0e",
+      "at": "2026-12-23T02:40:23.224661+00:00",
+      "status": 200,
+      "length": 190452
+    },
+    "mdepot.html": {
+      "url": "https://new-energy.smm.cn/content/14042/102330691",
+      "sha256": "1a45491520bb9249b804a6a00e8fc00eddd4e9d8306640fd83cdcb19998be20c",
+      "at": "2026-12-23T02:40:24.734219+00:00",
+      "status": 200,
+      "length": 46220
+    },
+    "reform.html": {
+      "url": "https://news.smm.cn/news/104096214",
+      "sha256": "469d9f5be50d3090be31e39ad421ff0aded570d8f8a64a4e36b0ae04ac32954b",
+      "at": "2026-12-23T02:42:24.302246+00:00",
+      "status": 200,
+      "length": 68650
+    },
+    "split.html": {
+      "url": "https://news.smm.cn/gonggao/104099265",
+      "sha256": "7e40e30901800a4b6096f64a8632d281098d0c71a47f8288d4d40c25e875fc25",
+      "at": "2026-12-23T02:42:24.232854+00:00",
+      "status": 200,
+      "length": 43015
+    },
+    "monthly.html": {
+      "url": "https://news.smm.cn/news/103950943",
+      "sha256": "d3ed8314cb63fe3685c2b24948494242f4b5bbeab1d9478010a7f8a9af7b75e0",
+      "at": "2026-12-23T02:42:24.494853+00:00",
+      "status": 200,
+      "length": 62872
+    },
+    "m25.html": {
+      "url": "https://xny.m.mysteel.com/a/25090219/B21916C759F2E17E_abc.html",
+      "sha256": "c6f2922abf8e777bb4afb25761203c9724ec8dd7115279573a37d05ef4e24232",
+      "at": "2026-12-23T02:42:41.835793+00:00",
+      "status": 200,
+      "length": 33087
+    }
+  },
+  "weeks": 6,
+  "later_conflict_t": 300,
+  "company": {
+    "orders": {
+      "rows": 16,
+      "tonnes": 1050,
+      "same_day_payment": 14,
+      "cash_interval": [
+        0,
+        21
+      ],
+      "accept_interval": [
+        0,
+        7
+      ],
+      "median": 3.0,
+      "weighted": 3.5714285714285716,
+      "spans": 1,
+      "sold_before_dispatch": 1,
+      "contract_earlier": 3,
+      "mismatch": [
+        1,
+        2,
+        3
+      ]
+    },
+    "gross_net_rounding": [
+      0,
+      1
+    ],
+    "conflict_lower_wan": 403.322256,
+    "mode_warrant": 0.2063406580826076,
+    "source_count": 2,
+    "orders_distinct_tables": 1
+  },
+  "matches": {
+    "-1": {
+      "range": {
+        "raw": {
+          "unmatched": 4,
+          "worst": "2024-07-05",
+          "distance": 0.1594705381885565,
+          "single": 0.15947053818855655,
+          "dual_gap": 4.440892098500626e-16
+        },
+        "output": {
+          "unmatched": 4,
+          "worst": "2024-07-05",
+          "distance": 0.16184048846690713,
+          "single": 0.16184048846690718,
+          "dual_gap": 4.440892098500626e-16
+        }
+      },
+      "2": {
+        "raw": {
+          "unmatched": 6,
+          "worst": "2024-07-12",
+          "distance": 0.4738264968219332,
+          "single": 0.4738264968219332,
+          "dual_gap": 2.220446049250313e-16
+        },
+        "output": {
+          "unmatched": 6,
+          "worst": "2024-08-09",
+          "distance": 0.4780690932312047,
+          "single": 0.4780690932312047,
+          "dual_gap": 2.220446049250313e-16
+        }
+      },
+      "1": {
+        "raw": {
+          "unmatched": 5,
+          "worst": "2024-07-05",
+          "distance": 0.2901857357689676,
+          "single": 0.2901857357689676,
+          "dual_gap": 2.220446049250313e-16
+        },
+        "output": {
+          "unmatched": 5,
+          "worst": "2024-07-05",
+          "distance": 0.29255568604731824,
+          "single": 0.29255568604731824,
+          "dual_gap": 2.220446049250313e-16
+        }
+      },
+      "0": {
+        "raw": {
+          "unmatched": 5,
+          "worst": "2024-07-05",
+          "distance": 0.2901857357689676,
+          "single": 0.2901857357689676,
+          "dual_gap": 4.440892098500626e-16
+        },
+        "output": {
+          "unmatched": 5,
+          "worst": "2024-07-05",
+          "distance": 0.29255568604731824,
+          "single": 0.29255568604731824,
+          "dual_gap": 4.440892098500626e-16
+        }
+      }
+    },
+    "0": {
+      "range": {
+        "raw": {
+          "unmatched": 4,
+          "worst": "2024-07-05",
+          "distance": 0.1594705381885565,
+          "single": 0.15947053818855655,
+          "dual_gap": 2.220446049250313e-16
+        },
+        "output": {
+          "unmatched": 4,
+          "worst": "2024-07-05",
+          "distance": 0.16184048846690713,
+          "single": 0.16184048846690718,
+          "dual_gap": 2.220446049250313e-16
+        }
+      },
+      "2": {
+        "raw": {
+          "unmatched": 6,
+          "worst": "2024-07-05",
+          "distance": 0.33056481480702277,
+          "single": 0.33056481480702277,
+          "dual_gap": 2.220446049250313e-16
+        },
+        "output": {
+          "unmatched": 6,
+          "worst": "2024-07-05",
+          "distance": 0.3329347650853734,
+          "single": 0.3329347650853734,
+          "dual_gap": 2.220446049250313e-16
+        }
+      },
+      "1": {
+        "raw": {
+          "unmatched": 6,
+          "worst": "2024-07-12",
+          "distance": 0.4738264968219332,
+          "single": 0.4738264968219332,
+          "dual_gap": 1.1102230246251565e-16
+        },
+        "output": {
+          "unmatched": 6,
+          "worst": "2024-08-09",
+          "distance": 0.4780690932312047,
+          "single": 0.4780690932312047,
+          "dual_gap": 1.1102230246251565e-16
+        }
+      },
+      "0": {
+        "raw": {
+          "unmatched": 5,
+          "worst": "2024-07-05",
+          "distance": 0.2901857357689676,
+          "single": 0.2901857357689676,
+          "dual_gap": 4.440892098500626e-16
+        },
+        "output": {
+          "unmatched": 5,
+          "worst": "2024-07-05",
+          "distance": 0.29255568604731824,
+          "single": 0.29255568604731824,
+          "dual_gap": 4.440892098500626e-16
+        }
+      }
+    },
+    "1": {
+      "range": {
+        "raw": {
+          "unmatched": 6,
+          "worst": "2024-07-05",
+          "distance": 0.19013574843410885,
+          "single": 0.11688116058136783,
+          "dual_gap": 2.220446049250313e-16
+        },
+        "output": {
+          "unmatched": 6,
+          "worst": "2024-07-05",
+          "distance": 0.19261804398524807,
+          "single": 0.11925111085971846,
+          "dual_gap": 2.220446049250313e-16
+        }
+      },
+      "2": {
+        "raw": {
+          "unmatched": 6,
+          "worst": "2024-07-05",
+          "distance": 0.19013574843410885,
+          "single": 0.11688116058136783,
+          "dual_gap": 2.220446049250313e-16
+        },
+        "output": {
+          "unmatched": 6,
+          "worst": "2024-07-05",
+          "distance": 0.1926180439852481,
+          "single": 0.11925111085971846,
+          "dual_gap": 2.220446049250313e-16
+        }
+      },
+      "1": {
+        "raw": {
+          "unmatched": 6,
+          "worst": "2024-08-09",
+          "distance": 0.27802551710383144,
+          "single": 0.27802551710383144,
+          "dual_gap": 4.440892098500626e-16
+        },
+        "output": {
+          "unmatched": 6,
+          "worst": "2024-08-09",
+          "distance": 0.2846572388273121,
+          "single": 0.2846572388273121,
+          "dual_gap": 4.440892098500626e-16
+        }
+      },
+      "0": {
+        "raw": {
+          "unmatched": 6,
+          "worst": "2024-07-12",
+          "distance": 0.4738264968219332,
+          "single": 0.4738264968219332,
+          "dual_gap": 2.220446049250313e-16
+        },
+        "output": {
+          "unmatched": 6,
+          "worst": "2024-08-09",
+          "distance": 0.4780690932312047,
+          "single": 0.4780690932312047,
+          "dual_gap": 2.220446049250313e-16
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "surveys.csv": "106f53f0575d294b34766e04d48fe0186d3689da5afc44ced769e17adf7d199a",
+    "orders.csv": "aaee15cb933ff061de135806e7f0a340595b82aa42df5c3689f9bdfdc4a608ea",
+    "windows.csv": "957cd300653d0da0075ea27b066fad1bec89ce7a3d88533a59d3e22c163b6356"
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "plan": {
+    "roles": {
+      "reference": "same_all_peak_4_joint_buffer",
+      "alternative": "214_buffer_peak_4_joint_buffer"
+    },
+    "paths": 256,
+    "months": [
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09"
+    ],
+    "rounding_t": 5.0,
+    "import_lags": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "clocks": [
+      "month",
+      "daily"
+    ],
+    "cases": [
+      "draw",
+      "preserve"
+    ],
+    "unit": "tonnes of carbonate equivalent, conditional 1:1 yield ceiling",
+    "note": "Additional national import excess versus June, net of anything already counted. Neither actual plant deliveries nor an identified supply shock."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "docs/validation/lc_evidence_line_availability_20261223.json": "6192e23c045b8eb3ea83d6808738be4fc6c2a1b60db400ae7af6e7845171b4a2",
+    "scripts/lc_evidence/line_availability.py": "a2ab458c8e58ecbb31d577acefbcd969d1d1f6cd0c7db92566f6f9a67f77c972",
+    "scripts/lc_evidence/supply_duration.py": "592156a45bb420795fc0fe444616f80cffe35cb5fa887760952734f43a637096"
+  },
+  "sources": {
+    "smm6": {
+      "publication": "2025-07-01",
+      "url": "https://news.smm.cn/news/R5MA6GLYNTB7AJZGEQBVJ35SP7YTW2VIDE6XJPY",
+      "retrieved": "2026-12-23T02:45:07.645243+00:00",
+      "sha256": "e72d33d98eb98c162f75feb149d9eaa84d893953e62db15e749e1715d8999819",
+      "bytes": 256510,
+      "pages": []
+    },
+    "smm7": {
+      "publication": "2025-08-01",
+      "url": "https://news.smm.cn/news/103455139",
+      "retrieved": "2026-12-23T02:41:37.518648+00:00",
+      "sha256": "ac3ddb05253dcd6f4728c57642cad50f3fa492deff1a797a35fcd6e04a89a071",
+      "bytes": 273088,
+      "pages": []
+    },
+    "smm8": {
+      "publication": "2025-08-29",
+      "url": "https://news.smm.cn/news/103505762",
+      "retrieved": "2026-12-23T02:40:36.733521+00:00",
+      "sha256": "cc3d832d2bcbed7ee989670400347e61b66038834c4dae4cdf71c2c2f4867e3f",
+      "bytes": 79927,
+      "pages": []
+    },
+    "smm9": {
+      "publication": "2025-09-30",
+      "url": "https://news.smm.cn/news/103557995",
+      "retrieved": "2026-12-23T02:40:36.777566+00:00",
+      "sha256": "76cefc97e39ed5bc050647a7fdb10140514d16a5f59aacea9035ef4a1f2aa510",
+      "bytes": 86142,
+      "pages": []
+    },
+    "smm10": {
+      "publication": "2025-10-31",
+      "url": "https://news.smm.cn/news/103599641",
+      "retrieved": "2026-12-23T02:40:36.693521+00:00",
+      "sha256": "107e268d81db0389424a53f994af2c2008d2e448582f1102590d67702feafd7b",
+      "bytes": 83855,
+      "pages": []
+    },
+    "smm6i": {
+      "publication": "2025-07-25",
+      "url": "https://news.smm.cn/news/103441449",
+      "retrieved": "2026-12-23T02:41:37.322319+00:00",
+      "sha256": "e9b5de7d36d53abd051145f0f19206735b8883cac9333466225733841b5d27be",
+      "bytes": 128420,
+      "pages": []
+    },
+    "smm7i": {
+      "publication": "2025-08-22",
+      "url": "https://news.smm.cn/news/103493509",
+      "retrieved": "2026-12-23T02:41:37.403310+00:00",
+      "sha256": "bab25c8575208ae72be3e03be2e97c8ce6bd70029e05796e355d54ff41eab4b4",
+      "bytes": 80473,
+      "pages": []
+    },
+    "smm8i": {
+      "publication": "2025-09-30",
+      "url": "https://news.smm.cn/news/103544906",
+      "retrieved": "2026-12-23T02:40:36.780808+00:00",
+      "sha256": "2d725e4fe77ccc140f1937e74c357c56fb3cc8138cea5841c74b200596c4f015",
+      "bytes": 132828,
+      "pages": []
+    },
+    "smm9i": {
+      "publication": "2025-10-22",
+      "url": "https://news.smm.cn/news/103582232",
+      "retrieved": "2026-12-23T02:40:36.707396+00:00",
+      "sha256": "0f559c5cdc035b105b9de393e9542a9ca1a1b2a50852c08f4c247a2e63c8c4d6",
+      "bytes": 64507,
+      "pages": []
+    },
+    "mofc": {
+      "publication": "2025-08-11",
+      "url": "https://price.mofcom.gov.cn/article/yjzx/hyzx/hskc/202508/63481.html",
+      "retrieved": "2026-12-23T02:38:31.386459+00:00",
+      "sha256": "aa9a375f6821b59226ec31ddb3d53fee093d7e9572be80b6f38c54ad205ff0d6",
+      "bytes": 19826,
+      "pages": []
+    },
+    "news": {
+      "publication": "2025-08-14",
+      "url": "https://www.nbd.com.cn/articles/2025-08-14/4012995.html",
+      "retrieved": "2026-12-23T02:38:09.224549+00:00",
+      "sha256": "34275f9913423763822a6d696a1734421c08caec0611c832aee9a30386c3ed8e",
+      "bytes": 48534,
+      "pages": []
+    },
+    "stcn2": {
+      "publication": "2026-08-26",
+      "url": "https://www.stcn.com/article/detail/4126764.html",
+      "retrieved": "2026-12-23T02:38:09.913748+00:00",
+      "sha256": "626dff74d80cbe3581d9815ea9213bcb9c1d88e6259f050198c0b792916cdf7c",
+      "bytes": 49943,
+      "pages": []
+    },
+    "igo2": {
+      "publication": "2025-07-30",
+      "url": "https://announcements.asx.com.au/asxpdf/20250730/pdf/06m92l8wvl3860.pdf",
+      "retrieved": "2026-12-23T02:40:39.044409+00:00",
+      "sha256": "6b681bb63be5afe16f7f7e9b78f0d99d3bcc916240e79ce699e4af68feebb34f",
+      "bytes": 500518,
+      "pages": [
+        1,
+        4,
+        11
+      ]
+    },
+    "igo3": {
+      "publication": "2025-10-30",
+      "url": "https://www.igo.com.au/site/PDF/8429b1b4-4add-4542-83aa-ada2164d6e9e/1Q26QuarterlyActivitiesReport",
+      "retrieved": "2026-12-23T02:42:21.622101+00:00",
+      "sha256": "153d19ebc4205f8fb1f3f1eb6e98b8e1d8d4ba6a10037bffc32728f040274723",
+      "bytes": 344543,
+      "pages": [
+        1,
+        3,
+        10
+      ]
+    },
+    "igo5": {
+      "publication": "2026-04-24",
+      "url": "https://announcements.asx.com.au/asxpdf/20260424/pdf/06yt6pymx1z5vc.pdf",
+      "retrieved": "2026-12-23T02:42:20.410608+00:00",
+      "sha256": "f7409145a04106045bb73d17f6456de660d302db1f51b520a0664b64afffcb63",
+      "bytes": 514258,
+      "pages": [
+        1,
+        13
+      ]
+    },
+    "xz": {
+      "publication": "2025-09-07",
+      "url": "https://www.xzfutures.com/files/document/20250907/6389286364589746096751795.pdf",
+      "retrieved": "2026-12-23T02:42:21.038947+00:00",
+      "sha256": "de3e078989f7822766943d07999c8d207e1d85d445d38d3e2ee763626d8087e6",
+      "bytes": 1303488,
+      "pages": [
+        1,
+        13
+      ]
+    }
+  },
+  "mica": {
+    "mine_report_span_days": 381,
+    "survey_matches": 3,
+    "october_vs_august": [
+      0.9252750000000002,
+      0.9447749999999999
+    ],
+    "october_vs_june": [
+      0.6504811393379524,
+      0.6573260590500641
+    ]
+  },
+  "greenbushes": {
+    "quarters": 7,
+    "overlap_checks": 5,
+    "june_sales_to_output": 1.2106154266717224,
+    "sep_sales_to_output": 0.9410463129299391,
+    "opening_floor_vs_h1": 0.14267186997410586,
+    "rebuild_vs_h1_draw": 0.4647202948382713
+  },
+  "cases": {
+    "reference": {
+      "month": {
+        "august_reset_fraction": [
+          0.16120997946272353,
+          0.16490870162680793,
+          0.1682053128242755
+        ],
+        "draw": {
+          "0": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.13459332392875314,
+              0.15380996724352575,
+              0.17110743856604008
+            ],
+            "less_imports": [
+              0.14363010864828285,
+              0.16413698437279606,
+              0.18259583220323097
+            ]
+          },
+          "1": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.22554056997006716,
+              0.2577422614032884,
+              0.2867279601529969
+            ],
+            "less_imports": [
+              0.24259174708120626,
+              0.2772279306502724,
+              0.3084049880683437
+            ]
+          },
+          "2": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.33377871584222707,
+              0.38143417408619035,
+              0.42433026727133816
+            ],
+            "less_imports": [
+              0.352090765090429,
+              0.40236073725301374,
+              0.4476102320592919
+            ]
+          },
+          "3": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          }
+        },
+        "preserve": {
+          "0": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.6657120613943175,
+              0.6808665930582384,
+              0.6941639951097571
+            ],
+            "less_imports": [
+              0.7104089037666724,
+              0.7265809319614365,
+              0.7407711402544611
+            ]
+          },
+          "1": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          },
+          "2": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          },
+          "3": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          }
+        }
+      },
+      "daily": {
+        "august_reset_fraction": [
+          0.16120997946272353,
+          0.16490870162680793,
+          0.1682053128242755
+        ],
+        "draw": {
+          "0": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.08944367563192344,
+              0.1101224029807248,
+              0.12876145352691667
+            ],
+            "less_imports": [
+              0.09586580405019703,
+              0.11802928078594184,
+              0.13800663027117702
+            ]
+          },
+          "1": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.1565026525768076,
+              0.19268492772522428,
+              0.22529831074401308
+            ],
+            "less_imports": [
+              0.16978361091623154,
+              0.2090363470501952,
+              0.24441733160192053
+            ]
+          },
+          "2": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.2251945845035318,
+              0.2772579347680988,
+              0.32418593961176273
+            ],
+            "less_imports": [
+              0.2386238985240108,
+              0.2937920085287042,
+              0.3435185305515867
+            ]
+          },
+          "3": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          }
+        },
+        "preserve": {
+          "0": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.6538111347094934,
+              0.6701548885188213,
+              0.6845825438056884
+            ],
+            "less_imports": [
+              0.7007553041964517,
+              0.718272552778424,
+              0.733736125410729
+            ]
+          },
+          "1": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          },
+          "2": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          },
+          "3": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          }
+        }
+      }
+    },
+    "alternative": {
+      "month": {
+        "august_reset_fraction": [
+          0.16096239841066148,
+          0.16493928063342717,
+          0.1683848706426648
+        ],
+        "draw": {
+          "0": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.13314877571598638,
+              0.15361164795947468,
+              0.17222494035208497
+            ],
+            "less_imports": [
+              0.14208857144055922,
+              0.16392534965360014,
+              0.18378836462801335
+            ]
+          },
+          "1": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.22311991330043085,
+              0.25740993404071716,
+              0.2886005789606024
+            ],
+            "less_imports": [
+              0.23998808543998232,
+              0.2768704788822834,
+              0.3104191794318507
+            ]
+          },
+          "2": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.3301963728748693,
+              0.3809423610153403,
+              0.4271015660268017
+            ],
+            "less_imports": [
+              0.34831188460366513,
+              0.401841941918925,
+              0.45053357214298534
+            ]
+          },
+          "3": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          }
+        },
+        "preserve": {
+          "0": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.664551065155193,
+              0.6806243709433805,
+              0.6943658786324054
+            ],
+            "less_imports": [
+              0.7091699566101705,
+              0.7263224467137397,
+              0.7409865785202373
+            ]
+          },
+          "1": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          },
+          "2": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          },
+          "3": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          }
+        }
+      },
+      "daily": {
+        "august_reset_fraction": [
+          0.16096239841066148,
+          0.16493928063342717,
+          0.1683848706426648
+        ],
+        "draw": {
+          "0": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.08788429370301748,
+              0.10992505953657603,
+              0.12996147144382
+            ],
+            "less_imports": [
+              0.09419445723467593,
+              0.11781776792252588,
+              0.1392928104473137
+            ]
+          },
+          "1": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.1537741487834436,
+              0.1923396291643174,
+              0.22739802305802753
+            ],
+            "less_imports": [
+              0.16682356379365243,
+              0.20866174613736926,
+              0.2466952274247002
+            ]
+          },
+          "2": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.22126848952720954,
+              0.27676107823133855,
+              0.32720725480576157
+            ],
+            "less_imports": [
+              0.23446367375088417,
+              0.2932655223164792,
+              0.34672001966310895
+            ]
+          },
+          "3": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          }
+        },
+        "preserve": {
+          "0": {
+            "late": 0,
+            "within": 256,
+            "most_favourable": [
+              0.6525530554754324,
+              0.6699777966582517,
+              0.6847891094665676
+            ],
+            "less_imports": [
+              0.6994068938535177,
+              0.7180827455787051,
+              0.7339575226535126
+            ]
+          },
+          "1": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          },
+          "2": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          },
+          "3": {
+            "late": 256,
+            "within": 0,
+            "most_favourable": null,
+            "less_imports": null
+          }
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "imports.csv": "5ff73e7b6b4257130f3f0fe640aec4e10316035871319dfd54272bce50257487",
+    "project.csv": "bb5aab9949cdc0a1d0a9cb5badb07710e5d8f244f0edd908beb0dd64b0f4514d",
+    "scenarios.csv": "bda70ef6ae359fe2d27ccebba31ee69a804582184d3a8a8ca8371a79c63f5519"
+  }
+}
