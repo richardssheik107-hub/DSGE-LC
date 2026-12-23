@@ -1,0 +1,1910 @@
+{
+  "plan": {
+    "survival": 0.99,
+    "early": 0.25,
+    "urgent": 0.25,
+    "lag": 0.25,
+    "toll": 0.5,
+    "weights": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "shifts": [
+      -1,
+      0,
+      1
+    ],
+    "dates": [
+      "2024-05",
+      "2025-09"
+    ],
+    "cases": [
+      "active",
+      "switch",
+      "switch_panel"
+    ],
+    "sources": [
+      "single",
+      "seller",
+      "partial",
+      "wide"
+    ],
+    "tol": 1e-07,
+    "common_scale": "mean SMM monthly output",
+    "note": "SMM envelope from joint weekly and monthly calendar. Comparison is Mysteel stock in own output months, expressed in SMM tonnes. All output available even if recycled. Allow unobserved initial contracts and zero commitment. No claims of common survey scope.",
+    "windows": {
+      "all": [
+        "2024-05",
+        "2025-09"
+      ],
+      "short": [
+        "2024-05",
+        "2025-04"
+      ],
+      "extended": [
+        "2024-05",
+        "2025-08"
+      ],
+      "late": [
+        "2025-02",
+        "2025-09"
+      ]
+    },
+    "questions": {
+      "all_active": [
+        "active",
+        "single",
+        1,
+        "peak"
+      ],
+      "all_flexible": [
+        "switch",
+        "single",
+        0,
+        "inventory"
+      ],
+      "all_sample": [
+        "switch_panel",
+        "single",
+        1,
+        "peak"
+      ],
+      "two_active": [
+        "active",
+        "partial",
+        1,
+        "gap"
+      ],
+      "active_scale": [
+        "active",
+        "partial",
+        1,
+        "scale"
+      ],
+      "no_wait": [
+        "switch",
+        "partial",
+        0,
+        "gap"
+      ],
+      "seller_wait": [
+        "switch",
+        "seller",
+        1,
+        "peak"
+      ],
+      "any_wait": [
+        "switch",
+        "partial",
+        1,
+        "peak"
+      ],
+      "seller_min": [
+        "switch",
+        "seller",
+        1,
+        "inventory"
+      ],
+      "any_min": [
+        "switch",
+        "partial",
+        1,
+        "inventory"
+      ],
+      "sample_gap": [
+        "switch_panel",
+        "partial",
+        1,
+        "gap"
+      ],
+      "sample_scale": [
+        "switch_panel",
+        "partial",
+        1,
+        "scale"
+      ],
+      "sample_wide": [
+        "switch_panel",
+        "wide",
+        1,
+        "peak"
+      ]
+    }
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_plant_coverage_20261220.json": "4979679b7fc52c2dc1515c64e57108c5ae3ce9edcdc199a1ff1798ea8ecb6afb",
+    "references/lc_evidence_inventory_title_20261220.json": "48cba15be66361ad2168714a975025f5ee4fcda776415be673a454386729bd13",
+    "references/trade_inventory_bridge_20261210.json": "410985a135dd080294c6d6f20d021de484757b4b3d85f5c7cebdd16155b2cd6b",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "references/lc_evidence_cross_outlook_20261220.json": "5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+    "scripts/lc_evidence/survey_rounding.py": "b437c2febce153348d34b2c02861e4ba5a10590cf6aff7b17ce16f09c22fb5a9",
+    "scripts/lc_evidence/plant_coverage.py": "4851fe6788dd04ad20f1de18726175229b0deff1dc49f977e39106b1fe338ab4",
+    "docs/validation/lc_evidence_plant_coverage_20261220.json": "031927ae1851b5d5d26bc54e64bf0c0411171d095b9cff64636a9d41d3514032",
+    "scripts/lc_evidence/pickup_bridge.py": "c63c72ac84d71d5fb371187051001621433df2714281590eb9f59a583a237451",
+    "docs/validation/lc_evidence_pickup_bridge_20261223.json": "14bf90d1b512f8cc15195d5125954abcfd97c8770cd6f5fe1ca8eb164616adac",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "scripts/lc_evidence/stock_cutoff.py": "abc0b84c6144a023883fa25bbf476279355e8959ff5bfb5010f2eae4f83548af",
+    "docs/validation/lc_evidence_stock_cutoff_20261223.json": "5573af8427cf760ae06e32e48e0f77f2a0199d379b95d48244a1fd65958f6f39",
+    "docs/validation/lc_evidence_feed_window_read_20261223.json": "ab12bacc1db4cc47a533d687912cf074273b206ad788605283d01fda20b6aff2",
+    "scripts/lc_evidence/feed_audit.py": "2ba4ee35848ef9687ff62047ac8664854431b8f31714dae8e284bbb00fea6bd2",
+    "scripts/lc_evidence/stock_branch.py": "27494f55b4321eab4c993581ba149396a6bba856a3b87fc195373d89c011c660"
+  },
+  "panel_peak": 0.046232161319676036,
+  "results": {
+    "all": {
+      "-1": {
+        "independent": {
+          "forced": 9,
+          "max_early": 0.5706585210960974,
+          "min_free": 0.3099257537667389,
+          "scale_upper": 0.7702836049713835,
+          "difference": 0.1353036298157026
+        },
+        "calendar_forced": 9,
+        "cut_gap": 6.245004513516506e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.38051286239453774,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.6222137310204778,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5277453666406469,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13530362981570257,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.22971639502861652,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713835
+          },
+          "no_wait": {
+            "value": 0.10395997542384694,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.2340159724824437,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.10369811150590269,
+            "gap": 3.0531133177191805e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.4406505404437666,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801747,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.27790936290665436,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857735,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114227
+          },
+          "sample_wide": {
+            "value": 0.5277453666406469,
+            "gap": 9.992007221626409e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.38051286239453774,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.6222137310204778,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5277453666406469,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13530362981570257,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.22971639502861652,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713835
+          },
+          "no_wait": {
+            "value": 0.10395997542384683,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.2340159724824437,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.10369811150590275,
+            "gap": 3.0531133177191805e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376656,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801747,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.27790936290665436,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857735,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114227
+          },
+          "sample_wide": {
+            "value": 0.5277453666406469,
+            "gap": 4.163336342344337e-16,
+            "weight": 1.0
+          }
+        }
+      },
+      "0": {
+        "independent": {
+          "forced": 9,
+          "max_early": 0.5706585210960974,
+          "min_free": 0.3099257537667389,
+          "scale_upper": 0.7702836049713835,
+          "difference": 0.1353036298157026
+        },
+        "calendar_forced": 12,
+        "cut_gap": 5.551115123125783e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.35991853600554763,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5921882084502323,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.500234389911106,
+            "gap": 4.996003610813204e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.1353036298157026,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.22971639502861652,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713835
+          },
+          "no_wait": {
+            "value": 0.07637952653084767,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.1977667253980236,
+            "gap": 1.1102230246251565e-15,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.07618713477636185,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.4406505404437665,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801736,
+            "gap": 1.609823385706477e-15,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.27790936290665436,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857723,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114228
+          },
+          "sample_wide": {
+            "value": 0.500234389911106,
+            "gap": 9.992007221626409e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.35991853600554763,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5921882084502325,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.500234389911106,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13530362981570257,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.22971639502861652,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713835
+          },
+          "no_wait": {
+            "value": 0.07637952653084756,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.1977667253980236,
+            "gap": 3.885780586188048e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.07618713477636185,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280174,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.27790936290665436,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857723,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114228
+          },
+          "sample_wide": {
+            "value": 0.500234389911106,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          }
+        }
+      },
+      "1": {
+        "independent": {
+          "forced": 9,
+          "max_early": 0.5706585210960974,
+          "min_free": 0.3099257537667389,
+          "scale_upper": 0.7702836049713835,
+          "difference": 0.1353036298157026
+        },
+        "calendar_forced": 4,
+        "cut_gap": 6.245004513516506e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.2129987749810781,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5042299938930697,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.409763567219627,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.1353036298157026,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.22971639502861652,
+            "gap": 1.6653345369377348e-16,
+            "weight": 0.7702836049713835
+          },
+          "no_wait": {
+            "value": 0.15870695541214852,
+            "gap": 6.938893903907228e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.32848748563725383,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.16202080343683933,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.4406505404437666,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801747,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.27790936290665436,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857723,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114228
+          },
+          "sample_wide": {
+            "value": 0.409763567219627,
+            "gap": 5.551115123125783e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.2129987749810781,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5042299938930697,
+            "gap": 6.938893903907228e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.409763567219627,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13530362981570257,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.22971639502861652,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713835
+          },
+          "no_wait": {
+            "value": 0.15870695541214852,
+            "gap": 6.938893903907228e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.32848748563725383,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.16202080343683933,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376667,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280174,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.27790936290665436,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857723,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114228
+          },
+          "sample_wide": {
+            "value": 0.409763567219627,
+            "gap": 3.608224830031759e-16,
+            "weight": 1.0
+          }
+        }
+      }
+    },
+    "short": {
+      "-1": {
+        "independent": {
+          "forced": 6,
+          "max_early": 0.5270374015847076,
+          "min_free": 0.2684957067736662,
+          "scale_upper": 0.8301857696577712,
+          "difference": 0.0844719267505499
+        },
+        "calendar_forced": 5,
+        "cut_gap": 1.6653345369377348e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.4070578376686842,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.622213731020478,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5645614354073211,
+            "gap": 8.881784197001252e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.08447192675054987,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.16981423034222864,
+            "gap": 3.885780586188048e-16,
+            "weight": 0.8301857696577714
+          },
+          "no_wait": {
+            "value": 0.11121233204527836,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.2503411714894115,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.11093220022652461,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.39207517529360175,
+            "gap": 5.828670879282072e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.2720768450750451,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.21654263074288674,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.44103957991243237,
+            "gap": 3.3306690738754696e-16,
+            "weight": 0.5589604200875676
+          },
+          "sample_wide": {
+            "value": 0.5645614354073211,
+            "gap": 8.881784197001252e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.4070578376686841,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.622213731020478,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5645614354073211,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.08447192675054987,
+            "gap": 3.885780586188048e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.16981423034222887,
+            "gap": 3.3306690738754696e-16,
+            "weight": 0.8301857696577711
+          },
+          "no_wait": {
+            "value": 0.11121233204527836,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.2503411714894115,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.11093220022652461,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.39207517529360175,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.27207684507504504,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.21654263074288674,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.44103957991243237,
+            "gap": 1.6653345369377348e-16,
+            "weight": 0.5589604200875676
+          },
+          "sample_wide": {
+            "value": 0.5645614354073212,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          }
+        }
+      },
+      "0": {
+        "independent": {
+          "forced": 6,
+          "max_early": 0.5270374015847076,
+          "min_free": 0.2684957067736662,
+          "scale_upper": 0.8301857696577712,
+          "difference": 0.0844719267505499
+        },
+        "calendar_forced": 8,
+        "cut_gap": 2.7755575615628914e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.3850268295303749,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5921882084502323,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5351312641663051,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.08447192675054982,
+            "gap": 4.718447854656915e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.16981423034222864,
+            "gap": 2.7755575615628914e-16,
+            "weight": 0.8301857696577714
+          },
+          "no_wait": {
+            "value": 0.08170784219001737,
+            "gap": 7.771561172376096e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.21156313901385615,
+            "gap": 6.661338147750939e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.08150202898550862,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.41170352980915725,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.27207684507504504,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.21654263074288674,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.44103957991243237,
+            "gap": 1.6653345369377348e-16,
+            "weight": 0.5589604200875676
+          },
+          "sample_wide": {
+            "value": 0.5351312641663051,
+            "gap": 1.3877787807814457e-15,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.3850268295303749,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5921882084502325,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5351312641663051,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.08447192675054987,
+            "gap": 1.942890293094024e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.16981423034222864,
+            "gap": 2.7755575615628914e-16,
+            "weight": 0.8301857696577714
+          },
+          "no_wait": {
+            "value": 0.08170784219001737,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.21156313901385615,
+            "gap": 6.661338147750939e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.08150202898550857,
+            "gap": 3.885780586188048e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.4117035298091572,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.27207684507504504,
+            "gap": 1.3877787807814457e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.21654263074288674,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.44103957991243237,
+            "gap": 1.1102230246251565e-16,
+            "weight": 0.5589604200875676
+          },
+          "sample_wide": {
+            "value": 0.5351312641663051,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          }
+        }
+      },
+      "1": {
+        "independent": {
+          "forced": 6,
+          "max_early": 0.5270374015847076,
+          "min_free": 0.2684957067736662,
+          "scale_upper": 0.8301857696577712,
+          "difference": 0.0844719267505499
+        },
+        "calendar_forced": 4,
+        "cut_gap": 3.885780586188048e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.22785779230762976,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5042299938930696,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.43834910225684454,
+            "gap": 7.771561172376096e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.08447192675054987,
+            "gap": 1.7763568394002505e-15,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.16981423034222864,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.8301857696577714
+          },
+          "no_wait": {
+            "value": 0.16977851861960286,
+            "gap": 1.1657341758564144e-15,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.3514031162134058,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.1733235441485813,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.3920751752936018,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.2720768450750451,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.21654263074288674,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.44103957991243237,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5589604200875676
+          },
+          "sample_wide": {
+            "value": 0.43834910225684454,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.22785779230762976,
+            "gap": 1.3877787807814457e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5042299938930696,
+            "gap": 3.608224830031759e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.43834910225684454,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.08447192675054987,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.16981423034222864,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.8301857696577714
+          },
+          "no_wait": {
+            "value": 0.16977851861960286,
+            "gap": 4.718447854656915e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.3514031162134058,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.1733235441485813,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.3920751752936018,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.2720768450750451,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.21654263074288674,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.44103957991243237,
+            "gap": 4.440892098500626e-16,
+            "weight": 0.5589604200875676
+          },
+          "sample_wide": {
+            "value": 0.43834910225684454,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          }
+        }
+      }
+    },
+    "extended": {
+      "-1": {
+        "independent": {
+          "forced": 9,
+          "max_early": 0.5706585210960973,
+          "min_free": 0.3099257537667388,
+          "scale_upper": 0.7702836049713837,
+          "difference": 0.1374369409771974
+        },
+        "calendar_forced": 9,
+        "cut_gap": 3.608224830031759e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.38651234916029814,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.6222137310204777,
+            "gap": 1.3322676295501878e-15,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.536066245264637,
+            "gap": 6.106226635438361e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13743694097719736,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 2.7755575615628914e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.10559909609062079,
+            "gap": 3.885780586188048e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.2377056657060837,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.10533310340525393,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 5.551115123125783e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801725,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.28229111634948695,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857746,
+            "gap": 4.440892098500626e-16,
+            "weight": 0.5259025908114225
+          },
+          "sample_wide": {
+            "value": 0.5360662452646369,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.38651234916029814,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.622213731020478,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5360662452646369,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13743694097719736,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.10559909609062079,
+            "gap": 1.3877787807814457e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.2377056657060837,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.10533310340525398,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280173,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.28229111634948695,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 1.1102230246251565e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.5360662452646369,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          }
+        }
+      },
+      "0": {
+        "independent": {
+          "forced": 9,
+          "max_early": 0.5706585210960973,
+          "min_free": 0.3099257537667388,
+          "scale_upper": 0.7702836049713837,
+          "difference": 0.1374369409771974
+        },
+        "calendar_forced": 11,
+        "cut_gap": 4.996003610813204e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.365593315249352,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5921882084502321,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5081215072694101,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13743694097719739,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286164,
+            "gap": 3.3306690738754696e-16,
+            "weight": 0.7702836049713836
+          },
+          "no_wait": {
+            "value": 0.07758379057520398,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.20088488241449515,
+            "gap": 3.885780586188048e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.07738836541002711,
+            "gap": 4.718447854656915e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280173,
+            "gap": 8.881784197001252e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.28229111634948684,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 1.6653345369377348e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.5081215072694101,
+            "gap": 1.3877787807814457e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.36559331524935207,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5921882084502322,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.5081215072694101,
+            "gap": 5.828670879282072e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13743694097719736,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.07758379057520393,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.20088488241449515,
+            "gap": 3.885780586188048e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.07738836541002708,
+            "gap": 4.996003610813204e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 3.885780586188048e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280173,
+            "gap": 3.0531133177191805e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.28229111634948695,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 1.6653345369377348e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.5081215072694101,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          }
+        }
+      },
+      "1": {
+        "independent": {
+          "forced": 9,
+          "max_early": 0.5706585210960973,
+          "min_free": 0.3099257537667388,
+          "scale_upper": 0.7702836049713837,
+          "difference": 0.1374369409771974
+        },
+        "calendar_forced": 4,
+        "cut_gap": 6.661338147750939e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.2163570933400965,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5042299938930696,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.41622424527175533,
+            "gap": 6.661338147750939e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13743694097719739,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.16120926314660305,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.3336666964276508,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.1645753600946096,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.4406505404437664,
+            "gap": 4.440892098500626e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280173,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.28229111634948684,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857746,
+            "gap": 4.440892098500626e-16,
+            "weight": 0.5259025908114225
+          },
+          "sample_wide": {
+            "value": 0.41622424527175533,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.2163570933400965,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.5042299938930697,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.41622424527175533,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.13743694097719736,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.16120926314660305,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.3336666964276508,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.1645753600946096,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280173,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.28229111634948695,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 1.1102230246251565e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.41622424527175533,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          }
+        }
+      }
+    },
+    "late": {
+      "-1": {
+        "independent": {
+          "forced": 4,
+          "max_early": 0.5706585210960974,
+          "min_free": 0.3099257537667388,
+          "scale_upper": 0.7702836049713837,
+          "difference": 0.12181421366912809
+        },
+        "calendar_forced": 4,
+        "cut_gap": 6.106226635438361e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.17063209776162158,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.37183151847832296,
+            "gap": 6.661338147750939e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.30152059796803155,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.12181421366912804,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 1.1102230246251565e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.0,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.015205888746276264,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.0,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801736,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.2502025301159633,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.47409740918857723,
+            "gap": 1.1102230246251565e-16,
+            "weight": 0.5259025908114228
+          },
+          "sample_wide": {
+            "value": 0.3021302996592541,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.17063209776162158,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.371831518478323,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.30152059796803155,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.12181421366912801,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 1.1102230246251565e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.0,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.015205888746276264,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.0,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.4406505404437665,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801725,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.25020253011596333,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.3021302996592541,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          }
+        }
+      },
+      "0": {
+        "independent": {
+          "forced": 4,
+          "max_early": 0.5706585210960974,
+          "min_free": 0.3099257537667388,
+          "scale_upper": 0.7702836049713837,
+          "difference": 0.12181421366912809
+        },
+        "calendar_forced": 5,
+        "cut_gap": 3.885780586188048e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.21348062323299477,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.4266478293502399,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.35951407643470296,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.12181421366912804,
+            "gap": 1.3877787807814457e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.22971639502861618,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713838
+          },
+          "no_wait": {
+            "value": 0.0,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.030061475305486307,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.0,
+            "gap": 5.551115123125783e-17,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.4406505404437665,
+            "gap": 3.0531133177191805e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801725,
+            "gap": 1.3877787807814457e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.2502025301159633,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.35951407643470296,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.21348062323299477,
+            "gap": 1.3877787807814457e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.42664782935024,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.35951407643470296,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.12181421366912804,
+            "gap": 3.0531133177191805e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 8.326672684688674e-17,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.0,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.030061475305486307,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.0,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 2.498001805406602e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280171,
+            "gap": 2.328803389275903e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.25020253011596333,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.3595140764347029,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          }
+        }
+      },
+      "1": {
+        "independent": {
+          "forced": 4,
+          "max_early": 0.5706585210960974,
+          "min_free": 0.3099257537667388,
+          "scale_upper": 0.7702836049713837,
+          "difference": 0.12181421366912809
+        },
+        "calendar_forced": 0,
+        "cut_gap": 2.7755575615628914e-16,
+        "aggregate": {
+          "all_active": {
+            "value": 0.012485749832695826,
+            "gap": 1.457167719820518e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.3183769660121361,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.2245088935458004,
+            "gap": 2.7755575615628914e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.12181421366912812,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 1.3877787807814457e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.0,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.07890166052712777,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.0,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 3.608224830031759e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.3109810790280173,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.25020253011596333,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.25020253011596333,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          }
+        },
+        "by_route": {
+          "all_active": {
+            "value": 0.012485749832695826,
+            "gap": 1.457167719820518e-16,
+            "weight": 1.0
+          },
+          "all_flexible": {
+            "value": 0.3183769660121361,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "all_sample": {
+            "value": 0.22450889354580042,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "two_active": {
+            "value": 0.12181421366912812,
+            "gap": 5.551115123125783e-17,
+            "weight": 1.0
+          },
+          "active_scale": {
+            "value": 0.2297163950286163,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.7702836049713837
+          },
+          "no_wait": {
+            "value": 0.0,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          },
+          "seller_wait": {
+            "value": 0.07890166052712777,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "any_wait": {
+            "value": 0.0,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "seller_min": {
+            "value": 0.44065054044376645,
+            "gap": 3.3306690738754696e-16,
+            "weight": 1.0
+          },
+          "any_min": {
+            "value": 0.31098107902801725,
+            "gap": 1.6653345369377348e-16,
+            "weight": 1.0
+          },
+          "sample_gap": {
+            "value": 0.25020253011596333,
+            "gap": 1.1102230246251565e-16,
+            "weight": 1.0
+          },
+          "sample_scale": {
+            "value": 0.4740974091885771,
+            "gap": 2.220446049250313e-16,
+            "weight": 0.5259025908114229
+          },
+          "sample_wide": {
+            "value": 0.25020253011596333,
+            "gap": 2.220446049250313e-16,
+            "weight": 1.0
+          }
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "witness.csv": "4cf8ddfd1ec340ac251a9b5382c7b66ce16f24d4851a60f1f1a84725febf8beb",
+    "cuts.csv": "c2d8a0243da0d85be638947ccbf46a0b813e3a7640c914526383672b4cef2660"
+  }
+}
