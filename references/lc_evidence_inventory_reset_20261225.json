@@ -1,0 +1,58 @@
+{
+  "question": "How much of the positive association across months survives when the free inventory inherited from last month is reset to its level a month earlier? Can the direct response to more free goods be negative on the same observations?",
+  "design": "All six long R6 panels, 32 entire shock histories per case. Ten times per path aligned to one month every 22 months beginning at t=24; indices start from zero. All paths and flags retained. New dates compared with section 269, but histories previously used in other diagnostics.",
+  "times": [
+    24,
+    46,
+    68,
+    90,
+    112,
+    134,
+    156,
+    178,
+    200,
+    222
+  ],
+  "cases": [
+    [
+      4,
+      "separate"
+    ],
+    [
+      4,
+      "plus"
+    ],
+    [
+      4,
+      "minus"
+    ],
+    [
+      1,
+      "separate"
+    ],
+    [
+      1,
+      "plus"
+    ],
+    [
+      1,
+      "minus"
+    ]
+  ],
+  "arms": [
+    "lag",
+    "lag_funded",
+    "lower",
+    "upper"
+  ],
+  "change": "Use the same frozen rule at time t as on the long path and all 16 child decisions. Do not propagate altered decisions into later periods. lag sets x[t,18]=I[t-2]. lag_funded also offsets the change at anchor price through 12 and 13. Centered lower and upper use unchanged funding and +/-0.001 times anchor output around the actual state. All arms preserve x[t,17], commitments, raw materials, other endowments and shocks.",
+  "small": 0.001,
+  "report": "Pooled over 320 observations. For free stocks and half-inclusive reported stocks separately, use lagged log stock growth as x. Decompose log growth in Q, P and F into growth with the prior free level carried into state 18 and the difference created by the actual free level. Divide each covariance by the same observed-model SD of stock growth times the SD of each actual-path outcome. Also report bond-offset version, output direction per changed state, and local slopes per unit free inventory. Not a feasible sequence of policy interventions or a re-solved counterfactual history.",
+  "limits": {
+    "residual": 1e-8,
+    "cash": 1e-12,
+    "slack": "strictly positive",
+    "classification": 1e-10
+  },
+  "reason": "After the first 256 points of the section 269 s4 separate trial, where the larger opening step produced bond residual violations. Use smaller perturbations on independent long design indices and retain the possibly larger historical level changes without screening. Do not replace the original stress results."
+}

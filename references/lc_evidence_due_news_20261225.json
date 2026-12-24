@@ -1,0 +1,15 @@
+{
+  "question": "Is the positive association with subsequent production coming only from the next month's unmade contractual work? How do the new demand and production-cost signs affect each part of the forecast?",
+  "scope": "Written after the main market results and the first s4 separate one-period reset. Reuse all 6 sets of 160x16 archive points and all 6 long paths panels. This partitions production under the same policy. It cannot identify the equilibrium response to changing a contract clause.",
+  "due": "At t the contract volume maturing is L_t = 0.75 C_(t-1) + 0.25 C_(t-2); one quarter was stored ahead. U_t=0.75 L_t remains to be made this month. U_(t+1)=0.75*(0.75 C_t+0.25 C_(t-1)). Verify both vintages with the ledger.",
+  "exact": "At each current branch form G=(E_t Q_next-Q_t)/Q_t. Split it into H=(U_next-U_t)/Q_t and R=G-H. Compare x=S_t/S_prev-1 with G,H,R using the same sd(x)*sd(G), pooled and centered within each parent keeping the pooled scale. On sign pairs report average level changes in E_t Q_next, U_next and the remainder, Q_t and N_t, all per unit of the previous month's Q. Count directions including indeterminate <=1e-12. Distinguish next production from next growth.",
+  "long": "The same decomposition over 32 long paths per rule at times t=20..238, with a fourth term (Q_next-E_t Q_next)/Q_t. Common denominator sd(x)*sd(realized next output growth). Keep all path flags. Also compute leave-one-history-out ranges. All changes ordinary, no log or monthly article assumption.",
+  "weights": [
+    0.5,
+    0,
+    1
+  ],
+  "t0": 20,
+  "t1": 238,
+  "zero": 1e-12
+}

@@ -1,0 +1,51 @@
+{
+  "question": "Can the response to extra free inventory at the start of the month differ in sign from the association when the previous month's stock and plan were jointly chosen? Separate this response from time variation in forward-looking news.",
+  "population": "All 160 parent histories per case from plan_branch_read and the same 16 equally weighted current innovations for each. Inherit all numerical flags. This is conditional sensitivity to initial endowments, not a new event added to the shock kernel.",
+  "cases": [
+    [
+      4,
+      "separate"
+    ],
+    [
+      4,
+      "plus"
+    ],
+    [
+      4,
+      "minus"
+    ],
+    [
+      1,
+      "separate"
+    ],
+    [
+      1,
+      "plus"
+    ],
+    [
+      1,
+      "minus"
+    ]
+  ],
+  "sizes": [
+    0.005,
+    0.01
+  ],
+  "funded": [
+    0,
+    1
+  ],
+  "signs": [
+    -1,
+    1
+  ],
+  "perturbation": "Change state 18 only by the signed size times anchor monthly output. With funding, reduce position 12 by anchor price times that amount and increase 13 by the same amount. All other states, especially inherited production plan, commitments, resources and innovations, identical. Keep policy unchanged. Recompute every current decision and all 16 next decisions consistently.",
+  "measures": "Per current sign and size report centered level response per extra unit of inherited inventory. Spot and forward prices and basis F-P, production, free inventory, physical inventories, new commitments, plan, next expected output and premium E[P_next]-F. Record increases, decreases, rounding region (1e-10), paired responses under the two sizes and funding conventions, and variation across parents. Compare released net stock (0.99 minus ending physical slope) to current production displacement. No claims of reachability or surprise identification.",
+  "tolerance": {
+    "residual": 1e-8,
+    "cash": 1e-12,
+    "slack": "strictly positive",
+    "classification": 1e-10
+  },
+  "note": "Designed after seeing the 262 and 267 stock and plan covariance results. Preserve every numerical failure. Do not score alternative policies by fit or redefine market targets."
+}
