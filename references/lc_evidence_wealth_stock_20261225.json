@@ -1,0 +1,51 @@
+{
+  "purpose": "Additional numerical candidate. Following the common late-history failure in 283, expand the training wealth range without inserting any replayed states or changing the economic rule or thresholds. Exploratory. No score-based choice.",
+  "labels": [
+    "separate",
+    "plus",
+    "minus"
+  ],
+  "source": "All 5888 previous synthetic rows without their correction. Add all 64 final original training states at t=95. Scale their three opening bond deviations from anchor by sqrt(240/96) as a design heuristic, not a transition or a stationarity claim. Other state variables unmodified before the same four stock/funding changes. 256 additional rows. One Schur solve from the unchanged series and original projection directions.",
+  "scale": [
+    240,
+    96
+  ],
+  "test": "Evaluate all 278 states. Reserve two additional dates 97 and 209 on every long history, with the same five settings and no filtering. These states were not used in training and belong to previously simulated histories. No extrapolation from passing rows. Inputs are R6 histories, not extended simulation from this candidate.",
+  "dates": [
+    97,
+    209
+  ],
+  "arms": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0.01,
+      0,
+      -1
+    ],
+    [
+      0.01,
+      0,
+      1
+    ],
+    [
+      0.01,
+      1,
+      -1
+    ],
+    [
+      0.01,
+      1,
+      1
+    ]
+  ],
+  "limits": {
+    "residual": 1e-8,
+    "cash": 1e-12,
+    "slack": "strictly positive",
+    "classification": 1e-10
+  }
+}

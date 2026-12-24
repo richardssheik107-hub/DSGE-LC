@@ -1,0 +1,51 @@
+{
+  "purpose": "Single new candidate correction trained on expanded synthetic support, after 277 and 278. Policy is fixed for every current and next decision. No market data, failed state, transferred month or validation seed enters fitting. Keep original R6 as reference regardless of performance.",
+  "s": 4,
+  "labels": [
+    "separate",
+    "plus",
+    "minus"
+  ],
+  "fit": "Preserve the original 5632 training rows and 442-column map. Add all four signed 1% endowments with or without the matched funding transfer to each of the 64 original synthetic states at t=51, one row per arm and path. Apply unchanged Schur correction once, from the series. Do not stack corrections.",
+  "month": 51,
+  "transfer": "Every original 278 row. The candidate is applied to exactly those inherited states. Previously viewed stress cases, not a fresh test.",
+  "fresh": "New synthetic histories for this candidate. 16 paths with all first signs once and future independent signs. Start at anchor. Each of five openings resets at t=2 and 8 from each candidate path. Audit all baseline decisions starting at zero. Keep 16 conditional children throughout.",
+  "seed": 202612250283,
+  "times": [
+    2,
+    8
+  ],
+  "arms": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0.01,
+      0,
+      -1
+    ],
+    [
+      0.01,
+      0,
+      1
+    ],
+    [
+      0.01,
+      1,
+      -1
+    ],
+    [
+      0.01,
+      1,
+      1
+    ]
+  ],
+  "limits": {
+    "residual": 1e-8,
+    "cash": 1e-12,
+    "slack": "strictly positive",
+    "classification": 1e-10
+  }
+}
