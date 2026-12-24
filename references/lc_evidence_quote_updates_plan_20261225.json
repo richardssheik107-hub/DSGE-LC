@@ -1,0 +1,50 @@
+{
+  "question": "Within a month, do two separated spot and fixed-contract futures updates look like disjoint revelations of a fixed monthly signal?",
+  "inputs": "quote_clock_check/links.csv rank; measured log prices as stored; the selected contract must be identical across all four endpoints",
+  "days": [
+    [
+      1,
+      4
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "dates": [
+    [
+      "2024-06",
+      "2026-02",
+      21
+    ],
+    [
+      "2026-03",
+      "2026-06",
+      4
+    ]
+  ],
+  "primary": "close",
+  "check": "settlement",
+  "statistic": "Maximum absolute uncentered cross correlation across the four early x late price updates (spot, future). No overlap, zero drift under null. Report signed components, both price conventions and leave-one-month-out. Four later months descriptive only.",
+  "conditional": "Exact joint sign reversal of the two late updates by month. Valid only for joint conditional central symmetry and independently flippable months. Use absolute maximum in each permutation, count ties, retain jumps and serial caveat.",
+  "local": "Use all six derivative maps from 249, contemporaneous spot and future by sign vector. Keep original signs, draw timing of each component independently. Paired synthetic tapes. No change to monthly kernel. This is an observation experiment, not daily equilibrium.",
+  "allocations": [
+    [
+      0.15,
+      0.15
+    ],
+    [
+      0.25,
+      0.25
+    ],
+    [
+      0.5,
+      0.5
+    ]
+  ],
+  "other": "Rest of unit probability outside the measured updates. Ignore no months. Set a standardized entry to zero if an entire simulated leg is constant zero. Count degeneracies.",
+  "seed": 202612252581,
+  "replications": 32768,
+  "rule": "Report all six finite-sample tails, 95% quantiles, and separate conditional sign reference. A persistent discrepancy requires strict exceedance across all designs and both price conventions, exact p<=.05 in both and stable sign of the primary winning component in both and all deletions. Otherwise leave open.",
+  "limits": "Retrospective observation diagnosis. No inference on a causal effect of schedules or commodity trading strategies. No parameter fit."
+}

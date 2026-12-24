@@ -1,0 +1,30 @@
+{
+  "question": "With fixed source and same tons denominator, does faster factory stock growth precede output shortfall relative to the survey plan? Can lagged prices or same-contract basis account for it?",
+  "design": "Prior studies 224/229/238. Extension only. Actual domestic total output minus Mysteel tonnage plan over previous month's same source actual. Not three-line output. Monthly stock from the single original manufacturer text, no SMM splicing.",
+  "windows": {
+    "primary": [
+      "2025-09",
+      "2026-06"
+    ],
+    "early": [
+      "2024-07",
+      "2025-08"
+    ],
+    "breaks": [
+      [
+        "2025-09",
+        "2026-02"
+      ],
+      [
+        "2026-03",
+        "2026-06"
+      ]
+    ]
+  },
+  "alignment": "Month t target. Lagged stock x=I[t-1]/I[t-2]-1. Actual y=Q[t]/Q[t-1]-1; f=projected[t]/Q[t-1]-1. e=y-f. First available static dated publication per source. No windows across release versions. Label whether stock was actually published prior to survey plan; preserve ties. If original stock timestamp missing, no ordering claim.",
+  "score": "sum demeaned stock times e, divided by sum-of-squares norms of stock and realized y. Report aligned plan, effect, and total. Add simple error correlation. Check rounding sign via an interval enclosure and delete one target then one underlying month (drop all touching triplets). For 4–6 months report unadjusted only.",
+  "conditional": "At least 8 observations. Remove intercept and calendar days in target minus prior month, then separately intercept plus prior-month tenth trading day log basis log(F/P) and prior-month real spot growth. Use price control only when price recorded strictly before plan date. Close and settlement separately. No adjusted statistic after dates fail or residual norm degenerates.",
+  "model": "Six synthetic R6 combinations over common 120 and 240 month tapes. Use 10 consecutive plan outcomes and 2 initial months with starts 20,36,60,76,92 and 20 + 16*j if j>=0 and 12 levels fit in 240. Report all including numerical flags. Inventory = half (physical + free), plus free and all physical endpoints. Same score based on predetermined internal output plan. Published forecast and internal plan are different. No fitting.",
+  "rule": "Require extension score negative and robust to both deletions and rounding to describe the continued negative direction. Describe any inconsistency. Do not infer an order response coefficient from an industry publication.",
+  "scope": "Retrospective. Source extraction may already have seen publications; protocol set before calculating extension scores."
+}

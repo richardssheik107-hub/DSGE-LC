@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-25　新增十个月排产与实绩
+
+[钢联排产与实绩](docs/257_lc_forecast_extension.md)延至 2026 年 6 月。[预告与执行](docs/259_lc_execution.md)分开后，后段增库与产量的负向联系主要出现在排产预告。[比较相邻预告](docs/259b_lc_plan_levels.md)排除了上月产量分母作为主要解释。新增十个月的厂库网页均晚于对应排产预告，不能据此认定企业看到了调查后才减产。[同月两段报价](docs/258_lc_quote_updates.md)也不足以单独辨别消息传导机制。
+
 ## 2026-12-25　数量延长至 6 月，检验冲击与报价时序
 
 [钢联厂家库存](docs/251_lc_survey_followup.md)和[分工艺实际产量](docs/252_lc_production_followup.md)均已核对到 2026 年 6 月。[新增四次月度变动](docs/253_lc_recent_four.md)单独对照，三对滞后不足以确定传导方向。[改变消息构成](docs/249_lc_moment_span.md)及[五项统计](docs/250_lc_simple_contrast.md)定位了固定局部响应中的限制。[允许报价后才获知部分消息](docs/254_lc_within_month.md)会改变判断，加入跨月关系后仍有差距。以上是机制诊断，未估计参数。
