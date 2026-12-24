@@ -1,0 +1,12 @@
+{
+  "question": "Can the latest two monthly factory stock observations with article timestamps earlier than the production outlook give the same association as ex post prior stock?",
+  "coverage": "Same 14 + 10 target months as section 259b, reported separately. Previously seen, descriptive diagnostic only.",
+  "rules": [
+    "Use the two latest unique inventory months strictly prior to the displayed plan publication time. Only use consecutive months and report every missing or unverified gap, no interpolation. Also repeat requiring both on an earlier calendar date.",
+    "Fixed-lag control t-2 vs t-3 only when both available, list those excluded and calculate on the matching rows for the ex post version.",
+    "Compare with t-1 vs t-2 on all rows and on exactly the same rows for any incomplete panel. Show separate timing counts for previous month, older months, no data.",
+    "No retrospective CPI. Controls on prior nominal spot price change and next-month log basis as in 259b, close and settlement separately. Recompute preceding and current levels from the same archives.",
+    "Outcomes are forecast-to-forecast log change and actual-versus-plan log difference scaled by the log output standard deviation. Historical quotes and displayed article dates do not demonstrate actors' information sets."
+  ],
+  "diagnostic": "At least 8 complete pairs to control for prices. Delete one target, then remove every row touching a raw month used by the stock growth or forecasts and output. No backfilling or selection of signs. Count any reused release or stock-growth pair. Report sign survival only under both timestamp and date rules plus deletion of any target or input month."
+}

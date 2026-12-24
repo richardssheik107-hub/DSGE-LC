@@ -335,18 +335,11 @@ class JointComparison(unittest.TestCase):
     def test_ratio(self):
         public('ratio')
 
-    def check_if_published(self, group):
-        if not jc.certificate(group).is_file():
-            reason = group+' not published; pending verification'
-            print(reason, file=sys.stderr)
-            self.skipTest(reason)
-        public(group)
-
     def test_first(self):
-        self.check_if_published('first')
+        public('first')
 
     def test_long(self):
-        self.check_if_published('long')
+        public('long')
         if jc.certificate('first').is_file():
             # Repeated horizon experiments must refer to the same six policies.
             def rules(group):
