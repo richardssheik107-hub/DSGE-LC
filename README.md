@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-25　高库存开局的过渡期已通过有限样本验证
+
+[统一过渡期近似](docs/266_lc_uniform_bridge.md)后，在额外半月可售库存、无等额融资调整的指定起点，160 条原路径与 32 条新增路径均在 120 个月内通过。保留此前[加深前瞻](docs/255_lc_deep_bridge.md)、[逐期重拟合](docs/261_lc_refit_bridge.md)和[开局衔接](docs/263_lc_opening_link.md)的失败记录。这个起点使用专门的过渡期规则。
+
 ## 2026-12-25　长期复算与市场联合核验
 
 [六组分式政策](docs/256_lc_ratio_joint.md)在 120 和 240 个月的两批历史中全部通过原数值标准。实际对照仍有缺口。[上期厂库与排产](docs/260_lc_internal_plans.md)对[公布时间](docs/268_lc_schedule_calendar.md)敏感。[四项市场关系](docs/265_lc_market_candidates.md)按主口径有 2/2,112 窗逐项落入历史范围，但[两个窗口均无法与同一组历史统计同时对上](docs/271_lc_market_overlap.md)。保留候选，暂不定主模型。
