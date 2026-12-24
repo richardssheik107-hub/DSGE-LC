@@ -1,0 +1,19 @@
+{
+  "question": "When the correlation between prior factory-stock growth and current output growth turns negative, which part of an observable material balance moves with it? Compare the same domestic survey to the six projected R6 histories. Planned after 259, 279 and 280; no new market gate or parameter fitting.",
+  "periods": [
+    14,
+    10
+  ],
+  "months": [
+    "2024-05",
+    "2026-06"
+  ],
+  "weights": [
+    0.5,
+    0,
+    1
+  ],
+  "chronology": "Use all 26-level windows of 265. Pair within each window, first 14 targets and last 10. Stock growth X refers to the previous month. Match exactly the ordinary growth and the domestic tonnages of 259; no normalization by days.",
+  "accounting": "B_t=H_t-H_(t-1); D_t=Q_t-B_t. Measured factory stock is H. Identity for changes in Q, B and D, all divided by prior Q. Decompose the B change into current B/Qprev and minus previous B/Qprev to expose the shared term. D is an accounting remainder, not measured shipments. Record stock to output levels as a separate diagnostic.",
+  "comparison": "Divide covariances by SD(X)*SD(actual growth). Recompute after deleting each source month and all dependent triplets without bridging. Report marginal and joint inclusion in full plus deletion ranges for production growth, B and D, and the shift between periods. Keep all flagged windows. Treat overlapping windows and the deletion sensitivity as descriptive only."
+}

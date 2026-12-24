@@ -1,0 +1,29 @@
+{
+  "question": "Is the association of the previous inventory change with current production sensitive to domestic versus primary output coverage, recycling, route mix and calendar days? Historical comparison after seeing 253 and 259. No new target, fit or blind test.",
+  "windows": [
+    [
+      "early",
+      "2024-07",
+      "2025-08"
+    ],
+    [
+      "primary",
+      "2025-09",
+      "2026-06"
+    ]
+  ],
+  "routes": [
+    "sc",
+    "mica",
+    "salt",
+    "recycle"
+  ],
+  "measures": [
+    "monthly",
+    "per_day"
+  ],
+  "exposure": "Previous ordinary percentage change in reported Mysteel factory stock, unchanged for calendar normalization. Compare with current output growth using identical target pairs and months.",
+  "components": "Use the three primary routes, then add recycled production, then the gap from this four-route sum to the independently reported domestic total. Do not attribute the gap to any specific technology. Do not use rounded printed total in place of component sums.",
+  "scale": "Each contribution is component level change over prior domestic total, standardized against prior inventory and current domestic growth with a common scale. Also compute ordinary correlations with primary and four-route growth using each own prior output. Repeat after dividing every output level by days in that month. Stocks stay in levels before growth.",
+  "sensitivity": "Delete each original month once and exclude all pairs depending on it through the quantity or prior inventory. No rejoining across holes. Check directions and omit ranges on both windows."
+}
