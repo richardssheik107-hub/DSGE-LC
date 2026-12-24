@@ -322,8 +322,7 @@ class InheritedInventory(unittest.TestCase):
         change(d, -d, report.compare(d, -d))
 
     def test_public(self):
-        if not report.OUT.is_file():
-            self.skipTest('Waiting for the inherited-inventory audit')
+        self.assertTrue(report.OUT.is_file())
         certificate(read(report.OUT))
 
 

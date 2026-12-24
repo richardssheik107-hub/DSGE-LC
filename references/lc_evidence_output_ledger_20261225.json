@@ -1,0 +1,54 @@
+{
+  "question": "Partition the non-due part of output into spot dispatch, new advance stock and the net addition to free stock after survival. Keep 272's ordinary changes.",
+  "scope": "Descriptive accounting after section 272 and a one-case identity check. Frozen R6 archives only. No repeated solves. Use the identical six cases including all flags.",
+  "parent": "Treat each parent in the first tape as month t, one month before the archived 16 current signs. Calculate each child's ledger and the exact equally weighted expected ledger at each of 160 parents. Score expected and all branch outcomes separately. Do not label the latter as forecasts of the grandchildren.",
+  "long": "At t=20..238 compare actual t+1 components with t. Equal weights for all 32 histories. Verify total, unmade due, expected remainder, and surprise against 272. Omit each whole path in turn, without selecting on flags.",
+  "scale": "All component changes divide by current production Q_t. Score = covariance with ordinary inventory growth in t divided by SD(inventory growth) and SD(total output growth for this panel). For parent means the second SD is for conditional expected growth. Compare each component score sign with the combined non-due score, and report each component's month-level agreement with that remainder separately.",
+  "forecast": "One-step free addition is next free inventory minus 0.99 times current free. Its conditional mean uses stored expected_stock + 0.01 times current free. The other expectation pools spot and advance. Split the two only on observed children, never impute a grandchild.",
+  "cases": [
+    [
+      4,
+      "separate"
+    ],
+    [
+      4,
+      "plus"
+    ],
+    [
+      4,
+      "minus"
+    ],
+    [
+      1,
+      "separate"
+    ],
+    [
+      1,
+      "plus"
+    ],
+    [
+      1,
+      "minus"
+    ]
+  ],
+  "child_dates": [
+    21,
+    30,
+    37,
+    46,
+    61,
+    70,
+    77,
+    86,
+    93,
+    102
+  ],
+  "first_t": 20,
+  "last_t": 238,
+  "weights": [
+    0.5,
+    0,
+    1
+  ],
+  "zero": 1e-12
+}

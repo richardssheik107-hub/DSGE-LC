@@ -1,0 +1,54 @@
+{
+  "purpose": "Check whether extrapolation differs between two fixed numerical representations outside the failure-selected set. No per-state switching. Numerical stress only. Chosen after observing the 269 failures and the 277 minus replay.",
+  "design": "R6 long. All 32 paths in the three s=4 cases; dates are zero-indexed every 48 months starting at 26. These histories are not a new population of market observations.",
+  "times": [
+    26,
+    74,
+    122,
+    170,
+    218
+  ],
+  "labels": [
+    "separate",
+    "plus",
+    "minus"
+  ],
+  "arms": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0.01,
+      0,
+      -1
+    ],
+    [
+      0.01,
+      0,
+      1
+    ],
+    [
+      0.01,
+      1,
+      -1
+    ],
+    [
+      0.01,
+      1,
+      1
+    ]
+  ],
+  "rules": [
+    "projected",
+    "series"
+  ],
+  "limits": {
+    "residual": 1e-8,
+    "cash": 1e-12,
+    "slack": "strictly positive",
+    "classification": 1e-10
+  },
+  "method": "Reset each time from the projected history, keep the 27 initial coordinates identical across rules, recompute all current and next decisions consistently with the respective single rule. Retain all rows including failures. No scoring by data fit."
+}
