@@ -1,0 +1,8 @@
+{
+  "question": "In section 270 the internal plan rises but the expected quantity falls for both negative interaction cases. Does the inventory term in that first-order condition account for this difference?",
+  "design": "After inspecting section 270. All six sets of the same 32 histories and ten months; re-evaluate the upper and lower inventory states and all 16 successor decisions from disk. No new parameters, perturbations or paths. Do not weight observations according to the response.",
+  "identity": "With L=rho sqrt(kh), R=L/k and dI=I_next-I, the plan is E_t Q_next + R E_t dI + sum((w/sum(w)-1/16)*(Q_next+R*dI)) up to the Euler residual. w is the producer stochastic discount factor times 1/16. Compare centered slopes using exactly the section 270 normalization. Retain both residual terms and the raw sign of the original plan condition.",
+  "normalization": "For each current and future level use the same unweighted expectation and pricing conventions as in the archived solve. Also split the change in F-P into the change of E spot_next-P minus the change of the premium. Do not infer the causal effect of changing the cost parameter on a fixed equilibrium.",
+  "scope": "One-period sensitivity on the finite sample, not an identification result for the survey plan. Validate the policy outputs, stocks and pricing at each state, preserve every numerical failure.",
+  "eps": 1e-10
+}
