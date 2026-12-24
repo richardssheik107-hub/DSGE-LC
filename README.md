@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-25　数量延长至 6 月，检验冲击与报价时序
+
+[钢联厂家库存](docs/251_lc_survey_followup.md)和[分工艺实际产量](docs/252_lc_production_followup.md)均已核对到 2026 年 6 月。[新增四次月度变动](docs/253_lc_recent_four.md)单独对照，三对滞后不足以确定传导方向。[改变消息构成](docs/249_lc_moment_span.md)及[五项统计](docs/250_lc_simple_contrast.md)定位了固定局部响应中的限制。[允许报价后才获知部分消息](docs/254_lc_within_month.md)会改变判断，加入跨月关系后仍有差距。以上是机制诊断，未估计参数。
+
 ## 2026-12-25　两套厂库调查与 21 个月市场核验
 
 [新增 9 份月报](docs/246_lc_survey_extension.md)将钢联厂家库存补至 2024 年 1 月至 2026 年 2 月连续 26 期。[周月盘点](docs/245_lc_survey_clock.md)及[两家货权覆盖](docs/247_lc_survey_mix.md)显示，单靠固定比例统计履约备货无法解释增库速度的分歧。[连续市场核对](docs/248_lc_reported_market.md)改用原文库存。取价和删月的敏感性范围内，控制价量后的厂库与升贴水相关最高 .504，192 个等长模拟窗口最低 .718。后五个月的 SMM 原表仍缺。

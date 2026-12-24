@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "decision": "After analysis through 2026-02. Prices through 2026-06 already examined in 240 and 241. Retrospective extension only.",
+  "window": [
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "pair_months": [
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "series": {
+    "Q": "tonnes. Domestic spodumene + lepidolite + brine. Reported actual monthly production only, same source family as 236 wherever possible. Check below for revisions.",
+    "stock": "Mysteel same monthly article series as 246, stated stock tonnes for month, not release month.",
+    "price": "241 log daily spot, national CPI chain and close of the next-month contract. Primary day 10. Repeat for settlement and all ranks 1-10 available throughout."
+  },
+  "vintage": "Prefer the first single available report published after the June production month covering all five levels including February. If unavailable take the earliest reported actual per target month, checking all adjacent overlaps. Document definitions and compare Feb and any earlier overlap with 236 and 192, flag unexplained revisions and present separate versions. Never infer month from chart as exact, splice a forecast into actual data or impute gaps.",
+  "checks": "Hold late block separate (four changes). Compare first differences of logs and basis log(F/P) in the six variable pairs of p,q,i,b and lagged stock vs production. Delete one formed observation successively for contemporaneous pairs only. No four-point partial correlation, no holdout significance, no re-estimation. If incomplete use maximal contiguous exact support separately with >=3 changes, clearly identify missing. Do not use graph values as exact. Source-reported aggregates permitted for audit only. Compare earlier 21 monthly changes separately, never optimize sign.",
+  "nonrelease": "Local raw archives and extracted tables. Only script, hashes, source index, summary and audit in Git."
+}
