@@ -1,0 +1,1061 @@
+{
+  "plan": {
+    "cases": {
+      "smm": [
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03"
+      ],
+      "steel": [
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08"
+      ]
+    },
+    "joint": [
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03"
+    ],
+    "inputs": "SMM segmented inventories and weekly output. No dispatch series.",
+    "timing": "Only stock labels in the previous month strictly before the first production forecast.",
+    "survey": "Target-month early forecast and realized growth are outcomes, never pre-month inputs.",
+    "matched": "The last three dates are common consecutive weekly labels exactly 7 days apart.",
+    "proxy": "Q minus change in smelter stocks under aligned coverage and dates. Accounting only.",
+    "sensitivity": "Keep full, matched, common nine and omit one preformed pair. No gap filling.",
+    "order": [
+      "forecast",
+      "actual",
+      "miss",
+      "corr_miss",
+      "other_tonnes",
+      "down_tonnes",
+      "rest_tonnes",
+      "total_miss",
+      "down_miss",
+      "rest_miss",
+      "outside_miss",
+      "corr_inventory_total",
+      "tonnage_miss"
+    ],
+    "controls": [
+      "weekly_output",
+      "prior_accumulation",
+      "outside_growth",
+      "together"
+    ],
+    "split": [
+      "previous_stock_change",
+      "weekly_output_change",
+      "negative_implied_dispatch_change"
+    ]
+  },
+  "results": {
+    "smm": {
+      "excluded": [
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-03"
+      ],
+      "before_month": 3,
+      "all": {
+        "n": 20,
+        "opposite": 12,
+        "nonzero_gap": 2,
+        "metrics": {
+          "forecast": 0.3976045692796237,
+          "actual": 0.2552146675501957,
+          "miss": -0.1423899017294281,
+          "corr_miss": -0.5579767057804604,
+          "other_tonnes": -0.6869313171207692,
+          "down_tonnes": -0.4734436986183644,
+          "rest_tonnes": -0.5670437673017912,
+          "total_miss": -0.2855279119675141,
+          "down_miss": 0.41163201750264056,
+          "rest_miss": 0.3516613053516782,
+          "outside_miss": 0.4535428215697999,
+          "corr_inventory_total": 0.5282648911694693,
+          "tonnage_miss": -0.5471490460512485
+        },
+        "leave": {
+          "forecast": [
+            0.32181885210889744,
+            0.4457652187644269
+          ],
+          "actual": [
+            0.16186968164645552,
+            0.306831222226027
+          ],
+          "miss": [
+            -0.17104343680205258,
+            -0.12473864541319299
+          ],
+          "corr_miss": [
+            -0.6665001129649026,
+            -0.5066556482888058
+          ],
+          "other_tonnes": [
+            -0.7523458334919702,
+            -0.5698839247195673
+          ],
+          "down_tonnes": [
+            -0.6220105560849417,
+            -0.22500324996050564
+          ],
+          "rest_tonnes": [
+            -0.6244430248789665,
+            -0.480398166561974
+          ],
+          "total_miss": [
+            -0.4751435470458021,
+            -0.12763784562089975
+          ],
+          "down_miss": [
+            0.3103643954247802,
+            0.5149025922515684
+          ],
+          "rest_miss": [
+            0.28662610676927747,
+            0.420557551753702
+          ],
+          "outside_miss": [
+            0.36625855435667687,
+            0.5529571131544886
+          ],
+          "corr_inventory_total": [
+            0.4706528460599092,
+            0.6159021086599125
+          ],
+          "tonnage_miss": [
+            -0.6619096286113717,
+            -0.48667924523113965
+          ]
+        }
+      },
+      "matched": {
+        "n": 14,
+        "opposite": 7,
+        "nonzero_gap": 2,
+        "metrics": {
+          "forecast": 0.36463594267729393,
+          "actual": 0.2599594964661803,
+          "miss": -0.10467644621111362,
+          "corr_miss": -0.46811903058720866,
+          "other_tonnes": -0.4384864197456599,
+          "down_tonnes": 0.06848054744930339,
+          "rest_tonnes": -0.4638866789839709,
+          "total_miss": -0.13693643455066595,
+          "down_miss": 0.3919322014141294,
+          "rest_miss": 0.23419564540244703,
+          "outside_miss": 0.3987965163624453,
+          "corr_inventory_total": 0.7180402562720027,
+          "tonnage_miss": -0.4625202934380695,
+          "q_stock": 0.5957595610674827,
+          "q_plan": 0.6573001337447357,
+          "q_actual": 0.6151558448730526,
+          "q_miss": -0.09629993478403844,
+          "proxy_miss": 0.09653157252613308,
+          "previous_stock_change": -0.06586951829973252,
+          "weekly_output_change": -0.0043114432264772596,
+          "negative_implied_dispatch_change": -0.03449548468490383,
+          "partial_weekly_output": -0.5138003445740661,
+          "partial_prior_accumulation": -0.4116365532932008,
+          "partial_outside_growth": -0.38226764042200573,
+          "partial_together": -0.38393011201741045
+        },
+        "leave": {
+          "forecast": [
+            0.17825619784522118,
+            0.4860172122507607
+          ],
+          "actual": [
+            0.059191120436572306,
+            0.3954797363071117
+          ],
+          "miss": [
+            -0.12187137588576345,
+            -0.08548873929966219
+          ],
+          "corr_miss": [
+            -0.6690306371464353,
+            -0.3994994501577351
+          ],
+          "other_tonnes": [
+            -0.5509023178804178,
+            -0.3336102479872537
+          ],
+          "down_tonnes": [
+            -0.19969796221617467,
+            0.23153509042122863
+          ],
+          "rest_tonnes": [
+            -0.538639409482954,
+            -0.29276799474460125
+          ],
+          "total_miss": [
+            -0.552289690349993,
+            -0.031411494570136235
+          ],
+          "down_miss": [
+            -0.002636457649274334,
+            0.5440100734129809
+          ],
+          "rest_miss": [
+            0.18074970475275268,
+            0.28115903707517326
+          ],
+          "outside_miss": [
+            0.23474579988927494,
+            0.45493889860514
+          ],
+          "corr_inventory_total": [
+            0.6349736341408005,
+            0.7814439674279088
+          ],
+          "tonnage_miss": [
+            -0.6813418182880773,
+            -0.3825738330926478
+          ],
+          "q_stock": [
+            0.5152807885015321,
+            0.6481012018173641
+          ],
+          "q_plan": [
+            0.5028778142886783,
+            0.7473884263604282
+          ],
+          "q_actual": [
+            0.4765753091821877,
+            0.6698305840837843
+          ],
+          "q_miss": [
+            -0.24501991886151275,
+            0.01625349275854817
+          ],
+          "proxy_miss": [
+            -0.003121668279493714,
+            0.43307021821527214
+          ],
+          "previous_stock_change": [
+            -0.09383393847826638,
+            -0.019178968184396936
+          ],
+          "weekly_output_change": [
+            -0.007056654310166149,
+            0.0012042854487029223
+          ],
+          "negative_implied_dispatch_change": [
+            -0.07437538126136449,
+            -0.005880802302378743
+          ],
+          "partial_weekly_output": [
+            -0.6735248050459881,
+            -0.4466915056725428
+          ],
+          "partial_prior_accumulation": [
+            -0.6835173666315195,
+            -0.3204831617049652
+          ],
+          "partial_outside_growth": [
+            -0.6445356386214939,
+            -0.28306760195327724
+          ],
+          "partial_together": [
+            -0.6670842537707502,
+            -0.23126221457878318
+          ]
+        }
+      },
+      "joint": {
+        "n": 9,
+        "opposite": 5,
+        "nonzero_gap": 2,
+        "metrics": {
+          "forecast": 0.2984171874556858,
+          "actual": 0.1196979667736498,
+          "miss": -0.17871922068203597,
+          "corr_miss": -0.5596904586996017,
+          "other_tonnes": -0.3361146090849816,
+          "down_tonnes": 0.21619134976695506,
+          "rest_tonnes": -0.46643661113175194,
+          "total_miss": -0.35806904045859406,
+          "down_miss": 0.2832833793716484,
+          "rest_miss": 0.07737794938143104,
+          "outside_miss": 0.25088052077833584,
+          "corr_inventory_total": 0.7819909510905084,
+          "tonnage_miss": -0.5586976849675179,
+          "q_stock": 0.640928191586211,
+          "q_plan": 0.905100699889561,
+          "q_actual": 0.782847760685775,
+          "q_miss": -0.20145765927481452,
+          "proxy_miss": -0.19799994666443974,
+          "previous_stock_change": -0.1966325137070792,
+          "weekly_output_change": -0.011352904548638219,
+          "negative_implied_dispatch_change": 0.02926619757368149,
+          "partial_weekly_output": -0.5726716517293778,
+          "partial_prior_accumulation": -0.3840366164366752,
+          "partial_outside_growth": -0.5322233412365233,
+          "partial_together": -0.5035363500847949
+        },
+        "leave": {
+          "forecast": [
+            -0.099835794766874,
+            0.49922613931362836
+          ],
+          "actual": [
+            -0.38812248129906024,
+            0.36486875659893997
+          ],
+          "miss": [
+            -0.2882866865321862,
+            -0.12672476080750275
+          ],
+          "corr_miss": [
+            -0.830574498390969,
+            -0.4405607782114398
+          ],
+          "other_tonnes": [
+            -0.553431862628421,
+            -0.1638290351496011
+          ],
+          "down_tonnes": [
+            -0.12661696035624184,
+            0.5044163533357564
+          ],
+          "rest_tonnes": [
+            -0.6256381057890354,
+            -0.10458481635723628
+          ],
+          "total_miss": [
+            -0.9216023247370533,
+            -0.22951880547744283
+          ],
+          "down_miss": [
+            -0.5295448463303165,
+            0.5774150916000476
+          ],
+          "rest_miss": [
+            -0.186476817904867,
+            0.187654895672104
+          ],
+          "outside_miss": [
+            -0.1940726117227587,
+            0.4441387009028728
+          ],
+          "corr_inventory_total": [
+            0.7329879775994824,
+            0.8467229423300902
+          ],
+          "tonnage_miss": [
+            -0.852043624132439,
+            -0.4176495440355049
+          ],
+          "q_stock": [
+            0.5222493981114178,
+            0.7860974591314313
+          ],
+          "q_plan": [
+            0.719817005269417,
+            0.9418883708384884
+          ],
+          "q_actual": [
+            0.4497732706470972,
+            0.8520181161465182
+          ],
+          "q_miss": [
+            -0.382563899645846,
+            -0.06576726761296818
+          ],
+          "proxy_miss": [
+            -0.37269504262631886,
+            0.345058776168797
+          ],
+          "previous_stock_change": [
+            -0.3036514853499737,
+            -0.09823880719526772
+          ],
+          "weekly_output_change": [
+            -0.016319778249369032,
+            -0.004162554209123251
+          ],
+          "negative_implied_dispatch_change": [
+            -0.05944503637168557,
+            0.06951735459017999
+          ],
+          "partial_weekly_output": [
+            -0.826983278670991,
+            -0.4954783996781137
+          ],
+          "partial_prior_accumulation": [
+            -0.792139871166952,
+            -0.2008530530693319
+          ],
+          "partial_outside_growth": [
+            -0.918826488768628,
+            -0.42739611220143214
+          ],
+          "partial_together": [
+            -0.9182320078955538,
+            -0.31939157167660354
+          ]
+        }
+      }
+    },
+    "steel": {
+      "excluded": [
+        "2025-05"
+      ],
+      "before_month": 0,
+      "all": {
+        "n": 14,
+        "opposite": 8,
+        "nonzero_gap": 2,
+        "metrics": {
+          "forecast": 0.294275026279316,
+          "actual": 0.002530459523710899,
+          "miss": -0.29174456675560506,
+          "corr_miss": -0.5547056002264465,
+          "other_tonnes": -0.3558897020048977,
+          "down_tonnes": -0.01977386958618714,
+          "rest_tonnes": -0.29892805488328955,
+          "total_miss": -0.35384290445088623,
+          "down_miss": -0.07453091816290563,
+          "rest_miss": 0.3164756270498306,
+          "outside_miss": 0.2829529859139428,
+          "corr_inventory_total": 0.7919165540263813,
+          "tonnage_miss": -0.5426338231956083
+        },
+        "leave": {
+          "forecast": [
+            0.06777278906844132,
+            0.3813114995188586
+          ],
+          "actual": [
+            -0.37728420068520435,
+            0.2765394776377436
+          ],
+          "miss": [
+            -0.4450569897536457,
+            -0.10477202188111504
+          ],
+          "corr_miss": [
+            -0.6422681398014871,
+            -0.2474681859591113
+          ],
+          "other_tonnes": [
+            -0.5516858436501221,
+            -0.20682124281683226
+          ],
+          "down_tonnes": [
+            -0.35366721706767434,
+            0.17049830277890965
+          ],
+          "rest_tonnes": [
+            -0.429738719322983,
+            0.08292524433417911
+          ],
+          "total_miss": [
+            -0.4409990300515276,
+            -0.13831329619489266
+          ],
+          "down_miss": [
+            -0.27438002729973676,
+            0.3165073295213026
+          ],
+          "rest_miss": [
+            -0.07701963041348991,
+            0.4291641113177896
+          ],
+          "outside_miss": [
+            0.12270040208039512,
+            0.37217636091992756
+          ],
+          "corr_inventory_total": [
+            0.760216018501803,
+            0.8395008071591697
+          ],
+          "tonnage_miss": [
+            -0.6171356105731959,
+            -0.268801138309482
+          ]
+        }
+      },
+      "matched": {
+        "n": 13,
+        "opposite": 7,
+        "nonzero_gap": 2,
+        "metrics": {
+          "forecast": 0.2981892301990225,
+          "actual": 0.0031851506903081504,
+          "miss": -0.29500407950871427,
+          "corr_miss": -0.5649824916762283,
+          "other_tonnes": -0.3556293218916814,
+          "down_tonnes": -0.002838442820134713,
+          "rest_tonnes": -0.31942487617536425,
+          "total_miss": -0.363627034453701,
+          "down_miss": -0.04906426273294455,
+          "rest_miss": 0.29827254112526164,
+          "outside_miss": 0.28180679668600567,
+          "corr_inventory_total": 0.7914232624557215,
+          "tonnage_miss": -0.5538648628919535,
+          "q_stock": 0.5554501651252681,
+          "q_plan": 0.6327622395684612,
+          "q_actual": 0.5833552384199615,
+          "q_miss": 0.06645040770750599,
+          "proxy_miss": -0.007545280128668109,
+          "previous_stock_change": -0.26587665350477946,
+          "weekly_output_change": 0.012462348623769118,
+          "negative_implied_dispatch_change": -0.041589774627703927,
+          "partial_weekly_output": -0.7254233655593657,
+          "partial_prior_accumulation": -0.4351052649787032,
+          "partial_outside_growth": -0.5321615647697894,
+          "partial_together": -0.6475993104883752
+        },
+        "leave": {
+          "forecast": [
+            0.07074491057844899,
+            0.3944394200552105
+          ],
+          "actual": [
+            -0.37731781260923214,
+            0.28390495418246847
+          ],
+          "miss": [
+            -0.44806272318768114,
+            -0.11053446587274203
+          ],
+          "corr_miss": [
+            -0.6485834504366975,
+            -0.2620065925613221
+          ],
+          "other_tonnes": [
+            -0.5507664203826368,
+            -0.20319533319269012
+          ],
+          "down_tonnes": [
+            -0.33502578831903185,
+            0.2264516440963971
+          ],
+          "rest_tonnes": [
+            -0.4610005923566886,
+            0.057768102441519885
+          ],
+          "total_miss": [
+            -0.4462602159061169,
+            -0.14829362451200437
+          ],
+          "down_miss": [
+            -0.25137229353074203,
+            0.34577602251593376
+          ],
+          "rest_miss": [
+            -0.10291536784692222,
+            0.4182208824403836
+          ],
+          "outside_miss": [
+            0.12280744619219665,
+            0.36779546131392843
+          ],
+          "corr_inventory_total": [
+            0.7577872009451442,
+            0.8396707149141309
+          ],
+          "tonnage_miss": [
+            -0.6245862904361993,
+            -0.2833539517411205
+          ],
+          "q_stock": [
+            0.4270459779324793,
+            0.7020158162692327
+          ],
+          "q_plan": [
+            0.3484802737557858,
+            0.8601389138316268
+          ],
+          "q_actual": [
+            0.3008792269379509,
+            0.8488778101946224
+          ],
+          "q_miss": [
+            -0.14617224241324922,
+            0.18385079249461553
+          ],
+          "proxy_miss": [
+            -0.06327563847371123,
+            0.11340382384070226
+          ],
+          "previous_stock_change": [
+            -0.41892923912918045,
+            -0.12838221236570227
+          ],
+          "weekly_output_change": [
+            -0.015774198796849215,
+            0.025148637703251184
+          ],
+          "negative_implied_dispatch_change": [
+            -0.08470444314241816,
+            -0.0022097028482846994
+          ],
+          "partial_weekly_output": [
+            -0.7693759572276568,
+            -0.4758438484397559
+          ],
+          "partial_prior_accumulation": [
+            -0.5333262182908415,
+            -0.1832866137455103
+          ],
+          "partial_outside_growth": [
+            -0.6244586730808096,
+            -0.25468561983362786
+          ],
+          "partial_together": [
+            -0.7249988011226439,
+            -0.43753620996656334
+          ]
+        }
+      },
+      "joint": {
+        "n": 9,
+        "opposite": 5,
+        "nonzero_gap": 2,
+        "metrics": {
+          "forecast": 0.39145278069798967,
+          "actual": 0.15268444191561276,
+          "miss": -0.2387683387823769,
+          "corr_miss": -0.5794877316405795,
+          "other_tonnes": -0.3361146090849816,
+          "down_tonnes": 0.21619134976695506,
+          "rest_tonnes": -0.46643661113175194,
+          "total_miss": -0.35436335765567334,
+          "down_miss": -0.04711125091611546,
+          "rest_miss": 0.31631357176565167,
+          "outside_miss": 0.28413851691114633,
+          "corr_inventory_total": 0.7819909510905084,
+          "tonnage_miss": -0.5556201281979063,
+          "q_stock": 0.640928191586211,
+          "q_plan": 0.8950078716727324,
+          "q_actual": 0.8268766477157721,
+          "q_miss": -0.06930166093428486,
+          "proxy_miss": 0.084990392530254,
+          "previous_stock_change": -0.12116670502155694,
+          "weekly_output_change": -0.005189380539196002,
+          "negative_implied_dispatch_change": -0.11241225322162395,
+          "partial_weekly_output": -0.6987484343867085,
+          "partial_prior_accumulation": -0.5525212822325797,
+          "partial_outside_growth": -0.550216723632004,
+          "partial_together": -0.6988345968039483
+        },
+        "leave": {
+          "forecast": [
+            0.08474770588561152,
+            0.5823189426130563
+          ],
+          "actual": [
+            -0.3187013936724525,
+            0.581638736565416
+          ],
+          "miss": [
+            -0.4034490995580641,
+            -0.0006802060476402911
+          ],
+          "corr_miss": [
+            -0.6728917265457612,
+            -0.002892614422127219
+          ],
+          "other_tonnes": [
+            -0.553431862628421,
+            -0.1638290351496011
+          ],
+          "down_tonnes": [
+            -0.12661696035624184,
+            0.5044163533357564
+          ],
+          "rest_tonnes": [
+            -0.6256381057890354,
+            -0.10458481635723628
+          ],
+          "total_miss": [
+            -0.5541577502587537,
+            0.04077401987447906
+          ],
+          "down_miss": [
+            -0.559666063965251,
+            0.7792753961275175
+          ],
+          "rest_miss": [
+            -0.39252798151517865,
+            0.4887802708089486
+          ],
+          "outside_miss": [
+            0.08674021591152548,
+            0.40163928072655325
+          ],
+          "corr_inventory_total": [
+            0.7329879775994824,
+            0.8467229423300902
+          ],
+          "tonnage_miss": [
+            -0.6890098896472957,
+            -0.024073547781449437
+          ],
+          "q_stock": [
+            0.5222493981114178,
+            0.7860974591314313
+          ],
+          "q_plan": [
+            0.7155241534455923,
+            0.9369949585683343
+          ],
+          "q_actual": [
+            0.5709956807928864,
+            0.9292751108320728
+          ],
+          "q_miss": [
+            -0.15070795874159687,
+            0.033252794239515444
+          ],
+          "proxy_miss": [
+            -0.02838235361527371,
+            0.4132660454349969
+          ],
+          "previous_stock_change": [
+            -0.2001859163357694,
+            0.07343546076479782
+          ],
+          "weekly_output_change": [
+            -0.012871340772017471,
+            0.0046923857927108625
+          ],
+          "negative_implied_dispatch_change": [
+            -0.1959851329744559,
+            -0.04688726094044577
+          ],
+          "partial_weekly_output": [
+            -0.791782535170961,
+            -0.04699643336128692
+          ],
+          "partial_prior_accumulation": [
+            -0.7024921691741774,
+            -0.09838981791848837
+          ],
+          "partial_outside_growth": [
+            -0.6678836834661054,
+            0.0036817344873203814
+          ],
+          "partial_together": [
+            -0.8465386719616176,
+            -0.08269386950219997
+          ]
+        }
+      }
+    }
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/plan_vintages.py": "2e3c950fa16ebd367fcfc0fb3818d2b6296583d6796ba933b9323ea3e97ea14f",
+    "references/lc_evidence_plan_vintages_20261220.json": "ef15f1a0b0f2f3900576424e70c0fa19b045cb52f5372af07b59305b96982b6e",
+    "docs/validation/lc_evidence_schedule_split_20261220.json": "7740a75fe508ee64193bfd84b336ace0676f9f2d7ef051fce7eb3a7296ddd66b",
+    "docs/validation/lc_evidence_cross_outlook_20261220.json": "d23167249d4db3d09abfceb49af8e80dfc6fa7df8a7ca24928924b95a8e35298",
+    "references/lc_evidence_cross_outlook_20261220.json": "5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+    "scripts/lc_evidence/cross_outlook_scope.json": "2639fa713d6a066979dd2cb19b9f27073d8fbdc96494c2fe5c44a7d9bd45d768",
+    "references/lc_evidence_association_check_20261220.json": "0729a3d730887848eaf0b129349f4b511023b11dd00d4fc99d4cdb287e77ed41",
+    "scripts/lc_evidence/association_check_scope.json": "6024e88cdff213235676bbaa4a5d53df57201917fc8a2dfba7af79eb50b62152",
+    "docs/validation/lc_evidence_outlook_20261220.json": "3fa3bcb7cce1a65ff28ba22cc502439a8309c7a84c77f671ba5598165ba5735c",
+    "scripts/lc_evidence/outlook_scope.json": "c4cee558a81ae13af1ac5a71db251854262d6ce5b42b15f748ccb107d61bef70",
+    "docs/validation/lc_evidence_phase1_20261217.json": "6253761dda0a699112984e457bc390e2cb94cef69d491c66e56f3330b60465f9",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "scripts/lc_evidence/cross_outlook.py": "4575c73a3ad8f01c09440c40d4ce50d8c244850ded1b02f874f996f51118d4e7",
+    "scripts/lc_evidence/association_check.py": "aac426ea48714564afe5191160a9c19cdabc83d26729b8522b5064ade5ec029a",
+    "scripts/lc_evidence/outlook_endpoints.py": "d2e4ba3b764d419250ba0f387d8ae2550879e4790e112f23c9f5c78e7f0c2411",
+    "scripts/lc_evidence/schedule_clock.py": "446c564d62c2ac6667044262c98bd6227b8da522edee483e2883898a720f5332",
+    "scripts/lc_evidence/outlook.py": "c3b4d1ef7afc99394c3f838bbfbe2344f32a12555a2cf003d3b7a5ee35f691d4",
+    "references/lc_evidence_plant_coverage_20261220.json": "4979679b7fc52c2dc1515c64e57108c5ae3ce9edcdc199a1ff1798ea8ecb6afb",
+    "references/lc_evidence_inventory_title_20261220.json": "48cba15be66361ad2168714a975025f5ee4fcda776415be673a454386729bd13",
+    "references/trade_inventory_bridge_20261210.json": "410985a135dd080294c6d6f20d021de484757b4b3d85f5c7cebdd16155b2cd6b",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_evidence_reserved_grid_20261220.json": "9c2b9c83db1587895473da1044cc7a7b5764df55f5dc4cebb36ce443fbcadb7e",
+    "scripts/lc_evidence/survey_rounding.py": "b437c2febce153348d34b2c02861e4ba5a10590cf6aff7b17ce16f09c22fb5a9",
+    "scripts/lc_evidence/plant_coverage.py": "4851fe6788dd04ad20f1de18726175229b0deff1dc49f977e39106b1fe338ab4",
+    "scripts/lc_evidence/calendar_split_scope.json": "0873e464cfed52dd819de028bf37b3502de47d075fc36b104be898ca39631cf8",
+    "scripts/lc_evidence/calendar_split.py": "be09ec77d790698fd2e861a46a82f2e292409cd607d9780b8f89d578e4e9a5a0",
+    "scripts/lc_evidence/early_check.py": "726301673a422f3542950aa7dadd21d82a124028b226b87a3b682826d627edd4",
+    "scripts/lc_evidence/early_check_charts.py": "03b4000e304e3519f037b60f1541f380eab48ce3b9c582ad4d2f7f4ee74f9495",
+    "scripts/lc_evidence/early_check_scope.json": "d50fdcf7f2d1195ef1a5846ba774403a7bedfc9d06ef2094b382dbd241b08bce",
+    "scripts/lc_evidence/early_check_sources.json": "cc3bd286c96b4a80173dcd5f026a03ba09c358ee58147359bb54b4a92d7fd71e",
+    "references/lc_evidence_equation_map_20261219.json": "ca0ba1a89238139151e4ba33e1a8a8a3929f09e2a7d34d673b8fd8f0a0226045",
+    "docs/06_equation_chain.md": "1d0c923098745c08b5e0965d612e2b5a71a9c65c286f5b25043c920c6c24ddc1",
+    "scripts/lc_evidence/equation_map.py": "ea530d963e9c2d43512edbefcabe3e006bf1c9591b2f59e1920b9e8711d7fa95",
+    "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+    "model/dsge/parameters.py": "ef2e4660ebd5af1b92bba52f48f3e06b6c998c7b8a87491a5744ddf0d6164e07",
+    "scripts/lc_evidence/scale_scope.json": "c70faf6ae8f7d279e0c8363ade89e85210b8755affa88e9c410272e6b991e74d",
+    "scripts/lc_evidence/scale_cost.py": "77f0e8faeb587b46a5aee4d66c9ec34da92958eff1d51b34da46ea59169e4760",
+    "scripts/lc_evidence/structure_checks.py": "26dcb7a214c84537843085c3f704c4b45328e229d013bfaf334b6cb3c243437c",
+    "docs/validation/lc_evidence_dispatch_20261217.json": "edbc1dac18813d62e9c82b42530294bc13e12f2ac2de8d18eb6ff6bb6825ab9c",
+    "scripts/lc_evidence/dispatch_scope.json": "9ea38201aed8b76f6a7efaf22234ad2b3d5e11672a4db484311e552afddc9dae",
+    "scripts/lc_evidence/dispatch.py": "0460287f8c6ca16de27fa764a90d8328915fdc8e6ee3433080d3c225647108f9",
+    "scripts/lc_evidence/load_test.py": "c0cd97292e3a3105129d86b8878adfefe1420d92db6490cf93a3f9020c775c59",
+    "scripts/lc_evidence/material_scope.json": "d0fb4c7f53ea73f8c4f13d57688cf4fcee2055f7d4c47ec9fb9adc3a18cee072",
+    "scripts/lc_evidence/material.py": "fe91b5155f6ff736e97e928fc2e42c5d75dab83026b731a22dae922662e03d34",
+    "docs/validation/lc_phase1_trade_extra_20261216.json": "cc70e91b87d9cda9102a298c3dce87fa76727c4f286943e75660601c31ab5ff2",
+    "scripts/lc_evidence/carry.py": "99349a33f4cbb89669774649323404b6eba3e195584bec1ee17fa6e2eebaa27d",
+    "scripts/lc_evidence/carry_scope.json": "783d56a023c5ca2d2395766dc6817f04ffda701b99a19037614926ad318b1a69",
+    "scripts/lc_evidence/underlying.py": "afff972a810e68fc290122ee63e5f2c76959b0fd80b194645486324fc4c1e691",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "docs/validation/official_auxiliary_replay_20261210.json": "604d67e1c0f33f3ac1b9e4f90e375351bad896816c1db081687e0005cd7957d5",
+    "docs/validation/lc_evidence_material_20261216.json": "4d7f969b5d7e16f336bce20fc8d2ab082839dcc92f8bfa05e5cb45981678e5eb",
+    "docs/validation/lc_evidence_carry_20261216.json": "7d49f76cacb3b0299e6209acd1c7c96592551815245eae7e3ea4085dda06cc0a",
+    "scripts/lc_evidence/joint_market_scope.json": "d75f1066161755a0bb1df2f8fff7f3c28b71089e2988e419a9f27a5d4e0f2f5d",
+    "scripts/lc_evidence/joint_market.py": "ef6801ae65b7066e974d24e2f0fbe92b95402780082be7d3f61849591fba3953",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_evidence_joint_market_20261216.json": "80e73f73e6de16902ab0b36b2b29e5f11c7a1043e6db5560c4487accb8e80c3d",
+    "docs/validation/lc_evidence_usage_20261216.json": "1fc4608307ba1a5c94c910cd437cee723390ae61a688fe3361dad96347300a9b",
+    "scripts/lc_evidence/feed_scope.json": "ed30a73de0740c20a7f6931c5cd76fdc1de856a967e209adba12461204846c31",
+    "scripts/lc_evidence/feed.py": "98e9c3bf65c27c6fc5d48e56f37482e2758dcf4570c322714a270cd5cb0173cc",
+    "docs/validation/lc_evidence_feed_20261216.json": "819e70f7ab37833f2d1c68970e2ec72f96f6b14e0eaaac7080410059bb583e62",
+    "scripts/lc_evidence/material_test_scope.json": "26c4eb3f5f26271495321b49c0c7d16f050fe67e3e6c0116f29fe4118e95cb4a",
+    "scripts/lc_evidence/material_test.py": "33fbf003ef8e30bd6b9eee1d038cf9954d204ec41cc8c4b543af9d0d30568cf7",
+    "scripts/lc_evidence/site_cost.py": "b309fc64c23c67ffe194fcc25159af97f62cbd99e9a3645c06d834f0af376a32",
+    "docs/validation/lc_evidence_wealth_20261217.json": "1e8333b0a55dd5b1ba2b1975a5abadcefc4bad395c3d6732bc26a7e4bc4bf505",
+    "model/calibration/parameter_ledger_20261204.json": "3de2119922d26e3ee461a798c4f3d80eb215b32fb432d8c7cc086d2588ae6643",
+    "docs/10_recent_literature.md": "950512281ffa0dac2105e608a74656d6f203cbc8318d4732dc55fe4a2f0acbaa",
+    "docs/13_parameter_evidence.md": "d9a7541e4219e31cc4b9a7e8a1d9c07e8170c3d03ff2a8cace1a6c2867c39f36",
+    "scripts/lc_evidence/gestation.py": "2e6910b7237107861972ae55192adb5e976533bee0b7cc4f5abb080238138410",
+    "scripts/lc_evidence/buildout.py": "e602d5ac398b17ffcc519490f91501c01db65d6a3f6a179fe30581bcd67fe197",
+    "scripts/lc_evidence/project_case.py": "d280bdb62fe5f6c83a946035619008e842e6e766def34de264faa7a90e5a08d0",
+    "scripts/lc_evidence/buildout_scope.json": "dad273e8446b20fe0a6fd093992514fe44c8635a06d299e0c0e90a56490b51e4",
+    "scripts/lc_evidence/capacity_scope.json": "ee677aa2a34f14722a6788a4a7b4f56a957ada48b98a34209e8eef543c492b89",
+    "docs/validation/lc_evidence_project_case_20261216.json": "92de4b809d25dbf66d317e86301d9c1e81cac5f6d1bef69fb537a13664e7db30",
+    "docs/validation/lc_evidence_buildout_20261217.json": "61cc3bfc092fbbd0a7a2ef240744c7553902ee5df14f781d513b0962405f81c0",
+    "references/lc_evidence_yongxing_20261216.json": "063724a9874a209071105aae6c08b073194ca85065e29656b92676688abd37bb",
+    "model/dsge/economy.py": "2fb681fe2dff6959042fa647e035e13509b26d9f7291d75bfd5e59c6a7a478e5",
+    "model/dsge/state.py": "8e9c06b2d9ef44c9c7ff911d236bc3b68bc05dccbe124226b985d255b4063f00",
+    "model/dsge/shocks.py": "d8e526676ca29ae6726ea34f8845ee61fbc34c50894abed6a37f6d7cec2bc3ac",
+    "model/dsge/residuals.py": "77f396dc5eea312a8122e65d5ee86e63eff0d7691a262c2ee9368d9a1b9c299c",
+    "model/dsge/steady_state.py": "6e8818961324a654707744dcb4439c9803094d6b11293dc8b7b99a3fdaed9349",
+    "scripts/lc_evidence/finite_kernels.py": "4347bc0db0c650e7989396f32fce2a6f0107f070e390674293555a8d43a6ca53",
+    "scripts/lc_evidence/recovery_scope.json": "4b2626784da708e364f689a36e325ee2b9da2e4c8f76e13731b91205618e78c0",
+    "model/dsge/local_projection.py": "0d77499767b34571e46fcc24523c3e0fb5825b8f076a0a6769a8c6feafd9ace9",
+    "model/dsge/linear_re.py": "78ecd6888ec66ce8832560831cfb7dd6f1f881f19ba97fe6c729d577d78a188a",
+    "scripts/lc_evidence/recovery.py": "a869c42e40da11502f2203ceefecc93920615fa1d4068ae1017242418a9d7d1f",
+    "scripts/lc_evidence/finite_score.py": "bce9064cd2f2d0f108be598b70c7d09e6fd6b79d8277f33bd3226ec34491ee2d",
+    "docs/validation/lc_evidence_cost_20261216.json": "c4c1bbbe191c28053b9948b0ad593f09ab98a2542f88d9addc45c9f87cbdd0c9",
+    "scripts/lc_evidence/sample_scope.json": "f1bcad1f85cb1be4f79398fa4afbcb2be11fd3816ed3cd7ffc5b88e43f221343",
+    "scripts/lc_evidence/sample.py": "af35e977009e39a7be43ff20f8c79374c64fd81635dc923f1dee5ca18d724e36",
+    "scripts/lc_evidence/disk.py": "7094ef551b706d29b9b28bd80b30079da728d916cf410227d8a8875d1518d694",
+    "docs/validation/lc_phase1_settled_20261216.json": "625738995589b411cb84fbb9d4bc69907593c1b2023f5948af9d6c2a9ab01889",
+    "scripts/lc_phase1/check_settled.py": "9152e5dd3db390561b1d9f2f13ca9363a6bdab7eb66e569dff8f92767ec2fdab",
+    "scripts/lc_phase1/solve_settled.py": "116be53f94d33db36f2c69a12dc4d74c70b0d4249ef81c92831960ef607bfd1d",
+    "scripts/lc_phase1/settled_policy.py": "e443a6adca77310ba0c8e9d0f918e2561d366ebb82c3bb45c3d5006c8229c21a",
+    "scripts/lc_phase1/taylor_algebra.py": "084ccefec31fdddb0b9123ef58371f011f0491584b55c5a37f21ce4a2018f406",
+    "scripts/lc_evidence/rational.py": "bac2e237c8aa3660a0efe55ae46387207775e119f83b6863d1199d7b6cea781b",
+    "scripts/lc_evidence/collocate.py": "d85edf2902a3ebe28dc18de9f3df7edda8018d3f35e490f7ada0ace68d87a1e5",
+    "scripts/lc_evidence/chart_build.py": "e95bc643fb5ffa1075d7a7c4268475cb5d11230024be132ae53d41051194a87d",
+    "scripts/lc_evidence/projection.py": "f74a3fdec09de0af372435453fbc4ff71d7b322aec2e908131b36f7b8b3b81a6",
+    "scripts/lc_evidence/projection_scope.json": "fed39aa7d059adcf45ef1ab032193c80853870bbbc64eec39c92efdca7382983",
+    "docs/validation/lc_evidence_stress_20261216.json": "28583f647acfda8f3cc188fef00376fa41be03fd20990412e25efeddc3271794",
+    "scripts/lc_evidence/domains_scope.json": "e560303f2d2c76834b17f9a7c46dc6c7333066740ab95683570182191c9e536e",
+    "scripts/lc_evidence/domains.py": "8c55ef0ba569d47ed0ca9b9208a10bf7f2a18bb89559c9ae0482c6d1d36d643e",
+    "docs/validation/lc_evidence_projection_20261216.json": "79e110fc661a3e935becf5f84c7c400ea03e1556f3fa410f08aadd8725e76ef0",
+    "docs/validation/lc_evidence_domains_20261216.json": "ced58e097d8836d5652f00fec849232b7b4be6c7f3d53c915a505b2c5e199f85",
+    "docs/validation/lc_evidence_recovery_20261216.json": "39848006db0963f43204e64c26a6889a600d2d94cf07d3aad915274864ed1827",
+    "scripts/lc_evidence/recover_pair.py": "2f562dd0ecea3e740b002284a4a25d4422d6c7c969420b2d11d15be86c012bbc",
+    "docs/validation/lc_evidence_recover_pair_20261216.json": "42c528a903a244f2f7f4acfc02f1b478ed4300b832c3d0572f0433a2e3eac1c8",
+    "scripts/lc_evidence/solo_scope.json": "345a6264a79ee70d90e91020e8de543ed3e696358fb671c8692f05af72f450b0",
+    "scripts/lc_evidence/solo_recovery.py": "a20d8a0ae73f2f35af8e762f8465a55c5df0e39a9393513dc0c141d43610d5ce",
+    "scripts/lc_evidence/observability_scope.json": "cbb03225a197fc61073f1c1c8315bf7c73c09376cfdb88684ca6f9e1b62873c6",
+    "scripts/lc_evidence/observability.py": "7b3d12b407c51c601d29c1326c7d1ac38bfb2c0664b78a7cf62567a2fab613ab",
+    "scripts/lc_evidence/wealth_projection.py": "e40592a471bd8ec859e10be9d423427f4d14b60822293d56af34fa7d5af528ed",
+    "scripts/lc_evidence/buffer.py": "faec3615baff1500574b25970a03e73dba6f789e0981758fce9bb2b9bbcecb32",
+    "scripts/lc_evidence/wealth_scope.json": "106e002a5dad67ebb9b847bc1c6a376742ca0647357ed73d102fd841882fb394",
+    "scripts/lc_evidence/euler_precision.py": "c520118ca9267e814c93ec032796466027dd23567ec50084b70b3c555f5dc377",
+    "scripts/lc_evidence/wealth_paths.py": "32abe2d5907df3189545ff4e263d411a1f2c835ab578b5c6fc3844459e5d8734",
+    "scripts/lc_evidence/switch_nodes.py": "029de2c8bebe9a7f06a23bc0eb5d05881c40f3b1a3c889f370c97be8a1ab90c4",
+    "scripts/lc_evidence/switch_scope.json": "1656ce0e68d2b6501ffe9c89eba49b28f58938fbf89654f1af49c901c03be268",
+    "scripts/lc_evidence/switch_fit.py": "15e943ef0d8586d76b245c9fdd19e54e9c7fa6110df5eb5ae1e8d04ecd01a945",
+    "scripts/lc_evidence/wealth_burst.py": "4ef91b13eef41b63bf901adaaf7bcb616d8c75c05586d55ebdfa3904a6a4ba72",
+    "scripts/lc_evidence/switch_check.py": "c89f3d4b574802f0caa97b4b1225985589b1ad91ee276f3c5e0b6385d08699af",
+    "scripts/lc_evidence/switch_inherited.py": "dedd367c24edf6ea511e76f0764a14093f18204d98823fccb611a49a01669498",
+    "scripts/lc_evidence/wealth_cross.py": "447a6fcfc91e7c9bad726bd360905493a25a2ddfc6e330e1a671853b4221e157",
+    "scripts/lc_evidence/horizon_scope.json": "c0b18e5a6935eec3de66566540fe96ec03f0acc8afb7bdb33593ce3c0a77e9ad",
+    "scripts/lc_evidence/horizon.py": "a9da7c20ad3c5b46681c083f7806e6ef788796523e2e7b001dc6fd67cc0816e0",
+    "scripts/lc_evidence/wealth_run.py": "e7308910ef71b02241880a82b5b1fe3e0a0add52d21ac12b495128561080426c",
+    "scripts/lc_evidence/structure_run.py": "789309623fa69cc69f0594141789cd9eefa5ce268846f6515608a472b33bf59f",
+    "docs/validation/lc_evidence_structure_20261219.json": "da41870c3682815b23136d4739004f00555c834c0c4b0cdc5caf417d61717c75",
+    "scripts/lc_evidence/region_nodes.py": "97026a3479936796e80288b2a82ea59e459ef66ff9e2760028cf4d2f582059a3",
+    "scripts/lc_evidence/region_fit.py": "e692533cd19b8b6da56f4f404060c705fc9c3babcd08bab65105489621102945",
+    "scripts/lc_evidence/region_compare.py": "500c923e536a2eebf1d4033be7279dc5fee5fa351a62b2b45818a4d26ca3e6bc",
+    "scripts/lc_evidence/region_scope.json": "cd692992495d09f1b8ec2b7a014992e5db58a04b450ad4023e215413ee02f0ae",
+    "scripts/lc_evidence/region_policy.py": "05e3818d802771089a83d54c50e3b76744e3b3d60d18210d6543ad47dc35e384",
+    "scripts/lc_evidence/region_paths.py": "399e140494cc42ea7a6a78115a698ab09afd37ad89be26f79b3f2284816eeefd",
+    "scripts/lc_evidence/region_audit.py": "5d181ea469d4366478741a1ce5c324f7d58375daa112df32ee8a5cadc5972226",
+    "docs/validation/lc_evidence_scale_cost_20261219.json": "3cf359307feb31650868034eade89b5fb9d711e68ac25349acf54b8a93b3e0db",
+    "docs/validation/lc_evidence_region_20261219.json": "a854c01e8f4805390c9e5cdff1b9f6ff5cb97aaa59e799054af39420a8ec2a22",
+    "scripts/lc_evidence/scale_paths.py": "e16763fd6240e4c7be7e8903084ed3461e85ebbe62a52112348d0d98f2785034",
+    "docs/validation/lc_evidence_scale_paths_20261219.json": "94cf7f88c6ffa7cdd751c693035e2fc1c23e0c75738a5561634b2effea427b3f",
+    "scripts/lc_evidence/price_output_scope.json": "5a5cbc00daac8eba8d3e6b12ecfab04bf2566342fd2e210a87eec2480bb0a2fa",
+    "scripts/lc_evidence/price_output.py": "b2801e275c2e17d0033ad191ec61c790001be6a5334f2e0af2ce510ed5663e39",
+    "docs/validation/lc_evidence_price_output_20261219.json": "c226ffdcd5fb5bd0d311648b0388cc6e94c32002c0dcace3d02d23abe06b9be0",
+    "scripts/lc_evidence/region_states_scope.json": "38ce29b02a638d21b33c497a70f9bcb1da3bb4305de4b106edbb01a8c35faedd",
+    "scripts/lc_evidence/region_states.py": "c0181a5dc45918bc0702d89a89e79fccb0d7e985bd0ef7c8c77fa56535d9bfb2",
+    "scripts/lc_evidence/region_effects.py": "d49a937b9ef2c3b9ad706f6830937c94f885f241d13bc7c2a68dea83a320f986",
+    "docs/validation/lc_evidence_region_effects_20261219.json": "0a73095db03cc57a67c3bf7c83107575ca30d53d2daf60a7c3bc6db85e91610d",
+    "docs/validation/lc_evidence_region_states_20261219.json": "8f5676d0098afdfb59f380e95958af68dd05179f6c9d409447b2ff686c1c17a1",
+    "scripts/lc_evidence/region_comparison.py": "50dbfea023966dfd657a1486e7ce77287572a26da865bbb23ff10ba224c46afe",
+    "docs/validation/lc_evidence_region_comparison_20261219.json": "c3805e67cbbd53708191f2d39bdaf4c0c258f90d0e846e123d04f8594f159d9f",
+    "scripts/lc_evidence/pq_scope.json": "78a0f04aae7ac90133c651d039fe7467671cb6a9dd77501ed976d8e7b68407af",
+    "scripts/lc_evidence/pq_replay.py": "3db020384fe020f0338c5f6801e1263a860c28c4c86cbb21bf68b030e81ce07b",
+    "scripts/lc_evidence/pq_grid.json": "3afdb71587d9cd6273e8fd33e4b3b2c67f4113b9b3a2e951fa420a95b32b7ff3",
+    "scripts/lc_evidence/pq_grid.py": "e713da1e70a2849bb8f4ad1b2cca6a2ac7cf753b355b654f444496ea4b0fc205",
+    "docs/validation/lc_evidence_pq_grid_20261219.json": "efb1c93d2e2e89eb8ed40f5c3c0857fae5ec2f2b722f256a10741a2105903bf7",
+    "scripts/lc_evidence/lead_test_scope.json": "7d51df8539c160ff459f3c827632ad2f66ae51bcca104b95fae1d0e3640c7d6e",
+    "scripts/lc_evidence/lead_test_solver.py": "7e9f6d4df884194b614a1814ffc2300d59c46f24823083adb5c9944d70dd441b",
+    "scripts/lc_evidence/pq_routes.py": "ea586a99aa20ff1e967ae12ec88207906e015bb7b55f8b7dbd5cbcb44ae7de5f",
+    "docs/validation/lc_evidence_pq_routes_20261219.json": "a4719b2f90ea096e6c2997b09c91c2dcee75268ab82424b79930d0482e6d4028",
+    "scripts/lc_evidence/pq_lag.json": "44cf7810438065b4234defec5aab1a71c7875b385b62319007dc56e72200ad7b",
+    "scripts/lc_evidence/pq_lag.py": "7f6e9b97dfd6370945d5f324503f7152386d55eda2f9c6d8e9e04c4bf3773e7d",
+    "docs/validation/lc_evidence_pq_lag_20261219.json": "273abbbc48d4289808a9f58af6f306cc9d73266bbc56c540949d56350e36502b",
+    "scripts/lc_evidence/price_sample_scope.json": "64d8d43475028c3ac6d83ca1a040c4c4cd6fa6a6c18b972e6a8fe21bd20f90ea",
+    "scripts/lc_evidence/price_sample.py": "42725e687dde964e7341872a77330e8b315d4de07f5d107d439532b8c499aa3a",
+    "docs/validation/lc_evidence_price_sample_20261219.json": "b353d13584338ac40229ec9e2c86f1033a83b5f796116d67b765e332947724be",
+    "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+    "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+    "scripts/lc_evidence/rates.py": "4812ce1d738d92094e5c56677a58e2568cf1cf056a644e88f8368da3c7456771",
+    "scripts/lc_evidence/price_window_scope.json": "25782ea1e0482eb9037d072b9d56252f6e99bbd31b2a6a0304eef95f8f0e911f",
+    "scripts/lc_evidence/price_window.py": "da5a8c42161483edb5e7757c38e76642ce7087949a8ce73128207a894415d3f2",
+    "docs/validation/lc_evidence_price_window_20261219.json": "5a1e51b1d1b09861e806c2d2821a3352e52af6895bbbeb11a34f31c46753d785",
+    "scripts/lc_evidence/settle_test.py": "8fd6699385cdca07c3dec00609dcce658335d9608d6281e52124127bfd93a711",
+    "scripts/lc_evidence/settle_test_scope.json": "93514f592621946c671c3e4bd3b83e3f009bdba004e36e2b1da645bf52d6bce2",
+    "docs/validation/lc_evidence_supplement_20261217.json": "272953ff62c4988eb75745ac31704ffe6800d89c5714d0b9a80ff253bf5f218c",
+    "references/core_panel_verification_20261210.json": "a827e69fb2d216a0d72a833666277b8d8f499b24ad42f1f715918e4547218971",
+    "references/lc_phase1_gfex_extra_20261216.json": "01b0c7e9d07f77deaf81abb03eba3821a70ce561a667ba6a2b01d691154e8da1",
+    "scripts/lc_evidence/contract_audit.py": "4a2e2b005eeae7c5e6c74447b198be98c3975074b0cc45f17a42f09ec7d746bd",
+    "scripts/verify_core_workbooks.py": "1abc09e837b5d2b055da94034a707bc911f53a0910551148d4515aa7397fab21",
+    "docs/validation/lc_evidence_settle_test_20261219.json": "c6c621905ad5af0c3a5ea6dedad7a57b234ff78f77bf8ab2ebfe28d6bfe1a5e6",
+    "scripts/lc_evidence/lead_test_measure.py": "d4f3cc3a3c0375950dd121390905858a46e20b3975d70044187274547c7bc973",
+    "scripts/lc_evidence/lead_test_extra_scope.json": "c2dc6e4e6dada95c0fd211d22f17798b6578e34b21ac83350edbc082d62c27bb",
+    "scripts/lc_evidence/lead_test_bounds.py": "80109f49f4ddd45ed1bfe80727559ee85fd6185691c3d0c1ed41c3a1d01a7571",
+    "docs/validation/lc_evidence_lead_test_20261219.json": "37669c35c12c4c5e6708832abb5040397253c66d0b5995727746eb663555df80",
+    "scripts/lc_evidence/lead_test_paths.py": "c89d00e73d37cac9574544ec633e7914af6b700d32c8c44ba93d83105ffcf72d",
+    "docs/validation/lc_evidence_lead_test_paths_20261219.json": "f4fe26be93aeda7d67b07554a501633ac014572fc12e865282a21ab533ba4827",
+    "scripts/lc_evidence/price_masks.py": "bb6d0e88b4ed7f88a6ec20c7bcbb822cd31a56e52c9a63a6a623ff7346d7783b",
+    "docs/validation/lc_evidence_price_masks_20261219.json": "08c1e886c7722cdec0de58390f52b329d9b3d8d7e9a86efa65d17b4e4026ae73",
+    "scripts/lc_evidence/price_clock_scope.json": "04353a96ed1dd62be977a6f4623944199d2c80ba10367cf05a00ad030c301ca0",
+    "scripts/lc_evidence/price_clock.py": "027e767ba51720a4541900dfcb8a8923a47fb54d720269778f3c89b2bd34ea8e",
+    "docs/validation/lc_evidence_price_clock_20261219.json": "4a770fac579b1b6137267a30915b9a3372069e391158ae3d53ae42c4ea7bdfd2",
+    "scripts/lc_evidence/lead_test_clock_scope.json": "c5829aee454361a8ec05c7816ce3350355542584a00f3f8499bdabe2a3b8baa0",
+    "scripts/lc_evidence/lead_test_clock.py": "bde94b27f948ac810c6139e50d60ccb70ef7927ce0cfa57ac7c5672502dc6f21",
+    "docs/validation/lc_evidence_lead_test_clock_20261219.json": "5f9d2d76242dac8435b552f7cd794044a90bd58e127fa25f2f0432168588360a",
+    "scripts/lc_evidence/lead_test_windows_scope.json": "eb83fe24375732bafe15b4a84fb4534c89f4e8e27d367c02f49da45489902f4c",
+    "scripts/lc_evidence/lead_test_windows.py": "5c55b46565cdb67d12d2e288d480a925a78b031eb7579c3e3bd66eb884c6d503",
+    "docs/validation/lc_evidence_lead_test_windows_20261219.json": "fbba044c72fd95e65a787a6de87b51f4983a0fe908cf8d445fc2d6deecf3f934",
+    "scripts/lc_evidence/early_output_provenance.py": "204c4609b50d1d1aa77dbb2fca847f9ce3cb0b7bbcb2a2b22d4a63b4d24fada1",
+    "scripts/lc_evidence/early_output_sources.json": "9ecaf4059c17f64cc351f59ab309d76b72c05aa2c6c8aa85344a69bfa4b906cb",
+    "scripts/lc_evidence/early_output_download.py": "b72df41e682d9b265277fcf43d738ea51dc059f42e721f31a22e5f011838205c",
+    "scripts/lc_evidence/early_output_scope.json": "4fc5d0637e80e2ff19d1ecb4865fa5e73c41e18477e4d5f03bae0b7d2aab562d",
+    "scripts/lc_evidence/early_output_more_scope.json": "769a6545666891947376dd51d79ef927fa26dbd2c7ae6729fbb0676a04343a08",
+    "scripts/lc_evidence/early_output_annual_scope.json": "a2a045935345e7a77303ca2b35dc7ace80b913659942638935ad678fdf1055f1",
+    "scripts/lc_evidence/early_output.py": "579a5f5d065428eec98c533f2c9186492dcb89401f52884c49dc78dd667fa859",
+    "docs/validation/lc_evidence_early_output_20261220.json": "39f52d31846dce0adc7a9e4f713219619bc54fef528535563037dc15be1ff0dc",
+    "docs/validation/lc_evidence_early_check_20261220.json": "052d8f67c44feafa5555afb760b8b20cea43410e16826370c6b782b204655dce",
+    "scripts/lc_evidence/open_stock_scope.json": "b0e0baacb1c60ed4d64f9a7143d06ad8650a03245859073aee7784c87da15ae9",
+    "scripts/lc_evidence/open_stock_solver.py": "4a2ba1c8b9859fdb1c1a7634d56f49defe7799497a724c2f566109cb40c60321",
+    "scripts/lc_evidence/open_stock_depth_scope.json": "8045fa9b7605e8d0db0ebc53001953ab87b5b19a368021cc05042d4ce0eaf98d",
+    "scripts/lc_evidence/open_stock_depth.py": "8270681f3a4d8f43222ff56f389de3b2d6aec9b26d37ee7cccee038e811fc5ec",
+    "scripts/lc_evidence/open_stock.py": "cf4fdc84e8f88be4616c10d5bd91a755a7af86033330e81699f356474c009383",
+    "docs/validation/lc_evidence_open_stock_20261219.json": "b65d7e5681c2c4204d0fb8f0bbaaad07d15f69b4dae9e76d2eb7baeb34d584de",
+    "scripts/lc_evidence/depth_solve_scope.json": "9536a7d2cd2aa87b15458c0849e4dfe2c3c71f4c813c57264fa2a39ec571f4cb",
+    "scripts/lc_evidence/depth_solve.py": "8603a14f484ba5d1231c1810fc7f54ee6564b3dc45dafce5128148f9511f84d6",
+    "scripts/lc_evidence/carry_choice_scope.json": "8dfdf06b96ed9bc3a783d781256a9aef9b1f2409e8bf44b52a832ecb32b24595",
+    "scripts/lc_evidence/carry_choice.py": "927219ee490bc0139e76cf7f71c3d7219749c76ea5ef50116071cec107545376",
+    "scripts/lc_evidence/carry_tree_scope.json": "22a64c504c72f89108f18016ff061c1bc5b9307ab99199a6a16622b67902e4bb",
+    "scripts/lc_evidence/carry_tree.py": "0f9afb5025c5da2c01a96607e024d2e954956522d1d4d42e6d6deb393a251975",
+    "scripts/lc_evidence/carry_choice_check.py": "4f0af96cf392aa4fa89dd6ddafc0cc85c90f7df3a451a544f243b5a3d3c5c553",
+    "scripts/lc_evidence/carry_tree_check.py": "ca78307ca95791216ffadfe7c8db2c77b0aeba1146d35a351428a5dda78edc40",
+    "scripts/lc_evidence/release_scope.json": "aaefc7d5a9cccd28ad51de42c4e525a7f93d787dc51bc1196e2477485c1c1933",
+    "scripts/lc_evidence/release_paths.py": "dd39304fd8890ecae4b8199454c0b50940cc28d07c0e57abfa317c96775405c8",
+    "scripts/lc_evidence/carry_suffix_scope.json": "7dfc7da2f8c07207839415a3182e4ba5b30a220898fcbad13a2bf7753ff52429",
+    "scripts/lc_evidence/carry_suffix.py": "12b39205c2311a3732645a53a1606a30f78d95ba24768092bcb632fc573fd85b",
+    "scripts/lc_evidence/depth_solve_audit.py": "a10178972426f5e30e27d80de7df2cf4a556dd8cde4a5039a6141008bf952a67",
+    "scripts/lc_evidence/depth_solve_witness_scope.json": "4efeb584e2bee28363f2e743d8dcf7d7505c4401efd2681bb4488c19f9c697ba",
+    "scripts/lc_evidence/depth_solve_witness.py": "ad35756d6082e1590aeb8722c2ae0110593a8ced1ffda38350f752b41ad3d45b",
+    "scripts/lc_evidence/depth_solve_cross.py": "953ac87a26f5843d12705e7700d106eaaf180acede3337f75b7d0b6aeb45bfb8",
+    "scripts/lc_evidence/depth_solve_report.py": "c6bf2c54157244986a9fa172991adf09fe0af66309b07e50a3ccee1e25d81193",
+    "docs/validation/lc_evidence_depth_solve_20261220.json": "db34938948373d8a07ccad6fd4090ff1d9a36035dce522eb6fca7cb53ddf4431",
+    "scripts/lc_evidence/carry_signs.py": "e349eece473c12a71851f5f58f53eb806aad8be26f050d7de4dd4849d26c11d2",
+    "scripts/lc_evidence/carry_summary.py": "3c1b2da5332a0fd8d57216aaa7da792e407b20ce752dd776678deb18ffaf25e5",
+    "docs/validation/lc_evidence_carry_choice_20261220.json": "eb247650c15ae2017093291bb8dfa74304461faaa2cc054f4d404ece1d713ecb",
+    "scripts/lc_evidence/release_influence_scope.json": "86ae22ab723e569d283aeb45ffb2e8ea07e33b338b004fb18e14be57bdd48b20",
+    "scripts/lc_evidence/release_influence.py": "7cb31c484ead9e86e33ca400ea9876cc50faedaa96ab80cb4796b842981cc54c",
+    "docs/validation/lc_evidence_influence_20261220.json": "186503ca313e8a97e60f6c3ba294655728e92d47e8ced84d3105e39990e0afc3",
+    "scripts/lc_evidence/release_count.py": "c1056e441fe8dbffc77d1547718941ecafc8c5a5d12c9e40a5e59326abd1b4be",
+    "docs/validation/lc_evidence_influence_count_20261220.json": "f76cea38a06b155885066da907fd7ea98441a8740439bdb60547673bcb4623e9",
+    "scripts/lc_evidence/carry_screen.py": "75945592ca1cc3551b9469aac677086cf42fef77591596558443a7aba54a7479",
+    "scripts/lc_evidence/release_audit.py": "9969e521aa0a01d23d80926b5877875b3b59f47e27c0ce35f6c03c94e15394dc",
+    "scripts/lc_evidence/carry_suffix_check.py": "515333e588c0418134f53a0f4e7fe91b0d742d4c879b8b57e4d2eac8a27bdee0",
+    "docs/validation/lc_evidence_carry_suffix_20261220.json": "32270ac6f3d85773c73c1d2b7093936cc8aebe7e734d0fe5d26adda6eab48f7a",
+    "scripts/lc_evidence/transition_split_scope.json": "108a617f92dc478fae9410bb382afa6938fe62b6c26dbe3b05ecc197dd493edf",
+    "scripts/lc_evidence/transition_split.py": "546404d9a635e4a6b62617b1f2c55a56f770a75b0e90e67dc273b1de01a32a02",
+    "docs/validation/lc_evidence_transition_split_20261220.json": "070902afe454bcebf15e706880e6e6d79f2f8ec89705fa5342704690ae26c3b4",
+    "docs/validation/lc_evidence_calendar_split_20261220.json": "9f610c0e67a8614eae321e2032931e502661600e34c582ce7edc8a6ee25779a0",
+    "scripts/lc_evidence/outlook_clock_scope.json": "41c0ca331126336f68f0b3cb91c89cd450d15c74b652fcd0978b8bea4ba30af0",
+    "scripts/lc_evidence/outlook_clock.py": "ca604827f8572c4abfdb1e2a69a8cb0d3b531891d001fa9bcc7e915ddd128575",
+    "docs/validation/lc_evidence_outlook_clock_20261220.json": "8619ae62258020ca211e50bb8bf3f0605b7882a62326507428fa28f3568e0f7b",
+    "scripts/lc_evidence/outlook_endpoints_scope.json": "1ef847503bb76237858619a77ae224b79327d33a16be01afaee3fd5a62ba8e8d",
+    "docs/validation/lc_evidence_outlook_endpoints_20261220.json": "b842135be8ea6dd0746775fa00693fd34d1b0cf5edfb3432ad314578421dc0e9",
+    "scripts/lc_evidence/outlook_levels_scope.json": "6424f019b07488970a1ab2da00fbd471feb91fa9d0e881fc0c30c8e13e2e73fe",
+    "scripts/lc_evidence/outlook_levels.py": "ffec2883bc2a9ee4faaaa6d23669b6c473febbf995853a3c0d8148819b13128e",
+    "docs/validation/lc_evidence_plan_vintages_20261220.json": "4411050e00eeb57632ababf61ec614e9d95eae055714359398d4b9423673002a",
+    "docs/validation/lc_evidence_outlook_levels_20261220.json": "d958c21a18af7b822371b083afd915dc5b8d259f2e57dd6d14498bc5bf9e17f9",
+    "docs/validation/lc_evidence_plant_coverage_20261220.json": "031927ae1851b5d5d26bc54e64bf0c0411171d095b9cff64636a9d41d3514032",
+    "scripts/lc_evidence/plan_error.py": "f9f917f4770902d823cd50f0cc320c36cb0aba1b463e9f94769ae69f4d2d47bb",
+    "docs/validation/lc_evidence_plan_error_20261224.json": "bd034ba639e1bebc3b1df291fce479180aea3871520769a8dacef67ad3b15be3",
+    "scripts/lc_evidence/weekly_link_scope.json": "430f9a79e5b668a9010f4955c3831bfd712e948adb01b3c2e0c08e6a1da7d65b",
+    "references/lc_phase1_intake_20261216.json": "17387930cce7edf71d30909aff74b46881ed09098ca4d7e74dfd7f51fe5bf120",
+    "scripts/lc_phase1/intake.py": "fc2a6cc332e846eb5ff43da51885413d2c6b21cb3e1d74ea69026c83c3729e37",
+    "scripts/lc_phase1/inputs.py": "ffb8da82912d7ef1b05b8736b3d4f46d414748d3e84e5be8e218dfdd7e160280",
+    "scripts/lc_evidence/weekly_link_inputs.py": "0e4e1eb014a3fef379572e25c29b5886079174291f991dc4334ca100345b56d9",
+    "scripts/lc_evidence/week_dispatch.py": "c5d984bf94caa6302caca67238e1de60d37282e84c0d8dded8830547d22eb8a9"
+  },
+  "estimation": false,
+  "local_sha256": {
+    "weeks.csv": "3bdb775aebe0321a551101e6fdff4b5158aaa605a2092ac4d9fc6fbf3f8581c3"
+  }
+}

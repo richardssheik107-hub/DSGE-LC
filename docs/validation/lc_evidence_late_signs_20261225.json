@@ -1,0 +1,932 @@
+{
+  "plan": {
+    "reference": [
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08"
+    ],
+    "evaluation": [
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02"
+    ],
+    "measures": [
+      "pq",
+      "pi",
+      "pb",
+      "qi",
+      "qb",
+      "ib",
+      "partial_ib_pq"
+    ],
+    "session": 10,
+    "quotes": [
+      "close",
+      "settle"
+    ],
+    "stocks": [
+      "smm",
+      "mysteel"
+    ],
+    "windows": 11,
+    "corner_count": 64,
+    "guard": 1e-10,
+    "partial_min": 5,
+    "protocol": "6fdc4a3f007d75ac4ce660dc172ab5cb5e4ace4f02b52360b4c5fb14589a1d81",
+    "scope": "Retrospective five-change comparison. No later prices or outcomes, no estimation."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "docs/validation/lc_evidence_market_joint_20261223.json": "f9ec378acd27df405f3f6202d5a52a280939ec2af0b35a2562a57e942d57ab17",
+    "docs/validation/lc_evidence_late_overlap_20261225.json": "3d0afbd8d4e46dbb5e9de3c3653e9997b7f0b33fb4b781307ad49f6dce7339ae",
+    "scripts/lc_evidence/market_joint.py": "3eed77d1f7a0d3c849a18aeb84b3ec4639ff74e4200ab13c3edd668afcb4f3a5",
+    "scripts/lc_evidence/late_overlap.py": "d7dd12c11a3fa35fe1046377c05277ec1c5465dcc39679f70adbf9634a2477c6",
+    "references/lc_evidence_late_overlap_20261225.json": "eed2558530249b94365cb6d58a98241f8c83b12061924484df2825ad79a79052",
+    "scripts/lc_evidence/late_signs.py": "6bf042b83a5f69b6e7e3929d5657cd4e201b9a69b11202d2be5c060f714aa2ba"
+  },
+  "data": [
+    "40ea417f6ce28249e9504d22255454319b3951f563c133ede77c23a760af7e05",
+    "6cd7eef7c6008836e0a7049f550b888d928caf2527db88a85ca551b2dd48cf24"
+  ],
+  "quotes": {
+    "close": {
+      "smm": {
+        "full": {
+          "pq": 0.20327974501166635,
+          "pi": -0.4991380416656101,
+          "pb": 0.6542362684621968,
+          "qi": 0.23897158091012735,
+          "qb": 0.07979060901852489,
+          "ib": -0.361049667617527,
+          "partial_ib_pq": -0.02606014435891095
+        },
+        "rolling": {
+          "pq": {
+            "n": 11,
+            "positive": 10,
+            "negative": 1,
+            "low": -0.12169250097498278,
+            "high": 0.706917784529654,
+            "lower": -0.12169250097498278,
+            "upper": 0.706917784529654,
+            "plus": 10,
+            "minus": 1,
+            "flat_possible": 0
+          },
+          "pi": {
+            "n": 11,
+            "positive": 2,
+            "negative": 9,
+            "low": -0.9503250591668619,
+            "high": 0.45164767267107486,
+            "lower": -0.9503250591668619,
+            "upper": 0.45164767267107486,
+            "plus": 2,
+            "minus": 9,
+            "flat_possible": 0
+          },
+          "pb": {
+            "n": 11,
+            "positive": 11,
+            "negative": 0,
+            "low": 0.10875121847887359,
+            "high": 0.9877110099660632,
+            "lower": 0.10875121847887359,
+            "upper": 0.9877110099660632,
+            "plus": 11,
+            "minus": 0,
+            "flat_possible": 0
+          },
+          "qi": {
+            "n": 11,
+            "positive": 9,
+            "negative": 2,
+            "low": -0.32066921449734154,
+            "high": 0.5214298289504612,
+            "lower": -0.32066921449734154,
+            "upper": 0.5214298289504612,
+            "plus": 9,
+            "minus": 2,
+            "flat_possible": 0
+          },
+          "qb": {
+            "n": 11,
+            "positive": 6,
+            "negative": 5,
+            "low": -0.45815986029210143,
+            "high": 0.6652931780532249,
+            "lower": -0.45815986029210143,
+            "upper": 0.6652931780532249,
+            "plus": 6,
+            "minus": 5,
+            "flat_possible": 0
+          },
+          "ib": {
+            "n": 11,
+            "positive": 2,
+            "negative": 9,
+            "low": -0.9642891488157391,
+            "high": 0.0966909940166273,
+            "lower": -0.9642891488157391,
+            "upper": 0.0966909940166273,
+            "plus": 2,
+            "minus": 9,
+            "flat_possible": 0
+          },
+          "partial_ib_pq": {
+            "n": 11,
+            "positive": 5,
+            "negative": 6,
+            "low": -0.9919998508643328,
+            "high": 0.9617092836288311,
+            "lower": -0.9919998508643328,
+            "upper": 0.9617092836288311,
+            "plus": 5,
+            "minus": 6,
+            "flat_possible": 0
+          }
+        }
+      },
+      "mysteel": {
+        "full": {
+          "pq": 0.20327974501166635,
+          "pi": -0.344318692087719,
+          "pb": 0.6542362684621968,
+          "qi": -0.22887649333671858,
+          "qb": 0.07979060901852489,
+          "ib": -0.29632023156557646,
+          "partial_ib_pq": -0.11450305723667861
+        },
+        "rolling": {
+          "pq": {
+            "n": 11,
+            "positive": 10,
+            "negative": 1,
+            "low": -0.12169250097498278,
+            "high": 0.706917784529654,
+            "lower": -0.12169250097498278,
+            "upper": 0.706917784529654,
+            "plus": 10,
+            "minus": 1,
+            "flat_possible": 0
+          },
+          "pi": {
+            "n": 11,
+            "positive": 6,
+            "negative": 5,
+            "low": -0.6844114352704387,
+            "high": 0.5904181585432084,
+            "lower": -0.6844114352704387,
+            "upper": 0.5904181585432084,
+            "plus": 6,
+            "minus": 5,
+            "flat_possible": 0
+          },
+          "pb": {
+            "n": 11,
+            "positive": 11,
+            "negative": 0,
+            "low": 0.10875121847887359,
+            "high": 0.9877110099660632,
+            "lower": 0.10875121847887359,
+            "upper": 0.9877110099660632,
+            "plus": 11,
+            "minus": 0,
+            "flat_possible": 0
+          },
+          "qi": {
+            "n": 11,
+            "positive": 2,
+            "negative": 9,
+            "low": -0.841117419064725,
+            "high": 0.756247980694597,
+            "lower": -0.841117419064725,
+            "upper": 0.756247980694597,
+            "plus": 2,
+            "minus": 9,
+            "flat_possible": 0
+          },
+          "qb": {
+            "n": 11,
+            "positive": 6,
+            "negative": 5,
+            "low": -0.45815986029210143,
+            "high": 0.6652931780532249,
+            "lower": -0.45815986029210143,
+            "upper": 0.6652931780532249,
+            "plus": 6,
+            "minus": 5,
+            "flat_possible": 0
+          },
+          "ib": {
+            "n": 11,
+            "positive": 4,
+            "negative": 7,
+            "low": -0.8154472853257398,
+            "high": 0.41259773702406216,
+            "lower": -0.8154472853257398,
+            "upper": 0.41259773702406216,
+            "plus": 4,
+            "minus": 7,
+            "flat_possible": 0
+          },
+          "partial_ib_pq": {
+            "n": 11,
+            "positive": 6,
+            "negative": 5,
+            "low": -0.9912196345498505,
+            "high": 0.9991585590808373,
+            "lower": -0.9912196345498505,
+            "upper": 0.9991585590808373,
+            "plus": 6,
+            "minus": 5,
+            "flat_possible": 0
+          }
+        }
+      },
+      "all": {
+        "pq": {
+          "n": 1,
+          "positive": 1,
+          "negative": 0,
+          "low": 0.34878287793948487,
+          "high": 0.34878287793948487,
+          "lower": 0.34878287793948487,
+          "upper": 0.34878287793948487,
+          "plus": 1,
+          "minus": 0,
+          "flat_possible": 0
+        },
+        "pi": {
+          "n": 1,
+          "positive": 1,
+          "negative": 0,
+          "low": 0.3325955597613424,
+          "high": 0.3325955597613424,
+          "lower": 0.16006866335666098,
+          "upper": 0.4786725563684332,
+          "plus": 1,
+          "minus": 0,
+          "flat_possible": 0
+        },
+        "pb": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.974486335994337,
+          "high": -0.974486335994337,
+          "lower": -0.974486335994337,
+          "upper": -0.974486335994337,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "qi": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.3909451009565095,
+          "high": -0.3909451009565095,
+          "lower": -0.5398319809222443,
+          "upper": -0.25882033944542143,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "qb": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.19268097677443816,
+          "high": -0.19268097677443816,
+          "lower": -0.19268097677443816,
+          "upper": -0.19268097677443816,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "ib": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.4796078556252688,
+          "high": -0.4796078556252688,
+          "lower": -0.6119429193977318,
+          "upper": -0.32390802592018053,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "partial_ib_pq": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.5694981067768095,
+          "high": -0.5694981067768095,
+          "lower": -0.6988108932912841,
+          "upper": -0.42299716556359795,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        }
+      },
+      "drop_pair": {
+        "pq": {
+          "n": 5,
+          "positive": 4,
+          "negative": 1,
+          "low": -0.9682653398942802,
+          "high": 0.8427784638785994,
+          "lower": -0.9682653398942802,
+          "upper": 0.8427784638785994,
+          "plus": 4,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "pi": {
+          "n": 5,
+          "positive": 4,
+          "negative": 1,
+          "low": -0.8544122878336937,
+          "high": 0.6281924812662658,
+          "lower": -0.9414630499860369,
+          "upper": 0.7115962717752669,
+          "plus": 4,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "pb": {
+          "n": 5,
+          "positive": 0,
+          "negative": 5,
+          "low": -0.9930736348204907,
+          "high": -0.9121771625331795,
+          "lower": -0.9930736348204907,
+          "upper": -0.9121771625331795,
+          "plus": 0,
+          "minus": 5,
+          "flat_possible": 0
+        },
+        "qi": {
+          "n": 5,
+          "positive": 0,
+          "negative": 5,
+          "low": -0.5523778053422763,
+          "high": -0.24855536304807166,
+          "lower": -0.6816832739299047,
+          "upper": -0.06009489061524551,
+          "plus": 0,
+          "minus": 5,
+          "flat_possible": 0
+        },
+        "qb": {
+          "n": 5,
+          "positive": 1,
+          "negative": 4,
+          "low": -0.8137654863795388,
+          "high": 0.9141385997585824,
+          "lower": -0.8137654863795388,
+          "upper": 0.9141385997585824,
+          "plus": 1,
+          "minus": 4,
+          "flat_possible": 0
+        },
+        "ib": {
+          "n": 5,
+          "positive": 1,
+          "negative": 4,
+          "low": -0.6874702353218316,
+          "high": 0.8968289284569346,
+          "lower": -0.7636396330628692,
+          "upper": 0.9652550880855085,
+          "plus": 1,
+          "minus": 4,
+          "flat_possible": 0
+        }
+      },
+      "drop_month": {
+        "pq": {
+          "n": 6,
+          "positive": 4,
+          "negative": 2,
+          "low": -0.9682653398942802,
+          "high": 0.8201219790437912,
+          "lower": -0.9682653398942802,
+          "upper": 0.8201219790437912,
+          "plus": 4,
+          "minus": 2,
+          "flat_possible": 0
+        },
+        "pi": {
+          "n": 6,
+          "positive": 4,
+          "negative": 2,
+          "low": -0.9031416656611029,
+          "high": 0.9634668372541811,
+          "lower": -0.974026555823767,
+          "upper": 1.0,
+          "plus": 4,
+          "minus": 2,
+          "flat_possible": 0
+        },
+        "pb": {
+          "n": 6,
+          "positive": 0,
+          "negative": 6,
+          "low": -0.9949437474588333,
+          "high": -0.6535562015820702,
+          "lower": -0.9949437474588333,
+          "upper": -0.6535562015820702,
+          "plus": 0,
+          "minus": 6,
+          "flat_possible": 0
+        },
+        "qi": {
+          "n": 6,
+          "positive": 2,
+          "negative": 4,
+          "low": -0.5523778053422763,
+          "high": 0.7349930592356549,
+          "lower": -0.6816832739299047,
+          "upper": 0.8629132752866221,
+          "plus": 1,
+          "minus": 4,
+          "flat_possible": 0
+        },
+        "qb": {
+          "n": 6,
+          "positive": 2,
+          "negative": 4,
+          "low": -0.8775167188147119,
+          "high": 0.9141385997585824,
+          "lower": -0.8775167188147119,
+          "upper": 0.9141385997585824,
+          "plus": 2,
+          "minus": 4,
+          "flat_possible": 0
+        },
+        "ib": {
+          "n": 6,
+          "positive": 2,
+          "negative": 4,
+          "low": -0.9854942431633311,
+          "high": 0.9152138565385072,
+          "lower": -1.0,
+          "upper": 0.9827440634535816,
+          "plus": 2,
+          "minus": 4,
+          "flat_possible": 0
+        }
+      }
+    },
+    "settle": {
+      "smm": {
+        "full": {
+          "pq": 0.20327974501166635,
+          "pi": -0.4991380416656101,
+          "pb": 0.6517504905646571,
+          "qi": 0.23897158091012735,
+          "qb": 0.11612979429576262,
+          "ib": -0.45175279827944204,
+          "partial_ib_pq": -0.20044049277880563
+        },
+        "rolling": {
+          "pq": {
+            "n": 11,
+            "positive": 10,
+            "negative": 1,
+            "low": -0.12169250097498278,
+            "high": 0.706917784529654,
+            "lower": -0.12169250097498278,
+            "upper": 0.706917784529654,
+            "plus": 10,
+            "minus": 1,
+            "flat_possible": 0
+          },
+          "pi": {
+            "n": 11,
+            "positive": 2,
+            "negative": 9,
+            "low": -0.9503250591668619,
+            "high": 0.45164767267107486,
+            "lower": -0.9503250591668619,
+            "upper": 0.45164767267107486,
+            "plus": 2,
+            "minus": 9,
+            "flat_possible": 0
+          },
+          "pb": {
+            "n": 11,
+            "positive": 11,
+            "negative": 0,
+            "low": 0.16850199787938686,
+            "high": 0.9888694182930156,
+            "lower": 0.16850199787938686,
+            "upper": 0.9888694182930156,
+            "plus": 11,
+            "minus": 0,
+            "flat_possible": 0
+          },
+          "qi": {
+            "n": 11,
+            "positive": 9,
+            "negative": 2,
+            "low": -0.32066921449734154,
+            "high": 0.5214298289504612,
+            "lower": -0.32066921449734154,
+            "upper": 0.5214298289504612,
+            "plus": 9,
+            "minus": 2,
+            "flat_possible": 0
+          },
+          "qb": {
+            "n": 11,
+            "positive": 9,
+            "negative": 2,
+            "low": -0.5413157731621441,
+            "high": 0.7276356103445996,
+            "lower": -0.5413157731621441,
+            "upper": 0.7276356103445996,
+            "plus": 9,
+            "minus": 2,
+            "flat_possible": 0
+          },
+          "ib": {
+            "n": 11,
+            "positive": 0,
+            "negative": 11,
+            "low": -0.9664214253339644,
+            "high": -0.05550848539608956,
+            "lower": -0.9664214253339644,
+            "upper": -0.05550848539608956,
+            "plus": 0,
+            "minus": 11,
+            "flat_possible": 0
+          },
+          "partial_ib_pq": {
+            "n": 11,
+            "positive": 5,
+            "negative": 6,
+            "low": -0.9998078200014292,
+            "high": 0.9937468499295902,
+            "lower": -0.9998078200014292,
+            "upper": 0.9937468499295902,
+            "plus": 5,
+            "minus": 6,
+            "flat_possible": 0
+          }
+        }
+      },
+      "mysteel": {
+        "full": {
+          "pq": 0.20327974501166635,
+          "pi": -0.344318692087719,
+          "pb": 0.6517504905646571,
+          "qi": -0.22887649333671858,
+          "qb": 0.11612979429576262,
+          "ib": -0.2575128461488103,
+          "partial_ib_pq": -0.051077427209358386
+        },
+        "rolling": {
+          "pq": {
+            "n": 11,
+            "positive": 10,
+            "negative": 1,
+            "low": -0.12169250097498278,
+            "high": 0.706917784529654,
+            "lower": -0.12169250097498278,
+            "upper": 0.706917784529654,
+            "plus": 10,
+            "minus": 1,
+            "flat_possible": 0
+          },
+          "pi": {
+            "n": 11,
+            "positive": 6,
+            "negative": 5,
+            "low": -0.6844114352704387,
+            "high": 0.5904181585432084,
+            "lower": -0.6844114352704387,
+            "upper": 0.5904181585432084,
+            "plus": 6,
+            "minus": 5,
+            "flat_possible": 0
+          },
+          "pb": {
+            "n": 11,
+            "positive": 11,
+            "negative": 0,
+            "low": 0.16850199787938686,
+            "high": 0.9888694182930156,
+            "lower": 0.16850199787938686,
+            "upper": 0.9888694182930156,
+            "plus": 11,
+            "minus": 0,
+            "flat_possible": 0
+          },
+          "qi": {
+            "n": 11,
+            "positive": 2,
+            "negative": 9,
+            "low": -0.841117419064725,
+            "high": 0.756247980694597,
+            "lower": -0.841117419064725,
+            "upper": 0.756247980694597,
+            "plus": 2,
+            "minus": 9,
+            "flat_possible": 0
+          },
+          "qb": {
+            "n": 11,
+            "positive": 9,
+            "negative": 2,
+            "low": -0.5413157731621441,
+            "high": 0.7276356103445996,
+            "lower": -0.5413157731621441,
+            "upper": 0.7276356103445996,
+            "plus": 9,
+            "minus": 2,
+            "flat_possible": 0
+          },
+          "ib": {
+            "n": 11,
+            "positive": 5,
+            "negative": 6,
+            "low": -0.8211537670926526,
+            "high": 0.25510899209952254,
+            "lower": -0.8211537670926526,
+            "upper": 0.25510899209952254,
+            "plus": 5,
+            "minus": 6,
+            "flat_possible": 0
+          },
+          "partial_ib_pq": {
+            "n": 11,
+            "positive": 5,
+            "negative": 6,
+            "low": -0.9999967538828577,
+            "high": 0.9829321713105545,
+            "lower": -0.9999967538828577,
+            "upper": 0.9829321713105545,
+            "plus": 5,
+            "minus": 6,
+            "flat_possible": 0
+          }
+        }
+      },
+      "all": {
+        "pq": {
+          "n": 1,
+          "positive": 1,
+          "negative": 0,
+          "low": 0.34878287793948487,
+          "high": 0.34878287793948487,
+          "lower": 0.34878287793948487,
+          "upper": 0.34878287793948487,
+          "plus": 1,
+          "minus": 0,
+          "flat_possible": 0
+        },
+        "pi": {
+          "n": 1,
+          "positive": 1,
+          "negative": 0,
+          "low": 0.3325955597613424,
+          "high": 0.3325955597613424,
+          "lower": 0.16006866335666098,
+          "upper": 0.4786725563684332,
+          "plus": 1,
+          "minus": 0,
+          "flat_possible": 0
+        },
+        "pb": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.8537326303240041,
+          "high": -0.8537326303240041,
+          "lower": -0.8537326303240041,
+          "upper": -0.8537326303240041,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "qi": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.3909451009565095,
+          "high": -0.3909451009565095,
+          "lower": -0.5398319809222443,
+          "upper": -0.25882033944542143,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "qb": {
+          "n": 1,
+          "positive": 1,
+          "negative": 0,
+          "low": 0.11475578418961077,
+          "high": 0.11475578418961077,
+          "lower": 0.11475578418961077,
+          "upper": 0.11475578418961077,
+          "plus": 1,
+          "minus": 0,
+          "flat_possible": 0
+        },
+        "ib": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.7359628852228003,
+          "high": -0.7359628852228003,
+          "lower": -0.831565805301843,
+          "upper": -0.6000488268620214,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "partial_ib_pq": {
+          "n": 1,
+          "positive": 0,
+          "negative": 1,
+          "low": -0.995376161827924,
+          "high": -0.995376161827924,
+          "lower": -1.0,
+          "upper": -0.9653433434810007,
+          "plus": 0,
+          "minus": 1,
+          "flat_possible": 0
+        }
+      },
+      "drop_pair": {
+        "pq": {
+          "n": 5,
+          "positive": 4,
+          "negative": 1,
+          "low": -0.9682653398942802,
+          "high": 0.8427784638785994,
+          "lower": -0.9682653398942802,
+          "upper": 0.8427784638785994,
+          "plus": 4,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "pi": {
+          "n": 5,
+          "positive": 4,
+          "negative": 1,
+          "low": -0.8544122878336937,
+          "high": 0.6281924812662658,
+          "lower": -0.9414630499860369,
+          "upper": 0.7115962717752669,
+          "plus": 4,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "pb": {
+          "n": 5,
+          "positive": 1,
+          "negative": 4,
+          "low": -0.9646237625276752,
+          "high": 0.6571504104752875,
+          "lower": -0.9646237625276752,
+          "upper": 0.6571504104752875,
+          "plus": 1,
+          "minus": 4,
+          "flat_possible": 0
+        },
+        "qi": {
+          "n": 5,
+          "positive": 0,
+          "negative": 5,
+          "low": -0.5523778053422763,
+          "high": -0.24855536304807166,
+          "lower": -0.6816832739299047,
+          "upper": -0.06009489061524551,
+          "plus": 0,
+          "minus": 5,
+          "flat_possible": 0
+        },
+        "qb": {
+          "n": 5,
+          "positive": 4,
+          "negative": 1,
+          "low": -0.019452440626382995,
+          "high": 0.9018570689510222,
+          "lower": -0.019452440626382995,
+          "upper": 0.9018570689510222,
+          "plus": 4,
+          "minus": 1,
+          "flat_possible": 0
+        },
+        "ib": {
+          "n": 5,
+          "positive": 0,
+          "negative": 5,
+          "low": -0.8432437852869923,
+          "high": -0.6818699731392709,
+          "lower": -0.9140953549858317,
+          "upper": -0.492235966558957,
+          "plus": 0,
+          "minus": 5,
+          "flat_possible": 0
+        }
+      },
+      "drop_month": {
+        "pq": {
+          "n": 6,
+          "positive": 4,
+          "negative": 2,
+          "low": -0.9682653398942802,
+          "high": 0.8201219790437912,
+          "lower": -0.9682653398942802,
+          "upper": 0.8201219790437912,
+          "plus": 4,
+          "minus": 2,
+          "flat_possible": 0
+        },
+        "pi": {
+          "n": 6,
+          "positive": 4,
+          "negative": 2,
+          "low": -0.9031416656611029,
+          "high": 0.9634668372541811,
+          "lower": -0.974026555823767,
+          "upper": 1.0,
+          "plus": 4,
+          "minus": 2,
+          "flat_possible": 0
+        },
+        "pb": {
+          "n": 6,
+          "positive": 2,
+          "negative": 4,
+          "low": -0.9646237625276752,
+          "high": 0.7833574286205065,
+          "lower": -0.9646237625276752,
+          "upper": 0.7833574286205065,
+          "plus": 2,
+          "minus": 4,
+          "flat_possible": 0
+        },
+        "qi": {
+          "n": 6,
+          "positive": 2,
+          "negative": 4,
+          "low": -0.5523778053422763,
+          "high": 0.7349930592356549,
+          "lower": -0.6816832739299047,
+          "upper": 0.8629132752866221,
+          "plus": 1,
+          "minus": 4,
+          "flat_possible": 0
+        },
+        "qb": {
+          "n": 6,
+          "positive": 4,
+          "negative": 2,
+          "low": -0.1570270679624302,
+          "high": 0.998104854415501,
+          "lower": -0.1570270679624302,
+          "upper": 0.998104854415501,
+          "plus": 4,
+          "minus": 2,
+          "flat_possible": 0
+        },
+        "ib": {
+          "n": 6,
+          "positive": 0,
+          "negative": 6,
+          "low": -0.999943427405828,
+          "high": -0.3665458047238399,
+          "lower": -1.0,
+          "upper": -0.1418236203072439,
+          "plus": 0,
+          "minus": 6,
+          "flat_possible": 0
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "profiles.csv": "b02a3bb2548718dc1b9f9ef8c5627033ae0b305235d2eeba272a22df87920e34"
+  }
+}

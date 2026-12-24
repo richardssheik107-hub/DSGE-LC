@@ -1,0 +1,55 @@
+{
+  "section": 236,
+  "design": "Availability audit fixed after looking at filenames and raw calendar coverage, before comparing the new tail. Historical overlap only. No model re-selection, coefficient fit or forecast exercise.",
+  "overlap": [
+    "2024-05",
+    "2025-09"
+  ],
+  "bridge": "On common daily trading dates also compare the supplier extract with the original daily P for 2023-07-21 to 2025-09-30. Record every discrepancy. Do not chain two providers.",
+  "reference": "2025-09",
+  "extension": [
+    "2025-10",
+    "2026-02"
+  ],
+  "reserved_from": "2026-03-01",
+  "hold_rule": "Do not compute or export values or changes at or after the reserved date. Inspect only calendar support. Expiries crossing it stay unresolved. Prior sources can contain later information.",
+  "spot": {
+    "vendor": "Dongwu, SMM battery-grade carbonate column",
+    "filename": "【东吴电新数据库】锂电池材料价格周报-20260612.xlsx",
+    "sha256": "5dfd059c9224cf735bef5a4b544b43c560a756220fbf7ddaf42a17a4d38966a2",
+    "sheet": "锂",
+    "date": "A",
+    "column": "F",
+    "header_row": 3,
+    "header": "SMM电池级碳酸锂",
+    "scale": 10000,
+    "units": "CNY per tonne after applying scale; check against previous SMM prices. Entries on nontrading weekdays cannot create quotes."
+  },
+  "futures": {
+    "source": "references/lc_phase1_gfex_extra_20261216.json",
+    "time": "10th distinct trading day in monthly union of 33 LC contracts; check the current delivery month, next month and expiry date. Match F and spot by day.",
+    "contract": "Following calendar delivery month only. Close primary, settlement secondary, keep discrepancies. No continuous series or interpolation.",
+    "maturity": "Day 10 of next month on union calendar, with observed last bar of this contract checked separately. No future realization crossing the reserve boundary.",
+    "unit": "CNY per tonne",
+    "frequency": "daily"
+  },
+  "production": {
+    "source": "TH2603.pdf",
+    "date": "2026-03-12",
+    "pages": [
+      14,
+      15
+    ],
+    "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260313084030_8507.pdf",
+    "sha256": "37a4b064f8f347339537f6660580a3e2e1c8ba909b1009ffc05dd54da758246f",
+    "unit": "tonnes",
+    "frequency": "monthly",
+    "chain": "Sum of spodumene, mica and brine only. Validate all four overlapping months back to 2025-06 against section 192. Retrospective vintage already used in physical bounds."
+  },
+  "inventory": {
+    "rule": "SMM final weekly smelter observation of month as in 207. Separate Mysteel monthly plant survey. Partial months, warehouse warrants, industry totals and changes of ownership coverage are excluded.",
+    "unit": "tonnes",
+    "frequency": "monthly observation of weekly or monthly survey"
+  },
+  "normalization": "Monthly CPI chained from published MoM, base 2020-01. Ex post, including basket break. P and F on one day. Output and inventory referenced to production month. No ex ante information claim."
+}

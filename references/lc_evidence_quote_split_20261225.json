@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "registered_local": "2026-12-24T23:15:00+08:00",
+  "reason": "Follow-up after inspecting the sign discrepancy in section 239 through 2026-02. Later price values not yet used by this comparison. No tuning, no forward claim.",
+  "anchors": [
+    "2024-05",
+    "2026-06"
+  ],
+  "last_spot": "2026-06-12",
+  "dates": [
+    10,
+    5,
+    15
+  ],
+  "primary": 10,
+  "windows": {
+    "reference": [
+      "2024-06",
+      "2025-08"
+    ],
+    "bridge": [
+      "2025-09",
+      "2025-09"
+    ],
+    "discovery": [
+      "2025-10",
+      "2026-02"
+    ],
+    "hold": [
+      "2026-03",
+      "2026-06"
+    ]
+  },
+  "spot": "Same battery-grade SMM column and calendar as 236 (Dongwu archive) for all dates. CPI real primary. Nominal check.",
+  "futures": [
+    "close",
+    "settlement"
+  ],
+  "contract": "For month t, use next-month LC at this and preceding same ranked trading day. Use current month's LC at preceding ranked trading day only for roll.",
+  "identity": "b = old_b + calendar_roll + same_contract_real_return - real_spot_growth, where b=log(F/P).",
+  "metrics": [
+    "correlation growth and b",
+    "beta b on spot growth",
+    "beta prior b",
+    "beta calendar roll",
+    "beta same contract growth",
+    "beta denominator (-1)",
+    "sd ratio same contract/spot",
+    "delete each change",
+    "remove shared raw month without stitching"
+  ],
+  "direction": "Check whether negative association in 2025-10 to 2026-02 continues and same-contract repricing is below one-for-one. Use the identical rule for close and settlement. Also check Nov 2025 to Jan 2026 influence by removal rather than selection.",
+  "support": "Use every jointly observed contiguous pair, log omitted anchors and reasons, require at least 3 changes for correlation or slope. Do not fill missing dates. Keep short windows descriptive. No use in policy selection.",
+  "display": "Aggregates only; no quotes, no raw rows, no attributed shocks or premium interpretation."
+}

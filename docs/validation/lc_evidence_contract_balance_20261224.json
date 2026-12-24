@@ -1,0 +1,562 @@
+{
+  "plan": {
+    "months": [
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "company": "山西东拓",
+    "product": "电池级碳酸锂",
+    "unit": "t",
+    "sequence": [
+      "Nov B1",
+      "Nov others",
+      "Dec B1 old",
+      "Dec others old",
+      "Dec B1 new",
+      "Dec others new",
+      "Dec B1 outside",
+      "Dec others outside"
+    ],
+    "local": "Dates belong to the sales documents. No gate tickets, no confirmed revisions.",
+    "scenario": "Month of signed supply treated as due month. No November pre-delivery. December outside orders allowed only in separate sensitivity.",
+    "boundaries": "Daily capacities are a scenario ceiling. Monthly receipts bound credited delivery, not on-site stocks or a legal arrears balance."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_inventory_title_20261220.json": "48cba15be66361ad2168714a975025f5ee4fcda776415be673a454386729bd13",
+    "scripts/lc_evidence/inventory_title.py": "48f72e6f52d198de58cceecbe293e3d90e2871a498796925048d461efdcbe4c1",
+    "references/lc_evidence_tolling_20261220.json": "ef001c647ebba46071f3f6cea477afb20ae9fbb9001f3cf8db50b681f18512f2",
+    "scripts/lc_evidence/tolling.py": "ce41016bb1298abbd81501fc0b52c9b3f373fae6dc5d62fc92471bf15eeb3fa5",
+    "docs/validation/lc_evidence_inventory_title_20261220.json": "c36b309f2f85c2fff3f4f1f678fed94a77aaa8056524b2e45ad45db734f82ad5",
+    "references/lc_evidence_contract_balance_20261224.json": "6efff57f9fa9ce54b07bb33b926cd4b1246bf94285237f768a14cbb1202af382",
+    "scripts/lc_evidence/contract_balance.py": "0d05130e79b3572e70fb94fd1bce6837e1b8324eaa32ffb2d2f46855750c448c"
+  },
+  "checked": {
+    "sxd": "f406fd2e9e33bb38e7281deadb81553ec37caa225b27c991caa14881fae28c7b",
+    "djextra": "a927fc3b9011c414677db1511d15f31fe9d10b6fc2c10d03ad47de47f4c52a04",
+    "djn": "8a635706b0c7e256bdaba9f6c38ca5ef64f091be77d64612ef840b069295aa0d",
+    "dj3q": "f786d5466b04fb44c79ebabe72c0ed63a1fd9d164f93ba7bd805896e75252595"
+  },
+  "result": {
+    "ledger": {
+      "months": [
+        {
+          "plan_minus_accepted": 0.0,
+          "own_minus_accepted": 38.5,
+          "plan_minus_available": -38.5
+        },
+        {
+          "plan_minus_accepted": 410.0,
+          "own_minus_accepted": 15.5,
+          "plan_minus_available": 394.5
+        },
+        {
+          "plan_minus_accepted": 395.1,
+          "own_minus_accepted": 40.0,
+          "plan_minus_available": 355.1
+        }
+      ],
+      "q1_plan_gap_if_additive": 395.0999999999999,
+      "q1_stock_if_no_other_flows": 60.0
+    },
+    "calendar": [
+      {
+        "month": 10,
+        "n": 1,
+        "customers": [
+          "B6"
+        ],
+        "last_dispatch": "2025-10-28",
+        "last_receipt": "2025-10-30"
+      },
+      {
+        "month": 11,
+        "n": 9,
+        "customers": [
+          "B1",
+          "B2"
+        ],
+        "last_dispatch": "2025-11-19",
+        "last_receipt": "2025-11-20"
+      },
+      {
+        "month": 12,
+        "n": 13,
+        "customers": [
+          "B1",
+          "B3",
+          "B4",
+          "B5",
+          "B7"
+        ],
+        "last_dispatch": "2025-12-26",
+        "last_receipt": "2025-12-26"
+      }
+    ],
+    "daily": {
+      "owned_accepted": 330.0,
+      "total_accepted": 690.0,
+      "own_to_cut": 280.5,
+      "extra_days": 1,
+      "own_gap_at_last_bill": 49.5,
+      "own_gap_at_last_accept": 35.730000000000004,
+      "earliest_with_daily_cap": "2025-11-23",
+      "input_credit": 386.1,
+      "pooled_at_contract_yield": 9.629999999999995,
+      "pooled_at_full_yield": 5.730000000000018,
+      "rounding_floor": {
+        "bill": 49.440000000000005,
+        "receipt": 35.665000000000006,
+        "pooled": 9.069999999999995
+      },
+      "possible_uncovered_october_in_month_total": [
+        49.5,
+        49.629999999999995
+      ],
+      "within_month_new_production": 65.0
+    },
+    "closed": {
+      "priority": false,
+      "extra": 0.0,
+      "bounds": {
+        "nov_credited_dec": [
+          {
+            "value": 14.9,
+            "alloc": [
+              450.0,
+              210.0,
+              0.0,
+              14.9,
+              400.0,
+              170.0,
+              -0.0,
+              0.0
+            ]
+          },
+          {
+            "value": 410.0,
+            "alloc": [
+              450.0,
+              210.0,
+              350.0,
+              60.0,
+              4.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "nov_b1_credited_dec": [
+          {
+            "value": 0.0,
+            "alloc": [
+              450.0,
+              210.0,
+              0.0,
+              60.0,
+              354.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "value": 410.0,
+            "alloc": [
+              390.0,
+              270.0,
+              410.0,
+              -0.0,
+              4.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_nov": [
+          {
+            "value": 390.0,
+            "alloc": [
+              390.0,
+              270.0,
+              14.9,
+              -0.0,
+              400.0,
+              170.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "value": 450.0,
+            "alloc": [
+              450.0,
+              210.0,
+              0.0,
+              60.0,
+              354.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_dec": [
+          {
+            "value": 354.9,
+            "alloc": [
+              450.0,
+              210.0,
+              0.0,
+              60.0,
+              354.9,
+              170.0,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "value": 574.4,
+            "alloc": [
+              450.0,
+              210.0,
+              174.4,
+              0.0,
+              400.0,
+              10.5,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_cumulative": [
+          {
+            "value": 804.9,
+            "alloc": [
+              390.0,
+              270.0,
+              14.9,
+              -0.0,
+              400.0,
+              170.0,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "value": 1024.4,
+            "alloc": [
+              450.0,
+              210.0,
+              174.4,
+              0.0,
+              400.0,
+              10.5,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    "b1_first": {
+      "priority": true,
+      "extra": 0.0,
+      "bounds": {
+        "nov_credited_dec": [
+          {
+            "value": 350.0,
+            "alloc": [
+              450.0,
+              210.0,
+              350.0,
+              0.0,
+              64.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "value": 410.0,
+            "alloc": [
+              390.0,
+              270.0,
+              410.0,
+              -0.0,
+              4.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "nov_b1_credited_dec": [
+          {
+            "value": 350.0,
+            "alloc": [
+              450.0,
+              210.0,
+              350.0,
+              0.0,
+              64.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "value": 410.0,
+            "alloc": [
+              390.0,
+              270.0,
+              410.0,
+              -0.0,
+              4.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_nov": [
+          {
+            "value": 390.0,
+            "alloc": [
+              390.0,
+              270.0,
+              410.0,
+              -0.0,
+              4.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "value": 450.0,
+            "alloc": [
+              450.0,
+              210.0,
+              350.0,
+              0.0,
+              64.9,
+              170.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_dec": [
+          {
+            "value": 354.9,
+            "alloc": [
+              450.0,
+              210.0,
+              350.0,
+              60.0,
+              4.9,
+              170.0,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "value": 574.4,
+            "alloc": [
+              450.0,
+              210.0,
+              350.0,
+              0.0,
+              224.4,
+              10.5,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_cumulative": [
+          {
+            "value": 804.9,
+            "alloc": [
+              390.0,
+              270.0,
+              410.0,
+              -0.0,
+              4.9,
+              170.0,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "value": 1024.4,
+            "alloc": [
+              450.0,
+              210.0,
+              350.0,
+              0.0,
+              224.4,
+              10.5,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    "added_orders": {
+      "priority": false,
+      "extra": 14.9,
+      "bounds": {
+        "nov_credited_dec": [
+          {
+            "value": 0.0,
+            "alloc": [
+              450.0,
+              210.0,
+              0.0,
+              0.0,
+              400.0,
+              170.0,
+              14.9,
+              0.0
+            ]
+          },
+          {
+            "value": 410.0,
+            "alloc": [
+              450.0,
+              210.0,
+              350.0,
+              60.0,
+              174.9,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "nov_b1_credited_dec": [
+          {
+            "value": 0.0,
+            "alloc": [
+              450.0,
+              210.0,
+              0.0,
+              14.9,
+              400.0,
+              170.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "value": 410.0,
+            "alloc": [
+              390.0,
+              270.0,
+              410.0,
+              0.0,
+              164.4,
+              10.5,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_nov": [
+          {
+            "value": 390.0,
+            "alloc": [
+              390.0,
+              270.0,
+              14.9,
+              0.0,
+              400.0,
+              170.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "value": 450.0,
+            "alloc": [
+              450.0,
+              210.0,
+              14.9,
+              0.0,
+              400.0,
+              170.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_dec": [
+          {
+            "value": 340.0,
+            "alloc": [
+              450.0,
+              210.0,
+              0.0,
+              60.0,
+              340.0,
+              170.0,
+              0.0,
+              14.9
+            ]
+          },
+          {
+            "value": 574.4,
+            "alloc": [
+              450.0,
+              210.0,
+              174.4,
+              0.0,
+              400.0,
+              10.5,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "b1_cumulative": [
+          {
+            "value": 790.0,
+            "alloc": [
+              390.0,
+              270.0,
+              0.0,
+              -0.0,
+              400.0,
+              170.0,
+              0.0,
+              14.9
+            ]
+          },
+          {
+            "value": 1024.4,
+            "alloc": [
+              450.0,
+              210.0,
+              174.4,
+              0.0,
+              400.0,
+              10.5,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    "outside_threshold": 14.9
+  },
+  "amendment_observed": false,
+  "gate_times_observed": false,
+  "model_change": false
+}

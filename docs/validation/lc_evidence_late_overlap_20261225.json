@@ -1,0 +1,158 @@
+{
+  "plan": {
+    "section": 236,
+    "design": "Availability audit fixed after looking at filenames and raw calendar coverage, before comparing the new tail. Historical overlap only. No model re-selection, coefficient fit or forecast exercise.",
+    "overlap": [
+      "2024-05",
+      "2025-09"
+    ],
+    "bridge": "On common daily trading dates also compare the supplier extract with the original daily P for 2023-07-21 to 2025-09-30. Record every discrepancy. Do not chain two providers.",
+    "reference": "2025-09",
+    "extension": [
+      "2025-10",
+      "2026-02"
+    ],
+    "reserved_from": "2026-03-01",
+    "hold_rule": "Do not compute or export values or changes at or after the reserved date. Inspect only calendar support. Expiries crossing it stay unresolved. Prior sources can contain later information.",
+    "spot": {
+      "vendor": "Dongwu, SMM battery-grade carbonate column",
+      "filename": "【东吴电新数据库】锂电池材料价格周报-20260612.xlsx",
+      "sha256": "5dfd059c9224cf735bef5a4b544b43c560a756220fbf7ddaf42a17a4d38966a2",
+      "sheet": "锂",
+      "date": "A",
+      "column": "F",
+      "header_row": 3,
+      "header": "SMM电池级碳酸锂",
+      "scale": 10000,
+      "units": "CNY per tonne after applying scale; check against previous SMM prices. Entries on nontrading weekdays cannot create quotes."
+    },
+    "futures": {
+      "source": "references/lc_phase1_gfex_extra_20261216.json",
+      "time": "10th distinct trading day in monthly union of 33 LC contracts; check the current delivery month, next month and expiry date. Match F and spot by day.",
+      "contract": "Following calendar delivery month only. Close primary, settlement secondary, keep discrepancies. No continuous series or interpolation.",
+      "maturity": "Day 10 of next month on union calendar, with observed last bar of this contract checked separately. No future realization crossing the reserve boundary.",
+      "unit": "CNY per tonne",
+      "frequency": "daily"
+    },
+    "production": {
+      "source": "TH2603.pdf",
+      "date": "2026-03-12",
+      "pages": [
+        14,
+        15
+      ],
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260313084030_8507.pdf",
+      "sha256": "37a4b064f8f347339537f6660580a3e2e1c8ba909b1009ffc05dd54da758246f",
+      "unit": "tonnes",
+      "frequency": "monthly",
+      "chain": "Sum of spodumene, mica and brine only. Validate all four overlapping months back to 2025-06 against section 192. Retrospective vintage already used in physical bounds."
+    },
+    "inventory": {
+      "rule": "SMM final weekly smelter observation of month as in 207. Separate Mysteel monthly plant survey. Partial months, warehouse warrants, industry totals and changes of ownership coverage are excluded.",
+      "unit": "tonnes",
+      "frequency": "monthly observation of weekly or monthly survey"
+    },
+    "normalization": "Monthly CPI chained from published MoM, base 2020-01. Ex post, including basket break. P and F on one day. Output and inventory referenced to production month. No ex ante information claim."
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_late_overlap_20261225.json": "eed2558530249b94365cb6d58a98241f8c83b12061924484df2825ad79a79052",
+    "data/derived/nbs_monthly_chain_2020-01_2026-11.csv": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff",
+    "data/public_downloads/nbs_monthly_price_indices.csv": "a90a584482bb0e394dcb91f3089c5f7727c4c65411a2fab6a14f37f76734203b",
+    "references/lc_phase1_gfex_extra_20261216.json": "01b0c7e9d07f77deaf81abb03eba3821a70ce561a667ba6a2b01d691154e8da1",
+    "docs/validation/lc_evidence_plant_coverage_20261220.json": "031927ae1851b5d5d26bc54e64bf0c0411171d095b9cff64636a9d41d3514032",
+    "docs/validation/lc_evidence_contract_target_20261223.json": "36b12b2debf9b0d3774f8b71e80f4251784e659688c58704dd21bbeebbbe496b",
+    "docs/validation/lc_evidence_supply_frontier_20261223.json": "b58241f43b1f85507cc625541e4a4133e45bf23876b713929aaaeb22a09300fd",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "docs/validation/lc_phase1_gfex_extra_20261216.json": "db358f9b673e87cf2b376cb71adb2de862a0eb910dd7962bd84f5999c0d07098",
+    "scripts/lc_evidence/supply_frontier.py": "42262b6c4bb5489c7b67704bd241cce4e033dfd1d60920badd3d6bd7e2de6b24",
+    "scripts/lc_evidence/late_overlap.py": "d7dd12c11a3fa35fe1046377c05277ec1c5465dcc39679f70adbf9634a2477c6"
+  },
+  "schema": [
+    "month",
+    "day",
+    "contract",
+    "spot",
+    "close",
+    "settle",
+    "cpi",
+    "q",
+    "sc",
+    "mica",
+    "salt",
+    "recycle",
+    "stock_smm",
+    "stock_mysteel",
+    "chart_date",
+    "chart_lo",
+    "chart_mid",
+    "chart_hi"
+  ],
+  "quotes": {
+    "bridge": 535,
+    "equal": 526,
+    "missing": 1,
+    "anchor_equal": 17,
+    "added_days": 94,
+    "added_flagged": 0,
+    "maturity_mismatches": [
+      "LC2409",
+      "LC2505",
+      "LC2602"
+    ],
+    "withheld": [
+      "LC2603"
+    ],
+    "raw_files": 33,
+    "d10": [
+      "2025-09-12",
+      "2025-10-22",
+      "2025-11-14",
+      "2025-12-12",
+      "2026-01-16",
+      "2026-02-13"
+    ]
+  },
+  "inventory": {
+    "page": 17,
+    "layers": [
+      "other",
+      "downstream",
+      "smelter"
+    ],
+    "first": "2025-03-20",
+    "last": "2026-02-26",
+    "total": 48,
+    "common": 28,
+    "test": "2025-10-09",
+    "max_error": {
+      "other": 79.20458375464659,
+      "downstream": 156.64914054604014,
+      "smelter": 136.1547017189223
+    },
+    "x_error_days": 0.057918552036337445,
+    "grid_points": 0.12,
+    "covered": 87,
+    "dates": [
+      "2025-09-25",
+      "2025-10-30",
+      "2025-11-27",
+      "2025-12-31",
+      "2026-01-29",
+      "2026-02-26"
+    ],
+    "original_missing": 5,
+    "maximum_half_width": 391.2824334921024
+  },
+  "levels": 6,
+  "output_overlap": 4,
+  "scale_break": "2026-01",
+  "local_sha256": {
+    "levels.csv": "6cd7eef7c6008836e0a7049f550b888d928caf2527db88a85ca551b2dd48cf24",
+    "weekly_interval.csv": "76b75b5a0cd0ea2975ffc61c1cf87a34d99cf4fe0ddf480ff7e8d858186f5d0e",
+    "spot_bridge.csv": "c94ce5e131428d4cf25bc9fbbc2fd1b0b463b274c680318e88f8d969c1cacf27",
+    "quotes.csv": "6dfa99933d8e8781a270ba49f088a0b2db03a9aba252b5d3d04b2006ef336445",
+    "daily_check.csv": "9c0e452d0b4c6153b348dcc36febd595b7a7c43c4d212dc65acc683be2fe8590"
+  }
+}

@@ -1,5 +1,11 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-24 夜间　合同改期与厂库货权
+
+[企业履约](docs/228_lc_contract_balance.md)和[排产预告](docs/229_lc_plan_error.md)分别检查交货日期与实绩。[已完工后迟提](docs/230_lc_pickup_option.md)与[开工前改期](docs/232_lc_call_off_margin.md)的激励不同。[84 对非线性试验](docs/233_lc_call_off_pair.md)中，推迟未制成合同货时可售库存与提前备货方向相反。调库成本决定二者怎样合成为总库存。[反复改期](docs/231_lc_call_off_screen.md)只完成局部筛查，[连续统计口径](docs/235_lc_call_off_weight.md)未解决市场差距。一次性试验通过限于所列状态；新增长路径发现原政策另有超差，暂不确定主模型。
+
+[月底生产和库存](docs/234_lc_week_dispatch.md)与[排产偏差](docs/238_lc_plan_stock_sign.md)给出下一轮生产约束的核对条件。[后五个月观测](docs/236_lc_late_overlap.md)与[同日历对照](docs/239_lc_late_signs.md)表明部分方向对月份敏感，厂库仍缺原表。[同合约价格分解](docs/240_lc_quote_split.md)将期现检查延至 2026 年 6 月第十个交易日，另列观察日改变后的结果。
+
 ## 2026-12-24　厂库、排产与期现定价
 
 [本轮取舍与复核入口](docs/227_lc_stock_decision.md)汇总库存货权、调查发布时间和生产决策对照。[三套库存政策](docs/222_lc_stock_selection.md)从各自确定性锚出发，均通过[独立的 16 条 120 个月历史](docs/226_lc_stock_extension.md)。取消调库成本后，80 对窗口的库存与升贴水关系都更接近实测，价库关系都更远。[排产与实绩](docs/224_lc_stock_schedule.md)显示差距在企业计划阶段已经出现。保留原设作比较，尚未选定主模型。此前高库存开局的失败历史另列。
