@@ -1,5 +1,9 @@
 # DSGE-LC 碳酸锂期现货市场的随机均衡研究
 
+## 2026-12-25　远期误差与期货取价日
+
+[财富外推与重新验证](docs/243_lc_rule_coverage.md)定位了同一条路径上的 18 个超差点。按原经济设定统一改用分式和投影，三批 48 条 120 个月路径通过原条件检查。四项市场关系的联合覆盖仍为 0/240，尚未确定主模型。[报价时点](docs/241_lc_quote_clock_check.md)及[到期日核对](docs/242_lc_expiry_verify.md)显示，次月合约的相关方向对取价日期敏感。
+
 ## 2026-12-24 夜间　合同改期与厂库货权
 
 [企业履约](docs/228_lc_contract_balance.md)和[排产预告](docs/229_lc_plan_error.md)分别检查交货日期与实绩。[已完工后迟提](docs/230_lc_pickup_option.md)与[开工前改期](docs/232_lc_call_off_margin.md)的激励不同。[84 对非线性试验](docs/233_lc_call_off_pair.md)中，推迟未制成合同货时可售库存与提前备货方向相反。调库成本决定二者怎样合成为总库存。[反复改期](docs/231_lc_call_off_screen.md)只完成局部筛查，[连续统计口径](docs/235_lc_call_off_weight.md)未解决市场差距。一次性试验通过限于所列状态；新增长路径发现原政策另有超差，暂不确定主模型。
