@@ -1,0 +1,8 @@
+{
+  "grid": "All states and all signs in the plan_branches census. Reuse primary numerical failures.",
+  "question": "Is the direction of the link between factory stocks and internal plans robust to all fixed reporting proportions for recent versus older commitments?",
+  "measurement": "S=I+a*.25*.75*C/.99+b*.25*.25*C_previous/.99. a,b independently in [0,1], may differ by design, fixed for both signs and over time. Include all four corners. Client and earmarked coverage can be folded into effective fractions within each vintage if the split is proportional.",
+  "innovation": "For each current primitive hold the other three signs fixed and compare + vs -. Compute min/max changes in log S across the four corners, all paired decisions for price, production, commitments, planned production. Count direction agreement evaluated for every feasible share, leave any zero indeterminate.",
+  "joint": "Unnormalized population covariance of log stock growth with log change in next production plan for uniform grid of 160 parents by 16 signs. Compute parent-conditional and pooled covariances. For each centered plan signal multiply by the interval of stock log growth across corners. If the bound straddles zero, repeat on a fixed 16 by 16 subdivision and take the most conservative endpoints across cells. Keep unresolved signs.",
+  "limits": "Model mechanical diagnosis, not projected responses to actual order statements. This experiment holds decision maps and shock probabilities fixed and only changes observation fractions."
+}
