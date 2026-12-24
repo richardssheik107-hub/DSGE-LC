@@ -1,0 +1,11 @@
+{
+  "question": "With one unaltered path, how often is the drop in the survey stock vs schedule relationship as large as observed across adjacent 14 and 10 month panels? Does matching exact publication ages attenuate it?",
+  "windows": "Same 26 consecutive levels per path and start as market_candidates. Two initial levels then 24 consecutive output outcomes split after 14. Preserve earlier values required for stale inventory. No inter-window stitching. Keep all numerical flags.",
+  "versions": [
+    "internal planned output determined in the preceding production period",
+    "conditional arithmetic mean output for next month from the exact 16-branch block"
+  ],
+  "stock": "Free plus half of the rest as main. Repeat both endpoints. Use ordinary inventory growth. For each outcome use the prior month OR the exact vintage age vector from available_stocks stamp. Compare on the same policy and history.",
+  "rule": "Compute the section 264 raw quantities: covariance of lagged percent stock change and consecutive log plan changes divided by the product of the SDs of that same lagged stock growth and log actual output growth. Separate current execution contribution. Use both versions of stock. Empirical change = late minus early. Count early positive and late negative, count differences <= observed difference, additionally combined with two negative execution contributions. Record the intersection for the same historical and published definition pair. Include mean signed difference per regime and early vs late. No independent tests, forecast model, parameter adjustment or joint significance claim.",
+  "note": "After seeing both historic panels and some contemporaneous pooled simulations. Descriptive. The observed plan is an industry survey. Neither the internal plan nor its conditional expectation is a survey observation."
+}
