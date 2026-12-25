@@ -1,0 +1,576 @@
+{
+  "plan": {
+    "scope": "Retrospective physical feed check after 191 and 288. No refit, causal inference, or firm-level estimates.",
+    "range": [
+      "2024-06",
+      "2026-06"
+    ],
+    "timing": [
+      "2025-06",
+      "2026-06"
+    ],
+    "lags": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "q_half_t": 5,
+    "labels": {
+      "sc_t": "Primary carbonate output via spodumene, tonnes, no recycling, section 280",
+      "sc_rate_pct": "TH 4.4 utilization, percent. Check all twenty matched levels in 288.",
+      "conc_t": "TH screened concentrate tonnes, not total tariff mass. Country columns include Australia and Brazil only.",
+      "domestic_sample": "TH sample spodumene mine output, reported tonnes. HC identifies LCE in overlapping examples only. Kept separate.",
+      "hydroxide_supply": "TH lithium hydroxide balance, reported supply column only. No raw material conversion. Market trade columns in this balance are not ore movements.",
+      "smm_physical_t": "2024 concentrate; since Jan 2025 broader spodumene including ore. Never add to TH.",
+      "smm_lce_t": "SMM reported equivalent tonnes, never inferred using a universal conversion rate",
+      "smm_lce_half_t": "Half last printed digit in tonnes, sensitivity only. Jan-Feb 2025 pooled in blocks.csv.",
+      "wet_dry": "No standardized country grade, humidity, recovery, raw ore or CIF assumption.",
+      "igo": "Greenbushes on 100% basis, calendar quarters. Recorded sales, not China shipments. Mined grade is not concentrate grade."
+    },
+    "selection": "Latest available TH issue among archived versions; all variants saved. Restricted to the 25 reference months. Dec 2024 SMM flash checked against YH, conflicting later feature kept separately.",
+    "screen": "No opening ore, no other sources, at most one tonne output per imported LCE. Test prefix balances, allowing earlier excess to carry, and a separate same-month requirement. No pre-window arrivals except the matched lagged shipment. Common monthly ceiling, no assumed yield.",
+    "units": "Physical tonnes, reported carbonate-equivalent tonnes, percentage points and USD per tonne as marked. Private originals and series remain local."
+  },
+  "sources": {
+    "th2505": {
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20250509125839_5960.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:13:52.157957+00:00",
+      "size": 950546,
+      "sha256": "dd45f7d6bfc469c564ef30a04b10e0561d36a9d7c337512a1a921c004aa58ff1",
+      "filename": "th2505.pdf",
+      "issued": "2025-05-08",
+      "pages": [
+        5,
+        7
+      ]
+    },
+    "th2509": {
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20250901160326_6695.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:07:37.602214+00:00",
+      "size": 983131,
+      "sha256": "9478b46f07f3f118add96cd35f65b7dd89d565f8da066c623c631d8f4f7a85e9",
+      "filename": "th2509.pdf",
+      "issued": "2025-09-01",
+      "pages": [
+        5,
+        7,
+        8
+      ]
+    },
+    "th2603": {
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260313084030_8507.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:07:46.617344+00:00",
+      "size": 917083,
+      "sha256": "37a4b064f8f347339537f6660580a3e2e1c8ba909b1009ffc05dd54da758246f",
+      "filename": "th2603.pdf",
+      "issued": "2026-03-12",
+      "pages": [
+        5,
+        7,
+        8
+      ]
+    },
+    "th0723": {
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260724204351_8422.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:02:23.684812+00:00",
+      "size": 828289,
+      "sha256": "70fc23a2810ea3ef34293bab8152c0b3d2d474d2563eeb2d8612d155f2002ffc",
+      "filename": "th0723.pdf",
+      "issued": "2026-07-23",
+      "pages": [
+        5,
+        7,
+        8,
+        14
+      ]
+    },
+    "th0828": {
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260828171716_7499.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:14:00.309406+00:00",
+      "size": 826182,
+      "sha256": "284d0ada9edbbc8577c6308e8a1798364f1f9e9a16d909d5044e0d69277d518e",
+      "filename": "th0828.pdf",
+      "issued": "2026-08-28",
+      "pages": [
+        5,
+        7,
+        8,
+        14
+      ]
+    },
+    "hs25": {
+      "url": "https://www.gov.cn/zhengce/zhengceku/202412/P020241228531750516984.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:03:10.988079+00:00",
+      "size": 353476,
+      "sha256": "1c33ea330329ea0a4803849786d6981fc861db7609b66251b3233da28e75e69c",
+      "filename": "hs25.pdf",
+      "issued": "2024-12",
+      "pages": [
+        4
+      ]
+    },
+    "hsdoc": {
+      "url": "https://www.mofcom.gov.cn/cms_files/filemanager/614537710/attach/202412/b10f575f20cc431686d5dbc7bc452565.pdf?fileName=%E9%99%845+%E8%BF%9B%E5%87%BA%E5%8F%A3%E7%A8%8E%E5%88%99%E7%A8%8E%E7%9B%AE%E8%B0%83%E6%95%B4%E8%A1%A8.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:07:35.919328+00:00",
+      "size": 117553,
+      "sha256": "87ef88995a115d7fb22574883e767788d37a2ca457c61ef2f0abba76a65521da",
+      "filename": "hsdoc.pdf",
+      "issued": "2024-12",
+      "pages": [
+        2
+      ]
+    },
+    "mysteel": {
+      "url": "https://xny.mysteel.com/a/25032016/DF9991593D3ED89C.html",
+      "status": 200,
+      "time": "2026-12-25T01:08:10.723213+00:00",
+      "size": 112404,
+      "sha256": "931949a897baa5f559dc99b27483b623045f5c7292f7ff00b129e27fd79f4990",
+      "filename": "mysteel.html",
+      "issued": "2025-03-20",
+      "pages": []
+    },
+    "hc2505": {
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202506/02/pDfjRIeHnyY0jEtk.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:07:55.285459+00:00",
+      "size": 1883488,
+      "sha256": "25c026707bc41cc0f43acc3ff725e70ca2dfaf13fe352fe1b2f8f77e974f0197",
+      "filename": "hc2505.pdf",
+      "issued": "2025-05-30",
+      "pages": [
+        5
+      ]
+    },
+    "hc2606": {
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202606/05/XbCFV21sMoWFQLnB.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:08:02.283019+00:00",
+      "size": 2752720,
+      "sha256": "0b7e60af911830886313b5491350b80753e9de8c51b5280253127459956d965b",
+      "filename": "hc2606.pdf",
+      "issued": "2026-06-05",
+      "pages": [
+        5,
+        6
+      ]
+    },
+    "yh2412": {
+      "url": "https://www.yhqh.com.cn/upload/cn/file/2025-01/col23/1737450980435.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:07:31.898341+00:00",
+      "size": 3416501,
+      "sha256": "ec216a3714bac6d8886ffdc3e1a02dad42c5235eb000903af4841c4c541b2be4",
+      "filename": "yh2412.pdf",
+      "issued": "2025-01-21",
+      "pages": [
+        9
+      ]
+    },
+    "igo2409": {
+      "url": "https://www.igo.com.au/site/PDF/eaa7c59d-7bf8-4825-bc4b-9c70c5855dce/September2024QuarterlyReport",
+      "status": 200,
+      "time": "2026-12-25T01:11:37.563158+00:00",
+      "size": 312068,
+      "sha256": "f49bce3208e557f2d4479a5a0f7493102f6ed94923d37603b9dd3163e8dac08a",
+      "filename": "igo2409.pdf",
+      "issued": "2024-10-28",
+      "pages": [
+        10
+      ]
+    },
+    "igo25": {
+      "url": "https://www.igo.com.au/site/pdf/06a82086-a2c2-4378-ba0b-8ba571591812/June-2025-Quarterly-Activities-Report.pdf?Platform=ListPage",
+      "status": 200,
+      "time": "2026-12-25T01:10:44.361329+00:00",
+      "size": 390675,
+      "sha256": "36090635e2daf83c91b8f8349bfcd9f343f06487e952e8c3d59746ce83a8261b",
+      "filename": "igo25.pdf",
+      "issued": "2025-07-30",
+      "pages": [
+        4,
+        11
+      ]
+    },
+    "igo26": {
+      "url": "https://igo.com.au/site/PDF/56e0919a-086b-4260-bcdc-7c7b006a0a9a/June2026QuarterlyActivitiesReport",
+      "status": 200,
+      "time": "2026-12-25T01:10:46.903168+00:00",
+      "size": 419302,
+      "sha256": "e9c7b7031d151df07dc6676f4c45ca918cd4245ca548b7f10258131e5311970d",
+      "filename": "igo26.pdf",
+      "issued": "2026-07-28",
+      "pages": [
+        4,
+        14
+      ]
+    },
+    "smm2406": {
+      "url": "https://news.smm.cn/news/102867005",
+      "status": 200,
+      "time": "2026-12-25T01:06:23.385748+00:00",
+      "size": 129393,
+      "sha256": "f719a9773a62b5302adb4593891fb8800342c39342cf7e799d696d22e00300d3",
+      "filename": "smm2406.html",
+      "issued": "2024-07-24",
+      "pages": []
+    },
+    "smm2407": {
+      "url": "https://news.smm.cn/news/102917221",
+      "status": 200,
+      "time": "2026-12-25T01:06:25.512180+00:00",
+      "size": 131215,
+      "sha256": "29bc0b83b4bfeeead03eb6ec6384fdc0d6873072f19763b64c00c2a4480aa6ca",
+      "filename": "smm2407.html",
+      "issued": "2024-08-23",
+      "pages": []
+    },
+    "smm2408": {
+      "url": "https://news.smm.cn/news/102962902",
+      "status": 200,
+      "time": "2026-12-25T01:06:27.530607+00:00",
+      "size": 97892,
+      "sha256": "30a73cbffc560bed1fdb3d18747592267645506e676e6185481f53a64132c3c7",
+      "filename": "smm2408.html",
+      "issued": "2024-09-20",
+      "pages": []
+    },
+    "smm2409": {
+      "url": "https://news.smm.cn/news/103011200",
+      "status": 200,
+      "time": "2026-12-25T01:06:29.529357+00:00",
+      "size": 144149,
+      "sha256": "4effef8e8186921986275e6ac421216d432098efa9736d026b0d2c4be0d6fa0c",
+      "filename": "smm2409.html",
+      "issued": "2024-10-30",
+      "pages": []
+    },
+    "smm2410": {
+      "url": "https://news.smm.cn/news/103057743",
+      "status": 200,
+      "time": "2026-12-25T01:06:31.571087+00:00",
+      "size": 137733,
+      "sha256": "44d7797ecffa29b3193b24ba6f9587905bc0d31bad298ab28144d70fe5f44d42",
+      "filename": "smm2410.html",
+      "issued": "2024-11-27",
+      "pages": []
+    },
+    "smm2411": {
+      "url": "https://news.smm.cn/news/103100267",
+      "status": 200,
+      "time": "2026-12-25T01:06:33.661189+00:00",
+      "size": 123038,
+      "sha256": "5bf5c822318bbeef3da908fb72db3a035a371093ec236537fc04a47f0a4ca0a2",
+      "filename": "smm2411.html",
+      "issued": "2024-12-25",
+      "pages": []
+    },
+    "smm2412": {
+      "url": "https://news.smm.cn/news/103151425",
+      "status": 200,
+      "time": "2026-12-25T01:06:35.871327+00:00",
+      "size": 120021,
+      "sha256": "25e300b9dde54d7b28dafe1345348226a9d41f9bfde6bdb89bac236b1aedaeb2",
+      "filename": "smm2412.html",
+      "issued": "2025-01-23",
+      "pages": []
+    },
+    "smm2412b": {
+      "url": "https://news.smm.cn/news/103146742",
+      "status": 200,
+      "time": "2026-12-25T01:07:30.200031+00:00",
+      "size": 61197,
+      "sha256": "d64a6b6692e7f44a6617db563b808653b48ce0707255abda6afbbc8a26c87276",
+      "filename": "smm2412b.html",
+      "issued": "2025-01-20",
+      "pages": []
+    },
+    "smm2501": {
+      "url": "https://news.smm.cn/news/103263105",
+      "status": 200,
+      "time": "2026-12-25T01:04:28.396840+00:00",
+      "size": 89691,
+      "sha256": "d00402c67a7c4c5c1f616ae64a23abc3ae13c37a443de48f9b9198e1a162ec86",
+      "filename": "smm2501.html",
+      "issued": "2025-04-01",
+      "pages": []
+    },
+    "smm2503": {
+      "url": "https://news.smm.cn/news/103298354",
+      "status": 200,
+      "time": "2026-12-25T01:04:30.301989+00:00",
+      "size": 125583,
+      "sha256": "5b0f16ef5f6589327df5d2906357426b16c3994ff44edde0ed3aa160cccfe45d",
+      "filename": "smm2503.html",
+      "issued": "2025-04-27",
+      "pages": []
+    },
+    "smm2504a": {
+      "url": "https://news.smm.cn/news/ZD56LAJZ5EGZMWADQFJFGNCLK67645VHOXBNBNY",
+      "status": 200,
+      "time": "2026-12-25T01:06:37.912494+00:00",
+      "size": 132360,
+      "sha256": "6eb2fa6108760ac6f9c89af0889e134b01a41ce454638b303a7278530fa1d6b3",
+      "filename": "smm2504a.html",
+      "issued": "2025-05-26",
+      "pages": []
+    },
+    "smm2505a": {
+      "url": "https://news.smm.cn/news/5UY5K7BDGN2OP3KCITA6DPIGVWCP3GAH25P54PA",
+      "status": 200,
+      "time": "2026-12-25T01:05:34.189481+00:00",
+      "size": 132636,
+      "sha256": "dca8d641b4753571f33c3072e08e2522e5f9a3d20c7c588320e99dc24d1ad6e3",
+      "filename": "smm2505a.html",
+      "issued": "2025-06-25",
+      "pages": []
+    },
+    "smm2506": {
+      "url": "https://news.smm.cn/news/103441449",
+      "status": 200,
+      "time": "2026-12-25T01:04:36.017120+00:00",
+      "size": 127867,
+      "sha256": "75aad55cf7e9798d52980e65e0faab996c6fb92d0b5e4c1e3ba03c9adfe650e9",
+      "filename": "smm2506.html",
+      "issued": "2025-07-25",
+      "pages": []
+    },
+    "smm2507": {
+      "url": "https://news.smm.cn/news/103493509",
+      "status": 200,
+      "time": "2026-12-25T01:04:38.101764+00:00",
+      "size": 79326,
+      "sha256": "3129459de5524681e76784d3152b921d4272bcfa50d44e48410352c553762056",
+      "filename": "smm2507.html",
+      "issued": "2025-08-22",
+      "pages": []
+    },
+    "smm2508": {
+      "url": "https://news.smm.cn/news/103544906",
+      "status": 200,
+      "time": "2026-12-25T01:04:40.078977+00:00",
+      "size": 131893,
+      "sha256": "39112d3e17543992f8e6c18f43477e8eb95a6e031f69ef6cd23929aa12ef471e",
+      "filename": "smm2508.html",
+      "issued": "2025-09-30",
+      "pages": []
+    },
+    "smm2509": {
+      "url": "https://news.smm.cn/news/103582232",
+      "status": 200,
+      "time": "2026-12-25T01:04:42.015693+00:00",
+      "size": 62991,
+      "sha256": "3c3a4799e96c621c0558d25797d8280031dfbb5f21c816b1cd3577b225899043",
+      "filename": "smm2509.html",
+      "issued": "2025-10-22",
+      "pages": []
+    },
+    "smm2510": {
+      "url": "https://news.smm.cn/news/SE7I72YF2TNS2IGXTILNKLWADUGURSMJ2QWYCWY",
+      "status": 200,
+      "time": "2026-12-25T01:04:43.933089+00:00",
+      "size": 140545,
+      "sha256": "c16fa29f593b37cc46efa6fc804ceead9bb0a2ebe6407fb712f19a8c5e868033",
+      "filename": "smm2510.html",
+      "issued": "2025-11-28",
+      "pages": []
+    },
+    "smm2511": {
+      "url": "https://news.smm.cn/news/103685276",
+      "status": 200,
+      "time": "2026-12-25T01:04:45.870592+00:00",
+      "size": 141168,
+      "sha256": "a9ed39ac1be0d83298e1471357423f70b518971af2c8ae412510152b9f93d839",
+      "filename": "smm2511.html",
+      "issued": "2025-12-25",
+      "pages": []
+    },
+    "smm2512": {
+      "url": "https://news.smm.cn/news/103734442",
+      "status": 200,
+      "time": "2026-12-25T01:04:47.770749+00:00",
+      "size": 79467,
+      "sha256": "289897bf362a9dcec52ce9a918204a7b10eab45685f891ec3c7eca09c9a23e80",
+      "filename": "smm2512.html",
+      "issued": "2026-01-22",
+      "pages": []
+    },
+    "smm2601": {
+      "url": "https://news.smm.cn/news/103818016",
+      "status": 200,
+      "time": "2026-12-25T01:04:49.657176+00:00",
+      "size": 61270,
+      "sha256": "e1ac527dad3706b322122d3f4d78c54c8b3dd567d8406117ef5d841476bf6b2c",
+      "filename": "smm2601.html",
+      "issued": "2026-03-21",
+      "pages": []
+    },
+    "smm2603": {
+      "url": "https://news.smm.cn/news/103877072",
+      "status": 200,
+      "time": "2026-12-25T01:04:51.470314+00:00",
+      "size": 74745,
+      "sha256": "395e7bdcc38184813718db45442a81699cbfee5fa1e85ef209a07b831321100c",
+      "filename": "smm2603.html",
+      "issued": "2026-04-27",
+      "pages": []
+    },
+    "smm2604": {
+      "url": "https://news.smm.cn/news/103918218",
+      "status": 200,
+      "time": "2026-12-25T01:04:53.455629+00:00",
+      "size": 132924,
+      "sha256": "9d4c73c57484abc82d0f35796ce75486d28e7c0baebbede1c33dfc82228f886e",
+      "filename": "smm2604.html",
+      "issued": "2026-06-01",
+      "pages": []
+    },
+    "smm2605": {
+      "url": "https://news.smm.cn/news/103965632",
+      "status": 200,
+      "time": "2026-12-25T01:04:55.496846+00:00",
+      "size": 77715,
+      "sha256": "3701268849abb1215beee63bc0206379db881e97fa29b7b7adc78194a53068a2",
+      "filename": "smm2605.html",
+      "issued": "2026-06-22",
+      "pages": []
+    },
+    "smm2606": {
+      "url": "https://news.smm.cn/news/104016523",
+      "status": 200,
+      "time": "2026-12-25T01:02:29.162681+00:00",
+      "size": 88963,
+      "sha256": "821e48fac54f52c75ebe4b58983974c80f0b1cd251fc659f92edce6b5dd7276b",
+      "filename": "smm2606.html",
+      "issued": "2026-07-21",
+      "pages": []
+    }
+  },
+  "not_used": {
+    "unmonth": {
+      "url": "https://comtradeapi.un.org/public/v1/previewTariffline/C/M/HS?reporterCode=156&period=202506&flowCode=M&cmdCode=25309092",
+      "status": 200,
+      "time": "2026-12-25T01:02:35.914199+00:00",
+      "size": 58,
+      "sha256": "6c0b408bc9879d040ae15f3b88449364f06886f354b26f7e30812f97290e4bbc",
+      "filename": "unmonth.json",
+      "reason": "China 2025-06 25309092, no rows in the tariff-line preview"
+    },
+    "unavail": {
+      "url": "https://comtradeapi.un.org/public/v1/getDATariffline/C/M/HS?reporterCode=156&period=202506",
+      "status": 200,
+      "time": "2026-12-25T01:02:39.911642+00:00",
+      "size": 58,
+      "sha256": "3eef0c0f750cc6ecc89f2bfe5417e4d8f7e658453c4e9266960edcd8aa1cdc4a",
+      "filename": "unavail.json",
+      "reason": "China 2025-06 no tariff-line availability response rows"
+    },
+    "un6b": {
+      "url": "https://comtradeapi.un.org/public/v1/previewTariffline/C/M/HS?reporterCode=156&period=202506&flowCode=M&cmdCode=253090",
+      "status": 200,
+      "time": "2026-12-25T01:03:11.410570+00:00",
+      "size": 58,
+      "sha256": "ac527c0e79543eebf9ae117c640392877cccbb32af6abf79d45b5b0fff83ddf2",
+      "filename": "un6b.json",
+      "reason": "China 2025-06 broad 253090 no preview rows"
+    },
+    "un6": {
+      "url": "https://comtradeapi.un.org/public/v1/previewTariffline/C/M/HS?reporterCode=156&period=202506&flowCode=M&cmdCode=253090",
+      "status": 429,
+      "time": "2026-12-25T01:02:37.302652+00:00",
+      "size": 83,
+      "sha256": "87b2054653b05cd43aa59af75935bc7ff1294932f43411b8b7b551c563407e96",
+      "filename": "un6.json",
+      "reason": "429 public limit, paused then tried again. No data used."
+    },
+    "un10": {
+      "url": "https://comtradeapi.un.org/public/v1/previewTariffline/C/M/HS?reporterCode=156&period=202506&flowCode=M&cmdCode=2530909200",
+      "status": 429,
+      "time": "2026-12-25T01:02:38.582881+00:00",
+      "size": 83,
+      "sha256": "65049875866f91abb6665c2bef2b3f0f71214157ea396dad40c48d4d0b23f0ae",
+      "filename": "un10.json",
+      "reason": "429 public limit, no data"
+    },
+    "uz": {
+      "url": "https://comtradeapi.un.org/public/v1/getDATariffline/C/M/HS?period=202506",
+      "status": 200,
+      "time": "2026-12-25T01:08:06.043854+00:00",
+      "size": 48480,
+      "sha256": "e9a68da6990b0a63c8e14b26822999ca72d74592820d9c1dcd83d88bb9dd2ee4",
+      "filename": "uz.json",
+      "reason": "June 2025 tariff-line release list, no mainland China record"
+    },
+    "aus25": {
+      "url": "https://comtradeapi.un.org/public/v1/previewTariffline/C/M/HS?reporterCode=36&period=202506&flowCode=X&partnerCode=156&cmdCode=253090",
+      "status": 200,
+      "time": "2026-12-25T01:08:17.964600+00:00",
+      "size": 1329,
+      "sha256": "381f242320595af8a722dfc338bfee82d6ac7ca6012593920913fcfe63f50718",
+      "filename": "aus25.json",
+      "reason": "2025-06 Australia export to China, only six-digit 253090 lines returned. Mixed category excluded."
+    },
+    "pilindex": {
+      "url": "https://www.pilbaraports.com.au/ports/port-of-port-hedland/about-port-of-hedland/port-statistics-reports",
+      "status": 200,
+      "time": "2026-12-25T01:03:10.607139+00:00",
+      "size": 212,
+      "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "filename": "pilindex.html",
+      "reason": "Official Port Hedland index returned browser verification HTML"
+    },
+    "pil2506": {
+      "url": "https://www.pilbaraports.com.au/pilbaraportsauthority/media/documents/port%20of%20port%20hedland/about%20the%20port%20of%20port%20hedland/port%20statistics%20and%20reports/cargo%20weights%20by%20cargo%20type/cargo%2C-grt-and-dwt-statistics-by-commodity-type_june2025.pdf",
+      "status": 200,
+      "time": "2026-12-25T01:03:28.679347+00:00",
+      "size": 212,
+      "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "filename": "pil2506.pdf",
+      "reason": "June 2025 Port Hedland official cargo PDF returned verification HTML"
+    },
+    "plshome": {
+      "url": "https://www.pls.com/news/pls-june-quarter-fy26",
+      "status": 403,
+      "time": "2026-12-25T01:09:41.684762+00:00",
+      "size": 5145,
+      "sha256": "ac369378acb36564a306d773fb5ba5592d409a88e0cc1587f4114cee3e7820cb",
+      "filename": "plshome.html",
+      "reason": "Producer page requires browser verification"
+    },
+    "pls2509": {
+      "url": "https://www.pls.com/wp-content/uploads/2025/10/SeptemberQuarterlyActivitiesReport.pdf",
+      "status": 404,
+      "time": "2026-12-25T01:09:42.577346+00:00",
+      "size": 167951,
+      "sha256": "df576c7e32663764455e46db90e581be32ad8c48415f10968aa035486783c6ae",
+      "filename": "pls2509.pdf",
+      "reason": "Old producer report location not found"
+    },
+    "plsa26": {
+      "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119579",
+      "status": 200,
+      "time": "2026-12-25T01:10:13.375026+00:00",
+      "size": 4730,
+      "sha256": "9624703f3726b309fe6f6d09f67ca832fd4076e7b5a8617d44ba7c60e16d09a0",
+      "filename": "plsa26.pdf",
+      "reason": "ASX terms landing page, no PDF retrieved"
+    },
+    "aureg": {
+      "url": "https://www.abs.gov.au/articles/insights-australian-exports-lithium",
+      "status": 503,
+      "time": "2026-12-25T01:08:11.097191+00:00",
+      "size": 40409,
+      "sha256": "1940283a0c49d5565cb0ebf8031d9f6745ee4c78315daf0c1501707ee77151fc",
+      "filename": "aureg.html",
+      "reason": "Australian Bureau of Statistics page unavailable"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/sc_lines.py": "05330b1e4aa67af72f629ca1ef128b9699442216e271cd71288c6770062ae9c9",
+    "references/lc_evidence_sc_lines_20261225.json": "9ebb1dcb6f13ee9c68c1e8c239eab11e28e7b74f9c929333a654b16a91e84c39",
+    "docs/validation/lc_evidence_route_scale_20261225.json": "579f61e5abe511788ac944f758bfc2cdd0c408dd0083521662fcce25d1e7429a",
+    "docs/validation/lc_evidence_plant_actuals_20261223.json": "a64198d611badc1c8f10e0b43a63b9aa9ef9b07d677753f52fdba9d081fde6fb",
+    "docs/validation/lc_evidence_plant_availability_20261223.json": "7e4467a753e38e2189239cf075c80ffa7af6ae5a4d5510997b80277cb71f96b8"
+  },
+  "plan": {
+    "early": [
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05"
+    ],
+    "late": [
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+    ],
+    "clocks": [
+      "equal_month",
+      "calendar_day"
+    ],
+    "multipliers": [
+      1.0,
+      1.1
+    ],
+    "variable": "spodumene carbonate, physical t",
+    "scope": "Meishan both flexible lines, Yongshan converted line only, Ganfeng Dazhou carbonate only, Tianqi Zhangjiagang new line only.",
+    "denominator": "Ten-month rise in reported domestic SC output, not Q/u or total output.",
+    "conditions": "Monthly output ceilings are assumptions. Allow full start months. Assume common coverage and one-for-one mapping. No claims of representativeness.",
+    "excluded": [
+      "De'a / Dingsheng",
+      "Guocheng",
+      "Yahua",
+      "Chengxin",
+      "Meishan phase II"
+    ],
+    "market_public_precision": "upper percentages rounded up to 0.1 pp",
+    "estimate_parameters": false
+  },
+  "analysis": {
+    "documents": 22,
+    "pages": 36,
+    "annual": {
+      "periods": [
+        {
+          "year": 2024,
+          "available_lc_line_months": 2,
+          "design_lc_t": 4416.666666666667,
+          "complement_oh_t": 55000.0,
+          "combined_reported_pct": 79.3,
+          "combined_check_pct": [
+            78.96786146044307,
+            79.60514913262008
+          ],
+          "reported_lc_q_over_cap": 0.6136363636363636
+        },
+        {
+          "year": 2025,
+          "available_lc_line_months": 17,
+          "design_lc_t": 37541.666666666664,
+          "complement_oh_t": 17500.0,
+          "combined_reported_pct": 89.3,
+          "combined_check_pct": [
+            89.13340558880356,
+            89.80721030313539
+          ],
+          "reported_lc_q_over_cap": 0.9973333333333333
+        }
+      ],
+      "design_weight": 0.8833333333333333,
+      "lc_gain_t": 34700,
+      "offset_at_design_weight_t": 29326.666666666664,
+      "net_at_design_weight_t": 5373.333333333336,
+      "offset_ratio": 0.8451488952929874,
+      "offset_ratio_range": [
+        0.8401819923371647,
+        0.8501445086705202
+      ]
+    },
+    "cn_if_nearest_rounding_gap_t": 32.585,
+    "scenarios": [
+      {
+        "clock": "equal_month",
+        "multiplier": 1.0,
+        "meishan_change_t": [
+          8100.000000000007,
+          30666.66666666665
+        ],
+        "second_2025_min_t": 10850.000000000015,
+        "second_aug_min_t": 2016.666666666686,
+        "second_aug_min_over_design": 0.9132075471698202,
+        "erase_aug_multiplier": 1.0570754716981139,
+        "other_allowances_t": {
+          "ys": 7649.999999999999,
+          "gf_allowance": 20833.333333333325,
+          "tq_allowance": 10833.333333333332
+        },
+        "selected_upper_t": 69983.33333333331
+      },
+      {
+        "clock": "equal_month",
+        "multiplier": 1.1,
+        "meishan_change_t": [
+          5450.000000000004,
+          37733.33333333333
+        ],
+        "second_2025_min_t": 8200.000000000015,
+        "second_aug_min_t": 0.0,
+        "second_aug_min_over_design": 0.0,
+        "erase_aug_multiplier": 1.0570754716981139,
+        "other_allowances_t": {
+          "ys": 8415.0,
+          "gf_allowance": 22916.66666666666,
+          "tq_allowance": 11916.666666666666
+        },
+        "selected_upper_t": 80981.66666666666
+      },
+      {
+        "clock": "calendar_day",
+        "multiplier": 1.0,
+        "meishan_change_t": [
+          8245.205479452055,
+          30787.671232876717
+        ],
+        "second_2025_min_t": 10850.000000000004,
+        "second_aug_min_t": 1992.465753424658,
+        "second_aug_min_over_design": 0.8852708460133903,
+        "erase_aug_multiplier": 1.0563519429700516,
+        "other_allowances_t": {
+          "ys": 7649.999999999999,
+          "gf_allowance": 20821.917808219176,
+          "tq_allowance": 10756.164383561645
+        },
+        "selected_upper_t": 70015.75342465754
+      },
+      {
+        "clock": "calendar_day",
+        "multiplier": 1.1,
+        "meishan_change_t": [
+          5609.726027397259,
+          37866.43835616439
+        ],
+        "second_2025_min_t": 8200.0,
+        "second_aug_min_t": 0.0,
+        "second_aug_min_over_design": 0.0,
+        "erase_aug_multiplier": 1.0563519429700516,
+        "other_allowances_t": {
+          "ys": 8415.0,
+          "gf_allowance": 22904.109589041094,
+          "tq_allowance": 11831.780821917811
+        },
+        "selected_upper_t": 81017.3287671233
+      }
+    ]
+  },
+  "relative": [
+    {
+      "clock": "equal_month",
+      "multiplier": 1.0,
+      "ms_upper_pct": 12.9,
+      "selected_upper_pct": 29.5
+    },
+    {
+      "clock": "equal_month",
+      "multiplier": 1.1,
+      "ms_upper_pct": 15.9,
+      "selected_upper_pct": 34.1
+    },
+    {
+      "clock": "calendar_day",
+      "multiplier": 1.0,
+      "ms_upper_pct": 13.0,
+      "selected_upper_pct": 29.5
+    },
+    {
+      "clock": "calendar_day",
+      "multiplier": 1.1,
+      "ms_upper_pct": 16.0,
+      "selected_upper_pct": 34.1
+    }
+  ],
+  "local_sha256": {
+    "anchors.csv": "4d890f09305c0c1015c186a7d9701154b24a51d553c370356702524b9e9e44a1",
+    "calendar.csv": "981f3d48944bff992d26df5bfe1e7f2dd66f86de3a7b8362cc80bc26b0c5bcd3",
+    "pairs.csv": "33e0940b1fc65bded00749297283247a5aeb9672a74cccf756a6116d8279466d"
+  }
+}
