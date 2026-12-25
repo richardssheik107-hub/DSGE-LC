@@ -1,0 +1,30 @@
+{
+  "months": [
+    "2024-05",
+    "2026-02"
+  ],
+  "outputs": [
+    "primary",
+    "sc"
+  ],
+  "bands": [
+    "main",
+    "wide"
+  ],
+  "constraints": [
+    "free",
+    "month_nondecreasing",
+    "day_nondecreasing"
+  ],
+  "quantity": "Use #299 monthly output levels. #292 primary chart and SC residual intervals only. Keep August 2025 despite the separate consistency issue. Neither SC rate nor SC output narrows its own denominator. No interpolation, fitting to model output or post-February extensions.",
+  "deletions": "All 22 levels and every deletion of one original level. Drop both adjacent differences at an interior deletion. Do not create a bridge. The omitted level has no bound or monotonic restriction. All retained dates share one sequence within a test, with a single fitted mean across the retained changes. In monotone cases require order across the gap as well.",
+  "target": "Minimum sample standard deviation (ddof=1) of first differences of log(Q/D). Also report ordinary monthly Q and Q/calendar days. Dividing both Q and D by calendar days leaves the load series unchanged. The day_nondecreasing sensitivity additionally restricts D/days. Report infeasible cases separately, never soften a bound.",
+  "certificate": "Optimize centered least squares on log levels. Enclose the sample SD using an integer convex tangent lower bound over an outward box, plus a feasible upper witness in an inward box. For monotonicity, minimize each linear contrast over all ordered endpoint levels. Use decimal input values and guard log rounding. No individual change may choose its own denominator.",
+  "scale_digits": 18,
+  "log_guard_ticks": 2,
+  "max_sd_gap": 1e-9,
+  "prices": "Report signs of sample covariance of change in ex-post real spot and log load growth by exact linear extrema over the same level sets, allowing 1e-12 numerical guard. Fixed 10th trading day and all 14 separate spot clocks from #299, checking close vs settlement duplicates. This is sign sensitivity over the full boxes, not a restriction imposed on the SD minimizer.",
+  "price_guard": 1e-12,
+  "comparison": "#299 archived Q/K sd_q, 352 windows per group with flags. Use all 12 groups for publication, or the first nine for a labelled private preview. Check across three stock mappings without multiplying window counts. Report strict exclusions below the certified full floor and the smallest certified floor among full and feasible leave-one-level-out variants. A non-exclusion is not an upper-bound or joint moment pass.",
+  "preview_groups": 9
+}

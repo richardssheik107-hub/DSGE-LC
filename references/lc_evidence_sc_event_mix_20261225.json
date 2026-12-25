@@ -1,0 +1,74 @@
+{
+  "question": "第313节。在同一次第1月工艺事件下，辉石产量和云母、盐湖产量合计是环比异向，还是只在同创新对照下异向？",
+  "timings": [
+    "surprise",
+    "announced"
+  ],
+  "events": {
+    "base": "base",
+    "slots": "later",
+    "cap": "later_cap",
+    "joint": "later_joint"
+  },
+  "scenarios": {
+    "slots": [
+      0.01,
+      null
+    ],
+    "cap": [
+      0,
+      0.995
+    ],
+    "joint": [
+      0.01,
+      0.995
+    ]
+  },
+  "fields": [
+    "sc",
+    "other",
+    "spot",
+    "total",
+    "inv",
+    "physical",
+    "reserve"
+  ],
+  "pairs": [
+    [
+      "sc",
+      "other"
+    ],
+    [
+      "sc",
+      "spot"
+    ],
+    [
+      "other",
+      "spot"
+    ]
+  ],
+  "measurement": "sc and other are gross output including tolls. other = mica + brine. inv is free product, physical includes pledged and client product, reserve is physical own SC input (one plus buffer deviation), measured in steady own monthly use. spot is the model spot price.",
+  "support": {
+    "first": 16,
+    "second": 16,
+    "n": 256,
+    "weight": "1/256",
+    "pairing": "All 4 signs at both dates, parent major then child. Retain the two collateral levels at both dates. Check the fourfold equality of outcomes when slack. No cuts."
+  },
+  "growth": "Natural log of each own path t1/t0. Primary no-event history is section 296 base. Also report the re-solved section 300 no-event history as a placebo. On each route compare event and no-event growth signs node by node.",
+  "level": "At t1 subtract the same-innovation, same-solver no-event level. Section 300 surprise uses its own base and section 296 announced uses its own base. Use t0 of 296 base for every surprise. No t0 expectations are replaced.",
+  "report": "Signs count down, flat, up. Opposite counts both signs outside the deadband; fraction divides by all 256, never by the number of clear signs. Pearson correlations use raw unrounded numbers including ties, not sign bins. Null if either population sd is no larger than the declared main floor. Relative dispersion uses sd(log growth sc minus log growth other) / sd(log total growth), across nodes only.",
+  "direction_floor": 1e-8,
+  "sensitivity": [
+    0,
+    1e-7
+  ],
+  "numerics": {
+    "raw": 1e-8,
+    "cash": 1e-12,
+    "identities": 1e-12,
+    "placebo": 1e-8
+  },
+  "limits": "The absolute deadband is a reporting convention, not an error bound inferred from residuals. Events are imposed once at t1, without arrival probabilities. Do not pool events, count 256 independent historical observations or infer a time-series variance. No new simulation or fit.",
+  "exploratory": "After inspecting growth signs: subtract each calendar's own growth means and recount route opposition. Separately shift the two no-event growth means to the event means, holding centered no-event growth unchanged. Count opposed nodes and classification disagreements with actual event growth. This is arithmetic, not a simulated policy."
+}

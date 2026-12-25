@@ -1,0 +1,39 @@
+{
+  "groups": [
+    "reference1",
+    "reference4",
+    "expanded",
+    "supply"
+  ],
+  "tags": [
+    "separate",
+    "plus",
+    "minus"
+  ],
+  "supply": [
+    "line",
+    "ore",
+    "both"
+  ],
+  "designs": [
+    "first",
+    "long"
+  ],
+  "stock": [
+    0.5,
+    0,
+    1
+  ],
+  "views": [
+    "monthly",
+    "daily",
+    "load"
+  ],
+  "outputs": [
+    "primary",
+    "sc"
+  ],
+  "alignment": "Existing 265 histories. 22 levels May 2024-February 2026, 21 changes with all 28 quote clocks, deletion of at most one original level per clock. Four March-June changes stay outside. Extended analyses are retrospective.",
+  "transforms": "Monthly compares observed monthly log changes as recorded. Daily changes observed Q per calendar day, keeping constant model month length. Load uses observed Q per month-specific survey denominator and simulated Q per effective capacity, holding price, inventory and log futures spread definitions fixed. SC load view is a sensitivity using the residual denominator midpoint, not observed nameplate capacity.",
+  "filters": "Compare all model windows, including every flagged window, separately by policy. Test four correlation ranges and four SD ranges. For those entering the correlation box require a single convex combination of compatible historical correlation vectors using 271. No parameter or shock search. Report counts per rule, not independent samples."
+}

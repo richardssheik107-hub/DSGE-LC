@@ -1,0 +1,20 @@
+{
+  "months": [
+    "2024-05",
+    "2026-02"
+  ],
+  "bands": [
+    "main",
+    "wide"
+  ],
+  "sets": [
+    "linked",
+    "independent"
+  ],
+  "population": "Same published quantities and all #307 levels. SC versus mica plus salt. No recycling, hydroxide or unlogged tonnage differences. Hold reported tonnes fixed in the measured ratio. Interval rounding applied to the denominator is not a new independent production survey.",
+  "linked": "Use #292 monthly decimal endpoints for primary T and residual SC capacity S. Recover R_L=T_H-S_H and R_H=T_L-S_L. Check against #252 mica and salt tonnes +/-0.5 and rates +/-0.5 percentage point within 1e-6 tonnes. No SC rate, total rate, direct SC chart, future outputs or leave-month-specific tightening. T=S+R. Extreme pairs (S_L,R_H),(S_H,R_L) sit at T_L,T_H respectively.",
+  "independent": "Deliberate outer relaxation. Choose T and S independently in their own bands, define R=T-S and discard additional information on R. This can violate the two remaining rate bands. The corners become (S_L,T_H-S_L),(S_H,T_L-S_H). Require positive R.",
+  "target": "Minimum sample SD (ddof=1) of adjacent changes of ln(Qsc/Qrest)-ln(S/R), free average change over retained edges. Every ratio within the log endpoint band admits joint S,R,T via interpolation of the paired corners. Neither monotonicity nor equipment linkages are imposed. Realized levels may vary each month. Using daily rather than monthly units leaves both ratios unchanged.",
+  "proof": "#307 integer tangent and primal certificate with 18 decimal places, two rounding ticks per log ratio, maximum SD gap 1e-9. Use the full 22 levels and omit each of the 22 levels, losing incident changes and never bridging calendar gaps. Optimize jointly, keeping one latent ratio per retained level. Validate the entire sequence of feasible primal joint capacities.",
+  "comparison": "Full publication requires #307 and #299 certificates. Previews restricted to the same nine candidates as #307. Use the same 352 windows per group, starts, path order and failure flags. For each policy recover route quantities, cancel common K and compare simulated SD of delta log(Qsc/(Qmica+Qsalt)). Compare against full and most lenient floors. Exclusion is conditional on this mapping only. Never infer process-specific effective capacity or a structural parameter from the gap."
+}

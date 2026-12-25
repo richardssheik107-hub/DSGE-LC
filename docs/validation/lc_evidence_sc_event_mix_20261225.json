@@ -1,0 +1,3063 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "docs/validation/lc_evidence_sc_entry_read_20261225.json": "c57bde51a4586743ac79c7e8a075ad7d4e5cb6fd09f84e04fd7877e99e13dcc2",
+    "docs/validation/lc_evidence_sc_notice_read_20261225.json": "a8e848bf600055901cbd3b9a12c41390707c23f15eaebe56ab06e6e7a3207a85",
+    "references/lc_evidence_sc_event_mix_20261225.json": "549f863ec9fc209b676b3f6ee2b34fb150a227ce608068efec9ac78c9abe435d",
+    "scripts/lc_evidence/sc_event_mix.py": "5a67204cbea0d78e7873841c7b404f81b1c8e07a54c38ea57d5ab4343c7d67cd"
+  },
+  "plan": {
+    "question": "第313节。在同一次第1月工艺事件下，辉石产量和云母、盐湖产量合计是环比异向，还是只在同创新对照下异向？",
+    "timings": [
+      "surprise",
+      "announced"
+    ],
+    "events": {
+      "base": "base",
+      "slots": "later",
+      "cap": "later_cap",
+      "joint": "later_joint"
+    },
+    "scenarios": {
+      "slots": [
+        0.01,
+        null
+      ],
+      "cap": [
+        0,
+        0.995
+      ],
+      "joint": [
+        0.01,
+        0.995
+      ]
+    },
+    "fields": [
+      "sc",
+      "other",
+      "spot",
+      "total",
+      "inv",
+      "physical",
+      "reserve"
+    ],
+    "pairs": [
+      [
+        "sc",
+        "other"
+      ],
+      [
+        "sc",
+        "spot"
+      ],
+      [
+        "other",
+        "spot"
+      ]
+    ],
+    "measurement": "sc and other are gross output including tolls. other = mica + brine. inv is free product, physical includes pledged and client product, reserve is physical own SC input (one plus buffer deviation), measured in steady own monthly use. spot is the model spot price.",
+    "support": {
+      "first": 16,
+      "second": 16,
+      "n": 256,
+      "weight": "1/256",
+      "pairing": "All 4 signs at both dates, parent major then child. Retain the two collateral levels at both dates. Check the fourfold equality of outcomes when slack. No cuts."
+    },
+    "growth": "Natural log of each own path t1/t0. Primary no-event history is section 296 base. Also report the re-solved section 300 no-event history as a placebo. On each route compare event and no-event growth signs node by node.",
+    "level": "At t1 subtract the same-innovation, same-solver no-event level. Section 300 surprise uses its own base and section 296 announced uses its own base. Use t0 of 296 base for every surprise. No t0 expectations are replaced.",
+    "report": "Signs count down, flat, up. Opposite counts both signs outside the deadband; fraction divides by all 256, never by the number of clear signs. Pearson correlations use raw unrounded numbers including ties, not sign bins. Null if either population sd is no larger than the declared main floor. Relative dispersion uses sd(log growth sc minus log growth other) / sd(log total growth), across nodes only.",
+    "direction_floor": 1e-08,
+    "sensitivity": [
+      0,
+      1e-07
+    ],
+    "numerics": {
+      "raw": 1e-08,
+      "cash": 1e-12,
+      "identities": 1e-12,
+      "placebo": 1e-08
+    },
+    "limits": "The absolute deadband is a reporting convention, not an error bound inferred from residuals. Events are imposed once at t1, without arrival probabilities. Do not pool events, count 256 independent historical observations or infer a time-series variance. No new simulation or fit.",
+    "exploratory": "After inspecting growth signs: subtract each calendar's own growth means and recount route opposition. Separately shift the two no-event growth means to the event means, holding centered no-event growth unchanged. Count opposed nodes and classification disagreements with actual event growth. This is arithmetic, not a simulated policy."
+  },
+  "placebo": 1.5543122344752192e-15,
+  "cases": [
+    {
+      "timing": "surprise",
+      "event": "base",
+      "growth": {
+        "fields": {
+          "sc": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -2.3187537867730423e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 3.714767998941326e-05,
+            "delta": -1.7982898926904856e-06,
+            "pct": -0.002099379546893765
+          },
+          "other": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -2.9067484169829905e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 5.166990223903767e-05,
+            "delta": -3.2939209695659333e-06,
+            "pct": -0.002563646534126107
+          },
+          "spot": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": 1.3275802027871292e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.0006686369115176394,
+            "delta": 8.713141016913895e-06,
+            "pct": 0.001544670698816475
+          },
+          "total": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -2.6682066264514803e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.0003219805840526391,
+            "delta": -5.092210862256419e-06,
+            "pct": -0.002377938463682394
+          },
+          "inv": {
+            "count": [
+              132,
+              0,
+              124
+            ],
+            "mean": -0.0001670689884612081,
+            "sensitivity": [
+              [
+                132,
+                0,
+                124
+              ],
+              [
+                132,
+                0,
+                124
+              ]
+            ],
+            "min_abs": 1.6086146228388998e-06,
+            "delta": -1.298248422765269e-06,
+            "pct": -0.014693961324030447
+          },
+          "physical": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -5.718249718165286e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.00036076786196348465,
+            "delta": -1.5514031021443553e-06,
+            "pct": -0.00511926556372444
+          },
+          "reserve": {
+            "count": [
+              132,
+              0,
+              124
+            ],
+            "mean": -3.3890810674177705e-07,
+            "sensitivity": [
+              [
+                132,
+                0,
+                124
+              ],
+              [
+                132,
+                0,
+                124
+              ]
+            ],
+            "min_abs": 4.2381124219195883e-07,
+            "delta": -3.1558136459608477e-07,
+            "pct": -3.1558639568274316e-05
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 0,
+            "share": 0.0,
+            "flat": 0,
+            "corr": 0.9778784917190374,
+            "sensitivity": [
+              0,
+              0
+            ]
+          },
+          "sc_spot": {
+            "opposite": 96,
+            "share": 0.375,
+            "flat": 0,
+            "corr": 0.29823738398365707,
+            "sensitivity": [
+              96,
+              96
+            ]
+          },
+          "other_spot": {
+            "opposite": 96,
+            "share": 0.375,
+            "flat": 0,
+            "corr": 0.2306048223663365,
+            "sensitivity": [
+              96,
+              96
+            ]
+          }
+        },
+        "transition": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            256
+          ]
+        ],
+        "relative": 0.2825433953285889,
+        "exploratory": {
+          "centered": 0,
+          "shifted": 0,
+          "disagreements": 0
+        }
+      }
+    },
+    {
+      "timing": "surprise",
+      "event": "slots",
+      "growth": {
+        "fields": {
+          "sc": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.003718703980581217,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 0.0007930276777101675,
+            "delta": 0.0003193186286837013,
+            "pct": 0.37278249782000117
+          },
+          "other": {
+            "count": [
+              176,
+              0,
+              80
+            ],
+            "mean": -0.0012359968365327906,
+            "sensitivity": [
+              [
+                176,
+                0,
+                80
+              ],
+              [
+                176,
+                0,
+                80
+              ]
+            ],
+            "min_abs": 0.00018440699222344037,
+            "delta": -0.0001582693077286923,
+            "pct": -0.12318041809942226
+          },
+          "spot": {
+            "count": [
+              180,
+              0,
+              76
+            ],
+            "mean": -0.0009029426821975644,
+            "sensitivity": [
+              [
+                180,
+                0,
+                76
+              ],
+              [
+                180,
+                0,
+                76
+              ]
+            ],
+            "min_abs": 8.402538052454389e-06,
+            "delta": -0.0005078744771390697,
+            "pct": -0.09003628220812798
+          },
+          "total": {
+            "count": [
+              84,
+              0,
+              172
+            ],
+            "mean": 0.0007488784437790601,
+            "sensitivity": [
+              [
+                84,
+                0,
+                172
+              ],
+              [
+                84,
+                0,
+                172
+              ]
+            ],
+            "min_abs": 9.056751557157128e-06,
+            "delta": 0.000161049320955009,
+            "pct": 0.07520611090314766
+          },
+          "inv": {
+            "count": [
+              80,
+              0,
+              176
+            ],
+            "mean": 0.004342273332704358,
+            "sensitivity": [
+              [
+                80,
+                0,
+                176
+              ],
+              [
+                80,
+                0,
+                176
+              ]
+            ],
+            "min_abs": 0.0006601970297817061,
+            "delta": 3.862419661393099e-05,
+            "pct": 0.43716013150094657
+          },
+          "physical": {
+            "count": [
+              80,
+              0,
+              176
+            ],
+            "mean": 0.0012006974683062277,
+            "sensitivity": [
+              [
+                80,
+                0,
+                176
+              ],
+              [
+                80,
+                0,
+                176
+              ]
+            ],
+            "min_abs": 0.00031146464417153297,
+            "delta": 3.659001929509631e-05,
+            "pct": 0.1207384628112651
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0022841944631906185,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0013586445820929932,
+            "delta": -0.002281527890575785,
+            "pct": -0.22815642635670708
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 176,
+            "share": 0.6875,
+            "flat": 0,
+            "corr": 0.9779898115639263,
+            "sensitivity": [
+              176,
+              176
+            ]
+          },
+          "sc_spot": {
+            "opposite": 180,
+            "share": 0.703125,
+            "flat": 0,
+            "corr": 0.297723586096877,
+            "sensitivity": [
+              180,
+              180
+            ]
+          },
+          "other_spot": {
+            "opposite": 124,
+            "share": 0.484375,
+            "flat": 0,
+            "corr": 0.23077167953829095,
+            "sensitivity": [
+              124,
+              124
+            ]
+          }
+        },
+        "transition": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            176,
+            0,
+            80
+          ]
+        ],
+        "relative": 0.2831440142203523,
+        "exploratory": {
+          "centered": 0,
+          "shifted": 176,
+          "disagreements": 0
+        }
+      },
+      "effect": {
+        "fields": {
+          "sc": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.0003211169185763842,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 0.0003200666751957959,
+            "delta": 0.0003211169185763918,
+            "pct": 0.374889747725593
+          },
+          "other": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.00015497538675911336,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0001543704601237872,
+            "delta": -0.00015497538675912637,
+            "pct": -0.12061986383224976
+          },
+          "spot": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.000516587618155975,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0005154414440586841,
+            "delta": -0.0005165876181559836,
+            "pct": -0.0915795383046647
+          },
+          "total": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.00016614153181727844,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 0.00016562576250550576,
+            "delta": 0.00016614153181726543,
+            "pct": 0.0775858943116603
+          },
+          "inv": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 3.9922445036695824e-05,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 3.983581222422039e-05,
+            "delta": 3.992244503669626e-05,
+            "pct": 0.45192049784814614
+          },
+          "physical": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 3.814142239723877e-05,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 3.804803353357408e-05,
+            "delta": 3.8141422397240665e-05,
+            "pct": 0.12586417169619946
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.002281212309211191,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0022737415684996876,
+            "delta": -0.002281212309211189,
+            "pct": -0.22812493971026138
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.963652575226989,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "sc_spot": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": 0.006762359715355393,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "other_spot": {
+            "opposite": 0,
+            "share": 0.0,
+            "flat": 0,
+            "corr": 0.2459027773035626,
+            "sensitivity": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "timing": "surprise",
+      "event": "cap",
+      "growth": {
+        "fields": {
+          "sc": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0017726246100662132,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.00015435537489949525,
+            "delta": -0.00015161811879214893,
+            "pct": -0.1770037071469832
+          },
+          "other": {
+            "count": [
+              112,
+              0,
+              144
+            ],
+            "mean": 0.0005197459838946136,
+            "sensitivity": [
+              [
+                112,
+                0,
+                144
+              ],
+              [
+                112,
+                0,
+                144
+              ]
+            ],
+            "min_abs": 0.00016282348187468543,
+            "delta": 6.731589596900567e-05,
+            "pct": 0.052391713397859085
+          },
+          "spot": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": 0.00044103209308499897,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.00019695836805422307,
+            "delta": 0.00025012389202472285,
+            "pct": 0.04434210881434364
+          },
+          "total": {
+            "count": [
+              160,
+              0,
+              96
+            ],
+            "mean": -0.00039630803944137524,
+            "sensitivity": [
+              [
+                160,
+                0,
+                96
+              ],
+              [
+                160,
+                0,
+                96
+              ]
+            ],
+            "min_abs": 1.244655193133326e-06,
+            "delta": -8.430222282312938e-05,
+            "pct": -0.0393670850732164
+          },
+          "inv": {
+            "count": [
+              172,
+              0,
+              84
+            ],
+            "mean": -0.0019861571777364667,
+            "sensitivity": [
+              [
+                172,
+                0,
+                84
+              ],
+              [
+                172,
+                0,
+                84
+              ]
+            ],
+            "min_abs": 9.776345963885547e-06,
+            "delta": -1.739041198319316e-05,
+            "pct": -0.19682984905597944
+          },
+          "physical": {
+            "count": [
+              160,
+              0,
+              96
+            ],
+            "mean": -0.000674487789985502,
+            "sensitivity": [
+              [
+                160,
+                0,
+                96
+              ],
+              [
+                160,
+                0,
+                96
+              ]
+            ],
+            "min_abs": 3.197050071346297e-05,
+            "delta": -2.0284001644201022e-05,
+            "pct": -0.06693243746144217
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0025017070833088855,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0005380223622783846,
+            "delta": -0.002498315593713274,
+            "pct": -0.24983554228170668
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 144,
+            "share": 0.5625,
+            "flat": 0,
+            "corr": 0.9414690876104708,
+            "sensitivity": [
+              144,
+              144
+            ]
+          },
+          "sc_spot": {
+            "opposite": 128,
+            "share": 0.5,
+            "flat": 0,
+            "corr": 0.3538927234130649,
+            "sensitivity": [
+              128,
+              128
+            ]
+          },
+          "other_spot": {
+            "opposite": 112,
+            "share": 0.4375,
+            "flat": 0,
+            "corr": 0.31818192874489953,
+            "sensitivity": [
+              112,
+              112
+            ]
+          }
+        },
+        "transition": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            144,
+            0,
+            112
+          ]
+        ],
+        "relative": 0.7312147933071901,
+        "exploratory": {
+          "centered": 32,
+          "shifted": 96,
+          "disagreements": 48
+        }
+      },
+      "effect": {
+        "fields": {
+          "sc": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0001498198288994489,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 3.829755404088919e-05,
+            "delta": -0.00014981982889945844,
+            "pct": -0.17490799958286285
+          },
+          "other": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 7.060981693858461e-05,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 1.803540260003622e-05,
+            "delta": 7.06098169385716e-05,
+            "pct": 0.05495676882929512
+          },
+          "spot": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.00024141075100769446,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 6.196969432192834e-05,
+            "delta": 0.00024141075100780895,
+            "pct": 0.04279677704626117
+          },
+          "total": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -7.921001196086038e-05,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 2.0262151440825216e-05,
+            "delta": -7.921001196087296e-05,
+            "pct": -0.03699002620959346
+          },
+          "inv": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -1.6092163560429626e-05,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 4.1287108491772084e-06,
+            "delta": -1.609216356042789e-05,
+            "pct": -0.1821626546419597
+          },
+          "physical": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -1.873259854205542e-05,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 4.801869062546343e-06,
+            "delta": -1.8732598542056667e-05,
+            "pct": -0.061816336440134734
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0024980000123486935,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0006397277238970878,
+            "delta": -0.002498000012348678,
+            "pct": -0.24980406247689935
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.9999987433660763,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "sc_spot": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.9999900860740547,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "other_spot": {
+            "opposite": 0,
+            "share": 0.0,
+            "flat": 0,
+            "corr": 0.9999938094434844,
+            "sensitivity": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "timing": "surprise",
+      "event": "joint",
+      "growth": {
+        "fields": {
+          "sc": {
+            "count": [
+              64,
+              0,
+              192
+            ],
+            "mean": 0.0008881359109643022,
+            "sensitivity": [
+              [
+                64,
+                0,
+                192
+              ],
+              [
+                64,
+                0,
+                192
+              ]
+            ],
+            "min_abs": 3.264626028220974e-05,
+            "delta": 7.619696287841649e-05,
+            "pct": 0.08895470416243612
+          },
+          "other": {
+            "count": [
+              144,
+              0,
+              112
+            ],
+            "mean": -0.000344477342561926,
+            "sensitivity": [
+              [
+                144,
+                0,
+                112
+              ],
+              [
+                144,
+                0,
+                112
+              ]
+            ],
+            "min_abs": 0.00010696702000201341,
+            "delta": -4.37340402614228e-05,
+            "pct": -0.03403804213141237
+          },
+          "spot": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -0.00020854786497392572,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.0004490660626635945,
+            "delta": -0.00011633128518717673,
+            "pct": -0.020623277786568917
+          },
+          "total": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": 0.00014902572227270747,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.00012130417003897165,
+            "delta": 3.2462922617049195e-05,
+            "pct": 0.015159394302943774
+          },
+          "inv": {
+            "count": [
+              96,
+              0,
+              160
+            ],
+            "mean": 0.0013982004817105487,
+            "sensitivity": [
+              [
+                96,
+                0,
+                160
+              ],
+              [
+                96,
+                0,
+                160
+              ]
+            ],
+            "min_abs": 2.627145960953925e-05,
+            "delta": 1.250091793335295e-05,
+            "pct": 0.14148910286087002
+          },
+          "physical": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": 0.00019986732252743472,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.0002589900497036446,
+            "delta": 6.206636672105581e-06,
+            "pct": 0.020480442083781192
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.006327016134874483,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0043510662288100506,
+            "delta": -0.006306712797231384,
+            "pct": -0.6306813341261708
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 80,
+            "share": 0.3125,
+            "flat": 0,
+            "corr": 0.9413610139656442,
+            "sensitivity": [
+              80,
+              80
+            ]
+          },
+          "sc_spot": {
+            "opposite": 128,
+            "share": 0.5,
+            "flat": 0,
+            "corr": 0.35341346064512513,
+            "sensitivity": [
+              128,
+              128
+            ]
+          },
+          "other_spot": {
+            "opposite": 112,
+            "share": 0.4375,
+            "flat": 0,
+            "corr": 0.3185961735337744,
+            "sensitivity": [
+              112,
+              112
+            ]
+          }
+        },
+        "transition": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            80,
+            0,
+            176
+          ]
+        ],
+        "relative": 0.7336043126220725,
+        "exploratory": {
+          "centered": 32,
+          "shifted": 64,
+          "disagreements": 16
+        }
+      },
+      "effect": {
+        "fields": {
+          "sc": {
+            "count": [
+              16,
+              0,
+              240
+            ],
+            "mean": 7.799525277110632e-05,
+            "sensitivity": [
+              [
+                16,
+                0,
+                240
+              ],
+              [
+                16,
+                0,
+                240
+              ]
+            ],
+            "min_abs": 1.226857883181165e-05,
+            "delta": 7.799525277110697e-05,
+            "pct": 0.09105599532026609
+          },
+          "other": {
+            "count": [
+              240,
+              0,
+              16
+            ],
+            "mean": -4.0440119291824776e-05,
+            "sensitivity": [
+              [
+                240,
+                0,
+                16
+              ],
+              [
+                240,
+                0,
+                16
+              ]
+            ],
+            "min_abs": 9.502184354692744e-06,
+            "delta": -4.044011929185687e-05,
+            "pct": -0.03147520251022273
+          },
+          "spot": {
+            "count": [
+              240,
+              0,
+              16
+            ],
+            "mean": -0.0001250444262041947,
+            "sensitivity": [
+              [
+                240,
+                0,
+                16
+              ],
+              [
+                240,
+                0,
+                16
+              ]
+            ],
+            "min_abs": 1.8997925749442146e-05,
+            "delta": -0.00012504442620409062,
+            "pct": -0.02216760606887913
+          },
+          "total": {
+            "count": [
+              16,
+              0,
+              240
+            ],
+            "mean": 3.7555133479283496e-05,
+            "sensitivity": [
+              [
+                16,
+                0,
+                240
+              ],
+              [
+                16,
+                0,
+                240
+              ]
+            ],
+            "min_abs": 2.7663944771605387e-06,
+            "delta": 3.7555133479305614e-05,
+            "pct": 0.017537749803531177
+          },
+          "inv": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 1.3799166356117352e-05,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 1.878932526039323e-06,
+            "delta": 1.379916635611822e-05,
+            "pct": 0.15620601703663084
+          },
+          "physical": {
+            "count": [
+              32,
+              0,
+              224
+            ],
+            "mean": 7.758039774253623e-06,
+            "sensitivity": [
+              [
+                32,
+                0,
+                224
+              ],
+              [
+                32,
+                4,
+                220
+              ]
+            ],
+            "min_abs": 5.313630899866917e-08,
+            "delta": 7.758039774249936e-06,
+            "pct": 0.02560101823163574
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.006306397215866781,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.004443518596527252,
+            "delta": -0.006306397215866788,
+            "pct": -0.6306499745111549
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.9999996534755798,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "sc_spot": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.9999956957998556,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "other_spot": {
+            "opposite": 0,
+            "share": 0.0,
+            "flat": 0,
+            "corr": 0.9999959711699449,
+            "sensitivity": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "timing": "announced",
+      "event": "base",
+      "growth": {
+        "fields": {
+          "sc": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -2.318753786763328e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 3.714767998941326e-05,
+            "delta": -1.7982898926904856e-06,
+            "pct": -0.002099379546893765
+          },
+          "other": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -2.9067484169399693e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 5.166990223903767e-05,
+            "delta": -3.293920969510422e-06,
+            "pct": -0.0025636465340816983
+          },
+          "spot": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": 1.3275802027985784e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.0006686369115174173,
+            "delta": 8.713141017135939e-06,
+            "pct": 0.0015446706988608838
+          },
+          "total": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -2.66820662642199e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.0003219805840526391,
+            "delta": -5.092210862200908e-06,
+            "pct": -0.0023779384636601897
+          },
+          "inv": {
+            "count": [
+              132,
+              0,
+              124
+            ],
+            "mean": -0.00016706898845494922,
+            "sensitivity": [
+              [
+                132,
+                0,
+                124
+              ],
+              [
+                132,
+                0,
+                124
+              ]
+            ],
+            "min_abs": 1.6086146166216508e-06,
+            "delta": -1.298248422709758e-06,
+            "pct": -0.014693961323408722
+          },
+          "physical": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": -5.7182497179474046e-05,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.0003607678619697019,
+            "delta": -1.5514031020819052e-06,
+            "pct": -0.0051192655635246
+          },
+          "reserve": {
+            "count": [
+              132,
+              0,
+              124
+            ],
+            "mean": -3.389081064433233e-07,
+            "sensitivity": [
+              [
+                132,
+                0,
+                124
+              ],
+              [
+                132,
+                0,
+                124
+              ]
+            ],
+            "min_abs": 4.2381124141436903e-07,
+            "delta": -3.1558136437404016e-07,
+            "pct": -3.1558639546069855e-05
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 0,
+            "share": 0.0,
+            "flat": 0,
+            "corr": 0.9778784917190366,
+            "sensitivity": [
+              0,
+              0
+            ]
+          },
+          "sc_spot": {
+            "opposite": 96,
+            "share": 0.375,
+            "flat": 0,
+            "corr": 0.29823738398364785,
+            "sensitivity": [
+              96,
+              96
+            ]
+          },
+          "other_spot": {
+            "opposite": 96,
+            "share": 0.375,
+            "flat": 0,
+            "corr": 0.23060482236620147,
+            "sensitivity": [
+              96,
+              96
+            ]
+          }
+        },
+        "transition": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            256
+          ]
+        ],
+        "relative": 0.2825433953285672,
+        "exploratory": {
+          "centered": 0,
+          "shifted": 0,
+          "disagreements": 0
+        }
+      }
+    },
+    {
+      "timing": "announced",
+      "event": "slots",
+      "growth": {
+        "fields": {
+          "sc": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.004819467913156107,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 0.0018931100815877677,
+            "delta": 0.0004137989389046137,
+            "pct": 0.48333011912968793
+          },
+          "other": {
+            "count": [
+              176,
+              0,
+              80
+            ],
+            "mean": -0.0012224291529722223,
+            "sensitivity": [
+              [
+                176,
+                0,
+                80
+              ],
+              [
+                176,
+                0,
+                80
+              ]
+            ],
+            "min_abs": 0.00019762222036101562,
+            "delta": -0.00015655893079596916,
+            "pct": -0.1218253710815187
+          },
+          "spot": {
+            "count": [
+              208,
+              0,
+              48
+            ],
+            "mean": -0.0012807768656727392,
+            "sensitivity": [
+              [
+                208,
+                0,
+                48
+              ],
+              [
+                208,
+                0,
+                48
+              ]
+            ],
+            "min_abs": 3.5283713997968924e-05,
+            "delta": -0.000720834148292715,
+            "pct": -0.12777845354677853
+          },
+          "total": {
+            "count": [
+              80,
+              0,
+              176
+            ],
+            "mean": 0.0011977331803623911,
+            "sensitivity": [
+              [
+                80,
+                0,
+                176
+              ],
+              [
+                80,
+                0,
+                176
+              ]
+            ],
+            "min_abs": 0.00019438655989723053,
+            "delta": 0.00025724000810858905,
+            "pct": 0.12013539160056208
+          },
+          "inv": {
+            "count": [
+              60,
+              0,
+              196
+            ],
+            "mean": 0.006076745692038588,
+            "sensitivity": [
+              [
+                60,
+                0,
+                196
+              ],
+              [
+                60,
+                0,
+                196
+              ]
+            ],
+            "min_abs": 5.373044706313834e-05,
+            "delta": 5.395526793938732e-05,
+            "pct": 0.6115114957137235
+          },
+          "physical": {
+            "count": [
+              80,
+              0,
+              176
+            ],
+            "mean": 0.0015728300821265737,
+            "sensitivity": [
+              [
+                80,
+                0,
+                176
+              ],
+              [
+                80,
+                0,
+                176
+              ]
+            ],
+            "min_abs": 0.00044564158135473875,
+            "delta": 4.7873425658921664e-05,
+            "pct": 0.1580031890612732
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0035503282420090545,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0026223058672023994,
+            "delta": -0.003549774090140234,
+            "pct": -0.3544010855699331
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 176,
+            "share": 0.6875,
+            "flat": 0,
+            "corr": 0.9779038088064209,
+            "sensitivity": [
+              176,
+              176
+            ]
+          },
+          "sc_spot": {
+            "opposite": 208,
+            "share": 0.8125,
+            "flat": 0,
+            "corr": 0.29781866323829614,
+            "sensitivity": [
+              208,
+              208
+            ]
+          },
+          "other_spot": {
+            "opposite": 96,
+            "share": 0.375,
+            "flat": 0,
+            "corr": 0.23067670847116323,
+            "sensitivity": [
+              96,
+              96
+            ]
+          }
+        },
+        "transition": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            176,
+            0,
+            80
+          ]
+        ],
+        "relative": 0.2831375095564497,
+        "exploratory": {
+          "centered": 0,
+          "shifted": 176,
+          "disagreements": 0
+        }
+      },
+      "effect": {
+        "fields": {
+          "sc": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.0003715800690612984,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 0.00037034015572191825,
+            "delta": 0.0003715800690613086,
+            "pct": 0.4338032358052635
+          },
+          "other": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0001280931993042811,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.00012759408598556066,
+            "delta": -0.00012809319930429108,
+            "pct": -0.09969702015930615
+          },
+          "spot": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0006790329969065916,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0006775175563736857,
+            "delta": -0.0006790329969066367,
+            "pct": -0.12037750454089169
+          },
+          "total": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.00024348686975701923,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 0.00024268473338986962,
+            "delta": 0.00024348686975703138,
+            "pct": 0.11370514245663266
+          },
+          "inv": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 4.3265186998603464e-05,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 4.316715961999451e-05,
+            "delta": 4.3265186998604765e-05,
+            "pct": 0.4897602045648819
+          },
+          "physical": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 4.3260814295742695e-05,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 4.3158901713288844e-05,
+            "delta": 4.326081429574524e-05,
+            "pct": 0.14275782642627632
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.001907326541558384,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0019006188446437644,
+            "delta": -0.0019073265415583407,
+            "pct": -0.19073575508244955
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.9229656973549473,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "sc_spot": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.1873832040589411,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "other_spot": {
+            "opposite": 0,
+            "share": 0.0,
+            "flat": 0,
+            "corr": 0.48617918152287404,
+            "sensitivity": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "timing": "announced",
+      "event": "cap",
+      "growth": {
+        "fields": {
+          "sc": {
+            "count": [
+              160,
+              0,
+              96
+            ],
+            "mean": -0.0009201132513072044,
+            "sensitivity": [
+              [
+                160,
+                0,
+                96
+              ],
+              [
+                160,
+                0,
+                96
+              ]
+            ],
+            "min_abs": 2.6130288538706026e-05,
+            "delta": -7.863118957544823e-05,
+            "pct": -0.0918397944811189
+          },
+          "other": {
+            "count": [
+              112,
+              0,
+              144
+            ],
+            "mean": 0.00011214916723708418,
+            "sensitivity": [
+              [
+                112,
+                0,
+                144
+              ],
+              [
+                112,
+                0,
+                144
+              ]
+            ],
+            "min_abs": 7.0117621735033e-05,
+            "delta": 1.489605543025796e-05,
+            "pct": 0.011591955046053037
+          },
+          "spot": {
+            "count": [
+              128,
+              0,
+              128
+            ],
+            "mean": 0.0002578463918846835,
+            "sensitivity": [
+              [
+                128,
+                0,
+                128
+              ],
+              [
+                128,
+                0,
+                128
+              ]
+            ],
+            "min_abs": 0.000366055658123976,
+            "delta": 0.00014675918398254773,
+            "pct": 0.02601434249247525
+          },
+          "total": {
+            "count": [
+              136,
+              0,
+              120
+            ],
+            "mean": -0.0003002867371275225,
+            "sensitivity": [
+              [
+                136,
+                0,
+                120
+              ],
+              [
+                136,
+                0,
+                120
+              ]
+            ],
+            "min_abs": 1.529570237446265e-05,
+            "delta": -6.373513414528742e-05,
+            "pct": -0.029765919329538537
+          },
+          "inv": {
+            "count": [
+              168,
+              0,
+              88
+            ],
+            "mean": -0.001743260405463229,
+            "sensitivity": [
+              [
+                168,
+                0,
+                88
+              ],
+              [
+                168,
+                0,
+                88
+              ]
+            ],
+            "min_abs": 0.00010203530476093903,
+            "delta": -1.5242468372254556e-05,
+            "pct": -0.17254971012341525
+          },
+          "physical": {
+            "count": [
+              136,
+              0,
+              120
+            ],
+            "mean": -0.0004862124942670923,
+            "sensitivity": [
+              [
+                136,
+                0,
+                120
+              ],
+              [
+                136,
+                0,
+                120
+              ]
+            ],
+            "min_abs": 3.052693740057677e-05,
+            "delta": -1.457315837886941e-05,
+            "pct": -0.048096456679647126
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0030976515848370194,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0008825490137137451,
+            "delta": -0.0030973890115804092,
+            "pct": -0.3093027213930677
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 48,
+            "share": 0.1875,
+            "flat": 0,
+            "corr": 0.9129881330549692,
+            "sensitivity": [
+              48,
+              48
+            ]
+          },
+          "sc_spot": {
+            "opposite": 96,
+            "share": 0.375,
+            "flat": 0,
+            "corr": 0.3662232290675362,
+            "sensitivity": [
+              96,
+              96
+            ]
+          },
+          "other_spot": {
+            "opposite": 112,
+            "share": 0.4375,
+            "flat": 0,
+            "corr": 0.2859340965535947,
+            "sensitivity": [
+              112,
+              112
+            ]
+          }
+        },
+        "transition": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            48,
+            0,
+            208
+          ]
+        ],
+        "relative": 0.6216909714215533,
+        "exploratory": {
+          "centered": 48,
+          "shifted": 56,
+          "disagreements": 24
+        }
+      },
+      "effect": {
+        "fields": {
+          "sc": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.00011721690361342092,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 1.9536757228030832e-05,
+            "delta": -0.00011721690361340964,
+            "pct": -0.1368455315889916
+          },
+          "other": {
+            "count": [
+              16,
+              0,
+              240
+            ],
+            "mean": 3.5812726007610016e-05,
+            "sensitivity": [
+              [
+                16,
+                0,
+                240
+              ],
+              [
+                16,
+                0,
+                240
+              ]
+            ],
+            "min_abs": 1.215860263220625e-06,
+            "delta": 3.581272600761132e-05,
+            "pct": 0.027873627063201845
+          },
+          "spot": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.0002076681956063621,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 4.2434216629638755e-05,
+            "delta": 0.0002076681956062476,
+            "pct": 0.03681496963103825
+          },
+          "total": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -8.140417760581307e-05,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 2.1494892634477125e-05,
+            "delta": -8.140417760579832e-05,
+            "pct": -0.03801467249741064
+          },
+          "inv": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -1.5527704123231498e-05,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 3.78394839750662e-06,
+            "delta": -1.5527704123231498e-05,
+            "pct": -0.17577299615190167
+          },
+          "physical": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -1.835208155803221e-05,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 4.560456766871529e-06,
+            "delta": -1.835208155803042e-05,
+            "pct": -0.0605606555556637
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.0016709278509190306,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0001631082368814818,
+            "delta": -0.0016709278509190462,
+            "pct": -0.16709550168213516
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 240,
+            "share": 0.9375,
+            "flat": 0,
+            "corr": -0.9774941739236714,
+            "sensitivity": [
+              240,
+              240
+            ]
+          },
+          "sc_spot": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.9988958735994988,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "other_spot": {
+            "opposite": 16,
+            "share": 0.0625,
+            "flat": 0,
+            "corr": 0.9665497183906859,
+            "sensitivity": [
+              16,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "timing": "announced",
+      "event": "joint",
+      "growth": {
+        "fields": {
+          "sc": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.0034609745722413918,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 0.0014746153025240183,
+            "delta": 0.00029672117060486336,
+            "pct": 0.34682649739103955
+          },
+          "other": {
+            "count": [
+              176,
+              0,
+              80
+            ],
+            "mean": -0.0010064172485569761,
+            "sensitivity": [
+              [
+                176,
+                0,
+                80
+              ],
+              [
+                176,
+                0,
+                80
+              ]
+            ],
+            "min_abs": 0.00020146178570445983,
+            "delta": -0.00012881348255189273,
+            "pct": -0.10021470225342055
+          },
+          "spot": {
+            "count": [
+              176,
+              0,
+              80
+            ],
+            "mean": -0.0009078720755774459,
+            "sensitivity": [
+              [
+                176,
+                0,
+                80
+              ],
+              [
+                176,
+                0,
+                80
+              ]
+            ],
+            "min_abs": 7.65900835497657e-06,
+            "delta": -0.0005107408417825976,
+            "pct": -0.09051946041968018
+          },
+          "total": {
+            "count": [
+              80,
+              0,
+              176
+            ],
+            "mean": 0.0007813961024521962,
+            "sensitivity": [
+              [
+                80,
+                0,
+                176
+              ],
+              [
+                80,
+                0,
+                176
+              ]
+            ],
+            "min_abs": 3.8329466209408025e-05,
+            "delta": 0.00016790768805297063,
+            "pct": 0.07842829216007097
+          },
+          "inv": {
+            "count": [
+              80,
+              0,
+              176
+            ],
+            "mean": 0.003692698493290583,
+            "sensitivity": [
+              [
+                80,
+                0,
+                176
+              ],
+              [
+                80,
+                0,
+                176
+              ]
+            ],
+            "min_abs": 0.0013967635704705827,
+            "delta": 3.277447539545321e-05,
+            "pct": 0.3715559922754075
+          },
+          "physical": {
+            "count": [
+              96,
+              0,
+              160
+            ],
+            "mean": 0.0009222771300422122,
+            "sensitivity": [
+              [
+                96,
+                0,
+                160
+              ],
+              [
+                96,
+                0,
+                160
+              ]
+            ],
+            "min_abs": 1.4698826456882585e-05,
+            "delta": 2.8104261411969478e-05,
+            "pct": 0.09278105148633475
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.008221719263210284,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.005995578224978983,
+            "delta": -0.008219111436486237,
+            "pct": -0.818817870346622
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 176,
+            "share": 0.6875,
+            "flat": 0,
+            "corr": 0.9127956115696324,
+            "sensitivity": [
+              176,
+              176
+            ]
+          },
+          "sc_spot": {
+            "opposite": 176,
+            "share": 0.6875,
+            "flat": 0,
+            "corr": 0.36621742046397504,
+            "sensitivity": [
+              176,
+              176
+            ]
+          },
+          "other_spot": {
+            "opposite": 96,
+            "share": 0.375,
+            "flat": 0,
+            "corr": 0.2862991484015185,
+            "sensitivity": [
+              96,
+              96
+            ]
+          }
+        },
+        "transition": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            176,
+            0,
+            80
+          ]
+        ],
+        "relative": 0.623629265353638,
+        "exploratory": {
+          "centered": 48,
+          "shifted": 176,
+          "disagreements": 0
+        }
+      },
+      "effect": {
+        "fields": {
+          "sc": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.00019356044289067938,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 9.661531449278726e-05,
+            "delta": 0.00019356044289067786,
+            "pct": 0.2259732247264834
+          },
+          "other": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -7.377916359583734e-05,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 3.635199224025221e-05,
+            "delta": -7.377916359585512e-05,
+            "pct": -0.0574235228747777
+          },
+          "spot": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.00036383583715605614,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0001992674399952099,
+            "delta": -0.00036383583715604573,
+            "pct": -0.06450003216178501
+          },
+          "total": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 0.00011978127929484182,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 6.02633222525073e-05,
+            "delta": 0.0001197812792948505,
+            "pct": 0.055936270565437596
+          },
+          "inv": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 1.9692497440251724e-05,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 7.997485714367203e-06,
+            "delta": 1.9692497440252157e-05,
+            "pct": 0.22291829167506716
+          },
+          "physical": {
+            "count": [
+              0,
+              0,
+              256
+            ],
+            "mean": 1.541616814102316e-05,
+            "sensitivity": [
+              [
+                0,
+                0,
+                256
+              ],
+              [
+                0,
+                0,
+                256
+              ]
+            ],
+            "min_abs": 1.6567706093706391e-06,
+            "delta": 1.5416168141026143e-05,
+            "pct": 0.0508723354255336
+          },
+          "reserve": {
+            "count": [
+              256,
+              0,
+              0
+            ],
+            "mean": -0.004425123154015538,
+            "sensitivity": [
+              [
+                256,
+                0,
+                0
+              ],
+              [
+                256,
+                0,
+                0
+              ]
+            ],
+            "min_abs": 0.0029126840831320555,
+            "delta": -0.004425123154015553,
+            "pct": -0.44251950975546794
+          }
+        },
+        "pairs": {
+          "sc_other": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.9770583045109893,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "sc_spot": {
+            "opposite": 256,
+            "share": 1.0,
+            "flat": 0,
+            "corr": -0.998830282700372,
+            "sensitivity": [
+              256,
+              256
+            ]
+          },
+          "other_spot": {
+            "opposite": 0,
+            "share": 0.0,
+            "flat": 0,
+            "corr": 0.9657159000157394,
+            "sensitivity": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "local_sha256": {
+    "nodes.csv": "a80c45dda3d1c209fcf2e3f8e919c221e18e1c166868dcb3ff174b2396371033"
+  }
+}

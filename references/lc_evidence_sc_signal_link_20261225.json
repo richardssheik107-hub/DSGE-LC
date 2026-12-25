@@ -1,0 +1,28 @@
+{
+  "mapping": "Experimental mapping only. Planned annualized rates not assumed observed; compare lagged model plan with current survey announcements, never treat public plans as true demand.",
+  "quote": 10,
+  "units": [
+    "monthly",
+    "daily"
+  ],
+  "timing": [
+    "all",
+    "early",
+    "late"
+  ],
+  "price": "real",
+  "rank": "10",
+  "test": "Known strictly before the current quote, using the same mask for prediction and realization. No presumption of being known before the price change began. Match each scalar to the range formed by deleting at most one included change, preserving dates. Compare three correlations in combination, retaining changes that fail the policy checks.",
+  "names": [
+    "py",
+    "pg",
+    "yg",
+    "aligned",
+    "residual"
+  ],
+  "tests": [
+    "primary",
+    "sc"
+  ],
+  "joint": "Coherence requires one convex combination of the actual same-date vectors. Within-regime consideration only. Last ten dates retained separately from the earlier thirteen valid ones."
+}
