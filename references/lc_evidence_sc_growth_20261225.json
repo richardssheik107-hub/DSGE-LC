@@ -1,0 +1,52 @@
+{
+  "states": [
+    "primary",
+    "sc"
+  ],
+  "periods": {
+    "early": 20,
+    "all": 24
+  },
+  "sources": {
+    "P": [
+      0,
+      0
+    ],
+    "lastP": [
+      0,
+      1
+    ],
+    "nextP": [
+      0,
+      -1
+    ],
+    "lastH": [
+      2,
+      1
+    ],
+    "basis": [
+      3,
+      0
+    ]
+  },
+  "methods": [
+    "all cells",
+    "leave out one paired change"
+  ],
+  "metrics": [
+    "corr",
+    "capacity",
+    "rate",
+    "days",
+    "capacity_per_day",
+    "q_per_day",
+    "corr_per_day",
+    "min_capacity",
+    "max_capacity",
+    "min_per_day",
+    "max_per_day",
+    "min_rate",
+    "max_rate"
+  ],
+  "scope": "2024-06 to 2026-06 levels. Twenty prior changes ending February. The 24-change window is retrospective only. Positive lag uses the previous regressor. Ten ranks times close and settlement. Additional check excluding rank seven. No fitted trend. Component contributions use a common denominator. Bounds are arithmetic, not confidence intervals."
+}
