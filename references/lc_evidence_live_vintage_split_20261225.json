@@ -1,0 +1,12 @@
+{
+  "id": "476",
+  "parents": [
+    446,
+    453,
+    475,
+    "475b"
+  ],
+  "known": "#475b ruled out every full-window fixed short schedule across two production sources. #446 and #453 previously examined a September 2025 split for prices and flows. Do not choose a date using inventory fit. This is a retrospective falsification, not an independent forecast or a change to the model.",
+  "design": "Fix 2025-10 as first later production month, index 15 starting July 2024. For both production sources, all 8 designs at H=1,2,3,6, check (all) exact archived #475 and #475b; (early) first 13 stock dates only; (late) later 9 stock dates only retaining earlier production; (joint) full 22 stock levels with a separate retention curve per production vintage regime. Rates follow the production lot even after the cutoff. Both panels include all 24 production months. Any pre-July-2024 balances expire as in #475, no new balance at the cutoff. Two-regime joint rules nest the constant full-window rule and imply early feasibility. No implication of feasibility of the late-only constant rule if regimes differ. Compare exclusions and lower bounds without imposing a preferred sign.",
+  "numerics": "64 designs, each with four LPs. Same decision thresholds, unscaled primal and corrected dual tests as #473-475b. Verify against archived constant-window answers per source. Cross-check A/B with independent lifetime formulation. Do not release stock levels or fitted coefficients. No change to the structural model or estimated policy."
+}
