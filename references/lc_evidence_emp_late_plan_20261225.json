@@ -1,0 +1,17 @@
+{
+  "study": 326,
+  "frozen_local": "2026-12-25T14:45:00+08:00",
+  "targets": ["2026-07","2026-08","2026-09","2026-10","2026-11"],
+  "history_end": "2026-06",
+  "history_sha256": "4b030343177eb80c63f25d7b5e68b0385564e28366aa998b9d20f2f8c96782df",
+  "agency": "通惠期货",
+  "listing": "https://www.thqh.com.cn/research.aspx?cid=419&zcid=424",
+  "choice": "For each closed target month choose the earliest dated accessible weekly PDF in the public listing after month end with both production by route and printed utilization in that edition. Keep every later version and repeat on the latest qualified edition. Ignore forecasts, same-month rows and charts. Record gaps rather than splice different surveys.",
+  "fallback": "If the agency listing is incomplete, preserve which months are missing. Check alternative reports separately as validation only. Do not replace the primary panel using another agency.",
+  "known": "The prior archived 28 August report includes July. The inherited vintage extractor had recorded this row. The earlier core assembly limited its analysis to June. Treat all extensions as retrospective, not a live forecast.",
+  "measures": ["share_total_variation", "spodumene_signed_gap", "opposite_output_growth", "opposite_rate_change", "vintage_changes"],
+  "outcome": "Average 0.5 times L1 distance of each monthly three-route primary share vector to frozen weights. Compare means of signed SC share minus the same weight. Count SC output change opposite to combined mica and salt change; for rate changes count opposite SC versus mica only. Use June as first lag then consecutive observed levels only, including ties in the denominator. Keep reported rates in percentage points. Count revisions versus section 320 and across new editions by field.",
+  "weights": {"pre_joint":["2023-01","2024-04"],"all":["2023-01","2026-06"],"last12":["2025-07","2026-06"]},
+  "order": ["sc","mica","salt"],
+  "weight_rule": "Before observing the extensions, freeze the ratio of summed route output to summed three-route output over each indicated period. No new month can enter the weights or model parameters. No inferential test or causal interpretation."
+}

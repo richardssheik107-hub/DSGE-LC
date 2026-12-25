@@ -1,0 +1,37 @@
+{
+  "aim": "Follow-up power check after 324, no retrospective change to initial scores. Can the shape of the three-route growth history distinguish the declared local supply alternatives?",
+  "start": 20,
+  "levels": [
+    16,
+    22,
+    42
+  ],
+  "replications": 1024,
+  "seed": 202612251507,
+  "measurement": [
+    0,
+    0.1,
+    0.5
+  ],
+  "cutoff": 0.8,
+  "cond_max": 10000000000000,
+  "original": [
+    "sc",
+    "mica",
+    "salt"
+  ],
+  "views": [
+    "routes",
+    "relative"
+  ],
+  "relative": [
+    "log SC - log salt",
+    "log mica - log salt"
+  ],
+  "variance": "Independent symmetric measurement disturbances on monthly log quantities. SD of their first differences = 0, 10% or 50% of each candidate's pooled RMS demeaned route growth in that window. No independent date or grade assumed.",
+  "score": "Helmert contrasts of first differences remove the mean of each series. Finite sample covariance and a common profiled scale, log determinant plus dimension times log standardized squared length. No Gaussian likelihood or forecast interpretation for discrete draws. If any covariance is singular or ill-conditioned skip that design for ALL candidates and report.",
+  "check": "No tuning. Each family and each exact grid point must be recovered for at least 80% of repetitions separately. Report actual rankings for monthly and daily production as exploratory. Price, inventory, futures and follow-up market held out of score. Compare cases only on shared designs.",
+  "split": "16 months 2023-01..2024-04 prior calibration, 22 months 2024-05..2026-02 historical diagnostic, 42 months 2023-01..2026-06 overlapping retrospective. Price information excluded. No causal identification.",
+  "controls": "No nonlinear solved claim. Sales, costs, inventory, output and growth are not rescaled in the model. Normalizing the loss profiles only a statistical scale.",
+  "cases": "Same 37 as emp_supply. Shared residuals and innovations within each candidate. Finite horizon from same anchor."
+}

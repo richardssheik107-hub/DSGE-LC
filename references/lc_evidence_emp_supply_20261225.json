@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "parent": "emp_anchor/mix",
+  "base_state": 27,
+  "original_signs": 4,
+  "names": [
+    "slots_sc",
+    "slots_mica",
+    "arrivals_sc",
+    "arrivals_mica"
+  ],
+  "families": {
+    "common": [],
+    "slots": [
+      0,
+      1
+    ],
+    "arrivals": [
+      2,
+      3
+    ],
+    "both": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "rho": [
+    0,
+    0.5,
+    0.8
+  ],
+  "sigma": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "limit": 0.21,
+  "meaning": "Independent symmetric signs. b=1+d for self-run hours, standard arrival quantity = 1+d before costly diversion. Positive d expands supply. No change to existing technologies, risk-sharing or custody. No observed shortage imposed.",
+  "identification": "Screen 37 local candidates. All added coordinates within a candidate have the same AR coefficient and innovation SD. Use original non-stationary-wealth anchor, actual horizon and conditional moments. Recompute leading risky portfolios, not first-order portfolio slopes.",
+  "price_gate": 1e-7,
+  "linear_gate": 1e-8,
+  "center_gate": 1e-10,
+  "mean_gate": 1e-10,
+  "branches_gate": 1e-10,
+  "inference": {
+    "burn": 20,
+    "sample_levels": [
+      16,
+      22,
+      26,
+      42
+    ],
+    "training": "2023-01:2024-04 only. Compare two relative dispersion ratios: SD of growth of SC vs (mica+brine) and mica vs brine relative to SD of primary growth. Minimum sum of squared log discrepancies to ratios of expected sample variances (square-rooted); no thresholds retuned, ties by order. All signs and magnitudes of individual outcomes held back from score.",
+    "evaluation": "Historical windows 2024-05:2026-02, also to 2026-06. Compare both calendar and daily aggregation. Read production direction, shares, price correlation, inventory and log(F/P), and absolute SD independently. No structural estimates without identification.",
+    "recovery": "Finite sample identification against same grid and known model, base vs 3 alternatives, test all grid points. 1024 synthetic replications, stratified by horizon, no mixture of repetitions. Require at least 80% correct family, at least 80% exact joint specification for every eligible setting. Report distinct and common failures even if no choice passes.",
+    "seed": 202612251510,
+    "replications": 1024,
+    "matched": 0.8,
+    "inventory": [
+      0,
+      0.5,
+      1
+    ],
+    "objective": "sum of squared log-ratio gaps",
+    "scope": "Local diagnostic before any nonlinear extension; fixed scales; no parameter estimation or historical shocks."
+  }
+}
