@@ -1,0 +1,124 @@
+{
+  "purpose": "216 archive coverage and price reconciliation only. Preserve core vintages. No regressions, fitting or splicing.",
+  "unit": "Nominal CNY per tonne. 216 values already converted. Old source SMM units printed. DW Li and cathode use 10000 as a cross-checked convention, no explicit unit in each heading. Electrolyte LiPF6 units explicit.",
+  "minimum": 10,
+  "period": [
+    "2005-01",
+    "2026-07"
+  ],
+  "selected": "BCDEFGIJRW",
+  "dates": "Use actual dated cached cells. Accept ISO date strings. Keep all positive amounts. Record nonpositive separately, never as zero prices. Day-10 is a checkpoint, not a monthly average.",
+  "alignment": "All observations weighted once per source-month. Recalculate both on common dates too. At least 10 observations outside first/last active months is a coverage screen, not certification of a full calendar. Exact means within 1e-6 CNY per tonne.",
+  "comparisons": "Use paired source averages as printed, not low/high midpoints. Do not splice related grades, survey sources, regional or powder grades. No direct match for G/J/W. No LFP output comparison to price.",
+  "books": {
+    "smm": {
+      "name": "钴锂小金属行业周度数据库-20251016.xlsx",
+      "sha256": "bba3670d63e55cc89c5980f47d8ffcfcffc61c01d487b6165debf9ad86b37dad"
+    },
+    "dw": {
+      "name": "【东吴电新数据库】锂电池材料价格周报-20260612.xlsx",
+      "sha256": "5dfd059c9224cf735bef5a4b544b43c560a756220fbf7ddaf42a17a4d38966a2"
+    }
+  },
+  "rows": [
+    {
+      "key": "smm_battery",
+      "book": "smm",
+      "sheet": "SMM钴锂新能源价格",
+      "day": "B",
+      "column": "C",
+      "header_row": 3,
+      "label": "碳酸锂（99.5%电池级/国产,元/吨）",
+      "factor": 1,
+      "match": "BE"
+    },
+    {
+      "key": "smm_industry",
+      "book": "smm",
+      "sheet": "SMM钴锂新能源价格",
+      "day": "B",
+      "column": "D",
+      "header_row": 3,
+      "label": "碳酸锂（99.2%工业零级/国产,元/吨）",
+      "factor": 1,
+      "match": "I"
+    },
+    {
+      "key": "smm_hydroxide",
+      "book": "smm",
+      "sheet": "SMM钴锂新能源价格",
+      "day": "B",
+      "column": "E",
+      "header_row": 3,
+      "label": "氢氧化锂（56.5% 电池级粗颗粒/国产,元/吨）",
+      "factor": 1,
+      "match": "DR"
+    },
+    {
+      "key": "smm_lfp",
+      "book": "smm",
+      "sheet": "SMM钴锂新能源价格",
+      "day": "B",
+      "column": "Q",
+      "header_row": 3,
+      "label": "磷酸铁锂（动力型,元/吨）",
+      "factor": 1,
+      "match": "F"
+    },
+    {
+      "key": "dw_battery",
+      "book": "dw",
+      "sheet": "锂",
+      "day": "A",
+      "column": "F",
+      "header_row": 3,
+      "label": "SMM电池级碳酸锂",
+      "factor": 10000,
+      "match": "BE"
+    },
+    {
+      "key": "dw_industry",
+      "book": "dw",
+      "sheet": "锂",
+      "day": "A",
+      "column": "E",
+      "header_row": 3,
+      "label": "SMM工业级碳酸锂",
+      "factor": 10000,
+      "match": "I"
+    },
+    {
+      "key": "dw_hydroxide",
+      "book": "dw",
+      "sheet": "锂",
+      "day": "A",
+      "column": "D",
+      "header_row": 3,
+      "label": "氢氧化锂SMM",
+      "factor": 10000,
+      "match": "DR"
+    },
+    {
+      "key": "dw_lfp",
+      "book": "dw",
+      "sheet": "正极材料",
+      "day": "A",
+      "column": "B",
+      "header_row": 2,
+      "label": "磷酸铁锂",
+      "factor": 10000,
+      "match": "F"
+    },
+    {
+      "key": "dw_lipf6",
+      "book": "dw",
+      "sheet": "电解液1 ",
+      "day": "A",
+      "column": "G",
+      "header_row": 2,
+      "label": "SMM六氟磷酸锂（万元/吨）",
+      "factor": 10000,
+      "match": "C"
+    }
+  ]
+}

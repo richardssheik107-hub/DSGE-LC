@@ -1,0 +1,129 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_emp_calendar_20261225.json": "b3ebb55b35f5b06686dcfe8eab046a1ccfe300da5f12433db0ef83e528819247",
+    "references/lc_evidence_emp_anchor_20261225.json": "b76e529e6023d160da5b0ad8d25fdb02205df857f7a29f35a5a3a2d5393382cd",
+    "scripts/lc_evidence/emp_calendar.py": "1ffc849ace4c6a2cfed0bbb686372362a38f1a52377747f54135931181e2f540",
+    "docs/validation/lc_evidence_emp_calendar_20261225.json": "2bec3c6e9e6c2b0897ba2072883780811355e04d12cfc91477b2ae5e65e552c7",
+    "references/lc_evidence_emp216_20261225.json": "a2172a450d032e96c122ce64f1b26541ec7e049054c6694210bb8f95c68370c9",
+    "scripts/lc_evidence/emp216.py": "a45cf194370e1b5435cd1f1685ab6e5244447927cdf628c51d9b3c446db89517",
+    "docs/validation/lc_evidence_emp216_20261225.json": "9e6a4ddd804432573e34a143058a73f38da95b0e24b2acb2909c4ad1900f7faa",
+    "references/lc_evidence_emp216_join_20261225.json": "870140647a785305f4681d676bd0a764ba6dc9a858aae5db403c8286062c480b",
+    "scripts/lc_evidence/emp216_join.py": "c3d5e6b53416d46b389540549a128eebd8c5b2dcaf31aa3454e1d5e437f9c703"
+  },
+  "plan": {
+    "purpose": "216 local augmentation, separate price layers and a lossless left join to calendar 319. No re-estimation, simulation, backfill or substitution.",
+    "span": [
+      "2005-01",
+      "2026-07"
+    ],
+    "baseline": "联合月历A/calendar.csv",
+    "original_width": 97,
+    "frequency": "Calendar month, quote-day snapshot and paired same-source dates are distinct. Use observed records only. Product means are in CNY per tonne. Stock price reported separately in CNY.",
+    "pairs": {
+      "battery_industrial_atk": [
+        "E",
+        "I"
+      ],
+      "hydroxide_battery_wind": [
+        "D",
+        "B"
+      ],
+      "hydroxide_xj_lc_xj_wind": [
+        "J",
+        "G"
+      ],
+      "battery_cross_source": [
+        "B",
+        "E"
+      ],
+      "fine_standard_lioh_atk": [
+        "W",
+        "R"
+      ]
+    },
+    "convention": "left minus right on dates with both prices, and log left minus log right. No LCE conversions or deductions for yields. Battery/industrial is the same-source grade spread. Region and product comparisons remain descriptive only.",
+    "bands": {
+      "battery": [
+        "H",
+        "E",
+        "P"
+      ],
+      "industrial": [
+        "K",
+        "I",
+        "Q"
+      ]
+    },
+    "predeclared": "For both Antaike grades, lower and upper bounds on differences from same-date reported low and high. Preserve the printed averages. Average after matching; missing dates are not zero.",
+    "quoted": "Append exact Wind battery, Wind hydroxide, Antaike battery and industrial to all 348 existing clocks. Wind log F/P and CPI-adjusted spot log changes use exactly the same previous date rank as the old series. Exclude year-month without a previous clock from changes, retain levels.",
+    "equity": "L remains a non-commodity control in the source table. Exclude equity from market and integrated monthly panels.",
+    "main": "Old columns copied verbatim for all 78 calendar months. Treat older or later rows as panel-only. Never impute actual arrival, ownership, sold volume, acquisition cost or supply from product prices."
+  },
+  "pairs": {
+    "battery_industrial_atk": {
+      "days": 1303,
+      "first": "2017-01-12",
+      "last": "2026-04-13",
+      "matched_months": 112,
+      "ten_days": 40,
+      "bands": 1303
+    },
+    "hydroxide_battery_wind": {
+      "days": 2230,
+      "first": "2017-04-05",
+      "last": "2026-07-06",
+      "matched_months": 112,
+      "ten_days": 110,
+      "bands": 0
+    },
+    "hydroxide_xj_lc_xj_wind": {
+      "days": 4432,
+      "first": "2005-01-04",
+      "last": "2026-07-03",
+      "matched_months": 242,
+      "ten_days": 215,
+      "bands": 0
+    },
+    "battery_cross_source": {
+      "days": 1193,
+      "first": "2017-04-05",
+      "last": "2026-04-13",
+      "matched_months": 109,
+      "ten_days": 36,
+      "bands": 0
+    },
+    "fine_standard_lioh_atk": {
+      "days": 1069,
+      "first": "2017-12-06",
+      "last": "2026-04-13",
+      "matched_months": 101,
+      "ten_days": 29,
+      "bands": 0
+    }
+  },
+  "old_rows": 78,
+  "old_columns": 97,
+  "augmented_rows": 259,
+  "augmented_columns": 235,
+  "preserved_fields": 7566,
+  "unchanged_inputs": true,
+  "original_clocks": 348,
+  "clock_levels": 348,
+  "changes": 334,
+  "origin": "a6ed3153eaa54087fac39fbb2acb5ae5afe0a54d30d5b1a3bae10e3657289cb5",
+  "bundle": {
+    "daily.csv": "fb919a90762138465d990e0e42138580619314f660da9e6444a1343fb7319c7e",
+    "matrix.csv": "3d91320081b9a519ca340abd0e822f6f4860f0b85903ae9e869b0e2b9be9b7b7",
+    "monthly.csv": "ad1c0f037616302cca07d3856e51da5ba0af722752c12b1a0dc168ca2d006de1",
+    "quality.csv": "6e06d2cdc6f996db066c5fec5f881674b0b2b242cfc60f663f2c20e2b751b791",
+    "metadata.csv": "3161efe0aed8b8574dfa7ee5329e056a8330e7c7faed572d2ac09f73331eb460",
+    "coverage.csv": "42177b018eff96051c0137b39566edc89637ef8f7f233a46020e8d4fe2f31f11"
+  },
+  "new_joint_months": 0,
+  "local_sha256": {
+    "calendar.csv": "dd555a3b0759416236b27e2d630f1b1955686adc2d5176e106dd56304af51b3d",
+    "clocks.csv": "9e17c3d02e5ca896535e6265259be18ea4a14836d55f00f8ba1d1ee48d08248f",
+    "pairs.csv": "889b32f12f1217a7ca6a4e93ca8305e0fb1958ec66983fad1135b038384f6ac0"
+  }
+}

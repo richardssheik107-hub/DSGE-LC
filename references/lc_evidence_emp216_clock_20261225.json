@@ -1,0 +1,61 @@
+{
+  "section": 340,
+  "task": "Data audit only, no fitting or changes to the primary calendar or observations.",
+  "knowledge": "After reading headers and terminal dates, before computing price agreement. The 216 files are private exports with no independent certification of supplier or release time.",
+  "files": [
+    {
+      "key": "A",
+      "width": 23,
+      "sha256": "eff4d8f6e38f0fda554c2f740acea4e2357aed618dda544437bfed828ebb2f65",
+      "columns": [
+        "B",
+        "E",
+        "H",
+        "O"
+      ]
+    },
+    {
+      "key": "B",
+      "width": 24,
+      "sha256": "b7085d2b9d4db9929aa65c3de7ee562c116a4c8c4b4a6fc08179d30670a1ff0c",
+      "columns": [
+        "B",
+        "E",
+        "H",
+        "P"
+      ]
+    }
+  ],
+  "names": [
+    "中国:价格:碳酸锂(电池级,99.5%,国产)",
+    "中国:平均价:碳酸锂(电池级,99.5%,国产)",
+    "中国:最低价:碳酸锂(电池级,99.5%,国产)",
+    "中国:最高价:碳酸锂(电池级,99.5%,国产)"
+  ],
+  "labels": [
+    "Wind",
+    "安泰科",
+    "安泰科",
+    "安泰科"
+  ],
+  "measures": [
+    "wind",
+    "antaike_average",
+    "antaike_min",
+    "antaike_max"
+  ],
+  "cny_t_multiplier": [
+    1,
+    10000,
+    10000,
+    10000
+  ],
+  "purpose": "Use Wind outright level and Antaike average as separate battery-grade candidates only. Antaike low and high are supplementary bounds. Industrial grade, Xinjiang, hydroxide and equity fields are excluded. Do not infer SMM provenance from a price match.",
+  "comparisons": [
+    "Full Dongwu daily SMM workbook on exact dates only, then its LC trading sessions, then all dates and every declared rank from the signed #321 ledger. No carrying across blanks, shifting dates, interpolation or substitution.",
+    "Cross-check the #330 extended LC calendar, front contracts and dates. Check new-quarter overlap at each rank, including the rank-10 alternative retrospective spot. Name missing dates as missing, not zero. Do not use any early-July data to fill later ranks.",
+    "Exact if absolute difference <= 0.000001 CNY/t. Percent deviation uses Dongwu SMM as denominator. Report medians, mean absolute percent deviations and maxima on matched dates. Keep the original futures prices when checking whether the sign of F-P changes; opposite means strict sign reversal with zero separate. Use both close and settlement. Do not select a preferred rank from results."
+  ],
+  "threshold_cny_t": 0.000001,
+  "privacy": "No raw series or private workstation paths in published files. Counts, dates and error metrics only."
+}

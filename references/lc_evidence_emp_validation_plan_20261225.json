@@ -1,0 +1,16 @@
+{
+  "section":330,
+  "purpose":"Check the latest common calendar after section 321 without fitting the observed response.",
+  "cut":"2026-06",
+  "targets":["2026-07","2026-08","2026-09","2026-10","2026-11"],
+  "clock":"Use the tenth trading day of the union of observed LC raw daily contract bars in the pre-existing source registry. Check rank by available individual contracts; retain calendar shortages. No interpolation or substitution of a neighboring date.",
+  "F":"Sina daily individual next-month LC contract, close in CNY/t; keep settlement separately and check day range, code and date. Secondary source.",
+  "P":"Same daily SMM battery-grade LC outright spot in CNY/t as section 321. Use the existing Dongwu battery-grade input or a later edition verified over the earlier reference dates. A different price index, GFEX settlement, industrial grade, contract quote, change rate, implied level or chart cannot fill the primary series. Any explicit same-day SMM disclosure lacking a version check remains separate.",
+  "b":"log(F/P), not expected premium. Real spot change follows the same chained CPI. Do not calculate a basis from different days or sources of unverified grade.",
+  "Q":"Section 326 Tonghui same-month three-route observed physical tonnes (SC, mica, salt). Exclude recycled. A grade breakdown or Hicend/EA supplementary observations cannot fill missing components.",
+  "I":"Mysteel Chinese domestic LC manufacturer or smelter monthly inventory, printed text in tonnes, not total, chart, warehouse, downstream or weekly survey. Verify June overlap and keep the displayed article date and time. Later releases are not visible at a prior quote.",
+  "visibility":"Use strictly earlier calendar dates. For reported inventory growth take the latest successive pair both published before the quote, never auto-lag by one. Compare month labels and dates. For production mark report and listing dates separately from any first release, even if publication cannot be confirmed.",
+  "rules":"Require full adjacent months for a joint change. Never reconnect across a missing month; record all five months and available sides. Report complete coverage, direction counts and ledger of publication lags only; do not tune parameters, test significance, revise historical weights or claim a prospective holdout. If F and I only, compare their adjacent log changes separately using consecutive same-contract returns and reported inventory levels. Do not classify an auxiliary comparison as joint validation.",
+  "known":"June and earlier observations were inspected. Section 326 examined July production and partial August fields, Hicend June-November and East Asia bound checks. Price archives and public supply survey directories may contain later rows. Treat as retrospective.",
+  "access":"Historical authorized archives or openly published documents only. Preserve hashes, errors and unsupported months. No login, no challenge workarounds, no commercial row publication."
+}

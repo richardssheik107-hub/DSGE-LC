@@ -1,0 +1,49 @@
+{
+  "purpose": "216 local augmentation, separate price layers and a lossless left join to calendar 319. No re-estimation, simulation, backfill or substitution.",
+  "span": [
+    "2005-01",
+    "2026-07"
+  ],
+  "baseline": "联合月历A/calendar.csv",
+  "original_width": 97,
+  "frequency": "Calendar month, quote-day snapshot and paired same-source dates are distinct. Use observed records only. Product means are in CNY per tonne. Stock price reported separately in CNY.",
+  "pairs": {
+    "battery_industrial_atk": [
+      "E",
+      "I"
+    ],
+    "hydroxide_battery_wind": [
+      "D",
+      "B"
+    ],
+    "hydroxide_xj_lc_xj_wind": [
+      "J",
+      "G"
+    ],
+    "battery_cross_source": [
+      "B",
+      "E"
+    ],
+    "fine_standard_lioh_atk": [
+      "W",
+      "R"
+    ]
+  },
+  "convention": "left minus right on dates with both prices, and log left minus log right. No LCE conversions or deductions for yields. Battery/industrial is the same-source grade spread. Region and product comparisons remain descriptive only.",
+  "bands": {
+    "battery": [
+      "H",
+      "E",
+      "P"
+    ],
+    "industrial": [
+      "K",
+      "I",
+      "Q"
+    ]
+  },
+  "predeclared": "For both Antaike grades, lower and upper bounds on differences from same-date reported low and high. Preserve the printed averages. Average after matching; missing dates are not zero.",
+  "quoted": "Append exact Wind battery, Wind hydroxide, Antaike battery and industrial to all 348 existing clocks. Wind log F/P and CPI-adjusted spot log changes use exactly the same previous date rank as the old series. Exclude year-month without a previous clock from changes, retain levels.",
+  "equity": "L remains a non-commodity control in the source table. Exclude equity from market and integrated monthly panels.",
+  "main": "Old columns copied verbatim for all 78 calendar months. Treat older or later rows as panel-only. Never impute actual arrival, ownership, sold volume, acquisition cost or supply from product prices."
+}
