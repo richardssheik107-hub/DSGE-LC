@@ -1,0 +1,31 @@
+{
+  "id": 425,
+  "parents": [
+    320,
+    393,
+    402,
+    406,
+    415,
+    421
+  ],
+  "rationale": "A response to the #421 result that a literal aggregate plan shock improves quantities but worsens prices and the basis, and #402 where days explain part of the gap. Are ordinary month length and secular growth being sent to a production line as a sudden change in intensity? Examine two explicit observation alternatives with no tuning on the target months.",
+  "cases": [
+    0,
+    1
+  ],
+  "mappings": [
+    "days",
+    "expansion"
+  ],
+  "calendar": [
+    "2024-08",
+    "2025-09"
+  ],
+  "train": [
+    "2023-01",
+    "2024-04"
+  ],
+  "denominator": "Sum of original monthly route output divided by that route's printed utilization fraction, divided by days in the month. Fit log of this daily denominator to a constant and one linear monthly time trend in the 16 pre-window dates only; no filtering or intercept adjustment to hold-out. Verify via log productivity changes weighted by triangular time weights and show rounding sensitivity at +/-0.5 percentage point. The denominator can reflect activity and survey scope, not only physical assets. Use this as an external representative-line scale sensitivity; neither real-time nor a reinvestment law.",
+  "mapping": "For days, log d is calendar month days growth; b=0. For expansion add b, the pre-period linear slope per month. Given the reported industry plan growth g, implement only g - log d - b in inherited schedule intensity. Independently re-solve #421 from the very same frozen states with only that field changed. Map log output growth back to monthly total by adding log d + b and log physical inventory growth by adding b only (a stock). Do this in both the unchanged and intervention arms. Preserve all other #415 tree quantities, market data and metrics. Treat calendar month duration and scale as an observation experiment outside the tree. No assertion that the original stock-flow equation aggregates exactly under changing mass. No price responses estimated or step sizes optimized. Compare to direct growth g and calendar-plus-scale alone for output. Report how much model physical consistency is disturbed by the mapping using the implied net shipment difference, never call it observed sales.",
+  "checks": "Same 8 retrospective smoothed histories, 14 dates and 13 early notices. No dropping required re-solves and no score over a failed month. Reuse an identical case only if its inherited schedule and state are unchanged (including equal duration months), or if matching frozen #421 witness precisely. Independently check all changed decisions. Report components and joint error, #421 differences on complete like-for-like windows only. Keep local unadjusted and adjusted series and rejected attempts. Reconstruct annual/monthly scale from earlier data without any control outcome. No fitting the trend to prices or inventory."
+}

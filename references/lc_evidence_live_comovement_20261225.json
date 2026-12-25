@@ -1,0 +1,25 @@
+{
+  "id": 431,
+  "parents": [320, 359, 361, 396, 429],
+  "certificates": {
+    "live_announced": "02af7414d40495fdd2217a37b97f0be0e721fa4b927319aaf6301081a6b2274e",
+    "live_plan": "8ba26e3414e0b790d7db1bcd58c6b48f110a8206f4645beeee76d839c8ffa0be",
+    "live_curve": "da29ee566d7f22a648b986966183a9f5beb0d34d6641da3257b02baa7cb442a6",
+    "emp_routes": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82"
+  },
+  "targets": ["2024-08", "2026-06"],
+  "earlier_end": "2025-09",
+  "rank": 10,
+  "counts": {"early": 22, "initial": 13, "extension": 9, "clean": 15},
+  "minimum": 7,
+  "design": "Retrospective after #396/#421, without a model solve. Take the 23 consecutive changes of #429 inputs. Build every change against the preceding calendar month before selecting dates. Keep all 23 in the licensed ledger. For public comparisons use #396 strict earlier publication only (same-day excluded), its two disjoint phases and its clean subset (current target unflagged in #359). These sets overlap. Report counts of publication before month, later survey after quote day, settlement outside daily range and neighbouring source warnings. No tradeability or order-flow claim. No screen on prices or outcomes.",
+  "parts": ["plan", "execution", "scope"],
+  "identity": "Q = #320 three primary routes, T = #359 subsequently disclosed total survey, L = within-bulletin planned total. A = log(L_t/T_prev), E = log(T_t/L_t), W = diff log(Q/T), q = diff log Q. Check time, same issuer record, contract and quantity identities. W measures changing coverage, composition and survey differences, not recovery output. Secondary calendar check subtracts diff log days from q and A only. Keep all comparison variables unchanged.",
+  "observables": ["spot", "wind", "contract_close", "contract_settle", "inventory", "spot_close", "spot_settle", "wind_close", "wind_settle"],
+  "clock": "Use #396 SMM or Wind battery-grade spot and the same named contract from month t-1 F2 to t F1, closing or settlement prices, with the same CPI deflator for changes. Inventory is log monthly change in the #396 Mysteel factory stock survey. Basis is current log F1/P, never change in basis or expected premium. Retain price warnings. Compare to #361 matched contracts. No missing contract roll or interpolation.",
+  "statistic": "Within each window and for each variable y, center observations and divide sum of cross-products with A,E,W by the product of centered norms of q and y. Sum equals corr(q,y); do not normalize components separately. For the full early group further split pooled contributions into within-initial, within-extension and between-period means on pooled scale. Record quantity-variance allocation by using y=q. Only retrospective covariance accounting. A incorporates calendar and other contemporaneous information; E and W require later data. Adjacent changes reuse levels.",
+  "stability": "Recenter and rescale after dropping each retained growth observation in turn. Separately omit each underlying monthly level and both changes touching it if retained; never reconnect excluded dates. Publish component minima/maxima and counts below zero, no omitted-month identities. Retain all windows with at least seven changes. All calculations duplicated in an independent scalar audit using pairwise differences and separately read archive tables. Local A/B runs and hashes must agree.",
+  "tolerance": 1e-10,
+  "precision": 5,
+  "privacy": "Save licensed monthly changes and deletion assignments only outside the repository. Public results limited to checksums, date counts and rounded correlation-scale aggregates. No per-date values or signs, absolute moments, no hypothesis tests, no prospective claims."
+}

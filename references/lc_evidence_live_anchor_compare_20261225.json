@@ -1,0 +1,37 @@
+{
+  "id": 440,
+  "parents": [
+    429,
+    436,
+    437,
+    438,
+    439
+  ],
+  "known": "#437 six plan-only primary scores all beat the zero benchmark but the direct announcement RMSE ratio is 0.556. Before reading #438; preliminary #439 indicates some observed signals cannot be reproduced. Check stronger public-only benchmarks before adopting a candidate.",
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean",
+    "before_month"
+  ],
+  "controls": [
+    "zero",
+    "notice",
+    "notice_price",
+    "carry",
+    "carry_lag"
+  ],
+  "trace": "Match exactly the six #437 designs. Compare a flat zero, planned growth with other components zero, previous day-10 log F1/P as price and planned growth as output with the rest zero, planned growth and previous basis carried forward only for basis, and both carried forward basis and previous basis for price plus plan. The first futures contract is not a guaranteed spot settlement at next month's day 10. No CPI values are used to construct the price signal.",
+  "models": [
+    "survey",
+    "both",
+    "replace_p",
+    "replace_q",
+    "replace_pq",
+    "add_wedges",
+    "add_wedges_carry"
+  ],
+  "evaluation": "Reuse the preregistered main weights for survey and both. For each dual-signal estimate m, use the observed lagged basis b and plan g instead of the corresponding *fitted* parent coordinates. replace_p predicts b + E[log(P'/F)] weighted, replace_q predicts g + E[log(Q'/N)] weighted. replace_pq changes both, holding the model's other two predictions fixed. add_wedges uses these first two but zero inventory change and zero next log basis. add_wedges_carry uses these first two and previous basis instead of zero, keeping inventory unchanged. These are observation mappings, not policies or evidence that any parent matches both signals. Do not use target inputs or optimize any estimate.",
+  "diagnostics": "Primary score comparison with notice and notice_price. Report component ratios vs zero and equal-weight joint, changes to each score and paired wins, deletion and deletion of adjacent growth records sharing a source month (do not splice). For actual observed anchors isolate add_wedges vs notice_price as the incremental effect of the two model conditional corrections. Prespecified contrasts with the same error normalization by target sums of squares. Include all quote pairs, 13 and 9, contemporaneous flag-free, and all five prior bandwidths in the main early 22. Counts only on pre-month subset. No formal inference. No date-level publication."
+}

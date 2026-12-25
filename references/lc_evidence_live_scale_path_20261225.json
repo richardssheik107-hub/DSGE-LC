@@ -1,0 +1,56 @@
+{
+  "id": 426,
+  "parents": [
+    320,
+    421,
+    425
+  ],
+  "design": "Check the already reported #425 monthly expansion slope against the accepted #320 route panel. Retrospective diagnostic using previously inspected data. No refit after April 2024, no shock inference, parameter selection, change in the equilibrium or estimation.",
+  "calendar": [
+    "2023-01",
+    "2026-06"
+  ],
+  "train": [
+    "2023-01",
+    "2024-04"
+  ],
+  "main_n": 16,
+  "other_n": [
+    7,
+    12
+  ],
+  "routes": [
+    "sc",
+    "mica",
+    "salt"
+  ],
+  "sections": {
+    "review": [
+      "2024-05",
+      "2025-09"
+    ],
+    "later": [
+      "2025-10",
+      "2026-06"
+    ],
+    "early": [
+      "2024-08",
+      "2025-09"
+    ]
+  },
+  "sampling": "Score monthly changes on consecutive months at original dates, including the prior month before each evaluation starts. Main 17 and later 9 are disjoint. Early is an overlapping subset: use #421 near paired issue date strictly before quotation date, all eight tapes agree. Do not bridge the omitted month; no cumulative early return.",
+  "input": "B_i=Q_i/(displayed operating percent/100), B=sum_i B_i, X_i=B_i/calendar days, X=sum_i X_i. No recycling or outside numerator. An implied survey scale, not physical capacity. Report log changes times 100; positive errors mean actual minus mapped growth.",
+  "models": {
+    "daily": "OLS slope of log X plus log change in days. Compare exactly with #425.",
+    "monthly": "OLS slope of log B, no day term.",
+    "calendar": "Log change in calendar days only.",
+    "flat": "Zero change in B."
+  },
+  "metrics": "Compare actual log B changes with each increment by MAE and RMS (all four mappings). For the two disjoint windows also give cumulative change and cumulative residual, no level reset of fitted coefficients. Give daily residual accumulated since April 2024 across both windows. Compare independent level extrapolation errors starting at the fitted pre-window intercept for the two trend models without re-anchoring on an observed level. Only the pre-window slopes are operative. Trailing 7 and 12 use the identical endpoint and report the same descriptive checks; never select by loss.",
+  "drift": "Use log-mean additive contributions to log daily scale changes, split each into change in log output per day and minus change in log printed utilization. Subtract each component contribution to the pre-window OLS slope using its triangular increment weights. Sum across each disjoint window only. This is an accounting attribution under the same denominator identity.",
+  "rounding_pp": 0.5,
+  "bounds": "Allow all printed rate cells to move independently by 0.5 percentage point each way, keeping measured output fixed. Optimize linear combinations of log aggregate scale over their shared monthly box; combine coefficients before evaluating. Bound the mean slope, net cumulative gap, and individual monthly errors for the main design. RMS bounds from separate monthly extrema are conservative and need not be jointly attainable.",
+  "vintages": "Inspect complete closed paired #320 editions. In addition to selected versions use earliest and latest closed paired rows by publication date then report id per month. Display aggregate affected counts and training slope sensitivity. Do not use partial or unfinished observations. Compare exposure to dated report changes, retaining all dates.",
+  "checks": "Check against four stored #425 trends. Verify with a second arithmetic implementation using direct log ratios, slope via centered pairwise differences, independent cumulative paths, and cell-box endpoint witnesses. Run fresh A and B reads on the corresponding #320 and #421 archives.",
+  "disclosure": "No input levels, dated changes, absolute single-month values, overlapping single-observation differences or commercial arrays in the repository. Publish aggregate log-point diagnostics only (post-period magnitudes rounded to 0.01, pre-window slopes to 0.0001); early group errors only. Store private tables outside the project."
+}

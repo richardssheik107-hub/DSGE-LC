@@ -1,0 +1,30 @@
+{
+  "id": 427,
+  "parents": [
+    320,
+    393,
+    415,
+    421,
+    425
+  ],
+  "known": "After #425 where the 13-date joint error of the restricted portfolio declined to about 1.011 when adding days and pre-period trend, still above one. Check whether the industry factor counted capital growth already present within the model. This is a targeted sensitivity, not an unexplored sample.",
+  "scope": "The same eight #415 smoothed histories in each rule; same publication ratio, quote timing, inherited monthly states, outcome definitions and date coverage as #421/425. Only the map between producer intensity and industry totals changes. Do not alter a choice, production cost, shock, borrowing limit, pricing equation or policy to improve the score. Report all cases and any failures together.",
+  "cases": [
+    0,
+    1
+  ],
+  "maps": [
+    "daily",
+    "monthly"
+  ],
+  "train": [
+    "2023-01",
+    "2024-04"
+  ],
+  "evaluation": [
+    "2024-08",
+    "2025-09"
+  ],
+  "method": "At each selected node measure installed effective capital K=Kactive+ramp dot pipe from x[6], x[9:11] and p.ramp_weights, before the actual production decision, once at the previous date and once at the current date. Check the inherited 27 states and equality across all innovation signs. The model already contains log growth k in this capacity. The residual industry growth applied is b minus k, where b is the loglinear pre-window OLS trend in the inferred capacity measure, not actual current data. Do not subtract active line availability, a current decision. Daily uses the trend in sum of Q/u divided by calendar days and d=log month-length ratio. Monthly uses the trend in sum of Q/u itself and d=0. For each use industry plan growth minus d minus b plus k in the inherited schedule and map new and original outcomes back by adding d+b-k to log output and b-k only to log inventory. Declare this outside the dynamic law and reconcile the implied offtake gap. No division of a stock by days and no trend on prices. The installed-capital part of the total scale must then imply d+b exactly by construction. Do not use this tautology as verification of market fit.",
+  "comparisons": "Both cases x two backgrounds x eight smoothed histories x all 14 target dates. Paired log outputs versus original unaltered path from its own same previous state. Score the 13 strict early notices and 14 full target months separately only when every required tree is feasible. Report component and joint relative RMS only, and the direct notice comparator. Compare continuous daily case to #425; separate calendar convention from double counting. Check revisions versus the plan and root active constraints. Full checks on 16 signs and all tree depths, independently reconstruct outputs including conditional market aggregates. Use identical primary and fallback seeds to #421 and retain all rejected attempts. No cherry picking and no forecasts from the smoothed histories."
+}

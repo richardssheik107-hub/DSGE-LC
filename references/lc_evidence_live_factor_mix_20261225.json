@@ -1,0 +1,52 @@
+{
+  "id": 432,
+  "parents": [
+    396,
+    415,
+    429,
+    430,
+    431
+  ],
+  "known": "Actual P vs output has been studied, including #303 and #396. #421 pointed to opposite effects of a schedule on P and Q. At registration #430 is still solving and #431 is not yet available. No regime, price, window, target or calibration is selected on #430 outcomes.",
+  "question": "Does the model price-quantity relation reflect variation in announced plans across months, or costs vs demand within an identical announcement? Which components of the price-output relation and co-movement of stock and basis are missing, even with actual plans? Do not identify any observed execution gap as a structural shock.",
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "cases": [
+    0,
+    1
+  ],
+  "arms": [
+    "plan_only",
+    "capital_plan"
+  ],
+  "pairs": [
+    [
+      "spot",
+      "q"
+    ],
+    [
+      "q",
+      "stock"
+    ],
+    [
+      "spot",
+      "basis"
+    ]
+  ],
+  "terms": [
+    "demand",
+    "operating",
+    "investment",
+    "demand_operating",
+    "demand_investment",
+    "operating_investment",
+    "triple"
+  ],
+  "design": "Cross each historical date with all eight physical signs (equal weights with the redundant collateral sign already checked by #430). Validate the ordering against the original model support and check every A/B input. No reweighting by observed outcomes. Skip a whole window with any unverified branch. Treat each date as an independent comparison from the same parent and each contemporaneous shock as independent of the actual plan in this test design. Do not call this the stationary distribution or an empirical independence restriction.",
+  "metric": "Population moments with equal date weights and simultaneous signs. Normalize covariance terms by the product of the relevant two sample standard deviations, either model (to sum to the model correlation) or actual (to compare scale). Reconcile the covariance of means and within-month covariances via seven orthogonal products of centered signs including interactions. Confirm by direct enumeration and differences. For price and output compare price covariance with published log ratio and with actual/model output less that plan. For every pair compute the covariance projected on the same actual announcement and the residual using centered slopes, actual and model. Include ratios of model to actual standard deviations. Do not release unscaled monthly inputs, fitted values or unscaled covariances.",
+  "robustness": "Both spot and forward quote definitions. Preserve early 22, initial 13, extension 9 and flag-screened 15 dates, checking delete-one ranges. Descriptive diagnosis on already seen dates. No estimator or policy selection."
+}

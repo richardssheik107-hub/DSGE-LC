@@ -1,0 +1,28 @@
+{
+  "id": 430,
+  "parents": [
+    351,
+    355,
+    396,
+    415,
+    421,
+    429
+  ],
+  "known": "In the smoothed #421 history, a higher inherited plan reduced current spot even as it raised output. #429 and actual #430a LFP signals still processing at design time. Test whether same-month demand news can reverse the relation on supported shocks. No shock fitted from price, quantity or basis and no adoption of a fitted probability kernel.",
+  "dates": [
+    "2024-08",
+    "2026-06"
+  ],
+  "arms": [
+    "plan_only",
+    "capital_plan"
+  ],
+  "cases": [
+    0,
+    1
+  ],
+  "timing": "Use the #415 initial tree and every one of its one-step successors. Each sibling carries its actual first positive or negative demand component through the 1:2:1 order queue, and the simultaneous cost and investment signs. There are eight physical states; solve for the positive collateral marker and separately verify original conditions and policies at both markers. Keep all endogenous inherited flows from the same parent. Condition the child state on the publication's planned-to-prior ratio times previous simulated output; in capital_plan increase mature capital by the rolling t-2 capacity growth factor applied to installed effective capacity as in #429. Do not treat the announcement as observed at the parent. These are independent inheritance sensitivities before the month-10th-trade observations; no change to the earlier optimization. No demand or price coefficient response fitted.",
+  "solution": "Re-plan three periods with all #415 conditions after changing only those inherited fields. Warm start at the parent subtree, then try anchor once if needed. Evaluate all 16 signs and full conditional tree. Failing any required sibling excludes that entire window score. Keep all attempted branches and no replacement or clipping. Case 0 free, 1 limited. Store all levels and announced data locally only.",
+  "questions": "At each date contrast the conditional means of the four relevant log outcomes under plus vs minus demand (four other physical sign pairs), and the same change for every individual pair. Check if prices and quantities move together under demand news; compare to published schedule growth and real changes separately. Compute the physical 50:50 prediction, and a retrospective lower bound on the squared error allowing any probability between zero and one for the demand sign while keeping the other sign weights equal. Projection minimizes the sum of squared errors divided by the actual per-series zero sums for each prespecified window. This intentionally overgenerous mixture occurs after solving, not inside equilibrium. Report four-series, price-and-quantity and individual infeasible intervals, endpoints, zero benchmarks, and alternate spot/settlement. Compare with direct plan Q and zero change. No tuning or causal interpretation.",
+  "information": "Initial 13 strictly early calendar dates, later 9, all 22, and early flag-clean; include the single same-day month in solves not scores. On five dates 2026-02 through 06 with LFP body releases, ask whether the prior LFP planned growth sign (published before production and quote dates) selects a closer endpoint vs the opposite sign and unweighted means; direction only, not an actual demand measurement. Do not publish the individual dates' observed signs, levels, weights, or exact tiny-sample means. No assumptions about a contract or pass-through coefficient."
+}

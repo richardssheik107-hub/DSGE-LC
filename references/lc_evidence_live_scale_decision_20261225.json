@@ -1,0 +1,34 @@
+{
+  "id": 429,
+  "parents": [
+    320,
+    359,
+    396,
+    406,
+    415,
+    421,
+    425,
+    426,
+    427
+  ],
+  "known": "After #425-426: adding an industry scale factor helped the joint loss of the near schedule comparison at close, but the pre-window linear trend extrapolated too fast. #427 netting and #428 contract repricing were still running. Test the difference between counting industry growth outside a representative line and changing the productive resources available to a producer. These historical samples have been studied and are not prospective validation.",
+  "dates": [
+    "2024-08",
+    "2026-06"
+  ],
+  "cases": [
+    0,
+    1
+  ],
+  "rules": [
+    "plan_only",
+    "fixed_outside",
+    "rolling_outside",
+    "capital_only",
+    "capital_plan"
+  ],
+  "capacity": "Monthly inferred operating denominator C=sum_j Q_j / u_j for the three primary processes, using the exact #320 versions. Fixed monthly growth is the original 16-date log monthly denominator slope with no division by calendar days. Adaptive growth b(t) = [log C(t-2) - log C(t-14)] / 12. Always use the previous year's corresponding month to avoid introducing the same month's duration and remove recurring seasonality. Report the finite support for rounded u +/-0.5 percentage points, also benchmark growth against zero, the pre-period monthly trend and actual denominator movements. t-2 is a conservative statistical month, not a statement about point-in-time data availability.",
+  "design": "Two separate calibrations of what supply expansion means. From the #415 untreated low state, for each month hold all previous signal states, debt, construction pipeline, prior activated lines and prior ore fixed. Plan only sets the inherited schedule to prior Q times the observed planned/prior ratio. Outside cases subtract b from this log plan and add b to observed monthly production and physical stock log growth in both treated and control. Inside cases set beginning mature capital x[6] to x[6]+K_e*(exp(b)-1), preserving old ramp cohorts and all other 26 states. Re-solve once with no changed schedule, and once also setting inherited schedule to actual planned/prior times reference Q. No adjustment to external measurement for inside cases. No calibration of new financing, no assumption the plant came online in that month, no attribution to a structural shock. Internal is an inherited capital sensitivity, not a free increase along a continuous history.",
+  "market": "Use monthly #396 announcements and trade clock. All 23 target dates including same-day release month. Main 22 early compares 13 initial (through 2025-09) and 9 later (2025-10 to 2026-06), plus same-month-window flag-excluded and truly published before month sensitivities where sufficiently long. Retain date counts. Compare to zero, direct aggregate plan, and the denominator-only monthly update. Equal weight relative squared losses for real price, primary production, Mysteel factory stock and first log basis (not SMM). Check alternative quotes. Include within-sample delete-one comparisons, errors and directional agreement, not a likelihood. No pooling of #421's SMM scores with these results.",
+  "checks": "Fresh three-period conditional solution from the same #415 reference. No sample or scale selection after scores. Independently recompute all inequalities, conditional and terminal equations, K_e, construction, dispatch, receipts and physical movements. Validate at all 16 signs. If a root cannot be solved from the original anchor, retry through fixed halfway continuation without clipping. Report all failures and suppress affected scores. Compare the response of operations, use of material, inventory, spot and basis between the two capital arms and vs plan only. Save normalized sensitivities and market comparisons without any commercial input levels."
+}

@@ -1,0 +1,53 @@
+{
+  "id": 439,
+  "parents": [
+    359,
+    361,
+    396,
+    417,
+    436,
+    437
+  ],
+  "known": "This is a follow-up after inspecting #436 and an initial spot/close screen for the discounted plan. In that screen 14 to 16 of the 22 observed pairs lay outside each separate convex hull. The clock and market panels were already examined. Register the remaining geometry, both maps, weighting and sensitivity checks before the complete replay. No prospective claim.",
+  "question": "Can two measurements available before the target quote be matched simultaneously by the same parent states? No target quantity, price change, stock, pricing residual or CPI is matched. This is a coordinate check on #437, not a joint likelihood, policy change, test of causal effects, or score of future surprises.",
+  "calendar": [
+    "2024-08",
+    "2026-06"
+  ],
+  "exclude_same_quote": [
+    "2025-04"
+  ],
+  "initial_end": "2025-09",
+  "windows": {
+    "early": 22,
+    "initial": 13,
+    "extension": 9
+  },
+  "cases": [
+    "free_5_3.csv",
+    "free_6_3.csv",
+    "free_6_4.csv",
+    "near_5_3.csv",
+    "near_6_3.csv",
+    "near_6_4.csv"
+  ],
+  "maps": [
+    "schedule",
+    "physical"
+  ],
+  "quotes": [
+    "spot_close",
+    "spot_settle",
+    "wind_close",
+    "wind_settle"
+  ],
+  "widths": [
+    0.05,
+    0.025
+  ],
+  "tolerance": 1e-9,
+  "inputs": "Require prior month rank-10 day before the announcement and announcement day strictly before target quote day. Pair log(planned/prior) from the same publication and log(prior month F1/prior spot); the previous F1 is the current delivery month and the next F1 changes contract. Use either log(N/Q) or log(E[Qnext]/Q) on the same #436 parents, with their own log(F/P). Retain all 22 rows irrespective of subsequent flags. No future quantities, same-day pool, or hindsight quality filter in the observations. This is pre-quote information and often after the month starts.",
+  "support": "Divide paired logs by the fixed first widths of #437. Test marginal intervals and rectangular containment, then the true discrete nearest-parent Euclidean distance and the relaxed distance to the joint log convex hull. Require a convex combination of at most three original points and check the supporting inequality against all points. For each map also concatenate all six sets to give the most favorable hull and nearest state. Never mix coordinates independently, map definitions, or quote alternatives in the calculation. The pooled set is only a geometric bound and has no weighting or pricing rule.",
+  "reconstruction": "For each distinct tree and map recompute the two reconstructed signals and effective counts at the #437 Gaussian weights and at equal weights. Verify against #437 itself. Report reconstruction versus geometric lower bound, effective counts, and component errors. Report descriptive counts with distance above one fixed width; this is not a significance test. No conditioning on success, no fitted thresholds or reweighting of successors. No assumption of measurement free data or a unique solution.",
+  "output": "Local tables only for dates, log signals, nearest parent, projected points, convex weights and reconstructions. Publish pooled summaries and fingerprints only. Reopen A and B sources, retain the 22 and disjoint 13/9 records as aggregate panels, never publish a one-observation difference."
+}

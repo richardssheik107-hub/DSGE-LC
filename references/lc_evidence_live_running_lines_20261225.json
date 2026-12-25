@@ -1,0 +1,34 @@
+{
+  "id": 435,
+  "parents": [
+    320,
+    393,
+    415,
+    426,
+    429
+  ],
+  "known": "Following #429. An inherited capacity change with RMS 3.13 log points moved model primary supply only about 0.085 log points in the limited portfolio. The 22-date price-output correlation is small and unstable in #431. No choice by model scores. #430, #432 and #434 still running.",
+  "question": "With the same inherited effective installed capacity and known survey plan, how much supply response comes from persistence of previously mobilized lines? Does using the observed early route pattern help the spodumene mix and actual utilization? Not a reconstruction of the prior decision or an exogenous counterfactual on a complete market path.",
+  "dates": [
+    "2024-08",
+    "2026-06"
+  ],
+  "cases": [
+    0,
+    1
+  ],
+  "arms": [
+    "common",
+    "routes"
+  ],
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean",
+    "before_month"
+  ],
+  "inputs": "Same announcement log ratio and same b(t) as #429. Use terminal vintage C_j=Q_j/u_j ending t-2 as a proxy for the change in active lines. No fitting of line speed or new production shocks. Hold the date-specific mature capital and the plan from capital_plan. At t-1 apply b(t) additionally to the inherited 3 activated-line states (common); alternatively apply b_j=[log C_j(t-2)-log C_j(t-14)]/12 with a common log offset such that the weighted sum of previously operating lines grows by b(t) (routes). Weights are inherited model line amounts times their fixed shares, tested independently against effective slots. This is a perturbation of active levels at the anchor, not measured utilization in the current month. Retain all other states, cost, borrowing, purchase, storage, repricing, distribution and terminal rules.",
+  "solution": "For both designs try the #415 root then a halfway move and resume the full move once if required. Re-check all branches and dispatch in each solution. Produce both private runs with all rejected attempts, no partial-window scores. Use #429 capital_plan's saved trees without any new tuning for comparison, plus plan_only. Verify every reused root.",
+  "accounting": "Compare the 4 outcomes as in #429 with all quote variants. Independently check against real monthly log changes in C, aggregate utilization Q/C, each of three route quantities and SC relative to others. Compare old, equipment and the two inherited-line configurations. Reconcile model supply exactly as change in available operating slots plus change in utilization, including the squared error cross term. Measure RMS change in material receipts, SC, output, active lines, utilization, realized stock, and count binding physical ceilings at each accepted root. Record matched early windows and omit scores if required cells failed. No implication that the denominator is measured installed equipment or contemporaneous production news."
+}

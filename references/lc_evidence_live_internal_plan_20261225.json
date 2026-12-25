@@ -1,0 +1,34 @@
+{
+  "id": 436,
+  "parents": [
+    396,
+    415,
+    417,
+    429,
+    430,
+    434,
+    435
+  ],
+  "known": "Fixed before consulting any #430 or #434 results. Published growth looked informative for output, while changing an inherited schedule alone overstated the price response. The ex ante internal plan must obey the schedule decision in the model. No plan fitted to realized output.",
+  "objective": "First verify exact forward planning on the #417 five- and six-period trees, including every level, all inequalities, the worker closure and both position rules. Freeze the preceding decision, stocks, duration, debt, commitments, prices and plan. Read all physical successors in order and explicitly restore the redundant collateral sign. No monthly re-solving, no selection of a policy using target data.",
+  "modes": [
+    "free",
+    "near"
+  ],
+  "layers": [
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "audit": "Compare levels under 5 and 6 periods at parent layer 3 and use the last pair of genuine decisions at layer 4 to 5 of the 6-period solution. Each child must still be an interior dynamic decision rather than a leaf. The plan row equals E[M_I (N-Q')]=0 where M_I=beta (C_I/C_I')^gamma_I with probabilities 1/16. Compute the unweighted and discounted output and recover the discount tilt separately. Verify pricing E P', E P' - F and the forecast log return decomposition into prior log basis, log premium adjustment and Jensen term. Ensure expectations over 16 physical and collateral states agree with the eight-node implementation.",
+  "outputs": "Private table for each parent of past and expected observations (average of log changes and first log basis), risk and plan statistics. Publish aggregate simulation quantities and raw checks. No inference on realized prices, sign frequencies or quality of fit from the model alone."
+}

@@ -1,0 +1,43 @@
+{
+  "id": 424,
+  "parents": [
+    419,
+    420,
+    422,
+    423
+  ],
+  "reason": "On all three complete #419 filters the RMS price and quantity changes caused by systematic resampling exceeded the preceding signal update in #420. Before assessing alternative filtering outcomes or choosing on #423 results, hold the chronology and policy fixed and compare a new order or independent offsets. Test whether directional and aggregate results really survive finite mass allocation.",
+  "methods": [
+    "latest",
+    "stratified"
+  ],
+  "cases": [
+    0,
+    1
+  ],
+  "designs": [
+    [
+      8,
+      2026122602
+    ],
+    [
+      8,
+      2026122603
+    ],
+    [
+      16,
+      2026122604
+    ],
+    [
+      32,
+      2026122604
+    ]
+  ],
+  "dates": [
+    "2024-08",
+    "2025-09"
+  ],
+  "methods_detail": "Use the same cumulative right-open cells, singleton draws before the next step and prefix aggregation. For latest sort by (newest character, older prefix) and retain exactly the 15 offsets from #419. For stratified, keep lexical full prefix and use consecutive independent uniforms for all n strata from numpy.default_rng(seed).random((15,n)). Scores, frequencies and errors use exact inherited counts. Every month all eight substantive decisions per prefix enter the prior before any resampling. Both collateral signs checked separately.",
+  "control": "Compare to #422 schedules with identical solver and size/seed for the first three designs. 32 is additional, uses the 16 seed but stratified draws are not nested. Reuse only exact identical archived prefixes, including rejections. Verify W cap, E35 and simultaneous quantity rule for all trees; preserve all failures and skip the entire score of a stopped panel. Same score target and no learning from the scores. Historical final vintage, not live release data.",
+  "output": "All one-month and two-month, contemporaneous and historical comparisons, losses and signs; RMS of four revisions for each component. Verify mean over all unresampled children, same-period posterior, and every selected ancestor with independent transition and sign computations including all collateral branches. As in #420 isolate intervening news, discrete sampling, and re-solving. Never identify a favored rule or seed by the minimum error."
+}

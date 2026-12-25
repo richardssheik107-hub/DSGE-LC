@@ -1,0 +1,50 @@
+{
+  "id": 437,
+  "parents": [
+    361,
+    396,
+    417,
+    429,
+    436
+  ],
+  "known": "Before #436 results. #396 found the public release useful mostly for production. The 13+9 past windows were already studied. #429 installed capital and #435 activated lines did not settle joint pricing. No formal measurement error estimation.",
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean",
+    "before_month"
+  ],
+  "conditions": [
+    "none",
+    "basis",
+    "survey",
+    "both",
+    "physical_both"
+  ],
+  "sensitivity": [
+    [
+      0.05,
+      0.025
+    ],
+    [
+      0.025,
+      0.025
+    ],
+    [
+      0.1,
+      0.025
+    ],
+    [
+      0.05,
+      0.01
+    ],
+    [
+      0.05,
+      0.05
+    ]
+  ],
+  "design": "Use #436 in its entirety. No shock reweighting within a parent. Compare unconditioned parents, past month day-10 log basis F1/P alone, announced monthly log ratio planned/prior alone, and both. Map the announcement to the endogenous parental log(N/Q); in physical_both map it instead to log(E Q'/Q). Gaussian proximity weights on the selected observable(s), all parents a priori equiprobable. First pair of widths: 0.05 for the plan per #396 and 0.025 for basis, fixed sensitivities listed. Weights only evaluate a conditional observation map; no change to subjective probabilities. Compute effective sample sizes at parent level; do not tune using scores.",
+  "targets": "Day 10 prior basis must use prior F1 and prior spot at the same quote vintage and prior calendar month, not a roll-forward match to the next spot. Verify parent quote precedes the announcement, and use the strict early and additional #429 windows. Independent 4-series relative errors and joint score for plant stocks (Mysteel), primary output, real spot, log next-month basis. Compare to direct notice and zero. Delete-one, flag exclusions, alternate spot/settlement, and later dates kept. Also check the three-series score excluding output. Separate terminal roll and earlier parent layers. No capital scaling or industry trend in this test. Do not publish commercial time series or combine SMM with Mysteel.",
+  "controls": "Other than the past basis only the calendar-eligible announcement is supplied; no use of target quantities, prices, CPI or physical stocks in weights. Summary may compare all designs; no choice of widths or policy by score, no live or causal claim. For the three pre-month announcements publish counts only."
+}

@@ -1,0 +1,31 @@
+{
+  "id": 428,
+  "parents": [
+    361,
+    390,
+    410,
+    421,
+    425,
+    427
+  ],
+  "rationale": "The near-limit schedule changes improved production errors but worsened the spot and basis relative to no revision in #421 and #425. Before computing the new outcomes, ask whether that basis loss comes from a changed spot denominator, the futures valuation, or the expected spot component of the latter. No re-estimation or new pricing kernel. The two net-capital scenarios were still running when the test was specified.",
+  "maps": [
+    "raw",
+    "days",
+    "expansion",
+    "daily",
+    "monthly"
+  ],
+  "dates": [
+    "2024-08",
+    "2025-09"
+  ],
+  "cases": [
+    0,
+    1
+  ],
+  "gate": "Look at both trading rules and all five mappings; a missing accepted tree prevents scoring that panel. No selection of the eight smoothed trajectories within any date. Primary 13 strictly prior-to-quote notices, secondary all 14, alternative spot and settlement combinations with same contracts. No absolute data levels, short windows or private results in public summaries.",
+  "observations": "Compare log real current spot relative to previous spot, log F1 over spot, and the log real repricing of the SAME named contract F1_t over F2_{t-1}, subtracting the actual CPI change. The model has ONE maturity. Anchor last month's F2/P to its observed value and subtract this common initial quote from each model log F1 over previous spot. No synthetic earlier two-month quote, no contract return claims from a pure model roll and no terminal settlement substitution. These comparisons are retrospective, using smoothed histories and conditional date changes, not historical trading profits.",
+  "algebra": "The signed same-contract error must equal spot growth error plus basis error. Verify in levels and logs. Each plan effect on log basis equals log forward response minus log spot response. Decompose log forward response into log response of E P' and negative change in log(E P'/F), using arithmetic conditional expectation across every 16 original signs and the re-solved price and position. Cross-check the paired economic level premium E P' minus F separately from the log wedge. With equal trajectory weights, split the basis squared-loss change exactly using the sum of old and new basis errors times each signed term. Report the spot, forward and nested expectation and premium components normalized by actual basis sum of squares, RMS magnitudes of each input to the decomposition, same-contract relative RMS vs zero real quote revision, and wins and delete-one stability. This is an accounting identity, not a causal test.",
+  "comparison": "Use the same parent spot for old and new arms; retain only #421/425/427 matched histories, ordering and fingerprints. Recheck the frozen raw and adjusted output maps, solve status, branch twins and transitions, and parent-to-child inherited plan. Validate aggregate loss identities separately. Preserve every private paired row."
+}

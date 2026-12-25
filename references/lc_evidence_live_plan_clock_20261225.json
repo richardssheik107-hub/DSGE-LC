@@ -1,0 +1,26 @@
+{
+  "id": 433,
+  "question": "How much of the association between planned LC output growth and repricing of a single delivery month is already in prices before the dated bulletin?",
+  "known": "Registered after checking data coverage and exceptional dates but before calculating correlations. #355 and #359 studied overlapping event windows. #361 measured whole matched repricing. #429 fixes the previously reviewed historical sample. This is a descriptive accounting identity, not a new prospective test.",
+  "dates": ["2024-08", "2026-06"],
+  "initial_end": "2025-09",
+  "tenth": 10,
+  "same_day": "2025-04",
+  "group_sizes": {"early":22, "initial":13, "extension":9},
+  "clock": "Use #359 issues forecast date only. D0 and D are prior and current month tenth trading dates. B and A on the #355 union calendar strictly precede and follow the bulletin calendar date. Keep D0<=B<A<=D including zero post intervals for eligible releases. If the bulletin date equals D, retain D0-to-B and unresolved B-to-D separately and never use A after cutoff. No within-day ordering or assumed first-public time.",
+  "contract": "F2 at D0 equals F1 at D in #361. Single next-month expiry for the entire interval. Nominal log returns, no rolling, CPI, drift correction or duration scaling. Require prices, positive volume and OI throughout. Check exact close and settlement against #361; audit earlier event legs where #359 overlaps.",
+  "series": ["close", "settle"],
+  "samples": ["all", "clean_endpoints"],
+  "exception": "Keep all settlement observations, mark outside-low/high indications, repeat BOTH quotes on the common subset free of such flags at D0,B,A,D. Log interior exceptions separately. Do not clip or interpolate.",
+  "signals": ["plan", "primary_after"],
+  "signal": "Main log(planned / prior) as printed in one industry bulletin including flagged reports. Article display half widths recorded. Separate retrospective comparison with log change of realized three-route primary output in #361, never used to select or amend the plan or the windows. No plan error, not a forecast surprise.",
+  "legs": ["before", "across", "after"],
+  "accounting": "For every sample, period, quote, signal: center each series on that exact set. Contribution equals centered signal times centered leg summed, divided by the product of the centered norms of signal and TOTAL matched repricing. Thus three contributions add to the full correlation. Keep all months including zero-length legs. Do not interpret as proportions or independent correlations.",
+  "robustness": "Remove each eligible month once in every specification, recompute means and both total norms on remaining observations. Report min/max for totals and component contributions, not sampling confidence bounds. No refitting. Store all dates, intermediate levels, returns and deletion details privately only.",
+  "replication": "Use paired A/B plan and curve ledgers and the shared frozen raw daily archives. Verify identical local files plus independent tests. Publish only aggregated descriptions and file hashes.",
+  "quality_addendum": {
+    "when": "The first bar validation aborted on a zero settlement inside the October 2024 interval, before the first correlation computation. Retain the initial design above.",
+    "sample": "clean_daily",
+    "rule": "Do not replace the missing settlement or use it in a return. All anchors must still have both positive prices. Preserve the primary complete endpoint analysis and endpoint sensitivity, flag the internal missing settlement, and add both marks on the common subset excluding every interval with ANY missing or out-of-range settlement. Only this last subset qualifies as fully clean daily coverage."
+  }
+}

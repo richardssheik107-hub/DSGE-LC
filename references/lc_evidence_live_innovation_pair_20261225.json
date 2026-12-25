@@ -1,0 +1,17 @@
+{
+  "id": 438,
+  "parents": [
+    388,
+    417,
+    429,
+    431,
+    436,
+    437
+  ],
+  "known": "Before reading #437 or #430 results. #436 showed endogenous planned growth tracks expected production closely but the decision discounts output. #431 found weak price-quantity comovement, #433 suggests timing matters. Precommit the quantities to compare. No knowledge of the exact support of these pairs.",
+  "question": "If yesterday's market basis and the published growth rate are taken at face value as predetermined coordinates, what joint surprises remain for the model to explain? Give the model all physical branches of #436 with arbitrary mixing, even across histories. Which moments are too small even then?",
+  "pair": "At the last two dynamic decisions of #417 and the shorter-depth controls from #436 calculate X=log(P'/F), Y=log(Q'/N). Start from each parent on its own. Validate against its exact child cash flow, log-basis, producer and inventory decisions and the 16-state kernel. Retain the full set of (X,Y) pairs, including rare outcomes. For observations, subtract previous month F1/P from current real spot growth, and the same-article log plan ratio from primary production growth. Also replace production with the steel same-survey total. Neither published growth nor survey spot is an exact observation of the internal state or official settlement. This mapping is deliberately permissive on initial conditions.",
+  "calendar": "22 #429 dates, earlier 13, later 9, 15 flag-filtered and the three-month pre-month check separately. Include all four quote conventions on the full early window. Nominal quotes deflated consistently. No terminal price claim. Report same-month log surprise and compare to supported two-dimensional hulls. Strict dates do not imply the plan was known at the previous quote.",
+  "bound": "Separate each mode, horizon, depth and pool all outcomes. For each pair compute axis failures and whether inside both axes but outside their joint convex hull, using unit facet normals and 1e-9 log-point tolerance. Independently check that every facet is supporting and every vertex observed. Compute minimal common dilation around origin for full coverage and also allow arbitrary translation as a sensitivity, verifying a dual bound and deleting one date at a time. Full early comparisons use both survey total and primary output. Suppress magnitudes for pre-month subset. Do not infer probability, forecast performance or structural shock scale directly from a hull.",
+  "variance": "On consecutive-date log changes, compare standardized contributions of lag basis and planned growth, each with the other variable's surprise, and two surprises. Calculate under equal histories, not fitted weights. Report empirical and modeled log-surprise standard deviations as ratios and correlations only. Avoid publishing observation arrays; clear separation of mechanism and observed data."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "430a",
+  "parents": [
+    351,
+    396,
+    421,
+    429
+  ],
+  "known": "Post hoc coverage and direction bridge for #430. The #351 monthly LFP survey clocks and coverage are known. Select only the dates below within #429 before computing these growth signs.",
+  "window": [
+    "2026-02",
+    "2026-06"
+  ],
+  "versions": {
+    "A": "B",
+    "B": "C"
+  },
+  "scope": "Use the two same-article quantities in the previous month's full LFP bulletin: the target month's planned production relative to the prior month's reported production. Tonnes of cathode material, not lithium input, orders or exogenous demand. Treat a release on the last day of a survey month as dated survey evidence, not a guaranteed final monthly count.",
+  "clock": "Require visible article bodies and dates matched to archived page hashes, last day of the previous month and strictly before both the target month and its tenth trading day. Verify the matching target-month realization also has a complete dated survey article. Use it for ex-post coverage only. Verify salt plan timestamps independently with #396/#421 sources and retain the distinction between an earlier LFP signal and one appearing later the same day. Do not require LFP to lead salt in order to lead the target month.",
+  "rounding": "Read each printed quantity and its own last decimal in units of ten thousand tonnes; both half-widths enter gross-growth bounds. Return +1 if even the lower endpoint exceeds one, -1 if the upper is below one, else 0 on a valid but ambiguous pair. Missing, late, summary-only or out-of-window pairs have no key, never substitute a realized surprise. Archive or data-integrity conflicts fail closed.",
+  "delivery": "inputs(study,version) returns observed month keys only. Reconcile official local replicas A and B. Keep all monthly quantities, links, signs and timestamps in private ledgers only. Report aggregate counts, not month-by-month signals. No estimation or equilibrium solution."
+}
