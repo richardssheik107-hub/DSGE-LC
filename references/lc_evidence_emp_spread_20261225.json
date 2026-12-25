@@ -1,0 +1,25 @@
+{
+  "purpose": "336. Does dispersion over a finite sample erase a separation in ratios of expected moments? Descriptive sensitivity. Not a hypothesis test: the weights were learned on the same market calendar.",
+  "source": "Only separated reports in 335, no refitting winners. Exact same variance scale denominator, lag pairs and physical periods as 333.",
+  "seed": 202612251613,
+  "replications": 1024,
+  "starts": [
+    20,
+    42,
+    64,
+    86
+  ],
+  "views": [
+    22,
+    26
+  ],
+  "shock": "Original signs, slot signs, arrival signs on fixed indices. Independent symmetric signs at fitted calendar weights with unchanged synthetic shock scales. No online solver updates. Not a simulation of all relaxed PSD laws.",
+  "inventory": [
+    0,
+    0.5,
+    1
+  ],
+  "comparison": "For each separated row compare the signed contrast of each simulated sample versus the maximum contrast in that historical set. Count overlap at or below maximum plus 1e-7. Record per candidate, length, origin and mapping. Same random streams for comparisons; no pooling of dependent windows as independent evidence.",
+  "tol": 1e-7,
+  "extra": "Evaluate same directions separately on every predeclared historical-length subsample of paired nonlinear G6 runs; keep any numerical failures visible separately."
+}

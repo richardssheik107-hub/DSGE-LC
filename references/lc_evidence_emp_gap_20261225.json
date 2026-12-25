@@ -1,0 +1,23 @@
+{
+  "purpose": "338. One-step realized price gap as a pathwise diagnostic, separate from moment ratios and risk premia. Frozen sign support at synthetic scales. Follow 116, 217, 242 and the 321 stock clock.",
+  "levels": [
+    22,
+    26
+  ],
+  "initial": "First use 2024-05 through 2026-02. Then include through 2026-06. The last four observations are retrospective.",
+  "anchor": "Month t-1 trading day 10 next-month LC, month t trading day 10 survey battery-grade spot. Log real terminal survey price less previous log real next-month quote. Check same nominal pair separately. Not a delivery settlement or isolated forecast error. Not a premium.",
+  "quote": [
+    "close",
+    "settle"
+  ],
+  "time": "For other quotation ranks keep the expiry spot day fixed at rank 10. 1..14 prior and 1..10 extended. Keep flagged quotes and full sample; separately flag rank 7. No clock shopping.",
+  "local": "Check first-order identity F equals conditional expected next spot in deviations. Bound every realized log spot minus previous log future by L1 of current innovation loadings, independent of previous states at first order. Include all 37. Allow one arbitrary constant observation wedge and compute sharp continuous-box half range for residuals. Add separate unlimited deterministic linear calendar trend sensitivity by LP. No state extrapolation.",
+  "frozen": "Original empirical paired 16 paths x 120 dates in each of control/mix/rock. Every date has 16 conditional branches. Reconstruct the state and choices and verify stored expected prices, realized transitions, clearings and sign support. Summarize branch-level log gaps, forecast errors and expected price minus quote. No universal bound outside observed states.",
+  "scales": "Do not change parameters or expand shocks to match market amplitude. Realized surprise and basis are distinct; scaling bounds are diagnostics only.",
+  "tests": {
+    "same_policy": 1e-10,
+    "local_identity": 1e-9,
+    "exact": 1e-11
+  },
+  "clocks": "Count observations outside the envelope with no arbitrary wedge, including both signs. Raw month-pair contributions private."
+}

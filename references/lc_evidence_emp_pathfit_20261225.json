@@ -1,0 +1,81 @@
+{
+  "question": "346. Can a common monthly innovation history reproduce observed fluctuations if shock size, support and constant growth rates are relaxed? Follow-up after seeing 325 design, 338, 342, 344. Historical stress only.",
+  "policy": "All 37 first-order responses in 324, frozen. No updating portfolios after relaxing the innovation path. No recentered economic decisions. Observation-level differences are deviations in logs.",
+  "calendars": [
+    "prior",
+    "extended"
+  ],
+  "day": 10,
+  "quotes": [
+    "close",
+    "settle"
+  ],
+  "sources": [
+    "original",
+    "wind"
+  ],
+  "weights": [
+    0,
+    0.5,
+    1
+  ],
+  "state": "From the deterministic anchor 20 months before the first level. Each block allows all dated innovation components in a common Euclidean ball. Radius = factor times sqrt(number of usable shock signs including burn-in and excluding the collateral shock with zero loading). A redundant zero sign contributes nothing. This is an outer relaxation of the original binary kernel at factor one. Larger factors stress the fixed responses only.",
+  "factors": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "fields": [
+    "real_dlog_P",
+    "dlog_Q_primary",
+    "dlog_I",
+    "log_F_over_P",
+    "dlog_SC_over_rest",
+    "dlog_mica_over_salt"
+  ],
+  "blocks": {
+    "volume": [
+      1
+    ],
+    "routes": [
+      1,
+      4,
+      5
+    ],
+    "physical": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "spot": [
+      0
+    ],
+    "contract": [
+      0,
+      3
+    ],
+    "market": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "joint": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "measure": "Demean each series separately and scale by own reference RMS on the same calendar at day ten close with original quote. Each candidate and block optimizes one unrestricted history with a single budget. Report RMS by observed cell. Also compute a more permissive per-variable fit using common block scale definitions and a full separate budget per series. Only compare full and separate at equal dimension.",
+  "certificate": "Trust-region least squares, verify feasible primal and explicit unit-residual dual bound on each fit. Private archive of histories and dual vectors plus the replayed data. Public aggregates only. A large amount of necessary shock energy diagnoses lack of amplitude. A positive large-factor gap diagnoses shape conditional on specified finite factors, not impossibility with arbitrarily large shocks. Do not interpret successful fits as estimation, past recovered shocks, nonlinear validation, exact historical reproduction, or forecast evidence.",
+  "checks": {
+    "collateral": 1e-12,
+    "gap": 0.000001,
+    "feasibility": 1e-9
+  }
+}

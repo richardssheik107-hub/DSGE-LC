@@ -1,0 +1,18 @@
+{
+  "topic": "342. Frozen tests with the new 216 price source, no change to old market observations or policy. No tuning after the new series.",
+  "version": "39a0223465138e66be5d91403a5169d6892eb0eb",
+  "views": [
+    "prior",
+    "extended"
+  ],
+  "sources": [
+    "original",
+    "wind"
+  ],
+  "calendar": "Real spot return at equal ranks, primary production, factory survey growth and log F/P; identical contract, quantity, publication date, CPI and calendar. Primary rank 10 close, rank 10 settlement reported in parallel. Clocks 1..14 before March, 1..10 in extended period, keep flags.",
+  "test": "Reuse all 335 lower-bound contrasts unchanged including market standard deviations from 333. Evaluate them on new observations as well as the original. A positive lower bound still separates the union; otherwise report lack of a certificate, no retrospective refit.",
+  "sensitivity": "Additionally allow an adversarial choice between two same-rank spot quotes each month using an interval bound on second moments. State explicitly if inconclusive. The cost of source switches enters both adjacent changes and that month's basis.",
+  "statistics": "Report 11 comparable statistics at day 10 and sign reversals. Report signs for physically contemporaneous measures, not forecasts.",
+  "scale": "Compare historical terminal spot to prior real quoted futures, fixed rank 10. Use the global 37-case original local shock support for both sources.",
+  "epsilon": 0.00001
+}

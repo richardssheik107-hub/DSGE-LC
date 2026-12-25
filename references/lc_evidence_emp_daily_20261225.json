@@ -1,0 +1,30 @@
+{
+  "registered_local": "2026-12-25T15:59:02.2721373+08:00",
+  "purpose": "347. Follow-up to 345 after observing the effect of month length on adjacent output growth. Keep previous results unchanged. Alternate observation assumption only: model output is a flow for a reference-length month. No stochastic calendar, seasonal parameter, operating-day assumption or new solution.",
+  "frozen_lf": "fc8fbc1daa9cda1105f0cef96eecea67510dfc711cecd5d9442875ad9ae0410a",
+  "tail_lf": "35ff33d0b68f4a4bf78392c7e2d2c779b5db769db89d67c6ef8c40478be84b8f",
+  "periods": {
+    "prior": 22,
+    "extended": 26
+  },
+  "change": "Replace observed log growth of total primary output by growth of each month's observed total divided by calendar days. An equivalent reference-month total differs by a constant and has the same log growth. Route ratios unchanged, measured stock not divided by days. Same CPI, prices, calendar, deletion rules, 37 model responses, 3 inventory mappings, 4 starts, six independent reporting directions. No synthetic drift added to equilibrium equations.",
+  "first": "Evaluate all 58 positive directions of 337 with the original 333 standard deviations and logging convention, reapplying 345 quotes and interval. This checks a change of measurement alone. A lost certificate is not a successful fit.",
+  "second": "Recompute separation directions on the original spot panel under the day-adjusted output measure with unrestricted, independent early and late covariance groups as in 337. Two scales: preserve all 333 standard deviations, then replace only the output scale by its full rank-10 SD under calendar-day averaging on BOTH sides. Rescale every model and recording response consistently. No adjustment of structural equations, shocks or commercially supplied prices.",
+  "scales": [
+    "fixed",
+    "daily"
+  ],
+  "blocks": [
+    "market",
+    "all",
+    "dynamic"
+  ],
+  "targets": [
+    "primary",
+    "clocks",
+    "wide"
+  ],
+  "design": "Recompute four simultaneous market variables, all six variables, then the 25-moment dynamic test. For each use rank 10 close, convex combinations of complete-date clocks alone and the original wider combinations with one month omitted. Enumerate all 16 lag subsets for wide support under each scale, omitting duplicate empty/full endpoints. Minimality as in the registered 337 subsets. A mixed overlap is not a feasible single calibration.",
+  "projection": "Preserve 337 free early/late spectral normalization, convergence settings, gap and rank gates. One independent search per criterion. Freeze each new positive direction before checking same-date 216 Wind quotes and a month-by-month common spot interval using 345, without searching new Wind directions. No claim of new out-of-sample data. Return all inconclusive cases. Audit original measurements, projected supports and independent replay of primal and spectral bounds.",
+  "threshold": 0.00001
+}

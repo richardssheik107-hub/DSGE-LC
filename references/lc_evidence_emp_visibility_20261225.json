@@ -1,0 +1,51 @@
+{
+  "registered_local": "2026-12-25T15:26:04.5284537+08:00",
+  "scope": "337. Follow-up to 254, 333 and 335. Lock before computing any late-news projections on the 37 local policies. No simulation, re-estimation, new structural shock distribution, new clearing date or physical decision. Descriptive necessary-condition test only.",
+  "span_lf": "dcb09aa37e4170d7e01d94a3966ab44fa681a27d3ff453a14dee05d6ee26f08d",
+  "periods": {
+    "prior": 22,
+    "extended": 26
+  },
+  "start": [
+    20,
+    42,
+    64,
+    86
+  ],
+  "stock": [
+    0,
+    0.5,
+    1
+  ],
+  "weights": "Use SHA256-fixed arrays of 333, six standardized increments or spreads, mean variance normalization on each block. Preserve 37 responses, 3 inventory conventions, 4 initial dates, 6 reporting errors independent of all other sources and of each other. Do not drop channels except verified null collateral and zero reporting directions in a given block.",
+  "blocks": [
+    "dynamic",
+    "all",
+    "market"
+  ],
+  "definitions": "Dynamic uses 21 same-date entries for 6 variables and 4 lags i->q, p->p, b->p, q->q. All uses the 21. Market uses 10 same-date entries of price, total quantity, inventory and log(F/P). Preserve finite sample centering on the lagged pairs.",
+  "targets": [
+    "primary",
+    "wide"
+  ],
+  "support": "10th trading day close. Separately use original convex hull of the 644/540 windows of 333. The latter can include alternative quote rank, settlement and deletion of one calendar month. No date is chosen ex post.",
+  "shares": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "free": "Both groups have separate unrestricted same-date positive semidefinite innovation covariances. Across dates and between groups the innovations are independent in second moments. This relaxation contains every fixed share, including any number between the grid points.",
+  "projection": "For a dated innovation learned after the quote, set only the impact response of spot and forward log levels to zero. Preserve all physical loadings and subsequent price levels. Recompute growth, including the following month; spread stays a log level. For fixed a use the same covariance shape for early and late with raw shares (1-a), a, before block normalization. Allow any nonnegative mixing across policies, windows and stock conventions. No direct empirical identification of arrival shares.",
+  "method": "Minimize sup norm gap using sparse finite mixtures for upper bounds and rank-one spectral cuts for lower bounds. Whiten by SVD on stacked angle-specific responses. Initial feasible directions from one response of each family and all nonzero report responses. At each step separate with the same LP as 333. Check all eigenvalues on all response blocks. Keep up to 12 deepest distinct directions per step. Nonconvergence never establishes overlap.",
+  "max_rounds": 100,
+  "per_step": 12,
+  "max_condition": 100000000,
+  "identity": 1e-8,
+  "numerical": 1e-7,
+  "tight": 0.000002,
+  "min_gap": 0.00001,
+  "shortcut": "For clear separation may stop after lower > 1e-5 and upper - lower <= 0.001. Otherwise tight bracket, feasible discrepancy <= 1e-5, no new cuts, or iteration cap. Label separated only from verified lower > 1e-5; possible overlap requires explicit feasible upper <= 1e-5; otherwise unresolved.",
+  "audit": "Test original early response diagonals against all of 333, verify later projection, invariant physical responses and growth propagation, SVD normalization, date and inventory support. Independently recover each reported primal gap and lower bound using covariance matrices rebuilt from raw model responses. Keep local raw directions, sparse model witness and historical support indices only, no market rows."
+}

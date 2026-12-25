@@ -1,0 +1,19 @@
+{
+  "registered_local": "2026-12-25T15:52:59.4446210+08:00",
+  "purpose": "Descriptive 345 follow-up after seeing weaker price autocovariance and a negative output autocovariance in all 26-month delete-month cases. No changes to 337 or 345 scales, labels, covariance tests, source or causal claims. Not a new holdout.",
+  "dynamic_lf": "fc8fbc1daa9cda1105f0cef96eecea67510dfc711cecd5d9442875ad9ae0410a",
+  "calendar": "Same 22 levels through February 2026 plus March through June 2026. Add the four adjacent pairs in date order to the 20 existing pairs, first pair is February -> March. All ten common price ranks, both close/settlement, original/Wind. No pooling of ranks. Compare underlying unstandardized 8 covariances defined by 345; decompose level changes with recursive sample covariance update. Check one explicit low/high test path for price persistence from signs of the linear terms of the original quadratic. This is not optimization or another equilibrium.",
+  "records": [
+    "p_next_p",
+    "b_next_p",
+    "q_next_q",
+    "i_next_q",
+    "p_b",
+    "p_next_u",
+    "b_b",
+    "b_next_u"
+  ],
+  "mechanical": "Compare covariance of adjacent log output growth with covariance after division by calendar (not working) days. Exactly split monthly output autocovariance into daily rate covariance, two cross terms with growth in days and calendar-day covariance. Keep all full and one-level-deletion calendars without reconnecting gaps. Each output profile counted once irrespective of price-source or quote-rank replications. No seasonality model, no correction to prior historical tests.",
+  "routes": "At each date partition changes in log total primary output by dividing first differences in SC / mica / salt output by the logarithmic mean of this month and last month's total. Repeat for calendar daily quantities. Sum all nine covariances, including cross terms. Check sub-sums independently. Do not call signed accounting terms independent mechanism effects.",
+  "tolerance": 1e-10
+}

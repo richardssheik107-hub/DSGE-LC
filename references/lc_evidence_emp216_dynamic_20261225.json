@@ -1,0 +1,38 @@
+{
+  "registered_local": "2026-12-25T15:50:20.7326856+08:00",
+  "purpose": "345. Freeze #337 and check a different spot label after #342. Do not call this an independent time holdout. Main and extended observations belong to the same market. No fitting, selection of weights or changed dates. Registered before evaluating the new contrasts.",
+  "hashes": {
+    "emp_visibility": "f8885c0efc58781ecfb8b2a1c70868c22c2bc1393bf46a7dc8d29e1e7b2e0348",
+    "emp_visibility_lags": "53f5e03418c94ab036880875ca33c7ea27669b36d9ec8b3ac5c29ed2eeefa190",
+    "emp_span": "dcb09aa37e4170d7e01d94a3966ab44fa681a27d3ff453a14dee05d6ee26f08d",
+    "emp216_join": "d7081b148fafe60cdf3caa1bf0481cf7c874fe09af3324734a4774140e498592",
+    "emp216_source": "a15bee3a77292328b1516300df386b3fb720f5ff0027796f86a5c02a41068d42"
+  },
+  "cases": "Original 72 + lag subsets 32. Retain all records, use all previously separated contrasts (48 + 10) including all timings, both main and wide labels, 4 or 6 observables with and without lagged terms. Preserve non-separating records without claiming that an intersection continues to hold after a source switch. Conditional implications use each original minimal mask and frozen weights; do not search minimality anew.",
+  "periods": {
+    "prior": 22,
+    "extended": 26
+  },
+  "primary": "Day 10 close, no deletions. Fixed standard deviations in 333, measured before source switches. Mean standardized variance in each block recomputed as required by the same statistic. Alternate common-date close and settlement, ranks 1..14/1..10 and leave one calendar month out in wide support. No lag pairs across gaps.",
+  "sources": [
+    "original",
+    "wind"
+  ],
+  "bounds": "One log-level choice in the closed interval between original and Wind B per month, common to adjacent growth rates and the spread. Use #342 matrix polynomial. For a tighter conservative upper, maximize each diagonal plus its linear term jointly over [-1,1] then add absolute off-diagonal terms. Check a feasible switch at the linear coefficient signs. A nonpositive or small lower is inconclusive, never confirmation. No adjustment for quotes outside this interval.",
+  "threshold": 0.00001,
+  "primary_dynamic": "Full dynamic free early/late PSD and prior mask 2/extended mask 14 in wide support. Keep #337 positive weights before applying 216 and count surviving positive lower bounds under all reporting clocks including deletions. Inspect all four empirical lagged moment signs and whether the same-time return decomposition is stable, including the day-10 quote.",
+  "decomposition": "p is the change of log CPI-deflated spot, b is log(F/P), q and i are log quantity changes. On identical adjacent pairs define u(next) = p(next)-b. Decompose cov(p,p(next))=cov(p,b)+cov(p,u(next)), cov(b,p(next))=var(b)+cov(b,u(next)). Report p and b sources on actual common dates, full and deletion support. Keep original physical units for covariance signs. u is a descriptive difference, not a risk premium, a return on the exact contract or an identified shock.",
+  "fields": [
+    "p_next_p",
+    "b_next_p",
+    "q_next_q",
+    "i_next_q",
+    "p_b",
+    "p_next_u",
+    "b_b",
+    "b_next_u"
+  ],
+  "sign_zero": 1e-13,
+  "checks": "Recreate original minimum for every positive contrast, verify full dates and same-month source shifts against raw 216 paired rows. Directly evaluate original, alternate and reproducible interior price paths for all constraints. Only summary statistics public. No redefinition of empirical calendars, source, signal timing or response rules.",
+  "seed": 202612251549
+}

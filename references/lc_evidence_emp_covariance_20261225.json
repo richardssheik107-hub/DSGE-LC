@@ -1,0 +1,23 @@
+{
+  "purpose": "335. Follow-up to 333. Allow correlated shocks within a month. Check positive lower bounds against all rank-one directions, never call an overlap an estimate.",
+  "time": "Same 22 and 26 levels as 333. Preserve all four dates of origin. No further selection.",
+  "blocks": [
+    "priced",
+    "market",
+    "all",
+    "dynamic"
+  ],
+  "support": [
+    "wide",
+    "primary"
+  ],
+  "sources": "Same 37 responses, three stocks, four starts. Remove only verified zero collateral response. Covariance unrestricted within a fixed response, arbitrary nonnegative mixture across responses. Reporting errors remain independent as in 333. No cross-date innovation dependence.",
+  "norm": "Scale by mean standardized variance of each block and remove null directions only if structurally absent. Compute whitening from the stacked response matrix by SVD, require full rank. Verify each transformed mean variance is identity. Largest and smallest singular values, condition numbers archived.",
+  "rounds": 60,
+  "per_step": 12,
+  "min_gap": 0.00001,
+  "tight": 0.000002,
+  "numerical": 1e-7,
+  "max_condition": 100000000,
+  "cuts": "Begin with all physical independent directions, plus independent errors. Per iteration use eigenvectors that reduce the lowest support, prioritizing the biggest violations in different cases. Maintain verified upper and lower bounds. Stop at tight bracket, witness of overlap, or cap. Unresolved if neither certificate. No Gaussian or significance claims."
+}

@@ -1,0 +1,18 @@
+{
+  "section": 338,
+  "origin": "Separate exercise. Repeat the minimum-width calculation on all 20 contracts from section 116. No splicing. Policy distortions not fitted.",
+  "quote": [
+    "close10",
+    "settle10"
+  ],
+  "terminals": [
+    "expiry_spot",
+    "delivery_spot",
+    "weighted_spot",
+    "vwap",
+    "last_close",
+    "last_day_vwap"
+  ],
+  "real": "Deflate by the archived ratio of end cpi over initial cpi. Also keep nominal. Delivery-month VWAP from contract data is reconstructed, not official settlement.",
+  "robustness": "Additionally leave one complete realized gap out of main 21 and 25 realizations and each 20-contract outcome. Refit intercept and slope in the lower bound. No claims about the deletion yielding independent observations."
+}

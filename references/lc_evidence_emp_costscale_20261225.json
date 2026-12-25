@@ -1,0 +1,34 @@
+{
+  "question": "344. Can a data-based input-cost scale close even the necessary first-order terminal-gap bound? Scenario calibration only. Preserve all archived rules. Never fit to the output price.",
+  "epoch": "Follow-up after 338 and 342; calendar and results already seen. Historical diagnostic only.",
+  "period": [
+    "2022-11",
+    "2024-04"
+  ],
+  "followup": [
+    "2024-05",
+    "2025-09"
+  ],
+  "sources": [
+    "original",
+    "composite",
+    "spodumene",
+    "mica",
+    "sc6"
+  ],
+  "weights": "Two ore-route benchmark cost series in CNY per tonne, weighted by pre-period cumulative production masses from section 320, normalized within these two routes. No stock-flow identity or stationarity claimed. SC6 is a price sensitivity without quantity or yield conversion, not a second observation of cost.",
+  "definition": "Real monthly benchmark divided by CPI. Retain rho_m=0.75. Compute first difference relative to rho and demean only the 17 calibration innovations. Set sigma to their sample SD. Keep intercept fixed in the review. Also examine the smallest scale enclosing the calibration observations after optimizing only a constant shift. The alternative sigma remains a synthetic symmetric two-point what-if; no empirical shape claim.",
+  "scenarios": [
+    "mix",
+    "rock"
+  ],
+  "cases": [
+    0,
+    9,
+    21,
+    33
+  ],
+  "key": "Change only m scale in new local objects. Recompute all same-period conditions and leading risky portfolios. Do not estimate persistence, measurement error, or fit P. Keep all failures.",
+  "checks": "Compare market realized real spot versus previous real F at day 10, all 21/25 gaps and a 16-gap proxy-overlap subwindow through 2025-09, original + Wind and close + settlement. Also stress the original process invariant band and asymmetric incidence, and the joint 16-sign branch support at the anchor. No nonlinear pass.",
+  "scope": "Non-salary unit operating costs exclude labour and adjustment; proxy composition can overlap dispatch costs, embedded wages, sale-price-indexed inputs and margin adjustments. Report as scale sensitivity only. No change to the reference 40 equations."
+}

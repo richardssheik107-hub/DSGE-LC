@@ -1,0 +1,55 @@
+{
+  "purpose": "Finite stochastic news test following the 37-case local screening. Not the persistent model. No empirical arrival scale or persistence inferred.",
+  "current": "Original 16 signs determined at t=0. Solve each effective state using all t=1 outcomes in the same conditional expectation. Independently check both collateral signs after substitution.",
+  "events": {
+    "none": [
+      0,
+      0
+    ],
+    "slots": [
+      0.005,
+      0
+    ],
+    "arrivals": [
+      0,
+      0.005
+    ]
+  },
+  "states": [
+    "control",
+    "mix"
+  ],
+  "order": [
+    "slot_sc",
+    "slot_mica",
+    "arrival_sc",
+    "arrival_mica"
+  ],
+  "timing": "At t=0 agents know that two independent equally probable route signs will be realized for one month at t=1 together with the 16 original signs. Four direction pairs and 16 original branches enter t=0 with mass 1/64. No risk is removed after month 1. t=2 and later use that economy's frozen G6 policy with the original 16-branch law.",
+  "solver": "Block elimination for 26 current decisions and 32 effective t=1 decisions with 26 controls each. Low-degree predictor only for Jacobians and starting values. Evaluate final levels against full frozen nonlinear terminal rule. No fitted coefficients updated.",
+  "iterations": [
+    7,
+    7
+  ],
+  "raw": 1e-8,
+  "cash": 1e-12,
+  "stop": [
+    1e-10,
+    1e-8
+  ],
+  "terminal_check": "From each effective even current sign and even t=1 sign, audit all four extra sign pairs. At t=2 select the preassigned original sign (t0+t1+pair) mod 16 and check all t=3 branches. Enumerate all t=2 children for date-1 expectations. No claimed horizon beyond checked continuation.",
+  "metrics": [
+    "E[spot]",
+    "E[forward]",
+    "E[spot next]-F",
+    "future spot variance",
+    "holdings",
+    "output by process",
+    "scheduled output",
+    "free and nonfree stocks",
+    "ore arrivals",
+    "ore balance",
+    "capacity use"
+  ],
+  "tolerance": "Record every failure. No economic rule promoted if a required node fails. Baseline and empirical weights reported separately."
+}

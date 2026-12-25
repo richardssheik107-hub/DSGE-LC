@@ -1,0 +1,90 @@
+{
+  "purpose": "333. Can reweighting uncorrelated shocks alone repair market second moments? A relaxation of all 37 fixed policies. Does not re-optimize risky portfolios or infer empirical shocks.",
+  "time": "2024-05 to 2026-02 first, historical extension to 2026-06 separately. No extrapolation.",
+  "variables": [
+    "p",
+    "q",
+    "i",
+    "b",
+    "r_sc",
+    "r_mica"
+  ],
+  "observed": "Monthly changes in log real cash price, three-route primary production, survey factory stocks; end log(F/P); changes in log SC/(mica+salt) and mica/salt. Fixed scaling by variable SD at rank10 close, full sample for each horizon. Lag samples use only adjacent pairs.",
+  "start": [
+    20,
+    42,
+    64,
+    86
+  ],
+  "inventory": [
+    0,
+    0.5,
+    1
+  ],
+  "sets": {
+    "price_output": [
+      0,
+      1
+    ],
+    "priced": [
+      0,
+      1,
+      3
+    ],
+    "market": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "all": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "lag": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "blocks": [
+    "price_output",
+    "priced",
+    "market",
+    "all",
+    "dynamic"
+  ],
+  "mode": [
+    "common",
+    "independent",
+    "recording"
+  ],
+  "data": [
+    "primary",
+    "clocks",
+    "wide"
+  ],
+  "measurement": "Diagnostic only. Add independent white log-level reporting errors on spot, forward, survey stock and three individual route outputs with fixed early output weights. A spot error enters both growth and the basis, quantity errors enter total and relative simultaneously. No separate monthly growth or basis errors allowed. No measurement error is subtracted from actual data.",
+  "normalization": "Divide each data or model vector by its mean standardized variance over the block. This permits arbitrary positive scales. Single source columns with zero response on this block do not change it. Unrelated shocks at different dates. Allow nonnegative mixing across starts, dates of quote/deletions only on the historical side, across individual innovations and all 37 fixed response designs on the model side. No claim about unrestricted contemporaneous covariance.",
+  "criterion": "Use maximum absolute discrepancy. Check primal convex mixtures and dual separating weight with sum absolute weights <= 1 independently on all points. A verified positive gap is a descriptive necessary-condition mismatch in expected sample cross-products, no short-sample rejection or recipe for fitting.",
+  "eps": 0.000001,
+  "verify": 5e-7,
+  "solver": "HiGHS single decision per block and data scope, no response rescaling in the model."
+}
