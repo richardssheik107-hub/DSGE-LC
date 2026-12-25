@@ -35,4 +35,4 @@ python -B -W error -X utf8 -m tests.test_lc_sc_growth --local "$base" "$night" "
 python -B -W error -X utf8 -m unittest tests.test_lc_sc_growth
 ~~~
 
-$base 是授权工作目录，$night 为其下的改期与市场_20261225，$day 为供给扩张_20261225。生成命令面向新目录和未发布证书，已有证书用第二、三条命令。
+`$base` 是授权工作目录，`$night` 为其下的改期与市场_20261225，`$day` 为供给扩张_20261225。生成命令面向新目录和未发布证书，已有证书用第二、三条命令。

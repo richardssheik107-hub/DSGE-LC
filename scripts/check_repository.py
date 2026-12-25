@@ -6,6 +6,7 @@ import json
 import re
 import shlex
 import sys
+from urllib.parse import unquote
 import zipfile
 import xml.etree.ElementTree as ET
 import numpy as np
@@ -520,6 +521,53 @@ def check_baseline_and_parameters(status, refs, errors):
     return len(errors) == start
 
 
+def markdown_prose(text, name, errors):
+    """Exclude literal commands before checking math and local links."""
+    lines = []
+    fence = ''
+    for line in text.splitlines():
+        if fence:
+            marker = line.lstrip(' ')
+            if (len(line) - len(marker) <= 3 and marker.startswith(fence)
+                    and not marker.rstrip().strip(fence[0])):
+                fence = ''
+            continue
+        opening = re.match(r'^ {0,3}(`{3,}|~{3,})', line)
+        if opening:
+            fence = opening.group(1)
+            lines.append('')
+            continue
+        # A run of backticks closes a span only if its length matches the opener.
+        lines.append(re.sub(r'(?<![\\`])(`+)(?!`).*?(?<!`)\1(?!`)', ' ', line))
+    if fence:
+        errors.append(f'Unclosed code fence: {name}')
+    return '\n'.join(lines)
+
+
+def check_markdown(path, text, errors):
+    name = path.relative_to(ROOT)
+    prose = markdown_prose(text, name, errors)
+    display_parts = re.split(r'(?<!\\)\$\$', prose)
+    if len(display_parts) % 2 == 0:
+        errors.append(f'Unpaired display math: {name}')
+    # An unmatched delimiter cannot be closed by a different paragraph.
+    for paragraph in re.split(r'\n[ \t]*\n', '\n\n'.join(display_parts[::2])):
+        if len(re.findall(r'(?<!\\)\$', paragraph)) % 2:
+            errors.append(f'Unpaired inline math: {name}')
+            break
+
+    links = 0
+    for target in re.findall(r'\]\([ \t]*(<[^>\n]+>|(?:[^\s()<>]|\([^()\n]*\))+)(?=[\s)])', prose):
+        target = target.strip('<>')
+        if target.startswith(('https://', 'http://', 'mailto:', '#')):
+            continue
+        local = unquote(target.split('#', 1)[0])
+        if not (path.parent / local).resolve().exists():
+            errors.append(f'Broken current link: {name} -> {target}')
+        links += 1
+    return links
+
+
 def main():
     errors = []
     status = read_json('project.json')
@@ -669,12 +717,13 @@ def main():
     if len(archived_paths) != 505 or archived_bytes != 5185051 or len(manifest['excluded']) != 508:
         errors.append('Reviewed archive totals changed without a new migration review.')
 
-    active_md = [ROOT / p for p in status['current_documents']]
-    active_md += [ROOT / p for p in ('README.md', 'AGENTS.md', 'CHANGELOG.md',
+    documents = [ROOT / p for p in status['current_documents']]
+    documents += [ROOT / p for p in ('README.md', 'AGENTS.md', 'CHANGELOG.md',
                   'data/README.md', 'model/README.md', 'model/dsge/README.md', 'references/README.md')]
-    active_md += [archive_root / 'README.md']
+    documents.append(archive_root / 'README.md')
+    markdown_files = 0
     links = 0
-    for path in active_md:
+    for path in dict.fromkeys(documents):
         if not path.is_file():
             errors.append(f'Missing active document: {path.relative_to(ROOT)}')
             continue
@@ -683,19 +732,9 @@ def main():
             errors.append(f'Control character: {path.relative_to(ROOT)}')
         if re.search(r'turn\d+(?:file|search|view)\d+', text):
             errors.append(f'Chat-only citation token: {path.relative_to(ROOT)}')
-        prose = re.sub(r'```.*?```', '', text, flags=re.S)
-        if prose.count('$$') % 2:
-            errors.append(f'Unpaired display math: {path.relative_to(ROOT)}')
-        without_display = re.sub(r'\$\$.*?\$\$', '', prose, flags=re.S)
-        if len(re.findall(r'(?<!\\)\$', without_display)) % 2:
-            errors.append(f'Unpaired inline math: {path.relative_to(ROOT)}')
-        for target in re.findall(r'\]\(([^\s)]+)\)', prose):
-            if target.startswith(('https://', 'http://', 'mailto:', '#')):
-                continue
-            local = target.split('#', 1)[0]
-            if not (path.parent / local).resolve().exists():
-                errors.append(f'Broken current link: {path.relative_to(ROOT)} -> {target}')
-            links += 1
+        if path.suffix.lower() == '.md':
+            markdown_files += 1
+            links += check_markdown(path, text, errors)
     for old in ('src/structural', 'src/rebuild_theory', 'model/conditional_market.py',
                 'model/full_conditions.py', 'configs/phase2a.yaml',
                 'docs/03_equations.md', 'scripts/check_project.py'):
@@ -710,7 +749,7 @@ def main():
         'model_id': status['model_id'], 'equation_groups': len(groups),
         'independent_equation_count_verified': False,
         'reference_records': len(ids), 'primary_reference': status['primary_reference_id'],
-        'active_markdown_files': len(active_md), 'local_links_checked': links,
+        'active_markdown_files': markdown_files, 'local_links_checked': links,
         'archive_files_verified': len(archived_paths), 'archive_bytes_verified': archived_bytes,
         'excluded_metadata_records': len(manifest['excluded']),
         'historical_tests_executed_by_this_check': False,

@@ -63,4 +63,4 @@ python -B -X utf8 -W error -m unittest tests.test_lc_call_off_pair -q
 python -B -X utf8 -W error -m tests.test_lc_call_off_pair --local "$base/改期与市场_20261225"
 ~~~
 
-最后一条核对本次存档指纹。恢复已有控制时仅在第一条求解命令追加 --resume-from "$base/履约与排产_20261224/双期重求A"。
+最后一条核对本次存档指纹。恢复已有控制时仅在第一条求解命令追加 `--resume-from "$base/履约与排产_20261224/双期重求A"`。

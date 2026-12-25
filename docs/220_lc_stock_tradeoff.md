@@ -36,7 +36,7 @@
 
 ## 复核
 
-在仓库根目录执行。$base 指向授权的工作资料根目录，$out 指向新的仓库外目录。私档包括响应、符号、市场输入和 816 组逐项结果。公开汇总只含聚合量和指纹。
+在仓库根目录执行。`$base` 指向授权的工作资料根目录，`$out` 指向新的仓库外目录。私档包括响应、符号、市场输入和 816 组逐项结果。公开汇总只含聚合量和指纹。
 
 ~~~powershell
 python -B -X utf8 -W error -m scripts.lc_evidence.stock_tradeoff --base "$base" --out "$out"

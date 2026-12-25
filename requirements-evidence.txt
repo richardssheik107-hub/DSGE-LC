@@ -1,0 +1,9 @@
+# Optional local source verification for the LC evidence scripts.
+# Poppler's pdftotext is a separate system dependency.
+-r scripts/lc_phase1/requirements.txt
+-r requirements-report.txt
+requests>=2.32,<3
+pdfplumber>=0.11,<0.12
+pypdf>=6,<7
+pypdfium2>=5,<6
+Pillow>=10,<13

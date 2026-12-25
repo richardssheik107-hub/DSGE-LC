@@ -1,0 +1,693 @@
+# 研究文档
+
+[返回项目首页](../README.md) · [实验取舍](289_lc_experiment_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+
+## 按研究问题阅读
+
+| 想弄清的问题 | 推荐阅读顺序 |
+| --- | --- |
+| 期货头寸、库存和价格如何共同决定？ | [主体与时点](03_dsge_blueprint.md) → [E01–E40](06_equation_chain.md) → [冲击传导](07_shock_transmission.md) → [局部解的限制](09_stochastic_computation.md) |
+| 哪些数据能用于识别？ | [观测方案](14_data_and_identification_plan.md) → [核心面板](17_core_data_recovery_20261210.md) → [成本代理](21_cost_proxy_preparation_20261210.md) → [单参数恢复](31d_lc_solo.md) |
+| 为什么要区分生产计划与实际产量？ | [排产预告和实绩](257_lc_forecast_extension.md) → [期初状态和新消息](262_lc_plan_branches.md) → [当时可见的库存](264_lc_available_stocks.md) |
+| 哪些模拟能与真实市场比较？ | [六组长期模拟](256_lc_ratio_joint.md) → [四项相关](265_lc_market_candidates.md) → [联合判别](271_lc_market_overlap.md) → [候选的单独验证](287_lc_candidate_paths.md) |
+| 产量扩大与去库存如何区分？ | [库存月数](282_lc_stock_months.md) → [分段均值](284_lc_stock_scale.md) → [分工艺同比](288_lc_route_scale.md) → [产能图核对](292_lc_sc_denominator.md) → [月长和负荷](295_lc_sc_growth.md) |
+
+历次研究取舍见 [73](73_lc_experiment_status.md)、[160](160_lc_research_decision.md)、[227](227_lc_stock_decision.md) 和 [289](289_lc_experiment_decision.md)。每篇记录里的“当前”指成文时采用的样本和模型。早期半结构与部分均衡研究另存于[历史归档](../archive/2026-11-26_pre_dsge/README.md)。
+
+## 分主题目录
+
+按文件名前缀排序，保留同号文档和字母后缀。点标题进入原文，右栏直达原文引用的程序、结果和测试。每类列出首个链接，更多文件见原文。
+
+<!-- research-index:start -->
+
+共 415 篇，分为 25 组。可在本页搜索编号或关键词，或从下表跳转。
+
+| 编号 | 研究主题 | 篇数 |
+| --- | --- | ---: |
+| 01–11 | [研究沿革、方程与随机求解](#section-1) | 11 |
+| 12–23 | [稳态、参数依据与数据恢复](#section-12) | 13 |
+| 24–30 | [产业观测、期现信息与初步检验](#section-24) | 7 |
+| 31–32l | [结构检验、观测对齐与参数恢复](#section-31) | 18 |
+| 33–42c | [价量方向、主动留货与跨期可行性](#section-33) | 35 |
+| 43–46m | [生产排期、交货义务与库存货权](#section-43) | 41 |
+| 47–54e | [排产偏差、开机决策与产能口径](#section-47) | 33 |
+| 55–61c | [生产计划、公开预告与合同定价](#section-55) | 19 |
+| 62–73 | [需求与原料消息、价量传导与去库](#section-62) | 18 |
+| 74–89 | [留货决策、原料计价与期现升贴水](#section-74) | 17 |
+| 90–106 | [分工艺供给、委外加工与订单交付](#section-90) | 17 |
+| 107–122 | [需求预告、产线停复工与期现联合检验](#section-107) | 17 |
+| 123–140 | [订单分期、设备冲击与工艺分化](#section-123) | 17 |
+| 141–153 | [矿源供应、原料储备与期货持仓约束](#section-141) | 12 |
+| 154–171 | [库存归属、履约备货与期货结算](#section-154) | 18 |
+| 172–189 | [工艺选择、产线调度与高库存检验](#section-172) | 18 |
+| 190–200 | [连续降载、原料替代与库存缓冲](#section-190) | 12 |
+| 201–215 | [高库存过渡、长期求解与市场对照](#section-201) | 15 |
+| 216–227 | [调库成本、排产预告与升贴水](#section-216) | 12 |
+| 228–242 | [合同改期、生产偏差与报价时点](#section-228) | 15 |
+| 243–254 | [远期误差、厂库调查与样本延长](#section-243) | 12 |
+| 255–268 | [六组长期复算、排产信息与市场检验](#section-255) | 15 |
+| 269–282 | [库存压力、产量去向与联合匹配](#section-269) | 14 |
+| 283–289 | [库存与财富覆盖、长程验证及实验取舍](#section-283) | 7 |
+| 292–295 | [锂辉石扩张、开工率与生产日历](#section-290) | 2 |
+
+<a name="section-1"></a>
+
+### 01–11　研究沿革、方程与随机求解
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 01 | [仓库梳理、归档范围与最新提交审查](01_repository_audit.md) | [结果](validation/reorganization_20261126.json) |
+| 02 | [组内生猪论文 → 碳酸锂 DSGE：逐模块继承与修正](02_group_paper_alignment.md) | — |
+| 03 | [继承LC研究的DSGE结构与建模选择](03_dsge_blueprint.md) | [结果](validation/local_stochastic_20261126.json) |
+| 04 | [方程重建与随机计算的实现记录](04_implementation_plan.md) | [程序](../scripts/validate_baseline.py) · [结果](validation/equation_chain_20261126.json) · [测试](../tests/test_projection_equivalence.py) |
+| 05 | [冲击、风险精度、数据与验收](05_validation_and_data.md) | [结果](validation/local_stochastic_20261126.json) |
+| 06 | [继承原研究的 DSGE 方程链：E01—E40](06_equation_chain.md) | [结果](validation/equation_chain_20261126.json) |
+| 07 | [从组内生猪文献到 LC：冲击入口、传导与实验定义](07_shock_transmission.md) | — |
+| 08 | [原31组方程逐项继承表](08_legacy_equation_map.md) | [结果](validation/equation_chain_20261126.json) |
+| 09 | [局部随机均衡、组合选择与原条件审计](09_stochastic_computation.md) | [程序](../scripts/solve_stochastic.py) · [结果](validation/local_stochastic_20261126.json) · [测试](../tests/test_projection_equivalence.py) |
+| 10 | [新关系式的近年文献依据](10_recent_literature.md) | — |
+| 11 | [随机冲击的入口 幅度与约束激活](11_shock_audit.md) | [结果](validation/shock_audit_20261126.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-12"></a>
+
+### 12–23　稳态、参数依据与数据恢复
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 12 | [基准设定与确定性稳态关系](12_baseline_and_steady_state.md) | [程序](../scripts/validate_baseline.py) · [结果](validation/baseline_20261204.json) |
+| 13 | [产业参数依据与月度口径](13_parameter_evidence.md) | — |
+| 14 | [月度观测与冲击识别准备](14_data_and_identification_plan.md) | — |
+| 15 | [数据补充、参数校准与实证推进计划](15_data_acquisition_and_calibration_20261210.md) | — |
+| 16 | [核心数据恢复审计（2026-12-10）](16_core_data_recovery_audit_20261210.md) | — |
+| 17 | [核心数据恢复记录（2026-12-10）](17_core_data_recovery_20261210.md) | — |
+| 18 | [权威数据来源检索与补充清单（2026-12-10）](18_authoritative_data_sources_20261210.md) | — |
+| 19 | [免费公开数据采集指南与新增官方观察（2026-12-10）](19_free_public_data_acquisition_guide_20261210.md) | — |
+| 20 | [Codex 本地公开数据下载任务：NBS、UN Comtrade、ChinaBond（2026-12-10）](20_codex_public_data_download_task_20261210.md) | — |
+| 20 | [公开历史数据下载审计 2026-12-10](20_public_data_download_audit_20261210.md) | — |
+| 21 | [经营成本代理接入与持续性诊断](21_cost_proxy_preparation_20261210.md) | [程序](../scripts/prepare_cost_proxy.py) |
+| 22 | [从已取得的数据进入成本冲击分析](22_calibration_observation_map_20261210.md) | [程序](../scripts/run_cost_persistence_sensitivity.py) · [结果](validation/cost_sensitivity_20261210.json) |
+| 23 | [数据进入模型分析：12月10日进度与下一步](23_data_integration_progress_20261210.md) | [结果](validation/official_auxiliary_replay_20261210.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-24"></a>
+
+### 24–30　产业观测、期现信息与初步检验
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 24 | [碳酸锂期现价格研究实验计划](24_lc_research_plan_20261217.md) | [程序](../scripts/lc_evidence/partner_check/reconcile.py) · [结果](validation/lc_evidence_wealth_20261217.json) |
+| 25 | [产量什么时候能看到，期现报价可以和哪些数据比较](25_lc_phase1_release_20261217.md) | [程序](../scripts/lc_evidence/phase1_panel.py) · [结果](validation/lc_evidence_phase1_20261217.json) |
+| 26 | [碳酸锂产业数据补采与复核](26_lc_source_supplement_20261217.md) | [程序](../scripts/lc_evidence/supplement_20261217.py) · [结果](validation/lc_evidence_supplement_20261217.json) |
+| 27 | [碳酸锂生产端核验　成本变化能否解释排产？](27_lc_dispatch_20261217.md) | [结果](validation/lc_evidence_dispatch_20261217.json) |
+| 28 | [从项目投用到全国供给](28_lc_buildout_20261217.md) | [结果](validation/lc_evidence_buildout_20261217.json) |
+| 29 | [期货能否在现货之外提供信息？](29_lc_nowcast_20261217.md) | [程序](../scripts/lc_evidence/nowcast.py) · [结果](validation/lc_evidence_nowcast_20261217.json) · [测试](../tests/test_lc_nowcast_independent.py) |
+| 30 | [建设期、库存与随机政策的适用范围](30_lc_wealth_20261217.md) | [程序](../scripts/lc_evidence/wealth_burst.py) · [结果](validation/lc_evidence_wealth_20261217.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-31"></a>
+
+### 31–32l　结构检验、观测对齐与参数恢复
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 31 | [怎样检验碳酸锂期现价格模型](31_lc_structure_20261219.md) | [结果](validation/lc_evidence_structure_20261219.json) |
+| 31a | [5A　长工期下，企业为什么愿意错开开工](31a_lc_site_cost.md) | [程序](../scripts/lc_evidence/site_cost.py) · [结果](validation/lc_evidence_project_case_20261216.json) |
+| 31b | [本轮复核记录　生产、政策切换和观测精度](31b_lc_checks.md) | [程序](../scripts/lc_evidence/load_test.py) · [结果](validation/lc_evidence_structure_20261219.json) |
+| 31c | [5C　能用固定比例把调查库存换成模型库存吗？](31c_lc_material.md) | [程序](../scripts/lc_evidence/material_test.py) · [结果](validation/lc_evidence_feed_20261216.json) · [测试](../tests/test_lc_material_test.py) |
+| 31d | [第六阶段　35 个月的观测能否找回单个经营成本参数](31d_lc_solo.md) | [程序](../scripts/lc_evidence/solo_recovery.py) · [结果](validation/lc_evidence_recover_pair_20261216.json) |
+| 32 | [把碳酸锂的实物、价格和模型放在同一个月份核对](32_lc_joint_20261219.md) | [程序](../scripts/lc_evidence/equation_map.py) · [结果](validation/lc_evidence_equation_map_20261219.json) |
+| 32a | [原矿何时计价和领用，会改变对排产的判断吗？](32a_lc_bill_check.md) | [程序](../scripts/lc_evidence/bill_check.py) · [结果](validation/lc_evidence_bill_check_20261219.json) |
+| 32b | [罗布泊项目的设计规模能否直接约束月产量](32b_lc_lop_case.md) | [程序](../scripts/lc_evidence/lop_case.py) · [结果](validation/lc_evidence_lop_20261219.json) |
+| 32c | [5C 续查　两个月的投料窗口能否解释封闭供需账？](32c_lc_feed_window.md) | [程序](../scripts/lc_evidence/feed_window.py) · [结果](validation/lc_evidence_feed_window_20261219.json) |
+| 32d | [已知今天的现货价，期货报价能否帮助判断下月现货？](32d_lc_settle_test.md) | [程序](../scripts/lc_evidence/settle_test.py) · [结果](validation/lc_evidence_settle_test_20261219.json) · [测试](../tests/test_lc_settle_test.py) |
+| 32e | [经营成本参数难以找准，换估计方法能解决多少？](32e_lc_info_test.md) | [程序](../scripts/lc_evidence/info_test.py) · [结果](validation/lc_evidence_info_test_20261219.json) · [测试](../tests/test_lc_info_test.py) |
+| 32f | [同一批库存能否同时解释下游投料和期现报价](32f_lc_joint_feed.md) | [结果](validation/lc_evidence_joint_feed_20261219.json) |
+| 32g | [3 月底的期货高价和现货低价是否出现在同一时间](32g_lc_march_quote.md) | [结果](validation/lc_evidence_march_quote_20261219.json) |
+| 32h | [长工期下，生产方会不会主动改变开工安排](32h_lc_site_verify.md) | [程序](../scripts/lc_evidence/site_verify_producer.py) · [结果](validation/lc_evidence_site_verify_20261219.json) · [测试](../tests/test_lc_site_verify.py) |
+| 32i | [先查量级，能否把投入指数当作模型的单位成本](32i_lc_scale_cost.md) | [程序](../scripts/lc_evidence/scale_cost.py) · [结果](validation/lc_evidence_scale_cost_20261219.json) |
+| 32j | [低消费和持续冲击后的政策复核](32j_lc_region.md) | [结果](validation/lc_evidence_region_20261219.json) |
+| 32k | [为什么模拟中的价格和产量多半反向，样本里却常常同向](32k_lc_price_output.md) | [结果](validation/lc_evidence_scale_paths_20261219.json) |
+| 32l | [月内取哪一天的价格，能解释后段的价量差距吗](32l_lc_price_clock.md) | [程序](../scripts/lc_evidence/price_clock.py) · [结果](validation/lc_evidence_price_clock_20261219.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-33"></a>
+
+### 33–42c　价量方向、主动留货与跨期可行性
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 33 | [同样是涨价，区分需求、经营成本和建设投入](33_lc_mechanisms_20261219.md) | [程序](../scripts/lc_evidence/joint_summary.py) · [结果](validation/lc_evidence_region_effects_20261219.json) |
+| 34 | [为什么模型中价涨量减，市场里却常常价量同向](34_lc_sign_20261219.md) | [结果](validation/lc_evidence_pq_routes_20261219.json) |
+| 34a | [为什么已验收的政策没有主动备货](34a_lc_carry_gap.md) | [程序](../scripts/lc_evidence/carry_gap.py) · [结果](validation/lc_evidence_carry_gap_20261219.json) |
+| 34b | [怎样分开成本冲击和矿价代理的变动](34b_lc_learnability.md) | [程序](../scripts/lc_evidence/learnability.py) · [结果](validation/lc_evidence_learnability_20261219.json) |
+| 34c | [有货一定意味着企业在等涨价吗](34c_lc_stock_source.md) | [结果](validation/lc_evidence_stock_source_20261219.json) |
+| 34d | [期初已有一批能卖的货，当月会怎样调整](34d_lc_open_stock.md) | [程序](../scripts/lc_evidence/open_stock_solver.py) · [结果](validation/lc_evidence_open_stock_20261219.json) |
+| 35 | [企业什么时候会主动把货留到下个月](35_lc_carry_20261220.md) | [程序](../scripts/lc_evidence/carry_rank.py) · [结果](validation/lc_evidence_carry_choice_20261220.json) |
+| 35a | [采购价和市场现货不同，能解释价量反号吗](35a_lc_line_contract.md) | [程序](../scripts/lc_evidence/price_clock.py) · [结果](validation/lc_evidence_line_contract_20261220.json) |
+| 35b | [需求消息先到，能解释价格先动、产量后动吗](35b_lc_lead_test.md) | [程序](../scripts/lc_evidence/lead_test_solver.py) · [结果](validation/lc_evidence_lead_test_20261219.json) |
+| 35c | [期初有较多旧货时，为什么清空候选会失败](35c_lc_depth_solve.md) | [程序](../scripts/lc_evidence/depth_solve.py) · [结果](validation/lc_evidence_depth_solve_20261220.json) |
+| 36 | [市场的价量正相关有多依赖个别月份](36_lc_price_20261220.md) | [结果](validation/lc_evidence_influence_20261220.json) |
+| 36a | [矿料按锂价结算、工厂接代工单，会怎样改变价量关系](36a_lc_site_panel.md) | [结果](validation/lc_evidence_site_panel_20261220.json) |
+| 36b | [要靠可交易库存解释价量同向，至少要有多少货](36b_lc_flow_sign.md) | [程序](../scripts/lc_evidence/flow_sign_lp.py) · [结果](validation/lc_evidence_flow_sign_20261220.json) · [测试](../tests/test_lc_flow_sign.py) |
+| 36c | [2020 年初的低谷影响了哪些判断](36c_lc_early_output.md) | [结果](validation/lc_evidence_early_output_20261220.json) · [测试](../tests/test_lc_early_output.py) |
+| 37 | [没有期初存货的企业，会主动把新产量留到下个月吗](37_lc_origin_20261220.md) | [结果](validation/lc_evidence_origin_stock_20261220.json) |
+| 37a | [下游采购承诺能否从月度订单直接观察](37a_lc_lot_terms.md) | [程序](../scripts/lc_evidence/lot_terms.py) · [结果](validation/lc_evidence_price_clock_20261219.json) |
+| 37b | [一个给定的产量和采购承诺组合，能由上月的选择产生吗](37b_lc_pre_state.md) | [程序](../scripts/lc_evidence/pre_state_economy.py) · [结果](validation/lc_evidence_pre_state_20261220.json) · [测试](../tests/test_lc_pre_state.py) |
+| 37c | [没有带入存货时，上月高产量需要怎样的前史](37c_lc_pre_capacity.md) | [程序](../scripts/lc_evidence/pre_capacity.py) · [结果](validation/lc_evidence_pre_capacity_20261220.json) · [测试](../tests/test_lc_pre_capacity.py) |
+| 38 | [把当期解接回上月，再用市场数据检查量级](38_lc_history_20261220.md) | [程序](../scripts/lc_evidence/price_history.py) · [结果](validation/lc_evidence_price_history_20261220.json) |
+| 38a | [换成同品级的价和量，正相关还在吗](38a_lc_grade_match.md) | [程序](../scripts/lc_evidence/grade_match.py) · [结果](validation/lc_evidence_grade_match_20261220.json) · [测试](../tests/test_lc_grade_match.py) |
+| 38b | [高产量起点能否由上一期的生产和资产选择共同生成](38b_lc_pre_wealth.md) | [程序](../scripts/lc_evidence/pre_wealth.py) · [结果](validation/lc_evidence_pre_wealth_20261220.json) · [测试](../tests/test_lc_pre_wealth.py) |
+| 38c | [碳酸锂价格与产量谁先变化](38c_lc_weekly_link.md) | [结果](validation/lc_evidence_weekly_link_20261220.json) |
+| 38d | [用产量下降和价格高低同时检查生产条件](38d_lc_price_bounds.md) | [程序](../scripts/lc_evidence/price_bounds.py) · [结果](validation/lc_evidence_price_bounds_20261220.json) |
+| 39 | [放出手里的货，价格与生产能同向多久](39_lc_release_20261220.md) | [程序](../scripts/lc_evidence/carry_suffix_check.py) · [结果](validation/lc_evidence_release_20261220.json) · [测试](../tests/test_lc_storage_paths.py) |
+| 39a | [持货实验在什么状态下首次超差](39a_lc_suffix_stress.md) | [程序](../scripts/lc_evidence/suffix_stress.py) · [结果](validation/lc_evidence_carry_choice_20261220.json) · [测试](../tests/test_lc_suffix_stress.py) |
+| 39b | [共同出货过程与每条路径各自的波动](39b_lc_transition_20261220.md) | [程序](../scripts/lc_evidence/transition_split.py) · [结果](validation/lc_evidence_transition_split_20261220.json) · [测试](../tests/test_lc_transition_switch.py) |
+| 39c | [工艺构成和统计口径能解释价量关系转向吗](39c_lc_early_check.md) | [程序](../scripts/lc_evidence/early_check.py) · [结果](validation/lc_evidence_early_check_20261220.json) · [测试](../tests/test_lc_early_check.py) |
+| 40 | [有了留货解，上月报价还能成立吗](40_lc_pricing_20261220.md) | [程序](../scripts/lc_evidence/quote_ledger.py) · [结果](validation/lc_evidence_edge_quote_20261220.json) · [测试](../tests/test_lc_prior_quote.py) |
+| 40a | [上月的抵押约束能否解释期货报价偏差](40a_lc_prior_slack.md) | [程序](../scripts/lc_evidence/prior_slack.py) · [结果](validation/lc_evidence_prior_slack_20261220.json) · [测试](../tests/test_lc_prior_slack.py) |
+| 40b | [为何 2.30 倍产量的留货起点也过不了上一期检验](40b_lc_pre_limit.md) | [程序](../scripts/lc_evidence/pre_limit.py) · [结果](validation/lc_evidence_pre_limit_20261220.json) · [测试](../tests/test_lc_pre_limit.py) |
+| 41 | [连续冲击后转向，冻结政策还能满足原方程吗](41_lc_extension_20261220.md) | [结果](validation/lc_evidence_stress_recheck_20261220.json) · [测试](../tests/test_lc_transition_switch.py) |
+| 41a | [连续冲击转向后，冻结政策 C 为何仍有三处超差](41a_lc_turn_precision.md) | [程序](../scripts/lc_evidence/stress_tail.py) · [结果](validation/lc_evidence_turn_precision_20261220.json) · [测试](../tests/test_lc_turn_precision.py) |
+| 42 | [用实际递推得到的实物和资产组合检验冲击转向](42_lc_turn_20261220.md) | [程序](../scripts/lc_evidence/turn_cross.py) · [结果](validation/lc_evidence_turn_replay_20261220.json) |
+| 42b | [把每年相同月份的产量和现货变化放在一起比](42b_lc_calendar_20261220.md) | [程序](../scripts/lc_evidence/calendar_split.py) · [结果](validation/lc_evidence_calendar_split_20261220.json) · [测试](../tests/test_lc_calendar_split.py) |
+| 42c | [把取价规则、产量版本和新数值解放在一起复核](42c_lc_calendar_bounds.md) | [程序](../scripts/lc_evidence/calendar_box.py) · [结果](validation/lc_evidence_calendar_box_20261220.json) · [测试](../tests/test_lc_calendar_box.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-43"></a>
+
+### 43–46m　生产排期、交货义务与库存货权
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 43 | [企业排产、实际交货与零库存的联合检验](43_lc_production_20261220.md) | [程序](../scripts/lc_evidence/outlook.py) · [结果](validation/lc_evidence_outlook_20261220.json) |
+| 43a | [红星发展的提纯线为什么没有随锂价持续增产](43a_lc_plant_event.md) | [程序](../scripts/lc_evidence/plant_event.py) · [结果](validation/lc_evidence_plant_event_20261220.json) · [测试](../tests/test_lc_plant_event.py) |
+| 43b | [两家盐湖提锂企业的停复产、产销和月度开工](43b_lc_brine_line.md) | [程序](../scripts/lc_evidence/brine_line.py) · [结果](validation/lc_evidence_brine_line_20261220.json) · [测试](../tests/test_lc_brine_line.py) |
+| 43c | [同一家企业的采购和领用为何会反向变化](43c_lc_order_cycle.md) | [程序](../scripts/lc_evidence/order_cycle.py) · [结果](validation/lc_evidence_order_cycle_20261220.json) · [测试](../tests/test_lc_order_cycle.py) |
+| 43d | [产量环比低于预告，实际少产了多少](43d_lc_outlook_levels.md) | [程序](../scripts/lc_evidence/outlook_levels.py) · [结果](validation/lc_evidence_outlook_levels_20261220.json) |
+| 43e | [换一家调查机构，结论还成立吗](43e_lc_association_check.md) | [程序](../scripts/lc_evidence/association_check.py) · [结果](validation/lc_evidence_association_check_20261220.json) · [测试](../tests/test_lc_cross_outlook.py) |
+| 43f | [预留一单位现货至少要避免多少履约损失](43f_lc_stock_service.md) | [程序](../scripts/lc_evidence/stock_service.py) · [结果](validation/lc_evidence_stock_service_20261220.json) |
+| 43g | [排产、实际产量和生产端出货能否互换](43g_lc_delivery_gap.md) | [程序](../scripts/lc_evidence/delivery_gap.py) · [结果](validation/lc_evidence_delivery_gap_20261220.json) · [测试](../tests/test_lc_association_check.py) |
+| 43h | [排产与实绩能否共用一个上月产量](43h_lc_survey_rounding.md) | [程序](../scripts/lc_evidence/survey_rounding.py) · [结果](validation/lc_evidence_survey_rounding_20261220.json) · [测试](../tests/test_lc_survey_rounding.py) |
+| 43i | [即使允许事后构造排产预估，能同时贴近价格和实际产量吗](43i_lc_information_limit.md) | [程序](../scripts/lc_evidence/information_limit.py) · [结果](validation/lc_evidence_information_limit_20261220.json) · [测试](../tests/test_lc_information_limit.py) |
+| 44 | [企业会主动留货，为什么价量仍不同向](44_lc_operations_20261220.md) | — |
+| 44a | [同一笔碳酸锂订单，按自产和按合计产量看会得出什么结论](44a_lc_tolling.md) | [程序](../scripts/lc_evidence/tolling.py) · [结果](validation/lc_evidence_tolling_20261220.json) · [测试](../tests/test_lc_tolling.py) |
+| 44b | [库存有多少已经排给客户，迟交损失能否解释留货](44b_lc_delivery_rights.md) | [程序](../scripts/lc_evidence/delivery_rights.py) · [结果](validation/lc_evidence_delivery_rights_20261220.json) |
+| 44c | [排产预告能提前告诉我们什么](44c_lc_schedule_clock.md) | [程序](../scripts/lc_evidence/schedule_clock.py) · [结果](validation/lc_evidence_schedule_clock_20261220.json) · [测试](../tests/test_lc_schedule_clock.py) |
+| 44d | [排产和提前交货怎样改变生产、持货与价格](44d_lc_operations_grid.md) | [程序](../scripts/lc_evidence/operations.py) · [结果](validation/lc_evidence_operations_20261220.json) |
+| 44e | [把冶炼厂库存按固定比例折算，能同时对上存量和月度变化吗](44e_lc_stock_shape.md) | [程序](../scripts/lc_evidence/stock_shape.py) · [结果](validation/lc_evidence_stock_shape_20261220.json) · [测试](../tests/test_lc_stock_shape.py) |
+| 44f | [没有期初存货时，产业方会不会自愿留货](44f_lc_operating_risk.md) | [程序](../scripts/lc_evidence/operations_jets.py) · [结果](validation/lc_evidence_operations_risk_20261220.json) |
+| 44g | [只放大冲击能够解释多少价量波动](44g_lc_variance_limits.md) | [程序](../scripts/lc_evidence/operations_share.py) · [结果](validation/lc_evidence_lead_test_20261219.json) |
+| 45 | [谁决定生产，订单何时兑现，厂里的货归谁](45_lc_ownership_20261220.md) | [测试](../tests/test_lc_ownership.py) |
+| 45a | [赣州吉锐的增产由谁下单，厂里的货归谁](45a_lc_production_owner.md) | [程序](../scripts/lc_evidence/production_owner.py) · [结果](validation/lc_evidence_production_owner_20261220.json) · [测试](../tests/test_lc_production_owner.py) |
+| 45b | [留在厂里的碳酸锂，究竟有多少可以另售](45b_lc_inventory_title.md) | [程序](../scripts/lc_evidence/inventory_title.py) · [结果](validation/lc_evidence_inventory_title_20261220.json) · [测试](../tests/test_lc_inventory_title.py) |
+| 45c | [签合同时锁定了什么，什么时候才算交货](45c_lc_order_timing.md) | [程序](../scripts/lc_evidence/order_timing.py) · [结果](validation/lc_evidence_order_timing_20261220.json) · [测试](../tests/test_lc_order_timing.py) |
+| 45d | [订单描述公布时，价格和排产已经走到哪一步](45d_lc_order_language.md) | [程序](../scripts/lc_evidence/order_language.py) · [结果](validation/lc_evidence_order_language_20261220.json) |
+| 45e | [要改变全国价量方向，有多少产量必须另行解释](45e_lc_owner_mix.md) | [程序](../scripts/lc_evidence/owner_mix.py) · [结果](validation/lc_evidence_owner_mix_20261220.json) |
+| 45f | [从冶炼厂库存到可以自主调配的存货](45f_lc_stock_partition.md) | [程序](../scripts/lc_evidence/stock_partition.py) · [结果](validation/lc_evidence_stock_partition_20261220.json) |
+| 45g | [能否从长单金额和年度入库量反推出收货时间](45g_lc_receipt_bounds.md) | [程序](../scripts/lc_evidence/receipt_bounds.py) · [结果](validation/lc_evidence_receipt_bounds_20261220.json) |
+| 45h | [2 月库存偏高，能否只用调查日期解释](45h_lc_stock_calendar_guard.md) | [程序](../scripts/lc_evidence/stock_calendar_guard.py) · [结果](validation/lc_evidence_stock_calendar_guard_20261220.json) · [测试](../tests/test_lc_stock_calendar_guard.py) |
+| 46 | [订单怎样变成产量，什么货可以卖](46_lc_contracts_20261220.md) | — |
+| 46a | [把签约、到货、受托加工和自主生产分开](46a_lc_batch.md) | [程序](../scripts/lc_evidence/batch.py) · [结果](validation/lc_evidence_batch_grid_20261220.json) |
+| 46b | [同样是涨价，为什么企业对产量的反应不同](46b_lc_batch_risk.md) | [程序](../scripts/lc_evidence/batch_jets.py) · [结果](validation/lc_evidence_batch_risk_20261220.json) |
+| 46c | [下游排产公布以后，能更早看清碳酸锂产量和价格吗](46c_lc_forward_orders.md) | [程序](../scripts/lc_evidence/forward_orders.py) · [结果](validation/lc_evidence_forward_orders_20261220.json) · [测试](../tests/test_lc_forward_orders.py) |
+| 46d | [库存要留多久，手上的订单能否解释这些货](46d_lc_stock_turnover.md) | [程序](../scripts/lc_evidence/batch.py) · [结果](validation/lc_evidence_stock_turnover_20261220.json) · [测试](../tests/test_lc_stock_turnover.py) |
+| 46e | [同月到期的期货能否替代采购锁价](46e_lc_lock_equivalence.md) | [程序](../scripts/lc_evidence/lock_equivalence.py) · [结果](validation/lc_evidence_lock_equivalence_20261220.json) · [测试](../tests/test_lc_lock_equivalence.py) |
+| 46f | [仅凭价格和总产量能否分开加工占比与切换成本](46f_lc_toll_identification.md) | [程序](../scripts/lc_evidence/batch.py) · [结果](validation/lc_evidence_batch_grid_20261220.json) · [测试](../tests/test_lc_toll_identification.py) |
+| 46g | [提前生产时，谁能决定这批货明天卖给谁](46g_lc_reserved.md) | [程序](../scripts/lc_evidence/reserved.py) · [结果](validation/lc_evidence_reserved_grid_20261220.json) |
+| 46h | [一月预制能覆盖多少冶炼厂库存](46h_lc_reserved_matching.md) | [程序](../scripts/lc_evidence/reserved.py) · [结果](validation/lc_evidence_reserved_grid_20261220.json) · [测试](../tests/test_lc_reserved_matching.py) |
+| 46i | [重配冲击方差能否同时对上价量方向与波动](46i_lc_dispatch_bounds.md) | [程序](../scripts/lc_evidence/dispatch_bounds.py) · [结果](validation/lc_evidence_batch_grid_20261220.json) · [测试](../tests/test_lc_dispatch_bounds.py) |
+| 46j | [已有交货义务时，库存边界和金融误差在哪里出现](46j_lc_frozen_stock.md) | [程序](../scripts/lc_evidence/reserved_jets.py) · [结果](validation/lc_evidence_reserved_risk_20261220.json) |
+| 46k | [库存到零后，企业要一起调整哪些决策](46k_lc_switch.md) | [程序](../scripts/lc_evidence/reserved_switch.py) · [结果](validation/lc_evidence_reserved_switch_20261220.json) |
+| 46l | [订单消息分月到达，价格和产量就会同向吗](46l_lc_batch_news.md) | [程序](../scripts/lc_evidence/batch_news.py) · [结果](validation/lc_evidence_batch_news_20261220.json) |
+| 46m | [产销存能对上，能否分清哪批货属于客户](46m_lc_title_filing.md) | [程序](../scripts/lc_evidence/title_filing.py) · [结果](validation/lc_evidence_title_filing_20261220.json) · [测试](../tests/test_lc_title_filing.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-47"></a>
+
+### 47–54e　排产偏差、开机决策与产能口径
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 47 | [价量方向的差异出现在排产还是执行](47_lc_production_plans_20261220.md) | — |
+| 47a | [26 号方案的误差集中在生产商低财富状态](47a_lc_reserved_precision.md) | [程序](../scripts/lc_evidence/reserved_precision.py) · [结果](validation/lc_evidence_reserved_precision_20261220.json) |
+| 47b | [价格上涨时，增加的是原定产量还是超计划产量](47b_lc_schedule_split.md) | [程序](../scripts/lc_evidence/schedule_split.py) · [结果](validation/lc_evidence_schedule_split_20261220.json) · [测试](../tests/test_lc_schedule_split.py) |
+| 47c | [模型在哪一步把价量方向算反了](47c_lc_plan_innovations.md) | [程序](../scripts/lc_evidence/plan_innovations.py) · [结果](validation/lc_evidence_plan_innovations_20261220.json) · [测试](../tests/test_lc_plan_innovations.py) |
+| 47d | [报告发布时，整月现货价格能否改进排产预告](47d_lc_plan_price_replay.md) | [程序](../scripts/lc_evidence/plan_price_replay.py) · [结果](validation/lc_evidence_plan_price_replay_20261220.json) · [测试](../tests/test_lc_plan_price_replay.py) |
+| 47e | [改用月底报价，价格和排产还同向吗](47e_lc_plan_clock.md) | [程序](../scripts/lc_evidence/plan_clock.py) · [结果](validation/lc_evidence_plan_clock_20261220.json) · [测试](../tests/test_lc_plan_clock.py) |
+| 47f | [改排成本可以让价量同向吗](47f_lc_schedule_inertia.md) | [程序](../scripts/lc_evidence/schedule_inertia.py) · [结果](validation/lc_evidence_schedule_inertia_20261220.json) · [测试](../tests/test_lc_schedule_inertia.py) |
+| 47g | [低财富附近再展开一次，能否修复 26 号政策](47g_lc_wealth_rule.md) | [程序](../scripts/lc_evidence/wealth_center.py) · [结果](validation/lc_evidence_wealth_rule_20261220.json) |
+| 47h | [换成已通过常规检查的七阶政策，排产贡献会反向吗](47h_lc_plan_archives.md) | [程序](../scripts/lc_evidence/plan_archives.py) · [结果](validation/lc_evidence_plan_archives_20261220.json) |
+| 48 | [价格反转时，企业的计划和实际完工差在哪里](48_lc_scheduling_20261220.md) | — |
+| 48a | [月前就能看到的排产，和月内读到的数字一样吗](48a_lc_plan_vintages.md) | [程序](../scripts/lc_evidence/plan_vintages.py) · [结果](validation/lc_evidence_plan_vintages_20261220.json) · [测试](../tests/test_lc_plan_vintages.py) |
+| 48b | [厂家库存里，哪些货能留到下月](48b_lc_plant_coverage.md) | [程序](../scripts/lc_evidence/plant_coverage.py) · [结果](validation/lc_evidence_plant_coverage_20261220.json) · [测试](../tests/test_lc_plant_coverage.py) |
+| 48c | [压力路径上，库存和产能方程为何会一起超差](48c_lc_stress_channels.md) | [程序](../scripts/lc_evidence/stress_channels.py) · [结果](validation/lc_evidence_stress_channels_20261220.json) · [测试](../tests/test_lc_stress_channels.py) |
+| 48d | [企业收到当月消息后再改排，价格和产量能否同向](48d_lc_early_schedule.md) | [程序](../scripts/lc_evidence/early_schedule.py) · [结果](validation/lc_evidence_early_schedule_20261220.json) · [测试](../tests/test_lc_early_schedule.py) |
+| 48e | [一笔订单会占用多少库存，又要交多久](48e_lc_firm_orders.md) | [程序](../scripts/lc_evidence/firm_orders.py) · [结果](validation/lc_evidence_firm_orders_20261220.json) · [测试](../tests/test_lc_firm_orders.py) |
+| 48f | [上月价格与本月执行偏差的关系](48f_lc_schedule_envelope.md) | [程序](../scripts/lc_evidence/schedule_envelope.py) · [结果](validation/lc_evidence_schedule_envelope_20261220.json) · [测试](../tests/test_lc_schedule_envelope.py) |
+| 48g | [用企业产销存检查“机动库存始终为零”](48g_lc_firm_stock_clearance.md) | [程序](../scripts/lc_evidence/firm_stock_clearance.py) · [结果](validation/lc_evidence_firm_stock_clearance_20261220.json) · [测试](../tests/test_lc_firm_stock_clearance.py) |
+| 48h | [核准 2023 年 5 月预告单位后，哪一个月仍然偏离](48h_lc_plan_units.md) | [程序](../scripts/lc_evidence/plan_units.py) · [结果](validation/lc_evidence_plan_units_20261220.json) · [测试](../tests/test_lc_plan_units.py) |
+| 48i | [2023 年 6 月多产的 4,141 吨，哪些产线可能贡献了增量](48i_lc_restart_event.md) | [程序](../scripts/lc_evidence/restart_event.py) · [结果](validation/lc_evidence_restart_event_20261220.json) · [测试](../tests/test_lc_restart_event.py) |
+| 48j | [把排产、交货和结存放到同一条时间线上](48j_lc_enterprise_20261220.md) | — |
+| 49 | [R26 离线修正能否通过新的压力路径](49_lc_r26_stress_20261220.md) | [程序](../scripts/lc_evidence/firm_nodes.py) · [结果](validation/lc_evidence_firm_validation_20261220.json) |
+| 50a | [把产能、开机和单线负荷拆开](50a_lc_active_lines.md) | [程序](../scripts/lc_evidence/active_lines.py) · [结果](validation/lc_evidence_active_lines_20261220.json) · [测试](../tests/test_lc_active_lines.py) |
+| 50b | [知道部分当月消息后，再调整排产](50b_lc_active_revision.md) | [程序](../scripts/lc_evidence/active_revision.py) · [结果](validation/lc_evidence_active_revision_20261220.json) · [测试](../tests/test_lc_active_revision.py) |
+| 50c | [报告上的开工率，能否解释模型中的开机决策](50c_lc_line_observation.md) | [程序](../scripts/lc_evidence/line_observation.py) · [结果](validation/lc_evidence_active_lines_20261220.json) |
+| 51 | [提前两个月加工，能否把调查库存对上](51_lc_custody.md) | [程序](../scripts/lc_evidence/batch_custody.py) · [结果](validation/lc_evidence_batch_custody_20261220.json) · [测试](../tests/test_lc_batch_custody.py) |
+| 51c | [两月备货能解释库存的水平和变化吗](51c_lc_custody_review.md) | [程序](../scripts/lc_evidence/batch_custody.py) · [结果](validation/lc_evidence_custody_review_20261220.json) · [测试](../tests/test_lc_custody_review.py) |
+| 52 | [建设安排会不会使产能变得过快](52_lc_production_20261220.md) | [程序](../scripts/lc_evidence/start_rigidity.py) · [结果](validation/lc_evidence_start_rigidity_20261220.json) · [测试](../tests/test_lc_start_rigidity.py) |
+| 52c | [复核开机、改排和建设调整的边际成本](52c_lc_line_review.md) | [程序](../scripts/lc_evidence/active_lines.py) · [结果](validation/lc_evidence_line_review_20261220.json) · [测试](../tests/test_lc_line_review.py) |
+| 53c | [对第 114 组开机决策的独立核算](53c_lc_operating_crosscheck.md) | [程序](../scripts/lc_evidence/operating_crosscheck.py) · [结果](validation/lc_evidence_operating_crosscheck_20261220.json) · [测试](../tests/test_lc_operating_crosscheck.py) |
+| 54 | [把价格与产量方向对上以后，还能解释排产吗](54_lc_joint_windows.md) | [程序](../scripts/lc_evidence/operating_moments.py) · [结果](validation/lc_evidence_operating_moments_20261220.json) |
+| 54c | [开工率的分母怎样核对](54c_lc_line_denominator.md) | [程序](../scripts/lc_evidence/line_denominator.py) · [结果](validation/lc_evidence_line_denominator_20261220.json) |
+| 54d | [价格波动尺度放开以后，联合约束还剩什么](54d_lc_moment_review.md) | [结果](validation/lc_evidence_moment_review_20261220.json) |
+| 54e | [三工艺同月对照：产能、利用率与价格持续性](54e_lc_line_aligned.md) | [程序](../scripts/lc_evidence/line_aligned.py) · [结果](validation/lc_evidence_line_aligned_20261220.json) · [测试](../tests/test_lc_line_aligned.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-55"></a>
+
+### 55–61c　生产计划、公开预告与合同定价
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 55 | [54–55　从企业什么时候决定生产，到月报什么时候能看见](55_lc_announcement_20261220.md) | — |
+| 55a | [公开预告可以直接当作企业的内部计划吗](55a_lc_announcement_gap.md) | [程序](../scripts/lc_evidence/announcement_gap.py) · [结果](validation/lc_evidence_announcement_gap_20261220.json) |
+| 55b | [只看创新有几种取值，能否复原逐月预告](55b_lc_discrete_signal.md) | [程序](../scripts/lc_evidence/discrete_signal.py) · [结果](validation/lc_evidence_discrete_signal_20261220.json) · [测试](../tests/test_lc_discrete_signal.py) |
+| 55c | [货发出后还在账上，货在账上能否另售](55c_lc_title_flow.md) | [程序](../scripts/lc_evidence/title_flow.py) · [结果](validation/lc_evidence_title_flow_20261220.json) · [测试](../tests/test_lc_title_flow.py) |
+| 56 | [53、56　开机、改排和建设安排能把价量方向纠正多少](56_lc_operating_20261220.md) | [程序](../scripts/lc_evidence/operating_jets.py) · [结果](validation/lc_evidence_common_seven_20261220.json) |
+| 56c | [什么时候可以把月内改排合并为一次偏离成本](56c_lc_revision_identity.md) | [结果](validation/lc_evidence_revision_identity_20261220.json) |
+| 56d | [同样多的厂内库存，为什么一家能另售，另一家不能](56d_lc_inventory_switch.md) | [程序](../scripts/lc_evidence/inventory_switch.py) · [结果](validation/lc_evidence_inventory_switch_20261220.json) · [测试](../tests/test_lc_inventory_switch.py) |
+| 57 | [在厂多少货，要给谁、哪天交](57_lc_delivery_20261220.md) | [程序](../scripts/lc_evidence/rolling_shipments.py) · [结果](validation/lc_evidence_rolling_shipments_20261220.json) |
+| 57c | [碳酸锂采购信息能提前多久进入生产决策](57c_lc_procurement_clock.md) | [程序](../scripts/lc_evidence/procurement_clock.py) · [结果](validation/lc_evidence_procurement_clock_20261220.json) · [测试](../tests/test_lc_procurement_clock.py) |
+| 57d | [旧货能结转、订单能改签时，哪些交付界限仍成立](57d_lc_rolling_review.md) | [程序](../scripts/lc_evidence/rolling_shipments.py) · [结果](validation/lc_evidence_rolling_shipments_20261220.json) · [测试](../tests/test_lc_rolling_review.py) |
+| 58 | [57–58　月初计划影响生产，但不能代替公开预告](58_lc_schedules_20261220.md) | [程序](../scripts/lc_evidence/scheduled_commitment.py) · [结果](validation/lc_evidence_planning_review_20261220.json) · [测试](../tests/test_lc_planning_review.py) |
+| 58c | [排产准备成本改善了什么](58c_lc_prepared_lines.md) | [程序](../scripts/lc_evidence/scheduled_commitment.py) · [结果](validation/lc_evidence_prepared_lines_20261220.json) · [测试](../tests/test_lc_prepared_lines.py) |
+| 58d | [为什么预告本身和预告误差要同时检查](58d_lc_forecast_variance.md) | [程序](../scripts/lc_evidence/information_blocks.py) · [结果](validation/lc_evidence_information_blocks_20261220.json) |
+| 58e | [当期消息可以相关，生产商能据此推断什么](58e_lc_signal_geometry.md) | [程序](../scripts/lc_evidence/information_blocks.py) · [结果](validation/lc_evidence_signal_geometry_20261220.json) · [测试](../tests/test_lc_signal_geometry.py) |
+| 59 | [涨价时，为什么有时增产、有时减产](59_lc_responses_20261220.md) | [结果](validation/lc_evidence_operating_response_20261220.json) |
+| 60 | [60–61　按货权、用途和定价时点核对企业材料](60_lc_contracts_20261220.md) | — |
+| 60c | [同一批碳酸锂既是受托加工，又被指定用于履约](60c_lc_toll_overlap.md) | [程序](../scripts/lc_evidence/toll_overlap.py) · [结果](validation/lc_evidence_toll_overlap_20261220.json) · [测试](../tests/test_lc_toll_overlap.py) |
+| 60d | [改变受托比例后，什么仍然一样，什么对不上](60d_lc_toll_equivalence.md) | [程序](../scripts/lc_evidence/toll_equivalence.py) · [结果](validation/lc_evidence_toll_equivalence_20261220.json) · [测试](../tests/test_lc_toll_equivalence.py) |
+| 61c | [锂矿采购、到货与点价的时间差](61c_lc_mineral_clock.md) | [程序](../scripts/lc_evidence/mineral_clock.py) · [结果](validation/lc_evidence_mineral_clock_20261220.json) · [测试](../tests/test_lc_mineral_clock.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-62"></a>
+
+### 62–73　需求与原料消息、价量传导与去库
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 62 | [同一历史下，今天的新消息怎样改变产量和价格](62_lc_channels_20261220.md) | [程序](../scripts/lc_evidence/conditional_forks.py) · [结果](validation/lc_evidence_conditional_channels_20261220.json) |
+| 63 | [是哪一项生产决策改变了价量关系](63_lc_separate_20261220.md) | [结果](validation/lc_evidence_separated_check_20261220.json) |
+| 64 | [成本分月进入生产，能否解释价格和排产的延续](64_lc_cost_calendar_20261220.md) | [结果](validation/lc_evidence_cost_review_20261220.json) |
+| 64c | [月均价的持续性有多少来自同一天的价格变化](64c_lc_price_overlap.md) | [程序](../scripts/lc_evidence/price_overlap.py) · [结果](validation/lc_evidence_price_overlap_20261220.json) · [测试](../tests/test_lc_price_overlap.py) |
+| 64d | [同月消息可以任意相关，能同时满足价格持续性和产能限制吗](64d_lc_cost_frontier.md) | [程序](../scripts/lc_evidence/cost_frontier.py) · [结果](validation/lc_evidence_cost_frontier_20261220.json) |
+| 64f | [允许每月消息的波动不同，价格与产能的矛盾还在吗](64f_lc_cost_dispersion.md) | [程序](../scripts/lc_evidence/cost_dispersion.py) · [结果](validation/lc_evidence_cost_dispersion_20261220.json) |
+| 65c | [价量同向集中在哪些工艺和月份](65c_lc_route_calendar.md) | [程序](../scripts/lc_evidence/route_calendar.py) · [结果](validation/lc_evidence_route_calendar_20261220.json) · [测试](../tests/test_lc_route_calendar.py) |
+| 65d | [锂云母的价量同向来自产能还是利用率](65d_lc_route_utilization.md) | [程序](../scripts/lc_evidence/route_utilization.py) · [结果](validation/lc_evidence_route_utilization_20261220.json) · [测试](../tests/test_lc_route_utilization.py) |
+| 65e | [江西云母企业如何排产、交货和持有库存](65e_lc_mica_events.md) | [程序](../scripts/lc_evidence/mica_events.py) · [结果](validation/lc_evidence_mica_events_20261220.json) · [测试](../tests/test_lc_mica_events.py) |
+| 65f | [永兴披露的库存能否直接放进月度库存方程](65f_lc_yx_stock.md) | [程序](../scripts/lc_evidence/yx_stock.py) · [结果](validation/lc_evidence_yx_stock_20261220.json) |
+| 66 | [同一条消息先影响需求还是先影响原料](66_lc_linked_20261220.md) | [程序](../scripts/lc_evidence/linked_news.py) · [结果](validation/lc_evidence_linked_review_20261220.json) |
+| 67 | [连续冲击结束后，开机与改排政策还能否满足原式](67_lc_operating_switch.md) | [程序](../scripts/lc_evidence/operating_switch.py) · [结果](validation/lc_evidence_operating_switch_check_20261220.json) |
+| 68 | [为什么价量同向了，仍难以重现市场的月度波动](68_lc_market_scale.md) | [程序](../scripts/lc_evidence/market_band.py) · [结果](validation/lc_evidence_market_band_20261220.json) · [测试](../tests/test_lc_market_band.py) |
+| 69 | [把调查多算的货看成固定底仓，账能否对上](69_lc_stock_bridge.md) | [程序](../scripts/lc_evidence/stock_bridge.py) · [结果](validation/lc_evidence_stock_bridge_20261220.json) · [测试](../tests/test_lc_stock_bridge.py) |
+| 70 | [万润签下大额碳酸锂采购合同前，现货涨得更快吗](70_lc_wanrun_timing.md) | [程序](../scripts/lc_evidence/wanrun_timing.py) · [结果](validation/lc_evidence_wanrun_timing_20261220.json) · [测试](../tests/test_lc_wanrun_timing.py) |
+| 71 | [涨价与去库的联系有多强](71_lc_stock_comovement.md) | [程序](../scripts/lc_evidence/stock_comovement.py) · [结果](validation/lc_evidence_stock_comovement_20261220.json) · [测试](../tests/test_lc_stock_comovement.py) |
+| 72 | [同样是涨价去库，订单和原料消息怎样区分](72_lc_stock_channels.md) | [程序](../scripts/lc_evidence/stock_channels.py) · [结果](validation/lc_evidence_stock_channels_20261220.json) · [测试](../tests/test_lc_stock_channels.py) |
+| 73 | [2026 年 12 月 20 日　碳酸锂结构实验核验与下一步选择](73_lc_experiment_status.md) | [程序](../scripts/lc_evidence/market_comparison_chart.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-74"></a>
+
+### 74–89　留货决策、原料计价与期现升贴水
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 74 | [厂库减少的货，在下游和其他环节看得到吗](74_lc_flow_scope.md) | [程序](../scripts/lc_evidence/flow_scope.py) · [结果](validation/lc_evidence_flow_scope_20261222.json) · [测试](../tests/test_lc_flow_scope.py) |
+| 75 | [电池级报价特有的误差能解释价格振幅偏小吗](75_lc_quote_scale.md) | [程序](../scripts/lc_evidence/quote_scale.py) · [结果](validation/lc_evidence_quote_scale_20261222.json) · [测试](../tests/test_lc_quote_scale.py) |
+| 76 | [机动库存调整慢一些，能否改善价量与价库关系](76_lc_stock_adjustment.md) | [程序](../scripts/lc_evidence/stock_adjust.py) · [结果](validation/lc_evidence_stock_adjust_linear_20261222.json) · [测试](../tests/test_lc_stock_adjust.py) |
+| 77 | [月内交付提前会让工厂多留货吗](77_lc_delivery_timing.md) | [程序](../scripts/lc_evidence/delivery_timing.py) · [结果](validation/lc_evidence_delivery_timing_20261222.json) · [测试](../tests/test_lc_delivery_timing.py) |
+| 78 | [把留货收益和期货报价放进同一笔账](78_lc_basis_service.md) | [程序](../scripts/lc_evidence/basis_service.py) · [结果](validation/lc_evidence_basis_service_20261222.json) · [测试](../tests/test_lc_basis_service.py) |
+| 79 | [按合约到期日对齐，上月涨跌和次月升贴水如何联系](79_lc_expiry_clock.md) | [程序](../scripts/lc_evidence/expiry_clock.py) · [结果](validation/lc_evidence_expiry_clock_20261222.json) · [测试](../tests/test_lc_expiry_clock.py) |
+| 79a | [2026 年 12 月 22 日　库存调整和期现价格的阶段核验](79a_lc_mechanism_status.md) | — |
+| 80 | [原料结算价跟随锂盐报价，企业还会在涨价时增产吗](80_lc_ore_index.md) | [程序](../scripts/lc_evidence/ore_index.py) · [结果](validation/lc_evidence_ore_index_paths_20261222.json) |
+| 81 | [锂精矿的合同价格何时跟着碳酸锂变动](81_lc_ore_terms.md) | [程序](../scripts/lc_evidence/ore_terms.py) · [结果](validation/lc_evidence_ore_terms_20261222.json) · [测试](../tests/test_lc_ore_terms.py) |
+| 82 | [库存改善之后，还能解释逐月期现报价吗](82_lc_chain_response.md) | [程序](../scripts/lc_evidence/chain_response.py) · [结果](validation/lc_evidence_chain_response_20261222.json) · [测试](../tests/test_lc_ore_index.py) |
+| 83 | [原料用哪个月的价格，和企业留货决策有什么关系](83_lc_lag_invoice.md) | [程序](../scripts/lc_evidence/lag_invoice.py) · [结果](validation/lc_evidence_lag_invoice_20261222.json) · [测试](../tests/test_lc_ore_index.py) |
+| 84 | [二十期能否区分当期共动与下一期预测](84_lc_short_chain.md) | [程序](../scripts/lc_evidence/short_chain.py) · [结果](validation/lc_evidence_short_chain_20261222.json) |
+| 85 | [把冲击放大，机动库存能否支持相应的价格变化](85_lc_innovation_capacity.md) | [程序](../scripts/lc_evidence/innovation_capacity.py) · [结果](validation/lc_evidence_innovation_capacity_20261222.json) · [测试](../tests/test_lc_innovation_capacity.py) |
+| 86 | [哪几项生产决策不能同时满足](86_lc_price_wedge.md) | [程序](../scripts/lc_evidence/price_wedge.py) · [结果](validation/lc_evidence_price_wedge_20261222.json) · [测试](../tests/test_lc_innovation_capacity.py) |
+| 87 | [2025 年 8 月合约的重要性来自样本终点吗](87_lc_expiry_tail.md) | [程序](../scripts/lc_evidence/expiry_tail.py) · [结果](validation/lc_evidence_expiry_tail_20261222.json) · [测试](../tests/test_lc_innovation_capacity.py) |
+| 88 | [为什么矿区停采的月份，三工艺碳酸锂合计产量还会增加](88_lc_summer_routes.md) | [程序](../scripts/lc_evidence/summer_routes.py) · [结果](validation/lc_evidence_summer_routes_20261222.json) · [测试](../tests/test_lc_summer_routes.py) |
+| 89 | [2026 年 12 月 22 日　进入正式估计之前还缺哪一步](89_lc_mechanism_decision.md) | [结果](validation/lc_evidence_stock_adjust_paths_20261222.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-90"></a>
+
+### 90–106　分工艺供给、委外加工与订单交付
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 90 | [同样卖碳酸锂，外购原料成本差能解释两条工艺的开工变化吗](90_lc_route_margin.md) | [程序](../scripts/lc_evidence/route_margin.py) · [结果](validation/lc_evidence_route_margin_20261222.json) · [测试](../tests/test_lc_route_margin.py) |
+| 91 | [统计产能中能用于生产的比例，要变化多少才能解释跨年分化](91_lc_route_capacity.md) | [程序](../scripts/lc_evidence/route_capacity.py) · [结果](validation/lc_evidence_route_capacity_20261222.json) |
+| 92 | [工艺、委外和分批交付怎样进入同一套随机决策](92_lc_dispatch_equilibrium.md) | [程序](../scripts/lc_evidence/route_dispatch.py) |
+| 93 | [把下游订单描述和盐厂生产放到同一张日历上](93_lc_route_news.md) | [程序](../scripts/lc_evidence/route_news.py) · [结果](validation/lc_evidence_route_news_20261222.json) · [测试](../tests/test_lc_route_news.py) |
+| 94 | [预制备货能否单独解释厂库水平](94_lc_advance_limit.md) | [程序](../scripts/lc_evidence/advance_limit.py) · [结果](validation/lc_evidence_advance_limit_20261222.json) · [测试](../tests/test_lc_advance_limit.py) |
+| 95 | [一条共同的原料信号，能否解释三种工艺分化](95_lc_route_dimension.md) | [程序](../scripts/lc_evidence/route_dimension.py) · [结果](validation/lc_evidence_route_dimension_20261222.json) · [测试](../tests/test_lc_dispatch_bounds_joint.py) |
+| 96 | [价量相关为何反向，调整冲击方差能否补齐](96_lc_dispatch_moments.md) | [程序](../scripts/lc_evidence/dispatch_moments.py) · [结果](validation/lc_evidence_dispatch_moments_20261222.json) · [测试](../tests/test_lc_dispatch_bounds_joint.py) |
+| 97 | [2026 年 12 月 22 日　分工艺、订单、库存与期现价格的联合核验](97_lc_dispatch_review.md) | [程序](../scripts/lc_evidence/dispatch_paths.py) · [结果](validation/lc_evidence_dispatch_joint_20261222.json) · [测试](../tests/test_lc_dispatch_joint.py) |
+| 98 | [27 个月样本能否解释价量相关反向](98_lc_dispatch_sampling.md) | [程序](../scripts/lc_evidence/dispatch_sampling.py) · [结果](validation/lc_evidence_dispatch_sampling_20261222.json) · [测试](../tests/test_lc_dispatch_sampling.py) |
+| 99 | [扣除调查产能和固定季节差异，工艺分化仍有多大](99_lc_intensity_dimension.md) | [程序](../scripts/lc_evidence/intensity_dimension.py) · [结果](validation/lc_evidence_intensity_dimension_20261222.json) · [测试](../tests/test_lc_intensity_dimension.py) |
+| 100 | [只增加三种独立于需求的工艺供给变化，能否解释分化](100_lc_dispatch_contrast.md) | [程序](../scripts/lc_evidence/dispatch_contrast.py) · [结果](validation/lc_evidence_dispatch_contrast_20261222.json) · [测试](../tests/test_lc_dispatch_joint.py) |
+| 101 | [边际增产由哪条工艺承担](101_lc_marginal_routes.md) | [程序](../scripts/lc_evidence/marginal_routes.py) · [结果](validation/lc_evidence_marginal_screen_20261223.json) |
+| 102 | [材料排产能提前区分哪条锂盐生产线会增产吗](102_lc_plan_composition.md) | [程序](../scripts/lc_evidence/plan_composition.py) · [结果](validation/lc_evidence_plan_composition_20261223.json) · [测试](../tests/test_lc_plan_composition.py) |
+| 103 | [两套厂库数能否由同一批货的提货时差解释](103_lc_pickup_bridge.md) | [程序](../scripts/lc_evidence/pickup_bridge.py) · [结果](validation/lc_evidence_pickup_bridge_20261223.json) · [测试](../tests/test_lc_pickup_bridge.py) |
+| 104 | [连续冲击下，如何保留债券财富并提高政策精度](104_lc_wealth_tail.md) | [程序](../scripts/lc_evidence/wealth_tail.py) · [结果](validation/lc_evidence_wealth_tail_20261223.json) · [测试](../tests/test_lc_wealth_tail.py) |
+| 105 | [即使每月任选开工与委外比例，能否解释调查产量构成](105_lc_marginal_region.md) | [程序](../scripts/lc_evidence/marginal_region.py) · [结果](validation/lc_evidence_marginal_region_20261223.json) |
+| 106 | [夜间实验第一轮　分工艺接单与库存交付](106_lc_marginal_report.md) | [程序](../scripts/lc_evidence/marginal_audit.py) · [结果](validation/lc_evidence_marginal_report_20261223.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-107"></a>
+
+### 107–122　需求预告、产线停复工与期现联合检验
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 107 | [报价先后能否解释当期涨跌与期货升贴水反向](107_lc_quote_alignment.md) | [程序](../scripts/lc_evidence/quote_alignment.py) · [结果](validation/lc_evidence_quote_alignment_20261223.json) · [测试](../tests/test_lc_quote_alignment.py) |
+| 108 | [让每种工艺单独停机或满产，能否解释产量份额](108_lc_marginal_bounds.md) | [程序](../scripts/lc_evidence/marginal_bounds.py) · [结果](validation/lc_evidence_marginal_bounds_20261223.json) · [测试](../tests/test_lc_marginal_bounds.py) |
+| 109 | [提货解释再核对，假期产量可以查到哪一天](109_lc_stock_cutoff.md) | [程序](../scripts/lc_evidence/stock_cutoff.py) · [结果](validation/lc_evidence_stock_cutoff_20261223.json) · [测试](../tests/test_lc_stock_cutoff.py) |
+| 110 | [提前看到需求能否同时解释价量、厂库和升贴水](110_lc_marginal_timing.md) | [程序](../scripts/lc_evidence/marginal_news.py) · [结果](validation/lc_evidence_marginal_timing_20261223.json) · [测试](../tests/test_lc_marginal_timing.py) |
+| 111 | [工人与产业链同时改变债券头寸时，近似解能用多远](111_lc_wealth_atlas.md) | [程序](../scripts/lc_evidence/wealth_atlas_centers.py) · [结果](validation/lc_evidence_wealth_atlas_20261223.json) · [测试](../tests/test_lc_wealth_atlas.py) |
+| 112 | [得知需求后分两个月兑现，能否同时解释库存和期现价格](112_lc_queued_release.md) | [程序](../scripts/lc_evidence/queued_policy.py) · [结果](validation/lc_evidence_structural_q_20261223.json) |
+| 113 | [第二份排产预告能解释期货重新报价吗](113_lc_revision_clock.md) | [程序](../scripts/lc_evidence/revision_clock.py) · [结果](validation/lc_evidence_revision_clock_scope_20261223.json) · [测试](../tests/test_lc_revision_clock.py) |
+| 114 | [厂线停复产、试产合格与库存结算的实物核对](114_lc_plant_availability.md) | [程序](../scripts/lc_evidence/plant_availability_sources.py) · [结果](validation/lc_evidence_plant_availability_20261223.json) |
+| 115 | [把代加工未结算量加回库存，能否解释价库与期现关系](115_lc_settlement_bridge.md) | [程序](../scripts/lc_evidence/settlement_bridge.py) · [结果](validation/lc_evidence_settlement_bridge_20261223.json) · [测试](../tests/test_lc_settlement_bridge.py) |
+| 116 | [期货到期时，模型中的下一期价格对应什么](116_lc_contract_target.md) | [程序](../scripts/lc_evidence/contract_target.py) · [结果](validation/lc_evidence_contract_target_sources_20261223.json) · [测试](../tests/test_lc_contract_target.py) |
+| 117 | [厂内有货、客户有货与加工未结算能否分开](117_lc_settlement_stock.md) | [程序](../scripts/lc_evidence/settlement_stock.py) · [结果](validation/lc_evidence_settlement_stock_20261223.json) |
+| 118 | [把三条工艺的开工决定分开，能解释多少产量变化](118_lc_independent_plants.md) | [程序](../scripts/lc_evidence/plant_decision.py) · [结果](validation/lc_evidence_structural_p_20261223.json) |
+| 119 | [把价格、产量和在厂库存放在同一本账上](119_lc_price_report.md) | [程序](../scripts/lc_evidence/price_identity.py) · [结果](validation/lc_evidence_price_report_20261223.json) · [测试](../tests/test_lc_price_release.py) |
+| 120 | [同一条需求消息，为何能同时引出涨价增产和降价增产](120_lc_transmission.md) | [程序](../scripts/lc_evidence/transmission_paths.py) · [结果](validation/lc_evidence_transmission_20261223.json) · [测试](../tests/test_lc_transmission_release.py) |
+| 121 | [停产消息怎样改变排产、库存和期现价格](121_lc_outage_news.md) | [程序](../scripts/lc_evidence/plant_decision.py) · [结果](validation/lc_evidence_outage_news_20261223.json) |
+| 121b | [加入停产前两个月，检验哪些时间安排有辨别力](121b_lc_outage_evidence.md) | [程序](../scripts/lc_evidence/outage_sources.py) · [结果](validation/lc_evidence_outage_evidence_20261223.json) |
+| 122 | [同一批月份里，价量、厂库和升贴水能否一起解释](122_lc_target_precision.md) | [程序](../scripts/lc_evidence/target_precision.py) · [结果](validation/lc_evidence_target_precision_20261223.json) · [测试](../tests/test_lc_target_precision.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-123"></a>
+
+### 123–140　订单分期、设备冲击与工艺分化
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 123 | [需求消息可以分期兑现，联合偏差能否消失](123_lc_news_span.md) | [程序](../scripts/lc_evidence/news_span.py) · [结果](validation/lc_evidence_news_span_20261223.json) · [测试](../tests/test_lc_news_span.py) |
+| 124 | [到期报价偏差究竟能说明什么](124_lc_forecast_boundary.md) | [程序](../scripts/lc_evidence/forecast_boundary.py) · [结果](validation/lc_evidence_forecast_boundary_20261223.json) · [测试](../tests/test_lc_forecast_boundary.py) |
+| 125 | [把同一条需求消息分三个月兑现，能否同时解释四个方向](125_lc_timing_simplex.md) | [程序](../scripts/lc_evidence/timing_simplex.py) · [结果](validation/lc_evidence_timing_simplex_20261223.json) · [测试](../tests/test_lc_timing_simplex.py) |
+| 126 | [订单逐月兑现与月内改排产能否解释四项市场关系](126_lc_policy_calendar.md) | [程序](../scripts/lc_evidence/policy_calendar.py) · [结果](validation/lc_evidence_policy_calendar_m_20261223.json) · [测试](../tests/test_lc_calendar_release.py) |
+| 127 | [月初到第十个交易日，升贴水和现货涨跌为什么由负相关变成正相关](127_lc_within_quote.md) | [程序](../scripts/lc_evidence/within_quote.py) · [结果](validation/lc_evidence_within_quote_20261223.json) · [测试](../tests/test_lc_within_quote.py) |
+| 128 | [兼容产线要有多大，才足以改变分工艺产量](128_lc_mixed_lines.md) | [程序](../scripts/lc_evidence/mixed_lines.py) · [结果](validation/lc_evidence_mixed_lines_20261223.json) · [测试](../tests/test_lc_mixed_lines.py) |
+| 129 | [可售货、卖方备货和客户货能否解释两套厂库调查](129_lc_stock_joint_mask.md) | [程序](../scripts/lc_evidence/policy_calendar.py) · [结果](validation/lc_evidence_stock_joint_mask_20261223.json) · [测试](../tests/test_lc_stock_joint_mask.py) |
+| 130 | [仓单量能解释月内升贴水变化吗](130_lc_warrant_clock.md) | [程序](../scripts/lc_evidence/warrant_clock.py) · [结果](validation/lc_evidence_warrant_clock_20261223.json) · [测试](../tests/test_lc_warrant_clock.py) |
+| 131 | [检修、产品切换和盐湖爬坡能为生产模型提供哪些约束](131_lc_plant_actuals.md) | [程序](../scripts/lc_evidence/plant_actuals.py) · [结果](validation/lc_evidence_plant_actuals_20261223.json) · [测试](../tests/test_lc_plant_actuals.py) |
+| 132 | [需求分期与分工艺开工同时进入均衡](132_lc_plant_queue.md) | [程序](../scripts/lc_evidence/plant_queue.py) · [结果](validation/lc_evidence_plant_queue_20261223.json) · [测试](../tests/test_lc_plant_queue.py) |
+| 133 | [把样本缩到同样长，能解释多少偏差](133_lc_joint_distance.md) | [程序](../scripts/lc_evidence/joint_distance.py) · [结果](validation/lc_evidence_joint_distance_scope_20261223.json) · [测试](../tests/test_lc_joint_distance.py) |
+| 134 | [允许调整委外加工比例后，能识别多少客户库存](134_lc_toll_choice.md) | [程序](../scripts/lc_evidence/toll_choice.py) · [结果](validation/lc_evidence_toll_choice_20261223.json) |
+| 135 | [独立的分工艺设备消息能补上相对产量波动吗](135_lc_availability_mix.md) | [程序](../scripts/lc_evidence/availability_mix.py) · [结果](validation/lc_evidence_availability_mix_20261223.json) · [测试](../tests/test_lc_availability_mix.py) |
+| 136 | [需求分期兑现时，分工艺设备消息能解释哪些价量关系](136_lc_queued_availability.md) | [程序](../scripts/lc_evidence/queued_availability_path.py) · [结果](validation/lc_evidence_queued_availability_20261223.json) · [测试](../tests/test_lc_queued_availability.py) |
+| 138 | [月长、单月和报价日能否解释价量缺口](138_lc_month_sensitivity.md) | [程序](../scripts/lc_evidence/month_sensitivity.py) · [结果](validation/lc_evidence_month_sensitivity_scope_20261223.json) · [测试](../tests/test_lc_month_sensitivity.py) |
+| 139 | [把设备消息改得更稀疏，能解释样本增加四个月后的变化吗](139_lc_window_risk.md) | [程序](../scripts/lc_evidence/window_risk.py) · [结果](validation/lc_evidence_window_risk_scope_20261223.json) · [测试](../tests/test_lc_window_risk.py) |
+| 140 | [价格的变动集中在新增月份，产量的变动留在前段](140_lc_increment.md) | [程序](../scripts/lc_evidence/increment.py) · [结果](validation/lc_evidence_increment_scope_20261223.json) · [测试](../tests/test_lc_increment.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-141"></a>
+
+### 141–153　矿源供应、原料储备与期货持仓约束
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 141 | [2025 年夏季，矿山消息来得及解释哪些变化](141_lc_summer_timing.md) | [程序](../scripts/lc_evidence/summer_timing_sources.py) · [结果](validation/lc_evidence_summer_timing_scope_20261223.json) · [测试](../tests/test_lc_summer_timing.py) |
+| 142 | [2025 年初产量为何大起大落，价格却跟得很弱](142_lc_winter_output.md) | [程序](../scripts/lc_evidence/winter_output_sources.py) · [结果](validation/lc_evidence_winter_output_20261223.json) · [测试](../tests/test_lc_winter_output.py) |
+| 143 | [矿山供货减少与冶炼产线停工要分开处理](143_lc_feed_access.md) | [程序](../scripts/lc_evidence/feed_access.py) · [结果](validation/lc_evidence_feed_scope_20261223.json) · [测试](../tests/test_lc_feed_response.py) |
+| 144 | [矿源少到货时，原料储备能缓冲多久](144_lc_feed_boundary.md) | [程序](../scripts/lc_evidence/feed_access.py) · [结果](validation/lc_evidence_feed_boundary_20261223.json) · [测试](../tests/test_lc_feed_boundary.py) |
+| 145 | [把原料采购和分线生产放回随机均衡](145_lc_feed_review.md) | [程序](../scripts/lc_evidence/feed_jet.py) · [结果](validation/lc_evidence_feed_review_20261223.json) |
+| 146 | [用次月合约给模型持仓定一个数量上限](146_lc_position_capacity.md) | [程序](../scripts/lc_evidence/position_sources.py) · [结果](validation/lc_evidence_position_capacity_20261223.json) · [测试](../tests/test_lc_position_capacity.py) |
+| 147 | [原料储备与首月期货结算能否分开判断](147_lc_feed_settlement.md) | [程序](../scripts/lc_evidence/feed_settlement.py) · [结果](validation/lc_evidence_feed_settlement_20261223.json) · [测试](../tests/test_lc_feed_settlement.py) |
+| 148 | [交割价不等于到期现货，能否解释偏大的期货持仓](148_lc_contract_hedge.md) | [程序](../scripts/lc_evidence/contract_hedge.py) · [结果](validation/lc_evidence_contract_hedge_20261223.json) · [测试](../tests/test_lc_contract_hedge.py) |
+| 149 | [逐合约日终持仓能否支持规模检验](149_lc_position_bars.md) | [程序](../scripts/lc_evidence/position_bars.py) · [结果](validation/lc_evidence_position_bars_20261223.json) · [测试](../tests/test_lc_position_bars.py) |
+| 150 | [原料与开工政策能走多远](150_lc_feed_tail.md) | [程序](../scripts/lc_evidence/feed_tail.py) · [结果](validation/lc_evidence_feed_domain_20261223.json) · [测试](../tests/test_lc_feed_tail.py) |
+| 151 | [把同一个修正带到全部后继决策](151_lc_feed_projection.md) | [程序](../scripts/lc_evidence/feed_points.py) · [结果](validation/lc_evidence_feed_outcomes_20261223.json) · [测试](../tests/test_lc_projected_release.py) |
+| 153 | [能解释价量波动的冲击组合，需要多少期货持仓](153_lc_feed_frontier.md) | [程序](../scripts/lc_evidence/feed_frontier.py) · [结果](validation/lc_evidence_feed_frontier_20261223.json) · [测试](../tests/test_lc_feed_frontier_dual.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-154"></a>
+
+### 154–171　库存归属、履约备货与期货结算
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 154 | [厂库和产量反向，能否只用货权和销账时间解释](154_lc_feed_book.md) | [程序](../scripts/lc_evidence/feed_book.py) · [结果](validation/lc_evidence_feed_book_20261223.json) · [测试](../tests/test_lc_feed_book_independent.py) |
+| 155 | [月表的量库反向会不会只是一条短历史的巧合](155_lc_feed_sampling.md) | [程序](../scripts/lc_evidence/feed_sampling.py) · [结果](validation/lc_evidence_feed_sampling_20261223.json) · [测试](../tests/test_lc_feed_sampling.py) |
+| 156 | [如果提货速度随行情变化，一个共同变量够不够](156_lc_feed_common.md) | [程序](../scripts/lc_evidence/feed_common.py) · [结果](validation/lc_evidence_feed_common_20261223.json) · [测试](../tests/test_lc_feed_common.py) |
+| 157 | [价格、排产和三类成品库存](157_lc_feed_accounts.md) | [程序](../scripts/lc_evidence/feed_accounts.py) · [结果](validation/lc_evidence_feed_accounts_20261223.json) |
+| 158 | [提前把货做出来，对下游值多少钱](158_lc_feed_cost.md) | [程序](../scripts/lc_evidence/feed_advance_cost.py) · [结果](validation/lc_evidence_feed_advance_cost_20261223.json) |
+| 159 | [企业预付款、锁价和实物备货能否画等号](159_lc_advance_contracts.md) | [程序](../scripts/lc_evidence/advance_contracts.py) · [结果](validation/lc_evidence_advance_contracts_20261223.json) · [测试](../tests/test_lc_advance_contracts.py) |
+| 160 | [碳酸锂机制实验进展｜2026 年 12 月 23 日](160_lc_research_decision.md) | — |
+| 161 | [签约时先锁价，能少用多少期货](161_lc_feed_embedded.md) | [程序](../scripts/lc_evidence/feed_embedded.py) · [结果](validation/lc_evidence_feed_embedded_20261223.json) · [测试](../tests/test_lc_feed_embedded.py) |
+| 162 | [备货要求提前，会把哪一个月的生产拉起来](162_lc_feed_staging.md) | [程序](../scripts/lc_evidence/feed_staging.py) · [结果](validation/lc_evidence_feed_staging_20261223.json) · [测试](../tests/test_lc_feed_staging.py) |
+| 163 | [按真实价格波动放大以后，还剩多少可售货和委外能力](163_lc_feed_scale.md) | [结果](validation/lc_evidence_feed_scale_20261223.json) |
+| 164 | [一条订单消息能否同时改变需求、成本和备货时间](164_lc_feed_link.md) | [程序](../scripts/lc_evidence/feed_link.py) · [结果](validation/lc_evidence_feed_link_20261223.json) · [测试](../tests/test_lc_feed_link.py) |
+| 165 | [为什么下个月的涨跌会卡住期货方程](165_lc_feed_forecast.md) | [结果](validation/lc_evidence_feed_centering_20261223.json) |
+| 166 | [如果夏季消息突然变大，能解释多少](166_lc_feed_event.md) | [程序](../scripts/lc_evidence/feed_event.py) · [结果](validation/lc_evidence_feed_event_20261223.json) · [测试](../tests/test_lc_feed_event.py) |
+| 167 | [先核对合约付多少钱，再解释风险溢价](167_lc_feed_predictable.md) | [结果](validation/lc_evidence_feed_predictable_20261223.json) · [测试](../tests/test_lc_feed_predictable.py) |
+| 168 | [把一段市场记录与许多条模拟历史分开比较](168_lc_feed_windows.md) | [结果](validation/lc_evidence_feed_windows_20261223.json) · [测试](../tests/test_lc_feed_windows.py) |
+| 169 | [多头持有到交割，期货盈亏与收货成本怎样对账](169_lc_feed_cashflows.md) | [程序](../scripts/lc_evidence/feed_cashflows.py) · [结果](validation/lc_evidence_feed_cashflows_20261223.json) · [测试](../tests/test_lc_feed_cashflows.py) |
+| 170 | [临时互借班次，能否把委外订单做完](170_lc_line_recourse.md) | [程序](../scripts/lc_evidence/line_recourse.py) · [结果](validation/lc_evidence_line_recourse_20261223.json) · [测试](../tests/test_lc_line_recourse.py) |
+| 171 | [期货报价能否预测现货，与能否减小采购预算偏差](171_lc_quote_use.md) | [程序](../scripts/lc_evidence/quote_use.py) · [结果](validation/lc_evidence_quote_use_20261223.json) · [测试](../tests/test_lc_quote_use.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-172"></a>
+
+### 172–189　工艺选择、产线调度与高库存检验
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 172 | [哪种生产假设值得保留，哪种偏差不能靠厂库口径消除](172_lc_panel_choice.md) | [程序](../scripts/lc_evidence/panel_choice.py) · [结果](validation/lc_evidence_panel_choice_20261223.json) · [测试](../tests/test_lc_panel_choice.py) |
+| 173 | [厂库中有多少货能直接进入生产企业的库存决策](173_lc_stock_branch.md) | [程序](../scripts/lc_evidence/feed_audit.py) · [结果](validation/lc_evidence_stock_branch_20261223.json) · [测试](../tests/test_lc_stock_branch.py) |
+| 174 | [两条线的产量此消彼长，为什么期货升贴水可以不变](174_lc_neutral_routing.md) | [程序](../scripts/lc_evidence/neutral_routing.py) · [结果](validation/lc_evidence_neutral_routing_20261223.json) · [测试](../tests/test_lc_neutral_routing.py) |
+| 175 | [不同工艺独立调配能解释价格与产量的共同变化吗](175_lc_route_association.md) | [程序](../scripts/lc_evidence/route_association.py) · [结果](validation/lc_evidence_route_association_20261223.json) · [测试](../tests/test_lc_route_association.py) |
+| 176 | [价格与工艺相对增速为何换符号](176_lc_route_calendar_split.md) | [程序](../scripts/lc_evidence/route_calendar_split.py) · [结果](validation/lc_evidence_route_calendar_split_20261223.json) · [测试](../tests/test_lc_route_calendar_split.py) |
+| 177 | [下一轮实验共用哪一套碳酸锂模型](177_lc_main_candidate.md) | [程序](../scripts/lc_evidence/main_candidate.py) · [结果](validation/lc_evidence_main_candidate_20261223.json) · [测试](../tests/test_lc_main_candidate.py) |
+| 178 | [去掉 2025 年 8 月，工作基准还占优吗](178_lc_candidate_omission.md) | [程序](../scripts/lc_evidence/candidate_omission.py) · [结果](validation/lc_evidence_candidate_omission_20261223.json) · [测试](../tests/test_lc_candidate_omission.py) |
+| 179 | [辉石增产需要多少开动能力和额外原料](179_lc_line_availability.md) | [程序](../scripts/lc_evidence/line_availability.py) · [结果](validation/lc_evidence_line_availability_20261223.json) · [测试](../tests/test_lc_line_availability.py) |
+| 180 | [哪几个月必须退出加急分支，待提货要占多少](180_lc_stock_switch_count.md) | [程序](../scripts/lc_evidence/stock_switch_count.py) · [结果](validation/lc_evidence_stock_switch_count_20261223.json) · [测试](../tests/test_lc_stock_switch_count.py) |
+| 181 | [正常交货窗口和临时开工能改变多少当月产量](181_lc_contingent_read.md) | [程序](../scripts/lc_evidence/contingent.py) · [结果](validation/lc_evidence_contingent_read_20261223.json) · [测试](../tests/test_lc_contingent_read.py) |
+| 182 | [提前一个月知道交货窗口和云母线降载，企业会不会改变排产](182_lc_notice_read.md) | [程序](../scripts/lc_evidence/notice_tree.py) · [结果](validation/lc_evidence_notice_read_20261223.json) · [测试](../tests/test_lc_notice_read.py) |
+| 183 | [提高期初可售库存能否替代赶工](183_lc_stock_ladder.md) | [程序](../scripts/lc_evidence/stock_ladder.py) · [结果](validation/lc_evidence_stock_ladder_20261223.json) · [测试](../tests/test_lc_stock_ladder.py) |
+| 184 | [把恢复生产的月份也放进随机均衡求解](184_lc_notice_extension.md) | [程序](../scripts/lc_evidence/notice_extension.py) · [结果](validation/lc_evidence_notice_extension_20261223.json) · [测试](../tests/test_lc_notice_extension.py) |
+| 185 | [恢复原政策后，自营与委外专线能否分别满足约束](185_lc_dedicated_replay.md) | [程序](../scripts/lc_evidence/dedicated_replay.py) · [结果](validation/lc_evidence_dedicated_replay_20261223.json) · [测试](../tests/test_lc_dedicated_replay.py) |
+| 186 | [若月表不计待提货，至少要有多少可售库存](186_lc_free_stock_floor.md) | [程序](../scripts/lc_evidence/free_stock_floor.py) · [结果](validation/lc_evidence_stock_ladder_20261223.json) · [测试](../tests/test_lc_free_stock_floor.py) |
+| 187 | [把恢复 G6 后的第四个决策月全部展开](187_lc_terminal_sweep.md) | [程序](../scripts/lc_evidence/terminal_sweep.py) · [结果](validation/lc_evidence_terminal_sweep_20261223.json) · [测试](../tests/test_lc_terminal_sweep.py) |
+| 188 | [如果大部分厂库已经划出，月底之后最少要等几天才能提清](188_lc_custody_clock.md) | [程序](../scripts/lc_evidence/custody_clock.py) · [结果](validation/lc_evidence_custody_clock_20261223.json) · [测试](../tests/test_lc_custody_clock.py) |
+| 189 | [库存与生产线复核后的模型取舍](189_lc_operating_choice.md) | — |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-190"></a>
+
+### 190–200　连续降载、原料替代与库存缓冲
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 190 | [厂库差额能否只由盘点时间解释](190_lc_title_scope.md) | [程序](../scripts/lc_evidence/title_scope.py) · [结果](validation/lc_evidence_title_scope_20261223.json) · [测试](../tests/test_lc_title_scope.py) |
+| 191 | [矿山停采多久，锂盐厂还能生产多久](191_lc_supply_duration.md) | [程序](../scripts/lc_evidence/supply_duration.py) · [结果](validation/lc_evidence_supply_duration_20261223.json) · [测试](../tests/test_lc_supply_duration.py) |
+| 192 | [连续替代八个月，辉石线要增开多少、谁来供料](192_lc_supply_frontier.md) | [程序](../scripts/lc_evidence/supply_frontier.py) · [结果](validation/lc_evidence_supply_frontier_20261223.json) · [测试](../tests/test_lc_supply_frontier.py) |
+| 193 | [云母降载多久，辉石能否接上](193_lc_duration_read.md) | [程序](../scripts/lc_evidence/duration_solve.py) · [结果](validation/lc_evidence_duration_read_20261223.json) · [测试](../tests/test_lc_duration_read.py) |
+| 194 | [高库存能让企业暂停加急多久](194_lc_high_read.md) | [程序](../scripts/lc_evidence/high_solve.py) · [结果](validation/lc_evidence_high_read_20261223.json) · [测试](../tests/test_lc_high_read.py) |
+| 195 | [按最终现货价重算持仓财富](195_lc_settled_read.md) | [程序](../scripts/lc_evidence/settled_tail.py) · [结果](validation/lc_evidence_settled_read_20261223.json) · [测试](../tests/test_lc_settled_read.py) |
+| 196 | [终端二阶近似的步长诊断（C 版）](196_lc_joint_read.md) | [程序](../scripts/lc_evidence/curvature.py) · [结果](validation/lc_evidence_joint_read_20261223.json) · [测试](../tests/test_lc_joint_read.py) |
+| 197 | [库存如何改变连续降载与矿料约束的影响](197_lc_robust_read.md) | [程序](../scripts/lc_evidence/robust_curve.py) · [结果](validation/lc_evidence_robust_read_20261223.json) · [测试](../tests/test_lc_robust_read.py) |
+| 198 | [库存的缓冲作用是否只来自生产企业变富](198_lc_funding_read.md) | [程序](../scripts/lc_evidence/funding_solve.py) · [结果](validation/lc_evidence_funding_read_20261223.json) · [测试](../tests/test_lc_funding_read.py) |
+| 199 | [末期消费调整怎样进入债券和库存误差](199_lc_terminal_terms.md) | [程序](../scripts/lc_evidence/terminal_terms.py) · [结果](validation/lc_evidence_terminal_terms_20261223.json) · [测试](../tests/test_lc_terminal_terms.py) |
+| 199b | [第四个月的超差是否集中在极端历史](199b_lc_terminal_census.md) | [程序](../scripts/lc_evidence/terminal_census.py) · [结果](validation/lc_evidence_terminal_census_20261223.json) · [测试](../tests/test_lc_terminal_census.py) |
+| 200 | [高库存、货权与供给限制后的模型选择](200_lc_model_choice.md) | — |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-201"></a>
+
+### 201–215　高库存过渡、长期求解与市场对照
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 201 | [高库存消化后，能否接回原有随机政策](201_lc_return_domain.md) | [程序](../scripts/lc_evidence/return_domain.py) · [结果](validation/lc_evidence_return_domain_20261223.json) · [测试](../tests/test_lc_return_domain.py) |
+| 202 | [让第四个月的决策也接受原方程检验](202_lc_bridge_read.md) | [程序](../scripts/lc_evidence/continuation.py) · [结果](validation/lc_evidence_bridge_read_20261223.json) |
+| 203 | [把后继决策的误差带回当期](203_lc_lookahead.md) | [程序](../scripts/lc_evidence/lookahead.py) · [结果](validation/lc_evidence_lookahead_20261223.json) · [测试](../tests/test_lc_linked_rule.py) |
+| 204 | [从高库存开局到长期规则](204_lc_linked_rule.md) | [程序](../scripts/lc_evidence/shift_tail.py) · [结果](validation/lc_evidence_linked_rule_20261223.json) |
+| 205 | [在同一组创新上比较长期延续](205_lc_paired_exit.md) | [程序](../scripts/lc_evidence/paired_exit.py) · [结果](validation/lc_evidence_paired_exit_20261223.json) |
+| 206 | [修正延续规则后再做四量联合检验](206_lc_linked_market.md) | [程序](../scripts/lc_evidence/linked_market.py) · [结果](validation/lc_evidence_linked_market_20261223.json) |
+| 207 | [价格和产量接近时，库存与期货升贴水还能对上吗](207_lc_market_joint.md) | [程序](../scripts/lc_evidence/market_joint.py) · [结果](validation/lc_evidence_market_joint_20261223.json) · [测试](../tests/test_lc_market_joint.py) |
+| 208 | [库存与升贴水为何在 G6 中高度同向](208_lc_basis_parts.md) | [程序](../scripts/lc_evidence/basis_parts.py) · [结果](validation/lc_evidence_basis_parts_20261223.json) · [测试](../tests/test_lc_basis_parts.py) |
+| 209 | [模型生成的 15 个月样本能否覆盖市场观测](209_lc_matched_windows.md) | [程序](../scripts/lc_evidence/matched_windows.py) · [结果](validation/lc_evidence_matched_windows_20261223.json) · [测试](../tests/test_lc_matched_windows.py) |
+| 210 | [从第 60 个月继续到第 120 个月](210_lc_extension.md) | [程序](../scripts/lc_evidence/extension.py) · [结果](validation/lc_evidence_extension_20261223.json) |
+| 211 | [长期误差集中在哪些状态](211_lc_tail_diagnosis.md) | [程序](../scripts/lc_evidence/tail_diagnosis.py) · [结果](validation/lc_evidence_tail_diagnosis_20261223.json) |
+| 212 | [扩大训练范围能否修复原有失败状态](212_lc_wider_probe.md) | [程序](../scripts/lc_evidence/wider_tail.py) · [结果](validation/lc_evidence_wider_probe_20261223.json) |
+| 213 | [当前模型取舍与可用范围](213_lc_selection.md) | — |
+| 214 | [扩大远期状态覆盖后，从开局重算 120 个月](214_lc_long_rule.md) | [程序](../scripts/lc_evidence/long_rule.py) · [结果](validation/lc_evidence_long_rule_20261223.json) |
+| 215 | [120 期延续政策能否同时解释价量、厂库和升贴水](215_lc_long_market.md) | [程序](../scripts/lc_evidence/long_market.py) · [结果](validation/lc_evidence_long_market_20261223.json) · [测试](../tests/test_lc_long_market.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-216"></a>
+
+### 216–227　调库成本、排产预告与升贴水
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 216 | [批次、发货验收和盘点月长能否解释厂库偏差](216_lc_pickup_observation.md) | [程序](../scripts/lc_evidence/pickup_observation.py) · [结果](validation/lc_evidence_pickup_observation_20261224.json) · [测试](../tests/test_lc_pickup_observation.py) |
+| 217 | [厂库增加时，次月现货真的跟着涨吗](217_lc_realized_gap.md) | [程序](../scripts/lc_evidence/realized_gap.py) · [结果](validation/lc_evidence_realized_gap_20261224.json) · [测试](../tests/test_lc_realized_gap.py) |
+| 218 | [把可售库存的调整成本和持有成本分开核对](218_lc_storage_scale.md) | [程序](../scripts/lc_evidence/storage_scale.py) · [结果](validation/lc_evidence_storage_scale_20261224.json) · [测试](../tests/test_lc_storage_scale.py) |
+| 219 | [上月厂库能否解释当月期货升贴水](219_lc_quote_inventory.md) | [程序](../scripts/lc_evidence/quote_inventory.py) · [结果](validation/lc_evidence_quote_inventory_20261224.json) · [测试](../tests/test_lc_quote_inventory.py) |
+| 220 | [降低调库成本，能同时改善价量、价库和升贴水吗](220_lc_stock_tradeoff.md) | [程序](../scripts/lc_evidence/stock_tradeoff.py) · [结果](validation/lc_evidence_stock_tradeoff_20261224.json) · [测试](../tests/test_lc_stock_tradeoff.py) |
+| 221 | [降低持货费能否解释库存与升贴水的偏差](221_lc_carry_level.md) | [程序](../scripts/lc_evidence/carry_level.py) · [结果](validation/lc_evidence_carry_level_20261224.json) · [测试](../tests/test_lc_carry_level.py) |
+| 222 | [同一组冲击下重求三套库存政策](222_lc_stock_selection.md) | [程序](../scripts/lc_evidence/stock_refit.py) · [结果](validation/lc_evidence_stock_selection_20261224.json) · [测试](../tests/test_lc_stock_selection.py) |
+| 223 | [合同提前备货能否同时解释厂库规模与下月生产](223_lc_ready_share.md) | [程序](../scripts/lc_evidence/ready_share.py) · [结果](validation/lc_evidence_ready_share_20261224.json) · [测试](../tests/test_lc_ready_share.py) |
+| 224 | [上月厂库与本月产量的关系出现在排产还是执行](224_lc_stock_schedule.md) | [程序](../scripts/lc_evidence/stock_schedule.py) · [结果](validation/lc_evidence_stock_schedule_20261224.json) · [测试](../tests/test_lc_stock_schedule.py) |
+| 225 | [把生产月内的新消息计入预告，能解释排产与实际的偏离吗](225_lc_schedule_information.md) | [程序](../scripts/lc_evidence/schedule_information.py) · [结果](validation/lc_evidence_schedule_information_20261224.json) · [测试](../tests/test_lc_schedule_information.py) |
+| 226 | [独立起始冲击下的 120 个月联合检验](226_lc_stock_extension.md) | [程序](../scripts/lc_evidence/stock_extension.py) · [结果](validation/lc_evidence_stock_extension_20261224.json) · [测试](../tests/test_lc_stock_extension.py) |
+| 227 | [厂库、排产与定价检验后的模型取舍](227_lc_stock_decision.md) | — |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-228"></a>
+
+### 228–242　合同改期、生产偏差与报价时点
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 228 | [山西东拓的交货账能否从月末追到发货日](228_lc_contract_balance.md) | [程序](../scripts/lc_evidence/contract_balance.py) · [结果](validation/lc_evidence_contract_balance_20261224.json) · [测试](../tests/test_lc_contract_balance.py) |
+| 229 | [上月厂库增加后，本月产量会低于预告吗](229_lc_plan_error.md) | [程序](../scripts/lc_evidence/plan_error.py) · [结果](validation/lc_evidence_plan_error_20261224.json) · [测试](../tests/test_lc_plan_error.py) |
+| 230 | [到期已备好的货，客户是否愿意再存一个月](230_lc_pickup_option.md) | [程序](../scripts/lc_evidence/pickup_option.py) · [结果](validation/lc_evidence_pickup_option_20261224.json) · [测试](../tests/test_lc_pickup_option.py) |
+| 231 | [允许未制成合同货跨月改期，能同时改善排产和价库关系吗](231_lc_call_off_screen.md) | [程序](../scripts/lc_evidence/call_off.py) · [结果](validation/lc_evidence_call_off_screen_20261224.json) · [测试](../tests/test_lc_call_off_screen.py) |
+| 232 | [尚未生产的合同货，按原计划执行需要多高的改期费用](232_lc_call_off_margin.md) | [程序](../scripts/lc_evidence/call_off_margin.py) · [结果](validation/lc_evidence_call_off_margin_20261224.json) · [测试](../tests/test_lc_call_off_margin.py) |
+| 233 | [一次改期对生产、可售库存和厂内实物的影响](233_lc_call_off_pair.md) | [程序](../scripts/lc_evidence/call_off_tree.py) · [结果](validation/lc_evidence_call_off_pair_20261224.json) · [测试](../tests/test_lc_call_off_pair.py) |
+| 234 | [厂库增加后，是下月预告偏高，还是产量回落](234_lc_week_dispatch.md) | [程序](../scripts/lc_evidence/week_dispatch.py) · [结果](validation/lc_evidence_week_dispatch_20261224.json) · [测试](../tests/test_lc_week_dispatch.py) |
+| 235 | [提前备货计入厂库的比例能否解释市场差距](235_lc_call_off_weight.md) | [程序](../scripts/lc_evidence/market_joint.py) · [结果](validation/lc_evidence_call_off_weight_20261224.json) · [测试](../tests/test_lc_call_off_weight.py) |
+| 236 | [从原件取回五个月的第十日价格与厂库区间](236_lc_late_overlap.md) | [程序](../scripts/lc_evidence/late_overlap.py) · [结果](validation/lc_evidence_late_overlap_20261225.json) · [测试](../tests/test_lc_late_overlap.py) |
+| 237 | [排产偏离和库存调整共用生产资源，能改善哪些关系](237_lc_joint_adjust.md) | [程序](../scripts/lc_evidence/joint_adjust.py) · [结果](validation/lc_evidence_joint_comparison_first_20261225.json) · [测试](../tests/test_lc_joint_comparison.py) |
+| 238 | [上月厂库增加后，企业会继续增库吗](238_lc_plan_stock_sign.md) | [程序](../scripts/lc_evidence/plan_stock_sign.py) · [结果](validation/lc_evidence_plan_stock_sign_20261225.json) · [测试](../tests/test_lc_plan_stock_sign.py) |
+| 239 | [早期市场的价量和价库关系能否延续到后段](239_lc_late_signs.md) | [程序](../scripts/lc_evidence/late_signs.py) · [结果](validation/lc_evidence_late_signs_20261225.json) · [测试](../tests/test_lc_late_signs.py) |
+| 240 | [现货涨幅与升贴水的关系为何在后期翻向](240_lc_quote_split.md) | [程序](../scripts/lc_evidence/quote_split.py) · [结果](validation/lc_evidence_quote_split_20261225.json) · [测试](../tests/test_lc_quote_split.py) |
+| 241 | [现货涨幅与期货升贴水的关系会随取价日改变吗](241_lc_quote_clock_check.md) | [程序](../scripts/lc_evidence/quote_clock_check.py) · [结果](validation/lc_evidence_quote_clock_check_20261225.json) · [测试](../tests/test_lc_quote_clock_check.py) |
+| 242 | [日线末档与合约最后交易日相差几天](242_lc_expiry_verify.md) | [程序](../scripts/lc_evidence/expiry_verify.py) · [结果](validation/lc_evidence_expiry_verify_20261225.json) · [测试](../tests/test_lc_expiry_verify.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-243"></a>
+
+### 243–254　远期误差、厂库调查与样本延长
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 243 | [远期财富偏离后，怎样保持原均衡精度](243_lc_rule_coverage.md) | [结果](validation/lc_evidence_rule_coverage_20261225.json) |
+| 244 | [高库存起步，远期政策能否接回开局](244_lc_ratio_bridge.md) | [程序](../scripts/lc_evidence/ratio_bridge.py) · [结果](validation/lc_evidence_ratio_bridge_20261225.json) · [测试](../tests/test_lc_ratio_bridge.py) |
+| 245 | [同一月的两份厂库调查为何给出不同信号](245_lc_survey_clock.md) | [程序](../scripts/lc_evidence/survey_clock.py) · [结果](validation/lc_evidence_survey_clock_20261225.json) · [测试](../tests/test_lc_survey_clock.py) |
+| 246 | [两家厂库调查相差一个月吗](246_lc_survey_extension.md) | [程序](../scripts/lc_evidence/survey_extension.py) · [结果](validation/lc_evidence_survey_extension_20261225.json) · [测试](../tests/test_lc_survey_extension.py) |
+| 247 | [两家分别统计多少履约货，能否解释厂库方向分歧](247_lc_survey_mix.md) | [程序](../scripts/lc_evidence/survey_mix.py) · [结果](validation/lc_evidence_survey_mix_20261225.json) · [测试](../tests/test_lc_survey_mix.py) |
+| 248 | [取回钢联月报后，市场差距集中在哪里](248_lc_reported_market.md) | [程序](../scripts/lc_evidence/reported_market.py) · [结果](validation/lc_evidence_reported_market_20261225.json) · [测试](../tests/test_lc_reported_market.py) |
+| 249 | [只改冲击方差和相关性，能否消除市场差距](249_lc_moment_span.md) | [程序](../scripts/lc_evidence/moment_span.py) · [结果](validation/lc_evidence_moment_span_20261225.json) · [测试](../tests/test_lc_moment_span.py) |
+| 250 | [把市场差距写成可直接复算的五项组合](250_lc_simple_contrast.md) | [程序](../scripts/lc_evidence/simple_contrast.py) · [结果](validation/lc_evidence_simple_contrast_20261225.json) · [测试](../tests/test_lc_simple_contrast.py) |
+| 251 | [钢联冶炼厂月度库存续查至 2026 年 6 月](251_lc_survey_followup.md) | [程序](../scripts/lc_evidence/survey_followup.py) · [结果](validation/lc_evidence_survey_followup_20261225.json) · [测试](../tests/test_lc_survey_followup.py) |
+| 252 | [从同一份通惠周报补齐 2026 年 3 至 6 月的分工艺产量](252_lc_production_followup.md) | [程序](../scripts/lc_evidence/production_followup.py) · [结果](validation/lc_evidence_production_followup_20261225.json) · [测试](../tests/test_lc_production_followup.py) |
+| 253 | [2026 年 3 至 6 月的生产和厂库是否延续原有关系](253_lc_recent_four.md) | [程序](../scripts/lc_evidence/recent_four.py) · [结果](validation/lc_evidence_recent_four_20261225.json) · [测试](../tests/test_lc_recent_four.py) |
+| 254 | [月末实绩里有多少信息在报价时还不可见](254_lc_within_month.md) | [程序](../scripts/lc_evidence/within_month.py) · [结果](validation/lc_evidence_within_month_20261225.json) · [测试](../tests/test_lc_within_month.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-255"></a>
+
+### 255–268　六组长期复算、排产信息与市场检验
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 255 | [把过渡期前瞻从三层加至四层](255_lc_deep_bridge.md) | [程序](../scripts/lc_evidence/deep_bridge.py) · [结果](validation/lc_evidence_deep_bridge_20261225.json) · [测试](../tests/test_lc_deep_bridge.py) |
+| 256 | [六套生产与库存决策的长期复算](256_lc_ratio_joint.md) | [程序](../scripts/lc_evidence/ratio_joint.py) · [结果](validation/lc_evidence_ratio_joint_20261225.json) · [测试](../tests/test_lc_ratio_joint.py) |
+| 257 | [钢联国内碳酸锂排产与实绩延至 2026 年 6 月](257_lc_forecast_extension.md) | [程序](../scripts/lc_evidence/forecast_extension.py) · [结果](validation/lc_evidence_forecast_extension_20261225.json) · [测试](../tests/test_lc_forecast_extension.py) |
+| 258 | [同月两段报价是否只反映各自新到的消息](258_lc_quote_updates.md) | [程序](../scripts/lc_evidence/quote_updates.py) · [结果](validation/lc_evidence_quote_updates_20261225.json) · [测试](../tests/test_lc_quote_updates.py) |
+| 259 | [增库之后，排产预告与实际产量分别发生了什么](259_lc_execution.md) | [程序](../scripts/lc_evidence/execution.py) · [结果](validation/lc_evidence_execution_20261225.json) · [测试](../tests/test_lc_execution.py) |
+| 259b | [排产与增库的负向联系是否来自上月产量这个分母](259b_lc_plan_levels.md) | [程序](../scripts/lc_evidence/plan_levels.py) · [结果](validation/lc_evidence_plan_levels_20261225.json) · [测试](../tests/test_lc_plan_levels.py) |
+| 260 | [库存增加后，企业会调低生产计划吗](260_lc_internal_plans.md) | [程序](../scripts/lc_evidence/internal_plans.py) · [结果](validation/lc_evidence_internal_plans_20261225.json) · [测试](../tests/test_lc_internal_plans.py) |
+| 261 | [过渡期改为逐期拟合全部决策](261_lc_refit_bridge.md) | [程序](../scripts/lc_evidence/refit_bridge.py) · [结果](validation/lc_evidence_refit_bridge_20261225.json) · [测试](../tests/test_lc_refit_bridge.py) |
+| 262 | [当期消息与先前状态怎样改变价量和库存关系](262_lc_plan_branches.md) | [程序](../scripts/lc_evidence/plan_branches.py) · [结果](validation/lc_evidence_plan_branch_read_20261225.json) · [测试](../tests/test_lc_plan_branch_read.py) |
+| 263 | [训练时的开局与冻结后重求的开局](263_lc_opening_link.md) | [程序](../scripts/lc_evidence/opening_link.py) · [结果](validation/lc_evidence_opening_link_20261225.json) · [测试](../tests/test_lc_opening_link.py) |
+| 264 | [排产预告公布前，市场能看见哪一期厂库](264_lc_available_stocks.md) | [程序](../scripts/lc_evidence/available_stocks.py) · [结果](validation/lc_evidence_available_stocks_20261225.json) · [测试](../tests/test_lc_available_stocks.py) |
+| 265 | [提高数值精度后再对照实际市场](265_lc_market_candidates.md) | [程序](../scripts/lc_evidence/market_candidates.py) · [结果](validation/lc_evidence_market_candidates_20261225.json) · [测试](../tests/test_lc_market_candidates.py) |
+| 266 | [高库存开局的过渡期统一使用逐期二次基底](266_lc_uniform_bridge.md) | [程序](../scripts/lc_evidence/uniform_bridge.py) · [结果](validation/lc_evidence_uniform_bridge_20261225.json) · [测试](../tests/test_lc_uniform_bridge.py) |
+| 267 | [区分两批合同货后，库存与排产的关系是否会反向](267_lc_plan_ownership.md) | [程序](../scripts/lc_evidence/plan_ownership.py) · [结果](validation/lc_evidence_plan_ownership_20261225.json) · [测试](../tests/test_lc_plan_ownership.py) |
+| 268 | [把厂库报告的公布顺序移入同一路径](268_lc_schedule_calendar.md) | [程序](../scripts/lc_evidence/schedule_calendar.py) · [结果](validation/lc_evidence_schedule_calendar_20261225.json) · [测试](../tests/test_lc_schedule_calendar.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-269"></a>
+
+### 269–282　库存压力、产量去向与联合匹配
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 269 | [给定订单和原计划，多一批可售库存会怎样](269_lc_inherited_inventory.md) | [程序](../scripts/lc_evidence/inherited_inventory.py) · [结果](validation/lc_evidence_inherited_inventory_read_20261225.json) · [测试](../tests/test_lc_inherited_inventory_read.py) |
+| 270 | [单独改变期初库存后，企业到底会不会减产](270_lc_inventory_reset.md) | [程序](../scripts/lc_evidence/inherited_inventory.py) · [结果](validation/lc_evidence_inventory_reset_20261225.json) · [测试](../tests/test_lc_inventory_reset.py) |
+| 271 | [四项相关各自落入范围，能否来自同一套市场结果](271_lc_market_overlap.md) | [程序](../scripts/lc_evidence/market_overlap.py) · [结果](validation/lc_evidence_market_overlap_20261225.json) · [测试](../tests/test_lc_market_overlap.py) |
+| 272 | [把下月必须加工的合同货单独列出来](272_lc_due_news.md) | [程序](../scripts/lc_evidence/due_news.py) · [结果](validation/lc_evidence_due_news_20261225.json) · [测试](../tests/test_lc_due_news.py) |
+| 273 | [下月计划提高，为什么预计实际生产反而下降](273_lc_plan_gap.md) | [程序](../scripts/lc_evidence/plan_gap.py) · [结果](validation/lc_evidence_plan_gap_20261225.json) · [测试](../tests/test_lc_plan_gap.py) |
+| 274 | [新旧两批合同货可以分别计入任意比例吗](274_lc_market_shares.md) | [程序](../scripts/lc_evidence/market_shares.py) · [结果](validation/lc_evidence_market_shares_20261225.json) · [测试](../tests/test_lc_market_shares.py) |
+| 275 | [能否用同一套库存口径解释两个窗口](275_lc_shared_clock.md) | [程序](../scripts/lc_evidence/shared_clock.py) · [结果](validation/lc_evidence_shared_clock_20261225.json) · [测试](../tests/test_lc_shared_clock.py) |
+| 276 | [期初库存压力测试中的超差位置](276_lc_stock_support.md) | [程序](../scripts/lc_evidence/stock_support.py) · [结果](validation/lc_evidence_stock_support_20261225.json) · [测试](../tests/test_lc_stock_support.py) |
+| 277 | [给定同一批超差状态，误差来自哪一步](277_lc_failure_rules.md) | [程序](../scripts/lc_evidence/failure_rules.py) · [结果](validation/lc_evidence_failure_rules_20261225.json) · [测试](../tests/test_lc_failure_rules.py) |
+| 278 | [移除投影能否改善另一批状态](278_lc_stock_transfer.md) | [程序](../scripts/lc_evidence/stock_transfer.py) · [结果](validation/lc_evidence_stock_transfer_20261225.json) · [测试](../tests/test_lc_stock_transfer.py) |
+| 279 | [增库与下月增产同向，产量用在了哪里](279_lc_output_ledger.md) | [程序](../scripts/lc_evidence/output_ledger.py) · [结果](validation/lc_evidence_output_ledger_20261225.json) · [测试](../tests/test_lc_output_ledger.py) |
+| 280 | [厂库和下月产量的方向差异来自统计范围吗](280_lc_output_scope.md) | [程序](../scripts/lc_evidence/output_scope.py) · [结果](validation/lc_evidence_output_scope_20261225.json) · [测试](../tests/test_lc_output_scope.py) |
+| 281 | [按可观察的厂库变化重算产量去向](281_lc_stock_balance.md) | [程序](../scripts/lc_evidence/stock_balance.py) · [结果](validation/lc_evidence_stock_balance_20261225.json) · [测试](../tests/test_lc_stock_balance.py) |
+| 282 | [固定的货权统计范围能解释厂库相对产量的下降吗](282_lc_stock_months.md) | [程序](../scripts/lc_evidence/stock_months.py) · [结果](validation/lc_evidence_stock_months_20261225.json) · [测试](../tests/test_lc_stock_months.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-283"></a>
+
+### 283–289　库存与财富覆盖、长程验证及实验取舍
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 283 | [把额外可售货纳入拟合能否减少误差](283_lc_augmented_stock.md) | [程序](../scripts/lc_evidence/augmented_stock.py) · [结果](validation/lc_evidence_augmented_stock_20261225.json) · [测试](../tests/test_lc_augmented_stock.py) |
+| 284 | [库存相对产量下降，厂库与产量各变了多少](284_lc_stock_scale.md) | [程序](../scripts/lc_evidence/stock_scale.py) · [结果](validation/lc_evidence_stock_scale_20261225.json) · [测试](../tests/test_lc_stock_scale.py) |
+| 285 | [库存和金融头寸同时偏离时的数值覆盖](285_lc_wealth_stock.md) | [程序](../scripts/lc_evidence/wealth_stock.py) · [结果](validation/lc_evidence_wealth_stock_20261225.json) · [测试](../tests/test_lc_wealth_stock.py) |
+| 286 | [新校正能否覆盖最初的全部超差点](286_lc_failure_return.md) | [程序](../scripts/lc_evidence/failure_return.py) · [结果](validation/lc_evidence_failure_return_20261225.json) · [测试](../tests/test_lc_failure_return.py) |
+| 287 | [用新候选自己走完 240 个月](287_lc_candidate_paths.md) | [程序](../scripts/lc_evidence/candidate_paths.py) · [结果](validation/lc_evidence_candidate_paths_20261225.json) · [测试](../tests/test_lc_candidate_paths.py) |
+| 288 | [同月生产扩张来自开工率还是生产规模](288_lc_route_scale.md) | [程序](../scripts/lc_evidence/route_scale.py) · [结果](validation/lc_evidence_route_scale_20261225.json) · [测试](../tests/test_lc_route_scale.py) |
+| 289 | [2026 年 12 月 25 日实验取舍记录](289_lc_experiment_decision.md) | — |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-290"></a>
+
+### 292–295　锂辉石扩张、开工率与生产日历
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 292 | [锂辉石扩张能否从产能图上得到验证](292_lc_sc_denominator.md) | [程序](../scripts/lc_evidence/sc_denominator.py) · [结果](validation/lc_evidence_sc_denominator_20261225.json) · [测试](../tests/test_lc_sc_denominator.py) |
+| 295 | [生产规模扩大能解释月度价量关系吗](295_lc_sc_growth.md) | [程序](../scripts/lc_evidence/sc_growth.py) · [结果](validation/lc_evidence_sc_growth_20261225.json) · [测试](../tests/test_lc_sc_growth.py) |
+
+[返回分主题目录](#分主题目录)
+
+<!-- research-index:end -->

@@ -1,7 +1,7 @@
 """Protect mandatory model gates when the data workflow adds checks."""
 import unittest
 
-from scripts.check_repository import REQUIRED_CHECKS, check_default_checks
+from scripts.check_repository import REQUIRED_CHECKS, ROOT, check_default_checks, check_markdown
 
 
 class CheckRegistrationTests(unittest.TestCase):
@@ -41,6 +41,43 @@ class CheckRegistrationTests(unittest.TestCase):
         passed, errors = self.validate(list(REQUIRED_CHECKS) + [REQUIRED_CHECKS[0]])
         self.assertFalse(passed)
         self.assertTrue(any('duplicate' in e for e in errors))
+
+
+class MarkdownValidationTests(unittest.TestCase):
+    def check(self, text):
+        errors = []
+        links = check_markdown(ROOT / 'README.md', text, errors)
+        return links, errors
+
+    def test_ignore_literal_code_and_preserve_real_links(self):
+        text = r"""
+  ~~~~powershell
+  ~~~
+  $base [literal](missing.md)
+  ~~~~~
+```shell
+~~~
+$out [literal](absent.md)
+```
+Use `$base` and ``literal ` $var [literal](absent.md)`` with $x$ and \$5.
+[Read `model`](model/README.md#scope) and [index](<README.md>).
+$$
+x = y
+$$
+"""
+        self.assertEqual(self.check(text), (2, []))
+
+    def test_report_unclosed_fence(self):
+        _, errors = self.check('~~~~\n~~~\n```')
+        self.assertEqual(errors, ['Unclosed code fence: README.md'])
+
+    def test_report_real_math_and_broken_links_after_commands(self):
+        text = '~~~powershell\n$dir\n~~~\n`$out` $x\n\n$y [missing](absent.md#section)'
+        links, errors = self.check(text)
+        self.assertEqual(links, 1)
+        self.assertEqual(errors, ['Unpaired inline math: README.md',
+                                  'Broken current link: README.md -> absent.md#section'])
+        self.assertEqual(self.check('Use `$$` then $$x'), (0, ['Unpaired display math: README.md']))
 
 
 if __name__ == '__main__':
