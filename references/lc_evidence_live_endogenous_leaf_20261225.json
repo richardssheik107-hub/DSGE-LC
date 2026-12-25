@@ -1,0 +1,26 @@
+{
+  "id": 400,
+  "parents": [
+    372,
+    375,
+    380,
+    387
+  ],
+  "issue": "The unconstrained worker six-step audit in #387 reports 128 inadmissible leaves and an initial violation of net_fee. Earlier choice pinned aggregate terminal production to its tangent even when the line allocator reported positive rents. Examine whether forcing terminal production explains the fee gap. Follow-up numerical sensitivity, never recode the #387 failure.",
+  "boundary": "For every leaf jointly project Q and the three operating decisions to preserve their marginal payments at the unconstrained tangent. Evaluate target Q and all three target activities together, keeping other choices, costs, cash adjustment, inventory, demand and collateral fixed. Terminal Q residual is MC-tilde_MC plus share*(U-tilde_U) + (k+adjQ*(1+beta))*(Q-tilde_Q), divided by reference spot. Use the marginal cost including material charges, ore pressure and capacity multipliers. Common terms cancel. Terminal expected next output and discount held at their tangent and beta in this numerical boundary. Preserve all other terminal constraints and earlier dynamic equations. Do not impose any ad hoc fee floor or discard histories. No new parameter or likelihood.",
+  "cases": "Follow #387 order for all available six-step archives. First compare depth 3, 4, 5, then 6 if tractable. Initialize a given horizon from the #387 or respective same-horizon #375/#380 archive. Validate the complete tree after the change including every original inequality. No pooling with old terminations, no inference of a stationary solution from leaf repair. If the leaf-only feasibility check fails, keep the failure and investigate before using it.",
+  "checks": "Preliminary drill at inherited states of original failed leaves and equal-count controls. Hold the inherited state fixed only for that diagnostic. Full-tree tests require all successor controls and transitions to be recomputed; assess changes of the fourth-month zero set, cover, prices and inventory. Validate every terminal target independently from the line primitives, all earlier QR and Euler equations, inventory duality, settlement, headroom and gross fees. At most 18 damped Newton iterations and 10 halvings per step. No hidden removal or replacement.",
+  "thresholds": {
+    "raw": 1e-8,
+    "normalized": 1e-8,
+    "settlement": 1e-12,
+    "internal": 1e-10,
+    "comparison": 1e-10
+  },
+  "depths": [
+    3,
+    4,
+    5,
+    6
+  ]
+}

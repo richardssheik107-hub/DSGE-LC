@@ -1,0 +1,45 @@
+{
+  "id": "408B",
+  "parent_report": "2cf39e709f4b47d52de2dab4bde00e238681cef7fe0748b36476daf01fe2a337",
+  "timing": "Post-check after observing #408 announcement-relative ore ratio changes and relative spodumene/mica output inversely signed on 12/14 review months. All main histories have been viewed. Freeze these supplementary clocks before evaluating them. Do not replace #408, condition on signs, search dates or select signals.",
+  "cutoffs": [
+    0,
+    5,
+    10
+  ],
+  "unit": "Five-price matched day means, last five divided by previous five, then log difference across spodumene and mica. Fixed cutoffs are strictly before the first of the month (all observations in prior months), strictly before the 5th common day, strictly before the 10th common day. Common day means same-day SC6, mica, FX, both route cost series and 216 Wind. Not necessarily a trading day. Keep the announcement-clock benchmark and flag overlap. No imputed dates. Intramonth dates may postdate the actual announcement.",
+  "samples": {
+    "long": [
+      "2023-02",
+      "2025-09"
+    ],
+    "earlier": [
+      "2023-02",
+      "2024-07"
+    ],
+    "review": [
+      "2024-08",
+      "2025-09"
+    ],
+    "price_supported": "11",
+    "joint_miss": "5",
+    "price_fit": "6"
+  },
+  "signals": [
+    "ore_change",
+    "cost_change"
+  ],
+  "targets": [
+    "relative_q",
+    "relative_u",
+    "sc_q",
+    "sc_rate",
+    "rel_q",
+    "rel_rate",
+    "sc_q_gap",
+    "q_gap",
+    "rel_q_gap"
+  ],
+  "metrics": "As #408, raw and partial correlations, opposite signs and robustness to display rounding, same-date omissions if n>=10. Independent earlier period disjoint on outcome months only. Compare event to fixed cutoffs, report how many dated cutoffs include days on or after the event in the review period. No inferential or structural attribution. For monthly and short-window observations verify #408 by separate date joins, recompute pre-scale standardization, campaign completeness and every correlation using scalar sums or independent least squares, retaining all zero gaps.",
+  "publication": "Do not release any dated measurements. Keep #408 source unchanged."
+}

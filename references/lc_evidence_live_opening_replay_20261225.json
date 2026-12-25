@@ -1,0 +1,34 @@
+{
+  "id": 398,
+  "parents": [
+    364,
+    390,
+    391,
+    395,
+    397
+  ],
+  "question": "Can inherited inventory explain both the scale of smelter stocks and the joint mismatch of monthly movements? This follow-up is conditional on #397. Failed, intermediate and skipped cases are not scored as equilibria. No fitting, no imputation. The direction of the baseline discrepancy is known.",
+  "parameters": "Freeze timing, #391 case 6, both position and terminal scenarios. Audit main April primary separately from other fixed opening targets. Units and the denominator of the evaluation stay fixed, including for the total-output normalization used to create some initial endowments. Never score a terminal month.",
+  "clock": "The opening state is before the root decision. First compare the root decision with the inherited stock in units of reference monthly output. For an April survey opening, this is a May adjustment before new innovations in June. June to September 2024 are the first chronologically aligned four innovations. Evaluate only later decisions from the last two dates, never the end-point survey itself as an input. For comparability, also use every #391 block of proxy residuals including May to August in a constant-reset experiment. Its first root represents April and does not reproduce the timing of that April endowment. Report aligned-start subset separately. Never chain together repeated resets as an observed path or a real-time policy.",
+  "support": "Expected log changes and log F1/P with the exact #391 weighting for four innovations. At three innovations use only the last demand residual whose full lags are available, and all three costs. Use all histories. Compare month 3 across depths four and five on common endpoints. The horizon-four change from month 3 to 4 requires a depth-five solution. Keep weight diagnostics. Recheck the #391 low start. Primary indicators use the main 622 signal, width 1, survey spot and close. Keep an unweighted counterpart.",
+  "metrics": "Four log errors versus a zero change or zero log basis, and normalized joint RMSE. Separate physical cover uses the weighted mean of each history's ratio of gross goods to same-month production vs survey U/primary. Include fraction outside full history support and mean coverage at each depth. Unit means and root differences in reference production units for the state. Do not optimize dates, ownership or history weights.",
+  "depths": [
+    4,
+    5
+  ],
+  "horizons": [
+    3,
+    4
+  ],
+  "signals": [
+    "prior",
+    "both"
+  ],
+  "early": "2024-06",
+  "variable": [
+    "real_spot",
+    "primary",
+    "smelter",
+    "log_basis"
+  ]
+}

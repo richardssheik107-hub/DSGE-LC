@@ -1,0 +1,61 @@
+{
+  "id": 406,
+  "parents": [
+    304,
+    359,
+    391,
+    396,
+    402
+  ],
+  "purpose": "Can observed production plans change equilibrium output enough when injected directly into the inherited plan, not as weights on the old paths? Screen after observing that plan/prior beats all indirect responses in #396. Interest is in the sensitivity of the inherited planning state, not a structural shock or an identified contemporaneous innovation.",
+  "data": "Reuse #396 announcements for 23 months from 2024-08 to 2026-06. Main 22 strictly before the date of the 10th quote; keep the other one as a timing sensitivity. Only 3 strictly before month start. Use same announcement plan/prior in levels to scale x17 times reference monthly output. Prior Q, inventory, unfilled contracts, bonds, asset prices, activities, input balances and all other states remain at the original center. Keeping prior Q at the reference is the explicit unit normalization. Industry plan may include recycling. Root expected schedule decisions are not inferred at the preceding date.",
+  "method": "Re-solve with full #375 or #380 discrete successor branches, case 6. Each month a new root from the same prior policy independent of all other months, with one changed coordinate. Start each Newton solve at the original same-depth solution, no controls held fixed and no truncation of the signal. Audit the full tree as in #397 and reconstruct transitions, accounts and both signs of collateral under every parent. Original low inventory. Report all failures; no complete-window score for an incomplete cell. No repeated estimation.",
+  "outcomes": "At the first decision after inheriting the plan use log ratios of P, Q, gross goods over the common starting reference and log F1/P. Also show pure log shifts relative to the unchanged conditional root, keeping the reference root log basis level plus its change. Compare to same-mapping root without plan changes. Report current price, primary output, Mysteel inventories and basis separately and jointly as in #396, including loss without Q, normalized quantity error versus the plan-only ratio and timing distinctions. Centered comparisons retain current log F/P. Under no intervention the centered first three predictions are zero. Inspect order book, discretionary stock, production reaction per log unit of the published change. Constrained derivatives are not estimated price elasticities.",
+  "steps": [
+    [
+      3,
+      "free",
+      "worker"
+    ],
+    [
+      3,
+      "near",
+      "worker"
+    ],
+    [
+      3,
+      "free",
+      "shared"
+    ],
+    [
+      3,
+      "near",
+      "shared"
+    ],
+    [
+      4,
+      "free",
+      "worker"
+    ],
+    [
+      4,
+      "near",
+      "worker"
+    ]
+  ],
+  "reports": [
+    "early",
+    "full",
+    "initial",
+    "extension",
+    "clean",
+    "before_month"
+  ],
+  "thresholds": {
+    "raw": 1e-8,
+    "scaled": 1e-8,
+    "settlement": 1e-12,
+    "state": 1e-11
+  },
+  "halt": "Try all three-step runs. Extend to four if time permits, with worker closure only. Label unattempted deeper tests; stop without dropping any failed dates."
+}

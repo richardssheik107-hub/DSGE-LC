@@ -1,0 +1,20 @@
+{
+  "id": 417,
+  "parents": [
+    387,
+    400,
+    411,
+    413,
+    415
+  ],
+  "cases": [
+    "free",
+    "near"
+  ],
+  "horizon": 6,
+  "closure": "worker",
+  "motivation": "In #400 the projection of terminal production restored processing fee feasibility but left 64 terminal downstream-debt failures under worker/free; worker/near was feasible. Can endogenous consumption and borrowing at the stated E35 boundary resolve these on the full joint system? Earlier witnesses and failures remain unchanged.",
+  "method": "Keep case 6 anchor, all monthly signs, equation scales and limits. Start from #400 frozen six-step worker tree, replace the downstream Euler and the corresponding terminal consumption constraint as in #413, with #400 production adjustment intact. If every equation and inequality already passes including both new debt conditions, certify that tree without a new solve. Otherwise re-solve all dates jointly with at most the #387 iterations and backtracking. Keep numerical checkpoints local as well as the final witness; no selective removal. No modification of steady positions or terminal derivative matrices.",
+  "tests": "Independent #415 test of both collateral signs, household budget and complementary slackness at every node. Also test candidate submitted raw and scaled equations versus the unchanged interior equations, not a clipped bond balance. Compare all outcomes of each full tree and the five-step witness on their common fourth month under the old three-month demand clock and #391 weights. Record date-matched errors, zero free stock nodes, all constraints and restricted-portfolio comparison. No 6-step score on any incomplete system.",
+  "scope": "Interpret as finite terminal sensitivity and in-sample mechanism checks, not recursive equilibrium, formal fit or unseen data. No new structural parameter, historical law, or changed residual thresholds."
+}

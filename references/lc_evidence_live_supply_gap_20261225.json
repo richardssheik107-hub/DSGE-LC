@@ -1,0 +1,40 @@
+{
+  "id": 402,
+  "context": "Retrospective extension. Preliminary #401 indicated 8 joint P,Q misses among 14, including four with both coordinates individually in range. Do not rely on a #401 certificate or use its point/price labels.",
+  "question": "Is there any mixture that produces observed production growth at exactly the observed real price change? Among failures, separate the calendar, inferred activity denominator, route composition and earlier publication of aggregate plans. Do not refit.",
+  "sources": {
+    "live_replay": "ae5626a6c713c313f4872b22d3f0e4598b8d45a2ab6aa2b2b5884e7e73a3bd90",
+    "live_activity": "0b2acd8f1fe56acc95e5d245a7b4535e9e613b628aaeae16dd13392f517c78ad",
+    "live_plan": "8ba26e3414e0b790d7db1bcd58c6b48f110a8206f4645beeee76d839c8ffa0be"
+  },
+  "support": "All 12 low initial five-level dynamic #391 trees. 4096 four-shock histories each. Dynamic levels 3 and 4 only. Unrestricted nonnegative normalized mixtures across histories and policies, changing separately at each endpoint. Necessary, not sufficient. No probabilistic assertion. Frozen ex-post observation window 2024-08 through 2025-09 (14 overlapping endpoints).",
+  "labels": [
+    "spot_real",
+    "wind_real",
+    "spot_nominal",
+    "wind_nominal"
+  ],
+  "prices": "Main #390 rank 10 spot deflated by CPI. Wind deflated alternate. Unadjusted spot and Wind controls intentionally ignore the CPI conversion of nominal market prices. Compare each log change to model real log change. No extrapolation or censoring of prices outside the price projection.",
+  "geometry": "Independent monotone-chain lower and upper envelopes for every price-measure pair. Freeze log P at observed value. Signed gap = observed growth minus its projection on [lower(P),upper(P)], positive for excessive observed growth. Every endpoint certified by an edge mixture and a supporting inequality over all 49152 points. Cross-check the slice by intersecting Qhull facet inequalities. Retain all excluded-price dates, no conditional value assigned. Include separate marginal-only and joint-only counts, half samples and leave-one-date-out absolute gap totals.",
+  "quantities": [
+    "q",
+    "q_fixed",
+    "rate",
+    "denom",
+    "rate_installed",
+    "rel_q",
+    "rel_rate",
+    "rel_scale",
+    "sc_q",
+    "rest_q",
+    "sc_rate",
+    "rest_rate"
+  ],
+  "mechanisms": "Use #393 transformations with the same price restriction on each coordinate. Individual intervals need not admit a common witness. Trace the same lower/upper Q-edge witnesses to decompose missed Q using rate+denom and route log-mean contributions (spodumene vs mica plus brine, separately each rate vs inferred denominator). Interpolate actual log contributions, never re-log mixed levels. Aggregate difference oriented by the direction of each miss. A witness decomposition is descriptive, not structural identification. For survey rate and denominator account also for #393 half-percentage-point printing uncertainty. Q/day shifts both sides by the same log calendar change, also check calendar change removed only on the observation side for equal-length model months.",
+  "schedule": "Read #359 archived LC total survey issues including its warm-up. Require plan date strictly before current quote date for visibility, also track pre-month and previous-quote timing, keep same-date or later proposals separate. At each visible-price endpoint decompose log primary growth into log calendar days change, log planned daily pace change relative to prior survey quantity, log subsequent same-survey execution deviation vs plan, and actual primary minus aggregate survey growth. Treat as mixed-source comparison, not a plan for primary tonnes. No trader expectation observed. Record signed gaps sequentially for the planned and confirmed total and final primary quantity, and each first same-side breach. Preserve flags and half-unit rounding diagnostics, compare unflagged and all strict-earlier dates. No release implies no classification.",
+  "disclosure": "No monthly prices, volumes, recoverable observations or month labels with commercial gap values in the public file. Single-case bars and disaggregations stay local. Private witnesses, dated tables, masks and component details on both runs. Retain source and result fingerprints. No theorem about new policies, timing causality, or named plant capacity.",
+  "sign_tol": 1e-9,
+  "certificate_tol": 1e-9,
+  "minimum_aggregate_n": 3,
+  "months": 14
+}

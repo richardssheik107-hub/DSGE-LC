@@ -1,0 +1,35 @@
+{
+  "id": 420,
+  "parents": [
+    390,
+    411,
+    414,
+    415,
+    419
+  ],
+  "question": "When moving from a two-month to a one-month lead, how much of the change reflects the information update, finite resampling and the fact that the finite tree is rolled ahead? Secondary consistency diagnostic after the #414 failures, specified while #419 was propagating and before the full outcomes.",
+  "cases": [
+    0,
+    1
+  ],
+  "dates": [
+    "2024-08",
+    "2025-09"
+  ],
+  "logic": "Independently audit every #419 forecast on every available prefix, including the failed panels. Read inherited states and physical decisions directly. Compare all collateral signs, reconstruct the two observable innovations from the last three symbols and their known loadings, check the sorted systematic sample against an independent cumulative count and reconstruct every endpoint prediction. Alter every following observation in a separate causality test. Do not use smoothed tapes or actual target outcomes to select the histories.",
+  "revision": "For each fixed target month on an intact panel: compare the lag-2 tree average log growth or basis to the same old tree weighted with the intervening news. Next change just the weights to the selected empirical frequencies. Last replace by the new one-step forecasts evaluated on exactly those selected parents. Require the sum to equal the lag-1 minus lag-2 change. Separately measure same-month reweighting. Report root mean squared changes by source (non-additive) and target-normalized squared errors at each intermediate stage. Scores require the full original window; no scoring a successful subset of an incomplete panel.",
+  "fields": [
+    "spot",
+    "q",
+    "inventory",
+    "basis"
+  ],
+  "stages": [
+    "lag2",
+    "signal",
+    "resample",
+    "lag1",
+    "same"
+  ],
+  "tol": 1e-10
+}

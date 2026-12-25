@@ -1,0 +1,49 @@
+{
+  "id": 411,
+  "parents": [
+    375,
+    380,
+    390,
+    391,
+    397,
+    407
+  ],
+  "seed": 2026122601,
+  "hypothesis": "Can uninterrupted inherited states, given the same observed input history, improve quantity, inventory and the nearby basis without choosing shocks on market outcomes? Test whether finite lookahead decisions survive monthly replanning.",
+  "calendar": "May 2024 root at the original low steady state. Move through 16 successive transitions June 2024 to September 2025. Evaluate the same 14 adjacent changes and level basis as #391 from August 2024. No resets, no substitution of fitted data for state variables. Optional higher opening is a second separately labelled experiment only.",
+  "design": "Original case 6 at depth 3, worker closure, with and without the nearby limit. Original 16 equi-probable signs in every equilibrium, 8 branches kept with collateral twins explicitly verified. Fixed points of each finite tree do not establish a common rolling equilibrium. Compare all 8 child replans at dates 0,3,6,9,12,15 for the first modal path if reached. Reevaluate the parent Eulers with all replanned decisions and the original kernel. No path interpolation or replacement of failures.",
+  "history": "Use only cost and 622 demand residuals and pre-window widths as in #391. Omit the first two demand residuals since prehistory is unknown. Use a normal distance kernel to weight sign histories ex post. Joint 1:2:1 convolution for demand, independent contemporaneous cost. Enumerate 2^16 demand histories exactly and integrate cost by month. First use the maximum-weight demand and cost sequence with a pre-drawn investment-sign tape and its negative. Break ties lexicographically. Also use 8 matched draws using independent uniforms and their antithetics across all signs. Same uniforms under the unweighted law, keep every draw. Choice of cost signs is not a purchase-price observation. Auxiliary collateral sign + as in the saved transitions; check both signs at each parent. All 16 future signs keep original physical weights.",
+  "strategy": "Keep all inherited states. Warm start from selected previous subtree (no overlap between siblings) plus the original terminal approximation for the newly appended layer. If unavailable or failed, use the original anchor solution as a second numerical seed at exactly the same inherited state. Stop a path at its first infeasible, numerical or verification failure. Keep the full attempted tree for reproducibility. Reuse identical prefixes. No other changes to solver tolerances or terminal rule. Full group scores only when all draws finish. Partial groups only for common-prefix checks.",
+  "checkpoints": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "cases": [
+    [
+      3,
+      "free",
+      "worker"
+    ],
+    [
+      3,
+      "near",
+      "worker"
+    ],
+    [
+      4,
+      "free",
+      "worker"
+    ],
+    [
+      4,
+      "near",
+      "worker"
+    ]
+  ],
+  "draws": 8,
+  "scope": "Cases 0/1 all draws. Additional depth-four comparison only the same two modal tapes per regime. Dynamic consistency check on the first tape conditional on earlier solves. Fixed tape experiment, with no estimation, no forecasting and no claim of data support or equilibrium beyond the cases actually checked."
+}

@@ -1,0 +1,58 @@
+{
+  "id": 405,
+  "parents": [
+    375,
+    380,
+    397,
+    398
+  ],
+  "question": "#397 d4 high openings are followed by a decline in gross and free stocks. Is this change entirely dependent on a restrictive terminal release rule? Vary one terminal condition only. Keep all prior dynamics, target loadings, holdings, technology, line and activity limits, prices, costs, stock survival, consumption closure and the anchored terminal targets for all other controls. No #400 quantity adjustment, no model selection or estimation.",
+  "depth": 4,
+  "extension": 5,
+  "modes": [
+    "free",
+    "near"
+  ],
+  "terms": [
+    "worker",
+    "shared"
+  ],
+  "openings": [
+    "april_primary",
+    "low"
+  ],
+  "seeds_d4": {
+    "free_worker": [
+      "b2e9a1e9466fc108329cbe5f4dc67ad3c71023e26e5843b4503a44c23a2264b9",
+      "7c844b2a877971eeebcbc282826cc64d365efd1bd1f2d534027c3b9578241b63"
+    ],
+    "free_shared": [
+      "fa999a447ed76d7e3abf524b82cca4d7cf00784d03116b8edaa2e5200e9b7616",
+      "7ec20b48240cd10b33558e2059cb1bf9389941997cd0b943e7d8ef45bd22ec43"
+    ],
+    "near_worker": [
+      "0b096d468b3a00158e942f74a72081361efa98cc474759172ca99108fee125a9",
+      "48a787f5ebc8cf0fd986f02e2f374212392ea9a798bc596a07890b0e3e1a7eb7"
+    ],
+    "near_shared": [
+      "9df0a3f3d3441c63d7e798fc140685599972d51f182efd928ae966513e02ca4d",
+      "711fe7afea5cc4de235c1a98f549a9940c6a5129538875692af74dbde803af2c"
+    ]
+  },
+  "boundary": "At the terminal node set uncommitted ending stock equal to its inherited quantity before survival. This sets its net change to zero. Replacing physical losses still consumes goods. Planned purchases and protected/entrusted components retain their old rules. Only coordinate 17 of the old terminal target changes. The terminal stock rule is an imposed equality, not an optimal continuation nor a verified dynamic Euler at the leaf.",
+  "method": "From each matching #397 policy and complete accepted low or April tree, solve the whole equilibrium once for terminal weight 1. On failure only, continue from the original controls using a physical-quantity convex combination of the old projected target and inherited stock. Start increment 1/4, double up to 1/2 after <=5 corrections, halve if failed, stop below 1/64 or 32 continuation attempts. Retain all attempts. No failed or intermediate point counts as a response. Use original #373 Newton correction, #397 tolerances, feasibility and independent all 16-branch ledger checks including raw & scaled inherited target, Q and activity projections.",
+  "increments": [
+    0.25,
+    0.5,
+    0.015625,
+    32
+  ],
+  "tolerance": {
+    "raw": 1e-8,
+    "scaled": 1e-8,
+    "settlement": 1e-12,
+    "state": 1e-11
+  },
+  "contrast": "Pair with the same original opening, mode and terminal closure. Gross and free level changes versus inheritance at the root, cumulative up to h3, and h3 vs h2. Include conditional directions over every simulated prefix, early release ratios only where source change is nonzero. Use #398 fixed clock, h3, all 512 paths and both prior and 622 + cost history weighting. Four errors (log deflated spot, log output, log smelter stock changes and log closing F1/spot), joint and excluding-Q normalized against unchanged #398 zero benchmarks. Physical inventory comparison uses observed U and primary tonnes, not legal ownership. Keep aligned June subset local. Only h3 is the planned score; d5 code available as a separate extension, no d5 claim here.",
+  "privacy": "Never publish dated or individual commercial inputs. Only aggregate diagnostics and hashes. Reject any comparison under a different inheritance or shock kernel."
+}

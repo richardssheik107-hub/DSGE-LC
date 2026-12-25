@@ -1,0 +1,28 @@
+{
+  "id": 423,
+  "parents": [
+    390,
+    419,
+    420
+  ],
+  "known": "Predeclared signal-only diagnostic after seeing #420 find that resampling revisions of spot and output exceed observation revisions in three completed panels. No economic solve, tuning, price forecast or claim of prospective validation.",
+  "calendar": "Start with a known empty May 2024 queue. Filter monthly June 2024 through September 2025 (16 observations). Use costs from June, skip June and July demand. No draw on September 2025. Main grid uses July 2024 through August 2025 draws, each immediately preceding the same fourteen #420 decisions. For #419 include all attempted draws even on failed routes but no future imputation. June and final date retained separately. For the synthetic sampling comparison always propagate the pure signal filter to the full endpoint, independent of economic failures.",
+  "law": "#419 innovations letter encoded 4,2,1 positive-bit demand A, cost M, construction J; all 8 equally likely. Use original complete scale and residual width on 622 materials, composite costs at the pre-window sigma. Demand innovation uses current, lag1, lag2 A signs weighted 1/4,1/2,1/4. No construction signal. Exact joint filter on up to three latest letters via suffix recursion; check against independent full demand histories plus analytic cost and construction probabilities.",
+  "metrics": "Post-observation just before sampling versus exact, post-sampling versus exact, and incremental sampling change; equal date and seed weight. Primary current-letter total variation mean and componentwise sign RMSE for A,M,J. Also interactions among the current bits, lagged signs, next demand pipeline (2 A_t + A_{t-1}) /4, demand pair interaction, trailing two and three-letter TV, and probability of unanimous J plus number of distinct latest letters. Two-letter TV from draw two; three-letter from draw three. Measure within-seed dispersion/paired changes. Distinguish exact marginal improvement, state coverage and newly induced dependence. Preserve support diagnostics. Do not treat signal comparisons as policy performance.",
+  "methods": [
+    "history",
+    "stratified",
+    "latest"
+  ],
+  "sampling": "At every step advance distinct full prefixes sorted lexicographically and append digits 0..7. Normalize inherited multiplicity times the observation likelihood. For history use one independent uniform offset per date for all n strata. For stratified keep history order and use independent uniforms for each stratum, consumed in date-major order. For latest sort first on last letter then previous prefix, with the same uniform as history. Search cumulative weights (final=1) with side=right and (k+offset)/n. After selection coalesce equal prefixes and restore full history order. numpy default_rng freshly initialized each run.",
+  "sizes": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "first_seed": 202612264000,
+  "repeats": 256,
+  "archive": "Replay the three original designs of #419 in each regime with their stored seeds. Match prefix multisets, failures and ESS before any structural interpretation. Use certified local archive A and B independently. Never publish individual histories or observations.",
+  "tolerance": 1e-10
+}

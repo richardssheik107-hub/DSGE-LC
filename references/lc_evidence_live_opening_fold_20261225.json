@@ -1,0 +1,46 @@
+{
+  "id": 399,
+  "parents": [
+    364,
+    375,
+    380,
+    397
+  ],
+  "purpose": "After failures at high opening inventories in #397. Diagnose a local return in the projection of the finite equilibrium correspondence against opening cover. Not a proof of a fold, uniqueness, feasibility outside the computed nodes, or infinite-horizon multiplicity.",
+  "problem": "Frozen case 6, near positions, depth 3, worker, with shared terminal rule as a secondary run if resources allow. Same #397 shock kernel, physical stock definition, anchor, financing, terminal closure and tolerances. No model terms changed. Only opening cover x18 varies during arc tracing. Keep #397 B and every attempt; no new samples.",
+  "terms": [
+    "worker",
+    "shared"
+  ],
+  "depth": 3,
+  "mode": "near",
+  "seeds": {
+    "worker": [
+      "306aa1803fd2dcaf3a1bc7eff54f99ba38c714d4928ccea035b398f1f1306243",
+      "4cd1f800354609930ff91bfe8d33a6599351eeb6adfb6a38e6abeb5d4b285d36"
+    ],
+    "shared": [
+      "267a3f18556f263286d55225e71f369e432f93e12d9c2b3894b95ce3422b7732",
+      "8ccc134863bf19a7340e39b4b13289700ca76e27017af129f53175c40571ed48"
+    ]
+  },
+  "seed_indices": [
+    5,
+    7
+  ],
+  "known": "Prior #397 r005 and r007 converged for both. Near worker r009 failed at 0.8518, reduced-root minimum singular value around 5.7e-5 while adding the opening-cover column gave around .12. The residual peak in a child financial Euler does not establish its source. No failed solution used as an initial root.",
+  "path": "Secant hyperplane in (log spot relative to anchor, opening months) plane. Solve original equations jointly with one numerical constraint using a bordered root Schur system. Normalize in these two unscaled coordinates. Each proposal must reduce combined merit, retain all proposals, use original #397 full economic checks plus an independent readback of all successors. No arc interpolation counted as equilibrium. Shrink by half on failure; grow by 1.5 with <=4 corrections. Near a reversal, focus on verified roots at identical cover, no tuning to maximize cover.",
+  "step": {
+    "start": 0.0125,
+    "max": 0.02,
+    "min": 0.00078125,
+    "iterations": 18,
+    "backtrack": 12,
+    "attempts": 28,
+    "arc_tolerance": 1e-10,
+    "pin_tolerance": 1e-12
+  },
+  "repeat": "Trace from r007 in increasing-cover secant direction until a higher accepted cover and then a downward crossing of that same r007 cover. Re-solve exactly at r007 using the descending pair; if the corrected crossing fails use adjacent bracket midpoint on the arc then retry, at most twice. If April primary lies inside a traversed interval, separately try the exact target once, no restart from its result. Compare initial states to 1e-12. Report distinct price roots only for absolute log price difference >1e-6 and with both verified. A negative result does not exclude solutions elsewhere.",
+  "numerical": "Keep root singular and augmented singular values for accepted probes. Check local directional derivatives against centered differences on the frozen child-response tangent. Leaf and node Schur derivatives by complex step. Original residual acceptance and stock/wealth/limit checks via #397. Same terminal linearized target and all shocks. Verification is independent of a root's path direction.",
+  "privacy": "Only synthetic states in aggregate, hashes and diagnostics public. Histories, raw inputs and intermediate solutions stay local."
+}

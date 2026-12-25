@@ -1,0 +1,29 @@
+{
+  "id": 413,
+  "parents": [
+    375,
+    380,
+    411,
+    412
+  ],
+  "observed_before_design": "The first free-worker modal depth-three trees in #411 fail at the 11th transition; the initial ledger inspection finds downstream debt below its floor in later branches. Some near-worker trajectories are already known to reach September 2025. A targeted implementation diagnostic, not a new validation sample.",
+  "question": "Does enforcing the stated E35 downstream borrowing floor rather than requiring its multiplier to vanish let more of the same signal histories progress? Does this resolve the distinct policy-horizon consistency problem?",
+  "rules": "Use the unchanged worker closure, real-input histories, four cases, start, prices, shocks, ledgers and admissibility of #411. At dynamic nodes slack=b_D' - b_min, eta=q-E[M_D]. Replace row 8 only with min(slack/Y0,eta/beta) in scaled form. Report the selected raw amount and separately test both signs, the product and the normalized equation. Keep original consumption discount factors in the futures and order equations; do not divide a valuation by q when the multiplier may be positive. Preserve strict worker and producer debt conditions and financier collateral. No limit shift, clipping or debt forgiveness. Only at a terminal node project log downstream consumption onto the feasible budget ceiling using max(delta,-slack/Y0)=0. Do not interpret the terminal restriction as a dynamic Euler.",
+  "algorithm": "Share the same case-6 steady-state solution when feasible. Use a previously frozen #411 tree as the initial iterate only if every inherited state equals the new target, including rejected former attempts. Otherwise extend the selected subtree, then use the original anchor numerical seed if needed. All attempts are at the exact state. Do not reroll failed tapes. Preserve the original all-branch residuals, cash and collateral tests plus an independent debt checker. First rejected step ends each tape. No division by the number of surviving paths. No whole-horizon score for an incomplete sample. Repeat the rolling policy check at the same dates on the first modal tape. No estimation.",
+  "panels": [
+    "modal",
+    "both",
+    "prior"
+  ],
+  "depth4": [
+    "modal"
+  ],
+  "checkpoints": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ]
+}

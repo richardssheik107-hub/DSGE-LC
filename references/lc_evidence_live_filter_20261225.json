@@ -1,0 +1,41 @@
+{
+  "id": 419,
+  "parents": [
+    390,
+    391,
+    408,
+    410,
+    411,
+    415,
+    416
+  ],
+  "known": "After seeing historical gains on the smoothed paths in #416, including 13 correct price directions out of 14 when using current observations. No adjustment to the kernel, proxy widths or the previously solved production, credit and inventory policies. This is an internal reconstruction with final vintage series, not prospective trading or structural estimation.",
+  "hypothesis": "Can the information already present before the target month improve the joint score without the same month's outcomes? Distinguish the role of observing contemporary signals from the role of inherited states without transferring a smoothed history to a forecasting exercise.",
+  "cases": [
+    0,
+    1
+  ],
+  "designs": [
+    [
+      8,
+      2026122602
+    ],
+    [
+      8,
+      2026122603
+    ],
+    [
+      16,
+      2026122604
+    ]
+  ],
+  "dates": [
+    "2024-08",
+    "2025-09"
+  ],
+  "calendar": "Build #415 worker trees at the May 2024 reference. Simulate a cloud of states from June 2024 onward. At each parent compute the next two outcomes on the original finite tree before using the new observation. At one month all 8 nonredundant histories are equally likely; at two months all 64 joint histories are equally likely; include both collateral signs in every tree verification. Compare successive log changes within the tree and the endpoint log F1/P. One-step uses signals through t-1, two-step through t-2. Also score the same one-step forecasts after weighting on the current input observations, a retrospective oracle. The second horizon still prices a dynamic decision with another step in reserve. Never score the terminal node. Stop after obtaining the last conditional prediction without resampling September 2025.",
+  "filter": "A small discrete bootstrap filter with fully enumerated siblings, not a Kalman smoother. Apply a fixed distance likelihood on measured innovations from the next state (same scale as #391). For demand omit only June-July 2024, since at the first two transitions the pre-May order queue is unobserved. Always include current mixed cost. Current posterior statistics integrate every sibling of every parent before resampling. Systematic resampling once per month to update inherited states using that month's observation, lexicographic history order followed by ascending branch index, aggregate identical prefixes exactly. Use the same seed for each portfolio regime; separate size and seed checks. No score target in filtering. No assumption about the contemporaneous availability of full-month inputs or original unrevised vintages.",
+  "failure": "Re-use #415 checked solutions where prefix and parent are identical. Solve all other selected histories with the identical algorithm and validate full trees. If any selected continuation fails retain all attempts and do not fill in or drop particles. Only score full 14-month panels, even when the two-step target can finish before the last required resampling. No resampling to improve fit.",
+  "metrics": "Compare relative RMS by target and joint, signs, alternative spot and settlement, covariance, delete-one error and effective weights. Contrast both prior-information designs to zero, last available monthly changes, and a fixed historical mean estimated only from earlier target months. The latter two use information through the same lag. The price target is the real monthly change using monthly CPI (ex post). Financial measures are the front basis, not the risk premium. Track conditional decision revision separately. Raw filter supports and histories remain private.",
+  "width_source": "Use the original pre-window 622 and composite innovations from #391. No mean shift, volatility or other retuning."
+}

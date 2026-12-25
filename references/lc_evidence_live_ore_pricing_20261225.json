@@ -1,0 +1,38 @@
+{
+  "id": 410,
+  "date": "2026-12-25",
+  "parents": [
+    344,
+    368,
+    375,
+    380,
+    390,
+    406,
+    408,
+    409
+  ],
+  "scope": "Before pricing replay. The #409 design and qualitative stock/quote timing caveats are known. Reuse the accepted roots of each c0..3 / pair 0..2 only. Partial releases enumerate all missing pairs. No re-solving, no selection of favourable months. If a complete contrast fails, report counts and failed attempts, but do not score that contrast.",
+  "calendar": "2024-08 to 2025-09. Exact dates of monthly tenth market quotation, last cost quotes, NBS release date and steel monthly announcement. Prior-month costs are not deemed public merely by label. Record date lower bounds, not intraday availability. Same-month full costs are for retrospective diagnosis only. All 14 dates and a common subsample of announcements strictly before the quotation date for every contrast. Do not treat a plan reported during production as prior-month information.",
+  "pricing": "At each accepted full-dose root restore all 16 equiprobable outcomes from its 27 economic states and matched 8 children. Temporary own input charges vanish next period. Recover actual prices from positive coordinates. Check twin prices, consumption, inherited contracts and transfers, net positions, discount factor means, covariance decomposition and futures KKT by each I,D,F owner using independent bounds. No volume clipping. Separate E[P']/P−1, F/P−1 and (E[P']−F)/P. Only the second is compared to observed price ratios. No realized or future actual cash price enters the expectations.",
+  "measurement": "Same-day nominal next-month contract / current survey spot minus one, with alternate spot and settlement in a 2 by 2. This is a delivery and inflation-neutral benchmark, not a nominal pricing model. Report RMS and RMSE relative to zero spread, signed agreement, matched changes in squared error and count of improvements. Recover the original log ratio as a separate audit. No private monthly levels in the public results.",
+  "sources": [
+    "spot",
+    "wind"
+  ],
+  "quotes": [
+    "close1",
+    "settle1"
+  ],
+  "owners": [
+    "I",
+    "D",
+    "F"
+  ],
+  "tolerances": {
+    "equations": 1e-8,
+    "identity": 1e-11,
+    "settlement": 1e-12,
+    "boundary_label": 1e-9,
+    "win": 1e-13
+  }
+}

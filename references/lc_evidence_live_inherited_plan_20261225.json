@@ -1,0 +1,27 @@
+{
+  "id": 421,
+  "parents": [
+    359,
+    390,
+    406,
+    409,
+    415,
+    416
+  ],
+  "context": "The #406 production-only exercise on reset anchor states worsened spot fit. The #416 reweighted and revised histories used current demand and cost material and the entire interval to select parents. The present matched comparison starts after seeing those results, while the separate #419 runs were in progress. It tests only whether the production and price tradeoff survives real input variation and inherited balance sheets.",
+  "cases": [
+    0,
+    1
+  ],
+  "roles": [
+    "both"
+  ],
+  "dates": [
+    "2024-08",
+    "2025-09"
+  ],
+  "intervention": "Follow all eight successful smoothed input histories from #415 under each trading rule. On each same-day child, after transition and before re-optimizing, replace only H (state 17) by previous model Q (state 4) times the Steel Union publication target divided by its own prior-month actual. Keep other 26 states including old physical balances, contracts and resource constraints. Do not feed the announced change back into the following month: it was not observed as the prior parent decision. Use a full new three-period #415 solution on that particular state and compare it to the unaltered #415 solution, each relative to the same parent. Neither joint history is offered as a realizable policy with advance knowledge; test conditional propagation only.",
+  "coverage": "All 2 x 8 x 14 pair dates including late or same-day notices. Primary score strictly publication day before rank 10. Secondary all dates. Report number genuinely before target month. The ratio is a production schedule signal for industry total, not customer orders or primary-only production. Retain exact announcement date and logs locally only.",
+  "solve": "Compute each distinct chain once per case and preserve its observed frequency. Start at the original re-solved same-state witness; if rejected use the #415 root as seed. No clipped decisions or dropped failures. Audit both initial conditions if needed and every node including the new root against #415 independent identities, all 16 branch signs, initial and propagation conditions. No panel score when a required re-solve fails.",
+  "test": "Mean of paired log outcomes across the eight histories. Compute original, intervention and direct plan for primary production growth; price is CPI-deflated first quote at rank 10, inventory is smelter physical change, basis log nearby/spot. Report relative RMS and joint metric, direction of plan revisions vs direct price/Q/inventory effects, median and extreme responses and share of plan growth rates outside the eight endogenously inherited values. Preserve paired errors, one-month deletion sensitivity and quote/settlement alternatives without retuning. No formal estimation or interpretation as causal evidence."
+}

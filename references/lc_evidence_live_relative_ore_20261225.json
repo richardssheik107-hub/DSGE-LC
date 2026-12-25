@@ -1,0 +1,71 @@
+{
+  "id": 408,
+  "parents": [
+    322,
+    339,
+    344,
+    359,
+    393,
+    402
+  ],
+  "scope": "Retrospective follow-up to #402 after observing the distribution of joint and route gaps. Compare route-specific quotes with route activity and signed production discrepancies. No policy solution, estimation, optimization or choice of dates based on observed signs.",
+  "sources": {
+    "emp_inputs": "138a605d30e7505f93f6e643c893eed7f0579f611f4796a32d0d58b18dd53a5e",
+    "emp_costscale": "56dc93fc4981c36faa4e6568dfc119ad98cdf30f3051d1a63f1d2508b83de7f5",
+    "emp216": "9e6a4ddd804432573e34a143058a73f38da95b0e24b2acb2909c4ad1900f7faa",
+    "emp_routes": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "live_supply_gap": "cecc32d5ba40e9c03a650c685a106a6e9254cb8cde0fac8368503528247e4d27",
+    "live_plan": "8ba26e3414e0b790d7db1bcd58c6b48f110a8206f4645beeee76d839c8ffa0be"
+  },
+  "prices": "SC6 CIF China USD/tonne times matched daily CFETS CNY/USD, versus Li2O 2.0–2.5% mica CNY/tonne. Provider purchased spodumene vs mica route costs in CNY/tonne tracked separately. Verify against #322 means and source headers. Constant ore coefficients cancel in relative log changes and pre-centered AR residuals. No identification of actual ore-to-product tonnes, yields, duties or transaction cost. 216 has no ore pair. B-column Wind domestic 99.5% lithium carbonate controls common nominal lithium price change at signal date only.",
+  "shock": "For each cost proxy and each CNY quote separately, real log relative to #322 CPI. x(t)-.75*x(t-1), centered at 2022-12..2024-04 sample mean then divided by pre-period sample SD (17 differences). Same anchors thereafter. Report both unscaled and scaled pairs, pair differences and simple pair means. Standardized difference is not re-standardized. Retain #344 composite separately, not an arithmetic mean of log innovations.",
+  "levels": [
+    "2022-11",
+    "2025-09"
+  ],
+  "train_end": "2024-04",
+  "rho": 0.75,
+  "windows": {
+    "long": [
+      "2023-02",
+      "2025-09"
+    ],
+    "later": [
+      "2024-05",
+      "2025-09"
+    ],
+    "review": [
+      "2024-08",
+      "2025-09"
+    ]
+  },
+  "subsets": [
+    "price_supported",
+    "joint_miss",
+    "price_fit"
+  ],
+  "timing": "Common 32 changes, all 17 post-mean-freeze changes and all 14 review changes. Source price months t, t-1, t-2 with adjacent log differences, never reconstructed over a gap. Also split 14 by #402 main real spot support (11), supported but Q missed (5) vs Q covered (6). Price-missing observations have no fixed-price gap. Early signal: dated levels on the last 5 common quote days strictly before the earlier of survey announcement and rank-10 market day versus the 5 preceding matched days. Use intersection of both ore prices, both costs, FX and Wind, no forward fill. These dates establish calendar precedence only. No source-level vintage guarantee or claim of a known trader information set.",
+  "signals": [
+    "ore_change",
+    "cost_change",
+    "ore_innovation",
+    "cost_innovation",
+    "ore_spread_z",
+    "spread_z"
+  ],
+  "targets": [
+    "relative_q",
+    "relative_u",
+    "relative_base",
+    "sc_q",
+    "sc_rate",
+    "rel_q",
+    "rel_rate",
+    "sc_q_gap",
+    "q_gap",
+    "rel_q_gap"
+  ],
+  "scores": "Positive spread means higher relative spodumene quote growth. Negative comovement with log spodumene over mica output and utilization, or with a signed #402 gap (observed less its nearest feasible point), is consistent with a substitution channel. Report correlations, inverse sign hits, nonzero counts and robust hits for ±0.5 percentage point survey rounding. Report residual correlations controlling same-signal-month Wind price and mean log change of the pair only for unfiltered changes. Keep all zero gap cases. No regression when fewer than 10 points for two-control residualization. No inferential p-values. Leave out each source month plus all incident target and price changes for unfiltered and pre-centered comparisons holding the pre-scalers fixed. Include chronological halves on long and review samples. No calibration on chosen delays.",
+  "private": "No raw values or month-level derivatives in public reports. Require replay of all rows and independent statistics, report aggregated counts and ranges only. Store all raw dates, gap labels, signs, support, scales and release flags locally.",
+  "epsilon": 1e-10
+}

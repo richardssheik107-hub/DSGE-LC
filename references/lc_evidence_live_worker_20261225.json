@@ -1,0 +1,36 @@
+{
+  "id": 422,
+  "parents": [
+    413,
+    415,
+    419,
+    420
+  ],
+  "observed": "The three interrupted #419 chronological filters each select one infeasible prefix. Independent reading of both attempts found 178 or 240 W debt violations at the last layer of the same step-10 prefix and 8 at step 11. The dynamic budgets and all equation residuals otherwise pass. This change is motivated by the failures; no new holdout or favorable panel selection.",
+  "cases": [
+    0,
+    1
+  ],
+  "terminal": "Worker closure as in #415. Terminal securities clear and hours, numeraire and other terminal targets must still hold. Replace the terminal F log consumption target deltaF=0 with min(deltaF,(B_W_next - floor_W)/Y0)=0. This allows the fourth agent to absorb extra terminal resources if worker absorption at its admissible debt limit is insufficient. E35 remains interior for W and I at all dynamic nodes, exactly as before. W must never have negative slack at a terminal node; D conditions unchanged at both dynamic and terminal nodes. No change to any economic coefficient, financing limit or innovation. This is a numerical continuation test, not a new infinite horizon Euler law.",
+  "reuse": "Reconstruct all #419 cases and innovations with the same coefficients and chronological signal clock. Apply the new conditions everywhere, including at the May reference, on every collateral sign. Use a frozen verified witness only if exact parent and state of the representative collateral sign match, AND all new and original interior conditions pass. If the old attempt failed, initialize from its archived iterate if available. Beyond a changed or formerly interrupted prefix solve anew with subtree then anchor starts. No falling back to a different path. Require unchanged original successful paths, and identical forecasts and transitions before the old failures. Cases previously rejected remain recorded.",
+  "criteria": "Raw and normalized limits unchanged at 1e-8, market settlement at 1e-12. Check separate W terminal complementarity raw and normalized and the #415 D cap. Track all failures per date and preserve rejected attempts. No score when any selected continuation fails. Compare lag1, lag2 and same month prior/conditional histories over exactly the #419 dates. Use prior-only zero, historical mean and prior changes as the same benchmarks. This is a retrospective comparison using final vintage data.",
+  "dates": [
+    "2024-08",
+    "2025-09"
+  ],
+  "trials": [
+    [
+      8,
+      2026122602
+    ],
+    [
+      8,
+      2026122603
+    ],
+    [
+      16,
+      2026122604
+    ]
+  ],
+  "topology": "Compare the sorted sample paths and their weights against #419 for every shared prior step. Targets never enter resampling; repeated prefixes share their witness, not their statistical mass."
+}

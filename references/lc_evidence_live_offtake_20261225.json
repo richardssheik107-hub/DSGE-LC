@@ -1,0 +1,26 @@
+{
+  "id": 403,
+  "date": "2026-12-25",
+  "parents": [
+    358,
+    359,
+    363,
+    364,
+    390,
+    391,
+    395
+  ],
+  "stage": "Before testing shipment differences. The smelter stock level and sign mismatch reported in #395 is known. No new tree, weights, outcomes or data-dependent tuning. Do not use the high-stock runs.",
+  "period": "17 dates 2024-05 through 2025-09. Describe all 16 links. Compare the very same last links in #391, 14 overlapping windows ending 2024-08 through 2025-09, resetting each five-step low-inventory tree to its inherited anchor. No global continuity between neighbouring weighted windows.",
+  "sources": "Keep SMM final weekly labels U, downstream D, other O and sum A. Do not add steel I or warrants. Three-route domestic Q plus separate reported total, recycling and edition rounding via #320/#364. SMM worksheet total and net imports (#364/phase1) only in full-chain availability, flag revisions. Verify steel stock against #358 and pair separately with #359 reported domestic actuals including the first bulletin's earlier-month actual; never use announced plans or substitute across providers. For I show both a common-Q overlay and matched publication, identify all missing lags.",
+  "identity": "For each boundary with inflow Q and stocks S, implied physical outflow X=Q+s*S(previous)-S, inventory change dS=Q-X-(1-s)*S(previous). Compare X/Q, (X-Q)/previous Q, dS/previous Q and dX/previous Q separately. U+D, A and I are different boundaries. Report changes in D and O explicitly, never impute independent inflows/outflows for either. X_U-X_A = change D+O when inflows match and s=1. No assumption that imports enter smelter. Full-chain worksheet total plus net imports minus inventory change checked against #364 and separately compared to #364 material-usage proxy, not a closed consumption measurement.",
+  "scenarios": "Headline SMM U, primary Q, monthly model survival including protected inventory, plus mechanical s=1 in both model and survey. Also contemporaneous total incl recycling, last-label intervals assuming uniform daily production within each calendar month, matching survival s^(days/30) on surveys, and s=1 interval comparison. No intramonth interpolation of stock or use of the weekly labels as publication times. Steel I uses calendar only. Keep labels, reported totals, sum gaps, units and missing cases. No clipping or logging.",
+  "trees": "All 12 accepted #391 models, 4096 histories per tree, raw level 2,3,4 stocks and level 3,4 actual physical deliveries. Retain 622 both signals, memory 2 width 1 as primary, plus prior, cost and demand separately. For primary smelter-stock changes also check all four demand proxies, both memories and all three widths with both signals. Check free, reserved and entrusted stocks, old matured batches and current production against prior archives. Differentiate physical dispatch of flexible purchases plus the entire due lot, current invoiced quantity, protected production and accounting outflow. No model transfer of order or trading volumes as dispatch.",
+  "decomposition": "Use common lag production per sample path. Stock change per lag Q = (Q/lag Q-1) - (X/lag Q-1) - loss/lag Q. Use mean of pathwise ratios. Decompose model-minus-observed error into the three signed parts; report their exact inner products with total error divided by squared total error, each RMSE, and covariance/cancellation through the sum-of-parts identity. This is not causal or independent evidence since X is partially inferred from stocks. Also score dX/Qlag, X/Q, the alternative denominator ratio of weighted mean flows, and equal-weights benchmark. No pseudo-zero or omission for negative differences.",
+  "checks": "Identify drawdowns by delta U<0. Use all, consecutive spells >=2 months, longest earliest, and high prior U/Q no smaller than median #364 smelter stock / primary Q across 2023-06 to 2024-04. Score same windows for all models; show smelter, downstream, other, total changes, steel agreement, endpoint timing, physical impossibility and headline sensitivities. Do not infer paired shipments; high stock concentration or explicit off-take levels cannot be estimated. Report aggregate patterns and privately retain every link, including failures. Both hash-checked batches, portable tests and independent local reconstruction.",
+  "tolerance": {
+    "tonnes": 1e-7,
+    "ledger": 1e-10,
+    "scores": 1e-9
+  }
+}

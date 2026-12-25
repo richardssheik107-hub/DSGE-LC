@@ -1,0 +1,48 @@
+{
+  "id": 397,
+  "parents": [
+    364,
+    375,
+    380,
+    383,
+    390,
+    391,
+    395
+  ],
+  "design": "Observed initial stock experiment prompted by the large ratio discrepancy in #395, not a new preferred calibration or a steady state. Keep empirical demand (622) and cost magnitudes and original probability kernel. Check case 6 only, free and near. All inherited variables other than free unsold stock fixed at the respective reference value, including bonds, contracts, old order schedule and inventories of ore. Additional product assumed producer-owned without additional debt, a deliberately generous assignment of survey goods. Do not claim survey title or represent unknown financing.",
+  "reference": "Use #364 historical survey levels U, eligibility and original tons. Target gross cover is the last weekly smelter observation of 2024-04 divided by all primary tonnes of that month. Also assess the same last stock over total production, and the pre-window June 2023 to April 2024 median of each ratio. Pre-known approximate ranges 0.756–1.093. Existing protected goods (including entrusted) remain unchanged. Quote cover relative to steady production, not realized output. A reserve spread is initial extra inventory, not a historical observation of free stock.",
+  "dynamics": "Original equations, equilibrium technology, shock loadings and holdings rule from #375 and #380. Activate existing no-rush region max(urgency,0) when most shipping is covered by opening stock. A nonpositive urgency index is admissible only with verified zero expedited shipments and corresponding zero cost. Require all other primal and dual, settlement, raw, normalized and independent balance conditions. Nonterminal stock gap uses full discounted continuation. Terminal targets centered at original anchor, never at changed initial state. Report terminal sensitivity.",
+  "guide": "Start at validated depth 3. Use opening stock continuation and secant starts, preserve every failure. Compare same four targets in rising order. Dampen stock step on failure, minimum 0.0125 months. Once separated from verified starting point, no inference that a direct leap past a blocked step works or fails. Use the last solved shorter tree as a numerical start in deeper cases when feasible. No change in acceptance. Use new terminal configurations only if separately registered.",
+  "horizons": [
+    3,
+    4,
+    5
+  ],
+  "modes": [
+    "free",
+    "near"
+  ],
+  "terms": [
+    "worker",
+    "shared"
+  ],
+  "cases": [
+    "april_total",
+    "april_primary",
+    "median_total",
+    "median_primary"
+  ],
+  "main": "april_primary",
+  "increments": [
+    0.1,
+    0.25,
+    0.0125
+  ],
+  "replication": "First compare both closures and holding regimes at depth 3. Check depth 4 and 5 as computationally feasible, prioritizing April primary and retaining cases where shorter tree fails. No counting horizons not attempted. Do not silently relax earlier conditions, clip a stock or allow a negative charge. Effects are conditional on the indicated experiment.",
+  "tolerance": {
+    "raw": 1e-8,
+    "scaled": 1e-8,
+    "settlement": 1e-12,
+    "step": 1e-10
+  }
+}

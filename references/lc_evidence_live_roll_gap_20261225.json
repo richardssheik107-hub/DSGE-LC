@@ -1,0 +1,44 @@
+{
+  "id": 414,
+  "parents": [
+    375,
+    380,
+    411,
+    413
+  ],
+  "known_before_design": "Retrospective diagnostic after #411 late free-worker failures, #413 application of E35 and reports of failures of consistency despite successful separate optimizations. No new data, hold-out, tuning, solving or sample change.",
+  "question": "Which parent equations lose consistency when the next date has its original horizon restored? Distinguish realized control revisions, all-branch Euler discrepancies and borrowing/position bounds.",
+  "cases": [
+    [
+      3,
+      "free",
+      "worker"
+    ],
+    [
+      3,
+      "near",
+      "worker"
+    ],
+    [
+      4,
+      "free",
+      "worker"
+    ],
+    [
+      4,
+      "near",
+      "worker"
+    ]
+  ],
+  "checkpoints": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "panels": "All four cases of #411 and #413, both original 16-step modal tapes, no new solves. First tape has requested 8 replans. Record both tapes, shared root counted once for all-branch statistics. On second tape also inspect complete sibling sets when present; missing optional siblings are not rejected solves. Stop at first rejected transition and retain all unreached dates. Missing expected archive is an error. Never evaluate a partial expectation.",
+  "operation": "Replay provenance and feasibility for each saved tree, both terminal and dynamic constraints unchanged. Preserve parent state and choice, replace its planned child actions at the same physical states by full replans, compare before/after errors over all 16 original equally likely signs and verify against the 8-branch implementation. Run independent parent audit including all cash and physical constraints, dominant raw and scaled absolute residual with zero-based index, counts of row violations by original gates, signed changes, separate E35 Euler/slack and futures valuation/position limits. Exact symmetric midpoint splits for future marginal value and discount factors wherever applicable. Distinguish free and constrained futures and inventory projections from unprojected values. No causal attribution or reinterpretation of a raw mixed-unit maximum.",
+  "controls": "Record actual next-step child decision minus the parent's forecast separately from conditional expectations. Track prices, production, orders, physical/free stock, starts, consumption, interest and positions in original levels and/or fixed baseline units. Same-month and same-index comparisons conditional on reachability, distinguish changed inherited states via fingerprints. No completed-sample scores on partial groups. Private node ledgers, publish only aggregates without raw histories. A/B rebuild with unchanged archives and independent inputs. Do not publish partial runs."
+}
