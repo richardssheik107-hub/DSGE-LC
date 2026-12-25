@@ -1,0 +1,98 @@
+{
+  "registered_local": "2026-12-25T15:10:03.4881667+08:00",
+  "title": "332. Value of separate route records, conditional on the 37 pre-existing local rules",
+  "scope": "Locked design before new simulations. Follow-up after 324, 327 and 329. Synthetic recovery only. No additional empirical observations, price signals, parameter estimates, external restrictions, nonlinear policies or candidate re-solving.",
+  "screen_lf": "adbfdc372a670b9741fdaab5a3d9c099c29a5902779f54275933a20f846e0d60",
+  "shape_lf": "9365fe4f47c64d39041f0248f8d4bf52f5993e05224d25ba3cf9e5c0bfcb0e97",
+  "seed": 202612251507,
+  "extra_seed": 202612251532,
+  "replications": 1024,
+  "start": 20,
+  "levels": [
+    16,
+    22,
+    42
+  ],
+  "extended_output_only": 84,
+  "primary": {
+    "levels": 22,
+    "regime": "relative",
+    "noise": 0.5
+  },
+  "paired": "Reuse emp_shape draws exactly for 42 levels (first 20 burn), including three output level errors, then append 42 new months. New independent tape in order: 42x8 structural tail, 42x3 output noise tail, 84x8 auxiliary noise. One Rademacher draw per channel per simulated month. Share signs across all horizons, views, noise levels and candidate policies. Existing column assignment for slots, arrivals and both.",
+  "channels": [
+    "q_sc",
+    "q_mica",
+    "q_salt",
+    "buy_sc",
+    "buy_mica",
+    "reserve_sc",
+    "reserve_mica",
+    "usable_sc",
+    "usable_mica",
+    "active_sc",
+    "active_mica"
+  ],
+  "measurement": "All log LEVEL deviations near the original steady state. By ore and for own production only: buy=actual arrivals raw_buy net of adjustment choices, not the normal-arrival disturbance; reserve=1+raw_end end-of-month input reserve in steady own-use months, never log of a deviation. usable=own operable capacity usable*other*a*(1+d_slot), not an exogenous disturbance. active=a is the endogenous chosen operating level, a distinct proxy. Exclude toll stock, carbonate inventory, national imports and nameplate utilization from these channels. Quantities include all output as in 329. Compare first-order maps against centered real differences.",
+  "views": {
+    "production": [],
+    "buy": [
+      3,
+      4
+    ],
+    "reserve": [
+      5,
+      6
+    ],
+    "usable": [
+      7,
+      8
+    ],
+    "active": [
+      9,
+      10
+    ],
+    "buy_sc": [
+      3
+    ],
+    "reserve_sc": [
+      5
+    ],
+    "usable_sc": [
+      7
+    ],
+    "buy_reserve": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "bundle": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "noise": {
+    "relative": [
+      0.1,
+      0.5
+    ],
+    "level": [
+      0.001,
+      0.005,
+      0.02
+    ]
+  },
+  "noise_units": "Independent signs on log levels BEFORE differencing for all included channels. Relative: same 0.10, 0.50 as 329, SD in levels = multiplier times candidate pooled RMS demeaned production growth / sqrt(2), all channels use this same SD. Level: common across candidates and channels, log level SD 0.001 / 0.005 / 0.02. No scaling by SD of an auxiliary or latent innovation. Report signal and noise units including zero or nearly zero signals. No error-free auxiliary or observed d.",
+  "score": "Use emp_shape first differences and Helmert contrasts, finite covariance from deterministic center, profile ONE common scale, minimizing log det + dimension * log(mean whitened squared residual), ties first index. Relative noise depends on candidate output growth as in 329. Level noise fixed before profiling; no known absolute total scale or Gaussian inference. Drop entire design and report if any covariance fails conditioning. No filling missing cells, ridging, channel-wise rescaling or trimming draws.",
+  "cond_max": 10000000000000,
+  "derivative_gate": 1e-8,
+  "step": 0.0005,
+  "cutoff": 0.8,
+  "pass": "37-way choice. Report worst and average family and exact recovery, number passing and confusion. Only all 37 individually >=80% for both counts passes. Same-sample gains and losses relative to production-only. Compare 16/22/42 months with 42/84 production and within 22 months compare two ores vs SC alone. Auxiliary diagnostics only for the 24 true pure alternatives: unrestricted four-family classification, binary best of 12 v 12 and same-rho,sigma pair with other parameters treated as known. Report minimum and mean across the 24 and pair 9 vs 21 separately. Narrowing choices cannot establish structural identification.",
+  "audit": "Reproduce all six noisy production baselines in 329. Verify all 37 maps in original units, paired wins/losses, finite sample power, row counts and nonnegative signal dispersions. Independent covariance and replay on primary cases. No demand or physical observations inferred from synthetic success."
+}

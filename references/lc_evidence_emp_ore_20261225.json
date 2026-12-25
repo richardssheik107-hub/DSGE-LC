@@ -1,0 +1,159 @@
+{
+  "registered_local": "2026-12-25T15:06:01+08:00",
+  "stage": "Retrospective follow-up 328 after 26, 291, 297, 316, 320, 321, 322, 323, 326. Sources and earlier studies already reviewed. Freeze before new association and envelope calculations.",
+  "units": "Month of Chinese customs imports or survey, not domestic receipt. Concentrate total / Australia / Brazil tonnes and USD per tonne. SMM physical tonnes and estimated LCE tonnes. Domestic mine sample in reported units (growth or free loading only).",
+  "versions": "2021-07 to 2025-09 supplement: take latest dated cover among rows matching workbook for overlaps, otherwise verified candidates. Keep first report variant. Prefer #291 in overlapping 2024-06 onward, #326 TH only in July. No HC output splice. Latest nonblank TH mine, no imputation. Keep domestic 2023-09 to 10 survey break. #291 SMM plus extra, no allocation of 2025 Jan/Feb combined LCE. Do not treat article dates as true initial release.",
+  "lags": [
+    0,
+    1,
+    2,
+    -1
+  ],
+  "target": "Monthly log changes. Positive lag means earlier imports. -1 is future placebo, never a feed input. Intercept in all projections. Enforce [t-3,t+1] monthly imports same tax regime across lags. No correction for seasonality. No sampling p-values.",
+  "core": "Start 2021-10 to 2025-09. Relative SC output vs mica + salt, absolute SC, and (from 2023-02) SC rate. Control previous month real SC6 and LC, current LFP growth. Report marginal and residual associations, SC6 conditional on imports, deletion of each raw month and thus each incident growth. Show imports vs prices and demand. Ex post only.",
+  "checks": "Core relative SC: pre-reclassification only, early vintage, omit all Apr-Jun 2023 conflicts, daily average flows, battery installs instead of LFP, prior LFP, contemporaneous prices, Australia alone, unit value controls, first/last-month sensitivity. Evaluate incremental reconstruction for main relative outcome 2024-05 onward with earlier rows through t-3 only, fixed lag 0/1/2, compare with no ore and zero. Not real-time predictions.",
+  "route": "TH 2023-04 through 2026-06, same tax profile, raw relative, SC and utilization vs Australia, total, domestic. Exclude any comparison whose mine difference straddles 2023-10. #291 LCE 2025-06 to 2026-06 vs raw tonnes, concentrate and domestic sample, contemporaneous national plan and deflated day-10 price as controls. Track mixed inventory sign and release clocks. Tail #326 July through November never spliced across institutions.",
+  "envelope": {
+    "start": "2025-06",
+    "end": "2026-06",
+    "lags": [
+      0,
+      1,
+      2
+    ],
+    "extended_lags": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "q_half": 5,
+    "mine_half": 5,
+    "rule": "Can time-invariant nonnegative loadings on current/lagged LCE imports plus domestic sample always bind SC carbonate output? Optimize conservative minimum worst error relative to displayed Q allowing independent favorable rounding per use. No intercept in base. Leave out each source calendar month including all uses. Check more delays, constant source, June26 through July26 extension, and free nonnegative loading on contemporaneous mixed stock draw (wide change bounds) as a proxy only. No fixed national grade, routing, ownership or survey completeness assumed."
+  },
+  "public_scope": "No firm-level attribution, external shock, identification or causal effect. Source PDFs, HTML, private observations and fit paths stay local.",
+  "sources": {
+    "hc03": {
+      "issued": "2024-05-10",
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202405/12/gbizoYNmG6S53Skf.pdf",
+      "at": "2026-12-25T15:05:05+08:00",
+      "status": 200,
+      "length": 1359945,
+      "sha256": "c151bd346abbbad99a224288a65e1109d41b1bdceac90047d40551c65298ace2"
+    },
+    "smm02": {
+      "issued": "2024-03-25",
+      "url": "https://news.smm.cn/news/102673502",
+      "at": "2026-12-25T15:03:25+08:00",
+      "status": 200,
+      "length": 144941,
+      "sha256": "4cc5d37ef76d6f4ac42ee2dcc87889a3b16c924d55d7f630e4d152074c7317c8"
+    },
+    "smm03": {
+      "issued": "2024-04-26",
+      "url": "https://news.smm.cn/news/102723980",
+      "at": "2026-12-25T15:03:27+08:00",
+      "status": 200,
+      "length": 137245,
+      "sha256": "111d0ba3cc721bca3a6c680a8677270a2382a83afa390954dff7c37e6d74b8dc"
+    },
+    "smm04": {
+      "issued": "2024-05-23",
+      "url": "https://news.smm.cn/news/102764502",
+      "at": "2026-12-25T15:03:29+08:00",
+      "status": 200,
+      "length": 119485,
+      "sha256": "1dcffa9086c1df373aab345e4ddf32f7b0a46e9ee016cffc10bbb27aae2cd07c"
+    },
+    "smm05": {
+      "issued": "2024-06-24",
+      "url": "https://news.smm.cn/news/102814329",
+      "at": "2026-12-25T15:03:30+08:00",
+      "status": 200,
+      "length": 132163,
+      "sha256": "183413cd83e4a589ba065e4dedc367f589bad887cfd9ee4963fb80588673f8a9"
+    },
+    "smm07": {
+      "issued": "2026-08-26",
+      "url": "https://news.smm.cn/news/104074348",
+      "at": "2026-12-25T15:01:45+08:00",
+      "status": 200,
+      "length": 145883,
+      "sha256": "c4b759fd5d1de7b5ed92548bc84c77b93c8568eb9dcc773f82aec685894692d9"
+    },
+    "smm08": {
+      "issued": "2026-09-20",
+      "url": "https://news.smm.cn/news/SEDQ3VL7NNRPZKIIZGXNM5CJTJDROLDANXVVMSY",
+      "at": "2026-12-25T15:01:46+08:00",
+      "status": 200,
+      "length": 70678,
+      "sha256": "f50dd96939ec92a6ef00a06b44d979d8ead05121c2c1909ef1a03444400bf42e"
+    },
+    "smm09": {
+      "issued": "2026-10-20",
+      "url": "https://news.smm.cn/news/4SKV5D7OIWDCYYNMWLQVDAIZAKXDEIHHY2IJG2I",
+      "at": "2026-12-25T15:01:48+08:00",
+      "status": 200,
+      "length": 70078,
+      "sha256": "90f61f0e23fa02072a1d2d4b6c22659e2d84aa0f2392fc802767108b45a1c250"
+    },
+    "smm10": {
+      "issued": "2026-11-20",
+      "url": "https://news.smm.cn/news/5Y3RU3H6IMPT5LV7KCFZS4NRFGTQU5LPHF2IUDA",
+      "at": "2026-12-25T15:01:50+08:00",
+      "status": 200,
+      "length": 67997,
+      "sha256": "78c4cddd2f18a0ea13648a0b438c89f14fc7e5ea0bcf436a101690522f4c08d0"
+    },
+    "smm11": {
+      "issued": "2026-12-25",
+      "url": "https://news.smm.cn/live/detail/KJ3WQGZHSOE6XQPRXEHE2DPLV2BVFTERWHAVCEA",
+      "at": "2026-12-25T15:01:51+08:00",
+      "status": 200,
+      "length": 49781,
+      "sha256": "81045c89b0c8c66bec0003093d391b217810145c73c8e57bfa111e36052d84e6"
+    },
+    "TH2310": {
+      "issued": "2023-10-11",
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20231012142931_0258.pdf",
+      "sha256": "ca5cc2c187f67fad188a5e0d7467d9dfdf2106a088b37fa6f37d44c29d113b92",
+      "page": 8
+    },
+    "TH2310B": {
+      "issued": "2023-10-23",
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20231023154809_9896.pdf",
+      "sha256": "ee898dab5898dc6aef16233fc7948d34c95d82233325e04c6313a0cf219a43ff",
+      "page": 8
+    },
+    "TH2406": {
+      "issued": "2024-06-26",
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20240627132924_5410.pdf",
+      "sha256": "b9175e7486c690f464d730a9db0303043a5719835026393415738d8fdfff9687",
+      "page": 8
+    },
+    "TH2509": {
+      "issued": "2025-09-01",
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20250901160326_6695.pdf",
+      "sha256": "9478b46f07f3f118add96cd35f65b7dd89d565f8da066c623c631d8f4f7a85e9",
+      "page": 8
+    },
+    "th0828": {
+      "issued": "2026-08-28",
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260828171716_7499.pdf",
+      "sha256": "284d0ada9edbbc8577c6308e8a1798364f1f9e9a16d909d5044e0d69277d518e",
+      "page": 8
+    },
+    "th0911": {
+      "issued": "2026-09-11",
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260914111020_2915.pdf",
+      "sha256": "6eb197ad5a6abb77daf3d543b47b5e46b13055eea8dc751b4aea6ea7a12e7fae",
+      "page": 8
+    },
+    "th1109": {
+      "issued": "2026-11-09",
+      "url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20261109173825_2072.pdf",
+      "sha256": "a0d6ea4c267d8433aa5a4bc9ebd2c1d58b49ba99f0a88939233ac7063c2b2acd",
+      "page": 5
+    }
+  }
+}
