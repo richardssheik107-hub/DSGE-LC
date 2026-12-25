@@ -1,10 +1,10 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](472a_lc_live_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](475b_lc_live_survey_comparator.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
 
-[最新取舍](472a_lc_live_decision.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
+[最新取舍](475b_lc_live_survey_comparator.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
@@ -12,7 +12,8 @@
 | --- | --- |
 | 真实数据已经覆盖到何时？ | [原月历](319_lc_emp_calendar.md) → [期现与实物](321_lc_emp_market.md) → [216](339_lc_emp216.md) → [钢联补充](348_lc_emp_steel.md) |
 | 公告前的报价能够解释多少产量和升贴水？ | [报价日](449_lc_live_prequote.md) → [产量](453_lc_live_output_increment.md) → [价格预期](457_lc_live_basis_expectations.md) → [双合约](464_lc_live_joint_quotes.md) |
-| 厂库调查与模型在哪里对不上？ | [方向](462_lc_live_market_follow.md) → [覆盖月数](467_lc_live_coverage_level.md) → [工艺周转](471_lc_live_route_turnover.md) → [共同改善的界限](472_lc_live_coverage_direction.md) |
+| 厂库调查与模型在哪里对不上？ | [方向](462_lc_live_market_follow.md) → [覆盖月数](467_lc_live_coverage_level.md) → [工艺周转](471_lc_live_route_turnover.md) → [共同改善的界限](472_lc_live_coverage_direction.md) → [市场对照](472a_lc_live_decision.md) |
+| 用实际产量能否追溯期初库存？ | [逐批追踪](473_lc_live_cohort_turnover.md) → [42 个月生产史](474_lc_live_prior_production.md) → [钢联实产](475_lc_live_survey_turnover.md) → [固定窗口更换来源](475b_lc_live_survey_comparator.md) |
 | 为什么产量需要和矿料一起看？ | [机时与到料](331_lc_emp_event.md) → [企业的货权](334_lc_emp_rawstock.md) → [外采库存](349_lc_emp_steel_feed.md) → [下游预告](351_lc_emp_steel_demand.md) |
 | 真实价量在同一模型里能否同时成立？ | [重算与实测](325_lc_emp_paired.md) → [同期变化](335_lc_emp_covariance.md) → [同段冲击历史](346_lc_emp_pathfit.md) → [日均核对](347_lc_emp_daily.md) |
 | 期货头寸、库存和价格如何共同决定？ | [主体与时点](03_dsge_blueprint.md) → [E01–E40](06_equation_chain.md) → [冲击传导](07_shock_transmission.md) → [局部解的限制](09_stochastic_computation.md) |
@@ -29,7 +30,7 @@
 
 <!-- research-index:start -->
 
-共 602 篇，分为 47 组。可在本页搜索编号或关键词，或从下表跳转。
+共 606 篇，分为 47 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -79,7 +80,7 @@
 | 452–457 | [同约消息、厂库与期货升贴水](#section-452) | 6 |
 | 458–462 | [两份库存调查的共同约束](#section-458) | 5 |
 | 463–469 | [客户货权、双合约报价与库存覆盖](#section-463) | 7 |
-| 470–472a | [库存周转、生产工艺与可行边界](#section-470) | 4 |
+| 470–475b | [库存周转、生产工艺与可行边界](#section-470) | 8 |
 
 <a name="section-1"></a>
 
@@ -1095,7 +1096,7 @@
 
 <a name="section-470"></a>
 
-### 470–472a　库存周转、生产工艺与可行边界
+### 470–475b　库存周转、生产工艺与可行边界
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1103,6 +1104,10 @@
 | 471 | [各工艺的固定周转时间能否解释库存差距](471_lc_live_route_turnover.md) | [程序](../scripts/lc_evidence/live_route_turnover.py) · [结果](validation/lc_evidence_live_route_turnover_20261225.json) · [测试](../tests/test_lc_live_route_turnover.py) |
 | 472 | [允许客户货低比例计入时，七项误差能否一起下降](472_lc_live_coverage_direction.md) | [程序](../scripts/lc_evidence/live_coverage_direction.py) · [结果](validation/lc_evidence_live_coverage_direction_20261225.json) · [测试](../tests/test_lc_live_coverage_direction.py) |
 | 472a | [从真实市场对照回到库存周转和跨期定价](472a_lc_live_decision.md) | — |
+| 473 | [期初旧货和月度生产批次能解释多少库存](473_lc_live_cohort_turnover.md) | [程序](../scripts/lc_evidence/live_cohort_turnover.py) · [结果](validation/lc_evidence_live_cohort_turnover_20261225.json) · [测试](../tests/test_lc_live_cohort_turnover.py) |
+| 474 | [用前 19 个月的实际产量追溯期初余额](474_lc_live_prior_production.md) | [程序](../scripts/lc_evidence/live_prior_production.py) · [结果](validation/lc_evidence_live_prior_production_20261225.json) · [测试](../tests/test_lc_live_prior_production.py) |
+| 475 | [将钢联实产与厂库放在同一笔账上](475_lc_live_survey_turnover.md) | [程序](../scripts/lc_evidence/live_survey_turnover.py) · [结果](validation/lc_evidence_live_survey_turnover_20261225.json) · [测试](../tests/test_lc_live_survey_turnover.py) |
+| 475b | [统一生产历史起点后，换用钢联产量能否解释厂库](475b_lc_live_survey_comparator.md) | [程序](../scripts/lc_evidence/live_survey_comparator.py) · [结果](validation/lc_evidence_live_survey_comparator_20261225.json) · [测试](../tests/test_lc_live_survey_comparator.py) |
 
 [返回分主题目录](#分主题目录)
 

@@ -1,0 +1,24 @@
+{
+  "id": 473,
+  "parents": [
+    320,
+    407,
+    467,
+    470,
+    471
+  ],
+  "known": "Before this test, simple constant duration rules failed to cover the 22 observed steel survey levels; initial stocks and a distribution of product ages were not allowed together. Test the larger set before making any changes to the structural equations. Historical necessity only. No new estimation horizon, selected mechanism or survey splicing.",
+  "calendar": "Keep #467 paired 12 steel and SMM observations, plus 22 steel. Start in 2024-08. Monthly flow calendar has no gaps and ends at the relevant last observed month: in particular 2025-04 production enters as a cohort even though its stock level is not scored. No interpolation of omitted observations. #320 route tonnes, including secondary production. Main raw matched inventory and contemporaneous survey output. Sensitivity: #470 most permissive bracketing of stock levels and upper output, plus independent +/- half tonne tolerance for every route input and cohort contribution. No claim of publisher comparability.",
+  "hypothesis": "A maximum of the original #467 branch cap times contemporaneous output may be accounted for separately and freely month by month, with zero lower bound. The omitted inventory is a retained initial lot and unsold shares of production since 2024-08. The unknown initial lot is nonnegative, allowed to decline arbitrarily, not replenished; also test with no inherited stock. No loss rate is imposed. Each route has an arbitrary time-invariant nonnegative weakly decreasing sequence of unsold fractions by age, each between zero and one. Allow both common fractions across routes and independent fractions by route. Ending inventory from production is the convolution of past monthly production with these survival shares. Product age zero denotes the month of production. This is an optimistic accounting envelope, no separation of ownership, valuation or endogenous decision changes. Actual forecasts cannot access future reports or recalibrate inventory month by month.",
+  "horizons": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    12,
+    23
+  ],
+  "design": "0 only inherited and flexible modeled balance, 1 only contemporaneous production, 23 covers every observed cohort even in the longest window. Top duration is right-censored and not a physical turnover estimate. Model support: 14 comparisons and the 4 dynamic continuations. Month lengths vary; the survival shares are indexed by production month and elapsed months, not calendar days. Use a separate comparison with all observations and leave one stock level constraint out at a time on the longest horizon retaining its true production. No deleting the associated route input. Interpret removals as stock-only diagnostics.",
+  "numerics": "Minimize extra modeled allowance in months delta>=0. Parametrize retention with nonnegative lifetimes summing to at most one by route. Initial inventory in tonnes is nonincreasing at observed dates. Check primal and corrected dual on original units with finite bounds; test an equivalent independent survival formulation and replay all direct cases. Distinguish passive overhang, turnover feasible after adding new cohorts, and unrestricted chronological level constraints. Use original #471 tolerances, preserve undecided. Publish aggregate feasibility and rounded bounds only, no weights or protected amounts."
+}

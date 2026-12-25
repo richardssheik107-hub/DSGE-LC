@@ -1,0 +1,30 @@
+{
+  "id": 475,
+  "parents": [
+    320,
+    359,
+    467,
+    473,
+    474
+  ],
+  "known": "#474 found that allowing an unrestricted declining inherited balance gives very different answers from applying the same retention rule to actual historical production. #320 output by route and the steel factory stock survey may be from different populations. No new sample or estimates. Assess whether using reported steel output on both sides changes the accounting test.",
+  "calendar": "Keep all 22 long steel levels from #467. Use all 24 monthly reported actuals in #359 for July 2024 through June 2026, including April 2025. No unreported prior production invented, no use of planned production. Quantities are retrospective outcomes. Score all groups and scopes as in #474.",
+  "horizons": [
+    1,
+    2,
+    3,
+    6,
+    12,
+    20,
+    24
+  ],
+  "omit": [
+    2,
+    6,
+    12,
+    20
+  ],
+  "hypothesis": "Common survival schedule applied directly to reported steel tonnes. For separate route schedules, scale the four monthly #320 route shares to that same total. These shares are a proxy, not observed route-specific factory panel. Age zero counts as a month. H=1,2 have full production history. H>2 permits an additional arbitrary nonincreasing nonnegative pre-July 2024 stock, zero at indices t >= H-1 (Jul 2024 = 0). This overstates feasibility by allowing earlier vintages to be independent of the retention rule. No claim that surviving old balances are observed.",
+  "scope": "Matched levels and stock-band sensitivity retain #474 definitions and denominator allowance. For matched production use actual reported totals. For band common production allow reported +/- actual_half, independent across uses. For route band use separate minima and maxima per share: for nominal x of total X, (x-.5)/(X+1), (x+.5)/(X-1) since the other three inputs have half-tonne rounding each. Multiply by lower and upper actual, respectively. No common endpoint required. The outer envelope does not fix sample coverage.",
+  "checks": "Use #474 primal, dual and original tolerances. 8 designs each with 7 maturities and 4*22 omissions of levels only. Repeat independently. Publish only grouped feasibility and rounded lower bounds, no protected row or witness."
+}

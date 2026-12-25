@@ -1,0 +1,34 @@
+{
+  "id": 474,
+  "parents": [
+    320,
+    467,
+    473
+  ],
+  "known": "The full 22 stock levels for the steel survey failed with only cohorts since August 2024 and passed when also allowing arbitrary nonincreasing overhang. We have 19 earlier months of actual output by route. No new scoring dates or structural changes. Check historical accounting with the earlier production under the same survival rule; route tonnages are report vintages, not contemporaneously available signals.",
+  "calendar": "Use all #320 monthly sc, mica, salt and recycle output from January 2023 through June 2026 inclusive. No deletes including April 2025. Score the long steel window in #473. The first inventory is at production index 19 (zero based). Keep all #473 groups, matched and wider intervals, common and route-specific retention. Continue the allowance [0, cap*volume] unchanged.",
+  "horizons": [
+    1,
+    2,
+    3,
+    6,
+    12,
+    20,
+    23,
+    30,
+    36,
+    42
+  ],
+  "unknown": [
+    23,
+    30,
+    36,
+    42
+  ],
+  "omit": [
+    20,
+    42
+  ],
+  "hypothesis": "H counts consecutive monthly production lots, starting at age 0. For H<=20 the complete history needed is observed. For H>20 report the truncation with no carry-in from before Jan 2023 separately from a deliberately loose outer bound: any nonnegative nonincreasing residual from pre-history, forced to vanish at indices >= H-1 since even Dec 2022 output has reached age H. It need not originate from the same retention shares. Do not interpret a feasible outer bound as a witness to stationary turnover. For no carry-in H=20 and 42 also omit one level at a time while retaining all true flows.",
+  "numerics": "Minimize additional modeled months delta. Direct survival shares bounded by 1 at age zero and weakly decreasing by age. Replay by lifetime drops and accumulated tonnes. Check corrected dual in original units and inherited #471 tolerances. Retain unresolved cases. Compare LP results from an independent implementation. 8 designs with 10 observed-history, 4 possible pre-history bounds and 44 leave-one-level diagnostics each. No publication of private monthly quantities or coefficients."
+}
