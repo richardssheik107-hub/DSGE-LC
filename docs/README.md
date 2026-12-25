@@ -20,7 +20,7 @@
 
 <!-- research-index:start -->
 
-共 417 篇，分为 25 组。可在本页搜索编号或关键词，或从下表跳转。
+共 420 篇，分为 25 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -48,7 +48,7 @@
 | 255–268 | [六组长期复算、排产信息与市场检验](#section-255) | 15 |
 | 269–282 | [库存压力、产量去向与联合匹配](#section-269) | 14 |
 | 283–289 | [库存与财富覆盖、长程验证及实验取舍](#section-283) | 7 |
-| 290–295 | [锂辉石扩张、开工率与生产日历](#section-290) | 4 |
+| 290–298 | [锂辉石扩张、开工率与生产日历](#section-290) | 7 |
 
 <a name="section-1"></a>
 
@@ -681,7 +681,7 @@
 
 <a name="section-290"></a>
 
-### 290–295　锂辉石扩张、开工率与生产日历
+### 290–298　锂辉石扩张、开工率与生产日历
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -689,6 +689,9 @@
 | 291 | [锂辉石原料能否解释产线扩张](291_lc_sc_feed.md) | [程序](../scripts/lc_evidence/sc_feed.py) · [结果](validation/lc_evidence_sc_feed_20261225.json) · [测试](../tests/test_lc_sc_feed.py) |
 | 292 | [锂辉石扩张能否从产能图上得到验证](292_lc_sc_denominator.md) | [程序](../scripts/lc_evidence/sc_denominator.py) · [结果](validation/lc_evidence_sc_denominator_20261225.json) · [测试](../tests/test_lc_sc_denominator.py) |
 | 295 | [生产规模扩大能解释月度价量关系吗](295_lc_sc_growth.md) | [程序](../scripts/lc_evidence/sc_growth.py) · [结果](validation/lc_evidence_sc_growth_20261225.json) · [测试](../tests/test_lc_sc_growth.py) |
+| 296 | [锂辉石线有空余机时，原料能不能跟上](296_lc_sc_entry_read.md) | [程序](../scripts/lc_evidence/sc_paths.py) · [结果](validation/lc_evidence_sc_entry_read_20261225.json) · [测试](../tests/test_lc_sc_entry_read.py) |
+| 297 | [原料紧张时，哪些锂盐厂在动用库存](297_lc_sc_rawstock.md) | [程序](../scripts/lc_evidence/sc_rawstock.py) · [结果](validation/lc_evidence_sc_rawstock_20261225.json) · [测试](../tests/test_lc_sc_rawstock.py) |
+| 298 | [氢氧化锂减了多少，能判断转产碳酸锂有多大吗](298_lc_sc_switch.md) | [程序](../scripts/lc_evidence/sc_switch.py) · [结果](validation/lc_evidence_sc_switch_20261225.json) · [测试](../tests/test_lc_sc_switch.py) |
 
 [返回分主题目录](#分主题目录)
 

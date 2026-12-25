@@ -1,0 +1,108 @@
+{
+  "baseline": "s4 separate expanded stock and wealth rule 285. All 16 first signs equally weighted. Solve once per identical pair while slack. Replay both against all children.",
+  "horizon": 2,
+  "controls": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "calendars": {
+    "base": [
+      [
+        0,
+        null
+      ],
+      [
+        0,
+        null
+      ]
+    ],
+    "slots": [
+      [
+        0.01,
+        null
+      ],
+      [
+        0.01,
+        null
+      ]
+    ],
+    "cap": [
+      [
+        0,
+        0.995
+      ],
+      [
+        0,
+        0.995
+      ]
+    ],
+    "joint": [
+      [
+        0.01,
+        0.995
+      ],
+      [
+        0.01,
+        0.995
+      ]
+    ],
+    "later": [
+      [
+        0,
+        null
+      ],
+      [
+        0.01,
+        null
+      ]
+    ],
+    "later_cap": [
+      [
+        0,
+        null
+      ],
+      [
+        0,
+        0.995
+      ]
+    ],
+    "later_joint": [
+      [
+        0,
+        null
+      ],
+      [
+        0.01,
+        0.995
+      ]
+    ],
+    "pulse": [
+      [
+        0.01,
+        null
+      ],
+      [
+        0,
+        null
+      ]
+    ]
+  },
+  "meaning": "Additional active slots per unit of own SC line, no change to toll contracts or ore endowments. Costless availability from an existing line, not a free investment. A receipt ceiling is relative to steady own monthly use. All restrictions known at t=0 before decisions. Calendar returns to original law at t=2. Conditional scenario not a fifth shock.",
+  "targets": {
+    "raw": 1e-8,
+    "settlement": 1e-12,
+    "floor": "positive",
+    "tail": "all t=2 current states and every t=3 successor. No infinite horizon guarantee."
+  },
+  "iterations": [
+    8,
+    5
+  ],
+  "scale": "Both event sizes are small synthetic comparisons chosen before solving. No adjustment to match observed movements."
+}

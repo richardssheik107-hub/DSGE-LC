@@ -1,0 +1,651 @@
+{
+  "plan": {
+    "design": "Retrospective timing diagnostic for section 291. Do not convert ore to LCE, impute unknown months, pool survey levels, infer ownership or estimate consumption.",
+    "range": [
+      "2024-06",
+      "2026-06"
+    ],
+    "screen": [
+      "2025-06",
+      "2026-06"
+    ],
+    "lags": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mixed": "SMM sample lithium mine inventories at lithium salt plants, spodumene plus mica. Reported tonnes LCE. HC vector through February 2026, secondary text March through June. Check text and chart overlap separately.",
+    "external": "Mysteel salt plant external-purchase survey, physical tonnes as printed. Do not add or reclassify own ore, customer-owned material, pipeline, merchant or port stocks.",
+    "monthly_change": "Same reported plant count for adjacent months, including the March 2026 old coverage bridge. Displayed in-plant unit required. Separate sensitivity excludes total, metadata or backplot conflicts. Matching counts do not establish identical companies.",
+    "comparisons": "Check signs against Q minus lagged import equivalent at all four clocks. Simultaneous worst-case printing bounds, no claim that their difference measures raw consumption. No percentages fitted to stock changes.",
+    "chart": {
+      "first": "2024-07",
+      "last": "2026-03",
+      "pt_radius": 0.12,
+      "tick_max_t": 140000,
+      "day_radius": 0.5,
+      "wide_t": 1500,
+      "secondary": "Orient report PDF page 7 IM227. 18 month bins from 2024-12, left 80000 at y=407 to 150000 at y=74, x from 96 to 606, radius 5 pixels.",
+      "external": "Original Mysteel monthly attachments. [first label, zero pixel, upper tick pixel, axis top tonnes] or mean tonnes for June 2026. Radius three pixels. Compare visible labels without moving points to neighboring dates.",
+      "external_axes": {
+        "2504": [
+          "2025-02",
+          481,
+          122,
+          400000
+        ],
+        "2505": [
+          "2025-02",
+          481,
+          122,
+          500000
+        ],
+        "2506": [
+          "2025-02",
+          481,
+          122,
+          600000
+        ],
+        "2507": [
+          "2025-02",
+          481,
+          122,
+          600000
+        ],
+        "2508": [
+          "2025-02",
+          428,
+          122,
+          600000
+        ],
+        "2509": [
+          "2025-02",
+          428,
+          122,
+          600000
+        ],
+        "2510": [
+          "2025-02",
+          422,
+          123,
+          600000
+        ],
+        "2511": [
+          "2025-02",
+          422,
+          117,
+          600000
+        ],
+        "2512": [
+          "2025-03",
+          445,
+          119,
+          700000
+        ],
+        "2601": [
+          "2025-03",
+          442,
+          119,
+          700000
+        ],
+        "2602": [
+          "2025-03",
+          458,
+          120,
+          700000
+        ],
+        "2603": [
+          "2025-03",
+          456,
+          120,
+          700000
+        ],
+        "2604": [
+          "2025-03",
+          453,
+          120,
+          700000
+        ],
+        "2605": [
+          "2025-03",
+          458,
+          120,
+          700000
+        ],
+        "2606": [
+          "2025-03",
+          385,
+          80,
+          40000
+        ]
+      }
+    }
+  },
+  "series": {
+    "dz2606": {
+      "url": "https://pic-test-gjmetal-1324067834.cos.ap-shanghai.myqcloud.com/newsv2/e4e9571534af408e94d48bdc90f60bf020260614220013.pdf",
+      "time": "2026-12-25T01:56:13.573200+00:00",
+      "status": 200,
+      "size": 2807087,
+      "sha256": "1267ef20f289f3118646a9a71011e00dfbf709c1cc82c69e0eff965dd4f940d9",
+      "filename": "dz2606.pdf",
+      "issued": "2026-06-14",
+      "role": "Orient report p7 Fig 5 tick labels and tonne LCE check"
+    },
+    "hc2506": {
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202506/26/fVqI34bcA1b0A1Tc.pdf",
+      "time": "2026-12-25T01:55:56.785907+00:00",
+      "status": 200,
+      "size": 2077429,
+      "sha256": "01635cd42b7eccc94c70abad20ecbdd2a424d584415d10a93987fb95eaa752a7",
+      "filename": "hc2506.pdf",
+      "issued": "2025-06-20",
+      "role": "p4 plant month end"
+    },
+    "hc2507": {
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202507/18/I2e0tgPEJvVBWnx4.pdf",
+      "time": "2026-12-25T01:56:04.788739+00:00",
+      "status": 200,
+      "size": 2154680,
+      "sha256": "c1ee2ffba09b365998148b44cccbf4b719fe4bc293e788fb8aa25801337c97e9",
+      "filename": "hc2507.pdf",
+      "issued": "2025-07-18",
+      "role": "p4 plant month end and difference"
+    },
+    "hc2604": {
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202604/24/I18EhA5UiboIPr2Z.pdf",
+      "time": "2026-12-25T01:56:36.769345+00:00",
+      "status": 200,
+      "size": 2786547,
+      "sha256": "ba4006e614374f688d16d59c319e124ec75bc8690ec1953260f9d37c53d74ded",
+      "filename": "hc2604.pdf",
+      "issued": "2026-04-17",
+      "role": "p9 monthly SMM vector chart, scale conflict"
+    },
+    "mix": {
+      "url": "https://pic-test-gjmetal-1324067834.cos.ap-shanghai.myqcloud.com/newsv2/09cdaf504a644668881681da849b159020250403163636.pdf",
+      "time": "2026-12-25T02:01:39.635814+00:00",
+      "status": 200,
+      "size": 587558,
+      "sha256": "1ceff77c129819d055e1ae1f8a46f0417e36dcd8eaf618ff06ec8d34fc5f2284",
+      "filename": "mix.pdf",
+      "issued": "2025-03-31",
+      "role": "ITG report p4 mixed ore sample definition and February endpoint"
+    },
+    "ms2504": {
+      "url": "https://xny.mysteel.com/a/25093016/A924D4BF837151C7.html",
+      "time": "2026-12-25T01:59:27.299759+00:00",
+      "status": 200,
+      "size": 111909,
+      "sha256": "64024d93cdec1f3dab461d7c9a228c4c65fe85a17630b1f6ecdb6848dec8c319",
+      "filename": "ms2504.html",
+      "issued": "2025-05-10",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2504chart": {
+      "url": "https://img05.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/10/31/1761892858060815788.png",
+      "time": "2026-12-25T02:03:52.590976+00:00",
+      "status": 200,
+      "size": 220304,
+      "sha256": "8145a625787d76ef4437090889b8fcf3daf9c5e33e6019595a6375c94d828774",
+      "filename": "ms2504chart.png",
+      "issued": "2025-05-10",
+      "role": "Attachment of ms2504 (parent issue date, not upload time)"
+    },
+    "ms2505": {
+      "url": "https://xny.mysteel.com/a/25093016/9C7F1F51051D856E.html",
+      "time": "2026-12-25T01:59:24.391676+00:00",
+      "status": 200,
+      "size": 112064,
+      "sha256": "1c514d4de964bac4cddc82673cc6af5ddee8d79ab0889231d305f2d65be109c9",
+      "filename": "ms2505.html",
+      "issued": "2025-06-10",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2505chart": {
+      "url": "https://img07.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/10/31/1761893055253817194.png",
+      "time": "2026-12-25T01:59:38.144343+00:00",
+      "status": 200,
+      "size": 247013,
+      "sha256": "e5c356847fe58ac8868799b66a82fb1e123f61b86f34f6adb57405e2473af00b",
+      "filename": "ms2505chart.png",
+      "issued": "2025-06-10",
+      "role": "Attachment of ms2505 (parent issue date, not upload time)"
+    },
+    "ms2506": {
+      "url": "https://xny.mysteel.com/a/25093016/882DB761DADD25DC.html",
+      "time": "2026-12-25T01:59:21.233273+00:00",
+      "status": 200,
+      "size": 112182,
+      "sha256": "a1955871e064aebd342ed8fbc5d78cad8086de72e5d65b4a5ec8d5b8390b4b74",
+      "filename": "ms2506.html",
+      "issued": "2025-07-10",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2506chart": {
+      "url": "https://img06.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/10/31/1761893311200905432.png",
+      "time": "2026-12-25T02:03:54.795771+00:00",
+      "status": 200,
+      "size": 236405,
+      "sha256": "b587a4e7ffd4670a2a791e8cd010ad0730136ec39a99263aae4134a24a36f467",
+      "filename": "ms2506chart.png",
+      "issued": "2025-07-10",
+      "role": "Attachment of ms2506 (parent issue date, not upload time)"
+    },
+    "ms2507": {
+      "url": "https://xny.mysteel.com/a/25093016/EF3FFE42594AE4B3.html",
+      "time": "2026-12-25T01:59:18.053406+00:00",
+      "status": 200,
+      "size": 112081,
+      "sha256": "ba9c110f4a11f4b083726be47820900056092e1a78c65b5d989932eea5eb612c",
+      "filename": "ms2507.html",
+      "issued": "2025-08-10",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2507chart": {
+      "url": "https://img06.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/10/31/1761893431511442131.png",
+      "time": "2026-12-25T01:59:40.780549+00:00",
+      "status": 200,
+      "size": 241822,
+      "sha256": "038c0e2ba62b136b18e4a3a6c587406b1e2808987e91c8293ab96dac6b6bad0a",
+      "filename": "ms2507chart.png",
+      "issued": "2025-08-10",
+      "role": "Attachment of ms2507 (parent issue date, not upload time)"
+    },
+    "ms2508": {
+      "url": "https://xny.mysteel.com/a/25093016/39133F10C049D7CA.html",
+      "time": "2026-12-25T01:59:14.756219+00:00",
+      "status": 200,
+      "size": 112005,
+      "sha256": "33cbf87269ac6d6835258f7ff18005b308e0a9667dba44a1526ca38d0971d155",
+      "filename": "ms2508.html",
+      "issued": "2025-09-10",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2508chart": {
+      "url": "https://img01.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/10/31/1761894660826493893.png",
+      "time": "2026-12-25T02:03:57.025768+00:00",
+      "status": 200,
+      "size": 256757,
+      "sha256": "f09d661c89ee5ce9ad5c8828040432a258cd3d4f8acd89c9f392dec5e91cf858",
+      "filename": "ms2508chart.png",
+      "issued": "2025-09-10",
+      "role": "Attachment of ms2508 (parent issue date, not upload time)"
+    },
+    "ms2509": {
+      "url": "https://xny.mysteel.com/a/25093017/20C00C85E124801C.html",
+      "time": "2026-12-25T01:59:11.737747+00:00",
+      "status": 200,
+      "size": 112286,
+      "sha256": "e0cdb1ec27eab2e701ff7609e946545a79daa1b8471c031aa5e18bbaed356483",
+      "filename": "ms2509.html",
+      "issued": "2025-09-30",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2509chart": {
+      "url": "https://img01.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/10/31/1761894786247141449.png",
+      "time": "2026-12-25T02:03:59.351627+00:00",
+      "status": 200,
+      "size": 262252,
+      "sha256": "335303724f6a30cef4629fe3bcdf4b9c9f4a8d8b74e04d3a149c404dabdab77f",
+      "filename": "ms2509chart.png",
+      "issued": "2025-09-30",
+      "role": "Attachment of ms2509 (parent issue date, not upload time)"
+    },
+    "ms2510": {
+      "url": "https://xny.mysteel.com/a/25103117/5B5E2EF4857C231D.html",
+      "time": "2026-12-25T01:59:08.596100+00:00",
+      "status": 200,
+      "size": 112071,
+      "sha256": "d911ebd6ae520b474422e8ed2085dffcf423b2a647b4c04c8a02a98e16592808",
+      "filename": "ms2510.html",
+      "issued": "2025-10-31",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2510chart": {
+      "url": "https://img08.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/10/31/1761901325201862365.png",
+      "time": "2026-12-25T02:04:02.219244+00:00",
+      "status": 200,
+      "size": 276217,
+      "sha256": "3f1bbd548d15999396488728788907ddcccdc1fe96f27c8fdc3f3fb7cba1f788",
+      "filename": "ms2510chart.png",
+      "issued": "2025-10-31",
+      "role": "Attachment of ms2510 (parent issue date, not upload time)"
+    },
+    "ms2511": {
+      "url": "https://xny.mysteel.com/a/25112818/29B5D736E057E7A9.html",
+      "time": "2026-12-25T01:59:05.553477+00:00",
+      "status": 200,
+      "size": 112350,
+      "sha256": "9c19ea3e8206d3dc98f81f1b59bdf32a1cb997a12406956db433f3f4176512ca",
+      "filename": "ms2511.html",
+      "issued": "2025-11-28",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2511chart": {
+      "url": "https://img06.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/11/28/1764324789632805631.png",
+      "time": "2026-12-25T02:04:04.392934+00:00",
+      "status": 200,
+      "size": 282072,
+      "sha256": "cc0da5ac1baa5314bb6420abf263e36429c9e4fe4d873e544585b0ec5e426474",
+      "filename": "ms2511chart.png",
+      "issued": "2025-11-28",
+      "role": "Attachment of ms2511 (parent issue date, not upload time)"
+    },
+    "ms2512": {
+      "url": "https://xny.mysteel.com/a/25123117/EC4F90E9C2F3CDF8.html",
+      "time": "2026-12-25T01:58:02.824489+00:00",
+      "status": 200,
+      "size": 112301,
+      "sha256": "b54ccbb20eb5c7268149eacb94421481bace0ec64ef8813f275ffd713399059e",
+      "filename": "ms2512.html",
+      "issued": "2025-12-31",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2512chart": {
+      "url": "https://img06.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2025/12/31/1767172898961726770.png",
+      "time": "2026-12-25T02:04:06.685869+00:00",
+      "status": 200,
+      "size": 310410,
+      "sha256": "d982ec39f1d4f784fef26debda042a57cce8b9670277b7a4ff0fdc8ef7ba7dca",
+      "filename": "ms2512chart.png",
+      "issued": "2025-12-31",
+      "role": "Attachment of ms2512 (parent issue date, not upload time)"
+    },
+    "ms2601origin": {
+      "url": "https://xny.mysteel.com/a/26013016/ECE7C00D1DC92FF7.html",
+      "time": "2026-12-25T01:59:00.319901+00:00",
+      "status": 200,
+      "size": 112536,
+      "sha256": "e03f4181692dc06ce8cf06a3982d985148264ab6bf1c7beb6e4cd7af5b07d9fd",
+      "filename": "ms2601origin.html",
+      "issued": "2026-01-30",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2601originchart": {
+      "url": "https://img04.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2026/1/30/1769760517239234565.png",
+      "time": "2026-12-25T02:04:09.083691+00:00",
+      "status": 200,
+      "size": 319750,
+      "sha256": "dabd28d0d043681e41528557a674f41e1140e11f73f0c857d21971a8673d2396",
+      "filename": "ms2601originchart.png",
+      "issued": "2026-01-30",
+      "role": "Attachment of ms2601origin (parent issue date, not upload time)"
+    },
+    "ms2602": {
+      "url": "https://xny.mysteel.com/a/26022815/8A0F43F3F6EE580D.html",
+      "time": "2026-12-25T01:58:57.497143+00:00",
+      "status": 200,
+      "size": 112288,
+      "sha256": "a864bb998d39e20ab6340b2e9322382e59d13a58af101451a3ea0b8059f89cab",
+      "filename": "ms2602.html",
+      "issued": "2026-02-28",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2602chart": {
+      "url": "https://img01.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2026/2/28/1772261998081762801.png",
+      "time": "2026-12-25T02:04:11.530517+00:00",
+      "status": 200,
+      "size": 325725,
+      "sha256": "081287c21dc2c2d8c3b0e0ea0d364001ebe35de046190875dad9af5f121e58db",
+      "filename": "ms2602chart.png",
+      "issued": "2026-02-28",
+      "role": "Attachment of ms2602 (parent issue date, not upload time)"
+    },
+    "ms2603": {
+      "url": "https://xny.mysteel.com/a/26033123/C2B53BFDCA949C34.html",
+      "time": "2026-12-25T01:58:54.643322+00:00",
+      "status": 200,
+      "size": 112479,
+      "sha256": "f2bdf7ab293b302b2319d1b473329b421d7afb97b4427e83f302b3fc2091fc85",
+      "filename": "ms2603.html",
+      "issued": "2026-03-31",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2603chart": {
+      "url": "https://img04.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2026/3/31/1774969771088536871.png",
+      "time": "2026-12-25T01:59:45.511575+00:00",
+      "status": 200,
+      "size": 333989,
+      "sha256": "aa2bf4daf8498f157d48d0d1070a8ad12ea5afb5e95ce357c755eecff792e7bf",
+      "filename": "ms2603chart.png",
+      "issued": "2026-03-31",
+      "role": "Attachment of ms2603 (parent issue date, not upload time)"
+    },
+    "ms2604": {
+      "url": "https://xny.mysteel.com/a/26050416/53A1E992288AAE13.html",
+      "time": "2026-12-25T01:58:51.684222+00:00",
+      "status": 200,
+      "size": 112190,
+      "sha256": "c9a1e0d8c28a7e061e1397b4a65072375fc2a6a14bead534ad4cbf056d23a4fc",
+      "filename": "ms2604.html",
+      "issued": "2026-05-04",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2604chart": {
+      "url": "https://img02.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2026/5/4/1777882639515438373.png",
+      "time": "2026-12-25T01:59:47.819445+00:00",
+      "status": 200,
+      "size": 336545,
+      "sha256": "b3e1a87c6ef30531f83ab047d221552c16dd1fc9cb7cb349a3da4ecd07ba55f9",
+      "filename": "ms2604chart.png",
+      "issued": "2026-05-04",
+      "role": "Attachment of ms2604 (parent issue date, not upload time)"
+    },
+    "ms2605": {
+      "url": "https://xny.mysteel.com/a/26060118/0BBDDB0EE5245DC8.html",
+      "time": "2026-12-25T01:58:48.761629+00:00",
+      "status": 200,
+      "size": 112332,
+      "sha256": "08123870d7bbc3b99e6127eabaaba6b38182a4d01ea9dbc1401713677cec6e8f",
+      "filename": "ms2605.html",
+      "issued": "2026-06-01",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2605chart": {
+      "url": "https://img06.mysteelcdn.com/wz/uploaded/watermark/img/mgr/2026/6/1/1780309795225554724.png",
+      "time": "2026-12-25T02:04:13.877370+00:00",
+      "status": 200,
+      "size": 345280,
+      "sha256": "1cc519bad48d376c50f3b3cdd6b37a9bc1af990096413950ac8e1adbfc241a0d",
+      "filename": "ms2605chart.png",
+      "issued": "2026-06-01",
+      "role": "Attachment of ms2605 (parent issue date, not upload time)"
+    },
+    "ms2606": {
+      "url": "https://xny.mysteel.com/a/26070118/E3AAFAFE04713D63.html",
+      "time": "2026-12-25T01:58:45.709951+00:00",
+      "status": 200,
+      "size": 113733,
+      "sha256": "a5ec8048207093ed0a4128d77a9f67f4aa504ecf18883d385a100930cf75b51f",
+      "filename": "ms2606.html",
+      "issued": "2026-07-01",
+      "role": "Mysteel monthly external-purchase survey. Issue date shown on article, not URL"
+    },
+    "ms2606chart": {
+      "url": "https://img04.mysteelcdn.com/wz/uploaded/steel/2026/07/01/9024317d3ace415f887748fbcf1d2ec4.png",
+      "time": "2026-12-25T01:59:43.108703+00:00",
+      "status": 200,
+      "size": 19755,
+      "sha256": "746210bdd9bee071e94c09a5836272507da696260e9231862452bf8222d1982d",
+      "filename": "ms2606chart.png",
+      "issued": "2026-07-01",
+      "role": "Attachment of ms2606 (parent issue date, not upload time)"
+    },
+    "smm2506": {
+      "url": "https://finance.sina.com.cn/roll/2025-07-13/doc-inffiefk8585354.shtml",
+      "time": "2026-12-25T02:01:54.465702+00:00",
+      "status": 200,
+      "size": 100828,
+      "sha256": "d6b2cd37a06b206a75c9d0606ff746e581406fc94f44929ccabda35719573b94",
+      "filename": "smm2506.html",
+      "issued": "2025-07-13",
+      "role": "Huaxi, monthly LCE level"
+    },
+    "smm2508": {
+      "url": "https://finance.sina.com.cn/roll/2025-09-27/doc-infrzcmt9080602.shtml",
+      "time": "2026-12-25T02:01:36.933374+00:00",
+      "status": 200,
+      "size": 119034,
+      "sha256": "5d08384c22a70f62647713ea97c8ae40c7669dac2d97fbb6f9f40c496ed6d623",
+      "filename": "smm2508.html",
+      "issued": "2025-09-27",
+      "role": "Huaxi, level and change. Page update Sep 28"
+    },
+    "smm2510": {
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/817243980295/index.phtml",
+      "time": "2026-12-25T02:01:57.151469+00:00",
+      "status": 200,
+      "size": 40036,
+      "sha256": "a51a5f170f03a8a8a3d8474099903cfef6a4af94bbadde99315b608e4e9c63ab",
+      "filename": "smm2510.html",
+      "issued": "2025-11-23",
+      "role": "Huaxi, level and change. GBK"
+    },
+    "zt2603": {
+      "url": "https://finance.sina.com.cn/wm/2026-04-29/doc-inhwesks7902979.shtml",
+      "time": "2026-12-25T01:56:17.182213+00:00",
+      "status": 200,
+      "size": 118651,
+      "sha256": "8d366be108af2495eb18917f9837e80480873efd0abb71334308867b839925ec",
+      "filename": "zt2603.html",
+      "issued": "2026-04-29",
+      "role": "Zijin Tianfeng via Sina, two distinct samples"
+    },
+    "zt2604": {
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-05-25/doc-inhzchzn9608854.shtml",
+      "time": "2026-12-25T01:56:20.056282+00:00",
+      "status": 200,
+      "size": 121892,
+      "sha256": "ecbccf1eef36426606f52156dbfd6abd704ddcbd688b40de23cdffcd8e3cc5ab",
+      "filename": "zt2604.html",
+      "issued": "2026-05-25",
+      "role": "Zijin Tianfeng via Sina, two distinct samples"
+    },
+    "zt2605": {
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-06-30/detail-inifesxs1565543.d.html?cid=76576&node_id=76576&vt=4",
+      "time": "2026-12-25T01:56:22.992035+00:00",
+      "status": 200,
+      "size": 64098,
+      "sha256": "187bad6b86b425eeeaf711c5785a196d3e47b6a99408c31a927a30254fccc4a4",
+      "filename": "zt2605.html",
+      "issued": "2026-06-30",
+      "role": "Zijin Tianfeng via Sina, transit sign flag"
+    },
+    "zt2606": {
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-07-14/detail-inihuhka8535234.d.html?wm=3049_0015",
+      "time": "2026-12-25T01:56:26.094623+00:00",
+      "status": 200,
+      "size": 64370,
+      "sha256": "a291745a8ff6cf0781d4e1f139585b7858c2a6a532a7f9c91eefee645f356025",
+      "filename": "zt2606.html",
+      "issued": "2026-07-14",
+      "role": "新能源萱言 via Sina citing Mysteel and SMM. Unbridged market commentary"
+    },
+    "hc2505": {
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202506/02/pDfjRIeHnyY0jEtk.pdf",
+      "time": "2026-12-25T01:07:55.285459+00:00",
+      "status": 200,
+      "size": 1883488,
+      "sha256": "25c026707bc41cc0f43acc3ff725e70ca2dfaf13fe352fe1b2f8f77e974f0197",
+      "filename": "hc2505.pdf",
+      "issued": "2025-05-30",
+      "role": "p5 plant month end. Reused 291 source"
+    }
+  },
+  "context": {
+    "ms2503": {
+      "url": "https://xny.m.mysteel.com/a/25040314/F0944DC9FFEAF3CD_abc.html",
+      "time": "2026-12-25T02:00:15.836433+00:00",
+      "status": 200,
+      "size": 38085,
+      "sha256": "d8868c0c60c87a7944f285ec8378441f6a5d6c3db12fd02e8c375a7dbe5d328b",
+      "filename": "ms2503.html",
+      "issued": "2025-04-03",
+      "role": "March 2025 different coverage, no split, excluded"
+    },
+    "ms2601b": {
+      "url": "https://xny.mysteel.com/a/26021318/E22AE55F8668B2AD.html",
+      "time": "2026-12-25T01:58:07.048281+00:00",
+      "status": 200,
+      "size": 115501,
+      "sha256": "23aa2f774a4f5062ee8792ee5e2ae365224111242dedb678bb1480d9c1fae0bc",
+      "filename": "ms2601b.html",
+      "issued": "2026-02-13",
+      "role": "Procurement, terms and tolling context"
+    },
+    "ms2606balance": {
+      "url": "https://img02.mysteelcdn.com/wz/uploaded/steel/2026/06/30/f962fdda59ed4619af38e7d4c5410dad.png",
+      "time": "2026-12-25T02:01:16.615011+00:00",
+      "status": 200,
+      "size": 139210,
+      "sha256": "90635987d0158a7e74aa819379dc4394562337f493995c34b54e54f9d23386e0",
+      "filename": "ms2606balance.png",
+      "issued": "2026-06-30",
+      "role": "H1 summary table differs from text, not used as an observation"
+    },
+    "ms2606user": {
+      "url": "https://xny.mysteel.com/a/26063014/0A022C8CD1BA99A2.html",
+      "time": "2026-12-25T01:58:11.903059+00:00",
+      "status": 200,
+      "size": 120500,
+      "sha256": "a4641c266f6e5fd9ecde6e6c9cd6c85a36998caa6ad0b4e7581237ea884726ec",
+      "filename": "ms2606user.html",
+      "issued": "2026-06-30",
+      "role": "Raw sourcing and hydroxide context. H1 includes a June import forecast, not actuals"
+    },
+    "msindex": {
+      "url": "https://xny.mysteel.com/article/pa22178aaaaaa1.html",
+      "time": "2026-12-25T01:58:33.759784+00:00",
+      "status": 200,
+      "size": 106079,
+      "sha256": "c3063a6094a21d6caafbb51df92bb4522666d52ac6ca8e418011ac690eb2df0c",
+      "filename": "msindex.html",
+      "issued": "",
+      "role": "Retrieval-date survey archive, time-varying"
+    }
+  },
+  "unused": {
+    "hc2511": {
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202511/08/dbGdc80yZefXuKAo.pdf",
+      "time": "2026-12-25T01:56:47.442868+00:00",
+      "status": 200,
+      "size": 2051945,
+      "sha256": "5aace5d510ed460512069beef544022ef0d1d3293e1594a01c1ce249b6a0a88f",
+      "filename": "hc2511.pdf",
+      "issued": "2025-10-31",
+      "role": "Monthly review, no usable new split"
+    },
+    "hc2603": {
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202603/01/62smwZdSYolr53EV.pdf",
+      "time": "2026-12-25T01:56:56.074833+00:00",
+      "status": 200,
+      "size": 802702,
+      "sha256": "e99b46e553d4b67e745290643a7bab06f884748432d9273e466a065032a6af42",
+      "filename": "hc2603.pdf",
+      "issued": "2026-02-27",
+      "role": "Briefing, no usable new split"
+    },
+    "ms2601": {
+      "url": "https://xny.mysteel.com/a/26013017/43E59BCAD92F6085.html",
+      "time": "2026-12-25T01:58:05.000305+00:00",
+      "status": 200,
+      "size": 124320,
+      "sha256": "f0e66ded3732fbefef115bf1beae9b09e64b5fc3f0e7b7fdbc382fd371a3b381",
+      "filename": "ms2601.html",
+      "issued": "2026-02-02",
+      "role": "News replay of January release"
+    },
+    "mslist": {
+      "url": "https://li.mysteel.com/",
+      "time": "2026-12-25T01:58:09.484301+00:00",
+      "status": 200,
+      "size": 358466,
+      "sha256": "33e1fafbca089d2d19dd61898a2c4c322c76084fa3150df9a0689aacdeb1797d",
+      "filename": "mslist.html",
+      "issued": "",
+      "role": "Lithium channel index only"
+    }
+  }
+}

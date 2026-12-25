@@ -1,0 +1,559 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/sc_switch.py": "356e61584aeaf0f577bb9f239c4f7d1048355db93740cd59136d367ef8bac526",
+    "references/lc_evidence_sc_switch_20261225.json": "cc4d610f104672a4bc973080640537d9fa8f2e854166c3a4f6fb67ed5ff03dc2",
+    "docs/validation/lc_evidence_sc_lines_20261225.json": "b93fcdeba7b45b9f3cb4e008f2e6627dccf67e623da2a4f391f380b538414f1b",
+    "references/lc_evidence_sc_lines_20261225.json": "9ebb1dcb6f13ee9c68c1e8c239eab11e28e7b74f9c929333a654b16a91e84c39",
+    "docs/validation/lc_evidence_plant_actuals_20261223.json": "a64198d611badc1c8f10e0b43a63b9aa9ef9b07d677753f52fdba9d081fde6fb",
+    "docs/validation/lc_evidence_sc_feed_20261225.json": "b146d4f30420e6e16af6a8e1b0a2b3d9b3e6d7fab94b803ec967e69f9b8863bb",
+    "docs/validation/lc_evidence_sc_denominator_20261225.json": "97b12e5f7132c1544d851e4bcc8a045882c22eb949a45bf42fdb29cc697869ef",
+    "references/lc_evidence_sc_denominator_20261225.json": "2c3b86f9a8e694fac8d23a1a002ce2727a9f774d69dd5d73f3c4f5dc538957e1"
+  },
+  "plan": {
+    "windows": {
+      "route": [
+        "2025-08",
+        "2026-05"
+      ],
+      "shift": [
+        "2025-09",
+        "2026-06"
+      ],
+      "early": [
+        "2025-08",
+        "2025-12"
+      ],
+      "late": [
+        "2026-01",
+        "2026-05"
+      ]
+    },
+    "unit": "physical tonnes per product, t/month summed over paired months",
+    "points": [
+      0.12,
+      0.5
+    ],
+    "tonne": 0.5,
+    "pp": 0.5,
+    "targets": [
+      0.5,
+      1.0
+    ],
+    "production": "Smelting and causticizing separately. Optional common total at printed precision.",
+    "capacity": "SC carbonate residual and hydroxide smelting capacity, no effective utilization identity.",
+    "sensitivity": "Illustrative min/max design ratios of three examples only. No national estimate.",
+    "site": "Meishan 2024 vs 2025 Aug-Dec only. Two lines assigned once, idle allowed. Common survey inclusion conditional.",
+    "fit": false
+  },
+  "scope": {
+    "months": {
+      "EA20261107": 34,
+      "EA20261128": 34,
+      "EA20261221": 35
+    },
+    "max_abs_sum_t": 0.43017948045576304,
+    "matched": 25,
+    "max_abs_chart_table_t": 0.2748368902648508,
+    "common_max_abs_t": {
+      "EA20261107": {
+        "smelt": 0.0,
+        "caustic": 0.0,
+        "total": 0.0
+      },
+      "EA20261221": {
+        "smelt": 2.9103830456733704e-11,
+        "caustic": 4.547473508864641e-12,
+        "total": 0.0
+      }
+    },
+    "articles": [
+      {
+        "source": "smmyear",
+        "months": 12,
+        "overlap": false
+      },
+      {
+        "source": "smmscope",
+        "months": 12,
+        "overlap": false
+      },
+      {
+        "source": "smm26",
+        "months": 6,
+        "overlap": true
+      }
+    ],
+    "first_half_2026_smelt_chart_growth": 0.1736948123925155
+  },
+  "ratios": {
+    "yongshan": 0.85,
+    "tianqi": 0.8666666666666667,
+    "meishan": 0.8833333333333333
+  },
+  "site": {
+    "old_h_min_t": 19950.0,
+    "new_c_min_t": 21991.666666666664,
+    "matched_forward_min_c_t": 17530.83333333333,
+    "oh_decline_min_t": 19846.226415094334,
+    "conditional_on_survey": true
+  },
+  "cases": [
+    {
+      "pt": 0.12,
+      "direct_conflicts": [
+        "2024-02",
+        "2024-03",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12"
+      ],
+      "joint_conflicts": [
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12"
+      ],
+      "windows": {
+        "route": {
+          "n": 10,
+          "balance_growth": 0.06166676121858505,
+          "smelt_chart_growth": 0.00059309550983766,
+          "caustic_chart_growth": 0.8325631734281902,
+          "smelt_direct": [
+            -0.008730690435272415,
+            0.010004606352846501
+          ],
+          "smelt_common": [
+            -0.0008529620760989731,
+            0.002038921095851798
+          ],
+          "caustic_delta_over_total": [
+            0.9694045592799359,
+            1.012833541169328
+          ],
+          "smelt_up": 6,
+          "capacity_oh_up": 7,
+          "capacity_oh_down": 3,
+          "capacity_oh_growth": [
+            -0.004027748899990358,
+            0.00952317641001832
+          ],
+          "exposure_only_net_c_share": [
+            -3.365206892783218,
+            4.365206892783219
+          ],
+          "ratio_only_net_c_share": [
+            -2.276153045163901,
+            2.2699886533484745
+          ],
+          "site_and_aggregate_witness_pairs": 10,
+          "full_witness_max_old_h_share": 0.7311205899893243,
+          "zero_other_oh_net_share": [
+            -0.1065540417901619,
+            0.09445787671838145
+          ],
+          "required_other_oh_over_old": {
+            "0.5": [
+              0.18565984254487433,
+              0.26272562458580073
+            ],
+            "1.0": [
+              0.4145631202642488,
+              0.5551437590360928
+            ]
+          },
+          "site_forward_over_increment_floor": 0.0695703377920162
+        },
+        "shift": {
+          "n": 10,
+          "balance_growth": 0.12445368194091033,
+          "smelt_chart_growth": 0.06292943482653568,
+          "caustic_chart_growth": 0.8583636121384088,
+          "smelt_direct": [
+            0.05301297483946721,
+            0.07294215671602577
+          ],
+          "smelt_common": [
+            0.061390875268793055,
+            0.06446703613334237
+          ],
+          "caustic_delta_over_total": [
+            0.5225717498761343,
+            0.5443902855107816
+          ],
+          "smelt_up": 7,
+          "capacity_oh_up": 7,
+          "capacity_oh_down": 3,
+          "capacity_oh_growth": [
+            0.012583316874801742,
+            0.026403848987609058
+          ],
+          "exposure_only_net_c_share": [
+            -3.588872548254034,
+            4.5888725482540345
+          ],
+          "ratio_only_net_c_share": [
+            -2.3640359848833583,
+            2.319038423523858
+          ],
+          "site_and_aggregate_witness_pairs": 10,
+          "full_witness_max_old_h_share": 0.7311205899893243,
+          "zero_other_oh_net_share": [
+            -0.14772796729633342,
+            0.059430865760709835
+          ],
+          "required_other_oh_over_old": {
+            "0.5": [
+              0.19742939597099807,
+              0.27539211578938505
+            ],
+            "1.0": [
+              0.42149116134170406,
+              0.5635960688656709
+            ]
+          }
+        },
+        "early": {
+          "n": 5,
+          "balance_growth": -0.05335651699567012,
+          "smelt_chart_growth": -0.12554470506553916,
+          "caustic_chart_growth": 0.9710019010277433,
+          "smelt_direct": [
+            -0.13335973845036708,
+            -0.11766395840559463
+          ],
+          "smelt_common": [
+            -0.12675777907899888,
+            -0.12433505842478454
+          ],
+          "caustic_delta_over_total": [
+            -1.2208497322196912,
+            -1.1753386106777726
+          ],
+          "smelt_up": 1,
+          "capacity_oh_up": 2,
+          "capacity_oh_down": 3,
+          "capacity_oh_growth": [
+            -0.03962522610635799,
+            -0.026464557744540484
+          ],
+          "exposure_only_net_c_share": [
+            -2.5557548055702837,
+            3.5557548055702837
+          ],
+          "ratio_only_net_c_share": [
+            -1.8868062309695561,
+            1.9511082247447114
+          ],
+          "site_and_aggregate_witness_pairs": 5,
+          "full_witness_max_old_h_share": 0.7311205899893243,
+          "zero_other_oh_net_share": [
+            -0.021844857162471566,
+            0.14802235438164343
+          ],
+          "required_other_oh_over_old": {
+            "0.5": [
+              0.18747329640949384,
+              0.2646272447960494
+            ],
+            "1.0": [
+              0.4537875051998552,
+              0.594934733611149
+            ]
+          },
+          "site_forward_over_increment_floor": 0.12180479278196976,
+          "other_sites_h_over_old_floor": 0.03728804369831695
+        },
+        "late": {
+          "n": 5,
+          "balance_growth": 0.2049256900212315,
+          "smelt_chart_growth": 0.16060758955838206,
+          "caustic_chart_growth": 0.695543844949617,
+          "smelt_direct": [
+            0.14919301582270106,
+            0.17214405852043657
+          ],
+          "smelt_common": [
+            0.15883933338240697,
+            0.16238193325279116
+          ],
+          "caustic_delta_over_total": [
+            0.2739976823304411,
+            0.28837627553973944
+          ],
+          "smelt_up": 5,
+          "capacity_oh_up": 5,
+          "capacity_oh_down": 0,
+          "capacity_oh_growth": [
+            0.03237713652444474,
+            0.046332775417363914
+          ],
+          "exposure_only_net_c_share": [
+            -4.52159397840463,
+            5.52159397840463
+          ],
+          "ratio_only_net_c_share": [
+            -2.832375747995405,
+            2.7255427439734956
+          ],
+          "site_and_aggregate_witness_pairs": 5,
+          "full_witness_max_old_h_share": 0.571138247144818,
+          "zero_other_oh_net_share": [
+            -0.22756998415959953,
+            0.01793541022981448
+          ],
+          "required_other_oh_over_old": {
+            "0.5": [
+              0.1838052566206736,
+              0.2607805763895765
+            ],
+            "1.0": [
+              0.37444906299141234,
+              0.514444063636299
+            ]
+          }
+        }
+      }
+    },
+    {
+      "pt": 0.5,
+      "direct_conflicts": [
+        "2024-02",
+        "2024-03",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12"
+      ],
+      "joint_conflicts": [
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12"
+      ],
+      "windows": {
+        "route": {
+          "n": 10,
+          "balance_growth": 0.06166676121858505,
+          "smelt_chart_growth": 0.00059309550983766,
+          "caustic_chart_growth": 0.8325631734281902,
+          "smelt_direct": [
+            -0.03769100494675326,
+            0.04040074418234463
+          ],
+          "smelt_common": [
+            -0.005286204424833518,
+            0.0065048197946053765
+          ],
+          "caustic_delta_over_total": [
+            0.9026078680686836,
+            1.0797122166594533
+          ],
+          "smelt_up": 6,
+          "capacity_oh_up": 5,
+          "capacity_oh_down": 2,
+          "capacity_oh_growth": [
+            -0.025113564966945168,
+            0.03135919886990779
+          ],
+          "exposure_only_net_c_share": [
+            -4.2304997506451505,
+            5.2304997506451505
+          ],
+          "ratio_only_net_c_share": [
+            -2.8153713418452866,
+            2.8078269451921085
+          ],
+          "site_and_aggregate_witness_pairs": 10,
+          "full_witness_max_old_h_share": 0.8239977778398653,
+          "zero_other_oh_net_share": [
+            -0.18861345107395924,
+            0.17380935198093028
+          ],
+          "required_other_oh_over_old": {
+            "0.5": [
+              0.12072768185301097,
+              0.33035196718667903
+            ],
+            "1.0": [
+              0.3057846149474768,
+              0.6685604217779604
+            ]
+          },
+          "site_forward_over_increment_floor": 0.060804771378662685
+        },
+        "shift": {
+          "n": 10,
+          "balance_growth": 0.12445368194091033,
+          "smelt_chart_growth": 0.06292943482653568,
+          "caustic_chart_growth": 0.8583636121384088,
+          "smelt_direct": [
+            0.02223037678002826,
+            0.10530034464769122
+          ],
+          "smelt_common": [
+            0.056675681366724406,
+            0.06921806433746625
+          ],
+          "caustic_delta_over_total": [
+            0.4885636981641176,
+            0.5784195756625876
+          ],
+          "smelt_up": 7,
+          "capacity_oh_up": 5,
+          "capacity_oh_down": 1,
+          "capacity_oh_growth": [
+            -0.008917765104605402,
+            0.04867881901505511
+          ],
+          "exposure_only_net_c_share": [
+            -4.541770129730511,
+            5.541770129730511
+          ],
+          "ratio_only_net_c_share": [
+            -2.9458450469144464,
+            2.890360959774113
+          ],
+          "site_and_aggregate_witness_pairs": 10,
+          "full_witness_max_old_h_share": 0.8239977778398653,
+          "zero_other_oh_net_share": [
+            -0.2427475575016815,
+            0.1338731223583847
+          ],
+          "required_other_oh_over_old": {
+            "0.5": [
+              0.1316391965249939,
+              0.34394244109729843
+            ],
+            "1.0": [
+              0.3114118444291032,
+              0.6784217494540519
+            ]
+          }
+        },
+        "early": {
+          "n": 5,
+          "balance_growth": -0.05335651699567012,
+          "smelt_chart_growth": -0.12554470506553916,
+          "caustic_chart_growth": 0.9710019010277433,
+          "smelt_direct": [
+            -0.1576830359745287,
+            -0.09226519140837208
+          ],
+          "smelt_common": [
+            -0.13047323763468865,
+            -0.12059513763421514
+          ],
+          "caustic_delta_over_total": [
+            -1.2905292729557263,
+            -1.1057480604152197
+          ],
+          "smelt_up": 1,
+          "capacity_oh_up": 2,
+          "capacity_oh_down": 2,
+          "capacity_oh_growth": [
+            -0.06010772703651657,
+            -0.005261565690407255
+          ],
+          "exposure_only_net_c_share": [
+            -3.1183276156585022,
+            4.118327615658503
+          ],
+          "ratio_only_net_c_share": [
+            -2.258566026197363,
+            2.334706192742932
+          ],
+          "site_and_aggregate_witness_pairs": 5,
+          "full_witness_max_old_h_share": 0.8239977778398653,
+          "zero_other_oh_net_share": [
+            -0.07373326555629056,
+            0.22314038481551993
+          ],
+          "required_other_oh_over_old": {
+            "0.5": [
+              0.12323471616683879,
+              0.3315109444666202
+            ],
+            "1.0": [
+              0.3457928456447039,
+              0.7074991408981575
+            ]
+          },
+          "site_forward_over_increment_floor": 0.10815574965198523,
+          "other_sites_h_over_old_floor": 0.0160019331006116
+        },
+        "late": {
+          "n": 5,
+          "balance_growth": 0.2049256900212315,
+          "smelt_chart_growth": 0.16060758955838206,
+          "caustic_chart_growth": 0.695543844949617,
+          "smelt_direct": [
+            0.11382944635449577,
+            0.2095029464746403
+          ],
+          "smelt_common": [
+            0.15341121484842835,
+            0.16785542856642333
+          ],
+          "caustic_delta_over_total": [
+            0.2514207604926207,
+            0.31096255568712994
+          ],
+          "smelt_up": 5,
+          "capacity_oh_up": 3,
+          "capacity_oh_down": 0,
+          "capacity_oh_growth": [
+            0.010665842036461592,
+            0.06882547763331015
+          ],
+          "exposure_only_net_c_share": [
+            -5.955466613549046,
+            6.955466613549046
+          ],
+          "ratio_only_net_c_share": [
+            -3.67897031934794,
+            3.5416320770180243
+          ],
+          "site_and_aggregate_witness_pairs": 5,
+          "full_witness_max_old_h_share": 0.662378122992293,
+          "zero_other_oh_net_share": [
+            -0.36679136705331394,
+            0.09729745757574253
+          ],
+          "required_other_oh_over_old": {
+            "0.5": [
+              0.11816439141309032,
+              0.3291662309965131
+            ],
+            "1.0": [
+              0.2648786270642294,
+              0.6287226706342259
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "local_sha256": {
+    "bars.csv": "33f3253f30b963eab34cd001087b0415e80d56e5b3b07309a6160cfda11e2e74",
+    "checks.csv": "a67b89aa579b186a837db73e162b1c542ded36fe852684e74ba212f4ec306f42"
+  }
+}
