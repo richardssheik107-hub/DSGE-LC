@@ -1,0 +1,32 @@
+{
+  "labels": [
+    "ore",
+    "both"
+  ],
+  "times": [
+    59,
+    71,
+    83,
+    95
+  ],
+  "months": 360,
+  "first": [
+    16,
+    120,
+    202612250001
+  ],
+  "long": [
+    32,
+    240,
+    202612250002
+  ],
+  "independent": [
+    16,
+    240,
+    202612250310
+  ],
+  "fit": "One replacement projection per failed supply case using all original 6144 synthetic rows plus the four last training year-ends for all 64 synthetic histories. Add two copies per row with centered opening bonds multiplied by +sqrt(360/(t+1)) and -sqrt(360/(t+1)). No change in stocks, original 442 basis, prices or shocks as inputs. No residual or state from audit or validation in training.",
+  "checks": "Re-check every original validation state for numerical regression, then run the two original tapes and independent third tape from the anchor using the same rule at both dates. No replacement of economic results, failed rows retained.",
+  "raw": 1e-8,
+  "cash": 1e-12
+}

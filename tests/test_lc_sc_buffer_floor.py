@@ -7,10 +7,9 @@ from fractions import Fraction as F
 from pathlib import Path
 import sys
 import unittest
-import warnings
 
 import numpy as np
-from scipy.optimize import OptimizeWarning, linprog
+from scipy.optimize import linprog
 
 from scripts.lc_evidence import sc_buffer_floor as s
 from scripts.lc_evidence.record import months, read, require, rows
@@ -44,13 +43,11 @@ def monthly_lp(paths, goal='stock', theta=1., alpha=0., cap=None):
                (0, None if cap is None else float(cap)/SCALE)]
     cost = np.zeros(cols)
     cost[{'theta': -3, 'alpha': -2, 'stock': -1}[goal]] = -1 if goal == 'alpha' else 1
-    # SciPy forwards the thread limit to HiGHS but emits a warning for the passthrough option.
-    with warnings.catch_warnings():
-        warnings.filterwarnings('ignore', message=r'Unrecognized options detected: .*threads.*',
-                                category=OptimizeWarning)
-        result = linprog(cost, A_ub=le, b_ub=np.zeros(2*count), A_eq=eq, b_eq=eq_b, bounds=bounds,
-                         method='highs-ds', options=dict(threads=1, primal_feasibility_tolerance=1.e-9,
-                                                         dual_feasibility_tolerance=1.e-9))
+    # Reuse the process-wide HiGHS scheduler. Overriding its thread count
+    # after another LP initialized it can return status 4 before any solve.
+    result = linprog(cost, A_ub=le, b_ub=np.zeros(2*count), A_eq=eq, b_eq=eq_b, bounds=bounds,
+                     method='highs-ds', options=dict(primal_feasibility_tolerance=1.e-9,
+                                                     dual_feasibility_tolerance=1.e-9))
     if result.status == 2:
         return None
     require(result.success and np.max(np.abs(eq@result.x-eq_b)) < 1.e-8
@@ -67,6 +64,12 @@ def in_band(x, band, tol=EPS):
 
 
 class Flows(unittest.TestCase):
+    def test_after_another_solver_client(self):
+        prior = linprog([1.], bounds=(1., 2.))
+        self.assertTrue(prior.success)
+        self.assertIsNone(monthly_lp([[(5, 4, 1), (3, 20, 1)]]))
+        near(monthly_lp([[(1, 2, 1), (2, 1, 1)]]), 1)
+
     def test_no_borrowing(self):
         path = [(5, 4, 1), (3, 20, 1)]
         self.assertIsNone(s.floor_stock(s.segments(path), F(1), F(0)))

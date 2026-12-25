@@ -1,0 +1,102 @@
+{
+  "labels": [
+    "ore",
+    "both"
+  ],
+  "designs": {
+    "first": [
+      16,
+      120,
+      202612250001
+    ],
+    "long": [
+      32,
+      240,
+      202612250002
+    ],
+    "independent": [
+      16,
+      240,
+      202612250310
+    ]
+  },
+  "starts": {
+    "first": [
+      20,
+      42,
+      64,
+      86
+    ],
+    "long": [
+      20,
+      42,
+      64,
+      86,
+      108,
+      130,
+      152,
+      174,
+      196
+    ],
+    "independent": [
+      20,
+      42,
+      64,
+      86,
+      108,
+      130,
+      152,
+      174,
+      196
+    ]
+  },
+  "versions": [
+    "original",
+    "revised",
+    "independent"
+  ],
+  "windows": [
+    352,
+    352,
+    144
+  ],
+  "levels": 22,
+  "views": [
+    "primary_monthly",
+    "primary_daily",
+    "primary_load",
+    "sc_monthly",
+    "sc_daily",
+    "sc_load"
+  ],
+  "stock": [
+    0.5,
+    0,
+    1
+  ],
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10
+  ],
+  "columns": [
+    "pq",
+    "pi",
+    "partial_ib_pq",
+    "lag_qi",
+    "sd_p",
+    "sd_q",
+    "sd_i",
+    "sd_b"
+  ],
+  "distance": 1e-8,
+  "history": "#299 644 common historical vectors for each of six views. All 18 view/stock pairings, fixed sample SD, same means, controls and calendar. Four individual correlation bounds and their common convex hull, four SD bounds, all eight marginal bounds, and a common positive SD multiplier. No independent support test without sharing the same historical vector weights across the four correlations.",
+  "paired": "Compare old vs re-simulated revised forecasts only on identical first and long shocks and starting states; match label, design, start and path. Compute per-coordinate maximum absolute differences and signed median changes and count both directions of every pass change. Validate the old inputs and all 18 benchmark reports per label. No concatenation of the separate independent seed with either paired sample.",
+  "routes": "#307 primary and SC monthly load SD vs free wide, #311 relative load SD vs wide linked and wide independent. Report both full and most permissive leave-one envelopes. Gross SC output vs mica plus salt, opposite iff product of growth rates strictly negative. Check monthly and daily #312 historical bounds and #312 original long synchrony. Count monthly sign changes on matched dates.",
+  "scope": "Numerical projection sensitivity. Validate ancestry via sc_tail_read.verify and read sc_paired histories with audit and block digests. No use of an unfinished tail certificate, no new model, no change in shock or parameter. Keep each full-history failure, each 22-level window flag, and all failures outside windows. A paired or independent window is not an independent statistical trial or a blind forecast."
+}

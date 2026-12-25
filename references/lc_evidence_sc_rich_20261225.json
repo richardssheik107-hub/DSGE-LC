@@ -1,0 +1,47 @@
+{
+  "label": "separate",
+  "s": 4,
+  "tapes": {
+    "replay": [
+      32,
+      360,
+      202612250306
+    ],
+    "holdout": [
+      16,
+      360,
+      202612250317
+    ]
+  },
+  "rows": [
+    5632,
+    256,
+    256,
+    512
+  ],
+  "columns": [
+    442,
+    84,
+    120
+  ],
+  "times": [
+    59,
+    71,
+    83,
+    95
+  ],
+  "powers": [
+    6,
+    7
+  ],
+  "directions": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "raw": 1e-8,
+  "cash": 1e-12,
+  "policy": "One exploratory projection from the original series, synthetic rows only. Same 6144 states as 285 plus 512 states using the symmetric spread design of 310. Append complete basis degrees six and seven restricted to the first four original control directions. No validation residual or trajectory used in training. No change to parameters or the expansion through order six under the risk scaling convention.",
+  "test": "All paths from the original anchor. Retain failures on original 306 tape and newly reserved independent tape. 16 conditional outcomes per point. Compare old and new states only at the initial date. Not a replacement for the 293 pressure test."
+}
