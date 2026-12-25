@@ -4,6 +4,12 @@
 
 [研究目录](docs/README.md) · [方程规范](docs/06_equation_chain.md) · [数据说明](data/README.md) · [复算指南](scripts/README.md) · [组会材料](reports/README.md) · [变更记录](CHANGELOG.md)
 
+## 数据归档
+
+[按研究用途查找数据](data/catalog/README.md) · [逐月覆盖与缺口](data/catalog/month_coverage.csv) · [仓库表清单](data/catalog/listed_files.csv) · [本地授权表指纹](data/catalog/private_tables.csv)
+
+2026 年 12 月 25 日已对照旧库、216 价格与钢联调查。钢联排产与调研实产延至 11 月，价格、原生产量、厂库和升贴水的原口径联合样本仍截至 6 月。
+
 ## 当前进展
 
 **2026 年 12 月 25 日**　[最新实验取舍](docs/314_lc_sc_decision.md)保留扩大训练范围、调库系数 4、交叉项为零的政策作数值对照。加工和调货成本的调整未解决工艺过度同步、库存与期现价差关系偏强的问题。暂不冻结经济主模型，不开展正式参数估计。
