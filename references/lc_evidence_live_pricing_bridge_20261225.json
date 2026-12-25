@@ -1,0 +1,29 @@
+{
+  "id": 450,
+  "parents": [
+    436,
+    437,
+    440,
+    441,
+    442,
+    445,
+    449
+  ],
+  "known": "Provisional #449 says the last quote strictly before a monthly release has much less remaining price error than a month-old quote. This is a shorter lead; not evidence of structural success. #440/#442 already revealed weak early performance on output and basis/stock corrections. No conditional bridge outcomes yet computed.",
+  "question": "What can fixed model histories contribute AFTER giving everyone the same price update? Does a traded revision carry useful evidence for an execution surprise, inventory change and new basis, beyond the published plan and the contract itself?",
+  "hypotheses": "Freeze all 14 verified layer samples in #445, all children and probabilities. Keep the two signal weights on parents as in #437 and #445. Use market surprises x=p-bprev, y=q-g, du, basis, using #438 full-month log conventions. Within each parent calculate the covariance with the price surprise, average across all parents under those weights (NO between-date or between-parent covariance). Use ratios of conditional covariances to the corresponding integrated price variance. Apply to signals as best linear projection coefficients implied by this conditional law, not estimated regressions. Interpret as a transport check on the structural link, not an equilibrium using partial news.",
+  "bridge": "z is the nominal log change in the target-maturity contract as of B relative to the previous month quote or the change on the following-maturity contract in the same interval. No access to current CPI for z. Baseline nowcast (bprev+z,g,0,0); leave first price unchanged in ALL comparisons. First use original quantity plan correction E[y], then E[y]+Kq*(z-E[x]), then also model stock and basis conditional forecasts plus analogous corrections. Include separate stock-only and basis-only replacements holding quantity at plan. Retain static three-variable predictions without covariance projection. Compare remaining joint error and the three non-price components against their own zero/notice competitors. As a deliberately favorable diagnostic rerun using the entire realized x instead of z only for the three non-price predictions. This uses future spot information and is NOT predictive. No priors or tolerances altered, no empirical slope or outcome-based shrinkage.",
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "markets": [
+    "spot_close",
+    "spot_settle",
+    "wind_close",
+    "wind_settle"
+  ],
+  "scope": "22 strict, 13 prior, 9 later and 15 quality screens. For any quotation use #449 intersection of two admissible legs, only omit dates where inputs are not valid. Report counts including omitted dates, never form growth across dates. Primary original source/close. Leave-one-calendar-level exercise (both adjacent differences removed together). All historical and exploratory only. Private calendar rows, publish aggregated changes and no date or endpoint values, no precision for narrow contrasts."
+}

@@ -1,0 +1,52 @@
+{
+  "id": 472,
+  "parents": [
+    459,
+    463,
+    464,
+    465,
+    468,
+    469
+  ],
+  "known": "At registration #469 passed on A: only the kernel and union on all layers under freely bracketed SMM levels supplied paired examples; the saved examples failed only SMM coverage. In a private diagnostic before registration, the necessary SMM coverage direction had positive maximum near vanishing shrinkage on the first 30 grid points for both groups, negative quadratic upper screen at full scale. The initial linear direction therefore cannot exclude the entire problem. No alternative seven-target witness or interpolated coverage interval results were examined. Retrospective bounded support, no selection or estimation.",
+  "inputs": {
+    "live_dual_custody": "cd9dfabc60b56d543d2c11a0e92278df6885cfbd6bea98d6f1d97019eae0d73a",
+    "live_joint_inventory": "fbfeb0a395d13c6bf7c443a694150346d46313d108caade9add1ec482aef68fc"
+  },
+  "sample": "#469 paired 12 changes with common freely moving weekly endpoints; two unresolved groups kernel (14) and combined (42), including boundary-affected layers. Only fraction lambda from 0 to 29/256 because the rest of these two domains has already been excluded by #469. No change to prices, production data, quotas, model equations, branches or prior. Keep all earlier negative results, especially the two fixed clocks and dynamic continuation.",
+  "groups": [
+    "kernel",
+    "combined"
+  ],
+  "mapping": [
+    "steel_full",
+    "common"
+  ],
+  "targets": [
+    "steel_stock",
+    "smm_stock",
+    "steel_cover",
+    "smm_cover",
+    "steel_quantity",
+    "primary_quantity",
+    "basis"
+  ],
+  "test": "Strict paired reduction of each #469 objective at one set of shared monthly levels, one fraction, a common convex mixture across all targets and dates, one attenuation 0<alpha<=1. Both baseline and forecast for cover use the same plan-plus-scaled-output. Normalize by #459 last-label unupdated SSE and also check direct losses using chosen observations' own scale. Each witness requires both improvements above 1e-8.",
+  "exclusion": "Necessary basis direction b dot B>=0 gives the #468 clipped simplex. On these vertices bound the SMM coverage direction U dot (u - q_total + plan) + alpha (U dot Y - ||U||^2/2), where Y is the output surprise. For each vertex give it the best shared week-to-month endpoints. Pair the vertices to bound the quadratic. Use positive combinations, both alpha endpoints and a rigorous curvature and bilinear interpolation remainder over each 1/256 interval. Systematic scale floors 0 (limit only), powers of 1/2 to 1/256, and 1. Can additionally combine other necessary inequalities or subdivide if needed. Negative upper bounds only, never infer from solver failure.",
+  "scale_floors": [
+    0,
+    0.00390625,
+    0.0078125,
+    0.015625,
+    0.03125,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1
+  ],
+  "witness": "At the 30 grid points test the endpoint assignment maximizing the SMM coverage direction on the clipped simplex. Try mixing toward a positive-basis vertex and/or find a uniform first-order gain LP. Additional search of real shared endpoint vertices and admissible weights allowed if needed. Use a common scale from 1 down to 2^-26 in descending powers of 2 and/or an analytic positive interval. Directly validate all seven original unscaled losses for each reported example. If possible verify entire subintervals by reusing an identical witness and a uniform interpolation bound. Label any remaining cases undetermined. This is a feasibility diagnostic, no optimization of the economic model or practical fit.",
+  "guardrails": "Compare saved #469 witness counts and all moving quantities on A and B. Recheck independently from raw signed curves and calendar tables including costs of shrinkage and any limiting intervals. Publish group counts, broad prespecified bounds and status only; do not publish witness weights, endpoint choices, month data or exact fitted coefficients.",
+  "margin": 1e-8,
+  "tolerance": 1e-10
+}

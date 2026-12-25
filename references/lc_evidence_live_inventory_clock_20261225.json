@@ -1,0 +1,47 @@
+{
+  "id": 448,
+  "parents": [38, 103, 109, 245, 246, 247, 320, 321, 359, 366, 374, 403, 446],
+  "known": "#446 reported a sign reversal from the Mysteel manufacturer inventory to the SMM final weekly smelter observation for the original 13 early dates. The calendar and counts, including the absence of an October 2025 SMM label, have been inspected. No new holdout or new causal test.",
+  "inputs_lf": {
+    "lc_phase1_intake_20261216": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "lc_evidence_live_survey_balance_20261225": "6ec1aa4fa6284af3ce5edab9a4a5ef25532f3cf22226e8cffb465ae9e72de0d8",
+    "lc_evidence_emp_market_20261225": "29125e34b9d2f51aef9ed679544e91e7ccfec81cd55187785e0a24c63d0d1148",
+    "lc_evidence_emp_routes_20261225": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "lc_evidence_survey_extension_20261225": "4942d5fd76694e0f1c715323e4a8d540636d528cbb82c111e17362373aad92ed",
+    "lc_evidence_forecast_extension_20261225": "6fff603035cc557abe7274c93c7b64e3b58d48bc317ddebe94362e9ebca4395e"
+  },
+  "old_index_lf": "5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+  "book_sha256": "bba3670d63e55cc89c5980f47d8ffcfcffc61c01d487b6165debf9ad86b37dad",
+  "warmup": "2024-06",
+  "calendar": ["2024-07", "2025-09"],
+  "not_scored": "2025-04",
+  "series": ["steel", "primary", "including_recycling", "worksheet"],
+  "windows": {"original": 13, "paired": 12, "short": 8, "weekly": 7},
+  "dates": "Use the 13 true adjacent links in #446 before October 2025, never bridge the same-day announcement. Form the paired window where each calendar end is a weekly date or bracketed by consecutive dated inventory entries, then restrict both ends to exact or 7-day brackets as a separate check. Weekly output check uses original links where both current and preceding intervals contain only dates matched at 7-day steps in the SMM production and inventory panels. No missing production inferred. Label dates are not release dates, Mysteel reference months are not verified exact cutoffs. No access to firm overlap or ownership.",
+  "decomposition": "For each production series Q and fixed window center g=Q/Qprev-1. Weights w=(g-mean(g))/(Qprev*sum((g-mean(g))^2)). B(J)=sum(w*delta J) = sum((w_m-w_next)*J_m), using zero weights on other links. Check both forms. Decompose B(last weekly SMM) into previous last to current first, first to penultimate and penultimate to last. Split B(last)-B(Mysteel) additively into B(last)-B(calendar interpolation) and B(calendar interpolation)-B(Mysteel). Only call the second term a residual survey difference. Interpolation prorates observed changes across actual elapsed days. No backfilling or assignment to the official survey.",
+  "bound": "Hold Q fixed. If no within-bracket overshoot, a common calendar endpoint per month lies anywhere between its two surrounding dated weekly levels, with exact matches pinned. Sum extrema by level weights, not linkwise choices. Compare with zero and Mysteel. Separately test one common interpolation fraction for all moving endpoints against free fractions. Jointly minimize worst absolute distance to the Mysteel slopes across steel and #320 three and four routes using ONE vector of endpoint fractions. Conditional on displayed levels and dates. Store a feasible witness and an independent dual lower bound. Recompute after deleting each ORIGINAL source month (drop every pair using the month including any later bracket label). No frozen parameter tuning; do not infer a unique endpoint.",
+  "flow_timing": "Separately test g using the natural daily rate but keep delta I/Qprev, for both sources. For actual last labels also integrate Q assuming constant daily rates within each month from the prior last label exclusive to the current last label inclusive. Adjust both g and its Qprev stock-flow denominator over the same interval and split the difference by equally averaging the two orders of adjustment. Do not combine the paired stock endpoint adjustment and production integration into one effect. Use SMM total production from the separate monthly workbook panel, keep different warmup vintages. Check the seven fully regular cases with total SMM weekly production summed to the interval only as a timing sensitivity.",
+  "robustness": "Repeat paired study at minus and plus half a printed unit for the common 2025-05 Mysteel output level, shared by the two adjacent growth rates. No selected claim about joint rounding of all points. June 2024 is for the lagged flow integral only. Retain #446 actual steel values without re-deriving a level from the printed percentages. No acceptance of stable sample memberships or unreported stocks.",
+  "broad_month": "2025-05",
+  "broad_half": 5000,
+  "tol": 1e-8,
+  "release": "Local only for full calendar, per-date figures and signs, endpoint levels, coefficients, deletion runs and alternative joint weights. Only paired 12-link slopes and bounds to two decimal places; original, short and weekly checks categorical only plus public sample counts. No exact comparison that isolates the sole unbracketed date. Independent scalar re-read of the licensed source workbook, steel bulletins, #320 and archived panel. Repeat versions A and B and compare digests.",
+  "post_registration": {
+    "first_sha256_lf": "634d7e8bc6c050b3a35a10de19226e072daa2704d81b50d60284e8d480729cce",
+    "order": "After the fixed intake-only comparison of 12 links and before the workbook boundary comparison. The original registration is the UTF-8 LF prefix up to privacy followed by a closing brace and final newline, removing the added comma.",
+    "discovery": "The #1 intake archive filtered all weekly sections at the end of September 2025. The original registered workbook has one further dated smelter inventory reading, 2025-10-09. The absence refers to the intake file only. Its date and availability have been checked; no extended endpoint calculation has yet been made.",
+    "fixed_extension": "Retain the original 12 paired links as primary and all other original checks. Run the same endpoint bounds, linear interpolation, and joint test once on all 13 links using that additional 14-day bracket solely for the last month-end. Do not add October production or prices, change #446, or claim a contemporaneous observation. Public supplement only categorical reachability, signs and joint feasibility. Preserve separate local rows. No public endpoint, per-month slope, exact extended distance or single-month contribution.",
+    "last_inventory_only": "2025-10-09"
+  },
+  "release_projection": {
+    "preceding_registration_lf": "10c76f3891f641d78373eafb4a2ea6bf84849986887750f4d5af1a693f4b925c",
+    "key": "lc_evidence_live_survey_balance_20261225",
+    "release_lf": "405975bdddd0af4edde8c70bba4a6ac795042e205ca343c290b9312a740434d2",
+    "without_source_map_sha256": "0d5430c41cea53c24fc5c3505cce7b56418c02989f708c9e2ad70cf503c5d6dc",
+    "original_source_entries": {
+      "docs/validation/lc_evidence_live_comovement_20261225.json": "3a75701e2635694ec81ef40cdb1d5b2c80f85ccc69e710cd1353442fe995e33f",
+      "scripts/lc_evidence/live_survey_balance.py": "37e43644bfc474bf6507adb26bc4400ae14949e0f52579ed6ce18554ec3f4102"
+    },
+    "purpose": "Release-only metadata reconciliation. Check exact original #446 certificate reconstruction after restoring only the two former source fingerprints. Independently verify the full numerical payload and local hashes. No study rule, source observation or result changed."
+  }
+}

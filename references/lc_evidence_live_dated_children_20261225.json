@@ -1,0 +1,40 @@
+{
+  "id": 452,
+  "parents": [
+    361,
+    436,
+    437,
+    442,
+    445,
+    449,
+    450
+  ],
+  "known": "At design time #449 pre-announcement price nowcasts substantially improved. #450 linear conditional projections of execution, stock and basis deteriorated jointly; moments extrapolate beyond support. Need to separate extrapolation from weak links within admissible outcomes. No branch-conditioned scores or historical noise calibration examined. Same observed ex post study months. No new independent holdout.",
+  "design": "Use the same complete 14 tree/layer pairs, both announcement and earlier basis #437 parent weights, all 8 physical shocks per parent (collateral signs rechecked by #442). No re-solving at observed points. Price surprise is log P'/F. For each month, let z be the last nominal same-maturity price change before bulletin as #449; also use next-month contract change at same dates. No use of P' or its CPI change in z. Retain the same price nowcast b+z. Compare production against g, stock and basis against zero. Estimate none of the slopes.",
+  "methods": [
+    "plain",
+    "prior",
+    "sign",
+    "kernel",
+    "parent_fixed",
+    "model_noise"
+  ],
+  "measurement": "For prior use the original conditional weights. Sign estimates condition on sign of the cumulative pre-announcement change z in the pooled parent-child distribution, zero treated as no extra information; no monthly outcome screening. Main kernel observes z as a noisy proxy for log P'/F; likelihood proportional to exp(-0.5*((z-x)/noise)^2). Width fixed using January through April 2024 before calibration cutoff. Pool one-day log changes of the following-month delivery contract (one roll per calendar month, both dates in the same month, fixed expiry) on exchange calendar, only valid positive price/volume/OI and in-range endpoints, no bridge after exclusion. Use RMS, no centering. Multiply by sqrt(remaining trading days from B through the tenth session, excluding B) for the observed point; lengths ex-post by calendar only. Secondary use the identical likelihood renormalized within each parent to preserve discrete plan probabilities. Final stress: common noise set to unconditional model RMS of within-parent price innovation per tree; not calibrated to market scores. All calculations preserve policy and base probabilities, merely score conditional moments. No asset price revaluation under changed probabilities.",
+  "months": [
+    "2024-01",
+    "2024-04"
+  ],
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "quotes": [
+    "spot_close",
+    "spot_settle",
+    "wind_close",
+    "wind_settle"
+  ],
+  "tests": "Report coverage, posterior effective size and absolute support distances, relative error reductions for q/stock/basis singly and jointly and relative reduction excluding updated price; paired calendar-end omissions for primary. Validate exact cross sums, brute-force posterior on selected rows, prequote price controls and same joint anchor. Strict intersection of #449 two valid legs across methods. Direct comparison to linear bridge #450. No tuning, extrapolating innovations or interpretation as posterior estimates. Publish aggregated rounded results without private rows."
+}

@@ -1,0 +1,38 @@
+{
+  "id": 454,
+  "parents": [
+    355,
+    359,
+    361,
+    449
+  ],
+  "known": "After #452 showed poor new-basis performance under conditional repricing. #361 inspected contemporaneous stocks versus term structure, including delivery quality; #392 examined quote envelopes across several contracts. Neither directly scores the actual B-to-D calendar-spread benchmark below. Before registration: known #449 availability 22 close / 20 settlement, D delivery signs checked (three absent, nineteen bars with zero recorded open interest and settlement outside the range, five below 100 lots among 22 dates). No scores or MSE components seen for this study.",
+  "quotes": [
+    "close",
+    "settle"
+  ],
+  "spots": [
+    "spot",
+    "wind"
+  ],
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "benchmarks": [
+    "zero",
+    "previous",
+    "spread_d0",
+    "spread_b"
+  ],
+  "threshold": 100,
+  "timing": "Take exactly the 22 #449 dates (2024-08 to 2026-06 except 2025-04). D0 and D are each month's tenth trading day, B the last day strictly before the announcement. F expires in the target month, H in the following month. Keep the same F and H on all dates, including when B falls in the earlier month. Prices are nominal and every contemporaneous ratio has a common monetary unit. The target basis uses H_D/P_D, not F_D/P_D and not a change.",
+  "sample": "Use #449 positive, positive-volume, positive-open-interest and in-range common support at D0 and B. Require H_D and P_D, never F_D, for basis scoring. Keep low volume in main scores and mark <100 lots privately. Preserve missing and invalid endpoints. Do not switch maturities, interpolate, round off anomalies or substitute dates. Main sample, 13/9 split and 15 unmarked as in #449 with settlement support applied separately. Also retain a private non-thin sensitivity.",
+  "bench": "Against b=log(H_D/P_D), compare 0, log(F_D0/P_D0), s0=log(H_D0/F_D0), sB=log(H_B/F_B), check sB-s0=#449 next minus same shifts. Report basis error RMS relative to zero and decompose ratio squared as 1+sum(fit^2)/sum(b^2)-2*sum(b*fit)/sum(b^2). Separately report the four-variable joint score holding price at #449 same-maturity repricing, quantity at announced log growth, stock growth at zero. No estimate, scaling chosen by outcomes or claim of tradability.",
+  "identity": "On all eligible B dates, without F_D, b=sB+log(H_D/H_B)+log(F_B/P_D), the last term equals minus the #449 same-contract real remainder minus the full CPI change. On positive F_D only check b=sB+(sD-sB)+log(F_D/P_D) with sD=log(H_D/F_D). This second form is archived arithmetic if volume, open interest or price range fail. Retain distinct positive, in-range, active and fully eligible counts. Do not score an unavailable delivery series or call the archival subset a price recommendation.",
+  "attribution": "For each identity, form uncentered products of the three summands with the target b divided by sum(b*b), summing to one. Decompose the spread_B error squared into both other squares and their twice-product divided by sum(b*b); on the matching subset, the sum equals the relative squared error of spread_B. Also calculate centered covariance contributions to b variance and log correlation between the two remainder terms. Both forms on a common subset have identical remainder sums, not necessarily the same component contributions.",
+  "privacy": "Only rounded dimensionless score summaries at three decimals or coarser, counts and fingerprints. Score windows with at least nine B observations and no tiny quality complement. Split decompositions for full windows only. The D archive may show full-group arithmetic only for n>=12 and >=3 observations omitted compared to eligible B; no nested one-date exclusions. Individual records, subperiod and low-volume sensitivities are private. No values, dates of failures, issue identifiers or daily paths in public scores.",
+  "validation": "Use only #449 and its preceding inputs. Independent A/B replay from signed tapes. Positive-ratio and cross-product verification, synthetic missing, inactive and out-of-range endpoints. Neither fit a shock to the result nor assert real-time publication, causality or a calibrated structural model."
+}

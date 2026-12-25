@@ -1,0 +1,18 @@
+{
+  "id": 463,
+  "parents": [
+    395,
+    447,
+    452,
+    458,
+    459,
+    460,
+    461
+  ],
+  "known": "#460 identified a conflict between the SMM plant stock growth screen and the log basis, also robust to shared weekly endpoint timing under #459 at full custody. Earlier #447 individual month support allowed varying custody but did not test a common lower loss than the simple forecasts. No intermediate-custody screens for this design observed before this protocol.",
+  "sample": "Same 12 months, same price information and 14 frozen forecasts as #459. Also use the subset of four dynamic continuations as in #457. No change to model decisions, stock survival, physical property rights or shocks. Only change what portion of client goods the survey could include. At every node use free plus producer-reserved plus lambda times client inventory. One lambda in [0,1] for all nodes and months. Positive totals required. Stock dynamics use the log of this physical total at both dates before taking weighted means; never add a constant to a zero stock.",
+  "checks": "Separate fixed and common shrinkage for the 14 and the 4. Allow all the shared week-to-month variations as in #459. Check SMM stock growth and the log basis together against zero. A positive certificate excludes the two and thus any larger target list. Otherwise label intervals unresolved; if an explicit feasible point is found by direct loss computations on any admissible shared endpoint vector, label it a diagnostic witness only. No exclusion from solver failure and no optimization of the economic fit.",
+  "bound": "Interpolate the conditional means at adjacent values of lambda with grid 128 equal cells. For each branch, bound the absolute second derivative of log(I'+H'+lambda C')-log(I+H+lambda C) by the larger of the two squared ratios of client to own stock. The convex weighted average inherits the same bound. Carry the uniform error M*h^2/8 through each coefficient for the stock loss, including product error up to abs(delta_i*delta_j)/4 for products of linear interpolants, and the worst absolute inventory target allowed by adjacent weekly levels. Use the same nonnegative two-target multipliers at both ends of each cell, certifying positive coefficients for all forecast pairs and both shrink endpoints; check direct midpoints and the original full stock. Keep alpha endpoint zero only for a limiting bound. No premiums or inferred orders fitted. Private coefficient and projection tables. Publish aggregate counts and coarse bounds only.",
+  "cells": 128,
+  "margin": 1e-8
+}

@@ -1,0 +1,27 @@
+{
+  "id":455,
+  "parents":[246,320,321,359,446,448,449,452],
+  "known":"#452's full primary panel had mixed quantity and inventory improvements and worse basis. #448 found the calendar bracket alone could not bridge the two inventory slopes on its main sample. Archive labels, support, and file mappings have been checked. No matched model errors for the competing stock and cover observations have been computed at registration. Retrospective exercise, not an identification or selection procedure.",
+  "inputs_lf":{
+    "live_dated_children":"c93a179c84e3fc77b2fc01262433138321b48bda7b3c933395d0f743cd3fa569",
+    "live_inventory_clock":"41dc3358a09bffb5a97b945c8964fff301e35588d1dc98f85d1b994b8c8f4397",
+    "live_prequote":"1b9ba05fa3166308d3e59fb065f484afb3846b2501c682d2e59968852a53d1b3",
+    "live_plan":"8ba26e3414e0b790d7db1bcd58c6b48f110a8206f4645beeee76d839c8ffa0be",
+    "emp_market":"29125e34b9d2f51aef9ed679544e91e7ccfec81cd55187785e0a24c63d0d1148",
+    "emp_routes":"d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "survey_extension":"4942d5fd76694e0f1c715323e4a8d540636d528cbb82c111e17362373aad92ed",
+    "forecast_extension":"6fff603035cc557abe7274c93c7b64e3b58d48bc317ddebe94362e9ebca4395e"
+  },
+  "book_sha256":"bba3670d63e55cc89c5980f47d8ffcfcffc61c01d487b6165debf9ad86b37dad",
+  "old_index_lf":"5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+  "frozen":{"quote":"spot_close","leg":"same","method":"kernel","cases":14},
+  "clock":"#449 and #452, before the production bulletin, both futures legs valid. Main 12 #448 paired calendar changes from August 2024 through August 2025 excluding April 2025. Compute every contrast at genuinely adjacent endpoints before filtering. Preserve initial 13 with #448 post-registration final bracket for retrospective checks only; strict 8 links with each bracket exact or 7 days. Recheck #452 ordinary growth and basis scores over the identical original 22 and 13 cases. No new nowcast, reweighting, fitted parameters, returns, means or tree selection.",
+  "sources":["steel","last","calendar"],
+  "targets":["inventory","matched","primary","total","announcement"],
+  "estimands":"For Y=change log plant inventory, use Mysteel's own month, SMM last weekly observation or SMM estimated calendar end with linear day shares in LEVELS. For change log cover use Y minus the matching output growth (Mysteel bulletin actuals for Mysteel and the same SMM workbook's monthly total for SMM). Also compare both surveys with a common #320 primary three-route production series and common workbook total. Only a sensitivity, not evidence that the reporting populations coincide. The #320 total equals the workbook total over these months.",
+  "decision":"Compare each of all 14 archived cases independently. If plan g and #452 response (Yq, U, B), model log output prediction is H=g+Yq, model stock U, and cover U-H. Main paired criterion: stock improvement over 0 and matched cover improvement over -H both in each survey for the SAME case. Keep output fixed so gains concern adding the stock term. Secondary matched cover baseline -g assesses the whole adjustment. Primary output against g and basis against 0 are unchanged diagnostics, never a choice criterion. Equally weighted mean squared error gain E[(truth-base)^2-(truth-model)^2] > 1e-12 is an improvement, below -1e-12 is deterioration. Count agreement between survey gains and joint improvements, plus descriptive observed log directions and model direction hit frequencies, ties neutral. Keep all failures.",
+  "boundary":"Require one shared month-end value in the observed SMM bracket with no overshoot. For each case the gain is affine in monthly log levels. Combine signed weights before taking extrema, never vary two adjacent changes independently. Stock and fixed-output cover share the same endpoint weights, so their best and worst endpoint assignments coincide. Calculate exact individual and simultaneous minimum and maximum gain relative to zero, conditional on the frozen prices and estimates. Also report the number of links on which the observed direction would necessarily differ for every admissible endpoint of that individual link. No extrapolation, no release-time stock used as a predictor.",
+  "deletions":"Pair deletions over the #448 main common window: drop one raw calendar month at a time and every link using either endpoint or a right bracket observation inside that month, in both sources simultaneously. Reuse all original predictions, no re-link. Report robust counts only, no dates or per-month directions. The extra bracket and strict clocks are secondary and only categorical.",
+  "threshold":1e-12,
+  "privacy":"Only rounded aggregate errors, counts and hit summaries on the main 12. No exact nested-window differences, per-case gain arrays, external source locations, prices, model or survey histories or monthly recoverable values. Validate original #452 response checks and recompute using independent workbook, article records, original bulletins, weekly times and prior returns. A/B outputs kept locally."
+}

@@ -1,0 +1,41 @@
+{
+  "id": 451,
+  "parents": [
+    359,
+    361,
+    449
+  ],
+  "known": "After seeing #431 scope and #438 pooled price/quantity surprise correlations, #449 shorter-lead repricing and the qualitative #450 result (positive within-parent projection coefficients did not improve output with realized X). No new event selection or calibration. No slope, release-timing slope decomposition, deletion bands or rounding envelope computed for this section before this specification.",
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "scopes": [
+    "primary",
+    "survey"
+  ],
+  "legs": [
+    "same",
+    "next"
+  ],
+  "signals": [
+    "x",
+    "z",
+    "residual"
+  ],
+  "variants": [
+    "origin",
+    "intercept"
+  ],
+  "tol": 1e-12,
+  "clock": "Use archived #449 A/B under the identical common eligibility of both trading legs. Dates 2024-08 through 2026-06; retain 22 true close comparisons and 20 admissible settle comparisons, first 13/11, last 9, 15/13 current-issue flag-free. No substituting the publication day. No growth across absent months. Use the two battery-grade spot quotes. The announcement includes previous-month actual and current plan. All scores are retrospective.",
+  "targets": "X = real spot growth minus previous log basis. Z = #449 pre-bulletin nominal repricing of the SAME target-month-expiring contract; R=X-Z. Repeat with the next-maturity log return (not its level) for sensitivity. Y = primary growth minus bulletin log plan growth or log(same-survey later actual/plan). Y_primary-Y_survey equals the change in log(primary / same-survey output). Nominal Z with CPI adjustment entirely in R. Y and X use outcomes not yet public when the plan is observed.",
+  "slope": "Descriptive projections Y on each of X, Z, R. No-intercept beta=dot(A,Y)/dot(A,A) and centered beta=cov(A,Y)/var(A); save intercept locally. Raw sign agreement, opposition and zeros as well as correlations. Decompose beta_X using contributions dot(Z,Y),dot(R,Y) over dot(X,X) and likewise centered. Give the corresponding decomposition of X's second moment against Z and R. Component coefficients are not slopes on Z or R alone. Compute the change-of-scope contribution as an exact difference in slopes. No model-implied coefficients are read, fitted, selected or fed back to the model.",
+  "scale": "For a hypothetical fixed positive correction k*A to g, relative to no correction, SSE difference is dot(A,A)*k*(k-2*beta_origin). Record 2*max(beta_origin,0) as the upper endpoint for any strict improvement, and the best possible nonnegative constant-slope in-sample fractional SSE gain max(dot(A,Y),0)^2/(dot(A,A)*dot(Y,Y)). If beta_origin<=0 the interval is empty. Never interpret this bound as an estimate or apply it to varying within-parent coefficients.",
+  "rounding": "Use all printed half widths from #359, including coarse and flagged announcements. Holding primary Q fixed, bound Y_primary using high plan/low prior and low plan/high prior. Bound Y_survey by low actual/high plan and high actual/low plan; eliminate the common prior. Within each Y regression a level enters only once. Take exact signed linear extrema for slopes, centered and uncentered decomposition contributions and definite sign counts. Do not combine independently extremized primary and survey or Z and R components as jointly attainable. Day count conversion cancels when consistently applied. Flag any printed half width exceeding 1 percent of the level as a private precision diagnostic only, never discard it.",
+  "sensitivity": "Recompute both slopes, terms and rounding bounds after each deletion of one scored change and after removing every change touching one underlying calendar level (either end). Never delete by release date and never bridge gaps. Recenter every time. Preserve the full 22/13/9/15 and matched settle designs plus all deletions locally. No use of unmarked groups as real-time selections.",
+  "privacy": "Public results limited to irreversible summaries rounded to at most three decimal places for predeclared groups of at least nine months. Deletion ranges rounded outwards to two decimal places on the full windows only, never publish individual omissions or dates. Other windows report only whether deletions allow both slope signs. No extra small or adjacent omission samples, no raw levels, intercepts, arrays or individual rows. Keep all rows, contributions, precisions, slope bounds, loss bounds, omissions and identifiers private.",
+  "verification": "Use #449 and earlier receipts only. Compare independently archived A/B outputs. Reconstruct from daily tapes, published-plan records and process reports through independent code, compare raw versus pairwise centered products and verify rounding extrema on finite examples."
+}

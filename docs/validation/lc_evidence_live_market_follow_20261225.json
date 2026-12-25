@@ -1,0 +1,3143 @@
+{
+  "id": 462,
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_live_market_follow_20261225.json": "9bf0ad7fa3bf8a617d005ae5aa8a0c140fae8fd9d1018665753cb4a28919ead6",
+    "docs/validation/lc_evidence_emp_market_20261225.json": "29125e34b9d2f51aef9ed679544e91e7ccfec81cd55187785e0a24c63d0d1148",
+    "docs/validation/lc_evidence_live_curve_20261225.json": "da29ee566d7f22a648b986966183a9f5beb0d34d6641da3257b02baa7cb442a6",
+    "docs/validation/lc_evidence_live_prequote_20261225.json": "1b9ba05fa3166308d3e59fb065f484afb3846b2501c682d2e59968852a53d1b3",
+    "docs/validation/lc_evidence_live_stock_target_20261225.json": "8f1887b11ff4eda8abef711727e891cf4966350565430dc5a7e68e3d89a6a093",
+    "docs/validation/lc_evidence_live_inventory_clock_20261225.json": "41dc3358a09bffb5a97b945c8964fff301e35588d1dc98f85d1b994b8c8f4397",
+    "docs/validation/lc_evidence_live_basis_expectations_20261225.json": "1d1d5964b788337feba2b369c90c714fa6e1cad59d08344d36d14f3cd502cb25",
+    "docs/validation/lc_evidence_live_plan_20261225.json": "8ba26e3414e0b790d7db1bcd58c6b48f110a8206f4645beeee76d839c8ffa0be",
+    "docs/validation/lc_evidence_emp_routes_20261225.json": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "scripts/lc_evidence/live_market_follow.py": "4c216129e65bdd740099430e551e821772f36c7ff90946e6b87b41aa31a37393",
+    "tests/test_lc_live_market_follow.py": "b0569805f0b0f290aeeb4867ed9077da04300e51bcdc4148023e7746c75b766b"
+  },
+  "records": {
+    "observations.csv": 22,
+    "projections.csv": 1320,
+    "exclusions.csv": 47308
+  },
+  "cells": [
+    {
+      "window": "paired",
+      "target": "spot_close_basis",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": 0.3,
+        "sign": 1,
+        "top_pct": 35,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            0.2,
+            0.4
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            0.2,
+            0.5
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 8,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.3,
+            0.3
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "spot_close_basis",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": 0.3,
+        "sign": 1,
+        "top_pct": 35,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            0.2,
+            0.4
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            0.2,
+            0.5
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 8,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.3,
+            0.3
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "spot_close_future",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": 0.35,
+        "sign": 1,
+        "top_pct": 45,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            0.0,
+            0.6
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 1,
+          "same": 14,
+          "span": [
+            -0.1,
+            0.7
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 8,
+          "span": [
+            0.3,
+            0.3
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.4,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "spot_close_future",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": 0.35,
+        "sign": 1,
+        "top_pct": 45,
+        "target": {
+          "n": 12,
+          "opposite": 1,
+          "same": 11,
+          "span": [
+            0.0,
+            0.7
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 1,
+          "same": 14,
+          "span": [
+            -0.1,
+            0.8
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 8,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.4,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "spot_close_excess",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": 0.05,
+        "sign": 1,
+        "top_pct": 40,
+        "target": {
+          "n": 12,
+          "opposite": 2,
+          "same": 10,
+          "span": [
+            -0.3,
+            0.2
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 3,
+          "same": 12,
+          "span": [
+            -0.4,
+            0.3
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 8,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 2,
+          "negative": 6,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.1,
+            0.1
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 4,
+          "negative": 4,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "spot_close_excess",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": 0.05,
+        "sign": 1,
+        "top_pct": 40,
+        "target": {
+          "n": 12,
+          "opposite": 3,
+          "same": 9,
+          "span": [
+            -0.3,
+            0.3
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 4,
+          "same": 11,
+          "span": [
+            -0.4,
+            0.4
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 8,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 4,
+          "negative": 4,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.1,
+            0.1
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 8,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 4,
+          "negative": 4,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "steel_stock",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": 0.05,
+        "sign": 1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 3,
+          "same": 9,
+          "span": [
+            -0.3,
+            0.4
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 6,
+          "same": 9,
+          "span": [
+            -0.8,
+            0.7
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -0.1,
+            0.1
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            0.1,
+            0.3
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.1,
+            0.0
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "steel_stock",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": 0.05,
+        "sign": 1,
+        "top_pct": 25,
+        "target": {
+          "n": 12,
+          "opposite": 3,
+          "same": 9,
+          "span": [
+            -0.4,
+            0.4
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 5,
+          "same": 10,
+          "span": [
+            -0.9,
+            0.7
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -0.1,
+            0.0
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            0.0,
+            0.2
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.1,
+            0.0
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "steel_matched",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -0.35,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -0.8,
+            -0.1
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 3,
+          "same": 12,
+          "span": [
+            -1.2,
+            0.1
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.1,
+            0.1
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "steel_matched",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -0.45,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -0.8,
+            -0.1
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 1,
+          "same": 14,
+          "span": [
+            -1.4,
+            0.0
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 1
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.3,
+            -0.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 1
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "steel_primary",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -0.3,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -0.8,
+            0.0
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 3,
+          "same": 12,
+          "span": [
+            -1.2,
+            0.3
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -0.4,
+            -0.3
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.1,
+            0.1
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.4,
+            -0.3
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "steel_primary",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -0.35,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 1,
+          "same": 11,
+          "span": [
+            -0.9,
+            0.0
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 5,
+          "same": 10,
+          "span": [
+            -1.5,
+            0.2
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.3
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.3,
+            -0.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "steel_total",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -0.35,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -0.8,
+            -0.1
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 3,
+          "same": 12,
+          "span": [
+            -1.3,
+            0.2
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.2,
+            0.0
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "steel_total",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -0.45,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.0,
+            0.0
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 1,
+          "same": 14,
+          "span": [
+            -1.6,
+            0.2
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -0.5,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.3,
+            -0.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -0.6,
+            -0.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "last_stock",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -1.2,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.5,
+            -1.1
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -1.6,
+            -1.0
+          ]
+        },
+        "bracket": [
+          -1.3,
+          -0.8
+        ],
+        "all_ends": [
+          -1.8,
+          -0.6
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.0,
+            -0.9
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "last_stock",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -1.25,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.4,
+            -1.1
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -1.6,
+            -1.1
+          ]
+        },
+        "bracket": [
+          -1.4,
+          -0.9
+        ],
+        "all_ends": [
+          -1.8,
+          -0.6
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.2,
+            -1.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "last_matched",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -1.6,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.5
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -2.0,
+            -1.4
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.3
+        ],
+        "all_ends": [
+          -2.2,
+          -1.0
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "last_matched",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -1.7,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.9,
+            -1.6
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -2.0,
+            -1.6
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.3
+        ],
+        "all_ends": [
+          -2.3,
+          -1.1
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.7
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.7
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "last_primary",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -1.55,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.4
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -1.9,
+            -1.3
+          ]
+        },
+        "bracket": [
+          -1.7,
+          -1.2
+        ],
+        "all_ends": [
+          -2.1,
+          -0.9
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "last_primary",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -1.6,
+        "sign": -1,
+        "top_pct": 35,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.5
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -1.9,
+            -1.5
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.2
+        ],
+        "all_ends": [
+          -2.2,
+          -1.0
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.5,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "last_total",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -1.6,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.5
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -2.0,
+            -1.4
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.3
+        ],
+        "all_ends": [
+          -2.2,
+          -1.0
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.2
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "last_total",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -1.7,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.9,
+            -1.6
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -2.0,
+            -1.6
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.3
+        ],
+        "all_ends": [
+          -2.3,
+          -1.1
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.7
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.7
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "calendar_stock",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -1.1,
+        "sign": -1,
+        "top_pct": 25,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.4,
+            -0.9
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -1.6,
+            -0.8
+          ]
+        },
+        "bracket": [
+          -1.3,
+          -0.8
+        ],
+        "all_ends": [
+          -1.8,
+          -0.6
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.2,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.0,
+            -0.9
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.2,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "calendar_stock",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -1.15,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.4,
+            -1.0
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -1.6,
+            -0.9
+          ]
+        },
+        "bracket": [
+          -1.4,
+          -0.9
+        ],
+        "all_ends": [
+          -1.8,
+          -0.6
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.2,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.2,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.2,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "calendar_matched",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -1.5,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.3
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -2.0,
+            -1.2
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.3
+        ],
+        "all_ends": [
+          -2.2,
+          -1.0
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "calendar_matched",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -1.6,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.4
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -2.0,
+            -1.4
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.3
+        ],
+        "all_ends": [
+          -2.3,
+          -1.1
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "calendar_primary",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -1.45,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.3
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -1.9,
+            -1.1
+          ]
+        },
+        "bracket": [
+          -1.7,
+          -1.2
+        ],
+        "all_ends": [
+          -2.1,
+          -0.9
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.5,
+            -1.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.2,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.5,
+            -1.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "calendar_primary",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -1.5,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.7,
+            -1.4
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -1.9,
+            -1.3
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.2
+        ],
+        "all_ends": [
+          -2.2,
+          -1.0
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.5,
+            -1.4
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "calendar_total",
+      "method": "origin",
+      "main": {
+        "n": 12,
+        "slope": -1.5,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.3
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -2.0,
+            -1.2
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.3
+        ],
+        "all_ends": [
+          -2.2,
+          -1.0
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.3,
+            -1.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "paired",
+      "target": "calendar_total",
+      "method": "centered",
+      "main": {
+        "n": 12,
+        "slope": -1.6,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 12,
+          "opposite": 0,
+          "same": 12,
+          "span": [
+            -1.8,
+            -1.4
+          ]
+        },
+        "linked": {
+          "n": 15,
+          "opposite": 0,
+          "same": 15,
+          "span": [
+            -2.0,
+            -1.4
+          ]
+        },
+        "bracket": [
+          -1.8,
+          -1.3
+        ],
+        "all_ends": [
+          -2.3,
+          -1.1
+        ],
+        "stable_ends": -1
+      },
+      "controls": {
+        "close": {
+          "n": 12,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "settle": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.6,
+            -1.5
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        },
+        "close_valid": {
+          "n": 11,
+          "count": 2,
+          "span": [
+            -1.7,
+            -1.6
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 2
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "spot_close_basis",
+      "method": "origin",
+      "main": {
+        "n": 22,
+        "slope": 0.0,
+        "sign": -1,
+        "top_pct": 30,
+        "target": {
+          "n": 22,
+          "opposite": 5,
+          "same": 17,
+          "span": [
+            0.0,
+            0.1
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 7,
+          "same": 17,
+          "span": [
+            0.0,
+            0.1
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 8,
+          "span": [
+            0.0,
+            0.1
+          ],
+          "positive": 5,
+          "negative": 3,
+          "up": 4,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 8,
+          "span": [
+            0.0,
+            0.1
+          ],
+          "positive": 4,
+          "negative": 4,
+          "up": 4,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 8,
+          "span": [
+            0.0,
+            0.1
+          ],
+          "positive": 4,
+          "negative": 4,
+          "up": 3,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "spot_close_basis",
+      "method": "centered",
+      "main": {
+        "n": 22,
+        "slope": 0.0,
+        "sign": 1,
+        "top_pct": 30,
+        "target": {
+          "n": 22,
+          "opposite": 9,
+          "same": 13,
+          "span": [
+            0.0,
+            0.1
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 12,
+          "same": 12,
+          "span": [
+            0.0,
+            0.1
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 8,
+          "span": [
+            0.0,
+            0.1
+          ],
+          "positive": 6,
+          "negative": 2,
+          "up": 4,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 8,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 4,
+          "negative": 4,
+          "up": 2,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 8,
+          "span": [
+            0.0,
+            0.1
+          ],
+          "positive": 4,
+          "negative": 4,
+          "up": 2,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "steel_stock",
+      "method": "origin",
+      "main": {
+        "n": 22,
+        "slope": 0.45,
+        "sign": 1,
+        "top_pct": 20,
+        "target": {
+          "n": 22,
+          "opposite": 0,
+          "same": 22,
+          "span": [
+            0.3,
+            0.6
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 0,
+          "same": 24,
+          "span": [
+            0.1,
+            0.8
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 2,
+          "span": [
+            0.4,
+            0.4
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 2,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.2,
+            0.3
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "steel_stock",
+      "method": "centered",
+      "main": {
+        "n": 22,
+        "slope": 0.5,
+        "sign": 1,
+        "top_pct": 20,
+        "target": {
+          "n": 22,
+          "opposite": 0,
+          "same": 22,
+          "span": [
+            0.3,
+            0.7
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 0,
+          "same": 24,
+          "span": [
+            0.2,
+            0.9
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 2,
+          "span": [
+            0.5,
+            0.5
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 2,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.3,
+            0.3
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "steel_matched",
+      "method": "origin",
+      "main": {
+        "n": 22,
+        "slope": 0.25,
+        "sign": 1,
+        "top_pct": 20,
+        "target": {
+          "n": 22,
+          "opposite": 2,
+          "same": 20,
+          "span": [
+            0.0,
+            0.3
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 2,
+          "same": 22,
+          "span": [
+            -0.2,
+            0.5
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 2,
+          "span": [
+            0.2,
+            0.2
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.1,
+            0.1
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "steel_matched",
+      "method": "centered",
+      "main": {
+        "n": 22,
+        "slope": 0.35,
+        "sign": 1,
+        "top_pct": 20,
+        "target": {
+          "n": 22,
+          "opposite": 0,
+          "same": 22,
+          "span": [
+            0.0,
+            0.5
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 1,
+          "same": 23,
+          "span": [
+            -0.1,
+            0.6
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 2,
+          "span": [
+            0.3,
+            0.3
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.1,
+            0.2
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.1,
+            0.1
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "steel_primary",
+      "method": "origin",
+      "main": {
+        "n": 22,
+        "slope": 0.2,
+        "sign": 1,
+        "top_pct": 20,
+        "target": {
+          "n": 22,
+          "opposite": 2,
+          "same": 20,
+          "span": [
+            -0.1,
+            0.3
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 4,
+          "same": 20,
+          "span": [
+            -0.2,
+            0.5
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 2,
+          "span": [
+            0.2,
+            0.2
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            -0.1,
+            -0.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "steel_primary",
+      "method": "centered",
+      "main": {
+        "n": 22,
+        "slope": 0.3,
+        "sign": 1,
+        "top_pct": 20,
+        "target": {
+          "n": 22,
+          "opposite": 1,
+          "same": 21,
+          "span": [
+            0.0,
+            0.5
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 2,
+          "same": 22,
+          "span": [
+            -0.2,
+            0.6
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 2,
+          "span": [
+            0.3,
+            0.3
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.1,
+            0.1
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "steel_total",
+      "method": "origin",
+      "main": {
+        "n": 22,
+        "slope": 0.15,
+        "sign": 1,
+        "top_pct": 20,
+        "target": {
+          "n": 22,
+          "opposite": 2,
+          "same": 20,
+          "span": [
+            -0.1,
+            0.3
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 4,
+          "same": 20,
+          "span": [
+            -0.2,
+            0.4
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 2,
+          "span": [
+            0.1,
+            0.2
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            -0.1,
+            -0.1
+          ],
+          "positive": 0,
+          "negative": 2,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "long",
+      "target": "steel_total",
+      "method": "centered",
+      "main": {
+        "n": 22,
+        "slope": 0.25,
+        "sign": 1,
+        "top_pct": 20,
+        "target": {
+          "n": 22,
+          "opposite": 1,
+          "same": 21,
+          "span": [
+            0.0,
+            0.5
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 2,
+          "same": 22,
+          "span": [
+            -0.2,
+            0.6
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 22,
+          "count": 2,
+          "span": [
+            0.2,
+            0.3
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.0,
+            0.1
+          ],
+          "positive": 2,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 20,
+          "count": 2,
+          "span": [
+            0.0,
+            0.0
+          ],
+          "positive": 1,
+          "negative": 1,
+          "up": 0,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "future",
+      "target": "spot_close_future",
+      "method": "origin",
+      "main": {
+        "n": 21,
+        "slope": 0.3,
+        "sign": 1,
+        "top_pct": 30,
+        "target": {
+          "n": 21,
+          "opposite": 0,
+          "same": 21,
+          "span": [
+            0.1,
+            0.6
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 0,
+          "same": 24,
+          "span": [
+            0.0,
+            0.6
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 21,
+          "count": 8,
+          "span": [
+            0.3,
+            0.3
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "settle": {
+          "n": 19,
+          "count": 8,
+          "span": [
+            0.4,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 19,
+          "count": 8,
+          "span": [
+            0.4,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "future",
+      "target": "spot_close_future",
+      "method": "centered",
+      "main": {
+        "n": 21,
+        "slope": 0.15,
+        "sign": 1,
+        "top_pct": 25,
+        "target": {
+          "n": 21,
+          "opposite": 0,
+          "same": 21,
+          "span": [
+            0.0,
+            0.5
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 1,
+          "same": 23,
+          "span": [
+            0.0,
+            0.6
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 21,
+          "count": 8,
+          "span": [
+            0.2,
+            0.2
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 0,
+          "down": 0
+        },
+        "settle": {
+          "n": 19,
+          "count": 8,
+          "span": [
+            0.3,
+            0.3
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 19,
+          "count": 8,
+          "span": [
+            0.2,
+            0.2
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "future",
+      "target": "spot_close_excess",
+      "method": "origin",
+      "main": {
+        "n": 21,
+        "slope": 0.3,
+        "sign": 1,
+        "top_pct": 30,
+        "target": {
+          "n": 21,
+          "opposite": 0,
+          "same": 21,
+          "span": [
+            0.1,
+            0.4
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 0,
+          "same": 24,
+          "span": [
+            0.0,
+            0.4
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 21,
+          "count": 8,
+          "span": [
+            0.2,
+            0.3
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 4,
+          "down": 0
+        },
+        "settle": {
+          "n": 19,
+          "count": 8,
+          "span": [
+            0.3,
+            0.5
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 19,
+          "count": 8,
+          "span": [
+            0.3,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 6,
+          "down": 0
+        }
+      }
+    },
+    {
+      "window": "future",
+      "target": "spot_close_excess",
+      "method": "centered",
+      "main": {
+        "n": 21,
+        "slope": 0.15,
+        "sign": 1,
+        "top_pct": 30,
+        "target": {
+          "n": 21,
+          "opposite": 0,
+          "same": 21,
+          "span": [
+            0.0,
+            0.3
+          ]
+        },
+        "linked": {
+          "n": 24,
+          "opposite": 1,
+          "same": 23,
+          "span": [
+            0.0,
+            0.4
+          ]
+        }
+      },
+      "controls": {
+        "close": {
+          "n": 21,
+          "count": 8,
+          "span": [
+            0.1,
+            0.2
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 2,
+          "down": 0
+        },
+        "settle": {
+          "n": 19,
+          "count": 8,
+          "span": [
+            0.2,
+            0.4
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 8,
+          "down": 0
+        },
+        "close_valid": {
+          "n": 19,
+          "count": 8,
+          "span": [
+            0.1,
+            0.2
+          ],
+          "positive": 8,
+          "negative": 0,
+          "up": 4,
+          "down": 0
+        }
+      }
+    }
+  ],
+  "decomposition": {
+    "origin": {
+      "lag": 0.0,
+      "contract": 1.4,
+      "nominal": 1.1,
+      "next_nominal": 0.35,
+      "inflation": 0.0,
+      "payout": 0.0
+    },
+    "centered": {
+      "lag": 0.0,
+      "contract": 1.4,
+      "nominal": 1.1,
+      "next_nominal": 0.35,
+      "inflation": 0.0,
+      "payout": 0.05
+    }
+  },
+  "local_sha256": {
+    "observations.csv": "c12c139a312cdfdcbb8b10dccf978f20f98d8fb24349f9ba7c09cc9ebdd5be8b",
+    "projections.csv": "d7a3e1b6d2e739e2fd74ba55b875d0295ef0b3f64f2a40cea16dd775854c5be7",
+    "exclusions.csv": "4bf3c12fd3996e95f2b5e6acb70dd7d976127c86e6636a2b80300c5768556c3f"
+  },
+  "replicas": [
+    "A",
+    "B"
+  ]
+}

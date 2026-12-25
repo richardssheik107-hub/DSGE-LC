@@ -1,0 +1,31 @@
+{
+  "id": 457,
+  "parents": [
+    436,
+    441,
+    442,
+    452,
+    456
+  ],
+  "known": "#452 and #456 show that improving quantity does not validate a joint forecast. For the 22 early spot_close observations all basis updates under the main kernel have higher basis loss than zero even when only the price-update component is used. #436 recorded positive premia at earlier parent layers. No child premium contribution results seen. Retrospective diagnosis only; no fitted parameter, sign restriction in equilibrium, new calibration or new policy.",
+  "primary": "Carry all 14 trees forward unchanged. The four depth-6 layer-3 comparisons have current, next and second-next decisions strictly before terminal closure. Report these as the primary pricing diagnosis, never pool with the ten using a terminal continuation for pricing. The final ten are specifically boundary checks. No dropping observations by realized performance.",
+  "design": "Reopen #452 same-leg prior and kernel conditional probabilities at the first transition. At each physical child independently compute uniform next-generation expectation under original kernel, checking both collateral signs. Recover the existing pricing residuals including position rule. Do not condition the second transition on any future price. Reconcile E[log(F1/P1)] exactly to M + J - R. M is E[log(P2/P1)], J is log(E[P2])-E[log P2] and R is log(E[P2]/F1), each first computed within the child and then averaged across first-transition nodes. Store sign counts for E[P2]-F1 before aggregation. Keep target dates #452: preceding basis, bulletin and price on the last trading date strictly before bulletin. Score subsequent realized real spot growth as a noisy realization of M, and realized log spot return less first basis as a noisy realization of R-J. Do not infer risk premia directly from realized excess prices.",
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "quotes": [
+    "spot_close",
+    "spot_settle",
+    "wind_close",
+    "wind_settle"
+  ],
+  "weights": [
+    "prior",
+    "kernel"
+  ],
+  "coverage_note": "At input validation, before any scores from this experiment, the target 2026-06 had no following spot or CPI in #361. Retain every basis observation. Exclude that one outcome only from next-spot-growth and excess-return scoring; no substituted or imputed quotes. Keep the exact observation calendar in the protected table.",
+  "diagnostics": "Same weighted predictions as #452. Decompose normalized squared error of B against zero into the penalty due to forecast G=M+J alone and the premium contribution given that forecast. Test a necessary bound only: for fixed G, if expected spot minus forward is nonnegative, any aggregate forecast satisfies B<=G. Sum max(actual_basis-G,0)^2 as an ex post lower bound relative to zero. Compare M's forecast error to zero and to realized current basis as an infeasible hindsight benchmark; compare R-J's errors to zero excess. Do not reprice markets or substitute ex post quantities into a decision. Reconcile B and the change in B exactly. Calculate the share of squared norm of B1-B0 due to change in G and the remainder due to -R by dot product. Also compare absolute norms, to reveal offsetting moves. Repeat with both spot series and quote types under pre-existing masks. Check all endpoints and normalized scores independently. Rounded ranges, counts and provenance only; original prices, observations and states private."
+}

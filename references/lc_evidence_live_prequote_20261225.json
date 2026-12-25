@@ -1,0 +1,44 @@
+{
+  "id": 449,
+  "parents": [
+    321,
+    330,
+    342,
+    355,
+    359,
+    361
+  ],
+  "known": "Follow-up to the published-plan/price benchmark after looking at older #433 monthly decompositions and #440 outcomes. The same-date month and announcement flags are known. No target-expiry B quote coverage, pre-announcement error score or exclusion decision computed for this study before registration. Retrospective.",
+  "dates": [
+    "2024-08",
+    "2026-06"
+  ],
+  "same_day": "2025-04",
+  "initial_end": "2025-09",
+  "rank": 10,
+  "sizes": {
+    "early": 22,
+    "initial": 13,
+    "extension": 9,
+    "clean": 15
+  },
+  "quotes": [
+    "close",
+    "settle"
+  ],
+  "spots": [
+    "spot",
+    "wind"
+  ],
+  "contracts": [
+    "same",
+    "next"
+  ],
+  "low_volume": 100,
+  "clock": "D0 and D are the previous and target calendar months' tenth trading days in the #361 union. Require D0 < bulletin day < D. B is the last trading day strictly before the bulletin's date even for evening issues. Exclude equal-day month before scoring and keep the calendar prior for every change. D0 first deferred LC expires in the target month. Use this SAME expiry for D0 to B even if B occurs before the target month. The fixed expiry one calendar month later is the #433 comparator, using its own return over the same endpoints. No switching or interpolation.",
+  "liquidity": "Positive archived price, positive volume and outstanding interest, price inside the daily trading range on both endpoints are required for an admissible shift. Track invalid or missing bars separately from inactive contracts. Preserve positive prices flagged outside the range as diagnostic values only. Keep zero or missing price as null. Flag volume below 100 lots at either endpoint as thin, independent of admissibility. Tabulate intervening day coverage and flags. No replacement day. Small volume is a diagnostic threshold, not an exchange rule.",
+  "design": "Call previous-month D0 prices P0 and F01, current D prices P and F1. p=log(P/P0)-log(CPI/CPI0), q=log(primary/primary0), u=log(Mysteel factory/factory0), b1=log(F1/P). Compare (b,g,0,0), (b+same,g,0,0), (b+next,g,0,0) with b=log(F01/P0) and g=log(plan/prior actual in the same bulletin). same and next are log returns B/D0 for the two fixed expiries. No current-month CPI or D quote in any predictor. The complete benchmark is available on publication, not at D0 or B. The calendar of the comparison is held fixed even as quote age changes. No causal interpretation or execution claim.",
+  "metrics": "For each quote, spot and window compare on identical valid rows for both shifts. No data-driven screen or fill. Price and each other RMSE divided by corresponding zero forecast RMS, joint root mean square of four ratios. Record price error wins relative to b and decomposition e=p-b=shift+remainder, sum of squares of shift, remainder, twice their cross product divided by the original error sum of squares. Share removed=1-remainder term, potentially negative. Lower spread impact measured by comparing the two fixed-expiry shifts. Also audit the non-thin common subset privately. Results only on same supported dates in each window. Report total omitted, even if no valid comparison remains.",
+  "privacy": "22/13/9/15 main windows on common validity. Aggregate scores only if >=6 observations and all nonempty cells of their initial/extension and flags partition have at least three dates. Do not publish adjacent omission scores or monthly rows. If any guard fails, publish counts only for affected comparisons. Non-thin sensitivity scores and monthly decompositions stay private. Only rounded aggregate diagnostics, counts and fingerprints leave the local archive.",
+  "checks": "No hashing of #424-448. Rebuild from #359 and #361 and the immutable Sina secondary trading record. A/B compare all files. Independent extraction, alternate arithmetic, synthetic edge cases. No solver, no fitted intercept, no coefficient re-estimation."
+}

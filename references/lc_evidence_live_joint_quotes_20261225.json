@@ -1,0 +1,33 @@
+{
+  "id": 464,
+  "parents": [
+    449,
+    452,
+    454,
+    457,
+    460
+  ],
+  "known": "The one-price kernel improved aggregate output but not the full-period basis; latest traded calendar spread on its own did not consistently beat zero. A conflict between SMM stock and basis improvements was found under common mixtures of the one-price update. A sign contrast between early and delayed demand is known. Joint conditioning on both quote levels has not been run. This is a retrospective signal test, not a new trading or estimation period.",
+  "rule": "At the last trade B strictly before the plan bulletin let z=log(F_B/F_D0), s=log(H_B/F_B) for target and following delivery contracts. Add the curve information s to the one-price likelihood of #452. X=log(P1/F0), b1=log(F1/P1). Price vector (X,b1) compared with (z,s) is just a linear transformation of both prices relative to F_D0. Inherit #452 parent mass and all first-transition signs. Use all 14 tree comparisons; never use the D observation, a future CPI print or any realized production to condition. Hold current spot nowcast at previous basis+z. Direct nonstructural competitors: plan + zero stock and zero basis, and same plan and zero stock with pre-announcement spread. No repricing or change to shocks. Compare #452 kernel unchanged.",
+  "scale": "Use the uncentered 2x2 second moment of paired changes in the next contract and next-to-second calendar spread over adjacent exchange sessions within each month 2024-01 through 2024-04. Dates must have price within high-low and positive open interest and volume on each contract at both endpoints. Same source, same dates and expiries throughout a pair. Scale by #449 remaining trading days. Main joint uses full matrix. Diagnostic diagonal removes cross entry without changing marginal scales. No ridge, estimation, bandwidth tuning or replacement after seeing results. If a matrix is singular, stop. Width is a proxy; calendar spread before delivery is not the observed later cash basis. Record minimum distances in the stated metric and effective sample size as actual support diagnostics, never drop dates based on either.",
+  "methods": [
+    "plain",
+    "spread",
+    "kernel",
+    "joint",
+    "diagonal"
+  ],
+  "quotes": [
+    "spot_close",
+    "spot_settle",
+    "wind_close",
+    "wind_settle"
+  ],
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "thresholds": "Keep original scores and calendar deletion rules. Count squared standardized nearest distance above 9 as a support warning, not an exclusion. Relative ESS below 0.01 is a separate numerical concentration flag. Use log-normalized weights, report underflow entries and preserve log scores without pruning the original branches. Cross-check both price coordinate systems. Publish ranges and counts, no linked private observations. No claimed improvement without checking each target, original release clock, full period and subwindows."
+}

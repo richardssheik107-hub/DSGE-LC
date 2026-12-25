@@ -1,16 +1,18 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](447a_lc_live_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](472a_lc_live_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
 
-[最新取舍](447a_lc_live_decision.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
+[最新取舍](472a_lc_live_decision.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
 | 想弄清的问题 | 推荐阅读顺序 |
 | --- | --- |
 | 真实数据已经覆盖到何时？ | [原月历](319_lc_emp_calendar.md) → [期现与实物](321_lc_emp_market.md) → [216](339_lc_emp216.md) → [钢联补充](348_lc_emp_steel.md) |
+| 公告前的报价能够解释多少产量和升贴水？ | [报价日](449_lc_live_prequote.md) → [产量](453_lc_live_output_increment.md) → [价格预期](457_lc_live_basis_expectations.md) → [双合约](464_lc_live_joint_quotes.md) |
+| 厂库调查与模型在哪里对不上？ | [方向](462_lc_live_market_follow.md) → [覆盖月数](467_lc_live_coverage_level.md) → [工艺周转](471_lc_live_route_turnover.md) → [共同改善的界限](472_lc_live_coverage_direction.md) |
 | 为什么产量需要和矿料一起看？ | [机时与到料](331_lc_emp_event.md) → [企业的货权](334_lc_emp_rawstock.md) → [外采库存](349_lc_emp_steel_feed.md) → [下游预告](351_lc_emp_steel_demand.md) |
 | 真实价量在同一模型里能否同时成立？ | [重算与实测](325_lc_emp_paired.md) → [同期变化](335_lc_emp_covariance.md) → [同段冲击历史](346_lc_emp_pathfit.md) → [日均核对](347_lc_emp_daily.md) |
 | 期货头寸、库存和价格如何共同决定？ | [主体与时点](03_dsge_blueprint.md) → [E01–E40](06_equation_chain.md) → [冲击传导](07_shock_transmission.md) → [局部解的限制](09_stochastic_computation.md) |
@@ -27,7 +29,7 @@
 
 <!-- research-index:start -->
 
-共 576 篇，分为 42 组。可在本页搜索编号或关键词，或从下表跳转。
+共 602 篇，分为 47 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -73,6 +75,11 @@
 | 430–435 | [供需消息、库存与价格时点](#section-430) | 7 |
 | 436–440a | [内生计划与联合市场检验](#section-436) | 6 |
 | 441–447a | [需求兑现、库存货权与观测范围](#section-441) | 8 |
+| 448–451 | [公告前报价与产量兑现](#section-448) | 4 |
+| 452–457 | [同约消息、厂库与期货升贴水](#section-452) | 6 |
+| 458–462 | [两份库存调查的共同约束](#section-458) | 5 |
+| 463–469 | [客户货权、双合约报价与库存覆盖](#section-463) | 7 |
+| 470–472a | [库存周转、生产工艺与可行边界](#section-470) | 4 |
 
 <a name="section-1"></a>
 
@@ -1025,6 +1032,77 @@
 | 446 | [增产当月，冶炼厂库存和可供流出的数量怎样变化](446_lc_live_survey_balance.md) | [程序](../scripts/lc_evidence/live_survey_balance.py) · [结果](validation/lc_evidence_live_survey_balance_20261225.json) · [测试](../tests/test_lc_live_survey_balance.py) |
 | 447 | [报价、产量和货权口径放宽后，还有几个月无法同时解释](447_lc_live_observed_sets.md) | [程序](../scripts/lc_evidence/live_observed_sets.py) · [结果](validation/lc_evidence_live_observed_sets_20261225.json) · [测试](../tests/test_lc_live_observed_sets.py) |
 | 447a | [需求兑现、厂库货权和真实市场联合约束](447a_lc_live_decision.md) | [程序](../scripts/lc_evidence/live_paired_public.py) · [结果](validation/lc_evidence_live_paired_public_20261225.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-448"></a>
+
+### 448–451　公告前报价与产量兑现
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 448 | [换一份厂库调查，增产与入库的关系为何反向](448_lc_live_inventory_clock.md) | [程序](../scripts/lc_evidence/live_inventory_clock.py) · [结果](validation/lc_evidence_live_inventory_clock_20261225.json) · [测试](../tests/test_lc_live_inventory_clock.py) |
+| 449 | [排产公告发出前，期货价格已经更新了多少](449_lc_live_prequote.md) | [程序](../scripts/lc_evidence/live_prequote.py) · [结果](validation/lc_evidence_live_prequote_20261225.json) · [测试](../tests/test_lc_live_prequote.py) |
+| 450 | [给定同一笔公告前报价，模型能多解释多少产量、库存与升贴水](450_lc_live_pricing_bridge.md) | [程序](../scripts/lc_evidence/live_pricing_bridge.py) · [结果](validation/lc_evidence_live_pricing_bridge_20261225.json) · [测试](../tests/test_lc_live_pricing_bridge.py) |
+| 451 | [价格偏离上月期价时，实产会偏离排产多少](451_lc_live_execution_slope.md) | [程序](../scripts/lc_evidence/live_execution_slope.py) · [结果](validation/lc_evidence_live_execution_slope_20261225.json) · [测试](../tests/test_lc_live_execution_slope.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-452"></a>
+
+### 452–457　同约消息、厂库与期货升贴水
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 452 | [把公告前的价格消息放回均衡分支，产量与升贴水的结果不同](452_lc_live_dated_children.md) | [程序](../scripts/lc_evidence/live_dated_children.py) · [结果](validation/lc_evidence_live_dated_children_20261225.json) · [测试](../tests/test_lc_live_dated_children.py) |
+| 453 | [公告前的期货价格能稳定改善产量判断吗](453_lc_live_output_increment.md) | [程序](../scripts/lc_evidence/live_output_increment.py) · [结果](validation/lc_evidence_live_output_increment_20261225.json) · [测试](../tests/test_lc_live_output_increment.py) |
+| 454 | [公告前两张期货的价差能否判断本月升贴水](454_lc_live_curve_bridge.md) | [程序](../scripts/lc_evidence/live_curve_bridge.py) · [结果](validation/lc_evidence_live_curve_bridge_20261225.json) · [测试](../tests/test_lc_live_curve_bridge.py) |
+| 455 | [换一份厂库调查，模型的库存判断还成立吗](455_lc_live_stock_target.md) | [程序](../scripts/lc_evidence/live_stock_target.py) · [结果](validation/lc_evidence_live_stock_target_20261225.json) · [测试](../tests/test_lc_live_stock_target.py) |
+| 456 | [升贴水偏差来自原定价，还是来自公告前的消息](456_lc_live_basis_increment.md) | [程序](../scripts/lc_evidence/live_basis_increment.py) · [结果](validation/lc_evidence_live_basis_increment_20261225.json) · [测试](../tests/test_lc_live_basis_increment.py) |
+| 457 | [升贴水随消息调整时，预期现货与风险补偿各起了什么作用](457_lc_live_basis_expectations.md) | [程序](../scripts/lc_evidence/live_basis_expectations.py) · [结果](validation/lc_evidence_live_basis_expectations_20261225.json) · [测试](../tests/test_lc_live_basis_expectations.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-458"></a>
+
+### 458–462　两份库存调查的共同约束
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 458 | [同一组模型权重能否兼顾两份厂库调查和期货定价](458_lc_live_survey_mixture.md) | [程序](../scripts/lc_evidence/live_survey_mixture.py) · [结果](validation/lc_evidence_live_survey_mixture_20261225.json) · [测试](../tests/test_lc_live_survey_mixture.py) |
+| 459 | [允许厂库在两次周记录之间变动，库存和升贴水能否同时改善](459_lc_live_month_bound.md) | [程序](../scripts/lc_evidence/live_month_bound.py) · [结果](validation/lc_evidence_live_month_bound_20261225.json) · [测试](../tests/test_lc_live_month_bound.py) |
+| 460 | [两项指标就能定位库存与升贴水之间的冲突](460_lc_live_survey_bounds.md) | [程序](../scripts/lc_evidence/live_survey_bounds.py) · [结果](validation/lc_evidence_live_survey_bounds_20261225.json) · [测试](../tests/test_lc_live_survey_bounds.py) |
+| 461 | [同一笔价格变化为何引出不同的库存和升贴水判断](461_lc_live_news_channels.md) | [程序](../scripts/lc_evidence/live_news_channels.py) · [结果](validation/lc_evidence_live_news_channels_20261225.json) · [测试](../tests/test_lc_live_news_channels.py) |
+| 462 | [排产公告前的期货涨跌与随后市场变化](462_lc_live_market_follow.md) | [程序](../scripts/lc_evidence/live_market_follow.py) · [结果](validation/lc_evidence_live_market_follow_20261225.json) · [测试](../tests/test_lc_live_market_follow.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-463"></a>
+
+### 463–469　客户货权、双合约报价与库存覆盖
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 463 | [把客户库存计入比例从零连续放宽至全部](463_lc_live_custody_range.md) | [程序](../scripts/lc_evidence/live_custody_range.py) · [结果](validation/lc_evidence_live_custody_range_20261225.json) · [测试](../tests/test_lc_live_custody_range.py) |
+| 464 | [排产公布时，同时读取两张合约能改善定价吗](464_lc_live_joint_quotes.md) | [程序](../scripts/lc_evidence/live_joint_quotes.py) · [结果](validation/lc_evidence_live_joint_quotes_20261225.json) · [测试](../tests/test_lc_live_joint_quotes.py) |
+| 465 | [多看一张期货合约，能否同时改善厂库和升贴水](465_lc_live_joint_inventory.md) | [程序](../scripts/lc_evidence/live_joint_inventory.py) · [结果](validation/lc_evidence_live_joint_inventory_20261225.json) · [测试](../tests/test_lc_live_joint_inventory.py) |
+| 466 | [直接检查五个客户库存计入比例](466_lc_live_custody_checks.md) | [程序](../scripts/lc_evidence/live_custody_checks.py) · [结果](validation/lc_evidence_live_custody_checks_20261225.json) · [测试](../tests/test_lc_live_custody_checks.py) |
+| 467 | [只改变客户货的计入比例，能解释厂库覆盖月数吗](467_lc_live_coverage_level.md) | [程序](../scripts/lc_evidence/live_coverage_level.py) · [结果](validation/lc_evidence_live_coverage_level_20261225.json) · [测试](../tests/test_lc_live_coverage_level.py) |
+| 468 | [库存和升贴水能否同时向正确方向调整](468_lc_live_custody_cone.md) | [程序](../scripts/lc_evidence/live_custody_cone.py) · [结果](validation/lc_evidence_live_custody_cone_20261225.json) · [测试](../tests/test_lc_live_custody_cone.py) |
+| 469 | [加入另一交割期报价后，货权与月末差异还能解释多少](469_lc_live_dual_custody.md) | [程序](../scripts/lc_evidence/live_dual_custody.py) · [结果](validation/lc_evidence_live_dual_custody_20261225.json) · [测试](../tests/test_lc_live_dual_custody.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-470"></a>
+
+### 470–472a　库存周转、生产工艺与可行边界
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 470 | [模型之外补一笔固定库存能否解释水平差距](470_lc_live_inventory_offset.md) | [程序](../scripts/lc_evidence/live_inventory_offset.py) · [结果](validation/lc_evidence_live_inventory_offset_20261225.json) · [测试](../tests/test_lc_live_inventory_offset.py) |
+| 471 | [各工艺的固定周转时间能否解释库存差距](471_lc_live_route_turnover.md) | [程序](../scripts/lc_evidence/live_route_turnover.py) · [结果](validation/lc_evidence_live_route_turnover_20261225.json) · [测试](../tests/test_lc_live_route_turnover.py) |
+| 472 | [允许客户货低比例计入时，七项误差能否一起下降](472_lc_live_coverage_direction.md) | [程序](../scripts/lc_evidence/live_coverage_direction.py) · [结果](validation/lc_evidence_live_coverage_direction_20261225.json) · [测试](../tests/test_lc_live_coverage_direction.py) |
+| 472a | [从真实市场对照回到库存周转和跨期定价](472a_lc_live_decision.md) | — |
 
 [返回分主题目录](#分主题目录)
 

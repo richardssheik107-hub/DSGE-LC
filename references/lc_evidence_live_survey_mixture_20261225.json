@@ -1,0 +1,28 @@
+{
+  "id": 458,
+  "parents": [
+    452,
+    453,
+    455,
+    456
+  ],
+  "known": "No single frozen tree improves both surveys' stock growth and coverage together under the core #455 comparison. The 22-observation basis benchmark is also hard to beat. No mixtures examined when locking this screen. This is a necessary-condition study using the same historical comparisons, not estimation or model selection.",
+  "inputs": "#455 archived joint dated comparison, spot_close, same delivery kernel only. Keep the same historical observations and signs. All 14 fixed sets of responses. Compare using the steel survey's matched quantity and SMM's matching total. Main SMM month label is last observation, repeat with the existing prorated close. Separate each #455 calendar removal, 8 shorter-window and 13 extended comparisons. No shifting one survey to another, no deletion on results.",
+  "methods": [
+    "growth",
+    "stock_pair",
+    "with_quantity",
+    "joint"
+  ],
+  "targets": "In order, two log stock growth errors against zero; add two log coverage errors u-q against -H where H is the SAME mixed production forecast on both sides; add two production errors (survey and three primary routes) against the bulletin g; finally add B against zero. Compare all active errors separately. Spot is identical. Quantities/coverage never use a denominator inferred from production fit.",
+  "design": "Single simplex vector w across all dates, responses and targets within a comparison. With alpha in (0,1], H=g+alpha*Yw, stock=alpha*Uw, log basis=alpha*Bw. Test alpha=1 separately and existence for the full interval, allowing all 14 sets and separately the four dynamic layers #457. Only mixtures of responses. These are deliberately more permissive than the existing finite solutions. Failure on the larger class excludes its subsets; feasibility is a hindsight witness only and does not turn a mixture into a competitive equilibrium.",
+  "math": "For each target compute SSE change divided by alpha and by the SSE when alpha=0. Each is L*w + alpha*w'Qw, including Q=U'U-U'Y-Y'U for matched coverage. To exclude a solution exhibit a convex combination of the targets with all pair coefficients of the symmetrized quadratic strictly positive (both interval endpoints when shrinking), or a verified affine minorant on the simplex. Test bounds by direct finite products, never by solver status. For a feasible witness use one common w and positive alpha and directly recompute each original paired loss. Otherwise classify undetermined. No reporting a favorable single fit as selected model.",
+  "numerics": {
+    "certificate": 1e-8,
+    "witness": 1e-8,
+    "optimization_tolerance": 1e-11,
+    "iterations": 300,
+    "starts": "uniform, relaxed barycenter if available, each pure feasible corner, then midpoint with uniform if unresolved; never use a fitted vector from a separate calendar window"
+  },
+  "release": "Keep w, alpha, calendar residuals and detailed certificates private. Publish only counts/categories, rounded main margins where informative and aggregate SHA256. No assumption that 14 combinations are independent; no statistical significance or extrapolation."
+}

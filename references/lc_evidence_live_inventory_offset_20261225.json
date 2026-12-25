@@ -1,0 +1,13 @@
+{
+  "id": 470,
+  "parents": [
+    395,
+    452,
+    467
+  ],
+  "known": "The #467 domestic comparisons report average predicted stocks near 0.12-0.14 months, pooled maximum near 0.22 and many higher observed coverage levels. No offset, fixed-days, joint affine or minimum turnover results have been examined. Do not fit the next model here; test necessary accounting restrictions on a proposed omitted stock component.",
+  "method": "Take #467's same physical stocks, quantities and endpoints. Allow the modeled portion in each month independently anywhere from zero to the largest full-stock ratio in the 14 frozen sets, or the four fully dynamic layer sets. This relaxation ignores continuity, response weights, prices and even the strictly positive physical minimum. Apply this ratio to that month's survey production in tonnes. Test whether adding an omitted nonnegative stock of (i) constant tonnes, (ii) constant months of observed output, (iii) constant days of output, (iv) nonnegative constant tonnes plus constant months, (v) nonnegative constant tonnes plus constant days can cover every observation. Test also an unrestricted nondecreasing omitted stock in tonnes. Passing these necessary conditions is not a validation of such a stock, and no omitted stock is inserted into an equation.",
+  "sample": "Matched 12 steel, matched 12 SMM, longer 22 steel; same #467 survey levels. Try matched and maximally permissive band [min observed stock endpoints, max endpoints] with quantity independently spanning matched, primary and rounding as in #467; no aggregation of the surveys. Daily rate is monthly tonnes / number of calendar days. No interpolation across missing April. Report one-raw-month removal stability, removing SMM observations using an omitted later weekly label too where the band is allowed. No claim that the observed inventory can move arbitrarily within this band.",
+  "certificate": "Each stock requires Slo-(cap+k/d)Qhi <= A <= Shi-(k/d)Qlo, for d=1 (monthly) or calendar days, A,k>=0. Eliminate A pairwise, verify each feasibility result independently via linear programming. For unrestricted omitted tonnes derive the required monthly interval and compute minimum total absolute change and minimum drawdown flow over adjacent observed months only, breaking links at omitted months. Verify via LP and direct interval recursion. Nondecreasing level test uses all dates in time order, not only adjacent. Publish pass/fail and omission counts plus coarse lower bounds normalized by total upper output on linked destination months; not a reconstruction of transactions. Private date records and margins remain local.",
+  "tolerance_tonnes": 0.000001
+}

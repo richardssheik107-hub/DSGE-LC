@@ -1,0 +1,66 @@
+{
+  "id": 465,
+  "parents": [
+    448,
+    452,
+    455,
+    458,
+    459,
+    460,
+    464
+  ],
+  "known": "The single-quote, full physical-inventory conflict is known (#459). #464 joint pricing protocol and implementation available. No two-quote inventory, survey or mixture scores inspected before registration. Retrospective screen, not fitting prices, inventory, or a new equilibrium.",
+  "pins": {
+    "live_month_bound": "c990232de1817adcbc7c0ee5bb7b1e686849d6f01f112d3f76e051000bf55697",
+    "joint_protocol": "7dc635a9eba8d323925f11098c67458b1a2b40d7edd1ced70f41818d12f72b66"
+  },
+  "sample": "#455 paired 12 changes ending 2025-08, preserve April base for May, exclude the same-day bulletin, spot_close, same delivery, all authorized archive observations. Retain #464 warnings and underflows. Keep #459 survey matching, client stock fully included. Do not replace the zero basis comparator by the pre-release spread.",
+  "methods": [
+    "kernel",
+    "joint",
+    "diagonal"
+  ],
+  "pools": [
+    "kernel",
+    "joint",
+    "diagonal",
+    "pooled"
+  ],
+  "scopes": [
+    "all",
+    "dynamic"
+  ],
+  "scales": [
+    "fixed",
+    "flexible"
+  ],
+  "clocks": [
+    "last",
+    "calendar",
+    "movable"
+  ],
+  "inputs": "Keep 14 #452 levels and, separately, four nonterminal depth-6 layer-3 comparisons. Check kernel against the original forecasts first. Joint is #464's two-price full second moment, diagonal retains its marginal widths. Pooled simplex over all three sets is a relaxation, not a fourth filter. Use one constant simplex across dates and outcomes. Unit scale; separately one common scale in (0,1].",
+  "targets": [
+    "steel_stock",
+    "smm_stock",
+    "steel_cover",
+    "smm_cover",
+    "steel_quantity",
+    "primary_quantity",
+    "basis"
+  ],
+  "pair": [
+    1,
+    6
+  ],
+  "loss": "As #459. Require strict SSE reduction separately for each selected outcome. Steel with matching survey output, SMM with total output including recycling. Add the same stock increment to each coverage benchmark -H, H = plan + scaled quantity surprise. Benchmark zero for stock growth and log next-month basis, plan for quantity growth. Normalize by positive last-label zero-scale SSE, and check a feasible witness against the chosen observations' own zero-scale SSE too. Report individual raw forecast gains before pair and seven-goal feasibility. No model choice. Audit effective sample mass and distance flags only as diagnostics.",
+  "timing": "Last in-month weekly, calendar month end prorated on levels, then a single shared monthly level anywhere between last and first subsequent survey labels, fixed if exact. Calendar and movable comparisons are ex post only. Adjacent actual changes share the monthly level. Favorable endpoints for a given common stock response apply equally to both SMM targets. A success at a fixed clock proves existence in the movable set. Never select quotes, rows or subsets retrospectively.",
+  "proof": "Pair and all seven count separately. Seek nonnegative weighted pair-coefficient bounds as in #459, with shrinkage endpoints 0 (limit only) and 1 when free. Allowed alternatives: convex supporting planes and partitions as #460, or enumeration of all 2048 shared endpoint vertices. Exclusion of the pair excludes seven. Verify any proposed witness against original paired SSE, respecting common scale, mixture and shared monthly levels, all observations. Failure of a search is undetermined. Keep all statuses. No need to force a seven-target resolution by exhaustive search.",
+  "numerics": {
+    "margin": 1e-8,
+    "absolute_check": 1e-10,
+    "solver_target": 1e-11,
+    "max_steps": 400
+  },
+  "release": "A/B replication and independent direct verification. Publish group counts and statuses only. Keep individual outcomes, time series, mixtures, classifier coefficients, and date-by-date diagnostics in the authorized local directory."
+}

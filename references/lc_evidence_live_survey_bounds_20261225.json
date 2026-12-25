@@ -1,0 +1,11 @@
+{
+  "id": 460,
+  "parents": [
+    455,
+    458
+  ],
+  "known": "In #458 the simple pair bound and direct witnesses settled 529 comparisons, leaving 47 unknown. No evidence that the 47 fail, and no changes to targets, masks or tolerances permitted. Original 576 classifications remain published. Also check what the joint exclusion requires in the 12-observation panel using all 14 responses and a common shrink factor.",
+  "purpose": "Resolve exactly those 47 open cases. Separately determine whether a conflict is already present in individual targets or pairs. Enumerate all seven singletons and 21 pairs, both last and prorated SMM level, all 14 sets, the 12 main months, alpha in (0,1]. Feasible witnesses across pairs can differ. They are not model rankings.",
+  "method": "Keep #458 normalized paired SSE differences exactly. On any closed interval of alpha use original pair coefficients, then add valid lower bounds by subtracting a positive semidefinite quadratic alpha*||(D+M)(w-v)||^2 at simplex point v, where D is correction and M is change in comparator. Nonnegative combinations strictly positive at all weight pairs and interval endpoints give exclusion. If required bisect the alpha interval, or divide simplex along one edge. Verify every bound from the original unexpanded residual vectors, classify only if each leaf has a strict certificate. A positive alpha feasible point requires a raw improvement for every comparison as in #458. A node or optimizer failure cannot imply exclusion.",
+  "thresholds": "Same strict lower certificate >1e-8 and margin >1e-8 for original direct scaled SSE improvement as #458. At most 12 lower planes per node, depth 22 and 2047 nodes per case. If unresolved, keep that case undecided. Replay all 529 earlier certificates, no overwriting #458. No public raw witnesses or vector components; counts and provenance only."
+}

@@ -1,0 +1,35 @@
+{
+  "id": 456,
+  "parents": [
+    449,
+    452,
+    454
+  ],
+  "known": "Exploratory follow-up. Before defining this comparison, #452 showed quantity gains with kernel weights and worse basis and joint errors than the zero-basis bulletin comparator, #454 showed that carrying the latest curve had no consistent advantage. Those dates are not a new holdout. No results yet for the signal-only correction, implied next quotation, or error accounting.",
+  "question": "Does the level the model already assigns to the next basis, or the change attributed to the price update, damage the joint score? Does a better basis score also help the implied next delivery valuation?",
+  "sample": "All 14 frozen comparisons, current delivery leg only, dates and masks exactly as #452 (same #449 clock). Primary spot_close / early 22. Also initial, extension and clean, both alternate spot and settlement subject to original common mask. Use observed z before the plan bulletin; no current outcomes in the forecast. Identical joint weighting to #450. No recalibration, trimming or change to model states.",
+  "construction": "Hold p_hat=b0+z, q_hat=g+Y_kernel, u_hat=U_kernel throughout. B0=model next log basis forecast without z under the same plan/previous basis weights, B1=kernel forecast with z, d=B1-B0. S=log(next_B/same_B). Compare zero, B0, B1, d, S and S+d. Additional plain benchmark (p_hat,g,0,0) as #452. S+d may double count the same information. All hybrids are attribution diagnostics, not proposed policies or solutions.",
+  "methods": [
+    "zero",
+    "prior",
+    "kernel",
+    "increment",
+    "spread",
+    "spread_increment"
+  ],
+  "windows": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "quotes": [
+    "spot_close",
+    "spot_settle",
+    "wind_close",
+    "wind_settle"
+  ],
+  "accounting": "Relative to zero basis the normalized SSE difference is norm(a)^2-2*dot(a,b), divided by norm(b)^2. Split model kernel penalty exactly into prior level, incremental penalty alone and cross term. Also center the kernel into a constant mean-bias component and a covariance/variance component for diagnosis. For an increment d over a fixed anchor a report dot(d,b-a) and ||d||^2 scaled by ||b||^2. Distinguish alignment from magnitude; no fitted slope. Report whether any positive scaling of d can improve basis against zero and against B0. Evaluate joint term removals at fixed scores and all linked calendar month exclusions for basis and joint4.",
+  "next_price": "The observed next delivery value relative to earlier spot in real logs is p+b. Fix the same price p_hat. Compare p_hat+a with p+b relative to p_hat alone. Check (p_hat+a-p-b)^2 = (p_hat-p)^2 + (a-b)^2 + 2*(p_hat-p)*(a-b). This diagnostic has a common denominator, not an additional independent target or a new normalization for the original score.",
+  "disclosure": "Keep all dated outputs, exact score decompositions and omissions private. Publish category counts for all comparisons, main rounded ranges and hashes. No public monthly panels. Validate against the upstream joint4 and direct quotation arithmetic. No reclassification of the original gate."
+}

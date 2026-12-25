@@ -1,0 +1,21 @@
+{
+  "id": 461,
+  "parents": [
+    432,
+    445,
+    452,
+    457,
+    460
+  ],
+  "known": "#457: across the 4 comparisons whose second generation still has a dynamic decision, the change in G accounts for nearly all of the change in the predicted basis. #460: the SMM inventory and basis improvements conflict in the common 12 months. We have not projected the signals onto continuation price and the three physical news signs or on the custody decomposition of the forecasts.",
+  "targets": "Use all four _6_3 cases from #457 and fixed spot_close/same prior and kernel from #452. Date-level predicted values are changes from prior to kernel, NOT realized structural shocks. X=log(P1/F0), G=log(E[P2]/P1), C=G+X=log(E[P2]/F0), J=Jensen gap, R=log(E[P2]/F1), B=G-R. Y=log(Q1/N0), U=physical stock log growth split exactly into free, earmarked and client. Use U-Y for the revision in coverage; plan g remains fixed. Rebuild all uncollapsed uniform second-stage pricing checks. No use of future observed outcomes for construction.",
+  "decomposition": "Prior w and conditional pi over child signs using #452. Decompose the pricing update into (w_new-w)*unconditional child means and the remaining repricing within each parent. The latter is an exact Walsh expansion with all 7 nonempty products from #432; retain demand, operating cost, investment price and combined interactions. Repeat accounting with parents held at their prior masses. No partial-equilibrium intervention. Reconcile every mean to #452 and #457. No renormalization or optimization on performance.",
+  "measure": "For both initial and updated absolute predictions, and for the update and all its components, use the same market z as #449, report sum(z*y)/sum(z*z) and the demeaned analog. For the projected U-Y update, the bulletin contribution cancels. For cross-check, also report projections of forecast levels g+Y and U-(g+Y) (NOT U-Y). Verify B=C-X-R and G=C-X and the custody identity pointwise and in every contribution. Compare direction and scale descriptively to #462. Do not interpret a coefficient as causal pass-through or posterior draws.",
+  "windows": {
+    "paired": "same 12 as #455 to 2025-08",
+    "full": "22 observations as #449",
+    "future": "first 21 with later observed return",
+    "extension": "last 9 as #452"
+  },
+  "disclosure": "Report only rounded aggregate ranges, no complementary full and one-short coefficient panels; future projections local only. #457 still counts all 22 basis observations. Do not publish rows or protected values. Verify two ledgers separately."
+}

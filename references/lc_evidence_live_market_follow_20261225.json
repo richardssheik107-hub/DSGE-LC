@@ -1,0 +1,61 @@
+{
+  "id": 462,
+  "parents": [
+    321,
+    359,
+    361,
+    448,
+    449,
+    455,
+    457
+  ],
+  "known": "Retrospective. #449 price updates reduce contemporaneous spot error, #455 reports survey-dependent inventory and #457 isolates a large expectations component in model basis updates. The new market-only follow-through slopes have not been inspected; no structural refit, posterior, shock label, parameter, causal claim or new holdout.",
+  "primary": "Use the bulletin calendar and pre-bulletin change z of #449 same, close. The main spot source is SMM. D0 and D are consecutive-calendar-month tenth exchange sessions. B is strictly before the plan announcement. Compute physical inventory growth and stock per monthly output using same-source realized quantities only. No plan error or output regression. First compare all outcomes on identical #455 12 links and then each on its available long panel. The largest matched steel panel is 22 months. SMM checks stay on 12 links with both intake endpoints. No post-registration weekly fill.",
+  "clock": "2024-08 through 2026-06. Skip 2025-04 because D and the announcement coincide, without bridging. Restrict common to 2024-08 through 2025-08. Keep only the #449 two valid endpoints on both contracts for each z quote. Keep 2026-06 for contemporaneous outcomes, drop only its unobserved return and excess (neither next spot source nor July CPI is available). Use chronological successors independent of the next announcement's eligibility. Every comparison with a return uses exactly its own matched rows.",
+  "prices": "z=log(F_B/F_D0) on the target expiry; next uses the following expiry on the same days. Y includes basis=log(F1_D/P_D), future=log(P_Dnext/P_D)-log(CPI_next/CPI_D), excess=future-basis. Reconcile excess to forward return with the common current spot canceled. For basis, use previous F2/P0 plus current F1 over previous F2 log change less contemporaneous nominal spot growth. For future, separate next nominal spot growth and CPI. Use SMM and Wind with both close and settlement outcomes for each close/settlement and same/next z. In addition use the identical settlement-eligible mask for close z. #457 same-leg observations must match for all tree labels and both algorithms. Never impute or treat settlement anomalies as zero.",
+  "inventory": "u=delta log I, cover=delta log(I/Q). Check Mysteel plant inventory against realized same-survey output. Check last-week SMM and #455 prorated month-end SMM with the corresponding workbook volume (equal to primary plus recycling on these dates). Both have common primary and common recycling-inclusive volume controls. Decompose coverage into stock and denominator projections, also hold one shared uncertain SMM log endpoint per month in the week bracket. Do not treat inventory, its publication date, calendar interpolation or later quantities as observed in advance.",
+  "projection": "Use equal-weight origin slope sum(zY)/sum(z^2) and intercept slope sum((z-mean(z))*Y)/sum((z-mean(z))^2). A coefficient is in log change units per log signal. A direction is retained if it exceeds 1e-12 in absolute value and survives every linked omission with the same sign. Compare both conventions. Decompose point coefficients linearly on identical dates; do not assign a risk premium to realized excess. Keep gross top absolute numerator share and full omission paths locally. For SMM compute the exact projection range by combining the shared monthly log endpoint coefficients before bounding. Separately recompute bounds after every omission.",
+  "delete": "For each comparison omit one raw calendar month and all rows using any affected period. Always include t-1/t for z and inventory. For common and matched future panels take the union including t+1 for the future spot and all right weekly labels touching either inventory endpoint. For full 22-month contemporaneous rows take only t-1,t. On all panels also omit each target row singly. Recenter and recompute denominators for every retained subset. Never bridge gaps. No trading-date tuning.",
+  "release": "Public release only coarse projections and aggregate direction, robustness and count diagnostics; no dates of influence or dated prices, returns, signs, or positions. Avoid publishing the 21-month basis separately from its 22-month version. Keep the same-sample identities in the private tables. No close-vs-settle filtered exact monthly subtractions. Use signed 0.05 grids for main slope values and 0.10 grids for bands, with zero-tolerance sign counts based on unrounded data. Keep alternative controls grouped. Hash A/B tables. Validate locally using independent signals, inventory endpoints and dated returns. Public tests need no private data.",
+  "eps": 1e-12,
+  "paired": [
+    "2024-08",
+    "2025-08"
+  ],
+  "long": [
+    "2024-08",
+    "2026-06"
+  ],
+  "excluded": "2025-04",
+  "methods": [
+    "origin",
+    "centered"
+  ],
+  "signals": [
+    "close",
+    "settle",
+    "close_valid"
+  ],
+  "legs": [
+    "same",
+    "next"
+  ],
+  "spots": [
+    "spot",
+    "wind"
+  ],
+  "fields": [
+    "close",
+    "settle"
+  ],
+  "sources": {
+    "emp_market": "29125e34b9d2f51aef9ed679544e91e7ccfec81cd55187785e0a24c63d0d1148",
+    "live_curve": "da29ee566d7f22a648b986966183a9f5beb0d34d6641da3257b02baa7cb442a6",
+    "live_prequote": "1b9ba05fa3166308d3e59fb065f484afb3846b2501c682d2e59968852a53d1b3",
+    "live_stock_target": "8f1887b11ff4eda8abef711727e891cf4966350565430dc5a7e68e3d89a6a093",
+    "live_inventory_clock": "41dc3358a09bffb5a97b945c8964fff301e35588d1dc98f85d1b994b8c8f4397",
+    "live_basis_expectations": "1d1d5964b788337feba2b369c90c714fa6e1cad59d08344d36d14f3cd502cb25",
+    "live_plan": "8ba26e3414e0b790d7db1bcd58c6b48f110a8206f4645beeee76d839c8ffa0be",
+    "emp_routes": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82"
+  }
+}

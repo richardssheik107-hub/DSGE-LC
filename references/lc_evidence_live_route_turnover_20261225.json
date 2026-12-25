@@ -1,0 +1,14 @@
+{
+  "id": 471,
+  "parents": [
+    320,
+    467,
+    470
+  ],
+  "known": "#470 rules out one fixed quantity plus one common fixed inventory duration over the three complete panels, subject to the existing tree support. Route shares changed after 2024. No turnover feasibility analysis by route observed yet. Ex post feasibility, not an estimator of actual reported turnover.",
+  "design": "Continue the #470 deliberately loose interval on the modeled portion from zero to maximum branch months times observed output. Allow the omitted part to be any nonnegative constant tonnage plus one time-invariant nonnegative duration for each of spodumene, mica and brine; additionally allow secondary/recycled output its own rate. Both months of actual monthly volume and days of calendar-day output. Test (1) direct archived tonnes, (2) rescale route shares to exactly the survey's same monthly production, (3) as a conservative sensitivity, allow either scale independently by term using the highest and lowest admissible observation and route-volume endpoints and half tonne rounding per line. No assertion that the two producer samples match route reports. Do not assume constant utilization or infer stock ownership.",
+  "bound": "For bands and K active lines, lower and upper design rows for the omitted stock are (1,x_lo) and (1,x_hi). Require (1,x_lo)*beta<=I_hi, (1,x_hi)*beta+(cap+delta)*Q_hi>=I_lo, beta and delta nonnegative. Delta is the minimum extra allowance in months on top of the model's full-stock upper bound, taken constant for all months; it is not added to the model. Solve LP, then check a feasible primal and a dual lower bound via the original inequalities. Positive certified minima exclude the fixed allowances. A zero witness establishes logical possibility on these intervals, not a model. No fitted route values published or used.",
+  "coverage": "All three historical #470 panels and two support groups, 3 and 4 routes, month/day units, direct tonnes with matched data, matched shares with matched data, and outer envelope with widened endpoints. Repeat raw-month omissions for upper envelope. Preserve each supplier separately. Explicitly check the simple common-duration cases in #470 via a single-column subspace. Public counts and conservative rounded minima only. Local LP certificates. No extrapolation from 12 to 22 or mixing alternate stock surveys.",
+  "feasibility_tonnes": 0.00001,
+  "positive_lower_months": 1e-7
+}
