@@ -1,4 +1,5 @@
 import unittest
+from tests.lc_live_highs import setUpModule
 import warnings
 import numpy as np
 from scipy.optimize import OptimizeWarning, linprog

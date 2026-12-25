@@ -4,6 +4,7 @@ from collections import defaultdict
 from itertools import combinations, product
 from pathlib import Path
 import unittest
+from tests.lc_live_highs import setUpModule
 import warnings
 
 import numpy as np

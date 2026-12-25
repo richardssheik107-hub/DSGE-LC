@@ -1,6 +1,7 @@
 """Portable witnesses and wrong-kernel counterexamples for the independent 362 review."""
 from math import log
 import unittest
+from tests.lc_live_highs import setUpModule
 
 import numpy as np
 

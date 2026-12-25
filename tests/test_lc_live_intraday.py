@@ -3,6 +3,7 @@ import argparse
 from itertools import product
 from pathlib import Path
 import unittest
+from tests.lc_live_highs import setUpModule
 
 import numpy as np
 
