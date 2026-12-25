@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 
 from . import live_plant_scale as p
+from .live_paired_public import redact, blocked
 from .record import (ROOT,VERIFY,read,digest,rows,months,require,check_hashes,
                      private_directory,fingerprints,write_json,finish)
 
@@ -159,6 +160,8 @@ def validate(obj):
                 ('full' in a['panels'])==(s['solved']==112) and a['trend']['train']==16,
                 'Preserve earlier restrictions')
         for k,z in a['panels'].items():
+            if k=='full' and blocked(z):
+                continue
             require(z['n']=={'early':13,'full':14}[k],'Calendar')
             for col in ('baseline','revision'):
                 require(0<=z[col]['nonpositive']<=z['n']*8 and z[col]['flow_rms']>=0.,
@@ -201,4 +204,4 @@ if __name__=='__main__':
         r = join(a.dest)
         write_json(a.dest/'audit.json',r)
         if a.public:
-            write_json(OUT,r)
+            write_json(OUT,redact('expansion_net',r))

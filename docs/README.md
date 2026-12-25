@@ -1,10 +1,10 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](423a_lc_live_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](447a_lc_live_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
 
-[最新取舍](423a_lc_live_decision.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
+[最新取舍](447a_lc_live_decision.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
@@ -27,7 +27,7 @@
 
 <!-- research-index:start -->
 
-共 549 篇，分为 38 组。可在本页搜索编号或关键词，或从下表跳转。
+共 576 篇，分为 42 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -69,6 +69,10 @@
 | 406–410 | [排产、工艺成本与期现价差](#section-406) | 5 |
 | 411–418 | [逐月延续、借款限制与跨期一致性](#section-411) | 8 |
 | 419–423a | [信息时点、抽样与实际排产](#section-419) | 6 |
+| 424–429 | [真实供给与开工决策](#section-424) | 6 |
+| 430–435 | [供需消息、库存与价格时点](#section-430) | 7 |
+| 436–440a | [内生计划与联合市场检验](#section-436) | 6 |
+| 441–447a | [需求兑现、库存货权与观测范围](#section-441) | 8 |
 
 <a name="section-1"></a>
 
@@ -958,6 +962,69 @@
 | 422 | [末期劳动者无法继续借款时，滚动判断能接上几组](422_lc_live_worker.md) | [程序](../scripts/lc_evidence/live_worker.py) · [结果](validation/lc_evidence_live_worker_20261225.json) · [测试](../tests/test_lc_live_worker.py) |
 | 423 | [逐月抽样时，最新的冲击为什么容易集中在少数几种组合](423_lc_live_signal_sampling.md) | [程序](../scripts/lc_evidence/live_signal_sampling.py) · [结果](validation/lc_evidence_live_signal_sampling_20261225.json) · [测试](../tests/test_lc_live_signal_sampling.py) |
 | 423a | [真实价量、库存和升贴水对模型提出了哪些限制](423a_lc_live_decision.md) | [程序](../scripts/lc_evidence/live_market_public.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-424"></a>
+
+### 424–429　真实供给与开工决策
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 424 | [换一种抽样方法，滚动判断会不会改善](424_lc_live_strata.md) | [程序](../scripts/lc_evidence/live_strata.py) · [结果](validation/lc_evidence_live_strata_20261225.json) · [测试](../tests/test_lc_live_strata.py) |
+| 425 | [剔除自然日和扩张趋势后，排产能否同时解释产量和价格](425_lc_live_plant_scale.md) | [程序](../scripts/lc_evidence/live_plant_scale.py) · [结果](validation/lc_evidence_live_plant_scale_20261225.json) · [测试](../tests/test_lc_live_plant_scale.py) |
+| 426 | [前期估出的产线扩张速度能延续多久](426_lc_live_scale_path.md) | [程序](../scripts/lc_evidence/live_scale_path.py) · [结果](validation/lc_evidence_live_scale_path_20261225.json) · [测试](../tests/test_lc_live_scale_path.py) |
+| 427 | [扣除模型已有的扩产后，排产对价量的解释有多大变化](427_lc_live_expansion_net.md) | [程序](../scripts/lc_evidence/live_expansion_net.py) · [结果](validation/lc_evidence_live_expansion_net_20261225.json) · [测试](../tests/test_lc_live_expansion_net.py) |
+| 428 | [换入排产后，升贴水误差主要来自现货还是期货](428_lc_live_contract_effect.md) | [程序](../scripts/lc_evidence/live_contract_effect.py) · [结果](validation/lc_evidence_live_contract_effect_20261225.json) · [测试](../tests/test_lc_live_contract_effect.py) |
+| 429 | [行业扩张能直接转为当月产量吗](429_lc_live_scale_decision.md) | [程序](../scripts/lc_evidence/live_scale_decision.py) · [结果](validation/lc_evidence_live_scale_decision_20261225.json) · [测试](../tests/test_lc_live_scale_decision.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-430"></a>
+
+### 430–435　供需消息、库存与价格时点
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 430 | [同一份排产计划下，需求消息能解释价格和产量同时上升吗](430_lc_live_joint_news.md) | [程序](../scripts/lc_evidence/live_joint_news.py) · [结果](validation/lc_evidence_live_joint_news_20261225.json) · [测试](../tests/test_lc_live_joint_news.py) |
+| 430a | [能否在月初前看见磷酸铁锂排产的增长方向](430a_lc_live_predemand.md) | [程序](../scripts/lc_evidence/live_predemand.py) · [结果](validation/lc_evidence_live_predemand_20261225.json) · [测试](../tests/test_lc_live_predemand.py) |
+| 431 | [排产、执行偏差和统计范围如何影响价量同向变化](431_lc_live_comovement.md) | [程序](../scripts/lc_evidence/live_comovement.py) · [结果](validation/lc_evidence_live_comovement_20261225.json) · [测试](../tests/test_lc_live_comovement.py) |
+| 432 | [需求走强时价量同升，为何合在一起却呈负相关](432_lc_live_factor_mix.md) | [程序](../scripts/lc_evidence/live_factor_mix.py) · [结果](validation/lc_evidence_live_factor_mix_20261225.json) · [测试](../tests/test_lc_live_factor_mix.py) |
+| 433 | [排产公告前后，同一份碳酸锂期货合约如何变化](433_lc_live_plan_clock.md) | [程序](../scripts/lc_evidence/live_plan_clock.py) · [结果](validation/lc_evidence_live_plan_clock_20261225.json) · [测试](../tests/test_lc_live_plan_clock.py) |
+| 434 | [实际公告能否满足企业上期的计划条件](434_lc_live_notice_foc.md) | [程序](../scripts/lc_evidence/live_notice_foc.py) · [结果](validation/lc_evidence_live_notice_foc_20261225.json) · [测试](../tests/test_lc_live_notice_foc.py) |
+| 435 | [上期已启用的产线能解释本月供给吗](435_lc_live_running_lines.md) | [程序](../scripts/lc_evidence/live_running_lines.py) · [结果](validation/lc_evidence_live_running_lines_20261225.json) · [测试](../tests/test_lc_live_running_lines.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-436"></a>
+
+### 436–440a　内生计划与联合市场检验
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 436 | [从企业决策中同时读出计划、预期产量和期货信息](436_lc_live_internal_plan.md) | [程序](../scripts/lc_evidence/live_internal_plan.py) · [结果](validation/lc_evidence_live_internal_plan_20261225.json) · [测试](../tests/test_lc_live_internal_plan.py) |
+| 437 | [如何同时使用已公布的排产和上月升贴水](437_lc_live_dated_signals.md) | [程序](../scripts/lc_evidence/live_dated_signals.py) · [结果](validation/lc_evidence_live_dated_signals_20261225.json) · [测试](../tests/test_lc_live_dated_signals.py) |
+| 438 | [期价以外的价格变化与排产执行偏差能否同时解释](438_lc_live_innovation_pair.md) | [程序](../scripts/lc_evidence/live_innovation_pair.py) · [结果](validation/lc_evidence_live_innovation_pair_20261225.json) · [测试](../tests/test_lc_live_innovation_pair.py) |
+| 439 | [公告排产和上月升贴水能否同时对应到模型中的状态](439_lc_live_parent_support.md) | [程序](../scripts/lc_evidence/live_parent_support.py) · [结果](validation/lc_evidence_live_parent_support_20261225.json) · [测试](../tests/test_lc_live_parent_support.py) |
+| 440 | [已有排产和上月升贴水后，模型还能改善多少](440_lc_live_anchor_compare.md) | [程序](../scripts/lc_evidence/live_anchor_compare.py) · [结果](validation/lc_evidence_live_anchor_compare_20261225.json) · [测试](../tests/test_lc_live_anchor_compare.py) |
+| 440a | [从真实公告和期货报价判断哪些机制值得保留](440a_lc_live_decision.md) | — |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-441"></a>
+
+### 441–447a　需求兑现、库存货权与观测范围
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 441 | [把需求提前到当月或前两月，六期均衡能否接续](441_lc_live_arrival.md) | [程序](../scripts/lc_evidence/live_arrival.py) · [结果](validation/lc_evidence_live_arrival_20261225.json) · [测试](../tests/test_lc_live_arrival.py) |
+| 442 | [需求何时兑现会改变库存方向，能否改善市场对照](442_lc_live_arrival_market.md) | [程序](../scripts/lc_evidence/live_arrival_market.py) · [结果](validation/lc_evidence_live_arrival_market_20261225.json) · [测试](../tests/test_lc_live_arrival_market.py) |
+| 443 | [同一组历史能否同时解释排产、价量、厂库与期现升贴水](443_lc_live_joint_clock.md) | [程序](../scripts/lc_evidence/live_joint_clock.py) · [结果](validation/lc_evidence_live_joint_clock_20261225.json) · [测试](../tests/test_lc_live_joint_clock.py) |
+| 444 | [下游预告排产时，锂盐厂库已经在变化吗](444_lc_live_lfp_stock.md) | [程序](../scripts/lc_evidence/live_lfp_stock.py) · [结果](validation/lc_evidence_live_lfp_stock_20261225.json) · [测试](../tests/test_lc_live_lfp_stock.py) |
+| 445 | [为什么产量和厂库有时高度同步，有时几乎无关](445_lc_live_stock_channels.md) | [程序](../scripts/lc_evidence/live_stock_channels.py) · [结果](validation/lc_evidence_live_stock_channels_20261225.json) · [测试](../tests/test_lc_live_stock_channels.py) |
+| 446 | [增产当月，冶炼厂库存和可供流出的数量怎样变化](446_lc_live_survey_balance.md) | [程序](../scripts/lc_evidence/live_survey_balance.py) · [结果](validation/lc_evidence_live_survey_balance_20261225.json) · [测试](../tests/test_lc_live_survey_balance.py) |
+| 447 | [报价、产量和货权口径放宽后，还有几个月无法同时解释](447_lc_live_observed_sets.md) | [程序](../scripts/lc_evidence/live_observed_sets.py) · [结果](validation/lc_evidence_live_observed_sets_20261225.json) · [测试](../tests/test_lc_live_observed_sets.py) |
+| 447a | [需求兑现、厂库货权和真实市场联合约束](447a_lc_live_decision.md) | [程序](../scripts/lc_evidence/live_paired_public.py) · [结果](validation/lc_evidence_live_paired_public_20261225.json) |
 
 [返回分主题目录](#分主题目录)
 

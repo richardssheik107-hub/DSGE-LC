@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 
 from . import live_inherited_plan as ref,live_activity as scale
+from .live_paired_public import redact, blocked
 from .record import (ROOT,VERIFY,check_hashes,read,digest,rows,months,require,
                      private_directory,fingerprints,write_json,finish)
 
@@ -187,8 +188,12 @@ def validate(obj):
                 ('full' in a['panels'])==(a['successful']==112) and
                 (a['reused']>0)==(a['mapping']=='days'),'All histories retained')
         for label,s in a['panels'].items():
+            if label=='full' and blocked(s):
+                continue
             require(s['n']=={'early':13,'full':14}[label] and
-                    min(s['basis_flow'].values())>=0. and s['simple']>=0.,'Timing and flow units')
+                    min(s['basis_flow'].values())>=0. and
+                    (s['simple']>=0. if 'simple' in s else
+                     label=='early' and blocked(a['panels']['full'])),'Timing and flow units')
             for tag in ['baseline','revision']:
                 z = s[tag]
                 require(set(z)=={'relative','joint'} and
@@ -230,4 +235,4 @@ if __name__=='__main__':
         r = join(a.dest)
         write_json(a.dest/'audit.json',r)
         if a.public:
-            write_json(OUT,r)
+            write_json(OUT,redact('plant_scale',r))

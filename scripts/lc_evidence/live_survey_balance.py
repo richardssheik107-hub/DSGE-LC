@@ -40,7 +40,21 @@ def same(x, y):
 
 def pin():
     for key, p in CERT.items():
-        require(digest(p, True) == P["certificates"][key], "Changed "+key+" source")
+        if key == "live_comovement" and digest(p, True) != P["certificates"][key]:
+            # #431 has the same numbers and local ledgers. Verify its exact pre-release
+            # encoding after reinstating the original #429 source digest.
+            import json
+            from hashlib import sha256
+            from .live_release_lineage import audit
+            old = audit()["numerical"]
+            original = read(p)
+            script = "scripts/lc_evidence/live_scale_decision.py"
+            original["sha256_lf"][script] = old[script]
+            data = json.dumps(original,ensure_ascii=False,allow_nan=False,indent=2)+"\n"
+            require(sha256(data.encode("utf8")).hexdigest()==P["certificates"][key],
+                    "Changed #431 numerical input")
+        else:
+            require(digest(p, True) == P["certificates"][key], "Changed "+key+" source")
     require(digest(INDEX, True) == P["vintage_index"], "Changed early issues")
 
 

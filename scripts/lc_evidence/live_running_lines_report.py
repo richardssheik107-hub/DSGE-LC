@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 
 from . import live_running_lines as s
+from .live_paired_public import redact
 from .record import (ROOT, read, rows, require, check_hashes, fingerprints,
                      write_json)
 
@@ -111,6 +112,10 @@ def validate(r):
                 if num:
                     continue
                 f = w['methods'][arm]
+                if n==3 and set(f)=={'agree'}:
+                    require(set(w)=={'n','methods','failed'} and len(f['agree'])==6 and
+                            min(f['agree'])>=0 and max(f['agree'])<=3,'Short production calendar')
+                    continue
                 q = f['quote']
                 require(max(f['agree'])<=n and len(f['detail'])==6 and 0<=f['dates']<=n and
                         f['dates']<=f['binding']<=6*f['dates'],'Physical counts')
@@ -118,6 +123,9 @@ def validate(r):
                 s.same(np.linalg.norm(q['relative'])/2.,q['joint'])
                 if arm in s.OLD:
                     expected = old['scores'][key]['methods'][arm]
+                    if n==3 and set(expected)=={'agree'}:
+                        s.same(expected['agree'],q['agree'])
+                        continue
                     s.same(expected['relative'],q['relative'])
                     s.same(expected['alternatives'],f['other'])
     return r
@@ -134,4 +142,4 @@ if __name__=='__main__':
     result = validate(run(args.study,args.version,args.dest))
     write_json(args.dest/'audit.json',result)
     if args.public:
-        write_json(s.OUT,result)
+        write_json(s.OUT,redact('running_lines',result))

@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 
 from . import live_expansion_net as net
+from .live_paired_public import redact, blocked, seal
 from .record import (ROOT,VERIFY,check_hashes,read,rows,require,digest,months,
                      private_directory,fingerprints,write_json,finish)
 
@@ -75,6 +76,11 @@ def paths(study,version,index,method):
         source = next(z for z in api.validate(read(api.OUT))['runs']
                       if z['index']==index and z[key]==method)
         name = 'pairs.csv'
+        if 'full' in source['panels'] and blocked(source['panels']['full']):
+            # Reopen the exact private figures for numerical cross-checks only.
+            panel = read(directory/'audit.json')['panels']['full']
+            require(seal(panel)==source['panels']['full']['private_panel'],'Local full-window score')
+            source['panels']['full'] = panel
     data = rows(directory/name,source['local_sha256'][name])
     require(len(data)==112 and sum(r['success']=='True' for r in data)==source['successful'],
             'All paired choices')
@@ -223,6 +229,8 @@ def validate(obj):
         for case in a['results']:
             require((case['successful']==112)==('full' in case['panels']),'Failure ledger')
             for label,r in case['panels'].items():
+                if label=='full' and blocked(r):
+                    continue
                 require(list(r['quote'])==[s+'_'+f for s,f in ref.panel.SPOTS],'Quotes')
                 if label=='early':
                     require(min(r['rms'])>=0. and len(r['rms'])==len(COLS)
@@ -266,4 +274,4 @@ if __name__=='__main__':
         result = join(a.dest)
         write_json(a.dest/'audit.json',result)
         if a.public:
-            write_json(OUT,result)
+            write_json(OUT,redact('contract_effect',result))

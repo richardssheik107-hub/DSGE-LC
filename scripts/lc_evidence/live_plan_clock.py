@@ -5,6 +5,7 @@ from math import fsum, log, sqrt
 from pathlib import Path
 
 from . import live_curve as curve, live_plan as plan
+from .live_paired_public import redact
 from .record import (ROOT, VERIFY, check_hashes, digest, fingerprints, finish, mapped, months,
                      private_directory, read, require, rows, write_json)
 
@@ -195,6 +196,11 @@ def validate(cert):
         drop = {'all':0,'clean_endpoints':1,'clean_daily':2}[s] if g!='extension' else 0
         require((r['group'],r['sample'],r['quote'],r['signal'])==expected and
                 r['n']==GROUPS[g]-drop,'Report windows')
+        if s!='all' and 'rounded_total' in r:
+            require(set(r)=={'sample','group','quote','signal','n','rounded_total'} and
+                    abs(r['rounded_total'])<=1. and round(r['rounded_total'],2)==r['rounded_total'],
+                    'Only rounded totals for overlapping samples')
+            continue
         parts = r['estimate']
         require(set(parts)==set(r['leave_one'])==set(KEYS) and abs(parts['total'])<=1+1e-12 and
                 abs(fsum(parts[k] for k in P['legs'])-parts['total'])<1e-12 and
@@ -219,7 +225,7 @@ def run(study,version,dest,match=None,publish=False):
                 digest(match/key)==value for key,value in info['local_sha256'].items()),'A/B disagreement')
         cert = validate(dict(**info,replicas=['A','B']))
         if publish:
-            write_json(OUT,cert)
+            write_json(OUT,redact('plan_clock',cert))
     print(version,counts,'comparisons',len(results),'deletions',len(deletes))
 
 

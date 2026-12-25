@@ -6,6 +6,7 @@ import numpy as np
 
 from . import (live_arrival_report as audit, live_innovation_pair as pair,
                live_parent_support as prior, live_anchor_compare as race)
+from .live_paired_public import redact
 from .record import (ROOT, VERIFY, read, require, digest, check_hashes, fingerprints,
                      private_directory, finish, write_json)
 
@@ -150,7 +151,10 @@ def validate(r,report=s.OUT):
                 require(0<=v['joint_only']<=v['outside']<=k and v['n']==k and
                         max(v['axes'])<=v['outside']-v['joint_only'] and v['shift']<=v['origin']+1.e-7
                         and max(v['drop'])<=v['shift']+1.e-7,'Joint support')
-            for v in panel['scores'].values():
+            for method,v in panel['scores'].items():
+                if k!=22 and method=='none' and set(v)=={'n','coarse'}:
+                    require(v['n']==k and v['coarse']==round(v['coarse'],2),'Rounded constant benchmark')
+                    continue
                 same(v['joint'],np.linalg.norm(v['relative'])/2.)
                 same(v['without_q'],np.linalg.norm(np.asarray(v['relative'])[[0,2,3]])/np.sqrt(3.))
     return r
@@ -172,4 +176,4 @@ if __name__=='__main__':
     finish(private_directory(a.dest),result,{'expectations.csv':table})
     if a.public:
         require(result['extension'],'Complete design')
-        write_json(OUT,result)
+        write_json(OUT,redact('arrival_market',result))

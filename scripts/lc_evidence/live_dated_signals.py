@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 
 from . import live_internal_plan as inner, live_scale_decision as h
+from .live_paired_public import redact
 from .record import (ROOT, VERIFY, read, require, rows, check_hashes, fingerprints,
                      private_directory, finish, write_json, months)
 
@@ -145,6 +146,10 @@ def validate(d):
                     'Only pre-month counts')
             for s in [v for k,v in groups.items() if k!='before_month']+q['alternatives'][m]+[
                             u[m] for u in q['sensitivity']]:
+                if m=='none' and set(s)=={'n','coarse'}:
+                    require(s['n'] in (13,9,15) and s['coarse']==round(s['coarse'],2),
+                            'Rounded constant benchmark')
+                    continue
                 same(np.linalg.norm(s['relative'])/2.,s['joint'])
                 same(np.linalg.norm(np.array(s['relative'])[[0,2,3]])/np.sqrt(3.),s['without_q'])
                 require(1.-1.e-9<=s['ess_min']<=s['ess_avg']+1.e-9<=n+1.e-8,
@@ -166,4 +171,4 @@ if __name__=='__main__':
     validate(result)
     finish(private_directory(a.dest),result,{'diagnostics.csv':table})
     if a.public:
-        write_json(OUT,result)
+        write_json(OUT,redact('dated_signals',result))

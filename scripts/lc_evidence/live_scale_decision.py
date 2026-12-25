@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 
 from . import live_expansion_net as net
+from .live_paired_public import redact
 from .record import (ROOT,VERIFY,read,digest,rows,months,require,check_hashes,
                      private_directory,fingerprints,write_json,finish)
 
@@ -216,6 +217,10 @@ def validate(obj):
                 require(z['targets']<23 or k in p['methods'],'Missing results')
                 if k in p['methods']:
                     r = p['methods'][k]
+                    if p['n']==3 and set(r)=={'agree'}:
+                        require(set(p)=={'n','methods'} and len(r['agree'])==4 and
+                                min(r['agree'])>=0 and max(r['agree'])<=3,'Short calendar')
+                        continue
                     same(r['joint'],np.linalg.norm(r['relative'])/2.)
                     require(max([*r['agree'],r['deletion']])<=p['n']<=z['targets'],'Panel size')
     return obj
@@ -247,4 +252,4 @@ if __name__=='__main__':
         obj = validate(dict(sha256_lf=fingerprints(FILES),cases=cases,variables=names))
         write_json(a.dest/'audit.json',obj)
         if a.public:
-            write_json(OUT,obj)
+            write_json(OUT,redact('scale_decision',obj))
