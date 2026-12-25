@@ -147,9 +147,100 @@ def calendar(items):
                    else 'later_check' if v['supp_i_later_t'] else '')))
     return result
 
+# The first ledger is immutable. This companion index distinguishes reference
+# periods, reporting dates and subsequent plans without exporting values.
+SURVEY = PUBLIC/'survey_coverage.csv'
+LEVELS = ['网页正文','登录页正文核对','摘要与华安期货年报相符','仅页面摘要，待核','原文疑点，待核']
+FIELDS = ['网页正文','登录核对','研报旁证','仅摘要','原文疑点']
+
+
+def surveys(folder):
+    """Recompute from the 13 named first-release files with verified checksums."""
+    from datetime import date,datetime
+    local = {Path(r['asset']).stem:r for r in records(PUBLIC/'private_tables.csv')
+             if r['source']=='steel_v1'}
+
+    def load(name):
+        row = local[name]
+        f = (folder/row['asset']).resolve()
+        require(f.is_relative_to(folder.resolve()) and file_sha(f)==row['sha256'],
+                'Unexpected survey version '+name)
+        return records(f)
+
+    catalog = load('覆盖概览')
+    raw,kept = load('数值长表'),load('正文筛选表')
+    names = {r['数据表'] for r in catalog}
+    require(len(names)==len(catalog)==10 and {r['数据表'] for r in raw}==names,
+            'Survey series')
+    require(not (Counter(tuple(x.items()) for x in kept)-Counter(tuple(x.items()) for x in raw))
+            and all(x['证据'] in LEVELS[:2] for x in kept),'Strict multiset')
+    output = []
+    for c in catalog:
+        name = c['数据表']
+        rows = load(name)
+        val = [r for r in raw if r['数据表']==name]
+        units = {r['单位'] for r in val}
+        freq = {r['频率'] for r in rows}
+        require(len(units)==len(freq)==1,'Mixed units or frequencies '+name)
+        first = next(k for k in ('统计月','统计日','起始日') if k in rows[0])
+        last = '终止日' if first=='起始日' else first
+        periods = {(r[first],r[last]) for r in rows}
+        require(len({(r[first],r[last],r.get('工艺','')) for r in rows})==len(rows),
+                'Repeated period within process '+name)
+        irregular = 0
+        for r in rows:
+            if first=='起始日':
+                days = (date.fromisoformat(r[last])-date.fromisoformat(r[first])).days+1
+                require(days==int(r['天数']) and days>0,'Interval length')
+                irregular += int(days!=7)
+            if '下月' in r:
+                require(date_range(r['下月'])==date_range(r[first])+1,'Forward month')
+        release = [datetime.strptime(r['发布时点'],'%Y-%m-%d %H:%M').date() for r in rows]
+        grades = Counter(r['证据'] for r in rows)
+        require(set(grades)<=set(LEVELS) and min(periods)[0]==c['最早']
+                and max(periods)[0]==c['最晚'] and int(c['记录数'])==len(rows),
+                'Survey receipt '+name)
+        nums = [grades[z] for z in LEVELS]
+        require([sum(nums[:2]),*nums[2:]]==[int(c[k]) for k in
+                ('正文及登录核对','研报对照','仅摘要','原文疑点')],'Evidence totals')
+        output.append(dict(专题=name,频率=next(iter(freq)),长表单位=next(iter(units)),
+            记录数=len(rows),不同统计期=len(periods),统计起点=min(periods)[0],
+            统计终点=max(end for _,end in periods),非七天发运期=irregular if first=='起始日' else '',
+            计划首月=min(r.get('下月','') for r in rows),计划末月=max(r.get('下月','') for r in rows),
+            最早标注发布日=min(release).isoformat(),最晚标注发布日=max(release).isoformat(),
+            **dict(zip(FIELDS,nums,strict=True)),长表数值项=len(val),
+            正文筛选项=sum(r['数据表']==name for r in kept)))
+    return sorted(output,key=lambda r:r['专题'])
+
+
+def verify_surveys(folder=None):
+    require(file_sha(SURVEY,True)=='8b99686209d3f2f0255ff3d2ce7a984abc2947a6be660dee06393a3fa51d7df1',
+            'Unexpected first survey register')
+    data = records(SURVEY)
+    entries = {Path(r['asset']).stem:r for r in records(PUBLIC/'private_tables.csv')
+               if r['source']=='steel_v1'}
+    require(len(set(r['专题'] for r in data))==len(data)==10,'Survey index')
+    for r in data:
+        p = entries[r['专题']]
+        require(r['记录数']==p['records'] and sum(int(r[k]) for k in FIELDS)==int(r['记录数'])
+                and int(r['正文筛选项'])<=int(r['长表数值项'])
+                and int(r['不同统计期'])<=int(r['记录数']),'Survey coverage')
+        if p['date_field']:
+            require((r['统计起点'],r['统计终点'])==(p['first'],p['last']),'Reference dates')
+        else:
+            require(r['专题']=='澳矿发运至中国' and r['非七天发运期']=='2','Interval dates')
+    counts = [sum(int(r[k]) for r in data) for k in ('记录数',*FIELDS,'长表数值项','正文筛选项')]
+    require(counts==[181,98,7,3,72,1,335,179],'Survey counts')
+    if folder:
+        require(encoded(surveys(folder))==SURVEY.read_bytes().replace(b'\r\n',b'\n'),
+                'Survey rebuild')
+    print('Survey index OK:',len(data),'series,',counts[0],'records')
+
+
 def verify_public():
     require(encoded(inventory())==(PUBLIC/ARCHIVE[0]).read_bytes().replace(b'\r\n',b'\n'),
             'Published file catalogue drift')
+    verify_surveys()
     local = records(PUBLIC/ARCHIVE[1])
     require(len(set(v['asset'] for v in local))==len(local),'Repeated local entry')
     for row in local:
@@ -244,6 +335,9 @@ def prepare(study,dest,create=False):
     for k,v in files.items():
         with (dest/k).open('xb') as f:
             f.write(v)
+    verify_surveys(dest)
+    with (dest/SURVEY.name).open('xb') as out:
+        out.write(SURVEY.read_bytes().replace(b'\r\n',b'\n'))
     print('Local archive verified',report['private_tables'],report['official'])
 
 
@@ -252,8 +346,14 @@ if __name__=='__main__':
     parser.add_argument('--study',type=Path)
     parser.add_argument('--destination',type=Path)
     parser.add_argument('--initial-catalog',action='store_true')
+    parser.add_argument('--survey-archive',type=Path)
     args = parser.parse_args()
-    if args.study and args.destination:
+    if args.survey_archive:
+        if args.study or args.destination or args.initial_catalog:
+            parser.error('Specify a saved archive separately.')
+        verify_public()
+        verify_surveys(args.survey_archive)
+    elif args.study and args.destination:
         prepare(args.study,args.destination,args.initial_catalog)
     elif not any(vars(args).values()):
         verify_public()

@@ -1,0 +1,49 @@
+{
+  "id": 356,
+  "question": "Can we separate changed exposure from changed projection at the same empirical weights over 240 months?",
+  "status": "Retrospective matching. The 352 outcomes are known, the 354 replay has six failed cells and both longer 354 sequences have started. No new out-of-sample claim. No additional fit.",
+  "designs": {
+    "comparison": [
+      16,
+      240,
+      202612251732
+    ],
+    "untouched": [
+      16,
+      240,
+      202612251841
+    ]
+  },
+  "policies": {
+    "mix": "325 mix",
+    "rock": "325 rock",
+    "expanded": "352 rock",
+    "proposal": "354 rock"
+  },
+  "reuse": {
+    "comparison": [
+      "mix",
+      "expanded",
+      "proposal"
+    ],
+    "untouched": [
+      "proposal"
+    ]
+  },
+  "run": {
+    "comparison": [
+      "rock"
+    ],
+    "untouched": [
+      "mix",
+      "rock",
+      "expanded"
+    ]
+  },
+  "checks": "Every path, every row, include all continuations. Keep 325 gates. Compare rock to mix with the same original projection method, then expanded and proposal to rock, holding economics fixed. Raw window summaries from 325 only. Each stream separately. Report matching failures and maximum absolute log changes across all months.",
+  "limits": {
+    "raw": 1e-8,
+    "cash": 1e-12,
+    "margin": 0
+  }
+}

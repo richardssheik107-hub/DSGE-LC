@@ -6,7 +6,7 @@
 
 ## 数据归档
 
-[中文数据字典](data/catalog/fields.md) · [按字段查单位、来源和覆盖](data/catalog/fields.csv)
+[中文数据字典](data/catalog/fields.md) · [按字段查单位、来源和覆盖](data/catalog/fields.csv) · [钢联专题统计期和披露时间](data/catalog/survey_coverage.csv)
 
 [按研究用途查找数据](data/catalog/README.md) · [逐月覆盖与缺口](data/catalog/month_coverage.csv) · [仓库表清单](data/catalog/listed_files.csv) · [本地授权表指纹](data/catalog/private_tables.csv)
 
@@ -14,7 +14,11 @@
 
 ## 当前进展
 
-**2026 年 12 月 25 日**　[最新实验取舍](docs/314_lc_sc_decision.md)保留扩大训练范围、调库系数 4、交叉项为零的政策作数值对照。加工和调货成本的调整未解决工艺过度同步、库存与期现价差关系偏强的问题。暂不冻结经济主模型，不开展正式参数估计。
+**2026 年 12 月 25 日**　[本轮实验取舍](docs/357_lc_emp_decision.md)以历史工艺份额重算供给，与真实市场的价格、产量、厂库和升贴水逐项比较。价量变化的相关方向相符，厂库与升贴水的偏相关方向仍相反。保留三线共同成本方案作对照，暂不确定主模型或进行正式参数估计。
+
+- [排产何时能看到](docs/355_lc_emp_steel_timing.md)　16 组碳酸锂计划都在第十个交易日前刊出，只有 4 组早于当月月初。
+- [同一段冲击能否解释价格和实物量](docs/346_lc_emp_pathfit.md)　37 套局部候选仍有共同拟合缺口。
+- [同一批冲击下的长期复核](docs/356_lc_emp_cross.md)　区分成本归属与求解精度，并保留此前的[实验基准](docs/314_lc_sc_decision.md)。
 
 | 研究问题 | 当前证据 | 原始记录 |
 | --- | --- | --- |

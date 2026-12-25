@@ -1,0 +1,22 @@
+{
+  "question": "352. Are observed failures of the ore-only cost allocation attributable to projection accuracy? Can the expanded numerical correction survive a new paired history?",
+  "known": "325 original projected rock policy had five failures on one of 16 histories, first at zero-based 104. Preserve this finding. No change to equilibrium equations, costs, seed of original comparison, stock weights or threshold.",
+  "origin": "Reuse empirical sixth-degree expansion and 6144 existing synthetic rows for rock. Add only the 512 pre-existing section 317 spreads on synthetic states. Use its 646 columns. Do not use market observations, observed paths or failed points in training. Never select among fits.",
+  "replay": [
+    16,
+    120,
+    202612251439
+  ],
+  "fresh": [
+    16,
+    240,
+    202612251732
+  ],
+  "comparison": "On replay run the revised rock rule and match the exact prior signs. On fresh paired paths compare the original mix and revised rock. Use all 16 initial sign points in the same order, then new independent signs. Keep all individual failures. Describe the joint variables at each fixed 325 window; do not count the replay as independent validation.",
+  "gate": {
+    "limit": 1e-8,
+    "settlement": 1e-12,
+    "margin": 0
+  },
+  "stopping": "No automatic redrawing, clipping, trimming or polishing. Any excess in a path is reported. No unconditional acceptance or estimation."
+}

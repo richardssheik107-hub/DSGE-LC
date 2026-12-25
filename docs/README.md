@@ -1,8 +1,10 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](314_lc_sc_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](357_lc_emp_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
+
+[最新取舍](357_lc_emp_decision.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
@@ -25,7 +27,7 @@
 
 <!-- research-index:start -->
 
-共 475 篇，分为 29 组。可在本页搜索编号或关键词，或从下表跳转。
+共 481 篇，分为 30 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -58,6 +60,7 @@
 | 331–338 | [生产约束、工艺冲击与联合识别](#section-331) | 8 |
 | 339–347 | [216 价格增补、报价差异与共同冲击](#section-339) | 9 |
 | 348–351 | [钢联调查、成本口径与下游排产](#section-348) | 4 |
+| 352–357 | [长期路径复核、误差来源与数值精度](#section-352) | 6 |
 
 <a name="section-1"></a>
 
@@ -792,6 +795,21 @@
 | 349 | [锂矿发运、港存和贸易商可售库存能说明多少到厂情况](349_lc_emp_steel_feed.md) | [程序](../scripts/lc_evidence/emp_steel_feed.py) · [结果](validation/lc_evidence_emp_steel_feed_20261225.json) · [测试](../tests/test_lc_emp_steel_feed.py) |
 | 350 | [两条矿石路线的即期成本和利润能否还原同一售价](350_lc_emp_steel_cost.md) | [程序](../scripts/lc_evidence/emp_steel_cost_source.py) · [结果](validation/lc_evidence_emp_steel_cost_20261225.json) · [测试](../tests/test_lc_emp_steel_cost.py) |
 | 351 | [磷酸铁锂计划提前多久可见，碳酸锂耗用能核对到哪一步](351_lc_emp_steel_demand.md) | [程序](../scripts/lc_evidence/emp_steel_demand.py) · [结果](validation/lc_evidence_emp_steel_demand_20261225.json) · [测试](../tests/test_lc_emp_steel_demand.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-352"></a>
+
+### 352–357　长期路径复核、误差来源与数值精度
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 352 | [增加高次项后，债券 Euler 方程仍在少数月份超差](352_lc_emp_refine.md) | [程序](../scripts/lc_evidence/emp_refine.py) · [结果](validation/lc_evidence_emp_resolution_20261225.json) · [测试](../tests/test_lc_emp_resolution.py) |
+| 353 | [为什么同一条路径在后段重复超差](353_lc_emp_wealth_check.md) | [程序](../scripts/lc_evidence/emp_refine.py) · [结果](validation/lc_evidence_emp_wealth_check_20261225.json) · [测试](../tests/test_lc_emp_wealth_check.py) |
+| 354 | [用长路径选择训练点，原失败路径能恢复吗](354_lc_emp_proposals.md) | [程序](../scripts/lc_evidence/emp_proposals.py) · [结果](validation/lc_evidence_emp_resolution_20261225.json) · [测试](../tests/test_lc_emp_resolution.py) |
+| 355 | [两类排产公告之间，实际留下多少个交易日](355_lc_emp_steel_timing.md) | [程序](../scripts/lc_evidence/emp_steel_timing_source.py) · [结果](validation/lc_evidence_emp_steel_timing_20261225.json) · [测试](../tests/test_lc_emp_steel_timing.py) |
+| 356 | [成本归属与求解精度分别改变了什么](356_lc_emp_cross.md) | [程序](../scripts/lc_evidence/emp_cross.py) · [结果](validation/lc_evidence_emp_cross_20261225.json) · [测试](../tests/test_lc_emp_cross.py) |
+| 357 | [更新数据后，哪些模型结论可以保留](357_lc_emp_decision.md) | — |
 
 [返回分主题目录](#分主题目录)
 

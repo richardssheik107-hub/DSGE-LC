@@ -1,0 +1,17 @@
+{
+  "frozen": "2026-12-25T16:31:45+08:00",
+  "scope": "Prior #257 #330 #348 #351 survey dates, #351 relative calendar counts and #330 contract methodology seen. Offline only. No return alignment inspected before this design. Descriptive history only, no fitting, attribution or investment strategy.",
+  "lc": [
+    "2025-08",
+    "2026-11"
+  ],
+  "lfp": [
+    "2026-02",
+    "2026-08"
+  ],
+  "origins": "Mysteel forecast from the previous survey, subsequent reported total from the next survey only. Keep #257 LC vintage and #348 additional observations / login-review tiers separate, LFP requires two body releases #351. Check both forecast and realization release clocks. Report both full and matched-on-direct-text where possible, leave missing quotes and documents unfilled.",
+  "clock": "Use #330 Sina trading date union of the 33 + 3 target contracts only, excluding LC2701. For target t retain one contract delivering t+1 throughout. B last union date strictly before publication, A first date strictly after, D target's tenth session. Never shift price endpoints because of individual contract gaps. Verify OHLC, flags and quotes separately. Record all scheduled sessions strictly between forecast and D and from A to D, other releases after D, display dates and missing endpoints. No intraday assumption.",
+  "separation": "Both products: same target same calendar publication date, identical B-A straddle, overlapping return intervals max(B)<min(A), or merely one shared endpoint distinguished. Strictly separated iff earlier A < later B, allowing at least one trading interval between announcements which excludes both publication days. Compare B to A and A to D. Exclude overlaps and same-day releases from strict product-specific descriptions. Also audit adjacent-vintage and same-article collisions across targets. Include knowledge of known linked publications even outside selected forecast pairs. One article usually includes the previous realized survey and the next plan.",
+  "measures": "LC tonnes not LCE, LFP tonnes of cathode. Signed planned total minus the previous level from the same release; also compare planned daily rates using calendar days. Keep reported minus planned gap separate and unavailable at D until the next survey. Use published precision bands if available; avoid exact claims when source digits not recoverable. Keep initial and later sample issues. Compare only counts of like, opposite, indeterminate or zero signs with nominal close or settlement changes B-to-A, B-to-D, A-to-D and actual release straddle. For actual compare actual-minus-plan only. No causal or surprise claim, no weekly interpolation, no directional fitting or costless tradability.",
+  "private": "All event times, dated source rows, prices and returns in private output. Public metadata, counts, ranges, SHA256 and consistency checks only."
+}

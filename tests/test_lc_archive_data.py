@@ -29,6 +29,20 @@ class DataArchive(unittest.TestCase):
         self.assertEqual(set(by['2026-06'])-{'month'},set('inputs cost_proxies primary_routes market '
                          'wind_216 rank10_future plan actual stock'.split()))
 
+    def test_survey_windows(self):
+        a.verify_surveys()
+        s = {r['专题']:r for r in a.records(a.SURVEY)}
+        sea = s['澳矿发运至中国']
+        self.assertEqual([sea[k] for k in ('统计起点','统计终点','非七天发运期')],
+                         ['2026-06-22','2026-12-20','2'])
+        cost = s['分工艺即期成本利润']
+        self.assertEqual((cost['记录数'],cost['不同统计期']),('42','23'))
+        self.assertEqual(s['碳酸锂月耗用']['正文筛选项'],'3')
+        for k in ('碳酸锂产量与排产','磷酸铁锂产量与计划'):
+            self.assertEqual([s[k][f] for f in ('统计终点','计划末月')],['2026-11','2026-12'])
+        self.assertEqual([sum(int(x[f]) for x in s.values()) for f in ('长表数值项','正文筛选项')],
+                         [335,179])
+
     def test_local_list(self):
         rows = a.records(a.PUBLIC/'private_tables.csv')
         self.assertEqual(len(rows),51)

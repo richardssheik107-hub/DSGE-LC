@@ -1,0 +1,179 @@
+{
+  "question": "353. Which accumulated state displacements magnify the local errors on the frozen ore-only rules? Post-failure diagnostic, no new histories or fits.",
+  "sources": [
+    "paired",
+    "replay"
+  ],
+  "paths": 16,
+  "months": 120,
+  "seed": 202612251439,
+  "probe_path": 2,
+  "known": [
+    104,
+    108,
+    109,
+    110,
+    118
+  ],
+  "controls": [
+    20,
+    42,
+    64,
+    86
+  ],
+  "criteria": {
+    "raw": 1e-8,
+    "settlement": 1e-12,
+    "floor": 0
+  },
+  "groups": {
+    "wealth": [
+      11,
+      12,
+      13
+    ],
+    "stock": [
+      18
+    ],
+    "hedge": [
+      14,
+      15,
+      16
+    ],
+    "plant": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      20,
+      21,
+      22
+    ],
+    "operations": [
+      4,
+      5,
+      17,
+      19
+    ],
+    "ore": [
+      25,
+      26
+    ],
+    "memory": [
+      0,
+      1,
+      2,
+      3,
+      23,
+      24
+    ]
+  },
+  "all_paths": {
+    "original": {},
+    "wealth": {
+      "wealth": 1
+    },
+    "stock": {
+      "stock": 1
+    },
+    "hedge": {
+      "hedge": 1
+    },
+    "plant": {
+      "plant": 1
+    },
+    "operations": {
+      "operations": 1
+    },
+    "ore": {
+      "ore": 1
+    },
+    "memory": {
+      "memory": 1
+    },
+    "wealth_stock": {
+      "wealth": 1,
+      "stock": 1
+    },
+    "only_wealth": {
+      "stock": 1,
+      "hedge": 1,
+      "plant": 1,
+      "operations": 1,
+      "ore": 1,
+      "memory": 1
+    },
+    "restart": {
+      "wealth": 1,
+      "stock": 1,
+      "hedge": 1,
+      "plant": 1,
+      "operations": 1,
+      "ore": 1,
+      "memory": 1
+    }
+  },
+  "probe_only": {
+    "W": {
+      "W": 1
+    },
+    "I": {
+      "I": 1
+    },
+    "D": {
+      "D": 1
+    },
+    "WI": {
+      "W": 1,
+      "I": 1
+    },
+    "WD": {
+      "W": 1,
+      "D": 1
+    },
+    "ID": {
+      "I": 1,
+      "D": 1
+    },
+    "wealth_hedge": {
+      "wealth": 1,
+      "hedge": 1
+    },
+    "wealth_memory": {
+      "wealth": 1,
+      "memory": 1
+    },
+    "wealth_plant": {
+      "wealth": 1,
+      "plant": 1
+    },
+    "wealth_operations": {
+      "wealth": 1,
+      "operations": 1
+    },
+    "wealth_ore": {
+      "wealth": 1,
+      "ore": 1
+    },
+    "wealth25": {
+      "wealth": 0.25
+    },
+    "wealth50": {
+      "wealth": 0.5
+    },
+    "wealth75": {
+      "wealth": 0.75
+    },
+    "stock50": {
+      "stock": 0.5
+    },
+    "both50": {
+      "wealth": 0.5,
+      "stock": 0.5
+    }
+  },
+  "explanation": "Each specified fraction is removed from the recorded displacement. Target = original period-zero state for that same innovation sign, so setting memory to its target preserves contemporaneous innovation and resets inherited components only. W,I,D name the first three bond coordinates 11,12,13. F remains minus the sum. Do not modify output controls or successor states.",
+  "audit": "Check all archived points and the given 9 times on each of 16 histories for both policies, plus extra contrasts at those same times on path 2. Recompute all 16 successors and 560 tests on all probed states. Distinguish archived trajectories from hybrid states. No pruning, refits or reachability claims. Report sign, numerical threshold, equation groups and all failures.",
+  "chunk": 16
+}

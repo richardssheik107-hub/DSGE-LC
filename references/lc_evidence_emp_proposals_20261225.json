@@ -1,0 +1,56 @@
+{
+  "id": 354,
+  "scope": "Numerical follow-up to the 325 and 352 replays. 352's replay already known to have 4 failed cells, and the early independent stream is in progress. No reuse of test states or private observations in the training algorithm.",
+  "policy": "Ore-only cost exposure at original scale. Keep 325's exact sixth-degree polynomial, the original branch rule, 6144 synthetic training cells, shock scales and equilibrium tolerances.",
+  "proposal": "Add independent synthetic states propagated by the complete first-order local policy at the same parameters (candidate 0, rock incidence). Use only to propose sites; recompute every current and next control and residual under the nonlinear sixth-degree rule. Evaluate every proposal without trimming.",
+  "draws": 512,
+  "horizons": [
+    60,
+    120,
+    180,
+    240
+  ],
+  "proposal_seed": 202612251754,
+  "basis": "Keep 442 original terms, augment with mixed monomials in the leading two settled-wealth coordinates from the original PCA on the first 5632 synthetic inputs (columns 10:13 in the reduced 23). Use products with the original four primary directions. Singular values, dependencies and residuals are recorded. No grid or hyperparameter search.",
+  "degrees": [
+    [
+      3,
+      7,
+      0
+    ],
+    [
+      3,
+      6,
+      1
+    ],
+    [
+      2,
+      5,
+      2
+    ]
+  ],
+  "scales": "Follow existing SVD cutoff and Schur algorithm. Only one fit. No equation-weighting, online polishing or refitting on holdout.",
+  "tests": {
+    "replay": [
+      16,
+      120,
+      202612251439
+    ],
+    "comparison": [
+      16,
+      240,
+      202612251732
+    ],
+    "untouched": [
+      16,
+      240,
+      202612251841
+    ]
+  },
+  "tolerance": {
+    "raw": 1e-8,
+    "cash": 1e-12,
+    "minimum": 0
+  },
+  "checks": "Use saved replay and comparison draws for paired residual diagnostics, plus an independent new run. Report all points, all failed paths, distribution, economics and changes in fixed window market moments. Insufficient for global validation or empirical adoption."
+}
