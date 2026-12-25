@@ -1,0 +1,19 @@
+{
+  "source": 296,
+  "cases": {
+    "base": "base",
+    "slots": "later",
+    "cap": "later_cap",
+    "joint": "later_joint"
+  },
+  "design": "Hold the month-1 event and shock history fixed. Decision in month 0 uses the no-event information set. At month 1 the event is revealed before decisions. Compare against an otherwise identical month-1 event announced before month 0. Each surprise has zero prior weight in the original benchmark. This is a conditional change of information, not a new shock probability.",
+  "iterations": [
+    8,
+    5
+  ],
+  "dates": [
+    1,
+    2
+  ],
+  "scope": "Use the no-event branches for the date-0 expectations; do not replace those expectations with unforeseen successors. Reoptimize the eight noncollateral month-1 states separately per parent pair. Replay all 16 branches including both collateral levels. Date 2 returns to the frozen rule. No-event control must reproduce the precomputed branch to numerical precision."
+}

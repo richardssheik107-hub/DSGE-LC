@@ -1,0 +1,70 @@
+{
+  "design": "Retrospective after 259b and 295. Fix calendar, availability screens, calculations and deletion rules before computing the crossed moments. No policy simulation or estimation.",
+  "levels": [
+    "2024-06",
+    "2026-06"
+  ],
+  "windows": {
+    "all": [
+      "2024-07",
+      "2026-06"
+    ],
+    "early": [
+      "2024-07",
+      "2025-08"
+    ],
+    "late": [
+      "2025-09",
+      "2026-06"
+    ]
+  },
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "main_rank": 10,
+  "main_window": "all",
+  "main_filter": "prior",
+  "quote": "Current month log spot minus previous month log spot, same trading rank. Nominal observable on quote date. Real replicates 295 and subtracts the current-month log CPI ratio, only known after its own release. Separate the two paths and store publication dates. Deduplicate spot across close and settlement. Report rank seven separately in diagnostics, never censor.",
+  "price": [
+    "nominal",
+    "real"
+  ],
+  "output": [
+    "primary",
+    "sc"
+  ],
+  "units": [
+    "monthly",
+    "daily"
+  ],
+  "variables": "G = log change of adjacent Mysteel national planned total production. Does not identify route-specific plans or customer orders. Y = log change of the 295 three primary routes, then spodumene alone. Daily changes subtract log calendar length change from both G and Y. Do not rescale prices by days.",
+  "filters": {
+    "prior": "Both plan releases strictly dated before the current quote. Same day excluded even with intraday timestamps.",
+    "all": "Retrospective full panel including ineligible rows, for comparison with 295 only.",
+    "both_legs": "Prior plus previous plan strictly before previous quote as well.",
+    "before_month": "Prior and current plan dated before the first calendar day of the target month.",
+    "within_month": "Prior and current plan dated in the target month.",
+    "start_known": "Both plans strictly before the previous quote. Only this screen can precede the entire measured return.",
+    "common": "Intersection of prior dates across all ten ranks within a target window."
+  },
+  "score": [
+    "py",
+    "pg",
+    "yg",
+    "aligned",
+    "residual"
+  ],
+  "decomposition": "Within selected dates center P, Y, G. Aligned = corr(P,G) * corr(Y,G). Residual = cov of the two linear residuals with the original P,Y denominator. Not a partial correlation, explanatory share, coefficient or causal decomposition.",
+  "minimum": 4,
+  "stability": "Check all ranks 1-10 in every window. At least 4 paired changes needed even after deletion. Leave out one original paired change, never bridge gaps. Save all omitted, failed and insufficient cases. Per-rank prior and both-legs samples can differ. Also compare the same strictly eligible months on every rank if coverage permits. No rank chosen after seeing signs.",
+  "conventions": "Neither an order nor a structural shock. No within-day ordering assumption. Crossed survey scopes cannot be interpreted as a route-level anticipated realization. No new data, extrapolation, fit or blind test."
+}
