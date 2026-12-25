@@ -1,0 +1,29 @@
+{
+  "id": 441,
+  "parents": [
+    382,
+    384,
+    385,
+    400,
+    413,
+    415,
+    417,
+    436,
+    438
+  ],
+  "known": "#438 found a narrow joint range of innovations even after taking lagged F/P and the published domestic plan at face value. #382 already documented that the 1:2:1 timing is smoother than the earlier physical demand proxies. No response coefficient, tolerance, search over scales or outcome reclassification is chosen in this run.",
+  "objective": "Can an alternative demand arrival schedule fitted to earlier physical variation restore joint coverage after also enforcing the full producer and credit boundary? Re-price alternative trees, no swapping a single equation on an earlier policy.",
+  "timings": [
+    1,
+    3
+  ],
+  "modes": [
+    "free",
+    "near"
+  ],
+  "depth": 5,
+  "term": "worker",
+  "input": "Use only #385 entries 1 and 3 (same setting 6, one-shot and equal-two-month, pre-window energy normalization per #384); reinitialize the exact corresponding local policy, scale and holdings. Read #385 frozen five-date trees. Keep timing variants separate from the 1:2:1 comparator in #417. Hold original reserve, pricing, debt, six production cells, complementarity and natural gas/ore cost mapping unchanged. No adjustment to actual observations. Energy matching changes full amplitude jointly with timing.",
+  "solutions": "Apply #400 with quantity and activity terminal adjustments and #413 downstream Euler projection to all four timing/portfolio combinations as in #417. Recheck each dynamic and terminal node, including every collateral pair using the correct #385 transition, all original tolerances. Correct with the #387 parallel backward pass after serial parity, using the same solver thresholds, 18 updates, 10 halvings. No warm-start from realized data. Record all outcomes including nonpositive margins and exceptions. A/B recover independently. Preserve all failed runs. Only verified trees may enter #442.",
+  "extension": "After d=5, extend both timing profiles under the unconstrained position rule to d=6 as a depth and feasibility stress where #417 required active debt treatment. Use each matching d=5 certified tree to start; do not extend a failed d=5 branch. Evaluate the third to fourth and fourth to fifth steps as in #436. Stop all long solves at the run deadline, logging incomplete attempts as unverified. No choices based on market scores."
+}

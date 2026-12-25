@@ -1,0 +1,44 @@
+{
+  "id": 447,
+  "parents": [
+    321,
+    359,
+    361,
+    401,
+    431,
+    438,
+    443,
+    445,
+    395
+  ],
+  "known": "Read provisional depth-5 #443 pooled failures, #438, and preliminary #445 calculation for one tree. #441 extension and #424 not finished. The size of the #443 failure may depend jointly on horizon, days per month, survey scope and quote choice. Lock the measurement relaxations below before testing them. At design review before any distance computations, removed asymmetric unit change from last comparison in favor of the two physically comparable #395 ownership scopes. First free immediate tree just finished.",
+  "fields": [
+    "lag_basis",
+    "plan",
+    "p",
+    "q",
+    "stock",
+    "basis"
+  ],
+  "models": [
+    "five",
+    "six",
+    "all"
+  ],
+  "calendars": [
+    "early",
+    "initial",
+    "extension",
+    "clean"
+  ],
+  "design": "Reaudit #445 solutions. Use all 3->4 transitions at depth 5, all 3->4 AND 4->5 pairs for accepted depth 6, then pool. Include all accepted policies, no resampling or fitting. Test full six, four market quantities, p/q and two surprises. On the widest all-policy set also drop each of the six and inspect every scalar. Keep failures. #443 full-sample RMS scales and tolerance for all comparisons, including subsets.",
+  "boxes": [
+    "published",
+    "quotes",
+    "scope",
+    "daily",
+    "rights"
+  ],
+  "measurement": "Point as #443. Then independently span the four consistent price and lag-basis/next-basis readings (two spots x settlement or close), including their implied surprise ranges. Then allow the coordinate-wise range between primary production and #438 same-notice-base survey growth and the survey rounding half widths on numerator and denominator, including plan (use common denominator cancellation for q-g within survey). Then allow natural-day normalization of plan, output and output surprise using target/prior calendar days, preserving cancellation where relevant. Keep physical stock growth fixed in every observation box. In the last comparison only, enlarge the model support with the same paths measuring inventory net of client-processed goods (#395 producer-held plus freely disposable), pooling allowing any mixture with total physical stocks, i.e., even allowing each path its own inclusion of customer goods. Free inventory alone may be zero, do not log or floor it. No shift to spot dates, no mixing of stocks from unrelated surveys, no calendar imputation. Rectangular ranges need not be jointly attainable. Narrower measurement variants are nested. No claim these choices enclose all possible errors.",
+  "metric": "Chebyshev distance between each closed observation box and the convex hull by separated LP, nonnegative weights and dual lower bound on every history. Reconcile degenerate boxes against #443 P/Q, market, six and innovation counts. Report how often changing only observation conventions could remove one violation and how many remain even with the full relaxation (coordinate box alone versus joint). No private units."
+}

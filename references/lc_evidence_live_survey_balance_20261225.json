@@ -1,0 +1,32 @@
+{
+  "id": 446,
+  "parents": [246, 251, 257, 280, 281, 282, 320, 321, 359, 403, 431, 432],
+  "certificates": {
+    "emp_market": "29125e34b9d2f51aef9ed679544e91e7ccfec81cd55187785e0a24c63d0d1148",
+    "emp_routes": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "live_plan": "8ba26e3414e0b790d7db1bcd58c6b48f110a8206f4645beeee76d839c8ffa0be",
+    "live_comovement": "3a75701e2635694ec81ef40cdb1d5b2c80f85ccc69e710cd1353442fe995e33f",
+    "forecast_extension": "6fff603035cc557abe7274c93c7b64e3b58d48bc317ddebe94362e9ebca4395e",
+    "survey_extension": "4942d5fd76694e0f1c715323e4a8d540636d528cbb82c111e17362373aad92ed",
+    "survey_followup": "f0d31262b1525817d53ffe25e4663755acce2d548d1a11887cfc465536138a28"
+  },
+  "vintage_index": "5038087e5ef09ac3dc7ef25c056b5eaa64b108cd1e1c5c1932242db79c9b5544",
+  "dates": ["2024-07", "2026-06"],
+  "counts": {"early": 22, "initial": 13, "extension": 9, "clean": 15, "no_expansion": 18, "both_clean": 9},
+  "routes": ["primary", "including_recycling", "steel"],
+  "additional": ["previous_in_bulletin", "original_sample", "printed_rate"],
+  "known": "The #431 primary-output vs log factory inventory correlation and #432 model comparisons are known. #281 used an earlier lagged inventory driver; #403 used the SMM short panel and adjusted material survival. This is a new descriptive arithmetic contemporaneous covariance check on fixed earlier dates, with no model data or model adjustment. The survey matrices have already been examined for dates and displayed precision.",
+  "clocks": "First compute all 23 calendar transitions. Select #431 early, initial through September 2025, extension and unflagged current target only. In separate sensitivities exclude pairs touching either expansion or any #359 quantity/plan flags at either endpoint. Leave each precomputed change out once, and independently omit every original endpoint and its adjoining changes without bridging gaps. No inferred contemporary data visibility. Report time counts only.",
+  "core": "Use #321 Mysteel monthly factory stock I with Q equal to #320 primary (three processes), all four including recycling, or the #359 realized continuous Mysteel total T. Parse T at its production month even when released later. Check subsequent links. Same publisher is not proof of common establishments, grades, ownership or timing. Also compare the SMM last weekly label (not a calendar endpoint) on the original 13 earlier transitions only; no backfill.",
+  "arithmetic": "With survival exactly one, X = Q1 - (I1-I0), g = Q1/Q0 - 1, u = (I1-I0)/Q0, v = X/Q0 - 1. Report Cov(g,u)/Var(g) and Cov(g,v)/Var(g), their sum is 1, plus rho(g,u), rho(g,v) and sd(u)/sd(g). X is the balancing remainder, v is not shipment growth. Check cover C=I/Q via delta C = u - C1*g; report mean coverage in months of current production, corr(g,delta C) and the slope decomposition. Separately compute sigma(delta log C), corr(delta log Q,delta log C) and corr(delta log Q,delta log I). Population moments (equal total weight 1). No regression inference or causal allocation.",
+  "sensitivities": "For the four #431 windows only, check previous_in_bulletin using the prior tonnage printed with this month's plan. For original_sample use the article's original-sample current actual only at the two expansion links. For printed_rate use the current total divided by one plus the current actual article's printed percentage to infer the pair's prior. These alternatives only apply to the specified transition, never overwrite the realized series or impose retrospective firm membership. Compare manufacturer wording break and body/flag coverage. Do not infer that inventory sample changed when production did.",
+  "rounding": "Only the three continuous main output series and main monthly stock. Give stock +/-0.5 t and each printed route +/-0.5 t, plus a route stress of +/-5 t per process as in #320. For steel use reported actual precision from #359 including the #43h broad May 2025 display. Check the two exact shared broad endpoint alternatives privately, and construct conservative envelopes for slope u, correlations g/u and log Q/log C and sigma(log cover change), allowing all months to vary. Subdivide that one wide quantity interval into 128 common bins shared by both affected months. Interval division for each adjacent pair, then center/norm and inner-product bounds. Dependence can be relaxed inside each bin. Do not impose displayed growth compatibility or infer confidence intervals.",
+  "stock_half_t": 0.5,
+  "route_half_t": [0.5, 5.0],
+  "common_bins": 128,
+  "broad": "2025-05",
+  "expanded": ["2024-11", "2025-02"],
+  "precision": 4,
+  "tol": 1e-10,
+  "privacy": "Local only for original levels, reconstructed tonnages, omissions and endpoint records. Publish hashes, coarse aggregate ratios, correlation and movement diagnostics only. No monthly data, directions, location of extrema, private paths, threshold selection or very small subgroup arithmetic. A/B same versions plus independent archive re-read and scalar reconstruction."
+}

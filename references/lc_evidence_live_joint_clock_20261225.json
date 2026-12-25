@@ -1,0 +1,78 @@
+{
+  "id": 443,
+  "parents": [
+    401,
+    417,
+    436,
+    438,
+    439,
+    441,
+    442
+  ],
+  "known": "After #438 and #439, before reading any #442 market summaries. #441 d5 all four templates feasible. Stronger necessary restrictions are warranted since the observed past pair and realized innovations must be explained by the same history. Realized price and quantity correlation is an unstable target.",
+  "scope": "Compare the common supported horizon 5 at layers 3->4 of the two #417 control and four #441 alternative timing policies with worker closure. Recreate and verify full five-step certificates and every physical history. Same #429 early 22 dates, first 13 and later 9, clean 15. No d6 or choice by ranks. Preserve each policy separately and additionally pool across positions by clock and across all six to be deliberately generous.",
+  "variables": [
+    "lag_basis",
+    "plan",
+    "p",
+    "q",
+    "stock",
+    "basis",
+    "p_surprise",
+    "q_surprise"
+  ],
+  "models": [
+    "original_free",
+    "original_near",
+    "front_free",
+    "front_near",
+    "half_free",
+    "half_near"
+  ],
+  "subsets": {
+    "prior": [
+      0,
+      1
+    ],
+    "errors": [
+      6,
+      7
+    ],
+    "pq": [
+      2,
+      3
+    ],
+    "inventory": [
+      2,
+      3,
+      4
+    ],
+    "basis": [
+      2,
+      3,
+      5
+    ],
+    "market": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "linked": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "complete": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "test": "Use current CPI-corrected spot growth, primary-route aggregate growth, realized Mysteel factory stock log growth and first log basis. Preceding price signal = prior F1/P, growth signal = planned output/prior survey total. As in #438 price surprise = p minus lag basis and quantity surprise = q minus plan. Have the same probability weights match the preceding pair and realized movements jointly. This is an ex post feasibility bound conditional on the observation map, with no imposed actual dependency between announcements and latent outcomes. It does not enforce a consistent previous month filter.",
+  "metric": "Scale each coordinate by its full 22-date zero benchmark RMS, verify Chebyshev primal-dual gap by #401 for the actual finite points, fixed 1e-7 tolerance. Scores for the two subperiods and quality subset retain full scaling. Include all 4 quotes for the outer envelope. If the two separate surprise and prior projections are both inside but linked is out, count the additional restriction. Compute how many dates become feasible if stock or basis is omitted. Never remove rejected dates or expose monthly private bounds. No parameter tuning or state interpretation of hull weights."
+}
