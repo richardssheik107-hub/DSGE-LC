@@ -1,0 +1,58 @@
+{
+  "id": 384,
+  "parents": [
+    367,
+    370,
+    377,
+    379,
+    382
+  ],
+  "designs": {
+    "original": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "front": [
+      1,
+      0,
+      0
+    ],
+    "half": [
+      0.5,
+      0.5,
+      0
+    ],
+    "ends": [
+      0.5,
+      0,
+      0.5
+    ]
+  },
+  "proxies": [
+    "material_622",
+    "material_523",
+    "battery",
+    "total_install"
+  ],
+  "stock": [
+    "none",
+    "primary"
+  ],
+  "cost": "composite",
+  "families": [
+    "energy",
+    "fixed"
+  ],
+  "cases": "Common exposure only. 8 parents (#370 cases 6-9,16-19) reproduced against 48 new solutions with the original three demand state coordinates. A zero first installment is not represented by these coordinates. Late pure delay cannot be distinguished using proxy autocovariances alone. Do not interpret as a sign identified from market data.",
+  "scales": "First reuse the identical full signed innovation for each proxy. Separately replace sigma by the value matching the same projected residual energy on the pre-2024-05 calendar. Recompute the ratio from calendar and kernel, then cross-check #382. Scenarios chosen after inspecting earlier evidence. No new parameter fit, no growth, no real-time forecasting claim.",
+  "checks": "Re-solve unrestricted portfolio and equilibrium, original linear and overnight domain diagnostics. Verify queue from impulse and simulated histories, slack and physical margins. Re-evaluate #370 data on all 2048 tapes, finite moments, and M+1 spot and repricing of the same M+2 contract using real units, rank 10. Check all 16 shock signs against log errors over the 25 links. No claim that two maturities are traded or the tangent is a nonlinear solution.",
+  "trees": "Prioritize 622 energy-matched front with and without working stock, and then half. Compare to original. No selection by joint loss. Marginal timing stress in the same starting state. Reprice near-medium constrained positions at each timing. Root check separate.",
+  "tolerance": {
+    "raw": 1e-8,
+    "linear": 1e-8,
+    "prices": 1e-7,
+    "settlement": 1e-12,
+    "centering": 1e-10
+  }
+}

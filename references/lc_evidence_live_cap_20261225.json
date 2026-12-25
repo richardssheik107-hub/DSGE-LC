@@ -1,0 +1,34 @@
+{
+  "id": 372,
+  "parent": 371,
+  "known": "371 initial worker-terminal results at horizon 3 (ids 6,16) have violations in owned and toll line capacity strictly at leaves despite small equation errors. Financier closures can fail earlier and remain in 371.",
+  "ids": [
+    16,
+    6,
+    11,
+    1,
+    15,
+    5,
+    10,
+    0
+  ],
+  "focus": 16,
+  "depth": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "terminal": [
+    "worker",
+    "shared"
+  ],
+  "bounds": "Three routes x two ownership regimes. Dual in absolute price units on self-use <= usable * other * active and toll-use <= usable * dedicated * mix * active. Gross active <= installed, all other original strict constraints and collateral remain interior only. Preserve physical costs, add dual only to marginal and opportunity prices. Charge adjusts commercial transfer, no shadow transfer added to final absorption.",
+  "terminal_rule": "All quantities except hours retain the #371 worker terminal continuation with true old contract settlement mapped into leading trader wealth responses. shared closes the budget by common proportional scaling of all four assigned consumptions. At each leaf minimize original same-period marginal activation objective conditional on flows and raw opportunity costs net of the shadow value at the unbounded terminal plan. Equalize each activation derivative (including capacity multipliers) to its baseline at predicted log hours. This is a specified terminal boundary, not an interior Euler condition.",
+  "method": "Primal-dual semismooth Newton, min of normalized slack and normalized price. Bound-active equality is allowed only for the six stated capacities. Hold the original normalization, 8 unique/16 raw transitions. Solve each horizon from previous one, no editing of results. Full extended raw and normalized conditions <=1e-8, other positive constraints strict, zero sum settlement <=1e-12. Record all failures and numerical non-convergence.",
+  "iterations": 30,
+  "step": 1e-23,
+  "backtrack": 12,
+  "depth_extension": "If 5 passes, a deeper layer can test convergence of the root conditional on this leaf closure. If horizon 4 or 5 fails, report the failing constraint and distinguish terminal from earlier nodes. Keep failures, no economic parameter changes."
+}

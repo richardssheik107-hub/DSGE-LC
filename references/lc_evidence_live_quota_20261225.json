@@ -1,0 +1,36 @@
+{
+  "id": 380,
+  "parents": [
+    375,
+    379
+  ],
+  "settings": [
+    "near",
+    "strip"
+  ],
+  "size": "median",
+  "cases": [
+    16,
+    6
+  ],
+  "closures": [
+    "worker",
+    "shared"
+  ],
+  "depths": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "design": "Finite trees with nonnegative unpledged stock and separate constraints for all six production cells, plus a symmetric position limit on each of the three simulated portfolios. L stays fixed at the prior reference equivalent times Qbar. It is a what-if, not an exchange requirement. Five prior complete months. #379 per-scenario local portfolios set the inherited positions and terminal approximation. Original demand, price, ore and credit scenario parameters and probabilities remain unchanged.",
+  "criterion": "On every dynamic node each net position must maximize expected priced payoff within its own interval, subject to equilibrium commodity and futures prices. Check qj-F=0 for free traders, <=0 at shorts bound and >=0 at longs bound, or equivalent complementarity using original units. Zero sum. A projected residual gives a clearing price from one or more free traders. No multiplier in goods or cash. Leaf positions fixed at the constrained first-order holdings; no leaf dynamic KKT claim.",
+  "shadow": "No new traded second maturity, no unconstrained E22 imposed on a bound trader. All realized payoffs, service flows and the original inventory Euler use actual SDF expectations, not a replacement by a constrained quote.",
+  "stop": {
+    "raw": 1e-8,
+    "scaled": 1e-8,
+    "settlement": 1e-12
+  },
+  "method": "Same finite boundary, direct Newton under the extra KKT, keep all failures. Stop the horizon sequence on failure. Separately registered numerical continuation may follow. Test at least through 4, and extend to 5 for feasible pairs as resources permit. No economic re-estimation."
+}

@@ -1,0 +1,61 @@
+{
+  "status": "Retrospective after 358 and 361. Freeze this two-stage comparison before matching its panel. No independent holdout, causal attribution, inference, parameter estimation, or use of an inventory label as the release time.",
+  "months": [
+    "2024-05",
+    "2025-09"
+  ],
+  "inputs": "Original SMM last weekly labels and verified survey identity from 358, two same-day LC contracts and battery-grade spot from 361. No charts, synthetic data, warehouse receipt assumptions, or later months. All stock and production measures in tons.",
+  "primary": {
+    "rank": 10,
+    "spot": "spot",
+    "quote": "close",
+    "mode": "real",
+    "denominator": "previous month primary production Q = spodumene + lepidolite + salt lake, excluding recycling"
+  },
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "spots": [
+    "spot",
+    "wind"
+  ],
+  "quotes": [
+    "close",
+    "settle"
+  ],
+  "modes": [
+    "real",
+    "raw",
+    "fixed"
+  ],
+  "controls": "real: residualize on intercept, same-spot log growth net of CPI, and three-route log output growth. raw: intercept. fixed: with Wind price in basis and original SMM price control. Main real across all ranks, raw/fixed at rank ten only. Keep flagged quotes and report exclusion check.",
+  "spreads": {
+    "b": "ln(F1/P)",
+    "s": "ln(F2/F1)",
+    "k": "b-s"
+  },
+  "stocks": {
+    "U": "SMM smelter",
+    "D": "downstream",
+    "O": "other",
+    "T": "U+D",
+    "A": "reported total U+D+O",
+    "R": "U/D",
+    "W": "U/T",
+    "V": "U/A",
+    "I": "Steel monthly inventory for a same-month cross-check only"
+  },
+  "units": "Use adjacent log changes in stocks, ratios and shares. In tons conditional on two-stage total, split ΔU/Qprev into C=Uprev/Tprev×ΔT/Qprev and X=(U-Uprev/Tprev×T)/Qprev. For D use B=Dprev/Tprev×ΔT/Qprev minus X. The contrast is a composition deviation and cannot be called net shipments or transfers.",
+  "report": "Residual correlations by spread. For Δlog U decompose C(log T)+C(log W) using common sd of Δlog U for each spread. For normalized change in U use C(C)+C(X), corresponding split for D. For each stock use common sd of b for the s and k pieces. Auxiliary condition R or W on T growth and X on normalized total change. No ratio attribution.",
+  "stability": "Keep all ten ranks, both same-day settlement legs or both closes, both spots. Remove each original month and each contiguous two- and three-month block, including all incident changes, never bridge. No filtering by sign. Summarize ranges and reversals over dependent specifications. Separately drop dates with either settlement leg out of range (if present). Retain original adjacent controls. Store cases locally.",
+  "verification": "Alternative reconstruction using standalone curve source, raw weekly labels, independent least-squares projection and arithmetic expansion. Test synthetic identities and portable release hashes separately. Report all unresolved coverage limitations and signs."
+}

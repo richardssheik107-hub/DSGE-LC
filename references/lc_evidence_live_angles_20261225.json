@@ -1,0 +1,120 @@
+{
+  "id": 386,
+  "parents": [
+    320,
+    321,
+    361,
+    363,
+    366,
+    370,
+    377,
+    382,
+    384
+  ],
+  "status": "After initial #384 price-angle observations. Preset candidate comparisons before reading incremental physical or procurement diagnostics. No changes to any model, no historical shock reconstruction, calibration or independent holdout.",
+  "families": "All 56 #384 cases. Common operations, no/additional primary downstream buffer, #382 LFP/622, LFP/523, battery and total installations, w=(.25,.5,.25),(1,0,0),(.5,.5,0),(.5,0,.5). Fixed full and same pre filtered residual energy; one shared original. Substitutes are neither separate samples nor direct final preferences. Same noise and calendar across all cases. Distinct demand, common variable cost and construction-input price innovations. Slack collateral has no local observable effect.",
+  "primary": {
+    "parent": 16,
+    "schemes": [
+      "original",
+      "front",
+      "half",
+      "ends"
+    ],
+    "family": "energy",
+    "calendar": 17,
+    "state": "unobserved",
+    "noise": "base"
+  },
+  "dates": [
+    17,
+    22,
+    26
+  ],
+  "start": "2024-05",
+  "burn": 20,
+  "base": "Rank ten, SMM spot, next and second contracts, close, CPI. u=next real spot vs current front and v=real same M+2 revaluation. Model M[5]T=M[6], M[6]T=M[-1]; u,v load only new shocks. Treat actual M+2 as shadow for this diagnostic, no second asset or risk premium reconstruction.",
+  "series": {
+    "pair": [],
+    "curve": [
+      "s"
+    ],
+    "output": [
+      "q"
+    ],
+    "upstream": [
+      "u"
+    ],
+    "downstream": [
+      "d"
+    ],
+    "relative": [
+      "rel"
+    ],
+    "ore": [
+      "ore"
+    ],
+    "brine": [
+      "brine"
+    ],
+    "routes": [
+      "q",
+      "ore",
+      "brine"
+    ],
+    "stocks": [
+      "u",
+      "d"
+    ],
+    "actual": [
+      "q",
+      "u"
+    ],
+    "all": [
+      "q",
+      "u",
+      "d"
+    ],
+    "orders": [
+      "c"
+    ],
+    "plan": [
+      "plan"
+    ]
+  },
+  "timing": "Each set adds to quote pair only. s is new same-day M+2/M+1 slope. Physical variables are later monthly log changes, never contemporaneously available at rank ten. q=primary, u=monthly last-label SMM smelter for 17, Mysteel factory end for 22/26. Same main midpoint loading as #370. d and log U/D (rel) only 17 and primary buffer. ore=spodumene/rest, brine=mica/salt. No counts of redundant controls. c and plan are hypothetical monthly new purchase commitments and own operating plan, no observable benchmark, normalized by their own finite model sample SD, always separate.",
+  "noise": {
+    "base": {
+      "size": 0.25
+    },
+    "low": {
+      "size": 0.05
+    },
+    "high": {
+      "size": 0.5
+    },
+    "shared": {
+      "size": 0.25,
+      "price_corr": 0.25,
+      "repricing_slope_corr": -0.5
+    }
+  },
+  "metric": "Normalize each measured series by same-window historical sample SD (ddof=1), shared across candidates. One additive centered error per transformed observation. SD as stated fraction of that historical SD. Shared specification also correlates u,v positively (common deflator) and v,s negatively (shared new F1); sensitivity only. Unknown true errors, no estimated detection probabilities. Orders/plan are separate model-only proportional-precision counterfactuals.",
+  "states": [
+    "unobserved",
+    "known"
+  ],
+  "uncertainty": "If prior hidden, add covariance of prior-state terms L x_t averaged over previous levels t=0...n-2 after same 20 draws as #370, unconditioned on any history. Δphysical has L=M(T−I), new slope L=M_s T. Known prior L=0; ideal conditional benchmark. No independent rows assumption for latent-state errors. No steady wealth prior or empirical filter.",
+  "scores": "Whiten by nuisance covariance and observation errors. Report pairwise cosine, conditional-angle sine of demand versus variable cost, three singular values and rank. For each target column j, record residual norm projected off both other continuous columns (unrestricted magnitudes), and d_j=min ||A v|| over v_j=1, others in {-1,0,1} (half nearest separation of opposite signs). Report d=min(d_demand,d_cost) for demand/cost discrimination, d_build separately. No classification of actual shocks from observed prices. Compare one additional measured variable at a time by d, long and short calendars separately, joint sets descriptive only. All noise assumptions retained.",
+  "singlet": [
+    "curve",
+    "output",
+    "upstream",
+    "downstream",
+    "relative",
+    "ore",
+    "brine"
+  ],
+  "rank_tolerance": 1e-10,
+  "limits": "Thin overlapping historical windows, measurement lags, industry expansion, product substitution, reported inventory vs title, availability and order endogeneity, hidden prior, one shadow maturity and near-collinearity. Tangent responses only. No inference of a causal innovation, structural uniqueness or feasible policy."
+}

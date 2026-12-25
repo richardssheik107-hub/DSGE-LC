@@ -1,0 +1,39 @@
+{
+  "purpose": "Retrospective timing and inventory concept check, after #321, #330 and #340. No new holdout, trading test, estimation or causal attribution.",
+  "vintage": "20261225",
+  "market": {
+    "first": "2024-05",
+    "last_raw_week": "2025-09",
+    "prior_end": "2026-02",
+    "seen_end": "2026-06",
+    "primary_rank": 10,
+    "ranks_prior": [
+      1,
+      14
+    ],
+    "ranks_with_seen": [
+      1,
+      10
+    ],
+    "preserve_flagged_ranks": true,
+    "sources": [
+      "SMM",
+      "Wind_fixed",
+      "Wind"
+    ],
+    "quotes": [
+      "close",
+      "settle"
+    ],
+    "contract": "LC next calendar month, same date for all prices",
+    "denominator": "SMM spot first. Substitute Wind battery carbonate only in log futures/spot, then also in price control. Keep exposure months fixed."
+  },
+  "panels": "prior 21 adjacent changes, previously seen extension 4 including bridge, pooled 25 descriptive sensitivity only; common raw SMM layer months 16 changes, chart interval extension 5 months only as a separately labelled envelope within prior.",
+  "timing": "Only articles published before the date, not including that date, with both adjacent monthly print dates verified. k_t is log latest such level, o_t at month opening. a_t log eventual printed steel level. D=da=V+H+L. V=dk=(o_t-k_prev)+(k_t-o_t), H=a_t-k_t, L=k_prev-a_prev. No information claim for H or L.",
+  "layers": "SMM last weekly label in month, original table until 2025-09. D=d log T + d log(s/T) + d log(I/s). T is stated total, s SMM smelters, I steel. Split d log T into smelter, downstream, other and observed arithmetic discrepancy in levels divided by the logarithmic mean. Also test SMM levels alone and after conditioning on each source. No ownership inference.",
+  "chart": "Latest weekly label each month in #236 (2025-10 to 2026-02). Bounds conditional on archive reading precision, s+d+other for total only these five, do not impute discrepancies. Marginal contribution extrema from level weights with shared adjacent months, not a joint confidence region. Verify against 28 archived concurrent weekly labels.",
+  "controls": "Raw intercept only, nominal same-day log spot change with intercept, main descriptive ex post includes intercept, real log spot change and change in log primary production. Seen extension 4 raw only. Use minimum 8 transitions for controls. Controls are not an as-of signal.",
+  "statistics": "Common denominator C(x)=resid(b)'resid(x)/(norm(resid(b))*norm(resid(D))) with b=log(future/spot). Sum identity to corr(b,D), separate ordinary residual correlations and projection of D onto V, T or smelter. No tests of significance. No ratios of contributions. Level deletion retains original dependencies without refilling or bridging.",
+  "stability": "All fixed ranks on available panels; report flagged records, do not drop. At rank 10 under the main controls omit each one original month with all affected observations using it, separately omit one transition, use same support within each identity. Raw SMM source subset uses calendar month pair. For timed visibility include both pre-quote and opening level months, plus check of adjacent publication dates. Retain exceptions.",
+  "privacy": "Local rows and exact linked records only in fresh private output folders. Public aggregates, implementation and hashes only. Independent verification via second implementation, no external access."
+}

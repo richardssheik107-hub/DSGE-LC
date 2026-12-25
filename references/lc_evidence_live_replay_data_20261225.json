@@ -1,0 +1,39 @@
+{
+  "id": 390,
+  "scope": "Read-only review data from 344, 363, 367. No forecast, shock inversion, scale fitting or nonlinear policy evaluation.",
+  "window": [
+    "2024-05",
+    "2025-09"
+  ],
+  "rank": 10,
+  "fields": [
+    "material_622",
+    "material_523",
+    "battery",
+    "total_install",
+    "composite"
+  ],
+  "demand": {
+    "pre": "2020-01",
+    "battery_pre": "2022-04",
+    "end": "2024-04",
+    "rho": 0.8,
+    "epsilon": 1.5,
+    "mode": "calendar",
+    "model": "Filtered intercept, consecutive level trend, 11 calendar dummies. Train from first adjacent change through April 2024. Use realized lag, unchanged deterministic coefficients. No division by kernel weights, standard deviations or estimated scale."
+  },
+  "cost": {
+    "pre": "2022-11",
+    "end": "2024-04",
+    "rho": 0.75,
+    "model": "Weight the two ore costs in levels by fixed normalized first two 344 shares, deflate by CPI and log. Deduct the average of 17 prior consecutive filtered values only."
+  },
+  "checks": "Pin all three prior certificates and source row hashes. Require full ordered prior, review and actual prior-month bridge. Rebuild residuals with an independent full calendar basis and reference-month recoding. Exact date matching and unchanged quote and stock labels. Review extrema relative to preceding training residuals and parent scale, day lags and quote coverage. Preserve every unsupported observation. No fill, winsorization, nonlinear scaling or aggregation across clocks.",
+  "max_abs_error": 1e-10,
+  "certificates": {
+    "live_split": "560e3670076e49553d62dd63cb833fbe17a6574bcd8eeb0f55f09985fbe4d9d6",
+    "live_demand": "535d8cb896f94b53a7b5346ff62bc40df75f5e041ce9880699c72310ef52cd5a",
+    "emp_costscale": "56dc93fc4981c36faa4e6568dfc119ad98cdf30f3051d1a63f1d2508b83de7f5"
+  },
+  "privacy": "Input and output rows remain licensed local records. Only aggregate diagnostics and digests are distributable."
+}

@@ -1,0 +1,36 @@
+{
+  "id": 373,
+  "parent": 372,
+  "known": "Direct 16 worker / horizon 4 Newton backtracking stopped at normalized 0.33258 after horizon 3 cleared all six line limits. The R3 reference and G6 are unchanged.",
+  "ids": [
+    16,
+    6,
+    11,
+    1,
+    15,
+    5,
+    10,
+    0
+  ],
+  "closures": [
+    "worker",
+    "shared"
+  ],
+  "depths": [
+    4,
+    5
+  ],
+  "purpose": "Purely numerical homotopy. Scale ONLY the deviations of the new demand and cost innovation loadings from .01 by a common continuation coordinate. Hold the terminal rule, initial holdings and inherited states at their full-scenario specification. Intermediate stages are not estimates, policy validations or alternative model calibrations. Only lambda=1 evaluates the requested economic scenario.",
+  "solver": "Damped Schur Newton. Reuse last one or two accepted solutions as predictor. Step acceptance uses residuals with normalized portfolio differences rescaled by the fixed ex ante conditional spot variance to avoid dominating the trust metric at large shocks. Report the original residuals and normalized checks. Economic feasibility reported separately from root solution. No sample exclusion.",
+  "start": 0.125,
+  "step": 0.125,
+  "smallest": 0.015625,
+  "largest": 0.25,
+  "iterations": 18,
+  "backtrack": 10,
+  "raw": 1e-8,
+  "scaled": 1e-8,
+  "internal": 1e-10,
+  "settlement": 1e-12,
+  "schedule": "Start from 1/8. Halve step on numerical failure. Increase by factor two up to cap after at most five iterations. Save previous witnesses and stop if minimum step fails or target is reached. Do not extrapolate a feasible radius from disconnected finite trials. Try 5 only if 4 is numerically solved and economically feasible at full scale. Use both leaf closures in focus case. Other cases are for comparison if time permits."
+}

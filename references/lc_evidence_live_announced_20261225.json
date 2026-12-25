@@ -1,0 +1,28 @@
+{
+  "id": 396,
+  "parents": [
+    304,
+    359,
+    390,
+    391
+  ],
+  "test": "Can the model use a published production plan to predict direction of prices and stocks, in addition to the mechanically related quantity? Survey publishing dates strictly before the tenth session only. Industry LC all-route plan is a noisy signal, not enterprise orders or an external shock. Initial anchor, full probabilities and 12 five-step trees from #391 unchanged. No parameters estimated or re-solved.",
+  "schedule": "Check each target from 2024-08 through 2026-06 against #359 dated bulletins and #361 #10 clock. 2025-04 intraday same-date publication not known before daily clock, exclude from main; show including all 23 separately. First 14 endpoints through 2025-09 fully overlap #391 for joint reweighting. 9 further months through 2026-06 already reviewed, plan-only block kept distinct. Full-window broad Mysteel inventory and overlap U change kept separate; do not splice.",
+  "proxies": [
+    "total",
+    "daily",
+    "changes"
+  ],
+  "modes": [
+    "parent",
+    "concurrent"
+  ],
+  "scale": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "mapping": "Plan/prior published together, calendar-day adjusted ratio or adjacent plan log change. Primary signal log(plan/prior). Use a Gaussian measurement kernel of width .05 log points (scenario, also .025 and .1); neither calibrated nor estimated. Parent measures log of conditional mean fourth-month output given three shocks divided by month-three output. Concurrent compares to path Q directly as a noisy nowcast. Latter option may reveal innovations, no claim of information at previous month. Same amount/date labels used in all sensitivity rows. Daily version removes calendar length from observed monthly production and plan signal only: model month has fixed duration.",
+  "scores": "Assess P, Q, inventory, log F1/P and separately joint excluding Q. Unit loss relative to zero forecast as #391. Compare 22 earlier-than-clock, 23 full endpoints, first 13 and last 9 earlier, and earlier nonflagged. Use both actual and Wind, close and settlement. Overlap compares weights from announcements and the exact #391 cost-only, demand-only, both or prior on same 13 endpoint outcomes. The latter three are retrospective inputs, never genuine forecasts. Check #391 prior for reproduction. Disclose mechanical direct forecast plan/prior evaluated on real primary growth. Separate out-of-survey quantities. No table of levels released.",
+  "scope": "All targets before 2026-07. This exercise follows inspection of historical outcomes in #303, #304, #359 and #391. No causal effect, inference, portfolio suggestion or new instrument."
+}

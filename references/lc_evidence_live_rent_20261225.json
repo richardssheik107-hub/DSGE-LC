@@ -1,0 +1,87 @@
+{
+  "scope": "#368. Lock before computing new margins, not a new sample. Necessary conditions for interior downstream buffer in #365. No fit, no equilibrium inference, no price trading interpretation.",
+  "date": "2026-12-25",
+  "inputs": "#363 nominal spot and monthly LC1 futures on same day. #364 original SMM downstream weekly labels, no inference on release time or usable proportion. No F2 substitution. Nominal annual percent yields as a financing scenario only.",
+  "months": [
+    "2024-05",
+    "2025-09"
+  ],
+  "pre": [
+    "2023-06",
+    "2024-04"
+  ],
+  "rank": 10,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "calendar": "Main horizon is to next calendar month's tenth union session from #330. Check terminal observation of that same contract separately. Neither proxies an actual delivery transaction. Prices and stocks separately in material units, not lithium equivalents.",
+  "clocks": [
+    "before",
+    "end"
+  ],
+  "timing": "Final weekly label strictly before the quote date, or final label in same month. Compare same-choice observations on successive monthly quote anchors, so #363 17 stock levels and 16 changes per choice. Also count basic zero-cost price restrictions for all 17 levels. No conditioning on realized next changes. No month-end positions claimed as information available at quote.",
+  "budget": "U_t is flexible physical use and R_t=U_t+DeltaB_t strictly positive spot receipts. Service/P = (kappa/alpha_s)*U_t/B_t > (kappa/alpha_s)*max(-DeltaB_t,0)/B_t. One-for-one survival. Discount b=E M^D for interior bonds. Price restriction E[M^D P_next]=b F. K=eta*Pbar/Qbar.",
+  "inequality": "a=P/Pbar, h=F/P, x=DeltaB/Qbar, s=B/Qbar. z=E[M^D DeltaB_next]/(b Qbar). eta=0 requires bh<1, tighter bh<1-service_floor. eta>0 requires -s<z<[x+a(1-bh-service_floor)/eta]/b. Also report the looser cap with zero floor. Endpoint equality fails an interior condition. Minimum required risk-adjusted net drawdown in fractions of B is max(0,-cap/s) as an infimum. No historical realization stands in for z.",
+  "units": "For scale contrasts map survey quantity to tonnes at a fixed pre-window median of three-line production Qbar and spot to a fixed pre-window median of SMM monthly mean deflated by calendar CPI Pbar. No rescaling stock changes by contemporaneous output. Same physical tonnes for three scale sensitivities, which change kappa via #365. All observed downstream counted as flexible is conditional. Also check a constant half-share for the stock. Exposure at pre-window scale may lie far from local solution.",
+  "mapping": "Illustrative deterministic CPI gross pi=1. Under deterministic gross pi, F_real/P_real = nominal ratio / pi and b_real=pi*b_nom. Use last CPI release strictly before quote for P level; separate calendar month CPI check. No realized future CPI. Real beta comparison separately assumes h_real=h_nom and b=beta, not estimated discount.",
+  "reference": {
+    "quote": "close1",
+    "spot": "spot",
+    "rate": "3M",
+    "scale": "primary",
+    "stock_share": 1,
+    "cpi": "prior",
+    "term": "tenth"
+  },
+  "funding": "Chinese government yield curve from ChinaBond / MOF. Illustrative nominal simple discount 1/(1+y*n/365), y quoted percent divided by 100, n calendar days. Positive rent financing threshold y>(h-1)*365/n, distinct from transaction-level borrowing or short interest. Cross-check same date 1Y, last earlier 3M, exact annual compounding, terminal print, flat rate, monthly beta.",
+  "single_changes": {
+    "year": {
+      "rate": "1Y"
+    },
+    "previous": {
+      "rate": "earlier_3M"
+    },
+    "effective": {
+      "rate": "annual_3M"
+    },
+    "terminal": {
+      "term": "terminal"
+    },
+    "zero": {
+      "rate": "flat"
+    },
+    "model": {
+      "rate": "beta"
+    },
+    "settlement": {
+      "quote": "settle1"
+    },
+    "wind": {
+      "spot": "wind"
+    },
+    "calendar": {
+      "cpi": "end"
+    },
+    "half_stock": {
+      "stock_share": 0.5
+    },
+    "total": {
+      "scale": "total"
+    },
+    "days": {
+      "scale": "days"
+    }
+  },
+  "sweep": "At baseline rate, scale, stock share and CPI: all ten ranks, two spots and two futures marks. Report out-of-range settlement status without filling. In-range subset separately. These calendars overlap.",
+  "magnitude": "For eta zero, implied flexible use at positive floor-compatible observations equals s*alpha_s*(1-bh)/kappa as a fraction of the fixed baseline output. Aggregate the median and count above one baseline unit for scale only, not as a supply bound. A necessary threshold for nominal simple financing does not estimate actual borrowing costs.",
+  "private": "Keep all prices, annual yields, survey stock, thresholds per month, authorized data and article values on local machine. Publish aggregates, provenance, methods and tests only."
+}

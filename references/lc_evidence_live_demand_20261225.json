@@ -1,0 +1,69 @@
+{
+  "section": 367,
+  "status": "Descriptive pre-comparison scales, not validated structural shocks; all calendars fixed after coverage audit, before scale calculations.",
+  "sources": {
+    "smm": {
+      "file": "钴锂小金属行业周度数据库-20251016.xlsx",
+      "sha256": "bba3670d63e55cc89c5980f47d8ffcfcffc61c01d487b6165debf9ad86b37dad",
+      "price_sheet": "SMM钴锂新能源价格",
+      "daily": "B trade date, C LC, E LiOH, O NCM523 power, P NCM622 power, Q LFP power, CNY/t; start at row 4. Match C/O/P/Q exactly. E optional, not part of filter.",
+      "output_sheet": "SMM月度新能源金属材料产量",
+      "monthly": "B date, M LFP, P NCM523, Q NCM622, finished tonnes; row 8 onward. Total NCM T is not used."
+    },
+    "dw": {
+      "file": "【东吴电新数据库】锂电池材料价格周报-20260612.xlsx",
+      "sha256": "5dfd059c9224cf735bef5a4b544b43c560a756220fbf7ddaf42a17a4d38966a2",
+      "price_sheet": "电池",
+      "daily": "A date, D prismatic LFP, B prismatic 523, yuan/Wh. Starting at row 2. Excel serial dates possible; require simultaneous positive uncalculated values. Keep gaps, no filling."
+    },
+    "core": "data/recovered/core_monthly_panel_2020-01_2025-09.csv",
+    "install": "battery_install_gwh, battery_install_lfp_gwh, battery_install_ncm_gwh, monthly GWh, domestic installation. Not battery production or car sales.",
+    "screens": "docs/validation/lc_evidence_emp_screen_20261225.json",
+    "policy_dir": "局部B",
+    "terms": "references/lc_evidence_route_20261216.json"
+  },
+  "policy": {
+    "rho": 0.8,
+    "epsilon": 1.5,
+    "primitive": 0.01,
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "verification": "Read 37 certified T,W matrices and check the direct three installments in monthly units; no recalculation of policy. Co-ordinates 0,23,24 share units."
+  },
+  "pre": [
+    "2020-01",
+    "2024-04"
+  ],
+  "cell_pre": [
+    "2022-04",
+    "2024-04"
+  ],
+  "cell_alt": [
+    "2021-01",
+    "2024-04"
+  ],
+  "review": [
+    "2024-05",
+    "2025-09"
+  ],
+  "pricing": "Mean price on common dates by calendar month within each book, then price ratio. Do not merge the calendars of the workbooks. Cell primary starts after the sparse interval ending 2022-03.",
+  "proxies": {
+    "material_622": "log LFP/622 tonnes + epsilon log relative price, one vendor. Production covers all applications; price for power only. 622 may consume either salt.",
+    "material_523": "As above, denominator 523; both routes can use carbonate.",
+    "battery": "log installed LFP/NCM GWh + epsilon log prismatic LFP/523 price. The price represents neither all NCM nor all cells.",
+    "total_install": "log total domestic GWh per calendar day. Count scale comparison only; no relative price or competing sector.",
+    "input_share": "0.25 times LC price over LFP price. Same material quantity cancels. Not the E04 flexible share. Also inspect subtracting physical carbonate cost in 523 pair at 0.25/0.43. Never assume 622 intensity."
+  },
+  "main": [
+    "material_622",
+    "material_523",
+    "battery",
+    "total_install"
+  ],
+  "formula": "Filter x and the level intercept, trend and 11 calendar month contrasts by 1-rho L. OLS on pre only. K is the convolution matrix for weights .25,.5,.25 including two presample surprises. Report sqrt(RSS/trace(M K K' M)); M is residual maker. A conditional equal-variance scale in primitive units only under the specified kernel and exogenous nuisance design. Compare empirical vs model projected lag-1,2 cross-products normalized by total energy; ratio of expectations is descriptive, no test.",
+  "contrasts": "Constant only, trend, trend plus calendar month, additionally conditional on filtered log LC spot for material/cell proxies and total volume, with no structural claim. Common support 2022-04 onward, alternative start 2021-01, LFP/523 net of illustrative LC costs when all positive. Report monthly total without day division. Repeat calendar baseline deleting one original level and its two adjacent increments, leaving time spacing unchanged. No calibration from review months.",
+  "limits": "Do not identify a lithium vs non-lithium final-sector share, import any USD conversions, estimate parameters, or solve a new equilibrium. Publication of ratios, counts, and fingerprints only. No raw licensed values."
+}

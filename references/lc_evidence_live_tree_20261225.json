@@ -1,0 +1,55 @@
+{
+  "id": 371,
+  "parent": 370,
+  "ids": [
+    0,
+    1,
+    5,
+    6,
+    10,
+    11,
+    15,
+    16
+  ],
+  "focus": 16,
+  "policy": "Re-solve all current and interior decisions, including both risky holdings at each pre-terminal node. No unpriced terminal forward is treated as an additional traded contract. Keep #370 freshly repriced first-order rules only as terminal continuation and guesses. Common route weight version, with and without downstream stock at the primary pre-window cover; original and/or material_622, composite measured pre-window volatilities. These are scenarios only.",
+  "terminal": "Impose first order log policy at leaves, freeing wage, spot and either worker or financier consumption to clear the static price index, labor and current budgets/resources. Portfolio terminal positions at selected leading constants. No claim that terminal Euler conditions hold. Cross terminal check. No extrapolation to infinite horizon.",
+  "closure": [
+    "worker",
+    "financier"
+  ],
+  "depths": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "extension": "If resources allow, continue the primary and base comparisons at depth six, always reporting residuals, differences and failures. An extension with large residuals does not supersede the shorter records.",
+  "design": "At center before additional innovations and with initial holdings from the matching portfolio selection. Full conditional kernel. Pair exact collateral-only twins while slack and keep both in the floor audit. Keep terminal states and controls, all real solver traces, first failure, and state index. No refitting or local optimization on empirical sign criteria.",
+  "solver": "Block Newton with complex-step directional Jacobians and Schur elimination of all descendant increments. Positive controls represented in logs, positions in levels. Start at local policy, then grow one layer after another.",
+  "iterations": 18,
+  "step": 1e-23,
+  "backtrack": 10,
+  "stop": {
+    "raw": 1e-8,
+    "settlement": 1e-12,
+    "normalized": 1e-8,
+    "internal": 1e-10
+  },
+  "observables": [
+    "spot",
+    "q",
+    "forward",
+    "inv",
+    "physical",
+    "down",
+    "use",
+    "c",
+    "raw_end",
+    "consumption",
+    "h",
+    "next_bonds"
+  ],
+  "scope": "Finite conditional nonlinear diagnostic of the stress, not a global solution, market fit or parameter estimate. Numerical checks by depth before comparative interpretations."
+}

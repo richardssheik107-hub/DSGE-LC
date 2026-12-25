@@ -1,0 +1,26 @@
+{
+  "id": 378,
+  "from": 373,
+  "case": 16,
+  "depth": 4,
+  "closures": [
+    "worker",
+    "shared"
+  ],
+  "seed_rows": [
+    3,
+    8
+  ],
+  "known": "In both c016 four-step closures the physical checks and full equations pass on lambda=.50,.515625. The next .53125 attempt stalls with strictly positive physical margins. Examine the same branch by changing only the predictor and the scalar continuation equation.",
+  "scope": "Only lambda=1 is the requested joint stress. A turn of the observed numerical curve does not prove a saddle-node bifurcation or exclude other equilibria. Detect sign of the normalized continuation tangent by implicit differentiation, compare trial states away from either support edge, and keep all failed iterates. No amplitude selected by historical fit.",
+  "method": "Oriented pseudo-arclength continuation, unit weight on lambda and same per-layer average squared Euclidean distance on log controls, absolute holdings and normalized multipliers. A single additional Schur RHS passes the known innovations derivative up the tree. The plane condition is solved with all state derivatives, retaining the original raw, normalized and ledger thresholds.",
+  "step": 0.04,
+  "min": 0.000625,
+  "max": 0.08,
+  "max_points": 40,
+  "max_iterations": 10,
+  "backtracks": 6,
+  "internal": 1e-10,
+  "gate": 1e-8,
+  "stop": "Seek four additional converged points after the first sign reversal from increasing to decreasing lambda, or stop at a final full-stress solve, first unrecoverable failure, coverage endpoint, or preset budget. No independent draws added. Report residuals and any economic failure separately."
+}

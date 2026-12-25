@@ -1,0 +1,10 @@
+{
+  "id": 393,
+  "phase": "Post-primary robustness check, planned after seeing aggregate movement summaries. Do not use as independent out-of-sample validation.",
+  "checks": [
+    "Reconstruct physical tonnage by recovered own feed plus toll, salt as residual, and plant exposures by unused slack plus realized output. Audit 12*4*14 fitted paths after quadrature of two-end share weights.",
+    "Use one rate per survey date, including both appearances of interior months. Across +/-0.5 percentage-point rounding, bound the change of mean squared loss from uniform weighting for each arm, tree and target. No reverse selection.",
+    "Hold out each endpoint score without recomputing weights, no rejoined paths. Count improvements both overall and in both halves. Compare the relative route direction against no change and unconditional baseline."
+  ],
+  "tolerance": 1e-9
+}

@@ -1,0 +1,57 @@
+{
+  "id": 361,
+  "known": "Refer to 127,130,241,321,342,357. Inventory and front basis may disagree with G6. Quote availability was checked before locking, including three missing delivery-month records at rank ten. This design is retrospective.",
+  "primary": {
+    "from": "2024-05",
+    "through": "2026-02",
+    "extended": "2026-06",
+    "rank": 10,
+    "spot": "spot",
+    "quote": "close",
+    "control": "real spot growth and three primary production growth, intercept",
+    "inventory": "unpublished contemporaneous manufacturer inventory growth only for descriptive population moments"
+  },
+  "checks": {
+    "ranks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "spot": [
+      "spot",
+      "wind"
+    ],
+    "legs": [
+      "close",
+      "settle"
+    ],
+    "horizons": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "months": [
+      22,
+      26
+    ],
+    "influence": "All single deletions of observed levels, excluding adjacent changes on both sides, no bridging gaps. Report exact covariance decomposition and correlation with each leg. No inference from overlapping records.",
+    "extras": "For 22 and 26 observations at rank ten also show without controls, omitting zero-volume legs, and controlling for F1 real return in place of real spot. Direct same-month F0 overlap diagnostic, excluding missing leg on its target day. Keep out-of-range settlements flagged. Only use archived Sina daily bars and contemporaneous spot. No imputed cash or expired contracts."
+  },
+  "identities": [
+    "log(F1/P)=log(F2/F1)+(2logF1-logF2-logP)",
+    "log(F1/P)=log(F1/F0)+log(F0/P) when delivery quote is present",
+    "compare log(F2/F1) against log(F3/F2) and log(F4/F3); no claim that all slopes have equal maturity",
+    "log(F1[t+1]/F2[t]) uses the same contract, converted to real terms with CPI through June. Prior 21 changes, plus 4 seen, extended July through November separately nominal."
+  ],
+  "ticker": "Existing union of 36 contracts for clock. LC2701 used for November deferred quote only; no calendar changes.",
+  "precision": 1e-10
+}

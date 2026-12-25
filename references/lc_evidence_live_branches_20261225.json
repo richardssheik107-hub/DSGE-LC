@@ -1,0 +1,33 @@
+{
+  "id": 362,
+  "mechanism": "Diagnostic of one-month outcomes and same-contract forward repricing in the model priced in final goods, with observed quotes treated as a proxy, not an equilibrium with an extra tradable asset.",
+  "known": "Model cases and diagnostics in 325,354,356 are known. Testing the shadow slope and its conditional support on all histories of the pre-window mix policy; no selection of favorable states.",
+  "versions": {
+    "paired": [
+      16,
+      120,
+      202612251439
+    ],
+    "comparison": [
+      16,
+      240,
+      202612251732
+    ],
+    "untouched": [
+      16,
+      240,
+      202612251841
+    ]
+  },
+  "projection": "Only 325 frozen mix at pre-window production fractions. No retraining or mutation. Use 356 historical A/B plus 325. Full 16 independent sign combinations per step. Retain every failed child and future history. Realized archives reused, not additional independent observations.",
+  "checks": "Replay each parent under the same frozen policy, every next-period state and its 16 successors. Audit full raw equations at parent and each first successor, static ledgers and feasibility at all deeper leaves as covered by joint_audit. Grandchildren are not separately dynamically validated. Retain all failed states. No forecast/estimation claims.",
+  "gate": {
+    "raw": 1e-8,
+    "settlement": 1e-12,
+    "minimum": 0,
+    "match": 1e-10
+  },
+  "instrument": "One-period cash-settled shadow claim to next-period front quote, with normalized individual marginal utilities of the three incumbent traders. Compute bounds with any nonnegative normalized weights in convex hull, unconditionally and conditional on repricing today’s one-period contract within raw tolerance. No assumption that the three shadow valuations coincide or markets are complete. No alteration of allocations.",
+  "fixed": "Use pooled extrema and per-history extrema over all states. Preserve calendar rank ten real and nominal views from 361. Compare F2/F1 slope and repricing F1(t+1)/F2(t) over the same contracts. Show minimum uniform log wedge after a free constant shift. No tick assumptions, no fitted trend. Include failures in widest envelope, report conditional validity separately.",
+  "storage": "One immutable block per 12-month archived input. Never overwrite completed blocks; compare source digest when resuming. Keep state and full failure rows via saved branch coordinates."
+}

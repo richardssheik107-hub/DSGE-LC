@@ -1,0 +1,50 @@
+{
+  "id": 388,
+  "parents": [
+    116,
+    148,
+    361,
+    384
+  ],
+  "status": "Test after observed #384 joint price discrepancies, before processing #388 substitutions. No new data, no model, shock or parameters changed. Trading clock 10. Historical reused windows, no holdout or inference.",
+  "scope": "All 56 saved #384 local policies. Equipment and collateral shocks kept, common sign vectors. Use #384 cases with 16 and 6 parents, energy-matched schedules as fixed illustrations. Use all overlaps on both contract codes and trading dates from #116 and #361. No replacement for missing execution or official settlement.",
+  "windows": {
+    "overlap": [
+      "2024-05",
+      "2025-08"
+    ],
+    "extended148": [
+      "2024-06",
+      "2025-08"
+    ],
+    "short148": [
+      "2024-06",
+      "2025-04"
+    ]
+  },
+  "sources": "Validate #116 official count and cash ledger against #148. Re-read trade volume and turnover from #116 daily rows, #361 spot and both positive volume and OI contracts. Require maturity and pricing dates, CPI, starting day quotes and same contract on second leg. Never use F0 close or settlement as execution. Official only if documented by an exchange delivery-specific source. Missing official entries remain unobserved.",
+  "endpoints": {
+    "smm": "Next rank-ten SMM survey, #384 baseline",
+    "wind": "Next rank-ten Wind survey",
+    "expiry": "Last trading day E battery survey in #116. Check identity with #361, never count twice.",
+    "weighted": "Sum of daily surveys using the expiring contract's observed volume shares on days 1-10",
+    "last": "Survey at scheduled last delivery day L, later than second leg",
+    "vwap": "Total traded value divided by total volume, days 1-10, unrounded, no synthetic last trade",
+    "interval": "Loose test, choose each terminal anywhere in min/max of battery survey days 1-10 and all point endpoints including Wind, L, D. Each month freely, second leg fixed.",
+    "weighted361": "Alternate survey vintage. Same expiring volume shares applied to #361 labels."
+  },
+  "quotes": [
+    "close",
+    "settle"
+  ],
+  "design": "Same real-log errors and one successor as #384. For T at month t+1, use log(T/F1_t) and log(F1_next/F2_t) minus log CPI growth. Only replace the first terminal. Corresponds to an observation sensitivity check, not a re-solved contract payoff. #148 existing level-change ratios checked separately, never pooled with logs.",
+  "measures": "Convex enclosure of common four-sign pairs as necessary condition. Count inside, outside each coordinate and difference, and outside jointly. Compare after arbitrary common translation of the two axes, minimize dilation. Additional lower bounds from each axis and spread after translation, and from each symmetric hull normal. Classify compatible-to-incompatible changes relative to #384. Date-wise minima and unshifted scores local only. No holdout, confidence levels or real-time information claim.",
+  "rules": {
+    "compatible_epsilon": 1e-9,
+    "axis_epsilon": 1e-10,
+    "identity": 1e-10,
+    "scale_epsilon": 1e-7
+  },
+  "limits": "Actual deliveries, grades, warehouse differences and settlement rounding unobserved. CPI, weights and terminal are ex post. No timing correction for intraday surveys. Last delivery day is not assumed to be the actual transfer date. Changing the P proxy does not establish economic identification, and the M+2 return remains shadow repricing.",
+  "supplement": "Original endpoints kept. After initial #116 vs #361 reading and before computing #388 comparisons, found non-E survey differences on 6/160 dates at 1e-6 RMB per tonne tolerance. Track counts by positive weight and compare the two volume-weighted surveys separately. The free interval contains all #116 and #361 first ten spot labels as well as point endpoints."
+}

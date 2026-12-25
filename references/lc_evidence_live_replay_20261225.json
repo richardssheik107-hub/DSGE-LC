@@ -1,0 +1,47 @@
+{
+  "id": 391,
+  "parents": [
+    375,
+    380,
+    382,
+    383,
+    384,
+    385,
+    390
+  ],
+  "purpose": "Do independent demand and cost proxy histories shift implied price and physical responses toward market outcomes on the same dates? No parameter fit. Retrospective association only. No conditioning on lithium carbonate price, futures, production or inventory outcomes in the weights. Product-price exposure can indirectly embed spot information. Original and interpolated macro proxy calendar effects are ex post.",
+  "paths": "17 monthly residuals from 2024-05 through 2025-09. Use all 14 successive overlapping four-shock blocks, outcome growth on the last link only, from month 3 to 4, and level of log F1/P at month 4. All trees start at their own deterministic inherited anchor with the same real initial state. For the model use log physical inventory, including protected stock, only as a broad inventory comparison to U. No comparison to log free stock if zero, to social totals or to downstream stock. No propensity to assign marginal survey tonnes to the wrong owner.",
+  "trees": "Only already computed five-step trees with valid decisions at month four. Original #375 free and #380 near case 6, plus #385 case 1 (front) and case 3 (half) free and near. Both terminal rules, all 4096 histories at month four, recover and validate control, state and date signatures. Every failed tree remains listed as unavailable. No terminal projection used as an observation. No firm-level fitting.",
+  "weights": "Use unit prior mass on each history. Scenario weights from a Gaussian discrepancy kernel on material cost (all 4 residuals) and demand (last 2 residuals, after any pre-block installments have expired). True shocks stay at the original two signs. The last two demand residuals must include the three installments at actual lags. Use the filtered residual standard deviation on the pre-window #382 calendar and #344 marginal composite std as reference widths. Compare half, one, two times these scales. Sensitivity uses all four demand residuals with zero pre-block queue. Keep cost-only, demand-only and unconditional comparisons. Complete support weights, never round any observed innovation into a policy shock or use target outcomes in the kernel.",
+  "proxies": [
+    "material_622",
+    "material_523",
+    "battery",
+    "total_install"
+  ],
+  "price": [
+    "spot",
+    "wind"
+  ],
+  "quote": [
+    "close",
+    "settle"
+  ],
+  "width": [
+    0.5,
+    1,
+    2
+  ],
+  "memory": [
+    2,
+    4
+  ],
+  "roles": [
+    "prior",
+    "cost",
+    "demand",
+    "both"
+  ],
+  "metrics": "Main 622 with width 1 and two residuals, primary close/spot. Measure raw RMSE of implied weighted mean, zero-growth or zero-basis and uniform tree benchmark, per-target MAE, correlation, sign agreement, date-level gains and changes in squared-error when each date held out of score. Joint score root mean of four MSE ratios to the zero benchmark. Omit no date, keep all sensitivities, no posterior, trading or predictive performance claim. Effective history count and mean reweighted zero stock share describe weights only, not population probabilities.",
+  "scale": "All log changes in real normalized monthly units. Synthetic histories with empirical amplitude and additional measurement scenarios. Real CPI in spot growth, CPI cancels in basis. No identification from conditional association. Keep aggregates, file identities, non-release checks. Cross-window sensitivity: first seven and last seven endpoints only, previously seen."
+}

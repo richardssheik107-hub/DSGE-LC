@@ -1,0 +1,40 @@
+{
+  "id": 379,
+  "parent": [
+    370,
+    377
+  ],
+  "purpose": "Test whether a finite position allowance for individual participants could reconcile oversized holdings with a jointly priced contract. The aggregate open interest scale does not identify a binding regulatory or individual constraint. Do not impose in the baseline.",
+  "pre": "First ten sessions, M+1 vs M+1..11, require complete set. Use only five full pre-comparison months 2023-12 to 2024-04, no filling unlisted contracts. Fixed volume L is pre-comparison OI/Q times steady production. Frozen once before each re-solve. Limits apply to new positions, not legacy positions or volume traded.",
+  "families": [
+    "near",
+    "strip"
+  ],
+  "settings": [
+    "min",
+    "median",
+    "max"
+  ],
+  "ids": [
+    0,
+    1,
+    5,
+    6,
+    10,
+    11,
+    15,
+    16
+  ],
+  "focus": [
+    16,
+    6
+  ],
+  "basis": "Same target shock loadings as #370, including demand installments. Hold real and risk allocation equations fixed except for box-constrained new positions of all three traders. Clear the contract. No extra transfers or measured marginal utilities. Include slack collateral check.",
+  "conditions": "q_j is each incumbent valuation. At short limit require q_j<=F, at long limit q_j>=F, interior q_j=F. Enumerate admissible active faces, clear positions; independently check by Euclidean projection with a price multiplier. For leading holdings replace q by contemporaneous covariance corrections; use the first-order solution at those holdings and verify again. Nonlinear conditional checks separately.",
+  "recovery": "Compare all 48 variants with unrestricted parents, including numerical failures. Use distance and simulations with the #370 calendar. Re-use identical economic responses when the same unconstrained portfolio can be certified slack. No selection on price fit, no identification from market size. Re-solve nonlinear trees at the two median scales for the prespecified focus.",
+  "tolerance": {
+    "raw": 1e-8,
+    "prices": 1e-7,
+    "clearing": 1e-12
+  }
+}

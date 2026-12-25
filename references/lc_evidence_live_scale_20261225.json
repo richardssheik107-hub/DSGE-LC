@@ -1,0 +1,41 @@
+{
+  "id": 370,
+  "controls": [
+    0,
+    9,
+    21,
+    33
+  ],
+  "stock": [
+    "none",
+    "primary",
+    "total",
+    "days"
+  ],
+  "cost": [
+    "original",
+    "composite"
+  ],
+  "demand": [
+    "original",
+    "material_622",
+    "material_523",
+    "battery",
+    "total_install"
+  ],
+  "base": "Fixed #365 quantity-selected fee by case and scenario. none repeats #324. #367 is a primitive volatility stress, not a direct CES sector observation. Cost sigma from #344 weighted pre-window quotes. Preserve installments (1/4,1/2,1/4); no change to persistence, relative supply innovations, steady state or trader preferences.",
+  "protocol": "Solve all 160 portfolios and local controls anew or reuse the exact matching frozen material from 324/365 where unchanged. No rejection for lack of historical fit. Track linear failures, constraints and raw off-center residuals separately. The full covariance metric is #369, no optimization over test statistics. Predeclared representative is common, primary, material_622 and composite; report all results even if infeasible.",
+  "data": "Match #363 17 levels and #325 22,26 level windows. Actual monthly standard deviations, quantities and partial correlations against simulation quantiles; each local response on same 2048 independent sign tapes, with 20 months of burn; report tangent responses even when outside the positive branch as diagnostics, not validated paths.",
+  "independent": {
+    "seed": 202612251870,
+    "n": 2048,
+    "burn": 20,
+    "months": 26
+  },
+  "domain": "Equilibrium map at deterministic anchor with selected risky positions. Evaluate all first-step controls and state transitions with the re-solved local rule in levels using exponentiated log controls. Check marginal prices, physical balances, capacity, positive slack and all raw center conditions against these successors. No claim of solving nonlinear equations. Negative-demand and expansion signals evaluated symmetrically. No dropping bad paths or charging the old price for the new shock.",
+  "gate": {
+    "raw": 1e-8,
+    "positive": 0
+  },
+  "reproduction": "A separate worker checks arithmetic and same-record closure. No private input, original matrix, posterior, sign paths or row values in release."
+}

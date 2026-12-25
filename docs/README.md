@@ -1,10 +1,10 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](357_lc_emp_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](396a_lc_live_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
 
-[最新取舍](357_lc_emp_decision.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
+[最新取舍](396a_lc_live_decision.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
@@ -27,7 +27,7 @@
 
 <!-- research-index:start -->
 
-共 481 篇，分为 30 组。可在本页搜索编号或关键词，或从下表跳转。
+共 521 篇，分为 34 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -61,6 +61,10 @@
 | 339–347 | [216 价格增补、报价差异与共同冲击](#section-339) | 9 |
 | 348–351 | [钢联调查、成本口径与下游排产](#section-348) | 4 |
 | 352–357 | [长期路径复核、误差来源与数值精度](#section-352) | 6 |
+| 358–368 | [库存货权、报价时点与实测波动](#section-358) | 11 |
+| 369–379 | [实测冲击尺度、产能边界与库存选择](#section-369) | 11 |
+| 380–389 | [持仓上限、订单兑现与同合约定价](#section-380) | 10 |
+| 390–396a | [月度市场重放、生产计划与联合误差](#section-390) | 8 |
 
 <a name="section-1"></a>
 
@@ -810,6 +814,82 @@
 | 355 | [两类排产公告之间，实际留下多少个交易日](355_lc_emp_steel_timing.md) | [程序](../scripts/lc_evidence/emp_steel_timing_source.py) · [结果](validation/lc_evidence_emp_steel_timing_20261225.json) · [测试](../tests/test_lc_emp_steel_timing.py) |
 | 356 | [成本归属与求解精度分别改变了什么](356_lc_emp_cross.md) | [程序](../scripts/lc_evidence/emp_cross.py) · [结果](validation/lc_evidence_emp_cross_20261225.json) · [测试](../tests/test_lc_emp_cross.py) |
 | 357 | [更新数据后，哪些模型结论可以保留](357_lc_emp_decision.md) | — |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-358"></a>
+
+### 358–368　库存货权、报价时点与实测波动
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 358 | [报价时能看到哪些库存，哪一环节的变化与升贴水有关](358_lc_live_stock.md) | [程序](../scripts/lc_evidence/live_stock.py) · [结果](validation/lc_evidence_live_stock_20261225.json) · [测试](../tests/test_lc_live_stock.py) |
+| 359 | [钢联排产对随后调研产量有多少增量信息](359_lc_live_plan.md) | [程序](../scripts/lc_evidence/live_plan.py) · [结果](validation/lc_evidence_live_plan_20261225.json) · [测试](../tests/test_lc_live_plan.py) |
+| 360 | [用同厂产量检验转产解释](360_lc_live_line.md) | [结果](validation/lc_evidence_live_line_20261225.json) |
+| 361 | [厂库变化与期现升贴水反向，和两张期货的价差也反向吗](361_lc_live_curve.md) | [程序](../scripts/lc_evidence/live_curve_data.py) · [结果](validation/lc_evidence_live_curve_20261225.json) · [测试](../tests/test_lc_live_curve.py) |
+| 362 | [冻结政策能产生多大的同合约重新定价](362_lc_live_bounds.md) | [程序](../scripts/lc_evidence/live_branches.py) · [结果](validation/lc_evidence_live_bounds_20261225.json) · [测试](../tests/test_lc_live_hull_check.py) |
+| 363 | [冶炼端、下游库存与两段价差](363_lc_live_split.md) | [程序](../scripts/lc_evidence/live_split.py) · [结果](validation/lc_evidence_live_split_20261225.json) · [测试](../tests/test_lc_live_split.py) |
+| 364 | [用主比较期之前的调查量确定下游初始库存的量级](364_lc_live_cover.md) | [程序](../scripts/lc_evidence/live_cover.py) · [结果](validation/lc_evidence_live_cover_20261225.json) · [测试](../tests/test_lc_live_cover.py) |
+| 365 | [单独给下游留出备货决策，能解释库存与跨月价差吗](365_lc_live_buffer.md) | [程序](../scripts/lc_evidence/live_buffer.py) · [结果](validation/lc_evidence_live_buffer_20261225.json) · [测试](../tests/test_lc_live_buffer.py) |
+| 366 | [下游库存与跨月价差的关系集中在哪些时段](366_lc_live_clock.md) | [程序](../scripts/lc_evidence/live_clock.py) · [结果](validation/lc_evidence_live_clock_20261225.json) · [测试](../tests/test_lc_live_clock.py) |
+| 367 | [下游数据能给需求权重冲击多大的尺度](367_lc_live_demand.md) | [程序](../scripts/lc_evidence/live_demand.py) · [结果](validation/lc_evidence_live_demand_20261225.json) · [测试](../tests/test_lc_live_demand.py) |
+| 368 | [同日期现报价对下游备货决策有哪些硬约束](368_lc_live_rent.md) | [程序](../scripts/lc_evidence/live_rent_data.py) · [结果](validation/lc_evidence_live_rent_20261225.json) · [测试](../tests/test_lc_live_rent.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-369"></a>
+
+### 369–379　实测冲击尺度、产能边界与库存选择
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 369 | [把冲击大小和相关性放开，能同时配平价格和实物量吗](369_lc_live_cone.md) | [程序](../scripts/lc_evidence/live_cone.py) · [结果](validation/lc_evidence_live_cone_20261225.json) · [测试](../tests/test_lc_live_cone.py) |
+| 370 | [用前期需求和成本波动重解后，能同时解释价格、产量和两环节库存吗](370_lc_live_scale.md) | [程序](../scripts/lc_evidence/live_scale.py) · [结果](validation/lc_evidence_live_scale_20261225.json) · [测试](../tests/test_lc_live_scale.py) |
+| 371 | [放入实际波动标尺后，有限期树在哪里失效](371_lc_live_tree.md) | [程序](../scripts/lc_evidence/live_tree.py) · [结果](validation/lc_evidence_live_tree_20261225.json) |
+| 372 | [把三条路线的自营和委外上限写进生产决策](372_lc_live_cap.md) | [程序](../scripts/lc_evidence/live_cap.py) · [结果](validation/lc_evidence_live_conditional_372_20261225.json) |
+| 373 | [沿需求和成本冲击幅度追踪四期均衡](373_lc_live_continuation.md) | [程序](../scripts/lc_evidence/live_continuation.py) · [结果](validation/lc_evidence_live_conditional_373_20261225.json) |
+| 374 | [长假前后，库存变化在哪次调查中出现](374_lc_live_week.md) | [结果](validation/lc_evidence_live_week_20261225.json) |
+| 375 | [让零库存由持有决策产生](375_lc_live_floor.md) | [程序](../scripts/lc_evidence/live_floor.py) · [结果](validation/lc_evidence_live_conditional_375_20261225.json) |
+| 376 | [特殊间隔能解释六项市场统计的联合偏差吗](376_lc_live_mask.md) | [程序](../scripts/lc_evidence/live_mask.py) · [结果](validation/lc_evidence_live_mask_20261225.json) |
+| 377 | [当前模型需要的期货头寸与市场持仓有多大差距](377_lc_live_interest.md) | [程序](../scripts/lc_evidence/live_interest_run.py) · [结果](validation/lc_evidence_live_interest_20261225.json) · [测试](../tests/test_lc_live_interest.py) |
+| 378 | [冲击幅度增加到一半附近，数值解向哪边延伸](378_lc_live_arc.md) | [程序](../scripts/lc_evidence/live_arc.py) · [结果](validation/lc_evidence_live_conditional_378_20261225.json) |
+| 379 | [把持仓量限制在历史市场可容纳的范围，价量联动会变吗](379_lc_live_limits.md) | [程序](../scripts/lc_evidence/live_limits.py) · [结果](validation/lc_evidence_live_limits_20261225.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-380"></a>
+
+### 380–389　持仓上限、订单兑现与同合约定价
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 380 | [合约数量受限时，企业怎样调整机动库存](380_lc_live_quota.md) | [程序](../scripts/lc_evidence/live_quota.py) · [结果](validation/lc_evidence_live_conditional_380_20261225.json) |
+| 381 | [给定同一冲击幅度，折返前后是否指向不同的四期解](381_lc_live_branches.md) | [程序](../scripts/lc_evidence/live_branches_equal.py) · [结果](validation/lc_evidence_live_branches_equal_20261225.json) · [测试](../tests/test_lc_live_branches_equal.py) |
+| 382 | [前期数据能否区分需求新闻的兑现节奏](382_lc_live_news.md) | [程序](../scripts/lc_evidence/live_news.py) · [结果](validation/lc_evidence_live_news_20261225.json) · [测试](../tests/test_lc_live_news.py) |
+| 383 | [为什么有货在库，企业仍选择不留机动库存](383_lc_live_zero.md) | [程序](../scripts/lc_evidence/live_zero.py) · [结果](validation/lc_evidence_live_zero_20261225.json) · [测试](../tests/test_lc_live_zero.py) |
+| 384 | [调整需求兑现时间，能同时解释下月的现货和同约期货吗](384_lc_live_timing.md) | [程序](../scripts/lc_evidence/live_timing.py) · [结果](validation/lc_evidence_live_timing_20261225.json) · [测试](../tests/test_lc_live_timing.py) |
+| 385 | [需求消息一次进入还是分两次进入，库存反应有什么不同](385_lc_live_timedtree.md) | [程序](../scripts/lc_evidence/live_timedtree.py) · [结果](validation/lc_evidence_live_timedtree_20261225.json) |
+| 386 | [哪些观测有助区分需求、运营成本和建设投入价格](386_lc_live_angles.md) | [程序](../scripts/lc_evidence/live_timing.py) · [结果](validation/lc_evidence_live_angles_20261225.json) · [测试](../tests/test_lc_live_angles.py) |
+| 387 | [期限延长一个月后，触零历史和加工费是否仍可行](387_lc_live_deep.md) | [程序](../scripts/lc_evidence/live_deep.py) · [结果](validation/lc_evidence_live_deep_20261225.json) · [测试](../tests/test_lc_live_deep_report.py) |
+| 388 | [调查现货与交割结算的口径差异，能解释两项价格偏差吗](388_lc_live_delivery.md) | [程序](../scripts/lc_evidence/live_delivery.py) · [结果](validation/lc_evidence_live_delivery_20261225.json) · [测试](../tests/test_lc_live_delivery.py) |
+| 389 | [只看三张同到期合约，曲线形状与模型相符吗](389_lc_live_striptest.md) | [程序](../scripts/lc_evidence/live_striptest.py) · [结果](validation/lc_evidence_live_striptest_20261225.json) · [测试](../tests/test_lc_live_striptest.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-390"></a>
+
+### 390–396a　月度市场重放、生产计划与联合误差
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 390 | [把前期固定的需求和成本代理对齐到 17 个月的真实市场](390_lc_live_replay_data.md) | [程序](../scripts/lc_evidence/live_replay_data.py) · [结果](validation/lc_evidence_live_replay_data_20261225.json) · [测试](../tests/test_lc_live_replay_data.py) |
+| 391 | [让真实需求和成本决定各条历史的权重，价量能否同时改善](391_lc_live_replay.md) | [程序](../scripts/lc_evidence/live_replay.py) · [结果](validation/lc_evidence_live_replay_20261225.json) · [测试](../tests/test_lc_live_replay.py) |
+| 392 | [收盘与结算差异能否解释期限价差的偏差](392_lc_live_intraday.md) | [程序](../scripts/lc_evidence/live_intraday.py) · [结果](validation/lc_evidence_live_intraday_20261225.json) · [测试](../tests/test_lc_live_intraday.py) |
+| 393 | [产量和库存偏差能否由自然日、工艺构成和调查分母解释](393_lc_live_activity.md) | [程序](../scripts/lc_evidence/live_activity.py) · [结果](validation/lc_evidence_live_activity_20261225.json) |
+| 394 | [调整需求和成本进入的月份，能否同时解释价格、产量与库存](394_lc_live_offset.md) | [程序](../scripts/lc_evidence/live_replay.py) · [结果](validation/lc_evidence_live_offset_20261225.json) · [测试](../tests/test_lc_live_offset.py) |
+| 395 | [货权不同能解释冶炼端库存偏差吗](395_lc_live_ownership.md) | [程序](../scripts/lc_evidence/live_ownership.py) · [结果](validation/lc_evidence_live_ownership_20261225.json) · [测试](../tests/test_lc_live_ownership.py) |
+| 396 | [排产公告对产量以外的市场变化有多少帮助](396_lc_live_announced.md) | [程序](../scripts/lc_evidence/live_announced.py) · [结果](validation/lc_evidence_live_announced_20261225.json) · [测试](../tests/test_lc_live_announced.py) |
+| 396a | [按真实市场检验后，保留哪些机制](396a_lc_live_decision.md) | [结果](validation/lc_evidence_live_replay_20261225.json) |
 
 [返回分主题目录](#分主题目录)
 

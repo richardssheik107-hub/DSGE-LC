@@ -1,0 +1,26 @@
+{
+  "id": 395,
+  "date": "2026-12-25",
+  "parents": [
+    358,
+    363,
+    364,
+    383,
+    390,
+    391
+  ],
+  "stage": "Conditional on prior #391 and #383. Known upstream mismatch and announced tree coverage, no stock composition fits or bounds seen. No new equilibrium, economic parameter change, date deletion or outcome-based proxy selection.",
+  "observations": "SMM smelter U only, last weekly label of month. Never add downstream, other, warrants or Steel I. #390 monthly q is primary three-route tonnes. Check coverage and denominator against #364, alternate total including recycling separate. Monthly 2024-05 to 2025-09, all fourteen 4-shock windows ending 2024-08 to 2025-09. Compare only sites 3→4 with identical weights at both ends. Each rolling tree restarts at its own anchor. Do not difference estimates from successive, separately weighted and restarted trees.",
+  "trees": "All twelve accepted #391 five-step archives. Preserve #391 forecasts of gross log changes, growth, prices, premium, effective counts and dynamic zero masses for all central roles, retain 4 proxies x 2 memories x 3 widths x 4 roles for primary changes. 622, last two demand residuals and four material residuals, width 1, both roles primary. Use all 4096 fourth-layer histories. No artificial logs for stockouts, zeros, differences or denominators. Keep all numerical small signed observations without adding or flooring a constant. Check both stages and next continuation for complementary slackness. Reconstruct physical survival, reserve funding, earmarked vs client split and asset balance.",
+  "units": "Per path before weighting, primary delta U / lag Q; further compare delta U/current Q, delta U / fixed Q (respective pre-review 11-month production median for survey and steady Q for tree), current U/Q and changes in U/Q. Compare survey delta U / lag total Q and U/total Q to same model quantities to isolate survey denominator stress. No adding a recycling production shock. Report physical coverage error as well as change, no weighting by survey outcomes.",
+  "restrictions": "Audit the fixed m.tau relation. I denotes free stock, H pooled protected, (1−tau)H reserved and tau*H entrusted, so survey weights a,b,c imply a I + ((1−tau)b+tau c) H. Keep gross, producer all, free alone, protected alone. Test all producer-owned + unknown client share, all free + any protected, box [0,1]^2 and larger nonnegative cone. Fit one constant pair across each full window under each restriction and change/stock criterion independently, never reweight the history kernel. Compare against zero change, weighted gross and analytic lower error bounds from optional month-specific fixed-within-link mixtures. Also report joint box projection on main changes + current coverage, equal units. Original survey log test remains unchanged.",
+  "criteria": "Use convex squared distances, identity and KKT or exact active set check. Include best positive-direction count over any common nonnegative ray and individually unavoidable directional errors, complete dates always retained. Zero sign never a direction win. Do not attribute a fitted coefficient to ownership or survey design. Extra diagnostic for central main changes: earliest peak absolute actual change, worst gross miss, largest zero mass, months with common mismatches across scenarios, seven vs seven, zero and nonzero group contributions to gross change. These are retrospective only; no sample split selection, calendar substitution or new shocks.",
+  "validation": "Track #391 public and private fingerprints, raw solution witnesses and exogenous histories, #364 production, #390 records. Require #391 weighted metrics and independently replayed physical inventories. Inspect conditional E24 including date 5 values only as successors, not choices, and all 8 folded successors where duplicate shocks are already verified. Two local archives, portable checks and separate local replay. Publish only aggregated results. No raw commercial values, market paths or selected monthly prices released.",
+  "tol": {
+    "corner": 1e-8,
+    "raw": 1e-8,
+    "replay": 1e-10,
+    "kkt": 1e-10,
+    "sign": 1e-12
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "Timing audit after 358, 361, 363. The monthly sign is known. No causal or forecasting interpretation, formal estimation or out-of-sample claim.",
+  "levels": [
+    "2024-05",
+    "2025-09"
+  ],
+  "main": {
+    "rank": 10,
+    "spot": "spot",
+    "quote": "close",
+    "mode": "pq"
+  },
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "quotes": [
+    "close",
+    "settle"
+  ],
+  "clock": "Last weekly label strictly before quote (pre), last label on or before (by), first strictly later (post), and last of month (end). Only in-month labels. Keep absent and same-day ambiguous readings; never use previous-month values to fill missing current-month labels. Original 118 weekly table only. No claim that a label is the release timestamp.",
+  "links": "For each clock take consecutive log downstream inventory changes with the same clock on both ends. Also use previous month-end to pre, by or post, then each cutoff to the current month-end. Split strictly at pre/by/post into before, same-date increment, first-later increment, remaining. First-later increment straddles the quote and must not be labelled a post-only flow. No interpolation or bridging.",
+  "prices": "On the identical calendar ranks, b=log(F1/P), s=log(F2/F1). Same-day SMM, both contracts close or both settle. For each use current level, first difference and previous level. Only previous quotes are dated before the current month. Recompute against Wind at rank ten only. Keep the flagged settlement and repeat its rank after removing flagged current or lagged prices.",
+  "controls": "intercept only (raw); intercept, actual CPI-adjusted spot growth and current three-route log output growth (pq, primary). Add previous s (pqs) as sensitivity at rank 10 for current b and s, and previous s alone with intercept (lag). Do not classify current CPI or output as known at quote. Record simple correlations with primary quantity growth and price growth. No claim that Q measures customer orders or consumption.",
+  "denominator": "Residual correlations and additive contributions normalized by the full monthly log inventory change on exactly the same support. No percentages or independent interpretation. Keep only adjacent complete pairs for each statistic, also run an intersection of the four label windows. Show samples below eight observations or with singular residuals as unsupported.",
+  "stress": "Fixed ranks and both prices on all valid pairs. Compare rank ten with and without quote-day labels, excluding entire transitions if either end is flagged; delete each of 17 original level months entirely without bridging. Compare movements normalized per seven calendar days, with no time scaling for empty segments. Inspect actual LC calendar gaps >=5 calendar days touching a monthly change and weekly label gaps >7 days, separately omit each class of affected transitions. Use the 36-contract union; closures are calendar proxies, not verified holiday causes. At rank ten also compare using Q growth adjusted for calendar month length, keeping the two price controls otherwise fixed.",
+  "review": "Independent rebuild with archived prices and original weekly data, alternative residual projection, explicit dates, missing supports, same-day and clock identities. Save local detailed records only; public evidence consists of assumptions, aggregate counts, contrasts, and hashes."
+}

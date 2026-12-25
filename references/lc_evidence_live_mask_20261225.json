@@ -1,0 +1,70 @@
+{
+  "id": 376,
+  "origin": [
+    363,
+    365,
+    366,
+    369,
+    370,
+    374
+  ],
+  "objective": "Retrospective. Does treating special monthly intervals symmetrically on both sides remove the joint second-moment discrepancy? No new shock-selection or fit.",
+  "calendar": [
+    "2024-05",
+    "2025-09"
+  ],
+  "changes": 16,
+  "fields": [
+    "p",
+    "qg",
+    "U",
+    "D",
+    "b",
+    "s"
+  ],
+  "clocks": [
+    [
+      "spot",
+      "close"
+    ],
+    [
+      "spot",
+      "settle"
+    ],
+    [
+      "wind",
+      "close"
+    ]
+  ],
+  "rank": 10,
+  "mask_rules": {
+    "H": "Within each of the original 16 last-label intervals, union of all weekly H events from 374 (>=5 days between trading dates).",
+    "L": "Any adjacent survey interval longer than seven days within the month-to-month window.",
+    "W": "Entire intervening ISO week without a date label."
+  },
+  "projections": "All centered, separately for H,L,W either omit already-computed changes and center remaining or remove the two distinct group means. Never redifference levels after omitting rows. Project every real and simulated variable and every dated shock coefficient on the same indices, use trace(P) denominator. Do not remove innovations inside a deleted period.",
+  "policies": "369 primary scale quantity selections 0,9,21,33 fixed at the middle U mapping, and 370 id16 independently. No candidate changes. Precomputed linear loading coefficients only.",
+  "burn": 20,
+  "levels": 17,
+  "comparisons": "Use SD of each projected historical series for row and column weights. Compare fixed expected covariance, independent nonnegative NNLS, and freely correlated same-month PSD within 369. Verify dual and primal. Primary criterion positive joint 6x6 lower bound relative to Frobenius target norm, never an unexplained percentage. Separate partial D and s controlling p, qg with projected variables.",
+  "simulation": "Original full 2048 sign tapes from 369 and 370. Reuse each realization without selecting signs. Report NNLS discrepancy under the identical date treatment with each realization's projected SD, intervals 5/50/95/99 percentiles and counts >= observed. Simulation compares against main historical clock only and does not test freely correlated shocks.",
+  "simulation369": {
+    "n": 2048,
+    "seed": 202612251869,
+    "post": 17
+  },
+  "simulation370": {
+    "n": 2048,
+    "seed": 202612251870,
+    "post": 26,
+    "keep": 17
+  },
+  "independent_check": "Independent state recursion and log levels. Verify projected dual and upper witnesses, fixed loss, independent loss, clock grouping, simulations at fixed indices 0,511,1023,1535,2047. Compare full unmodified statistics to previous certificates.",
+  "tolerances": {
+    "witness": 1e-7,
+    "projection": 1e-10,
+    "simulation": 1e-8,
+    "material": 0.000001
+  },
+  "privacy": "Public summary only. Licensed week/month rows, primal and dual matrices and paths stay private."
+}

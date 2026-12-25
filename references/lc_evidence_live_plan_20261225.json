@@ -1,0 +1,64 @@
+{
+  "scope": "Section 359. Fixed before running new scores on already inspected historical data. Domestic Mysteel LC total, not primary production, no customer orders, causality, structural estimation or tradability.",
+  "as_of": "2026-12-25",
+  "context": "a5a1946",
+  "warm": [
+    "2024-07",
+    "2025-07"
+  ],
+  "first": [
+    "2025-08",
+    "2026-06"
+  ],
+  "new": [
+    "2026-07",
+    "2026-11"
+  ],
+  "survey": "Use cross_outlook earliest archive rows 2024-06 as prior then warm only. Use #355 for #257+#348, including earlier September release. Verify shared issues, printed quantities and precision. No December actual. First 13 pairs of scored window are public body to public body. Last 3 require login transcript.",
+  "flags": "Keep quantity levels throughout. Union of #257 release conflicts (including first overlap) and #355 prior flags. Expanded recycling 2026-11. Count linked issues once per role. Do not adjust for sample shifts, revisions or rounding.",
+  "extra_flags": [
+    "2025-08"
+  ],
+  "warm_flags": [
+    "2024-11",
+    "2025-02",
+    "2025-04",
+    "2025-05"
+  ],
+  "clock": "At the instant strictly before a release: u through t-1 and e,g through t-2. At issue: e,g through t-1 and plan t. At next report: Q_t only for scoring or later history. All medians expanding from warm start. Separate pre-month and in-month results.",
+  "variables": "d=log(days_t/days_prev), u=log(P_t/Q_prev)-d, g=log(Q_t/Q_prev)-d, e=g-u=log(Q_t/P_t). m(x) is strict-prior median. h(x) is median of completed pairs including t-1 as of release. forecast change=d+m(u)+m(e)+(e_prev-m(e))+(u_t-m(u)).",
+  "methods": {
+    "prior_q": "before: Q_{t-2}*D_t/D_{t-2}*exp(2*m(g))",
+    "prior_plan": "before: P_{t-1}*exp(d+m(e)+m(u))",
+    "flat": "issue: Q_prev",
+    "pace": "issue: Q_prev*exp(d)",
+    "trend": "issue: Q_prev*exp(d+h(g))",
+    "usual": "issue: Q_prev*exp(d+m(u))",
+    "plan": "issue: P_t",
+    "corrected": "issue: P_t*exp(h(e))",
+    "half": "issue: geometric mean of usual and plan, fixed weight .5"
+  },
+  "loss": "Primary: arithmetic mean absolute log error times 100 vs pace, trend and usual. Also root mean squared log error, tonne MAE, mean signed log forecast minus release, MAE advantages positive if plan better, counts, one lost score at a time holding vintage forecasts fixed. Gain vs usual separated into 2 mean(update*realized daily deviation from prior u median) - mean(update squared), on log-pp scale. No fit.",
+  "bounds": "Use closed printed half units, monotone medians of lower and upper endpoints and log interval sums. Independent boxes give conservative outer bounds on loss differences even with shared series. Display precision only, no uncertainty bands on real activity.",
+  "groups": [
+    "all",
+    "first",
+    "new",
+    "direct",
+    "direct_clean",
+    "before_month",
+    "in_month"
+  ],
+  "subgroups": "Direct_clean excludes flagged targets only, as score diagnostics. All histories keep their real calendar, including flags. No tuning or final estimate from a subgroup.",
+  "price": "LC t+1 fixed, union of #330 dates with #355 issue B,A,D endpoints checked. around=B to A, later=A to D. For each window length h use an equally long pre window ending B. 20 sessions ending at pre-window start provide a common drift for the pre window and the event window. Report raw and drift-adjusted log change scaled by sqrt(h). Missing endpoint stays missing; separately drop any target with an endpoint settlement flag, common close/settlement comparison.",
+  "drift": 20,
+  "co_movement": "Descriptive centered Pearson correlation of plan update u_t-m(u), simultaneous prior miss e_prev-m(e), and their sum with each price contrast and matched pre return. No residualization on ex post variables. Also record same directions, leave-one extrema, and additive contributions to correlation of sum on common denominator. Loading differs by time and horizon, pre comparisons are not independent.",
+  "price_groups": [
+    "all",
+    "first",
+    "new",
+    "direct",
+    "clean_quotes"
+  ],
+  "outputs": "Only aggregate scores, rules, scripts and hashes in repository. Private local records retain dates, values, provenance, training cutoffs, errors and price legs. No recalibration."
+}

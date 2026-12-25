@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "parent": "324 mix, own hours/regular receipts as separate dimensions; no changes to the G6 policy",
+  "indices": [
+    0,
+    9,
+    21,
+    33
+  ],
+  "scale": {
+    "primary": 0.440137,
+    "total": 0.377863,
+    "days": 0.3
+  },
+  "source": "#364, medians over available labels dated 2023-06 through 2024-04, rounded to six decimals. Conditional scenarios only. Scale times q at steady state.",
+  "eta": [
+    0,
+    1,
+    4
+  ],
+  "interpretation": "Separate downstream end-of-month physical working stock for flexible purchases. One-for-one carry. Services augment production, replacing part of the fixed-factor exponent after normalization. Quadratic resource expense eta*Pbar/Qbar times squared change over two. No double-counting prepaid reservations or implied title. Unconstrained interior test only.",
+  "checks": "Retain inherited first order, center and covariance gates. Independent directional ledger derivative <=1e-7 and centered difference <=1e-6. No full nonlinear validation implied.",
+  "selection": "All 36, report failures. No optimization using quotes. Within each family and scale, choose eta by minimum absolute log mismatch of downstream vs primary growth standard-deviation ratio. Common 11 pre-window levels, burn 20, first listed breaks ties. Retain prior common and supply controls without a new stock.",
+  "screen": "17 dated levels 2024-05:2025-09. SMM dated month-end last label. Match same-period growth and level log(F1/spot), log(F2/F1) and difference, controlling for price and primary output growth. Shadow forward equals expected next forward to first order. Report free, midpoint and gross as separate upstream scopes. Price and production extension 22,26 levels. In-sample history already seen. No direction-based tuning.",
+  "burn": 20,
+  "windows": [
+    11,
+    17,
+    22,
+    26
+  ],
+  "seed": 202612251865,
+  "draws": 2048
+}

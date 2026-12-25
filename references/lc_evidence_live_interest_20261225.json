@@ -1,0 +1,35 @@
+{
+  "id": 377,
+  "scope": "Prospective calculation on previously examined markets. #146 and #149 already studied other policies and 15 months. Recheck #324/365 matched parents and all #370 choices. No optimization, choice changes, empirical identification, new gate or dynamic policy solution.",
+  "model": "Matured h from old state excluded. Three signed net positions chosen now in LC units times one common real price change per unit in E26. H=0.5*sum(abs(h)) after maximal internal offset in each sector, exactly one side. H/Q assumes whole industry and one exposure per nominal tonne. No volume, delivery or margin identification. Use local portfolio vectors in levels, deterministic anchor Q in matching units, not paths.",
+  "selection": 16,
+  "parent": 10,
+  "dynamic": "For #373 check focus case 16, depth 4, both leaf closures when available and final lambda 1 with target_passed, only nonterminal decisions. Compare separately with contemporaneous q. Report absent or failed evidence explicitly. Aggregates do not estimate sectoral hedging demand.",
+  "windows": {
+    "prior15": [
+      "2024-06",
+      "2025-08"
+    ],
+    "joint17": [
+      "2024-05",
+      "2025-09"
+    ],
+    "base22": [
+      "2024-05",
+      "2026-02"
+    ],
+    "all26": [
+      "2024-05",
+      "2026-06"
+    ]
+  },
+  "clock": "Rank 10 from #361 daily union, #321 day and same code. Last trading day of M0. Count non-expired M+1 through M+11 at day-end. Preserve M0 separately (absent is not zero); exclude M0 and the next new issue. No options, continuous, stale or shifted day. Actual M+1 is the primary exposure. M+1...M+11 is only a maturity relaxation and never a replicate payoff.",
+  "unit_t_per_lot": 1,
+  "source": "Sina LC individual daily p open interest, v volume only QA. Keep 37 archives of #361 unchanged. Seek missing LC2702...2705 and LC2706 (month-end check) over the same public endpoint. Validate listing, expiry, exchange holiday support, uniqueness, integers and exact date. #149 raw-source check over 15 months, CFA monthly product totals as additional end-month cross-checks where available. Retain all missing observations and mismatches. Never assume absent contracts or data mean zero. Never call partial totals a full ceiling.",
+  "denominators": [
+    "primary",
+    "including_recycled"
+  ],
+  "metrics": "Use same month's verified primary tonnes from the three routes and alternatively add recycling. Report minimum, median and maximum; how many months and cases would fit under each direct or relaxed comparison; model netting is already generous. Report upper ratios only for complete boards. Primary check is conditional capacity, never infer realized hedge shares or variance from this.",
+  "tolerance": 1e-9
+}

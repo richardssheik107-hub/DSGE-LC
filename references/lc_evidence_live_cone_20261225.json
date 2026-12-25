@@ -1,0 +1,52 @@
+{
+  "id": 369,
+  "parents": [
+    363,
+    365
+  ],
+  "decision": "Look for a simultaneous match to the expected finite-window covariance matrix conditional on each fixed first-order loading. No re-estimation. Relax even the shock law, not an equilibrium with changed risk taking. No inference by imposing the historical signs.",
+  "window": 17,
+  "burn": 20,
+  "iterations": 3000,
+  "seed": 202612251869,
+  "reps": 2048,
+  "fields": [
+    "dp",
+    "dq",
+    "du",
+    "dd",
+    "basis",
+    "slope"
+  ],
+  "subset": {
+    "core": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "volume": [
+      1,
+      2,
+      3
+    ],
+    "market": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "stock_spread": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "weights": "Divide each row and column by its own observed sample SD. Model covariance is the expectation of the same de-meaned 16-movement sample covariance, with the historical denominators frozen. Report normalized Frobenius residual against unit diagonal sample target, same weights for all candidates at each view.",
+  "protocol": "Take each of 12 quantity-selected rules and three upstream mappings. Parent without B on common fields only. Same monthly window as 363, check ten ranks, two spots, close and settlement. Results in sample. No substitution of the series level for a growth, no mixed clocks.",
+  "technique": "First nonnegative independent shock variances by NNLS with dual check. Then any same-date PSD covariance, including perfect correlation. No serial correlation or state-varying shock loadings. Allow every connected column except structural zeros. Report dual-certified lower bound and feasible upper bound of the relaxed discrepancy. Retain gaps without declaring nonconvergence an infeasibility.",
+  "simulations": "For common, slots, receipts and joint families at primary pre-window scale, middle upstream scope, use full 17 level replicated markets of 2048 paths with new independent original sign tapes and the same burn-in to calibrate size of NNLS discrepancy. Rescale with each path own SD. Not an out-of-sample test. PSD relaxation is a moment envelope, not a finite sample sampling statement."
+}

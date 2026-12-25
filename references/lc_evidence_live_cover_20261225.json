@@ -1,0 +1,26 @@
+{
+  "scope": "Section 364. Scale for an initial condition, not identified consumption, title, disposal rights or usable stock. Offline reconstruction after source inspection. Primary and total denominator, calendar days and supply checks inspected in initial review.",
+  "date": "2026-12-25",
+  "pre": [
+    "2023-06",
+    "2024-04"
+  ],
+  "check": [
+    "2024-05",
+    "2025-09"
+  ],
+  "context": [
+    "2025-12",
+    "2026-02"
+  ],
+  "stock": "Phase 1 intake, vintage 2025-10-16. SMM weekly domestic LC downstream physical tonnes. Last dated observation per calendar month independently in inventory and days columns. No stock preceding June. Preserve source total, discrepancies, other and smelter separately. No mixing custody rules, no added warehouse receipts.",
+  "scale": "Compute each month's downstream tonnes / synchronous monthly production proxy before taking a time median. Use primary if steady flow is three-route primary LC; total if it includes recycling. Days alternative uses printed down_days / actual calendar days. Return only fixed pre-window scales to callers. No post-window fitting.",
+  "precision": 6,
+  "production": "#320 selected, three primary routes and published total including recycling. Cross-check core same-period totals and three constituent series. For sensitivity take min and max ratios over selected and other complete closed bulletins.",
+  "availability": "SMM workbook total output plus recalculated net carbonate imports. Additionally subtract the change in reported whole-chain stock only where prior month exists, including all three layers and any discrepancy. Neither flow is end-use; the latter depends mechanically on surveyed stock.",
+  "materials": "Use cathode completion proxies with four SMM coefficients dated 2022-11-25, plus issuer low and high scenarios as in technology. LFP,LCO,LMO and NCM333+523. Omit NCM622 and 811. Input time, conversion, grades, non-cathode use, realized sample and representativeness are unverified.",
+  "days": "Independent calendar month-end labels from 2023-08. Exact same-date tonnes and coverage days tested for common conversion across upstream, downstream and other, +/-0.5 t and +/-0.05 days, and separately +/-0.5 days. Retain all labels; no shifting or pair reselection. 30-day-month divisor additional sensitivity.",
+  "robustness": "Ranges of observed ratios, denominator maximum/minimum, leave one scored month out without recutting neighbours, monthly mean and penultimate weekly labels for production measures, alternate reports, separate later period and survey overlap. Ex post quantities.",
+  "late": "Only three #351 strict Mysteel use months overlap with later SMM chart intervals (#late_overlap); use final week chart bounds divided by the later reported tonnes. Distinct source and population, do not chain or anchor with this. Strict consumption and Mysteel weekly downstream not simultaneously observed.",
+  "release": "No individual commercial values. Aggregate ratios only. Raw workbook and local tables remain outside the repository."
+}

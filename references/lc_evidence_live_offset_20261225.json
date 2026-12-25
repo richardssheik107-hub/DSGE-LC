@@ -1,0 +1,48 @@
+{
+  "id": 394,
+  "parents": [
+    344,
+    367,
+    382,
+    390,
+    391
+  ],
+  "state": "After #391 same-month result. Keep all outcomes on common dates, no post-hoc lag selection. Reweight histories from 12 certified trees, no structural changes or fit. Nonlinear acceptance only for the previous finite-horizon problem.",
+  "replicate": "Check #391 primary 2024-08..2025-09 (14 dates) demand 622 and common cost kernel widths 1, memory 2 and 4. Rebuild prior, demand, cost and both from 4096 histories, compare saved means, effective mass and loss deltas.",
+  "weights": "All 4096 histories of each of 12 depth-five trees. Last 2 realized demand filtered residuals (retaining full installment queue), all 4 operating-cost residuals, common width 1 in frozen pre-sample filtered SD units. Never condition on #391 target outcomes. Uniform prior per tree. Same consumer and sourcing labels as #391.",
+  "proxies": [
+    "material_622",
+    "material_523",
+    "battery",
+    "total_install",
+    "qty_622",
+    "qty_523",
+    "qty_battery"
+  ],
+  "quantity": "Use #367 monthly physical ratios LFP/622, LFP/523 and domestic LFP/NCM installed, exclusively. Same #390 pre dates, filtered rho=.8, calendar controls projected before May 2024, residual SD with fitted df. Keep sign kernel and scale unchanged, only matching units differ. Quantity-only proxies omit product price legs, not an identified residual demand. Total-install proxy already has no product price. No explicit lithium quote subtraction from the 622 basis: physical intensity for this grade unavailable. Cost remains #390.",
+  "windows": {
+    "common": [
+      "2024-10",
+      "2025-09"
+    ],
+    "leakage": [
+      "2024-10",
+      "2025-07"
+    ]
+  },
+  "shift": [
+    0,
+    1,
+    2
+  ],
+  "placebo": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "clocks": "Common: 3x3 independently lagged demand and cost. Shift: compare model month j with observed j-lag (transmission). Mask: drop unavailable last lag observations, preserve actual month; lag=2 leaves no demand records in a two-record kernel. Zero is retrospective. Both lags positive are delayed scenarios, publication dates remain uncertain. Separate leakage study shifts +/-2 on same truncated outcomes, negative values use future calendar information and cannot count as admissible.",
+  "scores": "Primary spot SMM rank ten CPI-deflated log growth, primary output growth, SMM upstream log inventory growth, log(close1/spot). Model uses physical stocks, never free zero-tolerant stock logs. Separately replace upstream U with Mysteel I. Record normalized reduction in sum of squared errors versus uniform tree, mean-bias and centered parts using common zero benchmark, centered lag-1 correlation in predictions and residuals, observed outcomes, gain over persistence (last realized value repeated), strict sign matches, adjacent early/late windows, drop one score and ranking-free positive counts. Common 12 and placebo 10 months kept separate; 14 month scores only for exact replica. Positive means >1e-12. Neff diagnostic only.",
+  "limits": "Common months overlap and share hidden state history. Partial and month-end data are not simultaneously observed. Proxies mix substitution, endogeneity, CPI and shared costs. Expanding industry, uncertain publication and stock title unresolved. Reweighted histories are neither posterior probabilities nor estimates of transmission. No lag fit, forecasting or identification claim."
+}

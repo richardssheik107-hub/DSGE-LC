@@ -1,0 +1,51 @@
+{
+  "id": 393,
+  "scope": "Retrospective measurement check. Use all 12 accepted five-period archives in 391 unchanged, no refits, no outcome conditioning. No reporting by selected model or selected dates.",
+  "panel": "2024-05 to 2025-09. Four innovations per overlapping block. Final movement from month 3 to month 4 only, 2024-08 through 2025-09. No leaf or pre-window growth filled.",
+  "roles": [
+    "prior",
+    "cost",
+    "demand",
+    "both"
+  ],
+  "weights": "Only 391 material_622, width 1, memory 2. Cost uses all four residuals. Check normalized weights against 391 and all published private central paths. Transform each history first and preserve all 4096 sign paths.",
+  "sources": {
+    "live_replay": "ae5626a6c713c313f4872b22d3f0e4598b8d45a2ab6aa2b2b5884e7e73a3bd90",
+    "emp_routes": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "emp_split": "f8a5c8bcbcfa6a6ba64f43d3868a98dfecc20d0a7120cf8303e50116e215a658",
+    "live_replay_data": "3c0342bd265764f780e00fa450626e74550bafbec5e42193de20d2a69f9f93ef"
+  },
+  "units": "Original log changes. Q sum self plus toll for SC, mica, brine. Exclude recycling. Survey by route B=q/u using published percentages. Model primary B=usable * activated exposure by route from combined own and toll lines. Secondary comparison B=usable * share * installed ramp-adjusted K. No identity of asset concepts assumed.",
+  "fixed": "First 16 reported months 2023-01:2024-04 sum primary tonnes by route. Use these fixed shares for fixed geometric indexes of Q and u in observations and histories. For rolling growth decomposition use log mean of endpoint quantity shares (#323).",
+  "targets": [
+    "q",
+    "q_day",
+    "q_equal_month",
+    "q_fixed",
+    "rate",
+    "denom",
+    "denom_day",
+    "rate_component",
+    "scale_component",
+    "rate_fixed",
+    "rate_installed",
+    "rel_q",
+    "rel_rate",
+    "rel_scale",
+    "inv",
+    "stock_to_q",
+    "stock_days",
+    "stock_equal_month",
+    "stock_to_denom_day"
+  ],
+  "definitions": "rate=change log total Q / total B; denom=change log total B. Decompose Q also with endogenous two-end shares on changes in log u and in log B. SC relative to mica plus brine for Q and its two components. Daily Q subtract log day change on both sides. Stock is physical vs U, separately stock/Q, stock-days and stock relative to daily denominator. Equal-month sensitivity compares calendar-corrected observations to model's native uniform months. Do not interpret common calendar shifts as gains.",
+  "report": "Errors, strict sign hits, centered correlation, improvements versus uniform weights, all role results and full 14-date order. Decompose original Q forecast MSE into rate, denominator and signed covariance; repeat for relative SC and inventory. Supply this identity for every tree. Compare transformed RMSEs cautiously, include relative zero-change benchmark, correlated dates and first/last seven. No independent p-values.",
+  "rounding": "Survey +/-0.5 pp. Compute worst and best hit envelopes where interval excludes/contains zero, and RMSE bounds on aggregate rate and fixed or moving rate terms, relative SC rate and denominator, daily denominator and stock per daily denominator. Per-link conservative envelopes, adjacent endpoint realizations may be incompatible. No survey error distribution assumed.",
+  "tol": 1e-10,
+  "sign_zero": 1e-12,
+  "prior_train": [
+    "2023-01",
+    "2024-04"
+  ],
+  "privacy": "Per-date market and survey records, branch values, weights and signed score rows stay private. Aggregate ranges and checksums only."
+}

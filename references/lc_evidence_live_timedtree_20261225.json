@@ -1,0 +1,38 @@
+{
+  "id": 385,
+  "parents": [
+    375,
+    380,
+    384
+  ],
+  "entries": [
+    29,
+    1,
+    31,
+    3
+  ],
+  "modes": [
+    "near",
+    "free"
+  ],
+  "terms": [
+    "worker",
+    "shared"
+  ],
+  "support": "622 proxy from #367, front and half, keep pre-comparison filtered energy fixed #382. Identical cost amplitude, supply, inherited physical state and calendar. Each case has its own clearing positions and terminal policy, inherited price at deterministic anchor. Local solutions and nonlinear finite trees are separate. No estimation.",
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "algorithm": "Same Schur Newton, merit, trial rule and stopping as #375 and #380. Solve d=1..5 with warm starts, stop each sequence at first failure. Conditional direct re-solve with all 6 production and unpledged stock constraints. Target loading only. Independent re-expansion of all 16 branches. Recalculate #379 leading near portfolios within each timing. No selection according to simulated results. Deeper extensions are a separate decision.",
+  "terminals": "Worker or shared consumption absorbs the aggregate terminal budget. Inventory leaf floor projects the policy target, fixed portfolio. Do not interpret terminal values as dynamic decisions.",
+  "deadline": "Attempt depth 5 on passed sequences as compute permits. Report incomplete horizons separately. No dropping failed paths.",
+  "tolerance": {
+    "raw": 1e-8,
+    "normalized": 1e-8,
+    "clear": 1e-12
+  }
+}

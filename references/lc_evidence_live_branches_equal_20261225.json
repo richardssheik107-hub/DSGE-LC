@@ -1,0 +1,39 @@
+{
+  "id": 381,
+  "parents": [
+    373,
+    378
+  ],
+  "known": "Read the archived continuation before this test. Turning secants and predicted separation at the common ascending seed are known. Opposite-side corrected roots have not been reviewed. Retrospective numerical diagnostic.",
+  "case": 16,
+  "depth": 4,
+  "lambda": 0.515625,
+  "closure": [
+    "worker",
+    "shared"
+  ],
+  "ascending_seed": 8,
+  "return_bracket": {
+    "worker": [
+      3,
+      4
+    ],
+    "shared": [
+      4,
+      5
+    ]
+  },
+  "seeds": "A starts from 373 t008 and interpolates 378 return controls in lambda. B starts from 378 t000 and the nearest bracketing return endpoint. Use independent local archives of the same policy. Rebuild all states, no control blending after correction. Keep failures.",
+  "method": "Use fixed-lambda 373 Continuation.correct from both guesses, never Arc.correct. Original normalized and raw residuals, account and physical complementarity tests. Check the entire 16-sign tree including each collateral twin with conditional, terminal, transition, ledger, price, physical and feasibility checks. Depth four only.",
+  "raw": 1e-8,
+  "scaled": 1e-8,
+  "settlement": 1e-12,
+  "transition": 1e-10,
+  "minimum_strict": 0,
+  "min_branch_distance": 0.001,
+  "min_root_nonholding": 0.000001,
+  "replicate_max_distance": 0.000001,
+  "replicate_max_entry": 0.00001,
+  "metric": "Square root of sum over levels of mean over nodes of squared Euclidean control distance. Report max root-core log control difference and changes in holdings separately; require separation in the root real controls too. Do not compare root identity across closures.",
+  "claims": "At most two observed numerically separated solutions under the same closure to this finite intermediate conditional system. No uniqueness, absence of other branches, exact fold, full lambda=1 solution or infinite-horizon result inferred."
+}

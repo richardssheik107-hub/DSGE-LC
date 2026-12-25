@@ -1,0 +1,121 @@
+{
+  "id": "374",
+  "design": "Retrospective follow-up to 366. Week label dates and annual holiday metadata inspected before fixing design. No response, sign or price selection.",
+  "sample": [
+    "2023-06-01",
+    "2025-09-25"
+  ],
+  "weekly_count": 118,
+  "split": "2024-05-30",
+  "split_rule": "Pair origin >= split is inside the 17-level panel. Event cohort by last pre-closure label. No rolling averages or filled dates.",
+  "clock": "Union of all 36 archived LC contract date stamps. Censor pairs outside the observed span. A missing date is not proof of an exchange announcement or plant shutdown.",
+  "gap_days": 5,
+  "closure": "At least 5 elapsed calendar days between consecutive trade labels. Exposure if a non-trade date strictly between them belongs to (prior,current]. Match to archived holiday documents, also check shorter statutory holidays separately. Keep unsupported dates distinct.",
+  "cadence_days": 7,
+  "classification": "Report four cells by closure x >7 calendar days (366) and separately by closure x intervening empty ISO week (Mon-Sun). Distinguish shifts, dates actually during closure and records on reopening. No label is not proof of no survey.",
+  "stages": "p <= last trade is last pre-closure label, r >= reopening is first post-closure label. Nearest prior -> p, p -> r, r -> next, p -> next. Preserve all labels internal to bridges. Keep incomplete windows flagged. Pre-label staleness >7 days flagged. No inferred announcement times.",
+  "series": {
+    "D": "downstream_t",
+    "U": "smelter_t",
+    "T": "U+D",
+    "O": "other_t",
+    "A": "stock_t as reported"
+  },
+  "metrics": "100 log(end/start), and 7/days equivalent. Count, sign, mean, median. D up with U down, T up, and pre D up then reversal. Compare pre/bridge/post rates and bridge accumulated growth against clean same-duration medians. No direction threshold, imputation, p-values or causal attribution.",
+  "controls": "All observed exact-duration label pairs with valid LC clock and no long gap in (start,end]. Strict 7-day adjacent pairs. Matched 14-day clean pairs with observed 7-day midpoint for a mechanical aggregation check. Compare pre, bridge, post to 7-day normalized clean control. Require at least three clean comparisons per duration for main matched results. Report unsupported. Matched controls are descriptive, overlap, may include other short festivals and near-event weeks.",
+  "privacy": "No single-period values or individual changes. Counts always, signs for groups >=2, mean/median changes for groups >=3.",
+  "annual_source": "lc_evidence_winter_output_20261223.json",
+  "annual_sha256_lf": "67305e245c493215559d7365d14db5849963fe91a48d94aec6f56863c0211622",
+  "holiday_fields": [
+    "source",
+    "name",
+    "start",
+    "end"
+  ],
+  "official": [
+    [
+      "cal23",
+      "端午",
+      "2023-06-22",
+      "2023-06-24"
+    ],
+    [
+      "cal23",
+      "中秋国庆",
+      "2023-09-29",
+      "2023-10-06"
+    ],
+    [
+      "cal24",
+      "元旦",
+      "2024-01-01",
+      "2024-01-01"
+    ],
+    [
+      "cal24",
+      "春节",
+      "2024-02-10",
+      "2024-02-17"
+    ],
+    [
+      "cal24",
+      "清明",
+      "2024-04-04",
+      "2024-04-06"
+    ],
+    [
+      "cal24",
+      "劳动",
+      "2024-05-01",
+      "2024-05-05"
+    ],
+    [
+      "cal24",
+      "端午",
+      "2024-06-10",
+      "2024-06-10"
+    ],
+    [
+      "cal24",
+      "中秋",
+      "2024-09-15",
+      "2024-09-17"
+    ],
+    [
+      "cal24",
+      "国庆",
+      "2024-10-01",
+      "2024-10-07"
+    ],
+    [
+      "cal25",
+      "元旦",
+      "2025-01-01",
+      "2025-01-01"
+    ],
+    [
+      "cal25",
+      "春节",
+      "2025-01-28",
+      "2025-02-04"
+    ],
+    [
+      "cal25",
+      "清明",
+      "2025-04-04",
+      "2025-04-06"
+    ],
+    [
+      "cal25",
+      "劳动",
+      "2025-05-01",
+      "2025-05-05"
+    ],
+    [
+      "cal25",
+      "端午",
+      "2025-05-31",
+      "2025-06-02"
+    ]
+  ]
+}

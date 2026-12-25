@@ -1,0 +1,74 @@
+{
+  "id": 382,
+  "parent": 367,
+  "status": "Archive already inspected in #367. Lock simulation, transforms and tests before the new comparison. Data-only, no fitting to late prices, model solve or equilibrium rank.",
+  "proxies": [
+    "material_622",
+    "material_523",
+    "battery",
+    "total_install"
+  ],
+  "rho": 0.8,
+  "calendar": {
+    "start": "2020-01",
+    "battery": "2022-04",
+    "last": "2024-04",
+    "next": "2024-05",
+    "end": "2025-09"
+  },
+  "kernels": {
+    "original": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "front": [
+      1,
+      0,
+      0
+    ],
+    "half": [
+      0.5,
+      0.5,
+      0
+    ],
+    "ends": [
+      0.5,
+      0,
+      0.5
+    ],
+    "late": [
+      0,
+      0,
+      1
+    ],
+    "late_half": [
+      0,
+      0.5,
+      0.5
+    ]
+  },
+  "distribution": "iid monthly equiprobable signs with unit variance. All installment schedules have unit sum. Independent calendars are not additional observations. Stationary causal rho=.8 convolution. Prehistory of 200 plus two lagged signs; remainder bound rho^200/(1-rho). No annual or split-boundary restart. Shift latent dates to couple pure-delay equivalents exactly.",
+  "scales": "Each proxy uses its own fixed #367 complete innovation sigma for every schedule. Also show that pre residual variance under a candidate kernel would imply a different sigma via sqrt(RSS/trace(MKK^T M^T)); do not use those counterfactual sigmas in fixed-scale comparisons. Record pre filtered residual SD with regression df. No rescaling from review.",
+  "transform": "For each series fit the #367 filtered trend, constant, calendar indicators on pre changes only. Remove same fitted level terms on whole series; level residuals (all 52/25 levels), differences and 1-rho L changes (51/24). Second window uses all 17 levels and 17 changes including from April to May. Center each segment and each transform identically in data and simulations. Retain review uncentered RMS to verify #367. Scale is sqrt(centered sum of squares over segment n). Lags 1 and 2 use inner product over overlap divided by whole segment centered energy, no n-k renormalization.",
+  "statistics": "Stationary unit innovation autocovariances and correlations, and exact finite expected unnormalized products after fitting and centering. For every transform empirically test the two energy-normalized lag products together in each segment, and stack the 4 coordinates for a descriptive linked test. Independent pilot mean and population covariance determine squared Mahalanobis statistic. Monte Carlo conservative rank (1+#distance>=observed)/(1+n). No inferred time lead from marginal shape or relative size. Fixed sigma scale bands are descriptive because the pre data supplied sigma. Retain all cells.",
+  "multiplicity": "Primary family: four ORIGINAL schedule filtered-pre shape tests. Report Holm-adjusted conservative rank p across four proxies, alpha .05. All rival kernels, other transforms, joint and late diagnostics descriptive only. No kernel selected by review. Calendar and material proxy overlaps prevent replication counts. No proxy is a direct final expenditure split.",
+  "precision": {
+    "pilot": 8192,
+    "draws": 65536,
+    "batch": 2048,
+    "burn": 200,
+    "seed_pilot": 202612253821,
+    "seed_rank": 202612253822,
+    "alpha": 0.05,
+    "zero_norm": 1e-10,
+    "tie": 1e-9,
+    "quantile": [
+      0.025,
+      0.5,
+      0.975
+    ]
+  },
+  "sparse": "Discrete signs plus calendar partialling may yield zero residuals. Count all unit-scale norms <=1e-10 (data strictly positive). Fit pilot on defined shapes; these draws are always counted as at least as extreme for conservative ranks, never silently removed. Quantile bands for shape exclude undefined draws with count, scale includes all. Report Monte Carlo variation.",
+  "release": "Only aggregates, public scaling and source fingerprints. No raw levels, coefficients of fitted seasonality or simulated histories in release. Reproduce with original #367 months and signals files."
+}

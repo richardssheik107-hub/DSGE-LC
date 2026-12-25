@@ -1,0 +1,44 @@
+{
+  "id": 392,
+  "parents": [
+    361,
+    370,
+    384,
+    389
+  ],
+  "stage": "Registered after #389 endpoint comparisons and knowledge of a seventh-session settlement flag. No joint interval solution inspected yet. No search for a preferred empirical fit.",
+  "date": "2026-12-25",
+  "sample": [
+    "2024-05",
+    "2026-06"
+  ],
+  "primary": 10,
+  "calendar": "Ten first union sessions, same ordinal on either side, physical LC expiry codes F1..F4. A cell denotes one contract on one day and is shared across all adjoining pairs. Match M+2..4 to M+1..3 on the next clock. No current delivery, no inter-month splicing. Keep all 25 links, note all abnormal settlements and flag exposures.",
+  "primary_cases": "Run all 56 pre-existing #384 timing variants and all 160 #370 variants for rank 10. Compare to #389. Eight overlaps by policy design incl. #370 6 and 16. Do not count overlaps as additional evidence.",
+  "robustness": "For ranks 1-9 compare the same three intervals for all 56 timings and duplicate #370 6 and 16 (numerical checks, not additional trials). Anchor both endpoint degeneracies to the same #389 records.",
+  "supply_checks": [
+    6,
+    16
+  ],
+  "scenarios": [
+    "close",
+    "settle",
+    "between",
+    "intersection",
+    "range"
+  ],
+  "definition": "close and settle fix all quotes at observed marks. between permits any price between the two, including flagged settlements. intersection takes that single interval intersected with the daily low/high at the same code. range permits any price in that day's low/high regardless of marks. Intervals are inclusive in price levels, implemented by logs. No fallback or row drops. They do not assert simultaneous attainability or liquidity at extremes.",
+  "offset": [
+    "fixed",
+    "free"
+  ],
+  "model": "One unrestricted common price change per link disappears in adjacent differences of three same-expiry log returns. The two adjacent returns must share a single continuous sign vector in [-1,1]^k per link. F1..F3 news G6W, G6TW, G6T^2W where G6 is next forward's local log loading. The two spreads may have zero or an arbitrary time-constant 2-vector offset. Check the open-interest and trade count and require both positive on every used quote.",
+  "optimization": "Minimize one common nonnegative L-infinity tolerance jointly across all 50 spread components. Simultaneously optimize one log value per clock and code, all month vectors, optional common 2-vector. Include the within-link endpoints only as simulation stresses, never mix futures from separate signal draws. Verify a dual lower bound from the signed calendar, signal supports, and free-offset cancellation. Verify primal and dual inequalities every case including feasible zeros. Compute collapses vs #389 additive shift / unshifted maximum. No new estimation of the factors.",
+  "gates": {
+    "feasible": 1e-8,
+    "dual": 1e-8,
+    "identity": 1e-9,
+    "solver": 1e-10
+  },
+  "summary": "Group by rank and family. Record the minimum, median, maximum and feasible count; compare common scenario factors across Eqs. Publish only aggregate scales, prices/volumes/quotes, primal and dual witnesses remain local. No simultaneous bid-ask or transaction claim. Matched windows already used. No interpretation as dynamic nonlinear feasibility or an empirical parameter estimate."
+}

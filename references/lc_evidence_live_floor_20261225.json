@@ -1,0 +1,36 @@
+{
+  "id": 375,
+  "parent": [
+    371,
+    372,
+    373
+  ],
+  "cases": [
+    6,
+    16,
+    1,
+    11
+  ],
+  "boundary": [
+    "worker",
+    "shared"
+  ],
+  "source": "Known c006 worker horizon 4 #372 solves six upper limits but violates unpledged inventory at the leaf. c016 4 direct Newton also stalled. Enforce the original nonnegative inventory restriction without changing any economic coefficient or clipping an outcome.",
+  "test": "Common technology, pre-window primary equivalent downstream cover if present, independently selected fee, material_622 stress with and without composite input scale and downstream cover. Both terminal closures. Track original marginal inventory Euler separately at interior nodes. At leaves project only the unconstrained log gross inventory target onto the allowed half-line, by solving complementarity jointly with all other boundary equations. A zero there is not evidence of the full dynamic stocking decision.",
+  "tolerances": {
+    "normalized": 1e-8,
+    "raw": 1e-8,
+    "settlement": 1e-12,
+    "internal": 1e-10
+  },
+  "depths": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scope": "Finite conditional solutions. Preserve 16 probabilities, reduce exact collateral twins only. Accept a zero inventory if the opportunity gap is nonnegative, min residual and complementary product within tolerance. All six production slot limits remain endogenous. Every other floor stays strict.",
+  "initial": "Use solved #372 controls at the same horizon if available and numerical. Otherwise use previous level. If stalled run separate numerical continuation without changing terminal coefficients. Compare to previous failed case. No extrapolation to the full real history or outside the actual tree.",
+  "merit": "Use conditional variance factor from #373 for nonlinear step selection only. Evaluate original unscaled and normalized tolerances and all sector accounts for acceptance."
+}

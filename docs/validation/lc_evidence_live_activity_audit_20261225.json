@@ -1,0 +1,602 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_live_activity_20261225.json": "78b6d90c79b9f56d5e2fc8f7138a34049b424fbf564ea544275dcec46d8899b2",
+    "scripts/lc_evidence/live_activity.py": "7c01064056b3470756904f422399ed08cbbe2b3da9018ba06f959b7a742a7c96",
+    "docs/validation/lc_evidence_live_replay_20261225.json": "ae5626a6c713c313f4872b22d3f0e4598b8d45a2ab6aa2b2b5884e7e73a3bd90",
+    "docs/validation/lc_evidence_emp_routes_20261225.json": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "docs/validation/lc_evidence_emp_split_20261225.json": "f8a5c8bcbcfa6a6ba64f43d3868a98dfecc20d0a7120cf8303e50116e215a658",
+    "docs/validation/lc_evidence_live_replay_data_20261225.json": "3c0342bd265764f780e00fa450626e74550bafbec5e42193de20d2a69f9f93ef",
+    "scripts/lc_evidence/live_replay.py": "2aaac5b94c2bcf5d61bddc0330a4f50972ce3c4430570d7ae46e862fa596e2a8",
+    "scripts/lc_evidence/live_replay_data.py": "ab0ec1b6a1609b1deffedb3b43e966a8458c70c51369c26c2e55fed3a6f5ae21",
+    "references/lc_evidence_emp_calendar_20261225.json": "b3ebb55b35f5b06686dcfe8eab046a1ccfe300da5f12433db0ef83e528819247",
+    "references/lc_evidence_emp_anchor_20261225.json": "b76e529e6023d160da5b0ad8d25fdb02205df857f7a29f35a5a3a2d5393382cd",
+    "docs/validation/lc_evidence_live_activity_20261225.json": "0b2acd8f1fe56acc95e5d245a7b4535e9e613b628aaeae16dd13392f517c78ad",
+    "references/lc_evidence_live_activity_audit_20261225.json": "e8342265af6c6d031a607d28f98aabe7f930a64bf2069ec286367c1d2fc42237",
+    "scripts/lc_evidence/live_activity_audit.py": "c53eab09020d2b9dfa38979c46f730fb5d69c953deafd2911224f97ba7865308"
+  },
+  "scenarios": 912,
+  "comparisons": 684,
+  "max_error": 2.609024107869118e-15,
+  "robustness": {
+    "cost": {
+      "q": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 0,
+        "right": 12,
+        "omission_min": 0,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "q_day": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 0,
+        "right": 12,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "q_equal_month": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 0,
+        "right": 12,
+        "omission_min": 12,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "q_fixed": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 0,
+        "right": 12,
+        "omission_min": 0,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "rate": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 12,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "denom": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 12,
+        "right": 12,
+        "omission_min": 12,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "denom_day": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 12,
+        "right": 12,
+        "omission_min": 12,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "rate_component": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 12,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "scale_component": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 12,
+        "right": 12,
+        "omission_min": 12,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "rate_fixed": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 12,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 0
+      },
+      "rate_installed": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 12,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "rel_q": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "rel_rate": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 12,
+        "right": 12,
+        "omission_min": 12,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "rel_scale": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "inv": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_to_q": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_days": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_equal_month": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_to_denom_day": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      }
+    },
+    "demand": {
+      "q": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "q_day": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "q_equal_month": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "q_fixed": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 8
+      },
+      "rate": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 4
+      },
+      "denom": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "denom_day": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 12,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "rate_component": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 10,
+        "worse_all_omissions": 4
+      },
+      "scale_component": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "rate_fixed": {
+        "mse_gain": 4,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 4,
+        "worse_all_rounding": 8,
+        "worse_all_omissions": 0
+      },
+      "rate_installed": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 8
+      },
+      "rel_q": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 12,
+        "right": 12,
+        "omission_min": 12,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "rel_rate": {
+        "mse_gain": 12,
+        "low": 4,
+        "left": 4,
+        "right": 12,
+        "omission_min": 8,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "rel_scale": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 12,
+        "right": 12,
+        "omission_min": 12,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "inv": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_to_q": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_days": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_equal_month": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 4,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_to_denom_day": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      }
+    },
+    "both": {
+      "q": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "q_day": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "q_equal_month": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 8
+      },
+      "q_fixed": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 8
+      },
+      "rate": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 8
+      },
+      "denom": {
+        "mse_gain": 4,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 8
+      },
+      "denom_day": {
+        "mse_gain": 4,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 8
+      },
+      "rate_component": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 8
+      },
+      "scale_component": {
+        "mse_gain": 4,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 4
+      },
+      "rate_fixed": {
+        "mse_gain": 4,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 4,
+        "worse_all_rounding": 8,
+        "worse_all_omissions": 4
+      },
+      "rate_installed": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 12,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 8
+      },
+      "rel_q": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 0,
+        "right": 12,
+        "omission_min": 8,
+        "zero_gain": 10,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "rel_rate": {
+        "mse_gain": 12,
+        "low": 12,
+        "left": 8,
+        "right": 12,
+        "omission_min": 12,
+        "zero_gain": 12,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "rel_scale": {
+        "mse_gain": 4,
+        "low": 0,
+        "left": 0,
+        "right": 12,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 0,
+        "worse_all_omissions": 0
+      },
+      "inv": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_to_q": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_days": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_equal_month": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      },
+      "stock_to_denom_day": {
+        "mse_gain": 0,
+        "low": 0,
+        "left": 0,
+        "right": 0,
+        "omission_min": 0,
+        "zero_gain": 0,
+        "worse_all_rounding": 12,
+        "worse_all_omissions": 12
+      }
+    }
+  },
+  "local_sha256": {
+    "robustness.csv": "c8c31c25e04fba163fca02b7e52b33314c8aeac45166eb6081940dc7b9fce605"
+  }
+}

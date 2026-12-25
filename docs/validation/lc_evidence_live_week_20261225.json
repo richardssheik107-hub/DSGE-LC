@@ -1,0 +1,917 @@
+{
+  "rule": "374",
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_live_week_plan_20261225.json": "ce1ce253ff47f222c0179d47b81d615532479459f65814fdf105ef1057c17bf5",
+    "scripts/lc_evidence/live_week.py": "ad015c2099f651a9c87c27a59aa57030df46bf709390d43aaaee6c9724e7b9d1",
+    "references/lc_phase1_gfex_extra_20261216.json": "01b0c7e9d07f77deaf81abb03eba3821a70ce561a667ba6a2b01d691154e8da1",
+    "references/lc_evidence_emp_validation_20261225.json": "38d975190ed369fac6c2c3fc0ac96ceb0702c4b60c4a1e19090f247cb1f0ef10",
+    "docs/validation/lc_evidence_winter_output_20261223.json": "67305e245c493215559d7365d14db5849963fe91a48d94aec6f56863c0211622",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7"
+  },
+  "circulars": {
+    "cal23": {
+      "url": "https://app.www.gov.cn/govdata/gov/202212/08/495070/article.html",
+      "posted": "2022-12-08",
+      "sha256": "1e0d63309187bd8d6867328d2d4a79e32d593d0fa370fab5c19858881fd06eab",
+      "receipt_sha256": "e1b190814a54b00ed2ac7e8275245b9cf28889f5e27fbbdc9d467d59061e21a1"
+    },
+    "cal24": {
+      "url": "https://app.www.gov.cn/govdata/gov/202310/25/508678/article.html",
+      "posted": "2023-10-25",
+      "sha256": "9de4330d222836573e0beed0532b5dadac08e7ab484ce81b33191efb7d093910",
+      "receipt_sha256": "bb1584892b19d9ccd88c12cbf2b8453e9f7a29f420821ae5134f8abc5c143211"
+    },
+    "cal25": {
+      "url": "https://www.forestry.gov.cn/c/www/szxx/594663.jhtml",
+      "posted": "2024-11-12",
+      "sha256": "89cb4cd455913994c5c092df178afdb8dac9cf012173cc5e403b0dd6836dee08",
+      "receipt_sha256": "bcdada669c5538a6e176483fd03314753657bec73bd343544814f803dfed5a58"
+    }
+  },
+  "disclosure": "Counts, selected signs (n>=4), pooled eight-event per-7-day medians at 2 decimals only",
+  "coverage": {
+    "labels": 118,
+    "intervals": 117,
+    "span": [
+      "2023-06-01",
+      "2025-09-25"
+    ],
+    "stock_rounding": {
+      "-1.0": 6,
+      "0.0": 111,
+      "1.0": 1
+    },
+    "first_trade": "2023-07-21",
+    "last_trade": "2026-12-14",
+    "trades_in_sample": 532,
+    "holiday_on_trade": 0,
+    "prelisting_labels": 8,
+    "elapsed": {
+      "5": 1,
+      "6": 4,
+      "7": 104,
+      "8": 3,
+      "9": 1,
+      "14": 3,
+      "15": 1
+    },
+    "weekly_empty": 4,
+    "no_long_empty_week": 0,
+    "actual_during_gap": 1,
+    "trade_closures": 8,
+    "holiday_unmatched": 0
+  },
+  "strata": {
+    "all": {
+      "n": 117,
+      "actual_inside": 1,
+      "unknown": {
+        "n": 8,
+        "lengths": {
+          "7": 8
+        }
+      },
+      "ordinary7": {
+        "n": 95,
+        "lengths": {
+          "7": 95
+        },
+        "changes": {
+          "D": {
+            "n": 95,
+            "positive": 65,
+            "negative": 30
+          }
+        }
+      },
+      "no_calendar_holiday7": {
+        "n": 91,
+        "lengths": {
+          "7": 91
+        }
+      },
+      "shorter_holiday": {
+        "n": 5,
+        "lengths": {
+          "6": 1,
+          "7": 4
+        }
+      },
+      "over7_shift": {
+        "n": 4,
+        "lengths": {
+          "8": 3,
+          "9": 1
+        }
+      },
+      "by_duration": {
+        "H0_L0": {
+          "n": 99,
+          "lengths": {
+            "6": 4,
+            "7": 95
+          }
+        },
+        "H0_L1": {
+          "n": 1,
+          "lengths": {
+            "8": 1
+          }
+        },
+        "H1_L0": {
+          "n": 2,
+          "lengths": {
+            "5": 1,
+            "7": 1
+          }
+        },
+        "H1_L1": {
+          "n": 7,
+          "lengths": {
+            "8": 2,
+            "9": 1,
+            "14": 3,
+            "15": 1
+          }
+        }
+      },
+      "by_week": {
+        "H0_omitted0": {
+          "n": 100,
+          "lengths": {
+            "6": 4,
+            "7": 95,
+            "8": 1
+          },
+          "changes": {
+            "D": {
+              "n": 100,
+              "positive": 70,
+              "negative": 30
+            },
+            "U": {
+              "n": 100,
+              "positive": 57,
+              "negative": 43
+            },
+            "T": {
+              "n": 100,
+              "positive": 62,
+              "negative": 38
+            },
+            "A": {
+              "n": 100,
+              "positive": 64,
+              "negative": 36
+            }
+          }
+        },
+        "H0_omitted1": {
+          "n": 0,
+          "lengths": {}
+        },
+        "H1_omitted0": {
+          "n": 5,
+          "lengths": {
+            "5": 1,
+            "7": 1,
+            "8": 2,
+            "9": 1
+          },
+          "changes": {
+            "D": {
+              "n": 5,
+              "positive": 3,
+              "negative": 2
+            },
+            "U": {
+              "n": 5,
+              "positive": 3,
+              "negative": 2
+            },
+            "T": {
+              "n": 5,
+              "positive": 2,
+              "negative": 3
+            },
+            "A": {
+              "n": 5,
+              "positive": 1,
+              "negative": 4
+            }
+          }
+        },
+        "H1_omitted1": {
+          "n": 4,
+          "lengths": {
+            "14": 3,
+            "15": 1
+          },
+          "changes": {
+            "D": {
+              "n": 4,
+              "positive": 0,
+              "negative": 4
+            },
+            "U": {
+              "n": 4,
+              "positive": 3,
+              "negative": 1
+            },
+            "T": {
+              "n": 4,
+              "positive": 2,
+              "negative": 2
+            },
+            "A": {
+              "n": 4,
+              "positive": 2,
+              "negative": 2
+            }
+          }
+        }
+      }
+    },
+    "earlier": {
+      "n": 50,
+      "actual_inside": 1,
+      "unknown": {
+        "n": 8,
+        "lengths": {
+          "7": 8
+        }
+      },
+      "ordinary7": {
+        "n": 33,
+        "lengths": {
+          "7": 33
+        }
+      },
+      "no_calendar_holiday7": {
+        "n": 33,
+        "lengths": {
+          "7": 33
+        }
+      },
+      "shorter_holiday": {
+        "n": 1,
+        "lengths": {
+          "6": 1
+        }
+      },
+      "over7_shift": {
+        "n": 3,
+        "lengths": {
+          "8": 2,
+          "9": 1
+        }
+      },
+      "by_duration": {
+        "H0_L0": {
+          "n": 36,
+          "lengths": {
+            "6": 3,
+            "7": 33
+          }
+        },
+        "H0_L1": {
+          "n": 1,
+          "lengths": {
+            "8": 1
+          }
+        },
+        "H1_L0": {
+          "n": 1,
+          "lengths": {
+            "5": 1
+          }
+        },
+        "H1_L1": {
+          "n": 4,
+          "lengths": {
+            "8": 1,
+            "9": 1,
+            "14": 1,
+            "15": 1
+          }
+        }
+      },
+      "by_week": {
+        "H0_omitted0": {
+          "n": 37,
+          "lengths": {
+            "6": 3,
+            "7": 33,
+            "8": 1
+          }
+        },
+        "H0_omitted1": {
+          "n": 0,
+          "lengths": {}
+        },
+        "H1_omitted0": {
+          "n": 3,
+          "lengths": {
+            "5": 1,
+            "8": 1,
+            "9": 1
+          }
+        },
+        "H1_omitted1": {
+          "n": 2,
+          "lengths": {
+            "14": 1,
+            "15": 1
+          }
+        }
+      }
+    },
+    "inside": {
+      "n": 67,
+      "actual_inside": 0,
+      "unknown": {
+        "n": 0,
+        "lengths": {}
+      },
+      "ordinary7": {
+        "n": 62,
+        "lengths": {
+          "7": 62
+        }
+      },
+      "no_calendar_holiday7": {
+        "n": 58,
+        "lengths": {
+          "7": 58
+        }
+      },
+      "shorter_holiday": {
+        "n": 4,
+        "lengths": {
+          "7": 4
+        }
+      },
+      "over7_shift": {
+        "n": 1,
+        "lengths": {
+          "8": 1
+        }
+      },
+      "by_duration": {
+        "H0_L0": {
+          "n": 63,
+          "lengths": {
+            "6": 1,
+            "7": 62
+          }
+        },
+        "H0_L1": {
+          "n": 0,
+          "lengths": {}
+        },
+        "H1_L0": {
+          "n": 1,
+          "lengths": {
+            "7": 1
+          }
+        },
+        "H1_L1": {
+          "n": 3,
+          "lengths": {
+            "8": 1,
+            "14": 2
+          }
+        }
+      },
+      "by_week": {
+        "H0_omitted0": {
+          "n": 63,
+          "lengths": {
+            "6": 1,
+            "7": 62
+          }
+        },
+        "H0_omitted1": {
+          "n": 0,
+          "lengths": {}
+        },
+        "H1_omitted0": {
+          "n": 2,
+          "lengths": {
+            "7": 1,
+            "8": 1
+          }
+        },
+        "H1_omitted1": {
+          "n": 2,
+          "lengths": {
+            "14": 2
+          }
+        }
+      }
+    }
+  },
+  "events": {
+    "timeline": [
+      {
+        "part": "earlier",
+        "holiday": "2023中秋国庆",
+        "last": "2023-09-28",
+        "reopened": "2023-10-09",
+        "trade_gap": 11,
+        "pre": "2023-09-28",
+        "first": "2023-10-12",
+        "interim": [
+          "2023-10-07"
+        ],
+        "duration": 14,
+        "lead": 0,
+        "lag": 3,
+        "complete": true,
+        "stale": false
+      },
+      {
+        "part": "earlier",
+        "holiday": "2024春节",
+        "last": "2024-02-08",
+        "reopened": "2024-02-19",
+        "trade_gap": 11,
+        "pre": "2024-02-07",
+        "first": "2024-02-22",
+        "interim": [],
+        "duration": 15,
+        "lead": 1,
+        "lag": 3,
+        "complete": true,
+        "stale": false
+      },
+      {
+        "part": "earlier",
+        "holiday": "2024清明",
+        "last": "2024-04-03",
+        "reopened": "2024-04-08",
+        "trade_gap": 5,
+        "pre": "2024-04-03",
+        "first": "2024-04-11",
+        "interim": [],
+        "duration": 8,
+        "lead": 0,
+        "lag": 3,
+        "complete": true,
+        "stale": false
+      },
+      {
+        "part": "earlier",
+        "holiday": "2024劳动",
+        "last": "2024-04-30",
+        "reopened": "2024-05-06",
+        "trade_gap": 6,
+        "pre": "2024-04-25",
+        "first": "2024-05-09",
+        "interim": [],
+        "duration": 14,
+        "lead": 5,
+        "lag": 3,
+        "complete": true,
+        "stale": false
+      },
+      {
+        "part": "inside",
+        "holiday": "2024中秋",
+        "last": "2024-09-13",
+        "reopened": "2024-09-18",
+        "trade_gap": 5,
+        "pre": "2024-09-12",
+        "first": "2024-09-19",
+        "interim": [],
+        "duration": 7,
+        "lead": 1,
+        "lag": 1,
+        "complete": true,
+        "stale": false
+      },
+      {
+        "part": "inside",
+        "holiday": "2024国庆",
+        "last": "2024-09-30",
+        "reopened": "2024-10-08",
+        "trade_gap": 8,
+        "pre": "2024-09-26",
+        "first": "2024-10-10",
+        "interim": [],
+        "duration": 14,
+        "lead": 4,
+        "lag": 2,
+        "complete": true,
+        "stale": false
+      },
+      {
+        "part": "inside",
+        "holiday": "2025春节",
+        "last": "2025-01-27",
+        "reopened": "2025-02-05",
+        "trade_gap": 9,
+        "pre": "2025-01-23",
+        "first": "2025-02-06",
+        "interim": [],
+        "duration": 14,
+        "lead": 4,
+        "lag": 1,
+        "complete": true,
+        "stale": false
+      },
+      {
+        "part": "inside",
+        "holiday": "2025劳动",
+        "last": "2025-04-30",
+        "reopened": "2025-05-06",
+        "trade_gap": 6,
+        "pre": "2025-04-30",
+        "first": "2025-05-08",
+        "interim": [],
+        "duration": 8,
+        "lead": 0,
+        "lag": 2,
+        "complete": true,
+        "stale": false
+      }
+    ],
+    "results": {
+      "all": {
+        "pre": {
+          "n": 8,
+          "lengths": {
+            "6": 3,
+            "7": 5
+          },
+          "changes": {
+            "D": {
+              "n": 8,
+              "positive": 7,
+              "negative": 1
+            },
+            "U": {
+              "n": 8,
+              "positive": 3,
+              "negative": 5
+            },
+            "T": {
+              "n": 8,
+              "positive": 4,
+              "negative": 4
+            },
+            "A": {
+              "n": 8,
+              "positive": 5,
+              "negative": 3
+            }
+          },
+          "per7": {
+            "D": {
+              "n": 8,
+              "median": 3.86
+            },
+            "U": {
+              "n": 8,
+              "median": -2.89
+            },
+            "T": {
+              "n": 8,
+              "median": 0.22
+            },
+            "A": {
+              "n": 8,
+              "median": 0.2
+            }
+          },
+          "D_up_U_down": 5,
+          "D_up_T_up": 4,
+          "per7_excess": {
+            "D": {
+              "n": 8,
+              "positive": 5,
+              "negative": 3
+            }
+          },
+          "excess_equal": {
+            "D": {
+              "n": 8,
+              "positive": 4,
+              "negative": 4
+            }
+          }
+        },
+        "bridge": {
+          "n": 8,
+          "lengths": {
+            "7": 1,
+            "8": 2,
+            "14": 4,
+            "15": 1
+          },
+          "changes": {
+            "D": {
+              "n": 8,
+              "positive": 2,
+              "negative": 6
+            },
+            "U": {
+              "n": 8,
+              "positive": 5,
+              "negative": 3
+            },
+            "T": {
+              "n": 8,
+              "positive": 4,
+              "negative": 4
+            },
+            "A": {
+              "n": 8,
+              "positive": 3,
+              "negative": 5
+            }
+          },
+          "per7": {
+            "D": {
+              "n": 8,
+              "median": -4.44
+            },
+            "U": {
+              "n": 8,
+              "median": 2.94
+            },
+            "T": {
+              "n": 8,
+              "median": -0.25
+            },
+            "A": {
+              "n": 8,
+              "median": -0.34
+            }
+          },
+          "excess_equal": {
+            "D": {
+              "n": 5,
+              "positive": 1,
+              "negative": 4
+            }
+          }
+        },
+        "post": {
+          "n": 8,
+          "lengths": {
+            "7": 8
+          },
+          "changes": {
+            "D": {
+              "n": 8,
+              "positive": 3,
+              "negative": 5
+            },
+            "U": {
+              "n": 8,
+              "positive": 6,
+              "negative": 2
+            },
+            "T": {
+              "n": 8,
+              "positive": 6,
+              "negative": 2
+            },
+            "A": {
+              "n": 8,
+              "positive": 5,
+              "negative": 3
+            }
+          },
+          "per7": {
+            "D": {
+              "n": 8,
+              "median": -0.98
+            },
+            "U": {
+              "n": 8,
+              "median": 2.86
+            },
+            "T": {
+              "n": 8,
+              "median": 0.92
+            },
+            "A": {
+              "n": 8,
+              "median": 0.32
+            }
+          }
+        },
+        "combined": {
+          "n": 8,
+          "lengths": {
+            "14": 1,
+            "15": 2,
+            "21": 4,
+            "22": 1
+          }
+        },
+        "trajectories": {
+          "D": {
+            "n": 8,
+            "pre_up_bridge_down": 6
+          }
+        },
+        "bridge_no_omission": {
+          "n": 4,
+          "lengths": {
+            "7": 1,
+            "8": 2,
+            "14": 1
+          },
+          "changes": {
+            "D": {
+              "n": 4,
+              "positive": 2,
+              "negative": 2
+            }
+          }
+        },
+        "bridge_empty_week": {
+          "n": 4,
+          "lengths": {
+            "14": 3,
+            "15": 1
+          },
+          "changes": {
+            "D": {
+              "n": 4,
+              "positive": 0,
+              "negative": 4
+            }
+          }
+        },
+        "bridge_two7_excess": {
+          "D": {
+            "n": 4,
+            "positive": 0,
+            "negative": 4
+          }
+        }
+      },
+      "earlier": {
+        "pre": {
+          "n": 4,
+          "lengths": {
+            "6": 2,
+            "7": 2
+          },
+          "changes": {
+            "D": {
+              "n": 4,
+              "positive": 4,
+              "negative": 0
+            }
+          }
+        },
+        "bridge": {
+          "n": 4,
+          "lengths": {
+            "8": 1,
+            "14": 2,
+            "15": 1
+          }
+        },
+        "post": {
+          "n": 4,
+          "lengths": {
+            "7": 4
+          }
+        },
+        "combined": {
+          "n": 4,
+          "lengths": {
+            "15": 1,
+            "21": 2,
+            "22": 1
+          }
+        },
+        "trajectories": {
+          "D": {
+            "n": 4,
+            "pre_up_bridge_down": 3
+          }
+        }
+      },
+      "inside": {
+        "pre": {
+          "n": 4,
+          "lengths": {
+            "6": 1,
+            "7": 3
+          },
+          "changes": {
+            "D": {
+              "n": 4,
+              "positive": 3,
+              "negative": 1
+            }
+          }
+        },
+        "bridge": {
+          "n": 4,
+          "lengths": {
+            "7": 1,
+            "8": 1,
+            "14": 2
+          }
+        },
+        "post": {
+          "n": 4,
+          "lengths": {
+            "7": 4
+          }
+        },
+        "combined": {
+          "n": 4,
+          "lengths": {
+            "14": 1,
+            "15": 1,
+            "21": 2
+          }
+        },
+        "trajectories": {
+          "D": {
+            "n": 4,
+            "pre_up_bridge_down": 3
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "6": {
+        "n": 4,
+        "lengths": {
+          "6": 4
+        }
+      },
+      "7": {
+        "n": 95,
+        "lengths": {
+          "7": 95
+        }
+      },
+      "8": {
+        "n": 1,
+        "lengths": {
+          "8": 1
+        }
+      },
+      "14": {
+        "n": 84,
+        "lengths": {
+          "14": 84
+        }
+      },
+      "15": {
+        "n": 2,
+        "lengths": {
+          "15": 2
+        }
+      },
+      "21": {
+        "n": 74,
+        "lengths": {
+          "21": 74
+        }
+      },
+      "22": {
+        "n": 3,
+        "lengths": {
+          "22": 3
+        }
+      },
+      "midpoint": {
+        "n": 84,
+        "lengths": {
+          "14": 84
+        },
+        "changes": {
+          "D": {
+            "n": 84,
+            "positive": 64,
+            "negative": 20
+          }
+        }
+      },
+      "adjacent": {
+        "n": 95,
+        "lengths": {
+          "7": 95
+        }
+      }
+    }
+  },
+  "local_sha256": {
+    "pairs.csv": "ce9cf7d575fdd253d1322061126aadff6f4b8be39aed8afaa25caab6088bfc0a",
+    "windows.csv": "2ba824dd151c0dcab3f0cdec3addadee56e03873e7c26e297ffd3b11c7de72cf",
+    "comparisons.csv": "0ddc2620da7038c3fa4480f8dfd7268e047ad35bf8370ee56528449f9fd3f3bd"
+  }
+}
