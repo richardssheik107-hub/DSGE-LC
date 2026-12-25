@@ -1,0 +1,89 @@
+{
+  "frozen": "2026-12-25T15:45:30+08:00",
+  "stage": "Follow-up after 38a, 291, 298, 320-323, 328, 340-341 and 216 join. Archive coverage, product headings and quote calendar already known. Freeze before relative-price versus production tests. Historical description, not a new holdout.",
+  "clocks": [
+    0,
+    1,
+    2,
+    -1
+  ],
+  "labels": "Positive lag k uses change ending in month t-k. -1 is deliberately future and cannot enter a prediction. No fill. A pair always shares the same source and day. All payoffs use nominal CNY per physical tonne before logs. Never assume equivalent Li content, grade assignment by route or a conversion margin.",
+  "measure": "Daily log first minus second, daily equal weight within month. Also preserve mean nominal price difference and both price levels. Common is average of the two log prices deflated by CPI. Simultaneous differences of monthly means checked separately.",
+  "products": {
+    "atk_BI": [
+      "E",
+      "I"
+    ],
+    "wind_HB": [
+      "D",
+      "B"
+    ],
+    "atk_HB": [
+      "R",
+      "E"
+    ],
+    "smm_BI": [
+      "smm_battery",
+      "smm_industry"
+    ],
+    "smm_HB": [
+      "smm_hydroxide",
+      "smm_battery"
+    ],
+    "dw_BI": [
+      "dw_battery",
+      "dw_industry"
+    ],
+    "dw_HB": [
+      "dw_hydroxide",
+      "dw_battery"
+    ]
+  },
+  "calendars": {
+    "atk_BI_smm": "smm_BI",
+    "smm_BI_atk": "atk_BI",
+    "wind_HB_atk": "atk_HB",
+    "atk_HB_wind": "wind_HB",
+    "wind_HB_smm": "smm_HB",
+    "smm_HB_wind": "wind_HB",
+    "wind_HB_dw": "dw_HB",
+    "dw_HB_wind": "wind_HB"
+  },
+  "windows": {
+    "grade": [
+      "2020-04",
+      "2025-08"
+    ],
+    "matched": [
+      "2023-02",
+      "2025-08"
+    ],
+    "wind": [
+      "2023-02",
+      "2026-05"
+    ],
+    "hydro": [
+      "2024-02",
+      "2026-05"
+    ],
+    "balance": [
+      "2024-07",
+      "2026-05"
+    ]
+  },
+  "timing": "All four lags require calendar levels t-3 through t+1. 69-month core grades from 322 for grade. 42 monthly route levels from 320 for matched and wind; last lead-compatible t=2026-05. 298 EA20261221 chart for hydro, 291 exact total and 298 uncertainty for balance. Also show latest complete June linkage only for Wind lag 1 (not a standalone window).",
+  "thin": "Wind full minimum 10 paired dates, full ATK minimum 5, since observed ATK frequency mostly below 10 over 2020 to 2025. This is an explicitly labelled sparse comparison, not a redefinition of the 341 coverage filter. Use exact-intersection comparisons across providers with at least one pair per calendar month, additionally track minimum coverage. Under 5, no primary result. No implicit union of dates. Show high/low constraints only where both ATK envelopes are reported.",
+  "outcomes": "Separate battery / industrial output growth and ratio; SC share change, SC relative to geometric mean of mica and brine, mica relative to brine, and counterparts in utilization. Also keep direct SC, mica, brine growth and rate changes. Hydro: smelt output, caustic output and log contrast between smelting and SC carbonate; do not convert into common tonnes. No grade x route joint table inferred.",
+  "associations": "Full residual projection controls constant, common price change at same price lag, log change of days, current total daily output growth (grade total or primary). Report unadjusted, calendar + common only, price lead 1 without current total, and incremental R2 from spread. Decomposition and diagnostics, not predictive because measured quantities and vintages. For absolute outputs avoid using their own containing total in the headline. Include alternative physical daily growth, geometric scale, price count change, lagged spread level, adjustment for domestic mine pairing where available, rank and split checks. Report both volumes and rates rather than selecting by results.",
+  "stability": "For two primary relative prices, compare moving 1 and 3 calendar month omissions with refitting after removing every affected change. Split grade target rows through 2022-10 vs later; matched and wind through 2024-04 vs later. Also compare the 298 window. No significance threshold; no structural lag selection. No rolling prediction with back-published production vintages.",
+  "limits": "For EI with fixed observed daily log mean c, vary spread s within intersection of [2(log H-c), 2(log P-c)] and [2(c-log Q), 2(c-log K)], not an observed set of realized trades. Aggregate daily constraints to months. Collapse coefficients on adjacent changes before sign bounds on the partial covariance. Other sensitivity: hold prices fixed and allow rates +/-0.5 points and physical outputs +/-5 in the corresponding log contrasts. Use reported #298 wider chart bounds with #291 total for the direct smelt comparison. Separate, not joint, uncertainty.",
+  "sources": [
+    "emp216_join",
+    "emp216",
+    "emp216_monthly",
+    "sc_feed",
+    "sc_switch",
+    "emp_ore"
+  ],
+  "private": "Local monthly and row outputs only. Portable aggregates, no commercial levels, no calibration or policy change."
+}

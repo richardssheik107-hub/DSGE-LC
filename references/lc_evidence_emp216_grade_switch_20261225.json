@@ -1,0 +1,33 @@
+{
+  "registered": "2026-12-25T15:51:50+08:00",
+  "axes_lf": "3546cd9bc24e3866f91be9ca56818576055c240959369854c325af952dd9e8b1",
+  "seen": "Post hoc only. 168 initial comparisons including Wind lag one with smelting growth minus SC growth +.488 (+.549 balanced), grade lag one +.083, and sign instability across subperiods. Results selected for vulnerability checks. No independent test or post-selection inference.",
+  "target": "Lag-one Wind D/B, prior-month relative change vs current-month change in direct hydroxide smelting relative to spodumene carbonate. Same controls and source rules. Lock supplemental tests before computing them.",
+  "periods": {
+    "hydro": [
+      "2024-02",
+      "2026-05"
+    ],
+    "balance": [
+      "2024-07",
+      "2026-05"
+    ],
+    "compatible": [
+      "2025-02",
+      "2026-05"
+    ],
+    "June": [
+      "2024-02",
+      "2026-06"
+    ],
+    "July": [
+      "2024-02",
+      "2026-07"
+    ]
+  },
+  "last": "June on initial vintages. For July append #326 TH in a separate sensitivity only, draw hydroxide from the same EA December bars as #298 before, use Wind May to June prices. July had been inspected before. No contemporaneous July quote or interpolation. Record if the single extra direction matches under TH and under HC June/July separately. Never concatenate HC.",
+  "mechanism": "Separate numerator/denominator covariance contributions to smelt vs SC with identical regressors. Compare daily growth of smelt, SC, caustic, combined mica-brine (geometric), their contrasts, total hydroxide vs SC, smelting vs caustic, and sum growth using no assumed lithium yield. Log mix growth means average of log changes (not any mass balance). Keep no-total and current total as separate treatments. Repeat source contrasts at common dates Wind and old DW.",
+  "controls": "In addition to the main controls separately include lagged own growth (lose first date), sine/cosine seasonality, month-of-year effects (hydro and June only), time trend, and contemporaneous domestic SC/mica mine relative growth except July. Add warm-calendar raw changes restricted to months April to December as a check for winter and Spring Festival. Shift already paired x and common changes together through every cyclic position vs fixed outcome and volume and day controls. Descriptive, no p-values or statistical calibration.",
+  "calendar": "Wind B,D daily logs, month-wise order percentiles with same relative position and paired day in every month. For each fixed percentile interval, recompute both spread and real common price. Check sign for arbitrary fixed nonnegative calendar weights using min/max of symmetrized third-degree coefficient tensor with common also varying. If bound ambiguous, report that even when point schedules agree. Decompose lag-one observed mean into both price movements and inspect observed order positions only, no invented quote. Apply to all five windows.",
+  "scope": "Private frames stay off GitHub. Publish aggregate diagnostics only. Compare printed rates mismatch by fixed 2025 cutoff in #298. Do not infer switching at a single plant, supply elasticity, grade-by-production cross-tab, independent validation, economic significance, or equity of survey samples."
+}

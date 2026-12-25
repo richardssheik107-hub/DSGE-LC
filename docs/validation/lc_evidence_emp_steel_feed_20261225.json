@@ -1,0 +1,317 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_emp_steel_feed_plan_20261225.json": "b9f92acc24bd648840c6b3c527b362230ac41b9ed049d1f8803a681cc625532d",
+    "references/lc_evidence_emp_steel_feed_20261225.json": "19871217c9cce380d732dc7690e9781a7327957761055712b4179f8e26ab1d7b",
+    "references/lc_evidence_sc_rawstock_20261225.json": "039218c3b862cc7a8cb24d371416673d6430bde69c55d85178af77a5dbb5bbf1",
+    "references/lc_evidence_emp_rawstock_20261225.json": "b754473a1a5c646aaea65314f0b00ded803ecd5a7f485fda0dfe59ee8bc92b23",
+    "docs/validation/lc_evidence_sc_rawstock_20261225.json": "1044d3c21e668f1b52aa909dbf89034783acced5679bb6e019e69b5f25c5b69c",
+    "docs/validation/lc_evidence_emp_rawstock_20261225.json": "12c344c0cfd8b9439a613a9ceff60669d395602248498e1ebe6afab4cdb791ca",
+    "scripts/lc_evidence/emp_steel_feed.py": "46043c06ed40b199748a5b0b545e04301272f4c3041a611fb9d3777e63c5d056"
+  },
+  "first_round_values_only": true,
+  "coverage": {
+    "processor": {
+      "periods": 11,
+      "first": "2026-01",
+      "last": "2026-11",
+      "grade": {
+        "body": 8,
+        "manual": 3
+      },
+      "spacing": {
+        "scope": 1,
+        "membership": 2,
+        "aligned": 6,
+        "no_balance": 1
+      },
+      "release_range": [
+        "2026-01-30",
+        "2026-11-30"
+      ],
+      "splits": 5,
+      "component_sums": 5,
+      "average_only": 1,
+      "later_month_release": 3,
+      "reported_days": 1
+    },
+    "port": {
+      "periods": 26,
+      "first": "2026-06-25",
+      "last": "2026-12-24",
+      "grade": {
+        "body": 13,
+        "issue": 1,
+        "summary": 12
+      },
+      "spacing": {
+        "aligned": 22,
+        "no_balance": 2,
+        "gap": 1
+      },
+      "release_range": [
+        "2026-06-25",
+        "2026-12-24"
+      ],
+      "valid_totals": 25,
+      "consecutive_gaps_days": [
+        7,
+        14
+      ]
+    },
+    "trader": {
+      "periods": 26,
+      "first": "2026-06-25",
+      "last": "2026-12-24",
+      "grade": {
+        "body": 14,
+        "summary": 11,
+        "manual": 1
+      },
+      "spacing": {
+        "aligned": 23,
+        "membership": 1,
+        "gap": 1
+      },
+      "release_range": [
+        "2026-06-25",
+        "2026-12-24"
+      ],
+      "valid_totals": 26,
+      "consecutive_gaps_days": [
+        7,
+        14
+      ]
+    },
+    "ship": {
+      "periods": 24,
+      "first": "2026-06-22",
+      "last": "2026-12-20",
+      "grade": {
+        "body": 11,
+        "summary": 13
+      },
+      "spacing": {
+        "gap": 3,
+        "aligned": 16,
+        "nonweek": 4
+      },
+      "release_range": [
+        "2026-06-29",
+        "2026-12-21"
+      ],
+      "seven_day": 22,
+      "overlap_neighbors": 3,
+      "notes": {
+        "heading_typo": 1,
+        "conflicting_change_text": 1
+      },
+      "posting_lags_days": [
+        0,
+        1,
+        4
+      ]
+    }
+  },
+  "long_columns": 153,
+  "screened_columns": 89,
+  "increment": {
+    "already_numeric": 8,
+    "new_manual_number": 3,
+    "new_source": 76
+  },
+  "checks_297": 17,
+  "checks_334": 5,
+  "same_factory_month_new": 0,
+  "operating_hours_or_plant_receipts": 0,
+  "original": {
+    "adjacent": {
+      "processor": {
+        "n": 3,
+        "checked": 1,
+        "exact": 1,
+        "inconsistent": 0,
+        "parts_checked": 0,
+        "parts_inconsistent": 0
+      },
+      "port": {
+        "n": 11,
+        "checked": 11,
+        "exact": 10,
+        "inconsistent": 0,
+        "parts_checked": 11,
+        "parts_inconsistent": 0
+      },
+      "trader": {
+        "n": 12,
+        "checked": 12,
+        "exact": 11,
+        "inconsistent": 0,
+        "parts_checked": 12,
+        "parts_inconsistent": 0
+      },
+      "ship": {
+        "n": 6,
+        "checked": 5,
+        "exact": 4,
+        "inconsistent": 0,
+        "parts_checked": 0,
+        "parts_inconsistent": 0
+      }
+    },
+    "trade_sale": {
+      "n": 12,
+      "same": 10,
+      "opposite": 0,
+      "unclear": 2
+    },
+    "trade_share": {
+      "n": 12,
+      "same": 6,
+      "opposite": 2,
+      "unclear": 4
+    },
+    "port_trader": {
+      "n": 10,
+      "same": 5,
+      "opposite": 4,
+      "unclear": 1
+    },
+    "port_sale": {
+      "n": 10,
+      "same": 4,
+      "opposite": 4,
+      "unclear": 2
+    }
+  },
+  "with_manual": {
+    "adjacent": {
+      "processor": {
+        "n": 6,
+        "checked": 4,
+        "exact": 3,
+        "inconsistent": 0,
+        "parts_checked": 0,
+        "parts_inconsistent": 0
+      },
+      "port": {
+        "n": 11,
+        "checked": 11,
+        "exact": 10,
+        "inconsistent": 0,
+        "parts_checked": 11,
+        "parts_inconsistent": 0
+      },
+      "trader": {
+        "n": 12,
+        "checked": 12,
+        "exact": 11,
+        "inconsistent": 0,
+        "parts_checked": 12,
+        "parts_inconsistent": 0
+      },
+      "ship": {
+        "n": 6,
+        "checked": 5,
+        "exact": 4,
+        "inconsistent": 0,
+        "parts_checked": 0,
+        "parts_inconsistent": 0
+      }
+    },
+    "trade_sale": {
+      "n": 12,
+      "same": 10,
+      "opposite": 0,
+      "unclear": 2
+    },
+    "trade_share": {
+      "n": 12,
+      "same": 6,
+      "opposite": 2,
+      "unclear": 4
+    },
+    "port_trader": {
+      "n": 10,
+      "same": 5,
+      "opposite": 4,
+      "unclear": 1
+    },
+    "port_sale": {
+      "n": 10,
+      "same": 4,
+      "opposite": 4,
+      "unclear": 2
+    }
+  },
+  "with_summary": {
+    "adjacent": {
+      "processor": {
+        "n": 6,
+        "checked": 4,
+        "exact": 3,
+        "inconsistent": 0,
+        "parts_checked": 0,
+        "parts_inconsistent": 0
+      },
+      "port": {
+        "n": 22,
+        "checked": 22,
+        "exact": 21,
+        "inconsistent": 0,
+        "parts_checked": 22,
+        "parts_inconsistent": 0
+      },
+      "trader": {
+        "n": 23,
+        "checked": 23,
+        "exact": 20,
+        "inconsistent": 1,
+        "parts_checked": 23,
+        "parts_inconsistent": 0
+      },
+      "ship": {
+        "n": 16,
+        "checked": 15,
+        "exact": 11,
+        "inconsistent": 2,
+        "parts_checked": 0,
+        "parts_inconsistent": 0
+      }
+    },
+    "trade_sale": {
+      "n": 23,
+      "same": 19,
+      "opposite": 0,
+      "unclear": 4
+    },
+    "trade_share": {
+      "n": 23,
+      "same": 11,
+      "opposite": 5,
+      "unclear": 7
+    },
+    "port_trader": {
+      "n": 21,
+      "same": 13,
+      "opposite": 5,
+      "unclear": 3
+    },
+    "port_sale": {
+      "n": 21,
+      "same": 11,
+      "opposite": 5,
+      "unclear": 5
+    }
+  },
+  "second_round": {
+    "identical_summary": 1,
+    "new_periods": 0,
+    "new_bodies": 0
+  },
+  "local_sha256": {
+    "offline.csv": "958bd8637681d05c1d9707e09ea23ca876dafedde7685548ab90ae7bdb8dbfd4",
+    "increments.csv": "f3a65e2febf5c428ea966801e573ef4aac2bce542c42f4c3615704aa15bdcdc5",
+    "pairs.csv": "d03b6e9808aab74acdc19a0780e1b8750caeb8b60ad8d0842e4d5f3234e85d26"
+  }
+}
