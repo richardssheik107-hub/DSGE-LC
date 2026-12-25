@@ -1,0 +1,1506 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "scripts/lc_evidence/sc_buffer_floor.py": "b62eeeb660d0514f8ce92011f06518874ecf3ef24f310432a9de4761ae67ae3c",
+    "references/lc_evidence_sc_buffer_floor_20261225.json": "01afced2e9dd7052a1cd15d08ca55028c64e97721a7fcc61f731d9df10419837",
+    "docs/validation/lc_evidence_sc_feed_20261225.json": "b146d4f30420e6e16af6a8e1b0a2b3d9b3e6d7fab94b803ec967e69f9b8863bb",
+    "docs/validation/lc_evidence_sc_rawstock_20261225.json": "1044d3c21e668f1b52aa909dbf89034783acced5679bb6e019e69b5f25c5b69c",
+    "docs/validation/lc_evidence_sc_switch_20261225.json": "b992a4a1d9fee2a430a8bb80f9bd900254800b7546b5107967d20a5d8cabf1c9"
+  },
+  "plan": {
+    "scope": "第316节，既有进口、分工艺产量与调查库存的事后核对。未重求均衡、未新增市场资料、未识别利用率或原料配比。",
+    "months": [
+      "2025-06",
+      "2026-06"
+    ],
+    "lags": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "points": [
+      0.12,
+      0.5
+    ],
+    "q_half_t": 5,
+    "sources": {
+      "291": "Monthly SC primary carbonate tonnes and SMM import LCE plus printed half-width. For each output t use M(t-lag); no pre-window balances.",
+      "297": "Directions of stock changes only. No addition of mine mass, in-transit receipts, mixed ore, domestic supplies or product stocks.",
+      "298": "Positive smelt-only physical hydroxide interval joint with the domestic balance, excluding causticizing. No effective-capacity identity."
+    },
+    "assumptions": [
+      "Each lag is a separate calendar with its own 13 cohorts and allocation. The common region is their intersection, not four material flows added together.",
+      "Opening stock zero. All surplus may be diverted. Current matched imports can be used immediately, but no borrowing from future months, no outside source, no storage loss. End-of-month balances are between 0 and B. No terminal target required.",
+      "Demand = primary SC carbonate tonnes + alpha times smelt-only OH tonnes. Alpha >= 0 is extra charge to the same pool, in tonnes LCE per tonne of smelted hydroxide. No assumed ore origin, chemistry, conversion or yield.",
+      "Usable matched inflows cannot exceed theta times SMM import LCE, 0 <= theta <= 1. Theta excludes the separate alpha charge. This is a physical feasibility screen, not a plant constraint."
+    ],
+    "rounding": "Rectangular measurement sensitivity. Favorable = Q low, M high, smelting low. Adverse = Q high, M low, smelting high. Reuse the same month and corner throughout each calculation. Reported Q and M only for alpha=0.",
+    "method": "Exact fractions from the stored decimal readings. Test every prefix and every contiguous segment starting after month one. Check backward stock witnesses. Prove shared active cuts at all three vertices before interpolating. Independently test the monthly flow LP.",
+    "vertices": [
+      "maximum_supply_zero_extra",
+      "common_adverse_minimum_supply_zero_extra",
+      "maximum_supply_common_adverse_maximum_extra",
+      "own_lag_adverse_minimum_supply_zero_extra",
+      "maximum_supply_own_lag_adverse_maximum_extra"
+    ],
+    "supplement": "After the first three common vertices were screened, retain two additional own-lag endpoints. Compare both rounding corners at the same adverse endpoints. The common triangle proof uses only vertices 0 to 2. No endpoint is an observed operating condition.",
+    "precision": "Public ratio intervals rounded outward at 0.000001. Derived buffer requirements in whole LCE tonnes rounded outward. Never round a boundary before a feasibility check. Private inputs, cuts and monthly allocation witnesses remain local."
+  },
+  "bands": [
+    {
+      "pt": 0.12,
+      "favorable": {
+        "theta_min": [
+          0.963025,
+          0.963026
+        ],
+        "alpha_max": [
+          0.085275,
+          0.085276
+        ],
+        "prefixes": [
+          [
+            3,
+            "2025-09"
+          ]
+        ],
+        "storage": [
+          [
+            3,
+            "2026-05",
+            "2026-05"
+          ]
+        ],
+        "capacity": [
+          [
+            14990.0,
+            14990.0
+          ],
+          [
+            16857.0,
+            16858.0
+          ],
+          [
+            17348.0,
+            17349.0
+          ]
+        ]
+      },
+      "adverse": {
+        "theta_min": [
+          0.978316,
+          0.978317
+        ],
+        "alpha_max": [
+          0.049157,
+          0.049158
+        ],
+        "prefixes": [
+          [
+            3,
+            "2025-09"
+          ]
+        ],
+        "storage": [
+          [
+            3,
+            "2026-05",
+            "2026-05"
+          ]
+        ],
+        "capacity": [
+          [
+            16000.0,
+            16000.0
+          ],
+          [
+            17073.0,
+            17074.0
+          ],
+          [
+            17361.0,
+            17362.0
+          ]
+        ]
+      },
+      "lags": [
+        {
+          "lag": 0,
+          "zero_reported": [
+            2050.0,
+            2050.0
+          ],
+          "zero_dates": [
+            [
+              "2026-04",
+              "2026-04"
+            ]
+          ],
+          "survey": [
+            {
+              "month": "2026-04",
+              "before": "2026-03",
+              "source": "2026-04",
+              "mixed": "up",
+              "mixed_wide": "up",
+              "external": "down",
+              "external_checked": false
+            }
+          ],
+          "favorable": {
+            "prefix": [
+              "2025-06"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-02",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-06"
+                ]
+              ]
+            ]
+          },
+          "adverse": {
+            "prefix": [
+              "2025-06"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ],
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-02",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-06"
+                ]
+              ]
+            ]
+          },
+          "persistent": [
+            [
+              "2026-04",
+              "2026-05"
+            ]
+          ],
+          "adverse_vertex_t": [
+            [
+              2555.0,
+              2555.0
+            ],
+            [
+              5330.0,
+              5331.0
+            ],
+            [
+              5294.0,
+              5295.0
+            ]
+          ],
+          "alpha_range": [
+            0.316027,
+            0.321592
+          ],
+          "buffer_at_vertices_t": [
+            [
+              1545.0,
+              2555.0
+            ],
+            [
+              3353.0,
+              5331.0
+            ],
+            [
+              3270.0,
+              5295.0
+            ]
+          ],
+          "own": {
+            "theta_min": [
+              0.854375,
+              0.854376
+            ],
+            "alpha_max": [
+              0.316027,
+              0.316028
+            ],
+            "buffer_at_limits_t": [
+              [
+                25731.0,
+                30054.0
+              ],
+              [
+                20895.0,
+                23960.0
+              ]
+            ]
+          }
+        },
+        {
+          "lag": 1,
+          "zero_reported": [
+            14050.0,
+            14050.0
+          ],
+          "zero_dates": [
+            [
+              "2026-03",
+              "2026-03"
+            ]
+          ],
+          "survey": [
+            {
+              "month": "2026-03",
+              "before": "2026-02",
+              "source": "2026-02",
+              "mixed": "up",
+              "mixed_wide": "up",
+              "external": "down",
+              "external_checked": false
+            }
+          ],
+          "favorable": {
+            "prefix": [
+              "2025-11"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-03",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-06"
+                ]
+              ]
+            ]
+          },
+          "adverse": {
+            "prefix": [
+              "2025-11"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-03",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-06"
+                ]
+              ]
+            ]
+          },
+          "persistent": [
+            [
+              "2026-03",
+              "2026-03"
+            ]
+          ],
+          "adverse_vertex_t": [
+            [
+              14555.0,
+              14555.0
+            ],
+            [
+              15628.0,
+              15629.0
+            ],
+            [
+              15890.0,
+              15891.0
+            ]
+          ],
+          "alpha_range": [
+            0.285556,
+            0.323472
+          ],
+          "buffer_at_vertices_t": [
+            [
+              13545.0,
+              14555.0
+            ],
+            [
+              14639.0,
+              15629.0
+            ],
+            [
+              14878.0,
+              15891.0
+            ]
+          ],
+          "own": {
+            "theta_min": [
+              0.88679,
+              0.886791
+            ],
+            "alpha_max": [
+              0.285556,
+              0.285557
+            ],
+            "buffer_at_limits_t": [
+              [
+                28985.0,
+                32574.0
+              ],
+              [
+                30670.0,
+                34751.0
+              ]
+            ]
+          }
+        },
+        {
+          "lag": 2,
+          "zero_reported": [
+            15050.0,
+            15050.0
+          ],
+          "zero_dates": [
+            [
+              "2026-04",
+              "2026-04"
+            ]
+          ],
+          "survey": [
+            {
+              "month": "2026-04",
+              "before": "2026-03",
+              "source": "2026-02",
+              "mixed": "up",
+              "mixed_wide": "up",
+              "external": "down",
+              "external_checked": false
+            }
+          ],
+          "favorable": {
+            "prefix": [
+              "2025-12"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ]
+            ]
+          },
+          "adverse": {
+            "prefix": [
+              "2025-12"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ]
+            ]
+          },
+          "persistent": [
+            [
+              "2026-04",
+              "2026-04"
+            ]
+          ],
+          "adverse_vertex_t": [
+            [
+              15555.0,
+              15555.0
+            ],
+            [
+              16628.0,
+              16629.0
+            ],
+            [
+              16933.0,
+              16934.0
+            ]
+          ],
+          "alpha_range": [
+            0.195245,
+            0.233215
+          ],
+          "buffer_at_vertices_t": [
+            [
+              14545.0,
+              15555.0
+            ],
+            [
+              15639.0,
+              16629.0
+            ],
+            [
+              15921.0,
+              16934.0
+            ]
+          ],
+          "own": {
+            "theta_min": [
+              0.920206,
+              0.920207
+            ],
+            "alpha_max": [
+              0.195245,
+              0.195246
+            ],
+            "buffer_at_limits_t": [
+              [
+                18574.0,
+                20171.0
+              ],
+              [
+                20012.0,
+                21030.0
+              ]
+            ]
+          }
+        },
+        {
+          "lag": 3,
+          "zero_reported": [
+            15495.0,
+            15495.0
+          ],
+          "zero_dates": [
+            [
+              "2026-05",
+              "2026-05"
+            ]
+          ],
+          "survey": [
+            {
+              "month": "2026-05",
+              "before": "2026-04",
+              "source": "2026-02",
+              "mixed": "down",
+              "mixed_wide": "down",
+              "external": "unclear",
+              "external_checked": true
+            }
+          ],
+          "favorable": {
+            "prefix": [
+              "2025-09"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ]
+            ]
+          },
+          "adverse": {
+            "prefix": [
+              "2025-09"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ]
+            ]
+          },
+          "persistent": [
+            [
+              "2026-05",
+              "2026-05"
+            ]
+          ],
+          "adverse_vertex_t": [
+            [
+              16000.0,
+              16000.0
+            ],
+            [
+              17073.0,
+              17074.0
+            ],
+            [
+              17361.0,
+              17362.0
+            ]
+          ],
+          "alpha_range": [
+            0.049157,
+            0.085276
+          ],
+          "buffer_at_vertices_t": [
+            [
+              14990.0,
+              16000.0
+            ],
+            [
+              16084.0,
+              17074.0
+            ],
+            [
+              16349.0,
+              17362.0
+            ]
+          ],
+          "own": {
+            "theta_min": [
+              0.978316,
+              0.978317
+            ],
+            "alpha_max": [
+              0.049157,
+              0.049158
+            ],
+            "buffer_at_limits_t": [
+              [
+                16084.0,
+                17074.0
+              ],
+              [
+                16349.0,
+                17362.0
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "pt": 0.5,
+      "favorable": {
+        "theta_min": [
+          0.963025,
+          0.963026
+        ],
+        "alpha_max": [
+          0.085489,
+          0.08549
+        ],
+        "prefixes": [
+          [
+            3,
+            "2025-09"
+          ]
+        ],
+        "storage": [
+          [
+            3,
+            "2026-05",
+            "2026-05"
+          ]
+        ],
+        "capacity": [
+          [
+            14990.0,
+            14990.0
+          ],
+          [
+            16857.0,
+            16858.0
+          ],
+          [
+            17349.0,
+            17350.0
+          ]
+        ]
+      },
+      "adverse": {
+        "theta_min": [
+          0.978316,
+          0.978317
+        ],
+        "alpha_max": [
+          0.049034,
+          0.049035
+        ],
+        "prefixes": [
+          [
+            3,
+            "2025-09"
+          ]
+        ],
+        "storage": [
+          [
+            3,
+            "2026-05",
+            "2026-05"
+          ]
+        ],
+        "capacity": [
+          [
+            16000.0,
+            16000.0
+          ],
+          [
+            17073.0,
+            17074.0
+          ],
+          [
+            17360.0,
+            17361.0
+          ]
+        ]
+      },
+      "lags": [
+        {
+          "lag": 0,
+          "zero_reported": [
+            2050.0,
+            2050.0
+          ],
+          "zero_dates": [
+            [
+              "2026-04",
+              "2026-04"
+            ]
+          ],
+          "survey": [
+            {
+              "month": "2026-04",
+              "before": "2026-03",
+              "source": "2026-04",
+              "mixed": "up",
+              "mixed_wide": "up",
+              "external": "down",
+              "external_checked": false
+            }
+          ],
+          "favorable": {
+            "prefix": [
+              "2025-06"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-02",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-06"
+                ]
+              ]
+            ]
+          },
+          "adverse": {
+            "prefix": [
+              "2025-06"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ],
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-05"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-02",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-06"
+                ]
+              ]
+            ]
+          },
+          "persistent": [
+            [
+              "2026-04",
+              "2026-05"
+            ]
+          ],
+          "adverse_vertex_t": [
+            [
+              2555.0,
+              2555.0
+            ],
+            [
+              5330.0,
+              5331.0
+            ],
+            [
+              5292.0,
+              5293.0
+            ]
+          ],
+          "alpha_range": [
+            0.31524,
+            0.322398
+          ],
+          "buffer_at_vertices_t": [
+            [
+              1545.0,
+              2555.0
+            ],
+            [
+              3353.0,
+              5331.0
+            ],
+            [
+              3258.0,
+              5293.0
+            ]
+          ],
+          "own": {
+            "theta_min": [
+              0.854375,
+              0.854376
+            ],
+            "alpha_max": [
+              0.31524,
+              0.315241
+            ],
+            "buffer_at_limits_t": [
+              [
+                25731.0,
+                30054.0
+              ],
+              [
+                20778.0,
+                23946.0
+              ]
+            ]
+          }
+        },
+        {
+          "lag": 1,
+          "zero_reported": [
+            14050.0,
+            14050.0
+          ],
+          "zero_dates": [
+            [
+              "2026-03",
+              "2026-03"
+            ]
+          ],
+          "survey": [
+            {
+              "month": "2026-03",
+              "before": "2026-02",
+              "source": "2026-02",
+              "mixed": "up",
+              "mixed_wide": "up",
+              "external": "down",
+              "external_checked": false
+            }
+          ],
+          "favorable": {
+            "prefix": [
+              "2025-11"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-03",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-06"
+                ]
+              ]
+            ]
+          },
+          "adverse": {
+            "prefix": [
+              "2025-11"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-03"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-03",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-03",
+                  "2026-06"
+                ]
+              ]
+            ]
+          },
+          "persistent": [
+            [
+              "2026-03",
+              "2026-03"
+            ]
+          ],
+          "adverse_vertex_t": [
+            [
+              14555.0,
+              14555.0
+            ],
+            [
+              15628.0,
+              15629.0
+            ],
+            [
+              15889.0,
+              15890.0
+            ]
+          ],
+          "alpha_range": [
+            0.28488,
+            0.324242
+          ],
+          "buffer_at_vertices_t": [
+            [
+              13545.0,
+              14555.0
+            ],
+            [
+              14639.0,
+              15629.0
+            ],
+            [
+              14872.0,
+              15890.0
+            ]
+          ],
+          "own": {
+            "theta_min": [
+              0.88679,
+              0.886791
+            ],
+            "alpha_max": [
+              0.28488,
+              0.284881
+            ],
+            "buffer_at_limits_t": [
+              [
+                28985.0,
+                32574.0
+              ],
+              [
+                30534.0,
+                34739.0
+              ]
+            ]
+          }
+        },
+        {
+          "lag": 2,
+          "zero_reported": [
+            15050.0,
+            15050.0
+          ],
+          "zero_dates": [
+            [
+              "2026-04",
+              "2026-04"
+            ]
+          ],
+          "survey": [
+            {
+              "month": "2026-04",
+              "before": "2026-03",
+              "source": "2026-02",
+              "mixed": "up",
+              "mixed_wide": "up",
+              "external": "down",
+              "external_checked": false
+            }
+          ],
+          "favorable": {
+            "prefix": [
+              "2025-12"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ]
+            ]
+          },
+          "adverse": {
+            "prefix": [
+              "2025-12"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-04",
+                  "2026-06"
+                ]
+              ],
+              [
+                [
+                  "2026-04",
+                  "2026-04"
+                ]
+              ]
+            ]
+          },
+          "persistent": [
+            [
+              "2026-04",
+              "2026-04"
+            ]
+          ],
+          "adverse_vertex_t": [
+            [
+              15555.0,
+              15555.0
+            ],
+            [
+              16628.0,
+              16629.0
+            ],
+            [
+              16932.0,
+              16933.0
+            ]
+          ],
+          "alpha_range": [
+            0.194792,
+            0.23376
+          ],
+          "buffer_at_vertices_t": [
+            [
+              14545.0,
+              15555.0
+            ],
+            [
+              15639.0,
+              16629.0
+            ],
+            [
+              15915.0,
+              16933.0
+            ]
+          ],
+          "own": {
+            "theta_min": [
+              0.920206,
+              0.920207
+            ],
+            "alpha_max": [
+              0.194792,
+              0.194793
+            ],
+            "buffer_at_limits_t": [
+              [
+                18574.0,
+                20171.0
+              ],
+              [
+                19989.0,
+                21028.0
+              ]
+            ]
+          }
+        },
+        {
+          "lag": 3,
+          "zero_reported": [
+            15495.0,
+            15495.0
+          ],
+          "zero_dates": [
+            [
+              "2026-05",
+              "2026-05"
+            ]
+          ],
+          "survey": [
+            {
+              "month": "2026-05",
+              "before": "2026-04",
+              "source": "2026-02",
+              "mixed": "down",
+              "mixed_wide": "down",
+              "external": "unclear",
+              "external_checked": true
+            }
+          ],
+          "favorable": {
+            "prefix": [
+              "2025-09"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ]
+            ]
+          },
+          "adverse": {
+            "prefix": [
+              "2025-09"
+            ],
+            "tight": [
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ]
+            ],
+            "own_tight": [
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ],
+              [
+                [
+                  "2026-05",
+                  "2026-05"
+                ]
+              ]
+            ]
+          },
+          "persistent": [
+            [
+              "2026-05",
+              "2026-05"
+            ]
+          ],
+          "adverse_vertex_t": [
+            [
+              16000.0,
+              16000.0
+            ],
+            [
+              17073.0,
+              17074.0
+            ],
+            [
+              17360.0,
+              17361.0
+            ]
+          ],
+          "alpha_range": [
+            0.049034,
+            0.08549
+          ],
+          "buffer_at_vertices_t": [
+            [
+              14990.0,
+              16000.0
+            ],
+            [
+              16084.0,
+              17074.0
+            ],
+            [
+              16343.0,
+              17361.0
+            ]
+          ],
+          "own": {
+            "theta_min": [
+              0.978316,
+              0.978317
+            ],
+            "alpha_max": [
+              0.049034,
+              0.049035
+            ],
+            "buffer_at_limits_t": [
+              [
+                16084.0,
+                17074.0
+              ],
+              [
+                16343.0,
+                17361.0
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "cuts": 1456,
+    "months": 1040
+  },
+  "local_sha256": {
+    "cuts.csv": "38c55c1b765efff17cf1ef23f5ac7dcdae1aac1bc36776a0c7511ad82b46020d",
+    "paths.csv": "a79ca0535b95d75a017ab17f5536c7782fc19119677d0710f3399aaabd8fe64b"
+  }
+}

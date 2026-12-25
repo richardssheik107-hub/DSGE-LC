@@ -1,0 +1,33 @@
+{
+  "dates": [
+    "2024-05",
+    "2026-02"
+  ],
+  "groups": [
+    "other",
+    "mica",
+    "salt"
+  ],
+  "roles": {
+    "other": "Spodumene vs sum of mica and brine",
+    "mica": "Spodumene vs mica",
+    "salt": "Spodumene vs brine"
+  },
+  "units": [
+    "monthly",
+    "daily"
+  ],
+  "columns": [
+    "relative",
+    "corr",
+    "opposite",
+    "ratio_sd",
+    "total_sd",
+    "spot_sc",
+    "total_part",
+    "share_part"
+  ],
+  "choices": "22 levels in 299. Leave all or delete one level and both adjacent changes. All 28 quote pairs, including duplicate spot clocks. The model uses unchanged monthly periods. Every prior 299 and additional 306 window. No selection by correlations.",
+  "measure": "Log output changes. Relative = SD of change in the log ratio of route tonnes divided by SD of primary growth. It is invariant to common multiplication of changes. The numerator removes the day count and any shared growth path. Opposite = fraction with strictly opposite sign. Decompose spot/sc correlation via the SC share of primary output.",
+  "error": "For a common upper bound e on the absolute log measurement error of each monthly route, log totals change by at most e. Differences of log ratios by at most 4e, differences in log totals by 2e. Bound the change in centered SD via the triangle inequality. Report necessary e, not an estimate or sufficient adjustment."
+}

@@ -20,7 +20,7 @@
 
 <!-- research-index:start -->
 
-共 433 篇，分为 25 组。可在本页搜索编号或关键词，或从下表跳转。
+共 437 篇，分为 25 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -48,7 +48,7 @@
 | 255–268 | [六组长期复算、排产信息与市场检验](#section-255) | 15 |
 | 269–282 | [库存压力、产量去向与联合匹配](#section-269) | 14 |
 | 283–289 | [库存与财富覆盖、长程验证及实验取舍](#section-283) | 7 |
-| 290–313 | [锂辉石扩张、开工率与生产日历](#section-290) | 20 |
+| 290–316 | [锂辉石扩张、开工率与生产日历](#section-290) | 24 |
 
 <a name="section-1"></a>
 
@@ -681,7 +681,7 @@
 
 <a name="section-290"></a>
 
-### 290–313　锂辉石扩张、开工率与生产日历
+### 290–316　锂辉石扩张、开工率与生产日历
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -701,10 +701,14 @@
 | 303 | [公开排产能解释碳酸锂价量同向吗](303_lc_sc_plan_signal.md) | [程序](../scripts/lc_evidence/sc_plan_signal.py) · [结果](validation/lc_evidence_sc_plan_signal_20261225.json) · [测试](../tests/test_lc_sc_plan_signal.py) |
 | 304 | [把行业排产预告当作企业上月计划，能同时解释价格和产量吗](304_lc_sc_signal_link.md) | [程序](../scripts/lc_evidence/sc_signal_link.py) · [结果](validation/lc_evidence_sc_signal_link_20261225.json) · [测试](../tests/test_lc_sc_signal_link.py) |
 | 305 | [供给重解与十二组市场对照的取舍](305_lc_sc_decision.md) | — |
+| 306 | [新种子下连续运行三百六十个月](306_lc_sc_fresh_read.md) | [程序](../scripts/lc_evidence/sc_fresh.py) · [结果](validation/lc_evidence_sc_fresh_read_20261225.json) · [测试](../tests/test_lc_sc_fresh_read.py) |
 | 307 | [把产能变化算足以后，月度负荷还会波动多少](307_lc_sc_util_floor.md) | [程序](../scripts/lc_evidence/sc_util_floor.py) · [结果](validation/lc_evidence_sc_util_floor_20261225.json) · [测试](../tests/test_lc_sc_util_floor.py) |
 | 308 | [年产能能直接限制月产量吗？海南星之海的爬坡和转产](308_lc_sc_firm_counter.md) | [程序](../scripts/lc_evidence/sc_firm_counter.py) · [结果](validation/lc_evidence_sc_firm_counter_20261225.json) · [测试](../tests/test_lc_sc_firm_counter.py) |
+| 309 | [共同扩张之外，两类工艺的产量在怎样变动](309_lc_sc_mix.md) | [程序](../scripts/lc_evidence/sc_mix.py) · [结果](validation/lc_evidence_sc_mix_20261225.json) · [测试](../tests/test_lc_sc_mix.py) |
 | 311 | [不同工艺的扩产，能解释锂辉石与其他工艺的相对波动吗](311_lc_sc_relative_floor.md) | [程序](../scripts/lc_evidence/sc_relative_floor.py) · [结果](validation/lc_evidence_sc_relative_floor_20261225.json) · [测试](../tests/test_lc_sc_relative_floor.py) |
+| 312 | [锂辉石与其他工艺为何仍然同涨同跌](312_lc_sc_synchrony.md) | [程序](../scripts/lc_evidence/plant_decision.py) · [结果](validation/lc_evidence_sc_synchrony_20261225.json) · [测试](../tests/test_lc_sc_synchrony.py) |
 | 313 | [辉石增产、其他路线减产，为什么环比仍高度相关](313_lc_sc_event_mix.md) | [程序](../scripts/lc_evidence/sc_event_mix.py) · [结果](validation/lc_evidence_sc_event_mix_20261225.json) · [测试](../tests/test_lc_sc_event_mix.py) |
+| 316 | [进口折量要跨月留多少，才能同时容纳碳酸锂和冶炼氢氧化锂](316_lc_sc_buffer_floor.md) | [程序](../scripts/lc_evidence/sc_buffer_floor.py) · [结果](validation/lc_evidence_sc_buffer_floor_20261225.json) · [测试](../tests/test_lc_sc_buffer_floor.py) |
 
 [返回分主题目录](#分主题目录)
 

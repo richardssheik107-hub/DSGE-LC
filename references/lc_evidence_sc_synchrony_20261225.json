@@ -1,0 +1,77 @@
+{
+  "scope": "第312节。事后复核合成模型的生产账。三组已预览，增加 line 完成同一组四项对照。无新训练、估计、冲击或样本筛选。",
+  "cases": [
+    [
+      "expanded",
+      "separate"
+    ],
+    [
+      "supply",
+      "line"
+    ],
+    [
+      "supply",
+      "ore"
+    ],
+    [
+      "supply",
+      "both"
+    ]
+  ],
+  "design": "long",
+  "paths": 32,
+  "periods": 240,
+  "warmup": 20,
+  "levels": 22,
+  "starts": [
+    20,
+    42,
+    64,
+    86,
+    108,
+    130,
+    152,
+    174,
+    196
+  ],
+  "inputs": "Model uses only fixed long tapes from 293/294 and the corresponding long portion of 299. Common signs across designs. Recheck 309 statistics on these 288 windows, not the full first+long or fresh sample.",
+  "history": "Reuse 299/309 output for May 2024 to February 2026. Compare monthly or daily average. All or delete a single original month and its adjacent differences. Repeated price clocks must agree on output dispersion, count each production sample once. This is retrospective.",
+  "gap": "Amplitude is the fraction of the growth gap variance due to the squared difference in standard deviations. The second term measured in units of primary volatility is sqrt(2 sd_S sd_O (1-correlation))/sd_primary. This term depends on both scales as well as co-movement.",
+  "groups": {
+    "other": [
+      1,
+      2
+    ],
+    "mica": [
+      1
+    ],
+    "salt": [
+      2
+    ]
+  },
+  "routes": [
+    "sc",
+    "mica",
+    "salt"
+  ],
+  "treatment": "All periods including flagged states. Center within each 22-level window before pooling the 288 windows. Report separate 32 contiguous post-warmup paths too. Histories and moving windows are not independent draws.",
+  "scale": "Log growth in unadjusted monthly physical tonnes. Relative dispersion always uses total primary growth volatility, even for own-only pieces. Opposite signs require strictly negative products.",
+  "columns": [
+    "equipment",
+    "common_activity",
+    "route_activity_gap",
+    "common_net_mc",
+    "arrival_pressure",
+    "toll_flow"
+  ],
+  "rearranged": [
+    "equipment",
+    "common_activity",
+    "route_activity_gap",
+    "common_net_mc",
+    "buffer_flow_change",
+    "toll_flow"
+  ],
+  "weights": "Common activity is the installed-share-weighted mean of activity divided by available equipment. Net common marginal value removes the common operating-cost term. Arrival prices refer only to own ore balances.",
+  "limits": "Exact arithmetic at solved allocations, no causal intervention. The rearrangement uses the same endogenous arrival and inventory changes. Neither sign frequencies nor amplitude terms identify independent shocks."
+}
