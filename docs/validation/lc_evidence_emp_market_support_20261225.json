@@ -1,0 +1,572 @@
+{
+  "plan": {
+    "section": 321,
+    "posthoc": "After the replay showed differences between calendar and observable inventory changes. Keep prior data only. Fixed model windows, no new parameter or sampling rule.",
+    "comparisons": {
+      "all": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lagged": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dated": [
+        2,
+        3,
+        4
+      ]
+    },
+    "rank": "Day 10 only for three and four components. All 14 trading ranks for the five-component check. No mixing across ranks.",
+    "rows": "One observation vector for the full history and one per omitted original month, for each quotation type. All components use the same omitted level. Changes requiring that level are excluded per component. A release date is never replaced after an omission.",
+    "test": "Within the componentwise box, minimize max absolute discrepancy from one convex combination over both quotations (46 vectors). For each pooled hit then test close only and settlement only (23 vectors each); also retain distance to nearest observed vector. Convexification is a descriptive relaxation, not a significance test or fit.",
+    "tolerance": 1e-08,
+    "solver_tolerance": 1e-10
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_emp_market_support_20261225.json": "c10ebd75624bb67921c84469c073a298995227565c291df27540c1c2d1a167be",
+    "docs/validation/lc_evidence_emp_market_replay_20261225.json": "0b89746093c5d2bf29a0f0e1c709f415a3200096685e68c04d2f824dd1bd5fac",
+    "docs/validation/lc_evidence_emp_market_20261225.json": "29125e34b9d2f51aef9ed679544e91e7ccfec81cd55187785e0a24c63d0d1148",
+    "scripts/lc_evidence/emp_market_support.py": "e60203e708b06d572387fcd19eb233108452cbd8af77051045f8c07ca3d99003"
+  },
+  "replay": "fe900ff7137b3460db647d845dd212ca166fdaf6fc2dc2c2601e4ebada883ba1",
+  "checks": [
+    {
+      "name": "all",
+      "rank": 1,
+      "weight": 0.5,
+      "box": 22,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 1,
+      "weight": 0,
+      "box": 47,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 1,
+      "weight": 1,
+      "box": 22,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 2,
+      "weight": 0.5,
+      "box": 15,
+      "pooled": 1,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 2,
+      "weight": 0,
+      "box": 24,
+      "pooled": 2,
+      "close": 0,
+      "settle": 1,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 2,
+      "weight": 1,
+      "box": 13,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 3,
+      "weight": 0.5,
+      "box": 8,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 3,
+      "weight": 0,
+      "box": 16,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 3,
+      "weight": 1,
+      "box": 6,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 4,
+      "weight": 0.5,
+      "box": 10,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 4,
+      "weight": 0,
+      "box": 26,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 4,
+      "weight": 1,
+      "box": 8,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 5,
+      "weight": 0.5,
+      "box": 1,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 5,
+      "weight": 0,
+      "box": 1,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 5,
+      "weight": 1,
+      "box": 1,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 6,
+      "weight": 0.5,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 6,
+      "weight": 0,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 6,
+      "weight": 1,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 7,
+      "weight": 0.5,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 7,
+      "weight": 0,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 7,
+      "weight": 1,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 8,
+      "weight": 0.5,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 8,
+      "weight": 0,
+      "box": 1,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 8,
+      "weight": 1,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 9,
+      "weight": 0.5,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 9,
+      "weight": 0,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 9,
+      "weight": 1,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 10,
+      "weight": 0.5,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 10,
+      "weight": 0,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 10,
+      "weight": 1,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 11,
+      "weight": 0.5,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 11,
+      "weight": 0,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 11,
+      "weight": 1,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 12,
+      "weight": 0.5,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 12,
+      "weight": 0,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 12,
+      "weight": 1,
+      "box": 0,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 13,
+      "weight": 0.5,
+      "box": 2,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 13,
+      "weight": 0,
+      "box": 2,
+      "pooled": 1,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 13,
+      "weight": 1,
+      "box": 2,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 14,
+      "weight": 0.5,
+      "box": 2,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 14,
+      "weight": 0,
+      "box": 2,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "all",
+      "rank": 14,
+      "weight": 1,
+      "box": 2,
+      "pooled": 0,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "lagged",
+      "rank": 10,
+      "weight": 0.5,
+      "box": 423,
+      "pooled": 19,
+      "close": 6,
+      "settle": 5,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "lagged",
+      "rank": 10,
+      "weight": 0,
+      "box": 247,
+      "pooled": 9,
+      "close": 0,
+      "settle": 0,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "lagged",
+      "rank": 10,
+      "weight": 1,
+      "box": 552,
+      "pooled": 5,
+      "close": 0,
+      "settle": 3,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "dated",
+      "rank": 10,
+      "weight": 0.5,
+      "box": 476,
+      "pooled": 44,
+      "close": 15,
+      "settle": 32,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "dated",
+      "rank": 10,
+      "weight": 0,
+      "box": 293,
+      "pooled": 33,
+      "close": 3,
+      "settle": 24,
+      "single": 0,
+      "failed": 0
+    },
+    {
+      "name": "dated",
+      "rank": 10,
+      "weight": 1,
+      "box": 620,
+      "pooled": 49,
+      "close": 14,
+      "settle": 38,
+      "single": 0,
+      "failed": 0
+    }
+  ],
+  "local_sha256": {
+    "distances.csv": "a44f48e08fb21f79513a17fd35ecbb129705c2990d5a06ea8368f36789ea2221"
+  }
+}

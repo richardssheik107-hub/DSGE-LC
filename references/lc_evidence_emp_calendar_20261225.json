@@ -1,0 +1,59 @@
+{
+  "source": "2559bb9936059620d1e9bcc1056a216dca94bffd",
+  "tables": {
+    "inputs": [
+      "投入A/inputs.csv",
+      "d9515dfa5f148de8d759fb9d57467408cd0b6571783992baf06a53395053187c",
+      "2020-01",
+      "2025-09"
+    ],
+    "routes": [
+      "工艺A/routes.csv",
+      "4b030343177eb80c63f25d7b5e68b0385564e28366aa998b9d20f2f8c96782df",
+      "2023-01",
+      "2026-06"
+    ],
+    "market": [
+      "市场A/monthly.csv",
+      "a53683a8bde2b5820801197501e9b7adc8e7efca90aefda1c3edd54e4c943d71",
+      "2024-05",
+      "2026-06"
+    ],
+    "clocks": [
+      "市场A/clocks.csv",
+      "603f98f1007435d605e2ccea97ad223abb92c166ed963b05f1e6e6e26abe1126",
+      "2024-05",
+      "2026-06"
+    ]
+  },
+  "ownership": "Authorised local inputs only. Never publish rows. Monthly means and futures quotation days stay separate.",
+  "vintage": "Preserve all 69 core, 42 route and 26 market months on a sparse 78-month union. No imputation. First 16 route levels set output weights; 22 market months = 21 changes; +4 follow-up changes already inspected. All retrospective.",
+  "route_focus": "Own-route decomposition into log relative output, log relative operating rates, residual survey denominator. Derive joint extrema over shared rate levels, month-level leave-one-out, and distinguish monthly versus year apart. Primary metric: covariance of relative operating component with relative growth divided by variance of relative growth. Report price covariance contributions descriptively across all available clocks.",
+  "rate_uncertainty_pp": 0.5,
+  "quote_day": 10,
+  "prior_clocks": 14,
+  "extended_clocks": 10,
+  "periods": {
+    "calibration": [
+      "2023-01",
+      "2024-04"
+    ],
+    "prior": [
+      "2024-05",
+      "2026-02"
+    ],
+    "extended": [
+      "2024-05",
+      "2026-06"
+    ],
+    "routes": [
+      "2023-01",
+      "2026-06"
+    ]
+  },
+  "notes": [
+    "The month 2024-06 has inconsistent vintages. No splicing.",
+    "The core and market clocks overlap but use different price/production definitions. No sum of sample sizes.",
+    "No adjustments of structural parameters against observed validation paths."
+  ]
+}

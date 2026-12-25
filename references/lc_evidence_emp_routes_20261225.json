@@ -1,0 +1,25 @@
+{
+  "study": "320",
+  "frequency": "monthly",
+  "provenance": "Retrospective. Report dates are not real-time release dates. Retain the original 33 observations unchanged, append the five other March report observations, then the four July report observations. Read quantity and utilization from the same report.",
+  "order": ["sc", "mica", "salt"],
+  "units": {"tonnes": "physical tonnes of lithium carbonate per calendar month", "rates": "percentage points"},
+  "versions": [
+    ["TH2310", "2023-01", "2023-01", "2023-10-11", 13, 14, "grades"],
+    ["TH2310B", "2023-02", "2023-09", "2023-10-23", 13, 14, "grades"],
+    ["TH2603", "2023-10", "2026-02", "2026-03-12", 14, 15, "total"],
+    ["th0723", "2026-03", "2026-06", "2026-07-23", 13, 14, "total"]
+  ],
+  "contrasts": {
+    "pre_joint": ["2023-01", "2024-04"],
+    "joint": ["2024-05", "2026-02"],
+    "review": ["2026-03", "2026-06"],
+    "core_overlap": ["2023-01", "2025-09"],
+    "through_feb": ["2023-01", "2026-02"],
+    "all": ["2023-01", "2026-06"]
+  },
+  "round_t": [0.5, 5.0],
+  "rate_half_pp": 0.5,
+  "rule": "Use ratios of summed primary output in the pre-joint calendar. Do not treat those shares as effective capacity or structural coefficients. Report Q/u separately conditional on survey definition. Never use responses, price or fit for weight selection.",
+  "limitations": "No recovery operating rate in these panels. No company-level input access, commissioning or survey-ownership identification. No predictive holdout. The three contrasts partition time only. Keep recycling separate and preserve all level differences."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "LC_EMP_INPUTS_NOTICE_20261225",
+  "design": "Follow-up after viewing section 303 releases and the section 322 delayed-ore screen. Register before splitting returns. These samples have already informed model design. No exogenous releases, no intraday ordering, no estimation.",
+  "date_span": ["2024-07", "2026-06"],
+  "n": 24,
+  "rank": 10,
+  "shifts": [8, 9, 10],
+  "clock": "Use actual posted dates of adjacent Mysteel plan levels from 303, earliest archived version there. Rank return from previous to current monthly quote. Only split dates with the release strictly between endpoints. Preserve ties and late posts as unsplit. Also restrict to previous plan strictly before previous rank date.",
+  "sides": ["spot", "close", "settle", "basis_close", "basis_settle"],
+  "fixing": "Nominal log prices without hindsight CPI. Use the same LC contract with delivery one month after the output month throughout each event. Basis change equals same-contract log return minus nominal spot return. Preserve settlement range flags. Quote labels do not certify the precise survey cutoff, when traders first knew the plan or the composition of each night session.",
+  "terms": ["pre", "cross", "post"],
+  "parts": "L is the last trading date strictly before publication. R is the first strictly after. Split the rank return into start through L, L through R, and R through end. A zero-length outer segment has return zero. Each part uses the same denominator, full-return SD times plan-growth SD. Sum equals the full correlation. Also inspect 3-session pre and post windows, excluding the L-R bridge and without restricting the three sessions to the monthly rank span. Require no intervening adjacent release and disclose overlap. The two sides can share endpoints with the bridge.",
+  "steps": 3,
+  "samples": ["prior", "both", "early", "late"],
+  "early_end": "2025-08",
+  "min_n": 5,
+  "sensitivity": "Plan growth is adjacent log change of announced physical tonnes. Alternate daily plan and output growth subtract month-length change. Recompute separately for each omitted source month, removing all changes using its levels without joining gaps. Preserve original information labels. Require five pairs for correlations.",
+  "inputs": "Same terminal month as the 322 price and input panel, so 2024-07 to 2025-09. Compare the route growth ratio and primary output against announcements and SC6 or cost proxy changes. Prior one and two calendar months end strictly before each posting. Include the month of the posting only as hindsight. Use nominal input quotes and nominal spot, respecting same-day currency conversion for SC6. Strip the corresponding spot change, then optionally the posted plan change from both target and proxy. For plan to production strip corresponding spot and SC6 changes. All these conditional comparisons use final vintages of upstream monthly series, never assume the posted date proves their availability or actual industry orders.",
+  "input_lags": [1, 2, 0],
+  "first_stage_signals": ["ore", "cost_sc", "cost_gap", "plan"],
+  "outcomes": ["primary", "rel"],
+  "permission": "Only aggregates and checksums may be published."
+}

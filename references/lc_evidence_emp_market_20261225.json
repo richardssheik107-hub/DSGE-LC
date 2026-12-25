@@ -1,0 +1,41 @@
+{
+  "section": 321,
+  "study": "Retrospective market measurement. Reopen sections 299 and 253 without refitting or reclassifying seen data as a holdout.",
+  "blocks": {
+    "prior": [
+      "2024-05",
+      "2026-02"
+    ],
+    "followup": [
+      "2026-03",
+      "2026-06"
+    ]
+  },
+  "clocks": {
+    "prior": 14,
+    "followup": 10
+  },
+  "primary": 10,
+  "futures": [
+    "close",
+    "settle"
+  ],
+  "quotes": "Same session SMM battery grade and next calendar month LC. Session rank from LC union. Nominal CNY/t. Log(F/P) is a spread, not a risk premium. Keep range flags and show diagnostics excluding rank 7.",
+  "stocks": "Original monthly plant reports in tonnes, as labelled by Mysteel. Never mix SMM figures. Two adjacent pages must both be dated strictly before the cutoff date. Page labels are not verified first releases.",
+  "timing": {
+    "di": "Reported month. Available ex post only.",
+    "lag_di": "Previous reporting month, ignoring the release time as a check.",
+    "open_di": "Latest calendar-month growth reported strictly before the first calendar day.",
+    "pre_day_di": "Latest calendar-month growth reported strictly before the quote date.",
+    "pre_day_change": "Change in latest reported stock between two successive quote cutoffs, possibly zero or spanning several reports."
+  },
+  "production": "Spodumene + mica + brine tonnes, excluding recycling. Ex-post observations.",
+  "quantities": "Natural log differences. CPI Jan 2020 = 1. First month anchors growth only. March 2026 differences use February. Lagged and as-of stocks may use adjacent reports back to January 2024 for dating.",
+  "controls": {
+    "simple": "Intercept only.",
+    "nominal": "Intercept and nominal same-rank spot growth, no CPI or monthly output.",
+    "expost": "Intercept, CPI-adjusted spot growth and primary output growth."
+  },
+  "checks": "Within prior sample only, remove one original month and every comparison involving it, no stitching. Also use 20 matched changes for a deliberately premature one-month lead, and first 16 changes for common SMM labels. Follow-up retains simple correlations of four changes only, never partialled or merged.",
+  "min_partial": 6
+}

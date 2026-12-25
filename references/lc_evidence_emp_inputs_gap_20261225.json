@@ -1,0 +1,13 @@
+{
+  "after": "Initial strict event extraction stopped at 2024-09-30 before calculating the cohort results. The primary spot workbook has one missing trading day in its eligible span. This date is L for the 2024-10 announcement.",
+  "response": "Keep the original event schedule. Retrieve the same labelled domestic battery-grade spot directly from the reviewed SMM workbook in the 69-month study on this one date only. Mark the source, report 346 common dates with 8 observed differences, never overwrite any other quote, and provide a separate common-source-only result omitting the entire 2024-10 event. No carry, interpolation or substitution from a futures price. Only the start of the bridge and the end of the pre segment are affected. Rank-to-rank totals are unchanged.",
+  "date": "2024-09-30",
+  "month": "2024-10",
+  "price_source": "SMM钴锂新能源价格!C on the workbook date in column B",
+  "common_start": "2024-05",
+  "common_end": "2025-09",
+  "tolerance": 0.000001,
+  "secondary_check": "A second source check stopped on the LC2411 2024-09-25 zero settlement in the three-session pre comparison. Preserve the event and valid close. Keep this settlement and basis comparison missing on both sides of the paired check. Do not move endpoints, impute or treat zero as a price. Rank splits do not use this date.",
+  "missing_settlement": ["LC2411", "2024-09-25"],
+  "post_audit": "Additional sensitivity after first review. Keep the original output/plan-level deletion and additionally omit any month as a source level of production, plan, cost or price in the lagged input comparisons, removing every affected pair. Also recompute the 10th-day rank and paired windows from one common source after removing the backup event (2024-10) and the positive but out-of-range daily settlement (2025-08-11) from every price side. Results remain retrospective."
+}

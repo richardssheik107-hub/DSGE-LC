@@ -1,0 +1,666 @@
+{
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_emp_routes_20261225.json": "02756ed29b023b9e3bf456c257c254b23a476a1a3379870732ae173013d1a453",
+    "references/lc_phase1_sources_20261216.csv": "ca0511a2659a3af9cdbc2218ae2a466f5dbe0d9d327e28e50e054d5caa7d43ee",
+    "references/lc_evidence_production_followup_20261225.json": "2efb9c4ee87903d4dd94e28038a8410d5381727947f6ca420b45a33bd0b42b81",
+    "docs/validation/lc_evidence_production_followup_20261225.json": "61d6a2b317525d2dfb9865d17976bd11e484c12a0f3e61098ce217d8778b9bcb",
+    "docs/validation/lc_evidence_equation_map_20261219.json": "b8786837bd46a4792ce1be8ae643c5169990531f70322e9df5939c1aee80c65e",
+    "docs/validation/lc_phase1_measurement_20261216.json": "60a40ff95d49f2091cc75aead63a728f7c862d1e9bb87c3ce07278c23a071c77",
+    "docs/validation/monthly_observations_20261210.json": "c08d567c0b068c7ce5bae52eccb9074d6d1495aea1aecd03a976005189d8a2bb",
+    "scripts/lc_evidence/emp_routes.py": "eb7f5888ff9d56e8a9ec074c6ac917ebeabebc405fc47936a8d10d81ed6e3eed"
+  },
+  "config": {
+    "study": "320",
+    "frequency": "monthly",
+    "provenance": "Retrospective. Report dates are not real-time release dates. Retain the original 33 observations unchanged, append the five other March report observations, then the four July report observations. Read quantity and utilization from the same report.",
+    "order": [
+      "sc",
+      "mica",
+      "salt"
+    ],
+    "units": {
+      "tonnes": "physical tonnes of lithium carbonate per calendar month",
+      "rates": "percentage points"
+    },
+    "versions": [
+      [
+        "TH2310",
+        "2023-01",
+        "2023-01",
+        "2023-10-11",
+        13,
+        14,
+        "grades"
+      ],
+      [
+        "TH2310B",
+        "2023-02",
+        "2023-09",
+        "2023-10-23",
+        13,
+        14,
+        "grades"
+      ],
+      [
+        "TH2603",
+        "2023-10",
+        "2026-02",
+        "2026-03-12",
+        14,
+        15,
+        "total"
+      ],
+      [
+        "th0723",
+        "2026-03",
+        "2026-06",
+        "2026-07-23",
+        13,
+        14,
+        "total"
+      ]
+    ],
+    "contrasts": {
+      "pre_joint": [
+        "2023-01",
+        "2024-04"
+      ],
+      "joint": [
+        "2024-05",
+        "2026-02"
+      ],
+      "review": [
+        "2026-03",
+        "2026-06"
+      ],
+      "core_overlap": [
+        "2023-01",
+        "2025-09"
+      ],
+      "through_feb": [
+        "2023-01",
+        "2026-02"
+      ],
+      "all": [
+        "2023-01",
+        "2026-06"
+      ]
+    },
+    "round_t": [
+      0.5,
+      5.0
+    ],
+    "rate_half_pp": 0.5,
+    "rule": "Use ratios of summed primary output in the pre-joint calendar. Do not treat those shares as effective capacity or structural coefficients. Report Q/u separately conditional on survey definition. Never use responses, price or fit for weight selection.",
+    "limitations": "No recovery operating rate in these panels. No company-level input access, commissioning or survey-ownership identification. No predictive holdout. The three contrasts partition time only. Keep recycling separate and preserve all level differences."
+  },
+  "sources": {
+    "TH2310": {
+      "report": "TH2310",
+      "report_date": "2023-10-11",
+      "q_page": 13,
+      "rate_page": 14,
+      "total_type": "grades",
+      "source_url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20231012142931_0258.pdf",
+      "sha256": "ca5cc2c187f67fad188a5e0d7467d9dfdf2106a088b37fa6f37d44c29d113b92"
+    },
+    "TH2310B": {
+      "report": "TH2310B",
+      "report_date": "2023-10-23",
+      "q_page": 13,
+      "rate_page": 14,
+      "total_type": "grades",
+      "source_url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20231023154809_9896.pdf",
+      "sha256": "ee898dab5898dc6aef16233fc7948d34c95d82233325e04c6313a0cf219a43ff"
+    },
+    "TH2603": {
+      "report": "TH2603",
+      "report_date": "2026-03-12",
+      "q_page": 14,
+      "rate_page": 15,
+      "total_type": "total",
+      "source_url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260313084030_8507.pdf",
+      "sha256": "37a4b064f8f347339537f6660580a3e2e1c8ba909b1009ffc05dd54da758246f"
+    },
+    "th0723": {
+      "report": "th0723",
+      "report_date": "2026-07-23",
+      "q_page": 13,
+      "rate_page": 14,
+      "total_type": "total",
+      "source_url": "https://www.thqh.com.cn/A_UpLoad/upload_file/20260724204351_8422.pdf",
+      "sha256": "70fc23a2810ea3ef34293bab8152c0b3d2d474d2563eeb2d8612d155f2002ffc"
+    }
+  },
+  "reconciliation": {
+    "coverage": [
+      "2023-01",
+      "2026-06",
+      42
+    ],
+    "units": {
+      "tonnes": "physical tonnes of lithium carbonate per calendar month",
+      "rates": "percentage points"
+    },
+    "picked": {
+      "TH2310": 1,
+      "TH2310B": 8,
+      "TH2603": 29,
+      "th0723": 4
+    },
+    "vintage_rows": 210,
+    "status": {
+      "selected": 42,
+      "other_pair": 127,
+      "incomplete": 39,
+      "not_closed": 2
+    },
+    "comparisons": 1016,
+    "discrepancies": {
+      "TH2310_2023-09": 6,
+      "TH2406_2023-10": 1
+    },
+    "missing": {
+      "sc_t": 0,
+      "mica_t": 0,
+      "salt_t": 0,
+      "recycle_t": 0,
+      "total_t": 0,
+      "sc_pct": 0,
+      "mica_pct": 0,
+      "salt_pct": 0,
+      "recycle_pct": 42
+    },
+    "imbalance": {
+      "2023-03": 1
+    },
+    "core": [
+      69,
+      33,
+      9
+    ],
+    "core_mismatch": {
+      "sc_t": [
+        "2024-06"
+      ],
+      "mica_t": [
+        "2024-06"
+      ],
+      "salt_t": [
+        "2024-06"
+      ],
+      "total_t": [
+        "2023-04",
+        "2024-06"
+      ]
+    },
+    "negative_core_remainder": [
+      "2021-09"
+    ]
+  },
+  "profiles": {
+    "pre_joint": {
+      "months": 16,
+      "changes": 15,
+      "opposite": 3,
+      "tied": 0,
+      "output": [
+        {
+          "route": "sc",
+          "weight": 0.4257172316658757,
+          "mean_month": 0.42370204938395734,
+          "omit_lo": 0.41922033515723295,
+          "omit_hi": 0.4309765617811656,
+          "printed_lo": 0.4256954939879817,
+          "printed_hi": 0.4257389700066516,
+          "wide_lo": 0.4254998847116171,
+          "wide_hi": 0.42593464490832256
+        },
+        {
+          "route": "mica",
+          "weight": 0.3363141353672924,
+          "mean_month": 0.33669642982807396,
+          "omit_lo": 0.3281658452100582,
+          "omit_hi": 0.33965283155285064,
+          "printed_lo": 0.33629376080381324,
+          "printed_hi": 0.33633451055208574,
+          "wide_lo": 0.336110417686953,
+          "wide_hi": 0.3365179151790565
+        },
+        {
+          "route": "salt",
+          "weight": 0.2379686329668319,
+          "mean_month": 0.2396015207879688,
+          "omit_lo": 0.23396509763383447,
+          "omit_hi": 0.24317500658359495,
+          "printed_lo": 0.23794975786117373,
+          "printed_hi": 0.23798750864807894,
+          "wide_lo": 0.23777990780740552,
+          "wide_hi": 0.23815741568514576
+        }
+      ],
+      "denominator": [
+        {
+          "route": "sc",
+          "weight": 0.39701499036196164,
+          "mean_month": 0.39326760490917634,
+          "omit_lo": 0.39452369693468814,
+          "omit_hi": 0.39906390206787956,
+          "printed_lo": 0.3918005081792536,
+          "printed_hi": 0.40223659461840117,
+          "wide_lo": 0.3916096681663748,
+          "wide_hi": 0.40242922668812314
+        },
+        {
+          "route": "mica",
+          "weight": 0.4143226398083929,
+          "mean_month": 0.41387059920610125,
+          "omit_lo": 0.41220927179601297,
+          "omit_hi": 0.41563258724340413,
+          "printed_lo": 0.40878259527431315,
+          "printed_hi": 0.4199103236003547,
+          "wide_lo": 0.4085810787752653,
+          "wide_hi": 0.42011354476062535
+        },
+        {
+          "route": "salt",
+          "weight": 0.18866236982964527,
+          "mean_month": 0.19286179588472244,
+          "omit_lo": 0.18660965897284654,
+          "omit_hi": 0.19110451149569999,
+          "printed_lo": 0.18556314887077954,
+          "printed_hi": 0.19178975528688072,
+          "wide_lo": 0.18541586509645233,
+          "wide_hi": 0.19194087548985234
+        }
+      ]
+    },
+    "joint": {
+      "months": 22,
+      "changes": 21,
+      "opposite": 9,
+      "tied": 0,
+      "output": [
+        {
+          "route": "sc",
+          "weight": 0.6108705098782347,
+          "mean_month": 0.6025535995590378,
+          "omit_lo": 0.6056851598276017,
+          "omit_hi": 0.615855638314885,
+          "printed_lo": 0.610858736363292,
+          "printed_hi": 0.6108822835652801,
+          "wide_lo": 0.6107527824728131,
+          "wide_hi": 0.6109882544939386
+        },
+        {
+          "route": "mica",
+          "weight": 0.20786351863688735,
+          "mean_month": 0.21305878954385654,
+          "omit_lo": 0.20426685533855365,
+          "omit_hi": 0.2117455382795216,
+          "printed_lo": 0.20785469061557954,
+          "printed_hi": 0.2078723467872413,
+          "wide_lo": 0.2077752442304217,
+          "wide_hi": 0.2079518059479732
+        },
+        {
+          "route": "salt",
+          "weight": 0.181265971484878,
+          "mean_month": 0.18438761089710584,
+          "omit_lo": 0.17929959140308793,
+          "omit_hi": 0.18351510361045942,
+          "printed_lo": 0.1812573378594679,
+          "printed_hi": 0.18127460523649266,
+          "wide_lo": 0.1811796409095258,
+          "wide_hi": 0.1813523146806865
+        }
+      ],
+      "denominator": [
+        {
+          "route": "sc",
+          "weight": 0.5439933929056513,
+          "mean_month": 0.5378338115327019,
+          "omit_lo": 0.5418104194354949,
+          "omit_hi": 0.5482227764218099,
+          "printed_lo": 0.5388698194753275,
+          "printed_hi": 0.5490850888286103,
+          "wide_lo": 0.5387574324998661,
+          "wide_hi": 0.5491970638504096
+        },
+        {
+          "route": "mica",
+          "weight": 0.29200746755387663,
+          "mean_month": 0.29749775886716784,
+          "omit_lo": 0.288224771642486,
+          "omit_hi": 0.2940823720138671,
+          "printed_lo": 0.28739826332752894,
+          "printed_hi": 0.2966868770645322,
+          "wide_lo": 0.2872962746182244,
+          "wide_hi": 0.29679084983010184
+        },
+        {
+          "route": "salt",
+          "weight": 0.16399913954047213,
+          "mean_month": 0.16466842960013017,
+          "omit_lo": 0.16352983562546905,
+          "omit_hi": 0.1645928095077663,
+          "printed_lo": 0.16138109266901612,
+          "printed_hi": 0.16664461143588635,
+          "wide_lo": 0.16130612189365998,
+          "wide_hi": 0.1667214734633219
+        }
+      ]
+    },
+    "review": {
+      "months": 4,
+      "changes": 3,
+      "opposite": 1,
+      "tied": 0,
+      "output": [
+        {
+          "route": "sc",
+          "weight": 0.6614905653213865,
+          "mean_month": 0.6615846586165323,
+          "omit_lo": 0.6588249044128697,
+          "omit_hi": 0.6636283545676335,
+          "printed_lo": 0.6614821545634253,
+          "printed_hi": 0.6614989761645022,
+          "wide_lo": 0.6614064615735058,
+          "wide_hi": 0.6615746775847012
+        },
+        {
+          "route": "mica",
+          "weight": 0.13989394687219206,
+          "mean_month": 0.1399923123683846,
+          "omit_lo": 0.13687743141936454,
+          "omit_hi": 0.14101073420622484,
+          "printed_lo": 0.1398881765282077,
+          "printed_hi": 0.139899717274598,
+          "wide_lo": 0.13983624606117362,
+          "wide_hi": 0.13995165352536923
+        },
+        {
+          "route": "salt",
+          "weight": 0.1986154878064214,
+          "mean_month": 0.19842302901508313,
+          "omit_lo": 0.1956153429113581,
+          "omit_hi": 0.20429766416776585,
+          "printed_lo": 0.19860942020365135,
+          "printed_hi": 0.19862155547062263,
+          "wide_lo": 0.19855481454296958,
+          "wide_hi": 0.19867616721299028
+        }
+      ],
+      "denominator": [
+        {
+          "route": "sc",
+          "weight": 0.5789665327234965,
+          "mean_month": 0.5789680090817593,
+          "omit_lo": 0.5780297910413239,
+          "omit_hi": 0.579518023172426,
+          "printed_lo": 0.5743893972198535,
+          "printed_hi": 0.5835022861822258,
+          "wide_lo": 0.5743020731677131,
+          "wide_hi": 0.5835890247932926
+        },
+        {
+          "route": "mica",
+          "weight": 0.2547898971427628,
+          "mean_month": 0.2548175248955749,
+          "omit_lo": 0.2539211352859611,
+          "omit_hi": 0.25629746452760604,
+          "printed_lo": 0.250694846317049,
+          "printed_hi": 0.2589608553399444,
+          "wide_lo": 0.25061393047116537,
+          "wide_hi": 0.25904351536629083
+        },
+        {
+          "route": "salt",
+          "weight": 0.16624357013374083,
+          "mean_month": 0.16621446602266576,
+          "omit_lo": 0.1646407501999839,
+          "omit_hi": 0.16714785440990862,
+          "printed_lo": 0.1640005700311699,
+          "printed_hi": 0.16850170441801834,
+          "wide_lo": 0.16394870846894444,
+          "wide_hi": 0.16855459564695904
+        }
+      ]
+    },
+    "core_overlap": {
+      "months": 33,
+      "changes": 32,
+      "opposite": 12,
+      "tied": 0,
+      "output": [
+        {
+          "route": "sc",
+          "weight": 0.5330306984060025,
+          "mean_month": 0.504599327319484,
+          "omit_lo": 0.5241420751220605,
+          "omit_hi": 0.5370994763931511,
+          "printed_lo": 0.5330149601784682,
+          "printed_hi": 0.5330464369566834,
+          "wide_lo": 0.5328733306706185,
+          "wide_hi": 0.533188098456055
+        },
+        {
+          "route": "mica",
+          "weight": 0.2648061836080629,
+          "mean_month": 0.2824378205077907,
+          "omit_lo": 0.26087127482131195,
+          "omit_hi": 0.2710045708428273,
+          "printed_lo": 0.2647931989969099,
+          "printed_hi": 0.26481916848582365,
+          "wide_lo": 0.26467634949252883,
+          "wide_hi": 0.26493604438437585
+        },
+        {
+          "route": "salt",
+          "weight": 0.2021631179859347,
+          "mean_month": 0.2129628521727253,
+          "omit_lo": 0.20013369707426235,
+          "omit_hi": 0.20532712731001193,
+          "printed_lo": 0.20215077647398463,
+          "printed_hi": 0.20217545975128803,
+          "wide_lo": 0.20203971426829465,
+          "wide_hi": 0.202286547043904
+        }
+      ],
+      "denominator": [
+        {
+          "route": "sc",
+          "weight": 0.4855475185979257,
+          "mean_month": 0.4619053698035255,
+          "omit_lo": 0.48156992203709054,
+          "omit_hi": 0.4878733961361403,
+          "printed_lo": 0.48031444801634166,
+          "printed_hi": 0.49076521789542876,
+          "wide_lo": 0.480170535350181,
+          "wide_hi": 0.49090933946517534
+        },
+        {
+          "route": "mica",
+          "weight": 0.341360517588414,
+          "mean_month": 0.3592718836314824,
+          "omit_lo": 0.3387762957579174,
+          "omit_hi": 0.3445104322007834,
+          "printed_lo": 0.3363653930857123,
+          "printed_hi": 0.34641565560842347,
+          "wide_lo": 0.33622766304820517,
+          "wide_hi": 0.3465554337060788
+        },
+        {
+          "route": "salt",
+          "weight": 0.17309196381366035,
+          "mean_month": 0.17882274656499217,
+          "omit_lo": 0.17213895306901883,
+          "omit_hi": 0.17405437042577657,
+          "printed_lo": 0.17029554593677126,
+          "printed_hi": 0.1759168625821503,
+          "wide_lo": 0.1701933936190398,
+          "wide_hi": 0.17602163863643178
+        }
+      ]
+    },
+    "through_feb": {
+      "months": 38,
+      "changes": 37,
+      "opposite": 12,
+      "tied": 0,
+      "output": [
+        {
+          "route": "sc",
+          "weight": 0.5630075522843825,
+          "mean_month": 0.5272476836958458,
+          "omit_lo": 0.5572664105255439,
+          "omit_hi": 0.5667496949750238,
+          "printed_lo": 0.562992921246901,
+          "printed_hi": 0.5630221835957862,
+          "wide_lo": 0.5628612542347999,
+          "wide_hi": 0.5631538777261894
+        },
+        {
+          "route": "mica",
+          "weight": 0.241068582467408,
+          "mean_month": 0.2651167433477375,
+          "omit_lo": 0.23760372535975632,
+          "omit_hi": 0.24541376203641174,
+          "printed_lo": 0.24105696504372984,
+          "printed_hi": 0.24108020010858758,
+          "wide_lo": 0.2409524180171801,
+          "wide_hi": 0.24118476866777333
+        },
+        {
+          "route": "salt",
+          "weight": 0.19592386524820948,
+          "mean_month": 0.20763557295641655,
+          "omit_lo": 0.19421035864169195,
+          "omit_hi": 0.19815377552750918,
+          "printed_lo": 0.19591267041625118,
+          "printed_hi": 0.19593506028975738,
+          "wide_lo": 0.19581192635918787,
+          "wide_hi": 0.19603582509619236
+        }
+      ],
+      "denominator": [
+        {
+          "route": "sc",
+          "weight": 0.5033446660346494,
+          "mean_month": 0.47696382979648067,
+          "omit_lo": 0.5001017885063005,
+          "omit_hi": 0.5054785882396043,
+          "printed_lo": 0.4981223265981496,
+          "printed_hi": 0.5085448035968533,
+          "wide_lo": 0.49798630357796875,
+          "wide_hi": 0.5086808298059292
+        },
+        {
+          "route": "mica",
+          "weight": 0.32583526771434884,
+          "mean_month": 0.3464968495361925,
+          "omit_lo": 0.3234453933637326,
+          "omit_hi": 0.3287260520620266,
+          "printed_lo": 0.32091807995021526,
+          "printed_hi": 0.33081836299652806,
+          "wide_lo": 0.3207897227151211,
+          "wide_hi": 0.33094880426913853
+        },
+        {
+          "route": "salt",
+          "weight": 0.1708200662510017,
+          "mean_month": 0.1765393206673269,
+          "omit_lo": 0.17002469728342837,
+          "omit_hi": 0.1715010211260865,
+          "printed_lo": 0.1680719101705567,
+          "printed_hi": 0.17359589827936678,
+          "wide_lo": 0.1679773925947713,
+          "wide_hi": 0.17369282132163968
+        }
+      ]
+    },
+    "all": {
+      "months": 42,
+      "changes": 41,
+      "opposite": 13,
+      "tied": 0,
+      "output": [
+        {
+          "route": "sc",
+          "weight": 0.5790538773887517,
+          "mean_month": 0.5400416813073398,
+          "omit_lo": 0.5748237334734142,
+          "omit_hi": 0.5824164233478878,
+          "printed_lo": 0.5790402021095973,
+          "printed_hi": 0.5790675529047777,
+          "wide_lo": 0.5789171352554132,
+          "wide_hi": 0.5791906432092492
+        },
+        {
+          "route": "mica",
+          "weight": 0.22458369796791655,
+          "mean_month": 0.2532001308735134,
+          "omit_lo": 0.22148094163146234,
+          "omit_hi": 0.2284061605940942,
+          "printed_lo": 0.22457309255149757,
+          "printed_hi": 0.22459430356803356,
+          "wide_lo": 0.22447765206935058,
+          "wide_hi": 0.22468976223628553
+        },
+        {
+          "route": "salt",
+          "weight": 0.1963624246433317,
+          "mean_month": 0.20675818781914673,
+          "omit_lo": 0.1949390780052757,
+          "omit_hi": 0.19823150330740924,
+          "printed_lo": 0.19635206363516017,
+          "printed_hi": 0.19637278583096782,
+          "wide_lo": 0.19625882263675395,
+          "wide_hi": 0.1964660445963692
+        }
+      ],
+      "denominator": [
+        {
+          "route": "sc",
+          "weight": 0.5139143223430985,
+          "mean_month": 0.48667851353793584,
+          "omit_lo": 0.5114714768887364,
+          "omit_hi": 0.5159223173802745,
+          "printed_lo": 0.508775327900755,
+          "printed_hi": 0.5190278792745086,
+          "wide_lo": 0.508645797019347,
+          "wide_hi": 0.5191572959161174
+        },
+        {
+          "route": "mica",
+          "weight": 0.3159052675420731,
+          "mean_month": 0.33776548528470507,
+          "omit_lo": 0.3136785399375567,
+          "omit_hi": 0.31832355932002343,
+          "printed_lo": 0.3111031983324137,
+          "printed_hi": 0.3207750741191359,
+          "wide_lo": 0.3109818257028792,
+          "wide_hi": 0.3208984958437412
+        },
+        {
+          "route": "salt",
+          "weight": 0.17018041011482848,
+          "mean_month": 0.17555600117735917,
+          "omit_lo": 0.1694898944712364,
+          "omit_hi": 0.17074243363800456,
+          "printed_lo": 0.16750321435210241,
+          "printed_hi": 0.17288346439808552,
+          "wide_lo": 0.16741467333360027,
+          "wide_hi": 0.17297420737792116
+        }
+      ]
+    }
+  },
+  "local_sha256": {
+    "routes.csv": "4b030343177eb80c63f25d7b5e68b0385564e28366aa998b9d20f2f8c96782df",
+    "editions.csv": "09231308de10b608d7019bad48323cd140c63a2775f07e58a08b3e1863fa89c2",
+    "core_check.csv": "dfe52e28ffd8e26731c697f43447c3102324ce10b0b26ee523670261db4c256f",
+    "weights.csv": "6294223f5723e5be973f68bfac6df3d12d62cd55c47db5484dfa7f00fac1c55b"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "section": 321,
+  "posthoc": "After the replay showed differences between calendar and observable inventory changes. Keep prior data only. Fixed model windows, no new parameter or sampling rule.",
+  "comparisons": {
+    "all": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "lagged": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "dated": [
+      2,
+      3,
+      4
+    ]
+  },
+  "rank": "Day 10 only for three and four components. All 14 trading ranks for the five-component check. No mixing across ranks.",
+  "rows": "One observation vector for the full history and one per omitted original month, for each quotation type. All components use the same omitted level. Changes requiring that level are excluded per component. A release date is never replaced after an omission.",
+  "test": "Within the componentwise box, minimize max absolute discrepancy from one convex combination over both quotations (46 vectors). For each pooled hit then test close only and settlement only (23 vectors each); also retain distance to nearest observed vector. Convexification is a descriptive relaxation, not a significance test or fit.",
+  "tolerance": 1e-8,
+  "solver_tolerance": 1e-10
+}

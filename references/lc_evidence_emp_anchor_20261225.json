@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "ancestor": "2559bb9936059620d1e9bcc1056a216dca94bffd",
+  "calibration": "2023-01/2024-04, sum primary tonnes per route / pooled primary tonnes; exclude recycling. Conditional on equal reference utilization and yields. No capacity inference.",
+  "primary": [
+    "sc",
+    "mica",
+    "salt"
+  ],
+  "shares": [
+    0.4257172316658757,
+    0.3363141353672924,
+    0.2379686329668319
+  ],
+  "source_sha256": "083b2d3f33e381567cda2468a9d975d6c7cfeddceab8ac841f8cd4bcf2f3497d",
+  "variants": {
+    "mix": [
+      1,
+      1,
+      1
+    ],
+    "rock": [
+      1,
+      1,
+      0
+    ]
+  },
+  "rule": "6th degree plus the fixed 6144-state correction from 293. Adjust own material cost exposure only after reweighting; preserve aggregate own cost derivative. Dedicated toll unchanged.",
+  "benchmark": "293 expanded s4 separate",
+  "orders": 6,
+  "tests": {
+    "seed": 202612251439,
+    "paths": 16,
+    "months": 120,
+    "starts": [
+      20,
+      42,
+      64,
+      86
+    ],
+    "raw": 1e-8,
+    "settlement": 1e-12,
+    "margin": 0,
+    "history": "2024-05 to 2026-02 levels, plus four already-inspected changes separately. Descriptive historical diagnosis only. No forecast claims.",
+    "targets": [
+      "opposite movements",
+      "relative volatility",
+      "price-output",
+      "price-inventory",
+      "partial inventory-basis | price,output",
+      "lagged inventory-output",
+      "standard deviations"
+    ],
+    "inventory": [
+      0,
+      0.5,
+      1
+    ],
+    "primary": 0.5
+  }
+}

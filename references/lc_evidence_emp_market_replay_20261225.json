@@ -1,0 +1,21 @@
+{
+  "section": 321,
+  "scope": "Measurement-only replay after examining real timing profiles. No altered policy, expectation, shock, survey weights, or numerical gate. Monthly model prices and output remain the same across quotation ranks. This does not equip the model with a public information process.",
+  "history": "Only the prior 21 changes. Reuse every section 299 policy and its original 352 windows; include inherited history before each window, never wrap or fill. Keep flagged inputs. No reclassification of the four seen later changes.",
+  "ranks": 14,
+  "primary": 10,
+  "views": [
+    "di",
+    "lag_di",
+    "open_di",
+    "pre_day_di",
+    "pre_day_change"
+  ],
+  "weights": [
+    0.5,
+    0,
+    1
+  ],
+  "result": "For each rank, compare each model residual correlation conditional on same-period real spot and primary output growth against the interval covering close and settlement, full and all 22 leave-month-out measurements at that rank. The box permits different observations for different components; a hit is not joint fit. Retain same path and date labels. Report results by rank, policy and inventory weight, including failures. No independence, significance or information interpretation.",
+  "source": "Use integer offsets of physical stock months derived only from publication dates, not values. The first two stock dates before a window are available in all histories. A rank is a measurement mask only."
+}

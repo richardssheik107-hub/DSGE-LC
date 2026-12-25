@@ -1,0 +1,92 @@
+{
+  "plan": {
+    "source": "2559bb9936059620d1e9bcc1056a216dca94bffd",
+    "tables": {
+      "inputs": [
+        "投入A/inputs.csv",
+        "d9515dfa5f148de8d759fb9d57467408cd0b6571783992baf06a53395053187c",
+        "2020-01",
+        "2025-09"
+      ],
+      "routes": [
+        "工艺A/routes.csv",
+        "4b030343177eb80c63f25d7b5e68b0385564e28366aa998b9d20f2f8c96782df",
+        "2023-01",
+        "2026-06"
+      ],
+      "market": [
+        "市场A/monthly.csv",
+        "a53683a8bde2b5820801197501e9b7adc8e7efca90aefda1c3edd54e4c943d71",
+        "2024-05",
+        "2026-06"
+      ],
+      "clocks": [
+        "市场A/clocks.csv",
+        "603f98f1007435d605e2ccea97ad223abb92c166ed963b05f1e6e6e26abe1126",
+        "2024-05",
+        "2026-06"
+      ]
+    },
+    "ownership": "Authorised local inputs only. Never publish rows. Monthly means and futures quotation days stay separate.",
+    "vintage": "Preserve all 69 core, 42 route and 26 market months on a sparse 78-month union. No imputation. First 16 route levels set output weights; 22 market months = 21 changes; +4 follow-up changes already inspected. All retrospective.",
+    "route_focus": "Own-route decomposition into log relative output, log relative operating rates, residual survey denominator. Derive joint extrema over shared rate levels, month-level leave-one-out, and distinguish monthly versus year apart. Primary metric: covariance of relative operating component with relative growth divided by variance of relative growth. Report price covariance contributions descriptively across all available clocks.",
+    "rate_uncertainty_pp": 0.5,
+    "quote_day": 10,
+    "prior_clocks": 14,
+    "extended_clocks": 10,
+    "periods": {
+      "calibration": [
+        "2023-01",
+        "2024-04"
+      ],
+      "prior": [
+        "2024-05",
+        "2026-02"
+      ],
+      "extended": [
+        "2024-05",
+        "2026-06"
+      ],
+      "routes": [
+        "2023-01",
+        "2026-06"
+      ]
+    },
+    "notes": [
+      "The month 2024-06 has inconsistent vintages. No splicing.",
+      "The core and market clocks overlap but use different price/production definitions. No sum of sample sizes.",
+      "No adjustments of structural parameters against observed validation paths."
+    ]
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_emp_calendar_20261225.json": "b3ebb55b35f5b06686dcfe8eab046a1ccfe300da5f12433db0ef83e528819247",
+    "references/lc_evidence_emp_anchor_20261225.json": "b76e529e6023d160da5b0ad8d25fdb02205df857f7a29f35a5a3a2d5393382cd",
+    "scripts/lc_evidence/emp_calendar.py": "1ffc849ace4c6a2cfed0bbb686372362a38f1a52377747f54135931181e2f540"
+  },
+  "observed": {
+    "inputs": 69,
+    "routes": 42,
+    "market": 26,
+    "cost": 35
+  },
+  "union": 78,
+  "joint": 17,
+  "joint_pairs": 16,
+  "aligned": 16,
+  "aligned_pairs": 14,
+  "different_route_tonnes": [
+    "2024-06"
+  ],
+  "origin": "083b2d3f33e381567cda2468a9d975d6c7cfeddceab8ac841f8cd4bcf2f3497d",
+  "shares": [
+    0.4257172316658757,
+    0.3363141353672924,
+    0.2379686329668319
+  ],
+  "quote_records": 348,
+  "provenance": "Historical vintages. Same month is not same release.",
+  "local_sha256": {
+    "calendar.csv": "a6ed3153eaa54087fac39fbb2acb5ae5afe0a54d30d5b1a3bae10e3657289cb5"
+  }
+}

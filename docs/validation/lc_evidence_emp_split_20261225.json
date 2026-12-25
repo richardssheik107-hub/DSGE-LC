@@ -1,0 +1,355 @@
+{
+  "plan": {
+    "source": "2559bb9936059620d1e9bcc1056a216dca94bffd",
+    "tables": {
+      "inputs": [
+        "投入A/inputs.csv",
+        "d9515dfa5f148de8d759fb9d57467408cd0b6571783992baf06a53395053187c",
+        "2020-01",
+        "2025-09"
+      ],
+      "routes": [
+        "工艺A/routes.csv",
+        "4b030343177eb80c63f25d7b5e68b0385564e28366aa998b9d20f2f8c96782df",
+        "2023-01",
+        "2026-06"
+      ],
+      "market": [
+        "市场A/monthly.csv",
+        "a53683a8bde2b5820801197501e9b7adc8e7efca90aefda1c3edd54e4c943d71",
+        "2024-05",
+        "2026-06"
+      ],
+      "clocks": [
+        "市场A/clocks.csv",
+        "603f98f1007435d605e2ccea97ad223abb92c166ed963b05f1e6e6e26abe1126",
+        "2024-05",
+        "2026-06"
+      ]
+    },
+    "ownership": "Authorised local inputs only. Never publish rows. Monthly means and futures quotation days stay separate.",
+    "vintage": "Preserve all 69 core, 42 route and 26 market months on a sparse 78-month union. No imputation. First 16 route levels set output weights; 22 market months = 21 changes; +4 follow-up changes already inspected. All retrospective.",
+    "route_focus": "Own-route decomposition into log relative output, log relative operating rates, residual survey denominator. Derive joint extrema over shared rate levels, month-level leave-one-out, and distinguish monthly versus year apart. Primary metric: covariance of relative operating component with relative growth divided by variance of relative growth. Report price covariance contributions descriptively across all available clocks.",
+    "rate_uncertainty_pp": 0.5,
+    "quote_day": 10,
+    "prior_clocks": 14,
+    "extended_clocks": 10,
+    "periods": {
+      "calibration": [
+        "2023-01",
+        "2024-04"
+      ],
+      "prior": [
+        "2024-05",
+        "2026-02"
+      ],
+      "extended": [
+        "2024-05",
+        "2026-06"
+      ],
+      "routes": [
+        "2023-01",
+        "2026-06"
+      ]
+    },
+    "notes": [
+      "The month 2024-06 has inconsistent vintages. No splicing.",
+      "The core and market clocks overlap but use different price/production definitions. No sum of sample sizes.",
+      "No adjustments of structural parameters against observed validation paths."
+    ]
+  },
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_emp_calendar_20261225.json": "b3ebb55b35f5b06686dcfe8eab046a1ccfe300da5f12433db0ef83e528819247",
+    "references/lc_evidence_emp_anchor_20261225.json": "b76e529e6023d160da5b0ad8d25fdb02205df857f7a29f35a5a3a2d5393382cd",
+    "scripts/lc_evidence/emp_calendar.py": "1ffc849ace4c6a2cfed0bbb686372362a38f1a52377747f54135931181e2f540",
+    "docs/validation/lc_evidence_emp_calendar_20261225.json": "2bec3c6e9e6c2b0897ba2072883780811355e04d12cfc91477b2ae5e65e552c7",
+    "scripts/lc_evidence/emp_split.py": "ac63c1296b14fa634cc28dd1e27c8e2c051888aebf53a2a1c97656dd87bdb3a0"
+  },
+  "windows": {
+    "calibration": {
+      "months": 16,
+      "signs": {
+        "fixed_min": 3,
+        "witness": "5/8",
+        "breaks": 9,
+        "moving_min": 2,
+        "mica": 3,
+        "salt": 4
+      },
+      "quantity1": {
+        "n": 15,
+        "total": 0.9999999999999998,
+        "rate": 0.9537689114629959,
+        "rate_lo": 0.7841958482859326,
+        "rate_hi": 1.1236120151998712,
+        "residual": 0.04623108853700386,
+        "residual_lo": -0.12361201519987142,
+        "residual_hi": 0.2158041517140672
+      },
+      "quantity_range1": {
+        "comparisons": 17,
+        "min_n": 13,
+        "total": [
+          0.9999999999999997,
+          1.0000000000000007
+        ],
+        "rate": [
+          0.6521783781391566,
+          1.2293921605181595
+        ],
+        "residual": [
+          -0.22939216051815925,
+          0.3478216218608432
+        ]
+      }
+    },
+    "prior": {
+      "months": 22,
+      "signs": {
+        "fixed_min": 5,
+        "witness": "1",
+        "breaks": 7,
+        "moving_min": 4,
+        "mica": 5,
+        "salt": 8
+      },
+      "quantity1": {
+        "n": 21,
+        "total": 0.9999999999999993,
+        "rate": 1.0395963903191243,
+        "rate_lo": 0.8863206100503855,
+        "rate_hi": 1.1931072653094226,
+        "residual": -0.039596390319124986,
+        "residual_lo": -0.19310726530942324,
+        "residual_hi": 0.1136793899496138
+      },
+      "price101": {
+        "n": 21,
+        "total": 0.17377271403208103,
+        "rate": 0.239740066185398,
+        "rate_lo": 0.11234153455962537,
+        "rate_hi": 0.3671693331452853,
+        "residual": -0.06596735215331698,
+        "residual_lo": -0.1933966191132043,
+        "residual_hi": 0.06143117947245566
+      },
+      "quantity_range1": {
+        "comparisons": 23,
+        "min_n": 19,
+        "total": [
+          0.9999999999999993,
+          1.0000000000000002
+        ],
+        "rate": [
+          0.8132432045375924,
+          1.2316892235592065
+        ],
+        "residual": [
+          -0.23168922355920685,
+          0.18675679546240764
+        ]
+      },
+      "price_range1": {
+        "comparisons": 322,
+        "min_n": 19,
+        "total": [
+          -0.1219669299515242,
+          0.471181103495691
+        ],
+        "rate": [
+          -0.16799350476222777,
+          0.714572844797755
+        ],
+        "residual": [
+          -0.31810228748379965,
+          0.12806653843218652
+        ]
+      },
+      "quantity12": {
+        "n": 10,
+        "total": 0.9999999999999992,
+        "rate": 1.1615817923806615,
+        "rate_lo": 1.002418534735807,
+        "rate_hi": 1.320961860429209,
+        "residual": -0.16158179238066228,
+        "residual_lo": -0.3209618604292098,
+        "residual_hi": -0.0024185347358077758
+      },
+      "quantity_range12": {
+        "comparisons": 23,
+        "min_n": 9,
+        "total": [
+          0.9999999999999992,
+          1.0000000000000002
+        ],
+        "rate": [
+          0.8489031284750402,
+          1.4306826850169065
+        ],
+        "residual": [
+          -0.4306826850169069,
+          0.15109687152495954
+        ]
+      }
+    },
+    "extended": {
+      "months": 26,
+      "signs": {
+        "fixed_min": 5,
+        "witness": "1",
+        "breaks": 9,
+        "moving_min": 4,
+        "mica": 5,
+        "salt": 8
+      },
+      "quantity1": {
+        "n": 25,
+        "total": 1.0000000000000002,
+        "rate": 1.0319208268256794,
+        "rate_lo": 0.8775278896384292,
+        "rate_hi": 1.1865463561092089,
+        "residual": -0.031920826825679205,
+        "residual_lo": -0.18654635610920867,
+        "residual_hi": 0.12247211036157102
+      },
+      "price101": {
+        "n": 25,
+        "total": 0.14883241009357454,
+        "rate": 0.2098789254761027,
+        "rate_lo": 0.06334654702989995,
+        "rate_hi": 0.3564300331364281,
+        "residual": -0.06104651538252817,
+        "residual_lo": -0.2075976230428536,
+        "residual_hi": 0.08548586306367459
+      },
+      "quantity_range1": {
+        "comparisons": 27,
+        "min_n": 23,
+        "total": [
+          0.9999999999999997,
+          1.0000000000000004
+        ],
+        "rate": [
+          0.8050752826784626,
+          1.237374094628702
+        ],
+        "residual": [
+          -0.2373740946287023,
+          0.19492471732153704
+        ]
+      },
+      "price_range1": {
+        "comparisons": 270,
+        "min_n": 23,
+        "total": [
+          -0.07469568834588342,
+          0.32272747002062724
+        ],
+        "rate": [
+          -0.17434961793746118,
+          0.6240267408821325
+        ],
+        "residual": [
+          -0.3284542568080366,
+          0.1592800516969618
+        ]
+      },
+      "quantity12": {
+        "n": 14,
+        "total": 0.9999999999999998,
+        "rate": 1.2572941905750348,
+        "rate_lo": 1.0668852748672644,
+        "rate_hi": 1.4479502434513067,
+        "residual": -0.257294190575035,
+        "residual_lo": -0.44795024345130696,
+        "residual_hi": -0.06688527486726459
+      },
+      "quantity_range12": {
+        "comparisons": 27,
+        "min_n": 12,
+        "total": [
+          0.9999999999999993,
+          1.0000000000000007
+        ],
+        "rate": [
+          0.8740645901852878,
+          1.6241365106034211
+        ],
+        "residual": [
+          -0.6241365106034205,
+          0.12593540981471174
+        ]
+      }
+    },
+    "routes": {
+      "months": 42,
+      "signs": {
+        "fixed_min": 8,
+        "witness": "1",
+        "breaks": 14,
+        "moving_min": 6,
+        "mica": 8,
+        "salt": 12
+      },
+      "quantity1": {
+        "n": 41,
+        "total": 1.0000000000000007,
+        "rate": 1.00233223329001,
+        "rate_lo": 0.8426324610173405,
+        "rate_hi": 1.1622777040596952,
+        "residual": -0.0023322332900093112,
+        "residual_lo": -0.16227770405969455,
+        "residual_hi": 0.1573675389826602
+      },
+      "quantity_range1": {
+        "comparisons": 43,
+        "min_n": 39,
+        "total": [
+          0.9999999999999997,
+          1.0000000000000007
+        ],
+        "rate": [
+          0.8028584052910791,
+          1.191390436631711
+        ],
+        "residual": [
+          -0.19139043663171096,
+          0.1971415947089209
+        ]
+      },
+      "quantity12": {
+        "n": 30,
+        "total": 0.9999999999999996,
+        "rate": 0.8078596426327538,
+        "rate_lo": 0.6599658621815812,
+        "rate_hi": 0.9559460076367257,
+        "residual": 0.19214035736724577,
+        "residual_lo": 0.0440539923632739,
+        "residual_hi": 0.3400341378184184
+      },
+      "quantity_range12": {
+        "comparisons": 43,
+        "min_n": 28,
+        "total": [
+          0.9999999999999987,
+          1.0000000000000009
+        ],
+        "rate": [
+          0.5794850643789901,
+          1.0269869890050882
+        ],
+        "residual": [
+          -0.026986989005088446,
+          0.4205149356210104
+        ]
+      }
+    }
+  },
+  "n_cuts": 795,
+  "n_edges": 156,
+  "local_sha256": {
+    "cuts.csv": "c41c36455e803f691ff6c182a9194b54b34a2d39f751ef8db929070eed25d8ef",
+    "edges.csv": "21f14390b282f495f00ec609d744ca25705ca7856b22134a1edf7262e0d918f5"
+  }
+}

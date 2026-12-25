@@ -1,0 +1,39 @@
+{
+  "id": "LC_EMP_INPUTS_20261225",
+  "design": "Retrospective measurement diagnostics on already studied histories. Freeze before computing these new comparisons. No parameter fitting to market targets, structural shock recovery or policy selection.",
+  "core": ["2020-01", "2025-09"],
+  "cost": ["2022-11", "2025-09"],
+  "input": "Replay workbook-verified core, installation vintages, LFP cathode production, vendor purchased-ore cost series and the two ore quotes. Match SC6 quotes only to same-day CFETS central parities. Report missing matches without interpolation. Use monthly CFETS and FRED products as alternatives.",
+  "transformation": "Adjacent calendar log changes. CPI deflate prices and costs only. Primary output includes spodumene, mica and brine. Relative output is spodumene divided by mica plus brine, and separately by mica. Relative cost refers only to purchased spodumene versus purchased mica cost proxies.",
+  "views": ["main", "per_day", "nominal", "last", "cfets_mean_product", "fred_mean_product"],
+  "view_rule": "Vary one convention at a time. Per-day divides monthly output, LFP cathode and battery installation flows by calendar days. Last replaces both vendor cost averages with each last quote. Nominal turns off CPI. No month dummy is inferred as an economic shock.",
+  "targets": ["p", "q", "rel", "sc_mica"],
+  "signals": {
+    "core": ["lfp", "install", "ore"],
+    "cost": ["lfp", "install", "cost_sc", "cost_mica", "cost_gap"]
+  },
+  "labels": {
+    "p": "battery-grade spot price",
+    "q": "primary output",
+    "rel": "spodumene output / (mica + brine output)",
+    "sc_mica": "spodumene output / mica output",
+    "lfp": "LFP cathode tonnes",
+    "install": "power battery installations in GWh",
+    "ore": "SC6 CIF quote in CNY per tonne of concentrate",
+    "cost_sc": "provider purchased spodumene route cost",
+    "cost_mica": "provider purchased mica route cost",
+    "cost_gap": "ratio of provider spodumene to mica costs",
+    "mica": "Li2O 2.0%-2.5% mica quote"
+  },
+  "common_lags": [2, 1, 0, -1],
+  "timing": "Pair growth of y(t) and x(t-lag) using identical y dates for all four lags. Lag -1 is an ex-post comparison. Also report full contemporaneous history, both chronological halves and each one-level deletion with all incident differences removed, no bridging. Controls at signal date. Demean only for raw correlation, project both sides for partial correlation.",
+  "controls": "Core includes SC6 unless it is the signal. Cost adds mica ore. Include spot for all quantities only. To describe vendor cost variance, show the fit of current spot, current ores and their combination separately, then on matched dates compare current and prior joint quotes and both sets together.",
+  "scores": {
+    "core": ["2023-01", "2025-09"],
+    "cost": ["2024-09", "2025-09"]
+  },
+  "delays": [1, 2],
+  "replay": "At each target t use final-vintage values through t-delay only, train on all possible earlier rows (y[i], predictors[i-delay]) with i <= t-delay. Fit intercept, delayed target and delayed controls, adding only one signal. Also retain a no-change comparator. Hold the common core control set fixed (include SC6 for LFP and installation, omit SC6 for its own incremental comparison). These are historical ordering checks, not first-release forecasts.",
+  "screen": "Per target and signal require lower MAE and RMSE than conditional baseline at both delays and after leaving out any single scored month at each delay (scores only, no refits). Screen main and each alternative separately, report sensitivity, never select an offset or transform by best fit. No statistical significance or identification implied.",
+  "private": "No raw values, fitted values, dated errors or dated growth series leave the local archive. Aggregate statistics and hashes only."
+}
