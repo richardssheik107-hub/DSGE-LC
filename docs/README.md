@@ -2,10 +2,15 @@
 
 [返回项目首页](../README.md) · [实验取舍](314_lc_sc_decision.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
+[数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
+
 ## 按研究问题阅读
 
 | 想弄清的问题 | 推荐阅读顺序 |
 | --- | --- |
+| 真实数据已经覆盖到何时？ | [原月历](319_lc_emp_calendar.md) → [期现与实物](321_lc_emp_market.md) → [216](339_lc_emp216.md) → [钢联补充](348_lc_emp_steel.md) |
+| 为什么产量需要和矿料一起看？ | [机时与到料](331_lc_emp_event.md) → [企业的货权](334_lc_emp_rawstock.md) → [外采库存](349_lc_emp_steel_feed.md) → [下游预告](351_lc_emp_steel_demand.md) |
+| 真实价量在同一模型里能否同时成立？ | [重算与实测](325_lc_emp_paired.md) → [同期变化](335_lc_emp_covariance.md) → [同段冲击历史](346_lc_emp_pathfit.md) → [日均核对](347_lc_emp_daily.md) |
 | 期货头寸、库存和价格如何共同决定？ | [主体与时点](03_dsge_blueprint.md) → [E01–E40](06_equation_chain.md) → [冲击传导](07_shock_transmission.md) → [局部解的限制](09_stochastic_computation.md) |
 | 哪些数据能用于识别？ | [观测方案](14_data_and_identification_plan.md) → [核心面板](17_core_data_recovery_20261210.md) → [成本代理](21_cost_proxy_preparation_20261210.md) → [单参数恢复](31d_lc_solo.md) |
 | 为什么要区分生产计划与实际产量？ | [排产预告和实绩](257_lc_forecast_extension.md) → [期初状态和新消息](262_lc_plan_branches.md) → [当时可见的库存](264_lc_available_stocks.md) |
@@ -20,7 +25,7 @@
 
 <!-- research-index:start -->
 
-共 442 篇，分为 25 组。可在本页搜索编号或关键词，或从下表跳转。
+共 475 篇，分为 29 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -49,6 +54,10 @@
 | 269–282 | [库存压力、产量去向与联合匹配](#section-269) | 14 |
 | 283–289 | [库存与财富覆盖、长程验证及实验取舍](#section-283) | 7 |
 | 290–318 | [锂辉石扩张、开工率与生产日历](#section-290) | 29 |
+| 319–330 | [实测月表、工艺构成与同源市场对照](#section-319) | 12 |
+| 331–338 | [生产约束、工艺冲击与联合识别](#section-331) | 8 |
+| 339–347 | [216 价格增补、报价差异与共同冲击](#section-339) | 9 |
+| 348–351 | [钢联调查、成本口径与下游排产](#section-348) | 4 |
 
 <a name="section-1"></a>
 
@@ -714,6 +723,75 @@
 | 316 | [进口折量要跨月留多少，才能同时容纳碳酸锂和冶炼氢氧化锂](316_lc_sc_buffer_floor.md) | [程序](../scripts/lc_evidence/sc_buffer_floor.py) · [结果](validation/lc_evidence_sc_buffer_floor_20261225.json) · [测试](../tests/test_lc_sc_buffer_floor.py) |
 | 317 | [加密基准政策的高阶近似](317_lc_sc_rich_read.md) | [程序](../scripts/lc_evidence/sc_rich.py) · [结果](validation/lc_evidence_sc_rich_read_20261225.json) · [测试](../tests/test_lc_sc_rich_read.py) |
 | 318 | [加密近似在期初库存压力下是否更可靠](318_lc_sc_rich_grid.md) | [程序](../scripts/lc_evidence/sc_rich_grid.py) · [结果](validation/lc_evidence_sc_rich_grid_20261225.json) · [测试](../tests/test_lc_sc_rich_grid.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-319"></a>
+
+### 319–330　实测月表、工艺构成与同源市场对照
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 319 | [真实数据怎样进入本轮实验](319_lc_emp_calendar.md) | [程序](../scripts/lc_evidence/emp_calendar.py) · [结果](validation/lc_evidence_emp_calendar_20261225.json) · [测试](../tests/test_lc_emp_calendar.py) |
+| 320 | [用实际产量确定工艺权重，追溯开工率和版本差异](320_lc_emp_routes.md) | [程序](../scripts/lc_evidence/emp_routes.py) · [结果](validation/lc_evidence_emp_routes_20261225.json) · [测试](../tests/test_lc_emp_routes.py) |
+| 321 | [期货报价这一天，能看到哪一期厂库](321_lc_emp_market.md) | [程序](../scripts/lc_evidence/emp_market_data.py) · [结果](validation/lc_evidence_emp_market_20261225.json) · [测试](../tests/test_lc_emp_market.py) |
+| 322 | [矿价与排产分别能解释哪一部分生产变化](322_lc_emp_inputs.md) | [程序](../scripts/lc_evidence/emp_inputs_panel.py) · [结果](validation/lc_evidence_emp_inputs_20261225.json) · [测试](../tests/test_lc_emp_inputs.py) |
+| 323 | [工艺分化在开工率里能看到多少](323_lc_emp_split.md) | [程序](../scripts/lc_evidence/emp_split.py) · [结果](validation/lc_evidence_emp_split_20261225.json) · [测试](../tests/test_lc_emp_split.py) |
+| 324 | [分工艺产量能否分清作业能力与到料约束](324_lc_emp_screen.md) | [程序](../scripts/lc_evidence/emp_supply.py) · [结果](validation/lc_evidence_emp_screen_20261225.json) |
+| 325 | [用历史工艺构成重解，能同时解释价格、产量、库存和升贴水吗](325_lc_emp_paired.md) | [程序](../scripts/lc_evidence/emp_anchor.py) · [结果](validation/lc_evidence_emp_paired_20261225.json) · [测试](../tests/test_lc_emp_paired.py) |
+| 326 | [2026 年下半年工艺构成与原有固定权重的距离](326_lc_emp_late.md) | [程序](../scripts/lc_evidence/emp_late.py) · [结果](validation/lc_evidence_emp_late_20261225.json) · [测试](../tests/test_lc_emp_late.py) |
+| 327 | [分工艺供给候选的独立实数复核](327_lc_emp_supply_audit.md) | [程序](../scripts/lc_evidence/emp_supply.py) · [结果](validation/lc_evidence_emp_screen_20261225.json) · [测试](../tests/test_lc_emp_supply_audit.py) |
+| 328 | [海关进口、国内矿山产量和锂盐厂开工能否区分缺料与设备约束](328_lc_emp_ore.md) | [程序](../scripts/lc_evidence/emp_ore_data.py) · [结果](validation/lc_evidence_emp_ore_20261225.json) · [测试](../tests/test_lc_emp_ore.py) |
+| 329 | [完整产量时序能多识别多少供给信息](329_lc_emp_shape.md) | [程序](../scripts/lc_evidence/emp_shape.py) · [结果](validation/lc_evidence_emp_shape_20261225.json) · [测试](../tests/test_lc_emp_shape.py) |
+| 330 | [2026 年 7 至 11 月能增加几次联合检验](330_lc_emp_validation.md) | [程序](../scripts/lc_evidence/emp_validation.py) · [结果](validation/lc_evidence_emp_validation_20261225.json) · [测试](../tests/test_lc_emp_validation.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-331"></a>
+
+### 331–338　生产约束、工艺冲击与联合识别
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 331 | [临时增加开工机时和增加可到原料，有什么不同](331_lc_emp_event.md) | [程序](../scripts/lc_evidence/emp_event.py) · [结果](validation/lc_evidence_emp_event_20261225.json) · [测试](../tests/test_lc_emp_event.py) |
+| 332 | [补原料账和作业记录，比单纯延长产量序列有用吗](332_lc_emp_discrim.md) | [程序](../scripts/lc_evidence/emp_discrim.py) · [结果](validation/lc_evidence_emp_shape_20261225.json) · [测试](../tests/test_lc_emp_discrim.py) |
+| 333 | [真实市场的差距能否只靠改变冲击强弱消除](333_lc_emp_span.md) | [程序](../scripts/lc_evidence/emp_span.py) · [结果](validation/lc_evidence_emp_span_20261225.json) · [测试](../tests/test_lc_emp_span.py) |
+| 334 | [矿在谁手里，哪一天才能投料](334_lc_emp_rawstock.md) | [程序](../scripts/lc_evidence/emp_rawstock.py) · [结果](validation/lc_evidence_emp_rawstock_20261225.json) · [测试](../tests/test_lc_emp_rawstock.py) |
+| 335 | [同月冲击相关能解释哪些市场关系](335_lc_emp_covariance.md) | [程序](../scripts/lc_evidence/emp_covariance.py) · [结果](validation/lc_evidence_emp_covariance_20261225.json) · [测试](../tests/test_lc_emp_covariance.py) |
+| 336 | [短窗口自身的波动能解释第 335 节的差距吗](336_lc_emp_spread.md) | [程序](../scripts/lc_evidence/emp_spread.py) · [结果](validation/lc_evidence_emp_spread_20261225.json) · [测试](../tests/test_lc_emp_spread.py) |
+| 337 | [报价之后才到达的信息能解释多少市场差距](337_lc_emp_visibility.md) | [程序](../scripts/lc_evidence/emp_covariance.py) · [结果](validation/lc_evidence_emp_visibility_20261225.json) · [测试](../tests/test_lc_emp_visibility.py) |
+| 338 | [实际现货相对上月合约的偏差有多大](338_lc_emp_gap.md) | [程序](../scripts/lc_evidence/emp_gap_rule.py) · [结果](validation/lc_evidence_emp_gap_20261225.json) · [测试](../tests/test_lc_emp_gap.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-339"></a>
+
+### 339–347　216 价格增补、报价差异与共同冲击
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 339 | [把 216 价格库接到研究月历](339_lc_emp216.md) | [程序](../scripts/lc_evidence/emp216.py) · [结果](validation/lc_evidence_emp216_20261225.json) · [测试](../tests/test_lc_emp216_xml.py) |
+| 340 | [216 能否把原报价日延长至 7 月](340_lc_emp216_clock.md) | [程序](../scripts/lc_evidence/emp216_clock.py) · [结果](validation/lc_evidence_emp216_20261225.json) · [测试](../tests/test_lc_emp216_clock.py) |
+| 341 | [216 价格库对原有月表补了哪些日期](341_lc_emp216_monthly.md) | [程序](../scripts/lc_evidence/emp216_monthly.py) · [结果](validation/lc_evidence_emp216_monthly_20261225.json) · [测试](../tests/test_lc_emp216_monthly.py) |
+| 342 | [换用 216 的 Wind 电池级报价，原来的偏差还在吗](342_lc_emp216_source.md) | [程序](../scripts/lc_evidence/emp216_source.py) · [结果](validation/lc_evidence_emp216_source_20261225.json) · [测试](../tests/test_lc_emp216_source.py) |
+| 343 | [锂盐相对报价与次月生产结构](343_lc_emp216_grade.md) | [程序](../scripts/lc_evidence/emp216_grade.py) · [结果](validation/lc_evidence_emp216_grade_20261225.json) · [测试](../tests/test_lc_emp216_grade.py) |
+| 344 | [用前期原料报价校准波动量级，期现差距还剩多少](344_lc_emp_costscale.md) | [程序](../scripts/lc_evidence/emp_costscale.py) · [结果](validation/lc_evidence_emp_costscale_20261225.json) · [测试](../tests/test_lc_emp_costscale.py) |
+| 345 | [换用第二套现货报价后，哪些跨月差距仍然存在](345_lc_emp216_dynamic.md) | [程序](../scripts/lc_evidence/emp216_dynamic.py) · [结果](validation/lc_evidence_emp216_dynamic_20261225.json) · [测试](../tests/test_lc_emp216_dynamic.py) |
+| 346 | [价格和实物量能否由同一段冲击历史解释](346_lc_emp_pathfit.md) | [程序](../scripts/lc_evidence/emp_pathfit.py) · [结果](validation/lc_evidence_emp_pathfit_20261225.json) · [测试](../tests/test_lc_emp_pathfit.py) |
+| 347 | [按自然日折算产量，会消除跨月差距吗](347_lc_emp_daily.md) | [程序](../scripts/lc_evidence/emp_daily.py) · [结果](validation/lc_evidence_emp_daily_20261225.json) · [测试](../tests/test_lc_emp_daily.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-348"></a>
+
+### 348–351　钢联调查、成本口径与下游排产
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 348 | [钢联补充包与原研究库逐项对照](348_lc_emp_steel.md) | [程序](../scripts/lc_evidence/emp_steel.py) · [结果](validation/lc_evidence_emp_steel_20261225.json) · [测试](../tests/test_lc_emp_steel.py) |
+| 349 | [锂矿发运、港存和贸易商可售库存能说明多少到厂情况](349_lc_emp_steel_feed.md) | [程序](../scripts/lc_evidence/emp_steel_feed.py) · [结果](validation/lc_evidence_emp_steel_feed_20261225.json) · [测试](../tests/test_lc_emp_steel_feed.py) |
+| 350 | [两条矿石路线的即期成本和利润能否还原同一售价](350_lc_emp_steel_cost.md) | [程序](../scripts/lc_evidence/emp_steel_cost_source.py) · [结果](validation/lc_evidence_emp_steel_cost_20261225.json) · [测试](../tests/test_lc_emp_steel_cost.py) |
+| 351 | [磷酸铁锂计划提前多久可见，碳酸锂耗用能核对到哪一步](351_lc_emp_steel_demand.md) | [程序](../scripts/lc_evidence/emp_steel_demand.py) · [结果](validation/lc_evidence_emp_steel_demand_20261225.json) · [测试](../tests/test_lc_emp_steel_demand.py) |
 
 [返回分主题目录](#分主题目录)
 

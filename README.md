@@ -6,6 +6,8 @@
 
 ## 数据归档
 
+[中文数据字典](data/catalog/fields.md) · [按字段查单位、来源和覆盖](data/catalog/fields.csv)
+
 [按研究用途查找数据](data/catalog/README.md) · [逐月覆盖与缺口](data/catalog/month_coverage.csv) · [仓库表清单](data/catalog/listed_files.csv) · [本地授权表指纹](data/catalog/private_tables.csv)
 
 2026 年 12 月 25 日已对照旧库、216 价格与钢联调查。钢联排产与调研实产延至 11 月，价格、原生产量、厂库和升贴水的原口径联合样本仍截至 6 月。
