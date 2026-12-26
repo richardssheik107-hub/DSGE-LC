@@ -1,5 +1,6 @@
 """Synthetic balances only. Verify #595 against independently formulated LPs."""
 import unittest
+from tests.lc_live_highs import setUpModule  # Isolate the process-wide HiGHS scheduler.
 
 import numpy as np
 from scipy.optimize import linprog

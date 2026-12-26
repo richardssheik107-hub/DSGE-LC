@@ -1,4 +1,5 @@
 import unittest
+from tests.lc_live_highs import setUpModule  # Isolate the process-wide HiGHS scheduler.
 from scripts.lc_evidence import delivery_lag_crosscheck as check
 
 

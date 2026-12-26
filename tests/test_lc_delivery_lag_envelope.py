@@ -1,5 +1,6 @@
 """Small synthetic supports. No archives, solved trees or survey inputs."""
 import unittest
+from tests.lc_live_highs import setUpModule  # Isolate the process-wide HiGHS scheduler.
 
 import numpy as np
 

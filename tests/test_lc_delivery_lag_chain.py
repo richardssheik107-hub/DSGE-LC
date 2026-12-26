@@ -1,6 +1,7 @@
 """#599. Synthetic shared-boundary examples and an exhaustive small LP oracle."""
 from copy import deepcopy
 import unittest
+from tests.lc_live_highs import setUpModule  # Isolate the process-wide HiGHS scheduler.
 
 import numpy as np
 from scipy.optimize import linprog
