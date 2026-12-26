@@ -1,5 +1,6 @@
 """Portable tests plus independent optional checks against the private archive."""
 import unittest
+from tests.lc_live_highs import setUpModule  # Release the default LP pool at module boundaries.
 from itertools import combinations
 
 import numpy as np

@@ -1,6 +1,7 @@
 """Only synthetic examples; the China-side monthly records stay local."""
 from random import Random
 from unittest import TestCase
+from tests.lc_live_highs import setUpModule  # Release the default LP pool at module boundaries.
 
 from scripts.lc_evidence.buildout_market import LAGS, _cumulative, _floor, _flows
 

@@ -1,0 +1,16 @@
+{
+  "id": 508,
+  "version": "20261226.1",
+  "parents": ["54c", 292, 307, 311, 320, 435, 467, 476],
+  "known_before_comparison": "The signed #292 stack covers 25 consecutive months and both named capacity layers; its capacity bands intersect the implied #320 output/rate bands for both routes in all 25. No relative-change result or constant-path test was computed when setting this plan. #292 used the spodumene bar as a residual cross-check; #311 used spodumene versus the remaining original routes rather than these two directly read layers.",
+  "windows": {
+    "main": ["2023-10", "2025-06"],
+    "earlier": ["2023-10", "2024-04"],
+    "later": ["2024-05", "2025-06"],
+    "extension": ["2023-06", "2025-06"]
+  },
+  "main_tonghui_edition": "TH2603",
+  "error_model": "Use the #292 stacked-chart coordinate error of plus or minus 0.50 points at each endpoint. The layers share the axis scale and their touching boundary. At each month take low/high of height(SC)/height(mica) over common coordinate endpoints; do not assign independent axis scales to the two layers. Check each archived layer bounds against the same recovered scale error. A wider sensitivity uses the two existing capacity intervals as an independent rectangle. Use production in physical product tonnes, two half-ton printing bands in the Tonghui levels, and log ratios throughout. Retain the published opening-rate ratio with a half-point band per route as a holdout; never tighten the main intervals with it.",
+  "decision": "Let q=log(Q_SC/Q_mica), c=log(C_SC/C_mica), and v=q-c. The fixed-relative-capacity null is feasible exactly when all c intervals intersect. The fixed-relative-load null is feasible exactly when all v intervals intersect. For each unbroken adjacent-month pair, count intervals excluding zero by sign for the changes in c, v and q, and count pairs where both changes in c and v are necessary. A shared level is used for both adjoining changes; individual counts are marginal classifications, not claims that all endpoint bounds occur on one joint path. Compare the held-out monthly opening-rate ratio with v, and count changes with mutually disjoint effective load and survey ratio intervals. Report no fit, significance, interpolation, or mixed-frequency construction.",
+  "limits": "The chart gives survey monthly capacity. A common survey origin, unknown sample coverage, utilization definitions, ramp, plant availability, line shifts and usable ore can prevent recovering mature installed availability, enabled line hours or feed constraints. Retain the aggregate and single-route preceding evidence separately. Local A/B inputs are separately read certified copies of the same historical sample. Report aggregates only, including window bounds, counts, and hashes."
+}

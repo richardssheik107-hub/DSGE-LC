@@ -3,6 +3,7 @@ from datetime import date
 from pathlib import Path
 from statistics import mean
 import unittest
+from tests.lc_live_highs import setUpModule  # Release the default LP pool at module boundaries.
 
 import numpy as np
 from scipy.optimize import linprog
