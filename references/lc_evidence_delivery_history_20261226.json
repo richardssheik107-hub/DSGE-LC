@@ -1,0 +1,26 @@
+{
+  "id": 532,
+  "parents": [
+    441,
+    480,
+    489,
+    495,
+    504,
+    513,
+    523,
+    528
+  ],
+  "plan": "After the conditional #495 trials had all satisfied their four equations but the additional historical resource checks had rejected each fixed predecessor. Before this solve. Examine all 26 registered physical openings (27 scoring dates), two prior timings and both positioning rules. Keep the ordinary and delayed calendar. Retain the inherited order, productive and asset initial conditions of #480 one period earlier. The first state is a fixed neutral boundary, not a new outcome of the signed kernel. Only its free inventory J is inferred. Solve the entire decision at the measured month m, including the budget, resources, storage, prices, production, planning, positions, investment and commitments jointly with all five subsequent transitions and the existing worker terminal. Check all sixteen full-support successors under the original rules.",
+  "normalization": {
+    "ratio": "End factory stock in m / endogenous output in m = the observed cover. This need not match the previous model stock level.",
+    "level": "End factory stock in m / steady output = the observed cover, holding fixed the model stock level as in #489/#495. Endogenous current production need not match survey output."
+  },
+  "iterations": 18,
+  "backtrack": 10,
+  "internal": 1e-10,
+  "required": 1e-8,
+  "step": 1e-25,
+  "depth": 5,
+  "numerics": "Border the original Newton system by one end-stock measurement equation and the initial free stock J. Exact fixed-face complex directional derivative through root allocation, checked against analytic derivative. Fixed continuation by ascending measured cover, each regime and normalization independently initialized at the #441 five-step seed. No fallback at failed dates. Continue from most recent accepted witness, keeping a dated failure entry. A reconstructed positive control uses the unmodified solution's own ratio. Check both signs of collateral in the original equations. Use the already certified #515 numerical leaf acceleration. Logged final B re-inspection with original formulas and separate predecessor measurement checks. No alteration of the model, parameters, distributions or stopping tolerances.",
+  "limits": "Conditioning on an end-stock measurement can establish only one further feasible decision, not a feasible infinite history. Historical comparison at the information clock of #489, not a live forecast or identification. Check inferred prior inventory against adjacent observations without fitting them. Score calendar layers 1→2, delayed 2→3. Never combine ratio and level or terminal observations."
+}

@@ -1,0 +1,20 @@
+{
+  "id": 548,
+  "vintage": "2026-12-26",
+  "parents": [507, 541, 544, 546, 547],
+  "status": "Registered after the #547 scored archive existed and before reading its sensitivity outcomes.",
+  "source": "Use only the paired signed #547 audit records and #544 A/B survey vintages. Check both #547 file fingerprints and content equivalence and the original measured openings, complete target status, forecast ordering and exact common cohort. No tree files, solve, recalibration or external source access.",
+  "window": "Begin with the original 22 target dates in calendar order. Require the identical common targets for #489, #495 and #544 in each rule. If incomplete, label the cohort restricted. With fewer than six retained targets suppress results, including the exact sparse common count. Analyze the primary and Steel Union output measures separately, on the same retained date masks.",
+  "statistics": "Across-month population covariance of the conditional mean log price and log output changes, with observed and direct covariance of the same axes. Reuse #546's directional dead band. Record price sign, output sign and both jointly in agreement with their observed counterparts, as well as the sign of the difference in match counts against direct. For joint loss, recompute the four sums of squared actuals and compare equal-weight normalized squared errors against the shared direct forecast; this orders the same joint relative RMSE. Positive favors the model. Use #507 tolerance for the covariance, joint gain and joint denominators. Zero is distinct from unavailable. Check complete-window covariance and hit counts against the #546 signed scoring record.",
+  "direct": "Retain the same #535/#541 direct comparison. The price is the fixed-expiry LC close from the last trading day before the bulletin divided by the previous month's tenth-trading-day spot price, in logs. The output leg is disclosed plan growth; the stock-growth and log premium legs are zero. The full benchmark uses a later clock than the measured opening.",
+  "perturbations": {
+    "target": "Remove one paired target at a time.",
+    "opening": "Use #507 measured-opening, prior and target calendar-month dependencies.",
+    "span": "Use #507 every calendar month from the measured opening through the target.",
+    "announcement": "One omission for each signed first-decision production issue used in original openings and still touched by any paired target. Key by exact archived issue source and timestamp, never search or join by title or by publication month. Remove every paired target that inherits the first-decision plan from that issue, uses it for the scoring-date price cutoff, published plan growth or previous output, or uses that same issue as the signed Steel Union realized-output numerator. Use the same conservative mask for both quantity scopes and all families. No recursive removing of other issues.",
+    "year": "Use natural calendar-year slices of the original target schedule. Publish counts over slices only.",
+    "equal_halves": "Partition the original 22 months into first 11 and last 11 before intersecting with common support. Do not re-partition a restricted sample."
+  },
+  "disclosure": "Only whole-window hit counts, covariance and error directions, and aggregate direction frequencies and agreement with whole-window directions across perturbations. Suppress every subpanel with fewer than six retained targets. Do not emit dates, year-level rows, issue keys or press URLs, outcome amounts, numeric loss, branch metadata, paths or missing-date reports.",
+  "limits": "These are overlapping score sensitivities on a fixed plan-conditioned comparison. The release grouping does not claim a complete dependency graph, observation independence, out-of-sample efficacy, or a causal effect."
+}

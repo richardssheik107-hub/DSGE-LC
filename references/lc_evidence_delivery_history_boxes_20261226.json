@@ -1,0 +1,13 @@
+{
+  "id": 540,
+  "parents": [
+    513,
+    534
+  ],
+  "purpose": "Pre-solution necessary conditions from equal historical center entries X[4]=X[17]=q0. Use all distinct openings and original display widths in delivery_history_measure.observations, independently for editions A and B. No tree solution is read, selected or corrected. Release counts over the entire window only.",
+  "pair": "In ratio mode Q_old/Q_m and Hplan/Q_m both equal q0/Q_m. A necessary condition is overlap between the reported production Y[m-1] interval and reported plan G[m] interval, in tonnes with one common conversion. This does not impose Y[m] equal to either numerator. Endpoints count as overlap.",
+  "triple": "In level mode both historical numerators divided by q0 equal one, so the first two intervals and the feasible Y[m] interval must all overlap. Use the #513 anchored current production interval, conditional on the accepted H[m]/Y[m] ratio and stock rounding. The same triple is an additional restriction in ratio mode only if current model production also equals q0. Even triple overlap cannot verify endogenous current production, stock history, center assumptions, or the endogenous plan.",
+  "precision": "Run separate exact pair and triple checks for every #534 display variant. As a sensitivity only, allow each of the two historical ratios to deviate by #534 tolerance. With d in the anchored Y[m] box the pair can use the largest d and tolerate a gap of at most 2*tolerance*d between the prior and plan tonnages. The triple requires one d with Y[m-1]/d and G[m]/d both within tolerance of one. Do not widen the historical quantities by a tolerance in tonnes or refit the anchor. Missing survey cells remain missing.",
+  "vintage": "Use only #534 source identities, publication dates and stored safe days. Count plans timestamped strictly before, within and after the target month, matches to the exact prior-output issue and publication strictly before the separate current-output issue. Jointly count same-prior-issue, distinct earlier-than-outcome records and the stricter pre-month subset. Report safe-day timing separately. In the book portion safe_day defaults to publication day. These historical labels cannot certify a real-time capture, absence of earlier revisions, firm intentions before the month, or SDF-weighted plans. An in-month release may contain new information even if it precedes the outcome. Never backfill or relabel it.",
+  "tests": "Exact ties, conflicting and simultaneous overlaps, absent fields, conditional denominator against naive rounding, tolerance in ratio units, within-month release, separate prior issue, later safe day, and no dated or original commercial values in results."
+}

@@ -1,0 +1,15 @@
+{
+  "id": 549,
+  "parents": [489, 544, 546, 547],
+  "timing": "Post hoc counterexample. Both aggregate signs and exploratory calculations on the signed #547 monthly summaries were known before writing this record. No new solution, new conditioning information, reweighting, fitted equation or out-of-sample test.",
+  "question": "Does the sign of the across-date price-output covariance alone distinguish the chronological alignment of a paired change in monthly model means from an arbitrary relabelling?",
+  "inputs": "For each of the four rules compare the original #547 A and B audits, source fingerprints and aggregate release. Require all 22 registered main targets, 21 signed openings and full branch counts. Use equal date weights on the first two #546 mean log changes. The 21 ordinary targets excluding the registered extra-layer target are a separate private check. Preserve every paired increment, including its internal price-output association.",
+  "identity": "With B the #489 date means, D the corresponding #544 minus #489 means and pi any permutation of the ordered pairs (D_P,D_Q), Cov(B_P+D_P[pi],B_Q+D_Q[pi]) = C + Cov(B_P,D_Q[pi]) + Cov(B_Q,D_P[pi]), where C = Cov(B_P,B_Q)+Cov(D_P,D_Q). All moments are population moments over dates. Each cross term is bounded above by the product of the two population standard deviations and, more tightly, by the covariance of the two separately sorted columns. The separately sorted maxima need not be attained by a common permutation. A negative upper bound proves negativity for every paired permutation. Failure to certify leaves the question open.",
+  "numerics": "Take the binary64 date means in the archived JSON as given. Subtract, center, sort and accumulate using exact rational arithmetic. For the Cauchy bound round each square root of a variance product upward to a grid of step 2^-160. Store the exact rational bounds privately. Compare the observed pairing to the #547 within, between and total decomposition. Apply the original covariance dead band to all sign certificates.",
+  "limits": "This algebraic diagnostic shuffles the paired increments after scoring. A reassigned increment is not a feasible tree or the result of changing only a plan at another opening. The result does not separate the role of the survey ratio, inventory, their shared denominator or the response of the parent. It provides no randomization p value or evidence of market forecast accuracy.",
+  "public": "Four rules, full 22-target denominator, full-window covariance signs, upper-bound signs and counts of certificates only. No prices, quantities, dates, private paths or fingerprints, numerical values of moments or bounds, partial-window statistics or delayed-target contrasts.",
+  "covariance_tolerance": 1e-11,
+  "root_bits": 160,
+  "targets": 22,
+  "openings": 21
+}

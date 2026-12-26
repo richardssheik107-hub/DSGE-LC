@@ -1,0 +1,13 @@
+{
+  "id": 543,
+  "parents": [510, 532, 533, 534, 535, 538],
+  "window": 22,
+  "openings": 26,
+  "dead_band": 1e-10,
+  "identity_tolerance": 1e-12,
+  "scope": "Post hoc diagnostic of signed #532 paths. Keep policy and denominator arms separate. Reload #532 and #533 indices and each accepted witness, #534 observations and the #535 market panel. Check against both copies of #538 and require equal A and B counts before release. Never condition on history compatibility, observed outcomes, legacy coverage or full-case subsets. Withhold all diagnostics on an incomplete target window.",
+  "paths": "Use #535 opening and layer, including the shared opening and the delayed target. For each same-lineage parent and child, price terms are log(F_parent/S_parent), log(S_child/F_parent), output terms log(plan_parent/Q_parent), log(Q_child/plan_parent). Keep log physical stock change and log(F_child/S_child) unchanged. Verify each branch, then average logs with equal original probabilities within each date, then give each date one vote.",
+  "observed": "Compare price terms to prev and spot minus prev, production to g and steel minus g. The production plan and realized output share the same survey. No intermediate quote signal, no primary series substitution.",
+  "diagnostics": "Count up, down, flat and exact direction matches for both terms and totals. Count opposite first and second signs within model, data and model-minus-data errors. Compare absolute errors per date and root mean square errors over the window using the same dead band for differences. positive means the first error is larger. Replace the first term by its observed counterpart while holding the second model mean fixed and count resulting direction matches. Check the original four-axis directional totals against #538.",
+  "limitations": "Replacing one term is a bookkeeping diagnostic on realized data. No equilibrium feedback, re-solving, causal interpretation, new forecast, tuning or branch selection. Release only whole-window counts and comparison signs, never dated values, raw errors, quotes or branch witnesses."
+}

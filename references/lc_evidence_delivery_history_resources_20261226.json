@@ -1,0 +1,18 @@
+{
+  "id": 537,
+  "parents": [441, 489, 494, 500, 504, 532],
+  "question": "Can the one-period inverse resource test recover a known admissible parent when only its opening free stock differs from the neutral initialization?",
+  "protocol": "Fixed before reading #532 results. Apply to each caller-certified five-transition tree separately, never infer a witness from a failed solve. Retain the four rules, both editions and each normalization separately. One known parent per opening, even when multiple target dates use it. No new solve or calibration.",
+  "inputs": "Require the neutral #441 initialization except for nonnegative J and a verified #532 end stock condition. H = I + e*((1-late)*C+late*C_old)/survival equals cover times parent Q under ratio or cover times steady Q under level. Restore the 16 ordered successors under the actual parent controls. Do not replace any child coordinates with neutral orders, assets, capacity, activity or production. Recheck the root ledger and equations with the original strict margins and tolerance policy. Full depth acceptance and input authentication remain separate prerequisites.",
+  "direct": "Independently reconcile physical balance including old protected goods, the two-batch invoice, all four cash budgets and E38 resources net of real costs. Compute the four E35 discount masses with the original 16 probabilities. For the downstream floor preserve its inequality and complementarity. Report the actual activity, output and plan adjustment bill that #504 bounds. Never treat it as the resource residual.",
+  "scope": "Use only #504 initial for a zero-news boundary. Its union and signed-history status are context only. A signed parent innovation, another earlier endogenous transition, and #500's extra equal-feed or anchor tests are not required. Check the one-step #494 and #500 prerequisites, stock interior, positive investment, interior worker, producer and downstream debts and strict F collateral. Corners or missing prerequisites withhold inversion. Near boundaries remain ambiguous. The direct ledger remains available in both cases.",
+  "decision": "A contradiction of the applicable initial branch or its required one-step prerequisites against an authenticated admissible witness flags a potential false exclusion. A compatible result must also reproduce the actual inverse quantities, component consumptions, demand and activity bill within tolerance. Recovery mismatch, ambiguity and ineligibility never count as a successful recovery. Keep candidate arithmetic and private levels in the caller's private report. This checks initialization consistency only. It cannot prove uniqueness, a longer history or empirical validity.",
+  "tolerance": 1e-8,
+  "state_tolerance": 1e-11,
+  "sources": [
+    "scripts/lc_evidence/delivery_history.py",
+    "references/lc_evidence_delivery_history_20261226.json",
+    "scripts/lc_evidence/live_arrival_verify.py",
+    "scripts/lc_evidence/live_deep_verify.py"
+  ]
+}
