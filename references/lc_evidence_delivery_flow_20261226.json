@@ -1,0 +1,12 @@
+{
+  "id": 486,
+  "parents": [
+    480,
+    483,
+    484,
+    477
+  ],
+  "purpose": "Diagnose the real balance difficulty without adding data or refitting. Saw early #484 smoke-test subset with every initial stock change outside the raw tree, not full results. Test sales/other exits as a residual, never an observed sale. Fixed model physical growth in units of last output vs steel end factory data and survey gross output. No GDP, other indicators, shifts, clipping or fitting. Industry totals and factory survey populations may differ.",
+  "equation": "Using actual Q_{t-1} as denominator and survey factory stocks X, define a=Q_t/Qprev, b=(X_t-Xprev)/Qprev, c=net exit=a-b. Decompose c into implied delivery a+s Xprev/Qprev-Xt/Qprev and attrition (1-s)Xprev/Qprev, s original survival. Model at each child uses its own parent denominator, never observed t-1 stock as a dated predictor. For raw means, b errors are the sum of output and negative net-exit errors. Report signed contribution e_a*e_b and -e_c*e_b divided by pooled b SSE, including negative shares, check sum. For direct plan and price correction, do not claim structural exit forecasts. Diagnose a sharper necessary condition by relaxing output to actual and inheriting actual previous stocks: would implied delivery fit any branch? No solution claim for this accounting exercise.",
+  "scope": "22+5 dates. For each horizon and both combined, pool all inherited book/timing/position outcomes at each date, only common complete >0. Flag failures. Count strict exclusions by ranges of a,b,c, implied delivery, a/b together and exit with a fixed at actual. Report gaps with min-max across all complete pooled choices, LP hull membership using 2D envelopes with tolerance 1e-8. Separate failure due to forecast spread from mapping, do not use optimal weights as forecasts. Compare early/late and five extension plus 19 dates excluding 2024-08 to 2024-10 for source ambiguity. No reclassification of survey dates."
+}

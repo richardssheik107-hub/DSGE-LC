@@ -1,0 +1,22 @@
+{
+  "id": 498,
+  "parents": [31, 351, 444, 446, 481, 482, 486],
+  "version": "use-20261226.1",
+  "question": "How much additional net flow would be required if the factory net-exit residual were treated as reported national lithium-carbonate use? Does the factory stock adjustment improve on output alone?",
+  "design_stage": "Registered after review of evidence ratings and availability, before calculating any amount, distance or direction for this experiment.",
+  "archive_version": "20261226.1",
+  "windows": {
+    "extension": ["2026-07", "2026-08", "2026-09", "2026-10", "2026-11"],
+    "historical_strict": ["2025-12", "2026-01", "2026-02"],
+    "extension_strict": ["2026-09"],
+    "extension_date_uncertain": ["2026-07", "2026-08"]
+  },
+  "measurement": "Bind the A/B receipts and source CSV bytes to the published vintage receipt. Check selected production, stock and LFP rows against the long table and strict screen. Check individual use dates and retain the July and August time-quality flags. Match by observation month, with the previous calendar month for stock and the previous publication for LFP plan. Use published source half steps where recoverable and conservative normalized-unit assumptions where these are unavailable. Include a fourfold precision-band sensitivity. No forward fill, prior-month substitution from a retrospectively revised plan, importing an old trade month, or smoothing.",
+  "net_bridge": "Use Decimal interval arithmetic in physical tonnes. Y=Q+Iprev-I; B=U-Y. Positive B is the minimum direction of extra measured net inflow needed for equality. In a compatible national balance B can combine net imports, negative change of non-factory stocks, losses and survey-scope terms. Scope, sample and dating adjustments can be signed. National reported use comes from a distinct survey field with an unverified construction method. Report whether zero lies in its bridge interval and conservative distance-change bounds for Y versus Q. The distance comparison keeps common quantity endpoints by evaluating the exact piecewise-linear ranges for |U-Q|-|U-Y|. Only compare adjacent months within the registered groups or the July–September three-month sensitivity.",
+  "lfp": {
+    "inputs_reference": "references/lc_evidence_inputs_20261216.json",
+    "purpose": "Treat printed plan vs subsequent actual as a material-production discrepancy. A fixed previously recorded enterprise range can check conditional Li2CO3 input scale, with the same-month case and one-month-prior input sensitivity. A last month without subsequent output is unavailable under the lag sensitivity. Compare lower-bound violations with both Y and Q, and with the overlapping U when available. These conditional checks assume matched target boundaries, a relevant coefficient and a stated allocation date. No factor fit, orders, conversions from ore/hydroxide, or combining custody stocks."
+  },
+  "release": "Exact per-month inputs, bridge estimates, comparisons, source evidence and held records stay in memory or authorized local artifacts. Publish counts, qualitative interval directions and coverage limitations; suppress near-exact scales, percentages, month-specific numerical gaps and any monthly quantities. Separate historical strict, extension strict and date-uncertain groups. No significance or forecast claim.",
+  "replication": "Run each archive sequentially in a fresh process, using direct interval algebra for one and independent signed breakpoints/endpoint evaluation for the other. Require matching row-level classifications, exact bounds and public summary. Portable synthetic unit tests remain separate from replay of licensed inputs."
+}

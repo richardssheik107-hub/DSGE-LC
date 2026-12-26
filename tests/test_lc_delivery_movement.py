@@ -4,6 +4,7 @@ import csv
 import json
 from pathlib import Path
 import unittest
+from tests.lc_live_highs import setUpModule  # Isolate SciPy's process-wide HiGHS scheduler.
 
 import numpy as np
 

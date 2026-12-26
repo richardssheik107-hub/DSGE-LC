@@ -1,0 +1,36 @@
+{
+  "id": 503,
+  "version": "trade-20261226.1",
+  "parent": 498,
+  "stage": "Registered after locating public article coverage and before computing any balance, direction or distance with trade. The access probe did not reach balance calculation or write private files.",
+  "trade": "China reporting boundary, all partners, lithium carbonate monthly physical tonnes by import and export. HS283691 / China 28369100 is the direct-archive lookup target, with no verified HS, trade-regime or re-export field in supplier articles. No zero filling, mirror substitution, cumulative differencing, modelling choice or changing the dates.",
+  "strict_direct": {
+    "un_availability_path": "/public/v1/getDa/C/M/HS",
+    "query": {"reporterCode": 156, "period": "202512,202601,202602,202607,202608,202609"},
+    "response": {"status": 200, "datasets": 0},
+    "control": {"period": "202412", "status": 200, "datasets": 1, "isOriginalClassification": true, "classificationCode": "H6"},
+    "china_customs": "Existing official endpoint audit found an HTTPS certificate error and HTTP 403. No bypass, no account, no new primary export.",
+    "local": "China direct UN archive through 2024-12, previous net balance through 2025-08, origin and partner mirror checks through 2025-09. No strict target month supported."
+  },
+  "sources": [
+    {"key": "smm_dec", "url": "https://news.smm.cn/news/103728504", "publisher": "SMM", "date": "2026-01-20", "months": ["2025-12"]},
+    {"key": "smm_jan_feb", "url": "https://news.smm.cn/live/detail/103817304", "publisher": "SMM", "date": "2026-03-20", "months": ["2026-01", "2026-02"]},
+    {"key": "smm_jul", "url": "https://news.smm.cn/live/detail/104071061", "publisher": "SMM", "date": "2026-08-20", "months": ["2026-07"]},
+    {"key": "smm_aug", "url": "https://news.smm.cn/news/PP362T2H2WE7MUGTOF7CDINVGCN33I63W5E5XNQ", "publisher": "SMM", "date": "2026-09-23", "months": ["2026-08"]},
+    {"key": "smm_sep", "url": "https://news.smm.cn/news/104168555", "publisher": "SMM", "date": "2026-10-20", "months": ["2026-09"]},
+    {"key": "smm_sep_roundup", "url": "https://news.smm.cn/news/104171722", "publisher": "SMM", "date": "2026-10-26", "months": ["2026-09"], "confirmation_only": true}
+  ],
+  "external_crosscheck": [
+    {"flow": "M", "key": "mysteel_sep_import", "date": "2026-10-20", "url": "https://xny.mysteel.com/a/26102018/40705603FE555B2D.html", "unit": "万吨"},
+    {"flow": "X", "key": "mysteel_sep_export", "date": "2026-10-20", "url": "https://xny.mysteel.com/a/26102018/20652646A2EDD99F.html", "unit": "吨"}
+  ],
+  "groups": {
+    "historical_strict_use": ["2025-12", "2026-01", "2026-02"],
+    "extension_strict_use": ["2026-09"],
+    "extension_uncertain_use": ["2026-07", "2026-08"]
+  },
+  "precision": "Use published last-digit intervals for Q, I, U, M and X without rescaling reported centers. For each flow use the coarsest disclosed half step of the admitted source articles at that month, plus an explicit cross-publication robustness range which contains both publishers' intervals when the corroborating article is accessible for archiving. If Mysteel access is unavailable, widen September M to half the conservative 0.01 万吨 display step and keep X at half of 1 tonne. Scale all half-steps by 1 and 4. The widening is a robustness assumption, not uncertainty coverage.",
+  "comparison": "Start with all six registered #498 bridge intervals B=U-(Q+Iprev-I). For each matched secondary trade pair compute N=M-X and residual B-N. Classify remainder sign and direction of the improvement in absolute gap using a shared B in the two compared expressions. Preserve monthly private bounds and report only the group counts, source dates and coverage. The residual contains downstream stock movements, losses, customs scope/timing and survey differences. No causal, import attribution or re-export claim.",
+  "replay": "Default offline. Private snapshots are saved only in the designated local study folder with SHA-256, request parameters, source URLs and publication metadata. Replay from the six SMM public reports and both A/B #498 versions with distinct interval implementations. Official data availability must not be inferred from secondary coverage. Do not require an online recheck to reproduce the estimate.",
+  "release": "No supplier HTML, exact quantities, per-month numeric differences or private row digests in public deliverables. Keep exact receipts and observations in the local authorized folder. Persist only coarse signs and counts, article links, versions, registered precision choices and public source/code hashes in the repository."
+}

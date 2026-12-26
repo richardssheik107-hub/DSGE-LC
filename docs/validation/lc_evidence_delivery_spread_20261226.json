@@ -1,0 +1,76 @@
+{
+  "id": "499b",
+  "version": "20261226.1",
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_delivery_spread_20261226.json": "5ef5f6a74bf91603dcc6fff9beef74622438517cd55a82862b670e0164dab25d",
+    "docs/validation/lc_evidence_emp_steel_cost_20261225.json": "02c9e52ad52dbd1f1bbe57a6187e4ebb5d9e0e3c76bfd9ceffa362074028f399",
+    "docs/validation/lc_evidence_delivery_route_20261226.json": "ad43a3d8da4b3432886698e5deeeec60885a39f0fa89bab0c38b501946e70751",
+    "references/lc_evidence_delivery_route_20261226.json": "a47e55ff37e45d543b6252b5e09ef1dcc07dab7a1020251829189ca5cba0ed84",
+    "docs/validation/lc_evidence_emp_late_20261225.json": "7fa4454dfa104aadc1ffca42ab742d524fd87a94ba54fa227f75480dd1ed0b46",
+    "docs/validation/lc_evidence_emp_routes_20261225.json": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "docs/validation/lc_evidence_delivery_clock_20261226.json": "7e884fa3d4b097e792a43e7df70d64c031a3bcc85f107423353c4ae07112798d",
+    "docs/validation/lc_evidence_delivery_vintage_20261226.json": "3b3d91ab52d6240d457e7441f1d5c2cab38fc994fea7da4c5b427de4890bec40",
+    "scripts/lc_evidence/delivery_route.py": "f9531b785e7cd306dd1a541946d7ed29c85d4bf0dd74de5f1ee799887872db17"
+  },
+  "private_protocol_sha256": "a6937c25b0c5151f51771508005e3b61275d0dacb3e33797f520cb892ed1cfe1",
+  "archives_compared": [
+    "A",
+    "B"
+  ],
+  "tiers": {
+    "baseline": {
+      "dual_body_dates": 7,
+      "same_sale_price_compatible": 1,
+      "opposite_cost_and_profit_differences": 7,
+      "fixed_cost_ratio_compatible": false,
+      "spread_to_output": {
+        "same": 2
+      },
+      "months": {
+        "2026-07": "missing_cost",
+        "2026-08": "missing_cost",
+        "2026-09": {
+          "spread_to_ratio": "same",
+          "spread_to_output": "same",
+          "ratio_to_output": "same"
+        },
+        "2026-10": {
+          "spread_to_ratio": "same",
+          "spread_to_output": "same",
+          "ratio_to_output": "same"
+        },
+        "2026-11": "missing_cost"
+      }
+    },
+    "current": {
+      "dual_body_dates": 9,
+      "same_sale_price_compatible": 1,
+      "opposite_cost_and_profit_differences": 9,
+      "fixed_cost_ratio_compatible": false,
+      "spread_to_output": {
+        "same": 2,
+        "opposite": 1
+      },
+      "months": {
+        "2026-07": "missing_cost",
+        "2026-08": "missing_cost",
+        "2026-09": {
+          "spread_to_ratio": "same",
+          "spread_to_output": "same",
+          "ratio_to_output": "same"
+        },
+        "2026-10": {
+          "spread_to_ratio": "same",
+          "spread_to_output": "same",
+          "ratio_to_output": "same"
+        },
+        "2026-11": {
+          "spread_to_ratio": "opposite",
+          "spread_to_output": "opposite",
+          "ratio_to_output": "same"
+        }
+      }
+    }
+  }
+}

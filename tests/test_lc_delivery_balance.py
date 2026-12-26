@@ -1,6 +1,7 @@
 """Portable examples and the optional, licensed two-copy check for #477."""
 import argparse
 import unittest
+from tests.lc_live_highs import setUpModule  # Isolate SciPy's process-wide HiGHS scheduler.
 from pathlib import Path
 
 import numpy as np

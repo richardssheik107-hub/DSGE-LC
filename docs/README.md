@@ -1,16 +1,17 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](485c_lc_delivery_screen.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](503_lc_delivery_trade.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
 
-[最新取舍](485c_lc_delivery_screen.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
+[最新取舍](503_lc_delivery_trade.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
 | 想弄清的问题 | 推荐阅读顺序 |
 | --- | --- |
 | 真实数据已经覆盖到何时？ | [原月历](319_lc_emp_calendar.md) → [期现与实物](321_lc_emp_market.md) → [216](339_lc_emp216.md) → [钢联补充](348_lc_emp_steel.md) |
+| 厂库净退出与实际耗用之间还差什么？ | [厂库与耗用](498_lc_delivery_use.md) → [净进口对照](503_lc_delivery_trade.md) · [工艺成本](499_lc_delivery_route.md) |
 | 钢联补核后，哪些库存解释仍然成立？ | [来源进度](../data/catalog/20261226/README.md) → [披露时点](Delivery_clock_20261226.md) → [企业产销](479_lc_delivery_firms.md) → [交货与库存取舍](485c_lc_delivery_screen.md) |
 | 公告前的报价能够解释多少产量和升贴水？ | [报价日](449_lc_live_prequote.md) → [产量](453_lc_live_output_increment.md) → [价格预期](457_lc_live_basis_expectations.md) → [双合约](464_lc_live_joint_quotes.md) |
 | 厂库调查与模型在哪里对不上？ | [方向](462_lc_live_market_follow.md) → [覆盖月数](467_lc_live_coverage_level.md) → [工艺周转](471_lc_live_route_turnover.md) → [共同改善的界限](472_lc_live_coverage_direction.md) → [市场对照](472a_lc_live_decision.md) |
@@ -31,7 +32,7 @@
 
 <!-- research-index:start -->
 
-共 616 篇，分为 48 组。可在本页搜索编号或关键词，或从下表跳转。
+共 619 篇，分为 49 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -83,6 +84,7 @@
 | 463–469 | [客户货权、双合约报价与库存覆盖](#section-463) | 7 |
 | 470–476b | [库存周转、生产工艺与可行边界](#section-470) | 10 |
 | 477–485c | [企业交付、库存调查与生产批次](#section-477) | 8 |
+| 498–503 | [耗用、工艺成本与贸易核对](#section-498) | 3 |
 
 <a name="section-1"></a>
 
@@ -1129,6 +1131,18 @@
 | 485 | [延续厂库解释，需要多大的工艺份额变化](485_lc_delivery_movement.md) | [程序](../scripts/lc_evidence/delivery_movement.py) · [结果](validation/lc_evidence_delivery_movement_20261226.json) · [测试](../tests/test_lc_delivery_movement.py) |
 | 485b | [限制工艺构成，还是限制调整速度](485b_lc_delivery_refinement.md) | [程序](../scripts/lc_evidence/delivery_refinement.py) · [结果](validation/lc_evidence_delivery_refinement_20261226.json) · [测试](../tests/test_lc_delivery_refinement.py) |
 | 485c | [钢联补核后，库存解释多了哪些约束](485c_lc_delivery_screen.md) | [程序](../scripts/lc_evidence/delivery_survey_release.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-498"></a>
+
+### 498–503　耗用、工艺成本与贸易核对
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 498 | [厂库净退出和报告耗用之间还差多少净流](498_lc_delivery_use.md) | [程序](../scripts/lc_evidence/delivery_use.py) · [结果](validation/lc_evidence_delivery_use_20261226.json) · [测试](../tests/test_lc_delivery_use.py) |
+| 499 | [月前工艺成本与次月实际产量结构](499_lc_delivery_route.md) | [程序](../scripts/lc_evidence/delivery_route.py) · [结果](validation/lc_evidence_delivery_route_20261226.json) · [测试](../tests/test_lc_delivery_route.py) |
+| 503 | [计入贸易后，厂库净退出与报告耗用还差多少](503_lc_delivery_trade.md) | [程序](../scripts/lc_evidence/delivery_trade.py) · [结果](validation/lc_evidence_delivery_trade_20261226.json) · [测试](../tests/test_lc_delivery_trade.py) |
 
 [返回分主题目录](#分主题目录)
 

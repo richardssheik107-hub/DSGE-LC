@@ -1,0 +1,47 @@
+{
+  "id": 480,
+  "parents": [
+    359,
+    397,
+    407,
+    441,
+    452,
+    467,
+    476,
+    "476b"
+  ],
+  "known": "A decline in retained lots can account for steel inventory in the optimistic #476 screens. Opening the entire excess as unassigned stock gave poor changes in #407 for the SMM retrospective comparison under a different policy. We inspected the calendar and stock ratios of the new panel, not solved starting states. Real stock levels are not a history of order books. This test changes inherited states, never stock equations or shocks.",
+  "months": [
+    "2024-08",
+    "2026-06"
+  ],
+  "exclude": "2025-04",
+  "calendar": "For target t set root decision in t-1. t-2 end factory tonnes divided by the t-2 actual reported with the t-1 steel production plan, times model anchor output. Use #321 and #359 authorized snapshots. Require the two publications to precede t plan release by calendar day. Record earlier day-10 clock separately. Historical months already inspected. No inference that levels were observable before t-1. No inventory published after t bulletin or t actual used in initialization. Do not join t histories into a single path. Pre-computation correction on 2026-12-26: initial trial stopped at the dated input guard before any optimization. March 2026 plan was issued on March 1, before January stock was published on March 4. For that one case use the last observable December stock and production and an extra transition: root January, February parents, March children. Use the 21 like-for-like months as a second predeclared comparison. Scope is printed dates, flag later revision risk separately. All 22 targets remain.",
+  "timings": [
+    1,
+    3
+  ],
+  "positions": [
+    "free",
+    "near"
+  ],
+  "depths": [
+    4,
+    5
+  ],
+  "offsets": [
+    0,
+    -1,
+    1
+  ],
+  "mechanism": "For each target hold the same physical balance at the initial date, allow inherited delivery L and last commitment to equal a common value consistent with 2 equally sized prior commitments. Reference is anchor. Low/high deviations equal half the difference between anchor and the order that would consume the entire dedicated processing capacity at anchor activities. Reallocate the difference in early promised quantity, including client-owned tonnes, against the freely disposable balance. Anchor old bonds, processing, input, spot and asset states; no assigned financing. No assertion of predecessor equilibrium, actual contract quantities, causal date split or structural identification. Dates, both arrival distributions and both positions retained, including all failed attempts.",
+  "solver": "Use #441 finite conditional system and terminal rule at full shock scale. Start each depth at the certified five-step solution or its four-step truncation resolved under the full worker terminal rule. Keep anchor center for terminal policy only. Correct the first inventory from the anchor and then move to each target in ascending cover. Numerical starting values only; steps <=0.10 months for inventory, halve after failure down to 0.0125 months. If unsuccessful, retain the original target failure and start future targets from last certified point. Apply plus and minus variations separately to each accepted baseline with at most one intermediate half-distance if a change fails. Check all 16 economic successors including the paired collateral innovations at original tolerances. Record steps, hashes, witnesses, failures and checks. No fitted parameters or clipping. Test expanded layer parity at the original solution before new computations.",
+  "tolerances": {
+    "raw": 1e-8,
+    "normalized": 1e-8,
+    "internal": 1e-10,
+    "settlement": 1e-12,
+    "state": 1e-11
+  },
+  "evaluation": "Use parent and H=1 child outcomes for the market comparison. t-1 is an inherited state scenario, not an actual observed parent. Evaluate raw relative changes and prediction corrections relative to direct t plan plus historical #452 prior and same-contract price kernel, keep two separate output definitions. Compare all 22 observations, 13 and 9 as #453, successful intersections with failures made explicit. No ranking via incomplete samples. More detailed definitions locked prior to scoring. Missing targets cannot be removed from the full-sample claim."
+}
