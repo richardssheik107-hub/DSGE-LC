@@ -1,0 +1,15 @@
+{
+  "version": "20261226.clock.1",
+  "depends": "20261226.1",
+  "index_sha256": "15697905d97b2ebec6cd55f82768e649744c764eb9471caa3a42e95ec1b6f6d6",
+  "scope": "One row per unique licensed notice. No article content or indicator values copied. Preserve all statuses. No Internet requests.",
+  "timing": "Compare to visible publication minute in UTC+8. Missing, same minute, same day with another minute, different day. dateModified is not the timestamp of a measured revision. meta publish may echo dateModified.",
+  "rule": "Use max(shown, JSON-LD datePublished and dateModified if present, meta publish) and bound the day from below by the URL day. Move to end-of-day only if URL day strictly later. Missing time fields stay missing. Exclude retrospective capture and manual reviews. No guarantee of first availability. Use strict later dates.",
+  "slices": [
+    "all",
+    "screened",
+    "upgraded",
+    "upgraded_screened"
+  ],
+  "posture": "Descriptive audit of already inspected material. No new estimates, date substitution in existing evidence or independent primary retrieval."
+}

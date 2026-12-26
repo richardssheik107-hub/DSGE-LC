@@ -1,0 +1,25 @@
+{
+  "id": 477,
+  "parents": [
+    467,
+    476,
+    "476b"
+  ],
+  "known": "#476b used a new independent choice of modeled inventory between zero and the largest simulated coverage in each measured month. A two-age nonincrease on some one route was feasible in 26 of 32 cases. Neither timing nor route was identified. This follow-up is a retrospective necessary-condition test, not a holdout, an equilibrium or a parameter estimate.",
+  "calendar": "Keep the same 24 months of realized production starting 2024-07, 22 steel stock levels starting 2024-08, the 2025-10 production boundary and ages zero and one. No opening stock. April 2025 has production and no observed level. Keep both adjacent production lots and enforce two monthly steps between the March and May observations. No imputation of April stocks.",
+  "design": "Carry all 96 #476b one-route x direction cases and the eight unrestricted #476 H=2 joint route cases. Each uses the same source, support group and measurement convention as before. Steel uses reported steel production multiplied by outside four-route shares. Direct uses the original four amounts. In band tests, retain #475 independent production and denominator endpoints. For b=B/Q, a nonnegative modeled component of observed factory coverage, q_low times b is the most favorable lower amount, q_high times b is the largest. These endpoints may be mutually inconsistent. The extra retained-lot component is a diagnostic residual. It must fit on its own below the observed stock ceiling.",
+  "support": [
+    "legacy",
+    "custody",
+    "physical",
+    "own"
+  ],
+  "limits": "Compute stock-to-output extrema from #467 per pooled or dynamic support. Legacy uses zero to maximum physical, custody minimum own to maximum physical, physical min to max full inventory, own min to max inventory excluding clients. No pairing across outcomes is guaranteed. Four domains x 104 = 416. Each domain compares month-specific b and one common b. Minimize uniform widening d in months permitting effective nonnegative coverage within d of the chosen b. Reproduce all 104 legacy minimum widenings and classifications. For free b feasible at zero widening only, refit all rates to minimize max absolute change in b per elapsed calendar month without widening. A constant b is the zero-speed case. A production month means one month of that date’s output, not elapsed turnover or storage time.",
+  "forecast_check": "Additional 104 free screens use the outer dated envelope of #467 own and all-client forecasts over admissible fixed groups, both probability methods and both ratio conventions, allowing every date to switch models. Separately compare minimum required speeds to the largest historical change per calendar month with any fixed forecast series and fixed client fraction. The latter is bounded by the faster endpoint. Use own endpoint only for own, physical only for physical, both for custody and legacy. A larger necessary speed excludes the fixed forecast family but is not a bound for individual branches or endogenous paths. No single-month public output.",
+  "certification": "Main LP uses direct age shares and coverage variables. Validate raw tonne inequalities, monotonicity and single-route restrictions. Price dual coefficient defects at finite upper bounds and subtract 1e-10. Cross-check every LP with independent lifetime-coupling vertices and all-pairs elimination of coverage. Reconstruct shares and levels and verify dual bounds, count classifications, and retain row-level primal and dual evidence only locally. Repeat on editions A and B. Publish signed, rounded group aggregates only.",
+  "tonnes_tolerance": 0.00001,
+  "positive_lower_months": 1e-7,
+  "solver_tolerance": 1e-10,
+  "dual_buffer": 1e-10,
+  "solver_gap": 1e-7
+}

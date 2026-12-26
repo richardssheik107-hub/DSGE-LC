@@ -1,0 +1,29 @@
+{
+  "id": 485,
+  "parents": [
+    320,
+    326,
+    477,
+    481
+  ],
+  "known": "At #481 all 68 admissible historical free-balance designs admitted the extension to November 2026 when route weights are unrestricted or the July external proxy is required. Their constructed weights are existence witnesses only. This follow-up asks how little the unobserved mix would need to move. Same retrospective evidence, no new test sample.",
+  "calendar": "Use all four printed production amounts including recycling, normalized by their sum, 2024-07 to 2026-06. The #320 printed totals must agree, including April 2025 production. Check the #326 August issue overlap and use the July four-route proxy only where #481 imposed it. Do not treat this external split as actual steel company data. The two source histories use the same production proportions. No change to lot equations, reporting units, stock ranges or inherited exclusions.",
+  "measure": "TV(u,v)=sum(abs(u-v))/2 for two probability vectors. Minimize the maximum one-month TV subject to all prior and extension stock constraints and same ordered two-age rates over the relevant production vintages. With arbitrary July weights start at actual #320 June. In the July-proxy design start at the assigned #326 mix, reporting the June-July move separately. For July-only in the latter the unknown interval is empty and maximum subsequent TV is set to zero by convention. Include every extension prefix and do not use a later observation for earlier feasibility judgments.",
+  "ranges": [
+    "unrestricted",
+    "core",
+    "wide"
+  ],
+  "constraints": "For unrestricted use the original feasible set. Core restricts unknown shares per route to min/max from October 2025 to June 2026, wide to July 2024 through June 2026. In the proxy case the fixed July assignment is included in subsequent limits, never used to calibrate historical maxima. The core comparison threshold is the highest of six within-year, same-report transitions of the later vintage; wide uses all 23 observed transitions including the two year changes, September to October 2025 split and February/March 2026 report seam. Retain counts for the two year seams, split and report switch, test regular transitions without compressing the time axis. A pass requires both range and TV ceiling in constrained tests. No claim that historical extrema are structural bounds.",
+  "proof": "For each case seek a direct witness at the fixed starting mix first. Otherwise lift the product of late survival fractions and unknown production weights into linear variables. Bound intermonth TV jointly on the three categories out before first close, released after first close, retained next month. With constant conditional rates their L1 norm is exactly that of the original mix changes. Use finite column corrections in dual lower certificates and an explicit factorized feasible solution for upper certificates. Use only a root lower bound unless a binary rate partition improves a nonzero gap. Never infer a rejection from local optimization or solver failure. Preserve open cases and upper/lower intervals. A dual on an infeasible linear relaxation or a positive lower bound above the observed threshold rejects historical comparability; a true stock-feasible assignment below that threshold establishes compatibility. No replacement of missing shares.",
+  "limits": {
+    "tonnes": 0.00001,
+    "movement": 1e-7,
+    "numeric": 1e-10,
+    "nodes": 127,
+    "depth": 20,
+    "iterations": 5,
+    "dual_buffer": 1e-10
+  },
+  "coverage": "All 520 histories and two designs with one to five added stock levels. Keep 452 historical exclusions in the previous ledger without repeated solving. For the 680 conditional prefix comparisons check unrestricted, core and wide. A/B. Independent scalar reconstruction of historical limits, primal, mass constraints, calendar, and dual charge. Release grouped counts and rounded summaries, no fitted or measured monthly data or maximum from an identifying one-month span. Historical screens only."
+}

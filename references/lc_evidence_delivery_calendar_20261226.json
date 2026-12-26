@@ -1,0 +1,47 @@
+{
+  "id": 478,
+  "parents": [
+    473,
+    475,
+    "475b",
+    476,
+    "476b"
+  ],
+  "known": "October 2025 as the first later production month was explored retrospectively in #476 and #476b. At H=2 the prior joint test allowed all 8 designs if routes could change separately. With one route changing, 26/32 declining and free cases and 0/32 increasing cases passed. No other break or break-by-omission results for this exercise seen before registration. A sensitivity study, not a change-point estimator or a holdout.",
+  "pins": {
+    "live_vintage_split": "5665e415d998e1823e618a0696d9fdb75528bd1a0ec1fcfc687fa7cc333f8196",
+    "live_route_split": "fb69cf1983e161d67f09b6bcba2c210b1230bf36235408de963cb173d47a6226"
+  },
+  "inputs": "Exactly #476b steel stock, with production by direct process quantities and alternatively the steel survey total allocated using the four original route shares. Existing all and dynamic capacity envelopes, matched and outer-band observations, existing rounding, no changes to the model. Keep current and preceding production month only, both observed at every inventory date. No carry-in, separate new balances or use of private inventory as a regressor.",
+  "timing": "Calendar births July 2024 through June 2026. Score August 2024 through June 2026 except April 2025. Enumerate every calendar month at which the new production cohort rule could start, keeping at least four scored stock dates before and four on/after it in the original window. Thus December 2024 through March 2026 inclusive, 16 dates. Keep April and May 2025 separately even though they have the same split of scored dates. Existing lots retain the rules of their birth month. The October 2025 start is the #476b replication. No redefinition when dropping an inventory constraint.",
+  "sources": [
+    "steel",
+    "direct"
+  ],
+  "groups": [
+    "all",
+    "dynamic"
+  ],
+  "scopes": [
+    "matched",
+    "band"
+  ],
+  "routes": [
+    "sc",
+    "mica",
+    "salt",
+    "recycle"
+  ],
+  "directions": [
+    "down",
+    "up",
+    "free"
+  ],
+  "design": "Each later two-age schedule changes on only the named route, with both ages weakly lower, both weakly higher or signs free. Other routes keep the same age schedule. For comparison use all four routes constant across periods with the actual monthly process composition, and allow all four routes to change under each direction. Record number and interchangeability of routes supporting the full sample, transitions relative to October, ability to accommodate all settings with one route versus switching, and the count requiring multiple changing routes. No ranking of break dates or inferred delivery quantities.",
+  "omissions": "Within each fixed design separately omit each of the 22 inventory constraints while retaining all 24 production records, including the omitted month and April. Check full sample and all 22 omissions for 8 constant designs and 16 x 8 x (4+1) x 3 changing designs: 44344 checks per archive, including 35328 one-route comparisons. Track which exclusions are reversed under an omission, whether any one- or multi-route interpretation survives, and retain any near-tolerance exceptions. Do not select a best omitted observation.",
+  "certificates": "Use a nonnegative two-duration mixture per active route and vintage. Retention in month zero is the sum of both shares, month one is the second share. Recover tonnage constraints, nonincreasing retention, direction rules, nonnegative slack, dual lower bound with finite-box rounding correction. Check every primal and dual independently using original observed levels and a direct retained-share representation. Repeat on A and B; audit October all 96 old classifications and objective intervals, plus #476 controls and #475/475b full and omitted fixed runs. Missing or numerical issues stay unresolved, never count a failed optimizer as an exclusion.",
+  "tonne_tolerance": 0.00001,
+  "positive_lower_months": 1e-7,
+  "dual_roundoff": 1e-10,
+  "release": "Only aggregate counts across at least the scenario dimensions, documented hypothetical cutoff dates and source fingerprints. Never release raw monthly observations, individual deletion dates, route retention rates, dual vectors or company-level figures. Detailed records are private."
+}

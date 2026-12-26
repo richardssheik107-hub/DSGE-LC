@@ -1,16 +1,17 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](476b_lc_live_route_split.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](485c_lc_delivery_screen.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
 
-[最新取舍](476b_lc_live_route_split.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
+[最新取舍](485c_lc_delivery_screen.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
 | 想弄清的问题 | 推荐阅读顺序 |
 | --- | --- |
 | 真实数据已经覆盖到何时？ | [原月历](319_lc_emp_calendar.md) → [期现与实物](321_lc_emp_market.md) → [216](339_lc_emp216.md) → [钢联补充](348_lc_emp_steel.md) |
+| 钢联补核后，哪些库存解释仍然成立？ | [来源进度](../data/catalog/20261226/README.md) → [披露时点](Delivery_clock_20261226.md) → [企业产销](479_lc_delivery_firms.md) → [交货与库存取舍](485c_lc_delivery_screen.md) |
 | 公告前的报价能够解释多少产量和升贴水？ | [报价日](449_lc_live_prequote.md) → [产量](453_lc_live_output_increment.md) → [价格预期](457_lc_live_basis_expectations.md) → [双合约](464_lc_live_joint_quotes.md) |
 | 厂库调查与模型在哪里对不上？ | [方向](462_lc_live_market_follow.md) → [覆盖月数](467_lc_live_coverage_level.md) → [工艺周转](471_lc_live_route_turnover.md) → [共同改善的界限](472_lc_live_coverage_direction.md) → [市场对照](472a_lc_live_decision.md) |
 | 用实际产量能否追溯期初库存？ | [逐批追踪](473_lc_live_cohort_turnover.md) → [42 个月生产史](474_lc_live_prior_production.md) → [钢联实产](475_lc_live_survey_turnover.md) → [固定窗口更换来源](475b_lc_live_survey_comparator.md) → [分批次检查](476_lc_live_vintage_split.md) → [单工艺调整](476b_lc_live_route_split.md) |
@@ -30,7 +31,7 @@
 
 <!-- research-index:start -->
 
-共 608 篇，分为 47 组。可在本页搜索编号或关键词，或从下表跳转。
+共 616 篇，分为 48 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -81,6 +82,7 @@
 | 458–462 | [两份库存调查的共同约束](#section-458) | 5 |
 | 463–469 | [客户货权、双合约报价与库存覆盖](#section-463) | 7 |
 | 470–476b | [库存周转、生产工艺与可行边界](#section-470) | 10 |
+| 477–485c | [企业交付、库存调查与生产批次](#section-477) | 8 |
 
 <a name="section-1"></a>
 
@@ -1110,6 +1112,23 @@
 | 475b | [统一生产历史起点后，换用钢联产量能否解释厂库](475b_lc_live_survey_comparator.md) | [程序](../scripts/lc_evidence/live_survey_comparator.py) · [结果](validation/lc_evidence_live_survey_comparator_20261225.json) · [测试](../tests/test_lc_live_survey_comparator.py) |
 | 476 | [按生产月区分新旧批次，能否同时解释前后两段库存](476_lc_live_vintage_split.md) | [程序](../scripts/lc_evidence/live_vintage_split.py) · [结果](validation/lc_evidence_live_vintage_split_20261225.json) · [测试](../tests/test_lc_live_vintage_split.py) |
 | 476b | [留存率只在一种工艺上变化，哪种方向能与厂库相容](476b_lc_live_route_split.md) | [程序](../scripts/lc_evidence/live_route_split.py) · [结果](validation/lc_evidence_live_route_split_20261225.json) · [测试](../tests/test_lc_live_route_split.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-477"></a>
+
+### 477–485c　企业交付、库存调查与生产批次
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 477 | [厂库中由模型解释的部分，每月至少要变动多少](477_lc_delivery_balance.md) | [程序](../scripts/lc_evidence/delivery_balance.py) · [结果](validation/lc_evidence_delivery_balance_20261226.json) · [测试](../tests/test_lc_delivery_balance.py) |
+| 478 | [更换生产批次的分界月，厂库结论是否改变](478_lc_delivery_calendar.md) | [程序](../scripts/lc_evidence/delivery_calendar.py) · [结果](validation/lc_evidence_delivery_calendar_20261226.json) · [测试](../tests/test_lc_delivery_calendar.py) |
+| 479 | [同属盐湖工艺，增产后留在厂内的数量怎样核实](479_lc_delivery_firms.md) | [程序](../scripts/lc_evidence/delivery_firms.py) · [结果](validation/lc_evidence_delivery_firms_20261226.json) · [测试](../tests/test_lc_delivery_firms.py) |
+| 481 | [两个月的批次规则能否延续至 2026 年 11 月](481_lc_delivery_extension.md) | [程序](../scripts/lc_evidence/delivery_extension.py) · [结果](validation/lc_evidence_delivery_extension_20261226.json) · [测试](../tests/test_lc_delivery_extension.py) |
+| 482 | [周度库存能区分厂库、代持与交货吗](482_lc_delivery_weekly.md) | [程序](../scripts/lc_evidence/delivery_weekly.py) · [结果](validation/lc_evidence_delivery_weekly_20261226.json) · [测试](../tests/test_lc_delivery_weekly.py) |
+| 485 | [延续厂库解释，需要多大的工艺份额变化](485_lc_delivery_movement.md) | [程序](../scripts/lc_evidence/delivery_movement.py) · [结果](validation/lc_evidence_delivery_movement_20261226.json) · [测试](../tests/test_lc_delivery_movement.py) |
+| 485b | [限制工艺构成，还是限制调整速度](485b_lc_delivery_refinement.md) | [程序](../scripts/lc_evidence/delivery_refinement.py) · [结果](validation/lc_evidence_delivery_refinement_20261226.json) · [测试](../tests/test_lc_delivery_refinement.py) |
+| 485c | [钢联补核后，库存解释多了哪些约束](485c_lc_delivery_screen.md) | [程序](../scripts/lc_evidence/delivery_survey_release.py) |
 
 [返回分主题目录](#分主题目录)
 

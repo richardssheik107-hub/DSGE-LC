@@ -1,0 +1,27 @@
+{
+  "id": "485b",
+  "parents": [
+    477,
+    481,
+    485
+  ],
+  "known": "Only the unresolved conditional comparisons in the original #485 run are eligible. The original statuses and thresholds remain immutable. In edition A, 54 such comparisons over September to November are restricted to band measurement and specific routes. Cross comparisons share the same observations. No new data or fit of external quantities.",
+  "conditions": [
+    "both",
+    "box",
+    "speed"
+  ],
+  "counterfactuals": "Keep the exact #485 prefix, fixed starting composition, production-source convention, historical stock support, forward stock bounds, rate restrictions and no change to an allocated lot across ages. Recheck the two original restrictions together, hold only the range of each route share with trivial TV<=1, and hold only the historical maximum monthly TV with a full simplex. Dropping both has already produced a #481 feasibility witness. Reuse corresponding legacy versus custody and point versus band historical statuses rather than rerunning non-open designs. Do not infer a route-specific mechanism from aggregate observed inventory.",
+  "method": "Direct feasibility witnesses or certified separation. The TV constraint uses an identical conditional exit profile for each route before and after the unknown observations. Strengthen #485 by placing both observed share bounds on every joint exit cell and imposing all valid linear bound products with the rates. Tighten age-specific survival bounds using signed dual certificates on the historical stock inequalities alone. Refine the rate and/or monthly share box only for ambiguous comparisons and preserve any cells not resolved at the fixed budget. Search for witnesses with auxiliary linear and smooth optimizations only; no solver status is a feasibility certificate. An impossible prefix can be extended by restriction logic, never the reverse. Do not use subsequent data to calibrate an earlier decision.",
+  "verification": "Independently replay every nonnegative inventory allocation, amount and adjacent TV, dual charge for any rate bounds, finite-column separation and branch partition. All four routes and two ages retained. Distinguish no-solution under both priors, under share boxes alone, under movement alone, and their interaction. Record all prefix outcomes, no restricted observations outside private files. Two versions and grouped public evidence only.",
+  "limits": {
+    "box_nodes": 2047,
+    "depth": 26,
+    "tonnes": 0.00001,
+    "probability": 1e-9,
+    "minimum_dual": 1e-8,
+    "deduction": 1e-10,
+    "alternations": 6,
+    "direct_steps": 250
+  }
+}
