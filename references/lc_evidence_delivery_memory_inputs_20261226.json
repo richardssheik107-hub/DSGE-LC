@@ -1,0 +1,10 @@
+{
+  "id": 557,
+  "parents": [359, 361, 449, 480, 535],
+  "window": "The original 22 scored targets and their immediate preceding calendar months. The same-day April 2025 bulletin remains excluded. Keep the March 2026 delayed opening without shifting either observation.",
+  "g": "Signed #359 industry production-plan bulletin for the target: log(planned/prior) using the prior-month realized output printed in that same bulletin. Available at the target bulletin's publication.",
+  "prev": "Signed #361 previous calendar month's tenth exchange session: log of the close of the LC contract expiring in the target month divided by the same-session SMM spot quote. Require an active contract and a quote strictly earlier than the target bulletin date.",
+  "separation": "Fit inputs use only the #359 issue and #361 predecessor-session fields. The target outcome, spot surprise and any bulletin-eve futures repricing are excluded from the fit. Hash checks authenticate the whole signed CSV before projecting the authorized fields.",
+  "audit": "A separate read-only check compares the reconstructed moments with the #535 market observation path and the signed opening calendar. Require D0 strictly earlier than the bulletin and the bulletin strictly earlier than D. Record the delayed opening and whether the plan is observed after the prior quote. Calendar-date ordering does not establish an earlier intraday release or make the plan available at the model's prior decision.",
+  "scope": "Historical inversion conditional on two released moments. The input check provides no prospective forecast, structural identification, or proof of an intraday information set."
+}

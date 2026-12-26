@@ -1,10 +1,10 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](549_lc_delivery_plans.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](570_lc_delivery_announcement.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
 
-[最新取舍](549_lc_delivery_plans.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
+[最新取舍](570_lc_delivery_announcement.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
@@ -16,6 +16,7 @@
 | 同一条路径能否连续覆盖价格、产量、库存与升贴水？ | [首期创新与上期决策](489_lc_delivery_arrival.md) → [市场联合对照](519_lc_delivery_mechanisms.md) |
 | 上期排产和期货持仓能否解释价量偏差？ | [先决条件与去库](531_lc_delivery_history.md) → [反推上期资源](504_lc_delivery_prior_resource.md) |
 | 真实公告如何影响价量判断，厂库为何仍下降？ | [调查月与排产](549_lc_delivery_plans.md) → [双期限与复核](Delivery_replay_20261227.md) |
+| 当月排产能否直接覆盖上期计划？ | [更新后重解与时间核查](570_lc_delivery_announcement.md) |
 | 钢联补核后，哪些库存解释仍然成立？ | [来源进度](../data/catalog/20261226/README.md) → [披露时点](Delivery_clock_20261226.md) → [企业产销](479_lc_delivery_firms.md) → [交货与库存取舍](485c_lc_delivery_screen.md) |
 | 公告前的报价能够解释多少产量和升贴水？ | [报价日](449_lc_live_prequote.md) → [产量](453_lc_live_output_increment.md) → [价格预期](457_lc_live_basis_expectations.md) → [双合约](464_lc_live_joint_quotes.md) |
 | 厂库调查与模型在哪里对不上？ | [方向](462_lc_live_market_follow.md) → [覆盖月数](467_lc_live_coverage_level.md) → [工艺周转](471_lc_live_route_turnover.md) → [共同改善的界限](472_lc_live_coverage_direction.md) → [市场对照](472a_lc_live_decision.md) |
@@ -36,7 +37,7 @@
 
 <!-- research-index:start -->
 
-共 628 篇，分为 53 组。可在本页搜索编号或关键词，或从下表跳转。
+共 629 篇，分为 54 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -93,6 +94,7 @@
 | 511–519 | [工艺、库存分项与跨月价量对照](#section-509) | 3 |
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
+| 570 | [公告后的条件重解](#section-570) | 1 |
 
 <a name="section-1"></a>
 
@@ -1196,6 +1198,16 @@
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
 | 549 | [怎样把排产公告放回价格和库存检验](549_lc_delivery_plans.md) | [结果](validation/lc_evidence_delivery_history_release_20261226.json) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-570"></a>
+
+### 570　公告后的条件重解
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 570 | [新排产能否解释产量、库存和价格的共同变化](570_lc_delivery_announcement.md) | [结果](validation/lc_evidence_delivery_update_report_20261226.json) |
 
 [返回分主题目录](#分主题目录)
 

@@ -1,0 +1,19 @@
+{
+  "id": 553,
+  "parents": [
+    441,
+    493,
+    544,
+    550
+  ],
+  "scope": "Diagnostic at the cut between an unchanged #544 parent and a re-solved #550 child forest. No observations or solutions were used in design. The forest starts at j=1, or j=2 for the registered delayed score, and uses the eight stored high-collateral representatives at every split. The original trees and new subtrees must be certified independently. No root or optimization changes are made by this test.",
+  "control": "Use the old state and controls at j-1. Rebuild the full 16 children with the independent timed transition and compare to the model transition and stored high representatives. Verify original parent residuals, the original producer schedule Euler, and futures valuation and holdings on the old children as a positive control. Preserve a separate residual for every parent and refuse invalid control trees. Check the shell of all 4 levels plus root, opening high sign, and all 26 nonplan coordinates at the forest cut. Require one positive new ratio, with X[17]=ratio*X[4].",
+  "plan": "Compute the original parent's common planned quantity H and the inherited Hnew at the updated cut. Flag Hnew-H independently of optimality. Using equal successor probability and the child's new producer consumption, test H and Hnew separately against the producer marginal-utility-weighted mean of child output. Show signed normalized quantity errors and actual raw and scaled schedule rows 18. Under m.link=0 with a fixed parent, substituting Hnew only in that row is a counterfactual schedule test. It cannot repair the submitted parent. Do not introduce an announcement equation.",
+  "pricing": "Report I,D,F valuations from consumption-normalized kernels. Check all three unconstrained premia when free. For the near quota apply the original box clearing projection, including its common shadow price, and the one-sided owner premia at a binding upper/lower position. Positive premia at upper limits and negative at lower limits are permitted. Retain raw and scaled model rows 10:13 separately from direct owner diagnostics and inherited contracts. This is conditional on the certified slack collateral case.",
+  "other": "Supply t.equations with actual allocations of the new forest's first states and controls. A residual that regenerates states using the old transition is inappropriate for this comparison. Test every raw and scaled equation at the unchanged parent, disaggregating schedule, futures, bond and other economic rows. Include the six capacity complementarity rows. All new child state coordinates other than the plan must still agree with the old transition. These seam tests need not imply a joint equilibrium even if no diagnostic rejects.",
+  "groups": "Report deficient parents, pairs and dates per restriction only when all 22 #489 book targets and all eight original pairs are available for the same timing and quota design. Each ordinary date contributes 8 stored parents, the delayed date contributes 64. Do not count collateral twins twice. Do not pool incomplete supports or release signed errors or individual dates. If any case is unavailable, return coverage counts only.",
+  "raw": 1e-8,
+  "state": 1e-11,
+  "position": 1e-12,
+  "tests": "Synthetic only. Test unchanged positive control, isolated inheritance, old and new schedule criteria, non-uniform producer weights, quota corner signs, changed future valuation, correct use of the new state, delayed support and suppression for incomplete calendars."
+}
