@@ -1,0 +1,15 @@
+{
+  "id": 516,
+  "parents": [489, 492, 495, 510],
+  "stage": "Retrospective diagnostic. An independent private replay of #489 and #510 motivated the test and preceded this registration. No new fitting or sign selection. Apply the same procedure separately to #495 after certification.",
+  "dates": ["2024-08", "2026-06"],
+  "exclude": "2025-04",
+  "delayed": "2026-03",
+  "dead": 1e-10,
+  "transforms": ["mean_log", "log_mean_ratio", "log_ratio_means"],
+  "scope": "Use real monthly spot growth and each of primary and steel monthly output growth from #484. Reconstruct versions A and B from signed ledgers. Require intact complete 64-path months, or 512 paths in delayed March. February children coincide with March parents at the shared December opening. Never score a partial date as full or join distinct openings into a path.",
+  "direction": "Signs of each log growth component use the stated zero band, including ties in the denominator. Give each month equal weight and each compressed path equal probability within month. To express frequencies as counts, use 512 units per month by multiplying regular counts by eight. These units are probability weights, not independent observations. Compute date-level signs from each transformation separately.",
+  "joint": "For market log growth y and positive parent and child vectors P and C, test whether the origin belongs to the convex hull of the paired vectors log(C/P)-y, C/P-exp(y), or C-exp(y)*P, respectively. Use one common probability vector for price and output. Include boundary points. Check the planar hull against angular separation away from the numerical boundary.",
+  "limits": "Arbitrary nonnegative weights may differ across dates, surveys and transformations. This optimistic necessary condition permits laws inconsistent with the signed kernel and history. Membership does not establish equilibrium, a feasible time path, likelihood, causality or forecast accuracy.",
+  "disclosure": "Only full-window counts after exact agreement across A and B. Suppress incomplete model panels. Keep dated diagnostics, partial support, provenance and precise values outside the repository."
+}

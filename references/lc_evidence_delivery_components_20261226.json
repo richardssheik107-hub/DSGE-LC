@@ -1,0 +1,13 @@
+{
+  "id": 517,
+  "version": "20261226.1",
+  "parents": [477, 480, 489, 495, 510],
+  "design_status": "Retrospective consolidation after the private signed #489 inventory-decomposition check. A separate family is never used to fit, repair or replace missing #489 rows.",
+  "calendar": "Use the #480 22 main target dates. Read signed p/c states for four combinations of demand timing and position rule. The ordinary target uses layer 0 to 1. March 2026 retains its signed delayed layer 1 to 2. Read A and B independently, require exactly the same accepted levels and support, and preserve the missing-family ledger. Do not fill or average over missing dates when publishing a full-window statistic.",
+  "stock_mapping": "Model saleable is inv; model producer earmarked is earmarked; model client-owned is client. Own equals saleable plus producer earmarked. Physical equals own plus client. Compare signed physical levels with the reconstructed sum at both ends, then sum exact printed-decimal differences in levels. Classification uses a 1e-10 level tolerance; the saleable zero boundary is absolute inv no larger than 1e-8. Literal zeros and parent/child counts are separate. No mapping to survey custody or company title is identified.",
+  "weights": "Compute a separate equal-branch mean within each setting and target date. Compute each date mean giving one quarter to each of the four settings. Give each of the 22 dates equal weight in the full-window average. March's larger set of histories does not change its date weight. These weights apply to shares. The denominator is minus the equally weighted mean net physical change, if it is positive above tolerance. An account's signed contribution is minus its corresponding mean level change divided by that denominator. Report full-window directions, per-setting counts of monthly mean declines, and aggregate zero-boundary counts only. Branch-level results and support remain in the local destination folder.",
+  "cli": [
+    "python -B -X utf8 -W error -m scripts.lc_evidence.delivery_components --base \"$d26\" --dest \"$d26/组成517组489\" --family 489",
+    "python -B -X utf8 -W error -m scripts.lc_evidence.delivery_components --base \"$d26\" --dest \"$d26/组成517组495\" --family 495"
+  ]
+}

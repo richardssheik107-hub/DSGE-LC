@@ -1,0 +1,16 @@
+{
+  "id": 489,
+  "parents": [
+    480,
+    483,
+    484,
+    486,
+    441
+  ],
+  "question": "Before testing new economic equations, can conditioning on an actual realization of the shock kernel at the first decision, instead of the #480 deterministic root, remove the mismatch in the physical and price signals?",
+  "known": "Inspected #480/#483 depth 4 results including root discrepancies. Parent cover and planned quantities are often outside, and #486 excludes 18/22 joint production and inventory movements. These are retrospective challenges. No economic changes and no inference that prior contracts were measured.",
+  "target": "Use both main and late calendars as registered in #480,#483. Depth four, neutral inherited delivery book only, all original demand timings and both position rules. Index by balance month, not by outcomes. In February and March 2026 use the same dated origin, score distinct layers. The 22 historical and 5 extended months do not make 27 independent roots. The root has the same inherited quantities, prices, contracts, construction, financing and zero prior demand news as #480. It is a conditional counterfactual, not necessarily a reachable vintage.",
+  "shocks": "At the first decision after the reported balance use each of the 16 original sign vectors with 1/16 probability and the original loadings. Shock the first four coordinates of the anchored state. The third state index 3 is collateral: solve the +1 member of each adjacent pair and require the other member to pass independent transition, equilibrium and collateral checks at all dynamic and terminal levels with identical choices. Count failures, no extrapolation for a missing twin. Keep the existing future kernel, timing, 27 states, 32 choices, terminal law, asset and physical constraints, tolerances and parameter values.",
+  "solver": "Preserve the #480 and #483 depth-four certificates. For each demand rule, position rule and triple of signs, continue in opening coverage order across 26 distinct balances. Reuse the previous accepted solution if at most 0.10 months away. Otherwise start at the same dated no-news full solution. If the first attempt fails, retain it and retry from the same dated no-news solution via half-amplitude at the first state only. The intermediate candidate is never scored. Only retain full-scale pairs as successes, report all attempts. Cross-date reuse is solely a numerical warm start. Independent B replay of all immutable receipts and all saved acceptable branches, no training, no feedback from actual realizations.",
+  "score": "Separate #490 changes at matched #480 zero offset versus 16 roots. Re-evaluate raw unconditional changes and prior and price-kernel updates using unchanged clocks and denominators across complete roots. Parent diagnostics: observed previous factory cover and announced growth, prior basis where available, individually and jointly with child production/stock, plan execution errors. Realized parent factory stocks are ex post diagnostics only. Show the raw vs adjusted difference. Do not treat a public plan as necessarily the internal plan. Keep all failures."
+}

@@ -1,0 +1,26 @@
+{
+  "id": 518,
+  "parents": [
+    441,
+    509
+  ],
+  "question": "At fixed activation, total output and assigned toll lots, can the observed change in the ratio of total spodumene to total mica production fit a physically reallocated branch?",
+  "motivation": "The first #509 comparison reported relative output changes outside the signed solutions. This conditional exercise is a diagnostic relaxation. The support is not a new equilibrium, and measured relative changes are not a cost series.",
+  "inputs": "Use #509's verified 27-state, 32-control production ledger at a parent and its eight ordered physical successors. Retain the existing collateral twin compression. Inputs use the same output survey change interval q=[lo,hi] in natural logarithms, not the activation or utilization interval. No re-estimation, observation selection or replacement of missing outcomes. No assumption of a common occupation measure across branches.",
+  "line_accounting": "Route order is spodumene, mica, salt. At each date O_i=hours_i*other_i (own slots), U_i=usable*O_i and t_i is the submitted route's toll output. Dedicated idle toll capacity cannot be used by own production. Preserve every t_i and its mix, the activation vector, and the sum of own tonnes. The admissible own range is closed from zero to U_i. The model's original strict operating margins, feed stocks, purchasing, activation FOCs, budgets, and transitions are not jointly re-solved after reallocation.",
+  "two_lines": "With salt fixed let M=owned_s+owned_m and x be own spodumene. Then L=max(0,M-U_m), H=min(U_s,M) and own mica is M-x. The total log ratio r(x)=log(t_s+x)-log(t_m+M-x) increases strictly, so the exact interval is [r(L),r(H)]. Include both lower and upper boundaries and positive toll lots even when a route's own amount becomes zero.",
+  "three_lines": "With salt free let B=sum owned. The minimum is attained at x=max(0,B-U_m-U_z), y=min(U_m,B). The maximum is attained at x=min(U_s,B), y=max(0,B-U_s-U_z). Remaining own salt B-x-y is feasible at both pairs. Continuity over a convex domain gives the full interval. Physical emptiness within the signed solver tolerance must remain uncertain, never silently normalized.",
+  "time": "Report fixed_salt_child, fixed_salt_both, all_routes_child and all_routes_both separately per pair. For child only subtract the signed parent's log ratio from each child bound. For both dates subtract the parent upper bound from the child lower and parent lower from child upper. These are independent per-edge relaxations. A parent chosen anew for each child need not work jointly across siblings. Retain all eight child identities rather than averaging or convexifying branches.",
+  "cost": "Only for fixed salt, original parent and nonempty survey intersection. Keep original own-cell marginal slopes s_i, base r0 and ore shadow pressures rho_i=kR*u_i. The common material and level terms cancel. D(x)=s_s(x/O_s-r0)+rho_s-s_m((M-x)/O_m-r0)-rho_m. Check the original difference against the two own-capacity rents. Reoptimize only the relative split, allowing new one-sided rents, not the old cap multipliers held fixed. With a relative additive wedge W on spodumene minus mica, interior optimality gives D+W=0, the lower endpoint permits D+W>=0, and the upper permits D+W<=0. A singleton permits any W.",
+  "objective": "Invert the observed interval at the original parent using the monotone total ratio, obtaining an admissible own interval [l,h]. Since D increases, the least absolute relative wedge is max(0, D(l) if l>L, -D(h) if h<H). Use the closest point to the no-wedge optimum. A binding physical endpoint can support zero wedge. Negative W makes spodumene relatively cheaper. Return signed, absolute, target log change and implied own allocation. Also report a conservative lower bound after expanding the observed log interval by the comparison tolerance to avoid a numerical demand for a positive rent at a nearly tied endpoint. No cost estimate is attached to a separated or unresolved pair. Units are model marginal price per own tonne.",
+  "tolerance": 1e-8,
+  "state_tolerance": 1e-11,
+  "classification": "Compare closed log intervals branch by branch. A zero distance is compatible, a strictly positive distance within tolerance is uncertain, larger distances are separated. For absent conditional wedge values use the eligibility mask and never include placeholders in a release. Preserve numerical ambiguity near capacity inconsistency. No equilibrium or industry cost interpretation is allowed.",
+  "tests": "Synthetic routes and vertices only. Cover exact extrema by independent box-plane enumeration, the fixed toll versus free own distinction, a free-salt expansion, a both-date expansion, lower and upper endpoint rents, a singleton, direction and magnitude of the marginal wedge, a tolerance-scale gap and input integrity. No actual #489 controls, observations, tree solutions or large calculations.",
+  "sources": [
+    "scripts/lc_evidence/delivery_capacity_branches.py",
+    "scripts/lc_evidence/live_cap.py",
+    "scripts/lc_evidence/live_cap_book.py",
+    "scripts/lc_evidence/feed_access.py"
+  ]
+}

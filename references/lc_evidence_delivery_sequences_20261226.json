@@ -1,0 +1,14 @@
+{
+  "id": 514,
+  "parents": [
+    480,
+    483,
+    489,
+    495,
+    510
+  ],
+  "timing": "Before inspecting aggregate #489 or #495 market results. Same measured opening and certified paths, no reinitialization over the follow-up months and no new terminal solve. Earlier unshocked first-stage experiments and data summaries are known. This is an ex post support test.",
+  "paths": "Enumerate 1/2/3 consecutive dated changes, starting with each scored target date from August 2024 to June 2026 (April 2025 absent). Require a contiguous sequence of registered calendar months. Compare whole paths from the first opening, allowing no cross-date reselection of the opening or innovation. All scored decisions must be nonterminal. Only allow depth four. March 2026 starts at the delayed parent on the common December 2025 anchor. Equal sign probabilities and positive collateral twins verified. No added weight for duplicated or overlapping dates.",
+  "statistics": "Log spot change, log primary or steel output change, log factory physical stock change (including customer goods), current log forward premium. Compare each variable separately, price with output, output with stock, the three physical/spot coordinates and all four together. Apply 1e-10 dead band to model and observations symmetrically. A tie only matches a tie. Report path support, mass and unmatched months. Also report the marginal-month and reset-at-each-date counterfactual support for the exact same windows. Distinguish support lost due to incompatible branches within one tree from support changes under separate initial conditions. No inference or structural probability attributed to the frequencies of overlapping windows.",
+  "interpretation": "Weekly shipments, coverage and contemporaneous slopes are different objects. Passing signs is weaker than explaining magnitudes; failure at a single exact sign is not a test of statistical significance. Do not concatenate paths from different policies or assume the unobserved states equal a fresh monthly reset. Retain every missing result. Public aggregates only with at least six windows."
+}

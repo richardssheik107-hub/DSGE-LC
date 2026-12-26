@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-26　逐月走势与连续路径
+
+[四期条件解](docs/489_lc_delivery_arrival.md)恢复首期创新，复核原始方程和上期最优条件。[同窗市场核验](docs/519_lc_delivery_mechanisms.md)分别检查价量变化方向、幅度、三个月连续走势以及分工艺调配。新增[回收口径](docs/511_lc_delivery_recycling.md)和[产线投产证据](docs/512_lc_delivery_events.md)。
+
 ## 2026-12-26　厂外库存与分工艺产能
 
 新增四个[周库存端点](docs/506_lc_delivery_offsite.md)。分开检查月末缺口、贸易商代持范围与厂内外调拨。[直接读取产能柱](docs/508_lc_delivery_capacity.md)后，在相同月份核对了辉石与云母的相对产能和负荷。保留读图误差与跨调查口径差异。

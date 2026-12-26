@@ -1,0 +1,17 @@
+{
+  "id": 492,
+  "parents": [452, 480, 483, 484, 489],
+  "purpose": "Compare actual-market errors at the same dated stock openings with and without the verified first-decision innovation. Keep four-period depths, neutral inherited delivery, both demand timings and both position rules. Retrospective comparison with no parameter or shock selection.",
+  "windows": {
+    "all": 22,
+    "through_sep25": 13,
+    "after_sep25": 9,
+    "common_lag": 21,
+    "delayed": 1,
+    "extension": 5
+  },
+  "outcomes": "Main: previous-book spot change, output growth using the primary and steel definitions separately, steel factory stock growth, and log forward premium. Use the original same-contract pre-announcement close, previous basis, and announcement plan from #484. Extension: steel total output and factory stock growth only, July through November 2026. No quoted signal or observed basis in the extension weights.",
+  "weights": "Each compressed parent is equally likely before observations and each parent has eight equally likely physical children. Each compressed innovation represents two checked collateral twins. New ordinary/delayed branches expand by 4/8; fixed branches expand by 2/4. Adjusted prior parent weights use the unchanged #484 plan and previous-basis widths. Extension parents use only the plan width. In the main kernel multiply the parent weights and common conditional branch probability by the #452 signal likelihood, then normalize once over the date's full array. No use of realized production, spot or inventory in weights.",
+  "methods": "Raw is the original equally weighted equilibrium mean. Prior and kernel report the #484 published-plan and direct-spot anchored corrections alongside the original equilibrium means under these same weights (raw_prior and raw_kernel). The extension uses the weighted plan correction and the weighted raw equilibrium alongside the raw and direct methods. Main direct is previous basis plus pre-announcement price change, the survey plan, zero stock growth and zero current basis. Extension direct is the survey plan and zero stock growth. Shared prior/kernel prices never count as structural improvement.",
+  "comparison": "Use the identical paired dates, targets and denominator for old/new and direct. Use #484 normalized root mean square error by outcome and equal-weight joint root mean square; report strict monthly and linked-delete wins. Each deletion removes both the month and the next month's linked change. Preserve available pairs and dates common to all four policy rules. Explicitly report whether each window is complete. The single delayed date can show support and diagnostics, not a robust window score. Branch support checks raw outcome extrema and output relative to plan separately. Keep physical coverage and leaf free stock diagnostics without confusing model-owned and customer stocks. No full-window support, gain, or publication from missing roots. Licensed dates and exact rows stay private."
+}

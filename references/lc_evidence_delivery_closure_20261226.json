@@ -1,0 +1,23 @@
+{
+  "id": 495,
+  "parents": [
+    441,
+    480,
+    489,
+    493
+  ],
+  "question": "Does the large mismatch reflect unconstrained inherited planning and futures at the measured balance? Close only the four prior plan, pricing and futures position conditions at a common ancestor to all signs, keeping actual opening physical stock, bonds, orders, productive states and original mechanism fixed.",
+  "status": "Design after seeing #480/#483 depth four and #491 denominator evidence. No aggregated #489 or #493 results viewed. A prior with fixed arbitrary assets, stock quantity, capacity and commitments need not exist. Even agreement with these four conditions is only local partial closure. We do not impose the preceding inventory, production, construction, bond or order FOCs or verify resources at the missing ancestor. No change of actual equations, terminal law, innovations, price information or tolerances.",
+  "sample": "Both previously selected demand timings and both position rules at 26 distinct measured balances, plan and realized stocks known only at the declared target date, #480 neutral delivery book, #489 full first innovation, 4 further levels. Share 2025-12 balance for the two applicable target months. Incomplete 16-sign families remain excluded from the solver with an explicit missing flag. Never mix policies or histories to solve. Compare to the same dated signed control. No improvement inferred from filtering failures.",
+  "algorithm": "Initialize from the full #489 decision arrays. Choose hI,hD,F,H jointly at the immediate prior balance node. hF=-hI-hD. Compute root marginal-utility price and quantity means under even probabilities, not price-weighted observations. H equals producer tilted Q. For free holdings set each tilted price to F; for near require original projected residual for normalized valuations and the same volume. Simultaneously solve the 4 common conditions and all future equations using a bordered Newton system. Each iteration recomputes conditional elimination, Schur complement with complex directions and allocations. Up to 18 iterations and 10 halvings. Evaluate dynamically raw plus scaled as in #441, anchor scaled normalization at the prior node for the extra four normalized (not unscaled old utility) rows, internal 1e-10, final 1e-8 including independent verification for all 16 signs and both raw and scaled branch equations. For h and H/F left at a different initial optimum, no after-the-fact substitution.",
+  "controls": "Reproduce #441 children of an interior dynamic node with known parental choices. Check common conditional rows against an independent calculation, binding signs, and recover known values after a perturbation in H and F. Begin with a depth-two subtree so that the terminal law and all dynamic conditions of that subtree are unchanged. Check known depth-four forecasts separately. Save all unsuccessful trials and analyze why they fail. Two-step warm starts only if separately recorded. Exact candidates alone enter paired comparisons.",
+  "outcomes": "Use the same diagnostics and filing clocks as #490 and #492. Compare the different prior positions, plan, forecast errors, unconditional and updated, and the remaining #494 necessary constraints. Distinguish raw production and its base, steel/primary quantities and posterior/observational weighting. Do not claim an infinitely rolling equilibrium, structural parameter estimates or a stand-alone mechanism effect.",
+  "solver": {
+    "depth": 4,
+    "internal": 1e-10,
+    "required": 1e-8,
+    "iterations": 18,
+    "backtrack": 10,
+    "step": 1e-24
+  }
+}

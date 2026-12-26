@@ -1,0 +1,22 @@
+{
+  "id": 484,
+  "parents": [
+    480,
+    483,
+    452,
+    453,
+    467
+  ],
+  "known": "Historical signals and target series, old policy summaries and early solver traces already reviewed. No new market scores seen. No re-estimation. All perturbations diagnose sensitivity, never pick the best shock or fit each date. Failing roots retain failure reasons, no full-sample improvement claim if incomplete.",
+  "main": "2024-08 to 2026-06 excluding 2025-04, primary and steel survey quantity separately. Same target-month nominal close signal before bulletin and previous log basis as #452. Prior and price kernel get identical parent weights from model planned output growth and log forward premium, using #452 widths. Single parent for layer zero, eight parents for delayed root. Use fixed #452 per-date width and count compression back to 16 shock signs. Raw structural predictions are unconditional means over both parent and child shocks. Common direct benchmark [previous basis plus repricing, g=survey log plan growth, 0 inventory change, 0 log basis]. Corrections replace the last three with [g+E(log actual/plan), E(log inventory change), E(log basis)]. All methods evaluated on realized log spot change, log output change, log steel factory stock change and log forward/spot, jointly and componentwise. The common spot update is not structural credit. Report actual coverage and predictive stock coverage in months and separately report opening to root physical retention, steady zero-free-stock frequency, and dated initial support.",
+  "windows": {
+    "all": 22,
+    "through_sep25": 13,
+    "after_sep25": 9,
+    "common_lag": 21,
+    "delayed": 1,
+    "extension": 5
+  },
+  "extension": "July to November 2026. Survey output and factory stocks only, no patched prices, compare plan plus zero stock change with raw and prior. Test all 5 together. Prior=uniform when one parent, conditional quantity is anchored to the plan. Quantities gross of recycling not interchangeable with primary output. t-1 inventory at time of t bulletin is not assumed known.",
+  "statistics": "For each design retain all successful roots as diagnostics; separate common support across designs. Report loss by coordinate divided by sum of squared observed changes or basis levels and equal-weight square root of their mean. Lower is better. No changing the denominator across methods. Record strict joint improvement, wins by variable and changes after deleting each level with both adjacent differences. No robust gain if any component beyond common price becomes worse, losing joint after deletion, in either output scope or either historical half. Include direct coverage of dated changes by the range of all child branches before producing a point prediction, including plan-relative output errors. Cases outside every branch cannot be recovered by any probability weights within that tree. Separate targets outside a range from violation of an equilibrium equation. No production estimate outside existing surveys."
+}

@@ -1,0 +1,85 @@
+{
+  "id": 512,
+  "version": "events-20261226.1",
+  "status": "Public audit of the already completed private source screen. The ten dates, evidence grades and exclusions were registered before public sourcing. This is an event registry and coverage check, not a route-effect estimate.",
+  "parent": 508,
+  "target_months": ["2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-05", "2025-06"],
+  "missing_month_in_window": "2025-04",
+  "private_receipt_sha256": "d4c4bf606008d2087399484ba9247824e2ee9f3de86d6d9133c2a894605cbae2",
+  "counts": {"public_snapshots_archived": 13, "existing_snapshots_reused": 11, "evidence_entries": 20, "target_months": 10, "dated_domestic_ore_receipts_matched_to_carbonate_line": 0},
+  "scope": "A ten-month subset specified for the source check, not the full Section 508 main sample. Identify named operators, site, physical product and route when supported. Compare domestic spodumene ore and domestic spodumene-route carbonate separately. A plant may be in China and use imported or unidentified ore. Neither subject proximity nor wording about regional lithium salt output is a verified single line.",
+  "clock": "Retain operation date or bound separately from report publication. Reported plans, eligibility for testing, achieved first conforming product, formal start, ramp and deliveries are distinct. A shipment is not on-site arrival or consumption. Release and corporate retrospective reports may refer to the same operation and are not independent events.",
+  "named_cases": [
+    {
+      "asset": "四川赣锋宣汉普光项目",
+      "route": "锂辉石制电池级碳酸锂，另有氢氧化锂产线",
+      "milestones": [
+        {"date": "2024-10-30", "state": "kiln_ignited"},
+        {"date": "2024-11-26", "state": "conforming_carbonate_produced"},
+        {"date": "2024-12-06", "state": "formal_start"}
+      ],
+      "sources": [
+        {"published": "2024-12-06", "url": "https://sichuan.scol.com.cn/xwtg/202412/82855734.html", "locator": "企业负责人介绍与投产报道"},
+        {"published": "2025-03-29", "url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222949720.PDF#page=8", "locator": "年报摘要物理第8页，确认年底建成投产与调试"},
+        {"published": "2025-08-24", "url": "https://static.cninfo.com.cn/finalpage/2025-08-24/1224562537.PDF#page=1", "locator": "活动记录物理第1页，上半年调试完成，无单月矿端到厂"}
+      ],
+      "limits": "One line with different adoption milestones. No month-end capacity realization, actual utilization, or domestic ore shipment to the line confirmed."
+    },
+    {
+      "asset": "丰城九岭新能源材料生产项目",
+      "route": "锂辉石碳酸锂新线",
+      "event_month": "2024-12",
+      "state": "monthly_ramp_reported",
+      "sources": [
+        {"published": "2025-01-10", "url": "https://xny.m.mysteel.com/a/25011015/A657401F17F278FC_abc.html", "locator": "12月碳酸锂实际段"},
+        {"published": "2025-06-30", "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202506/001536_20250630_YMLH.pdf#page=226", "locator": "物理第226–227、430–431、541页，年度起产、备货、工程及设备"}
+      ],
+      "limits": "Annual procurement does not date plant receipt. Corporate materials corroborate route/start within the year, not the same monthly state."
+    },
+    {
+      "asset": "雅化集团锂业",
+      "route": "碳酸锂线，集团同时有境内外矿源",
+      "event_month": "2024-12",
+      "state": "monthly_ramp_reported",
+      "sources": [
+        {"published": "2025-01-10", "url": "https://xny.m.mysteel.com/a/25011015/A657401F17F278FC_abc.html", "locator": "12月实际段"},
+        {"published": "2025-04-29", "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223380011.PDF#page=2", "locator": "年报摘要物理第2–3页，锂盐与矿源、2024年建成投产"}
+      ],
+      "limits": "Issuer year statement and supplier ramp at group scope do not establish same-plant December domestic ore use."
+    },
+    {
+      "asset": "宜春龙蟠时代锂业",
+      "route": "锂云母制电池级碳酸锂",
+      "event_month": "2024-12",
+      "state": "monthly_operation_with_stock_and_purchased_feed",
+      "sources": [
+        {"url": "https://www.lopal.cn/static/addThreeHtml/lopalTime.html", "locator": "企业工艺说明，未列刊载日"},
+        {"published": "2025-01-10", "url": "https://xny.m.mysteel.com/a/25011015/A657401F17F278FC_abc.html", "locator": "12月实际段，库存原料及外采云母"}
+      ],
+      "limits": "Evidence of realized feed use and its sourcing mode, without actual arrival dates, batch quantities, or matched line-level receipt ledger."
+    },
+    {
+      "asset": "龙蟠时代、奉新时代、万载时代",
+      "route": "碳酸锂厂组。龙蟠工艺另有官网核对，不能按集团为其他厂赋工艺或进料。",
+      "event_month": "2025-03",
+      "state": "retrospective_monthly_ramp",
+      "sources": [
+        {"published": "2025-02-13", "url": "https://xny.mysteel.com/a/25021317/14DB284868DE4509.html", "locator": "计划或预计复产，截止当时"},
+        {"published": "2025-04-15", "url": "https://xny.m.mysteel.com/a/25041513/3BA838B7975065FC_abc.html", "locator": "3月实际段，未将4月排产作为实绩"},
+        {"published": "2025-07-07", "url": "https://xny.m.mysteel.com/a/25070711/241C6CE347791843_abc.html", "locator": "3月回顾与具名爬产"}
+      ],
+      "limits": "No assigned exact restart dates. The excluded April observation may still be the publication month of a March report."
+    },
+    {
+      "asset": "江西春友矿及宜丰九宇选矿厂",
+      "route": "锂云母链上游矿山与选矿",
+      "event_month": "2024-09",
+      "state": "maintenance_planned",
+      "sources": [
+        {"published": "2024-09-11", "url": "https://mri.mysteel.com/a/24091122/41277E18ADF2369B.html", "locator": "第二项事件，转述企业检修安排"}
+      ],
+      "limits": "Published maintenance dates are planned; no achieved salt-line shutdown or restart is verified."
+    }
+  ],
+  "public_limits": "Publish the observation categories, dates of public milestones and sources only. Keep private transcriptions, commercial quantities, article HTML/PDF and the normalized ledgers local. Use the public receipt to check portable reproducibility and the signed local archive to verify evidence replay. Do not infer event direction from a coincident change in Section 508, identify a causal effect, or fill unobserved months with non-events."
+}

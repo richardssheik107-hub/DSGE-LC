@@ -1,10 +1,10 @@
 # 研究文档
 
-[返回项目首页](../README.md) · [实验取舍](508_lc_delivery_capacity.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
+[返回项目首页](../README.md) · [实验取舍](519_lc_delivery_mechanisms.md) · [复算说明](../scripts/README.md) · [逐日记录](../CHANGELOG.md)
 
 [数据档案](../data/catalog/README.md) · [逐月覆盖和缺口](../data/catalog/month_coverage.csv) · [本地授权表版本](../data/catalog/private_tables.csv)
 
-[最新取舍](508_lc_delivery_capacity.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
+[最新取舍](519_lc_delivery_mechanisms.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
 ## 按研究问题阅读
 
@@ -12,7 +12,8 @@
 | --- | --- |
 | 真实数据已经覆盖到何时？ | [原月历](319_lc_emp_calendar.md) → [期现与实物](321_lc_emp_market.md) → [216](339_lc_emp216.md) → [钢联补充](348_lc_emp_steel.md) |
 | 厂库净退出与实际耗用之间还差什么？ | [厂库与耗用](498_lc_delivery_use.md) → [净进口对照](503_lc_delivery_trade.md) → [厂外去库与调拨](506_lc_delivery_offsite.md) |
-| 工艺间产量差异能否仅靠产能或负荷变化解释？ | [工艺成本](499_lc_delivery_route.md) → [分工艺产能与负荷](508_lc_delivery_capacity.md) |
+| 工艺间产量差异能否仅靠产能或负荷变化解释？ | [工艺成本](499_lc_delivery_route.md) → [分工艺产能与负荷](508_lc_delivery_capacity.md) → [回收口径](511_lc_delivery_recycling.md) → [产线事件](512_lc_delivery_events.md) |
+| 同一条路径能否连续覆盖价格、产量、库存与升贴水？ | [首期创新与上期决策](489_lc_delivery_arrival.md) → [市场联合对照](519_lc_delivery_mechanisms.md) |
 | 钢联补核后，哪些库存解释仍然成立？ | [来源进度](../data/catalog/20261226/README.md) → [披露时点](Delivery_clock_20261226.md) → [企业产销](479_lc_delivery_firms.md) → [交货与库存取舍](485c_lc_delivery_screen.md) |
 | 公告前的报价能够解释多少产量和升贴水？ | [报价日](449_lc_live_prequote.md) → [产量](453_lc_live_output_increment.md) → [价格预期](457_lc_live_basis_expectations.md) → [双合约](464_lc_live_joint_quotes.md) |
 | 厂库调查与模型在哪里对不上？ | [方向](462_lc_live_market_follow.md) → [覆盖月数](467_lc_live_coverage_level.md) → [工艺周转](471_lc_live_route_turnover.md) → [共同改善的界限](472_lc_live_coverage_direction.md) → [市场对照](472a_lc_live_decision.md) |
@@ -33,7 +34,7 @@
 
 <!-- research-index:start -->
 
-共 621 篇，分为 49 组。可在本页搜索编号或关键词，或从下表跳转。
+共 625 篇，分为 51 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -85,7 +86,9 @@
 | 463–469 | [客户货权、双合约报价与库存覆盖](#section-463) | 7 |
 | 470–476b | [库存周转、生产工艺与可行边界](#section-470) | 10 |
 | 477–485c | [企业交付、库存调查与生产批次](#section-477) | 8 |
+| 489 | [首期创新与上期决策](#section-489) | 1 |
 | 498–508 | [耗用、工艺成本与贸易核对](#section-498) | 5 |
+| 511–519 | [工艺、库存分项与跨月价量对照](#section-509) | 3 |
 
 <a name="section-1"></a>
 
@@ -1135,6 +1138,16 @@
 
 [返回分主题目录](#分主题目录)
 
+<a name="section-489"></a>
+
+### 489　首期创新与上期决策
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 489 | [从已披露的库存出发，企业上月的计划是否成立](489_lc_delivery_arrival.md) | [程序](../scripts/lc_evidence/delivery_arrival_verify.py) · [结果](validation/lc_evidence_delivery_arrival_20261226.json) · [测试](../tests/test_lc_delivery_parent_optimum.py) |
+
+[返回分主题目录](#分主题目录)
+
 <a name="section-498"></a>
 
 ### 498–508　耗用、工艺成本与贸易核对
@@ -1146,6 +1159,18 @@
 | 503 | [计入贸易后，厂库净退出与报告耗用还差多少](503_lc_delivery_trade.md) | [程序](../scripts/lc_evidence/delivery_trade.py) · [结果](validation/lc_evidence_delivery_trade_20261226.json) · [测试](../tests/test_lc_delivery_trade.py) |
 | 506 | [五周厂外去库能否填上 9 月余差](506_lc_delivery_offsite.md) | [程序](../scripts/lc_evidence/delivery_offsite.py) · [结果](validation/lc_evidence_delivery_offsite_20261226.json) · [测试](../tests/test_lc_delivery_offsite.py) |
 | 508 | [直接读出两条工艺的月产能后，哪些产量变化仍需要负荷解释](508_lc_delivery_capacity.md) | [程序](../scripts/lc_evidence/delivery_capacity.py) · [结果](validation/lc_evidence_delivery_capacity_20261226.json) · [测试](../tests/test_lc_delivery_capacity.py) |
+
+[返回分主题目录](#分主题目录)
+
+<a name="section-509"></a>
+
+### 511–519　工艺、库存分项与跨月价量对照
+
+| 编号 | 原文 | 复核入口 |
+| --- | --- | --- |
+| 511 | [钢联总量与通惠原生量之间，还差哪一项](511_lc_delivery_recycling.md) | [程序](../scripts/lc_evidence/delivery_recycling.py) · [结果](validation/lc_evidence_delivery_recycling_20261226.json) · [测试](../tests/test_lc_delivery_recycling.py) |
+| 512 | [哪些锂矿工艺能核到厂和日期](512_lc_delivery_events.md) | [程序](../scripts/lc_evidence/delivery_events.py) · [结果](validation/lc_evidence_delivery_events_20261226.json) · [测试](../tests/test_lc_delivery_events.py) |
+| 519 | [价量同向的分支很多，为什么逐月比较仍有偏差](519_lc_delivery_mechanisms.md) | [程序](../scripts/lc_evidence/delivery_signed_release.py) · [结果](validation/lc_evidence_delivery_signs_489_20261226.json) |
 
 [返回分主题目录](#分主题目录)
 
