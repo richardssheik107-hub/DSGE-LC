@@ -1,0 +1,10 @@
+{
+  "id": 579,
+  "parents": [486, 544, 571, 572],
+  "scope": "Post hoc necessary support tests on each complete one-lag panel. Caller supplies #571 collect records and the matching unabridged steel survey panel from the same signed edition. Compare #544 and #571 on separate supports for the same 22 targets, without pooling rules, histories or dates. Skip an entire rule if any representative is missing.",
+  "units": "Each branch uses its own prior production as denominator. A is gross output growth Q/Qprev, B is physical inventory change (I-Iprev)/Qprev, C=A-B is net exit including loss. The steel survey uses A=exp(steel), B=A*cover*(1-exp(-stock)). Survey net exit is an implied residual, not measured sales. For the auxiliary #486 delivery check alone use the model survival convention. No tonne-level comparisons.",
+  "support": "Separate exact original-branch hits within tolerance from membership in each marginal min-max interval. Joint membership requires one common nonnegative unit-sum weight vector for A and B. Verify the #486 Chebyshev hull certificate. This relaxation does not change economic probabilities, define new forecasts or demonstrate an equilibrium. All counts refer to dates.",
+  "conditional": "The #486 fixed-output slice requires Aobs inside the unexpanded production interval. At that exact production, a vertex of the weight polytope uses one matched branch or a pair straddling Aobs. Enumerate these candidates and check the conditional net-exit distance and B+C=Aobs at both extremes. Too high or low describes the entire feasible model exit interval relative to the survey residual. Direction requires feasible B above the positive band, below the negative band or intersecting the closed flat band according to observed B. A direction-only pass misses the fixed-output magnitude. No direction conclusion is drawn at unreachable production.",
+  "tolerance": 1e-8,
+  "disclosure": "Return counts only after the caller validates the paired editions. No observation, weight, branch result, date, residual, or witness is published."
+}

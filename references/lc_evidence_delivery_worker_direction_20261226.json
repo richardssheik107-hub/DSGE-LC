@@ -1,0 +1,13 @@
+{
+  "id": 594,
+  "parents": [
+    573,
+    582,
+    583
+  ],
+  "purpose": "Diagnostic after observing short first steps and stalled #582 traces. No change to controls, model, bounds, verification or economic scores. Reconstruct the same first Schur update in every #582 case, both source editions. No line search, fitting or iteration.",
+  "design": "Recheck the original first accepted alpha; measure the preceding rejected trial at twice that alpha. Compare full merit with its worker component (dynamic row 6, terminal row 10), portfolio component (dynamic rows 11,12 only), and remainder. Also compare a complex directional derivative with minus the initial vector on the fixed real faces. Direction agreement is a diagnostic, not an acceptance criterion. No acceptance without all rows.",
+  "metrics": "Aggregate over all 12 cases. Portfolio-sensitive means Armijo on all rows fails but would hold in an accounting subtraction of just the portfolio component at both points. Armijo only means the control and peak guards both hold. Each is diagnostic only. Check for worker-face changes using the original #582 masks. A and B must agree on every binary event per case.",
+  "derivative_step": 1e-20,
+  "direction_relative": 0.000001
+}

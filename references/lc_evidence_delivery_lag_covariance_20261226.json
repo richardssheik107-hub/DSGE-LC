@@ -1,0 +1,9 @@
+{
+  "id": 578,
+  "version": "20261226.1",
+  "parents": [514, 544, 559, 571, 572],
+  "input": "summarize(scored, masks) consumes the in-memory #572 private scored ledger after relabeling family 571, with both #544 and #571 and all 22 registered targets. Use the signed Steel Union observed output growth. Scored model series supply monthly conditional mean spot and output growth, and conditioning_fit.monthly supplies mean_moments in plan-growth and prior-basis order. Observed plan growth and prior basis are g and prev of the same target.",
+  "calculation": "Use equal-month population covariance. Write P=prior basis+spot change relative to prior futures, and Q=plan growth+execution deviation. For each model subtract its covariance from the observed covariance. Split the difference into the four covariance contributions of each observed-minus-model component with the midpoint of observed and model totals in the other variable. Check the exact additive identity within the original numerical tolerance. Separately replace each model component with its observed counterpart, keeping the other three model components fixed and recompute covariance.",
+  "robustness": "The caller supplies lists of length-22 NumPy boolean keep masks aligned to the original #514 calendar. Require at least five retained months per mask, and use that subset for all compared quantities. Classify signs and ties among the largest absolute contributions with the existing market covariance tolerance of 1e-11. Report tied maxima as a separate category, including the all-zero case.",
+  "release": "Return full-window signs, one-hot largest-absolute contributor counts including ties, and grouped mask counts of signs and largest contributors. No numerical covariance, dates, masks or input levels enter the output. This is a retrospective arithmetic decomposition of the scored comparisons."
+}

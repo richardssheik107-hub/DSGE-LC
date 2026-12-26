@@ -1,0 +1,11 @@
+{
+  "id": 602,
+  "parents": [
+    572,
+    599,
+    600
+  ],
+  "purpose": "Independent linear-programming check of #600 using the same model coordinates, not an additional result or sample. The exact interval calculation determines the published counts. Rebuild edition A after confirming the two-edition calendar release. Fit no parameter and publish no dates.",
+  "constraints": "For each contiguous subwindow use bounded shares on all month edges. Add the full set of direction or magnitude equations as inequalities. For open signs, maximize one common nonnegative slack and count feasible only with strictly positive slack. Use the original 1e-8 observation band. Check both complete calendar spells and all subwindows. Additional numerical controls apply to the LP solver only.",
+  "count": "Minimum number of ignored target dates equals minimum number of points hitting all infeasible contiguous intervals. Greedily select their earliest finishing date until none remain. Subtract that count from the total. This independently checks the dynamic program without selecting the same optimum or producing a new share estimate."
+}

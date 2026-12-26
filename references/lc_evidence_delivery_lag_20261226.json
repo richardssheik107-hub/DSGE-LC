@@ -1,0 +1,12 @@
+{
+  "id": 571,
+  "parents": [
+    544,
+    557,
+    558,
+    569
+  ],
+  "purpose": "New sensitivity after economic feasibility failures at larger inferred shifts in #558. Never replace failed #558 observations. Register entire panel before this solve. Use the previous single innovation loading as a scale, not an inferred macro shock draw.",
+  "rule": "Start at the same neutral historical anchor. The absolute first lag loading of demand is (rho_A * now + later)*sigma_A, and of materials rho_M*sigma_M. These are the marginal limits of the conditional mean of the single lag input from a neutral history. Use the full two-dimensional rectangle with those limits, not the innovation itself. Rerun the original #557 linear nearest point inside this rectangle on the same g and previous log premium. No change to any of the sixteen signs, continuation or thresholds. Do not assert joint reachability or use any outcome to choose roots. Reuse #544 as initialization, original #558 half-step retry at most once. Use 22 dates, four rules, 8 paired opens, 4 disjoint lanes per rule. A then identical frozen B.",
+  "evaluation": "Same #559 measurement routines with explicit #571 family label. Hold out economic results if even one pair is missing in a rule. Keep all failed receipts and disclose missing coverage. No promotion to a rolling model, no in-sample result as forward proof."
+}

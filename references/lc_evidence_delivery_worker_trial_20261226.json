@@ -1,0 +1,14 @@
+{
+  "id": 598,
+  "parents": [
+    582,
+    583,
+    594,
+    597
+  ],
+  "purpose": "Exploratory diagnostic after #594, never a change to the accepted tree or the binding equations. Test an extra Newton correction to reduce the curvature defect. Compare once at twice the first accepted multiplier, and separately at 1/128. Neither size selected from subsequent outcomes.",
+  "fraction": 0.0078125,
+  "action": "All and only the 12 cases of #583. At their original first X,V form the full canonical Schur direction. Use trial to compute the exact nonlinear predictor. At this predictor solve one additional linear system with row offsets (1-alpha)*R0. Propagate this correction through the original transition at full size. No iteration or clipping. Compare final controls to initial controls and apply all three #582 trial criteria at the original alpha with no equation offset to the candidate.",
+  "checks": "Evaluate the complex directional derivative on the predictor at zero correction against the requested offset minus the predictor residual. Check finite quantities on all layers and original absolute+relative consistency. Derivative agreement concerns the selected real branches only. Rebuild all attempted cases from both editions and compare binary results per case.",
+  "release": "Counts only. A step passes if it meets the old one-step rule, regardless of the final economic gate. Report numerical closure separately. No trial is admitted as a policy or scored against the panel. An exception in arithmetic during a trial remains a failed step."
+}

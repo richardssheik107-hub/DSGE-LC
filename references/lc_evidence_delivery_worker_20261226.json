@@ -1,0 +1,14 @@
+{
+  "id": 575,
+  "parents": [
+    422,
+    558,
+    569,
+    573,
+    574
+  ],
+  "reason": "After the #558 full-shift trials crossed the worker borrowing floor. No change to opening history, signed innovations, resource accounts, balances, debt floor, state equations, economic tolerances or market observations. Distinct finite-horizon worker terminal closure. Dynamic Euler slack and worker savings above floor obey the existing complementarity. Terminal uses the #422 residual projection as a closure, not another infinite continuation result.",
+  "timing": "All 22 targets x 8 pairs per rule in two lanes. A can start from a completed immutable #558 pair while later dates are running. Require the complete original #558 receipts for final verification and publication. Preserve the original failures.",
+  "algorithm": "Retain accepted #558 controls without modifying them and recheck under the new projection. For each rejected pair, use the saved first full proposal, if present, otherwise the #544 control as a Newton seed. Re-solve the full unchanged four-step tree once with the worker condition active at all levels, from the same historical shift. Do not discard failed branches, reselect histories, patch terminal rows in isolation or change other controls by hand. Check actual numerical criterion and independently reconstruct the raw conditions for both signs with evaluator #574, including at the high and low initial collateral. Scoring must suppress financial and physical results of incomplete rules.",
+  "numerical": "After an isolated previously valid control and a failed direct trial, the reference backtracking stalled in the latter. An exploratory bounded step reduced the final residual at 12 iterations but still failed the gate. These pilots are kept separately and not counted. New output in a distinct directory. All re-solves use the first finite step with absolute normalized log-control change at most one across the first 24 coordinates, at most 10 halvings, no monotone merit requirement, at most 18 iterations and target 1e-10, then certify at the original tolerances. Use the checked leaf acceleration for Schur calculations and canonical rows for acceptance."
+}

@@ -1,0 +1,19 @@
+{
+  "id": 582,
+  "parents": [
+    558,
+    573,
+    574,
+    575,
+    577
+  ],
+  "scope": "Only pairs still failing the numerical test after the fixed second block #577. Keep the same #558 signed history, #575 direct initial iterate and model. No selection on survey outcomes. A separate solver diagnostic; do not replace #575 or #577.",
+  "proposal": "Keep #573 nonsmooth equations and exact tree Newton direction. Backtrack by halves to reduce the sum over the five layers of within-layer mean squared original scaled residuals, all 32 rows, without the auxiliary variance discount. The Armijo slope is minus twice this sum when the active set stays fixed. At a kink this is a sufficient decrease rule, not a differentiability assumption. Also guard maximum step and maximum original error. Record worker active faces and step reduction.",
+  "iterations": 26,
+  "halvings": 14,
+  "sufficient": 0.0001,
+  "guard": 2,
+  "step": 1,
+  "internal": 1e-10,
+  "verification": "Freeze last accepted point even at no descent or cap. New process B reconstructs transitions and re-evaluates original full residual, inequality tests and both collateral signs using #574, unchanged tolerances. Preserve all nonconverged and economically rejected trials. No economic scores from alternate numerical solutions."
+}

@@ -1,0 +1,15 @@
+{
+  "id": 589,
+  "parents": [
+    567,
+    571,
+    572,
+    578,
+    580,
+    586
+  ],
+  "purpose": "Does a negative uncentered price projection establish that model changes contain no variation? Diagnose the intercept using corrections to the model relative-price series only. This is exploratory after #586 and a full-window demeaning counterexample, not out of sample.",
+  "rule": "Use observed prior log basis as a fixed benchmark, add a model log spot change minus that model's lagged log basis. Decompose uncentered products exactly. Contrast full-window model demeaning (hindsight only) with expanding average of past simulated relative prices. Subtract only a mean of predictions. Never learn from realized spot, quantities or stocks used for evaluation. No updating of structural choices.",
+  "histories": "For each target require older score date strictly before its reference day D0, excluding the adjacent window, and all three plan/inventory inputs from #567 strictly before D0. Show both printed and conservative date histories. No usable reference history means no demeaning and no dropped target. Also check the #567 six-date conservative subset, without resetting the expanding mean. Report sign/coverage only on entire registered windows. No estimation, actual observation prior update, data backfill, or new policy.",
+  "caveat": "Prior dates of the model inputs do not establish an actual vintage for fitted model coefficients or all real-price deflators. The full model history is conditioned on the current target announcement. Means computed on all months are hindsight comparisons only. A record near the tolerance has no directional claim."
+}

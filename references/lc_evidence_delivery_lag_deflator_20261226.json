@@ -1,0 +1,9 @@
+{
+  "id": 590,
+  "parents": [321, 567, 572, 580, 586],
+  "question": "How sensitive are the signs in #586 to using nominal observed spot growth?",
+  "scope": "Retrospective comparison after #586. Change only the observed price outcome. Keep both models in their original units, the previous log futures/spot spread, plan, steel output, branch weights and all signed target dates fixed. This is neither a nominal equilibrium nor a prospective exercise.",
+  "source": "Pin both private rank-ten monthly.csv copies to #321's published file digest. Check adjacent calendar months on the full source table, including predecessors omitted from the scoring window. Verify real dp plus contemporaneous log CPI growth against dp_nominal and the direct log spot ratio. The previous quote is last month's day-ten close of the target expiry over the same day's spot. No CPI enters the conditioning variables.",
+  "metrics": "For all 22 targets and the same 6 conservative dates report the signs of observed price/steel covariance, mean(a*b), mean(a^2-(a-b)^2) and the #586 basis_plan replacement covariance. Here a is observed price growth minus the previous log spread and b is model price growth minus the model's own lagged log spread. Only the outcome changes. Replacing both anchors uses observed prev plus b and observed g plus modeled execution, hence must stay invariant.",
+  "cuts": "Reuse the 22 single-target and 21 linked first-announcement deletions. Recompute each mean and covariance over retained rows. Publish only marginal sign counts and numbers of paired sign changes. No refitting, raw levels, signed-date lists or private paths."
+}

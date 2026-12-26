@@ -1,0 +1,10 @@
+{
+  "id": 573,
+  "version": "20261226.1",
+  "parents": [413, 422, 441, 558],
+  "scope": "Re-solve the original four-step tree with the existing worker debt floor. Keep the authenticated #558 opening history, shocks, ordering, original control representation, E33 worker budget, E34 labor condition and all other model restrictions. This is a numerical solver; separate full-support certification belongs to #574.",
+  "dynamic": "Using the original E35 worker price-minus-expected-discount residual in column 6, impose complementarity between b'W minus its original lower limit and this residual. Select the face using slack divided by anchor output and the Euler gap divided by beta. For the raw equations, return the original unscaled Euler gap or unscaled bond slack on that same face. Do not multiply probabilities, widen the debt floor or add a decision variable.",
+  "terminal": "Use the original #422 projection in column 10: the minimum of worker bond slack divided by anchor output and the financier's original log closing-policy gap. Preserve the downstream consumption projection in column 9 and the original responsive output, stock, capacity and clearing conditions. The terminal gap is a closing condition, not the full-continuation worker Euler multiplier.",
+  "derivatives": "Use the same real-valued face choice for real residuals and complex-step evaluations so the chosen branch retains its complex differential; equality selects the original unconstrained equation. Leave the canonical Schur block, propagation, Newton line search and stopping rules in place. The earlier #515 fast terminal block does not contain this worker row and is excluded.",
+  "entry_point": "with delivery_worker_kkt.installed(t): X,V=t.correct(4,v). Instantiate the authenticated #558 tree as usual and set its inherited state before entering. The context temporarily replaces only its equations and residual methods and restores them on exit. Output arrays retain the original layout."
+}

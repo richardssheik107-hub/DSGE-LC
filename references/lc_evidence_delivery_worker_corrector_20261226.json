@@ -1,0 +1,8 @@
+{
+  "id": 597,
+  "parents": [573, 582, 594],
+  "scope": "One local Schur correction from a supplied trial point. The diagnostic changes the target of the original scaled residual by a fixed real row at each node of the existing four-step tree. A single trial step is not a converged solution or an economic certificate.",
+  "linearization": "Solve the canonical tree Newton system for R(x,v) minus the frozen target, in the original row and decision coordinates. Preserve the state transition, active-face selection, complex-step derivatives, exact child ordering and the child affine/policy propagation. The only used real residual per node is the last complex-step column. Subtract the target from its real part, preserving all imaginary derivatives, including the child affine differential.",
+  "entry_point": "correction(t, x, v, target) returns the usual ordered list of (g,H) arrays for t.trial(x, v, update, 1). Supply five finite real target arrays with 8**j rows and 32 columns, in the canonical node and row order. This function does not mutate the supplied model, methods or arrays and calls the canonical live_tree.Tree.block directly with the original chunk sizes.",
+  "tests": "Use synthetic trees. Verify zero targets against ordinary elimination, targets equal to the current residual against zero affine updates, and distinct targets on different layers, nodes and columns against an independently evaluated affine system."
+}

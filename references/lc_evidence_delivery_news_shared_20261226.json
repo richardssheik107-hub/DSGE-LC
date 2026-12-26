@@ -1,0 +1,16 @@
+{
+  "id": 565,
+  "role": "Independent mathematical check only. This auxiliary design followed exploratory inspection of the #557 local ledgers. It is not a new blind test or a separately published single-opening result.",
+  "parents": [
+    544,
+    557
+  ],
+  "question": "Where two forecast dates share a single earlier balance, can one common pair of inherited state shifts reproduce both sets of conditional target moments under the local approximation? Distinguish a common history from separate date-specific conditioning.",
+  "inputs": "Check only the original #557 stored first-order moments, Jacobians and gaps from one authenticated shared opening. Keep all eight original pairs at their registered equal weights. Preserve the first and delayed layers in order. Use one common physical displacement vector and identical demand and material radii. No access to nonlinear trial solutions. The public module and tests use no commercial figures.",
+  "geometry": "Stack the two 2 by 2 moment maps into one 4 by 2 map A and their requested changes into b. Check |A_i x-b_i|<=eps by coordinate, with and without the two bounds |x_j|<=r_j, both exactly and allowing the original comparison tolerance. The tolerance square is an outer approximation to a Euclidean tolerance ball. Exact rational calculations treat the stored binary numbers as given. Check each date separately before imposing the shared state.",
+  "primal": "The closest feasible point to the origin is either zero, the orthogonal projection onto an active boundary, or the intersection of two independent active boundaries. Enumerate these finite candidates. This includes empty, singular, strip and unbounded geometries.",
+  "dual": "Let rows C combine A with the identity axes when bounded. Let d be the targets padded by zeros and s the allowed half-widths including the state radii. If w^T C=0, feasibility implies |w^T d|<=sum_i s_i |w_i|. In dimension two, inspect dependencies supported on at most three rows. A zero row, a parallel pair or the signed 2 by 2 minors of a triple provide candidate certificates. Require exact agreement between this independent exclusion certificate and primal intersection. A certificate for the problem without state bounds also rules out any enlargement of the linear history box.",
+  "limits": "Comparisons are local and deterministic. A common displacement is an additional maintained condition. Date-specific nearest points need not agree or fit exactly. Failure even without state bounds does not exclude nonlinear solutions, a larger state model or genuine information updates. No unobserved individual history is identified. No date-level economic output, private witnesses, counts or summaries from this opening are written or released.",
+  "tolerance": 1e-8,
+  "tests": "Synthetic data only. Common success, datewise success with common failure, pure box exclusion, rank-one strips, zero rows, tolerance faces, near-singular coefficients, malformed records and swapped signed layers."
+}

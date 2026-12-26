@@ -1,0 +1,6 @@
+{
+  "id": 577,
+  "parent": 575,
+  "origin": "Follow-up after numerical cap failures in the #575 whole-tree worker experiment. Extend only signed, non-preserved cases with a complete final iterate and 18 Newton steps above 1e-8. Continue only from the first exact frozen terminal decision of this numerical run, unaltered states, objective and tolerances. Do not re-solve cases that have low equation errors but violate economic conditions. Preserve all failures.",
+  "design": "One additional block of at most 18 iterations of the identical #575 step rule, ending at the same 1e-10 internal criterion. All newly frozen candidates undergo fresh #574 full checks and two collateral signs. Report separately numerical nonclosure, economic rejection among numerically closed candidates, certified repairs and any unresolved cases. No replacement of #575 raw results or conditional scoring on the surviving subset."
+}

@@ -1,0 +1,16 @@
+{
+  "id": 557,
+  "parents": [
+    441,
+    544
+  ],
+  "scope": "Local two-direction check at a supplied d4 high-collateral tree with its own t.eliminate(x,v) factors. No measured solutions are used to design, fit or test this implementation. No new solver, no changes to the announcement calendar or probabilities.",
+  "coordinates": "Columns are unit changes to the inherited demand component and inherited material component. Demand moves X[0] and X[23] together, leaving the current innovation (X[0]-X[23])/now unchanged. Materials move X[1] only. Keep every other coordinate and all future sign draws fixed. These are derivatives in model state units, without multiplication by shock scales or inversion to previous dates.",
+  "outputs": "Rows are the equal-weight mean of log(planned/q) and log(forward/spot) separately at layer j-1, j=1 normally and j=2 at the delayed score. Direct log formulas use positive anchors 16,0,5,4 and the corresponding differences of log controls. Compare to complex-step derivatives of the actual allocation ratios by node before averaging. Do not take a ratio of branch means.",
+  "derivative": "Use dV=H dX in each homogeneous direction. The affine Newton correction g belongs to a different right-hand side, even for a not-yet-converged iterate. Check every transition out of layers 0 through j-1 against the independent timed 16-sign ledger, including the original child state order, demand queue and material state. Propagate through the selected eight children at unchanged probabilities. Supply child dV from their own H, check the linearized scaled parent equations via complex step. No differentiation of H itself. This verifies the necessary prefix of the supplied factorization, not an independent solve of later levels.",
+  "limits": "This is the derivative for the active branches selected by the original equations. At a regime switch it need not describe both finite-difference directions. No rank, invertibility, global uniqueness, economic identification or finite change conclusion follows from a local tangent. Base residual certification belongs to the caller.",
+  "step": 1e-23,
+  "state_tolerance": 1e-11,
+  "derivative_tolerance": 1e-8,
+  "tests": "Synthetic only. Verify direct root formulas, the delayed layer and branch averaging under distinct slopes, fixed inherited demand innovations, independence from g, an outgoing child derivative mismatch, transition and allocation corruption, and unchanged probabilities."
+}

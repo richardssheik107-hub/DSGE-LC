@@ -1,0 +1,11 @@
+{
+  "id": 599,
+  "parents": [595, 596],
+  "scope": "Post hoc consistency check after separate endpoint exclusions covered the observed inventory directions in #596. Keep original probability weights and each branch's prior-output normalization before averaging. No new weights, equilibrium solve, fitted sequence or survey ownership estimate.",
+  "calendar": "Start a spell at the first target and after each missing natural month only. Within a spell, an end share is the next start share. Each boundary share lies in [0,1]. A shared share does not impose common stock levels across separately conditioned model trees.",
+  "identity": "At each target the measured change is h+r0*previous_share-r1*current_share. For any interval of reachable previous shares, map it by h+r0*x, subtract the required change interval, and intersect with [0,r1]. Divide by r1 if positive. A zero coefficient maps any nonempty input to a closed singleton, or leaves the current share unrestricted if its contribution is zero and feasible.",
+  "tolerance": 1e-8,
+  "precision": "Interpret supplied numeric values and the floating-point tolerance as exact rational numbers during propagation. Positive and negative changes are strict outside the dead band. Flat changes and the observed amount plus or minus the tolerance include both endpoints.",
+  "counts": "Separate direction and level tests. independent counts single targets with both boundaries free. segments counts complete feasible spells. longest is the maximum length of one feasible contiguous window within a spell. max_months is the largest jointly attainable count across all spells. A skipped target imposes no link between its own two boundaries. Dynamic programming considers every feasible last window preceded by a skipped target or a spell boundary. all is one exactly when every target can pass together.",
+  "disclosure": "Only counts. Intermediate ranges, dates, quantities and any possible ownership shares stay private. Passing is necessary for the stated measurement explanation and does not establish joint economic reachability."
+}

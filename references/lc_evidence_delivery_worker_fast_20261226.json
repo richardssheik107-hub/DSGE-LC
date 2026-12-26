@@ -1,0 +1,9 @@
+{
+  "id": 575,
+  "role": "Optional fast leaf block for the #573 worker-complementarity solver",
+  "parents": [422, 515, 573],
+  "entry_point": "with delivery_worker_kkt.installed(t), delivery_worker_fast.accelerated(t) as counters: X,V=t.correct(4,v). The solver and all residual checks retain their original controls and tolerance. The fast context is opt-in.",
+  "implementation": "Reuse the #515 scaled terminal kernel and retain the worker debt slack from its one actual allocation. Then replace the eligible worker closing row using exactly the original #422 arithmetic and real-part active-face selection. Keep complex perturbations on the chosen face and do not change any of the other 31 rows.",
+  "scope": "Install only a scoped wrapper for the canonical eliminate call. It temporarily reroutes terminal blocks while delegating dynamic blocks to the original Schur implementation, and restores the block after every success or exception. Restore eliminate itself when leaving the outer context. Outside elimination the original #573 residuals and Newton line search are unchanged.",
+  "verification": "Synthetic real and complex residuals and the corresponding affine and derivative arrays must be bitwise equal to canonical #573 for interior and binding worker faces, including simultaneous downstream and inventory projections. During use cross-check the first terminal block, every 128th subsequent one and every partial tile against the canonical Schur result. Stop on a mismatch. No real archived tree is used by these tests."
+}
