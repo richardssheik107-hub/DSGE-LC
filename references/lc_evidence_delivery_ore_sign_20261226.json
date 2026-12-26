@@ -1,0 +1,26 @@
+{
+  "id": 520,
+  "vintage": "2026-12-26",
+  "status": "Registered after reading the separate #408 and #518 conclusions and before matching them. This is a retrospective directional comparison.",
+  "parents": [408, 509, 518],
+  "dates": {"start": "2024-08", "end": "2025-06", "excluded": ["2025-04"], "count": 10},
+  "clocks": {
+    "calendar": "#408 fixed rank zero. Every one of the ten common quote dates is strictly before the first day of the target production month.",
+    "announcement": "#408 pre. Every quote date is strictly before the earlier of the target-month steel production-plan announcement and the tenth futures trading day. May contain dates in the production month."
+  },
+  "signal": "Read ore_change only. This is the log change of recent versus earlier five-day mean SC6 price in CNY minus the same log change for mica. Use the identical ten common quote dates as in #408 and do not substitute the composite production cost signal, a forecast gap, or a different window.",
+  "dispatch": "Use #518 fixed_salt_child against the #509 shared_axis q observation. Hold parent, child salt, total own production, assigned toll lots, capacity and ore shadow prices as in #518. Evaluate every compatible parent-child physical edge under each of the four rules. An uncertain edge prevents an affirmative direction. Each compatible edge must have a nonzero signed closest wedge and a tolerance-expanded lower bound above 1e-8. Combine signed brackets for the closest wedge over the compatible edges using their minimum and maximum; only a bracket entirely above or below zero is compared. No extra branch selection by weights, capacity projections, date-related price information or magnitude.",
+  "baseline": "Use the inverse sign of the directly surveyed month-on-month log ratio of actual spodumene to actual mica production. Apply the same 1e-8 exclusion about zero to the signed #509 shared-axis measured q interval and verify that the direct point from #408 belongs to it. Compare the same ore signal against this baseline, compare the wedge direction against the baseline, and show both scoring rules on the exact shared sample. If the two targets coincide, their ore alignment is the same mechanical sign comparison.",
+  "missingness": "Keep all ten original production dates by each rule. No branch support, zero-inclusive interval, uncertain branch, mixed branch signs, unavailable direction, zero signal, and unavailable price window are separately distinguishable. No interpolation, splicing, or post-result window selection.",
+  "aggregation": "Give counts by each registered policy and by unique target month. For unique dates a wedge direction requires every rule to be determinate and agree. Never pool forty policy-months as independent observations. Identical ten-date quote windows shared by the two clocks on a given target date count once in the overlap check. No rows, individual labels, numeric values, policy branches, or licensed quote dates in the aggregate.",
+  "receipts": {
+    "quote_root": "实据校核_20261225",
+    "calendar": {"folder": "矿差时点", "receipt": "docs/validation/lc_evidence_live_relative_ore_clock_20261225.json", "file": "fixed.csv", "offset": "0"},
+    "announcement": {"folder": "双矿价差", "receipt": "docs/validation/lc_evidence_live_relative_ore_20261225.json", "file": "linked.csv", "offset": "pre"},
+    "base": "交付与存量_20261226",
+    "joint": "联合509组{family}a",
+    "dispatch": "调配518组{family}a",
+    "verification": "Require both A and B receipts, matching payloads, #518 digest binding to both #509 inputs, source fingerprints and #408 public checks plus private CSV digests. Read only the selected family. This replay uses prior accepted results and no model solver or downloads."
+  },
+  "limits": "The sign of a market quote change can be aligned with a conditional additional relative own-production marginal cost wedge. It cannot be identified with the model wedge level, a cost shock, a calibration moment, or a causal effect. Publication contains aggregate directional checks only."
+}

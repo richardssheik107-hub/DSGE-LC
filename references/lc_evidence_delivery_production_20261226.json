@@ -1,0 +1,26 @@
+{
+  "id": 500,
+  "parents": [
+    441,
+    489,
+    494,
+    495
+  ],
+  "question": "Can the common inherited controls come from a producer satisfying the physical and input conditions?",
+  "scope": "A necessary screen of one predecessor, using the complete ordered first innovation support only. Use on #489 or #495, regardless of financial classifications. Do not fill missing roots. No claim of existence, optimality, production history recovery or empirical identification. All quantities are in model units.",
+  "tolerance": 1e-8,
+  "state_tolerance": 1e-11,
+  "mass": "X is the common child state from coordinate 4 on. Normalize producer weights w from the 16 child consumption levels as in #494. Invert E16 directly for D, the mean producer SDF. This remains a discount mass even if a constrained producer's bond Euler equation cannot identify a bond price. Cross-check any supplied point bond price. Do not use a child bond price.",
+  "inputs": "a=X[20:23], B=X[25:27], Q=X[4], R=1+rho/kR, rho=D w' rho_plus-kB B. Validate child rho_plus=kR*u[:,22:24] and zero external losses. Require R>0 and B>-1. Input balances are deviations from one month, so B>=0 is not required. For route i let O_i=a_i other_i, U=usable, s_i=slopes_i and r0=q0/A. Salt has rho=0. At fixed toll T, common own marginal increment h gives z_i=min(U,r0+(h-rho_i)/s_i), sum O_i z_i=Q-T. Positive own use and prior feed B-R+O z/feed0>-1 imply z_i>ell_i=max(0,feed0_i*(R_i-1-B_i)/O_i), ell_salt=0. Require ell_i<U. Set h0=max_i[rho_i+s_i(ell_i-r0)] and F(h)=sum O_i z_i(h). Until all cells saturate F increases strictly. Therefore F(h0)<Q-T<=U sum O_i is exact for these own cells and the input subproblem. The closed upper endpoint includes saturation.",
+  "toll": "E=e X[19]/survival. Require tau E<T<tau Q from positive fresh and unassigned quantities and T<=U ded min(a) from all toll cells. Intersect with own constraints. For history_status only, assume the due quantity at the predecessor came from a further positive order and replace E in the lower bound by E+(1-e)(1-late)C_old, C_old=(X[19]-(1-late)X[5])/late. Preserve strictness, do not sort an inverted interval. Flag a width or margin within tolerance as ambiguous, including closed singletons. No restriction on the sign of the argument of the positive-part urgency cost.",
+  "capacity": "Let d=1-depreciation, w1,w2 the ramp weights and Y the second ramp at the predecessor. Nonnegative installed stock implies 0<=Y<=X[6]/d, and K=(X[6]+w1 X[10])/d-(1-w2)Y. The maximum must exceed every a_i. The interval is an outer bound. Costate, budget and production equations outside the screen may restrict it further.",
+  "activation": "For conditional replay use actual T,Y,toll dual psi. With own slack in aggregate invert F by bisection. lambda_i=max(0,h-rho_i-s_i(U-r0)). Let mu=alpha_q*r0^b, L(z,s)=-mu*r0*b/(1+b)+s(r0^2-z^2)/2, Kplus=X[6]+ramp_weights.X[9:11]. G=D w' chi(a_plus-a)/Kplus. Let Bline_i=[other_i (L(z_i,s_i)-U lambda_i)+ded mix_i (L(T/(ded a_i),mu*b/r0)-U psi_i)]/shares_i. Old hours are a+K/chi*(Bline+cscale(a/K)^(eta-1)-G). The cap on these old hours if a further parent is required is (X[6]/d-(1-w1)Y)/d. No numerical search over histories is used in the main screen.",
+  "anchors": "Additional assumptions are reported separately. If both mine routes share hours, closing feed and slopes, higher pressure implies weakly lower own rate and strictly greater receipts. Equal opening feed then requires equal pressure. If the child production block is at its reference and parent production history is also fixed to that reference, slack dispatch implies rho=0 and G=0. These tests do not restrict general asymmetric preceding histories.",
+  "controls": "Use the 36 dynamic #441 parents from layers 0 and 1 in all four certified depth-five trees. Verify signed transition, admissible intervals, feed, hours, production, capacity and own rents against observed model choices. List any binding parents. Keep case-level records private and report only aggregate diagnostics and source fingerprints.",
+  "sources": [
+    "scripts/lc_evidence/live_cap.py",
+    "scripts/lc_evidence/live_cap_book.py",
+    "scripts/lc_evidence/feed_access.py",
+    "scripts/lc_evidence/live_tree_verify.py"
+  ]
+}

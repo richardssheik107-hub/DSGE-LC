@@ -1,0 +1,29 @@
+{
+  "id": 525,
+  "vintage": "2026-12-26",
+  "parents": [409, 509, 518, 520],
+  "status": "Retrospective preregistration after observing #520 directional concordance and checking the two separate source inputs; before combining expense and feasible wedge amounts.",
+  "dates": {"start": "2024-08", "end": "2025-06", "excluded": ["2025-04"], "count": 10},
+  "proxy": {
+    "same": "Production-month #409 innovations in the two purchased-route cost proxies; retrospective even when physically admissible.",
+    "lag": "The immediately previous calendar month's #409 innovations, with no calendar splice or assertion of a verified release timestamp.",
+    "formula": "Use the frozen pre-window centered unstandardized log innovations sc and mica from #408's archived #409 source. For each signed child edge use that child's unchanged common material cost m = p.m_bar * exp(x_child[1]) and the frozen two-route own steady-state feed0 weights in #409 costs(). Wfull = w_sc - w_mica, in model marginal price per own tonne. Neither replace the child's common cost state with the composite innovation nor add a separate procurement shock.",
+    "pass_through": "Multiply the resulting full-exposure monetary differential by a hypothetical scalar f in [0,1]. Do not scale and re-exponentiate the log innovations. No pass-through estimate, selection of best f, refit or new equilibrium."
+  },
+  "physics": "Replicate #518 fixed_salt_child using the signed same-parent and ordered physical child edge, same total own tonnes, fixed salt, assigned toll lots, child capacity, ore shadow prices and own-route marginal slopes. Check original KKT with original rents; allow the two relative-split capacity rents to adjust at physical endpoints as in #518. The common input term cancels from D while the expense comparison uses the same child's m. Maintain #509 shared-axis relative output q interval. No new restriction on the capacity coordinate.",
+  "interval": "For a q point or closed observation band, invert the increasing total output log ratio at the signed parent to the feasible own spodumene interval [l,h] inside the fixed-salt physical interval [L,H]. D increases with own spodumene. Feasible W is [lower,upper] with lower=-D(h) if h<H and -infinity if h=H, and upper=-D(l) if l>L and +infinity if l=L. Thus either physical endpoint admits a one-sided rent, and a compatible singleton admits any W. Check the nominal closest-to-zero W against #518 and retain each eligible edge interval in the private replay. No convexification of different branches.",
+  "numerics": "Use #518 shared 1e-8 log tolerance. Report nominal intervals and sensitivity to shrinking and expanding both measured q endpoints by that tolerance. These give a sufficient and a possible set. An invalid physical edge, including numerical ambiguity, contributes only to the possible set. A missing proxy or branch cohort also contributes only to possible coverage. Preserve genuinely separated dates and all missing reasons.",
+  "coverage": "Within each rule, clock and date, take a union of per-edge closed f intervals after solving f * Wfull in the corresponding W interval and intersecting with [0,1]. Full expense requires f=1 in that date's union; variable expense requires a nonempty date union. A fixed expense fraction requires a common intersection over all ten original dates for that rule. Report lower and upper feasible monthly coverage counts for one fixed f using closed interval membership, without publishing a maximizing fraction, synthesizing a time path or assigning probabilities to eligible branches. Keep rules separate; never pool them as repeats.",
+  "classification": "For each rule and clock distinguish full and variable feasibility that survives shrunken q, exclusion under expanded q, ambiguity between the two, missing cost input, and missing signed production branches. When every expanded-eligible edge points against the expense direction or the expense is zero with zero excluded, distinguish direction failure from a nonzero direction whose amplitude is insufficient. Cases near a tolerance or with unresolved edges stay ambiguous.",
+  "receipts": {
+    "base": "交付与存量_20261226",
+    "quote_root": "实据校核_20261225",
+    "source_cost_folder": "双矿价差",
+    "source_cost_file": "innovations.csv",
+    "source_cost_receipt": "docs/validation/lc_evidence_live_relative_ore_20261225.json",
+    "joint": "联合509组{family}a",
+    "dispatch": "调配518组{family}a",
+    "verification": "Check signed #409 construction and #408 source certificate and CSV hashes, #509 and #518 A/B receipt equality and binding, and the signed originals selected by the existing solver-free branch reader. Rebuild A and B sequentially; release only count totals and hashes, with ordered exact branch intervals in authorized private outputs."
+  },
+  "limits": "These are unit-compatible conditional magnitude comparisons against a static outer physical envelope, not a structural shock, independently observed corporate procurement pass-through, dynamic sufficiency test, causal effect, calibration estimate or portfolio change."
+}

@@ -1,0 +1,19 @@
+{
+  "id": 496,
+  "parents": [441, 489, 494],
+  "question": "Do any earlier free stock and predecessor spot jointly satisfy the reconstructed inventory and strict collateral conditions?",
+  "scope": "Necessary restrictions on the #441 slack collateral branch, conditional on the #494 inversion. An empty intersection rejects this branch only. A nonempty intersection recovers neither an observed history nor an equilibrium. Keep incomplete, ineligible, ambiguous and previously contradicted inputs distinct from new exclusions.",
+  "state": "Use common inherited X of all sixteen signed successors in prescribed order. Set Q=X[4], I=X[18], R=e X[19]/a, a=inventory_survival, d=share, k=kI. J is free inventory entering the predecessor, before survival. X[19] is due after the predecessor. Protected R is set aside once. Sales plus fresh delivery are Q-I-R+a J. Signed urgency is d(Q-I-R)-(1-d)a J. U=u max(urgency,0). #441 live_arrival_verify calls live_credit_verify.controls, which removes signed urgency from strict margins and tests no_charge on nonpositive urgency.",
+  "stock": "Use q, stock_return and nmax from #494. L=I+(storage_linear+storage_quadratic I-q stock_return)/k, H=L+nmax/k. Require J>=0, J<H and 0<n<nmax. For I>0, J>L and n=k(J-L). At the inventory corner use n>=k(J-L) only. Thus n has lower envelope max(0,k(J-L)), attainable if J>L. Its upper envelope there is nmax, always open. Use the same numeric corner classification as #494.",
+  "price": "P=n+d U. These affine inequalities form a connected domain in (J,n) and P is continuous, so its projection is an interval. Evaluate the limiting envelopes on the closed hull at both endpoints, the urgency kink and L if inside. Test inclusion at each admissible vertex and inside every affine piece to catch flat extrema between open ends. Inclusion refers to the given numeric inputs. No grid search, midpoint assumption on J or imposed spot.",
+  "finance": "Recover z3_minus=(x_r[3]-eps_r[3] shock_scales[3])/shock_persistence[3] on each sign, kappa=collateral_bar exp(z3_minus). B_F=-sum(X[11:14]), h_F=-sum(X[14:16]). Require q B_F-kappa |h_F| P>0. If h_F=0 require q B_F>0 only. For h_F nonzero the strict ceiling is q B_F/(kappa |h_F|). The supremum of slack uses inf P regardless of inclusion. Equality cannot certify strict slack. Classify values within the #494 tolerance as ambiguous and reject only beyond tolerance.",
+  "additional": "Report separately the same projection also requiring #441 unassigned, ds and residual strictly positive. Earlier due is at least (1-late) old_order by nonnegative prior orders, so fresh is at least F=(1-e)(1-late) old_order. Require Q-R>F and Q-I-R+a J>max(F,tau F/(1-d)). Treat the new lower J bound as open. These relaxed physical tests do not identify the prior order or recover processing costs.",
+  "controls": "Use #441 certified dynamic depth-five parents at layers 0 and 1 of both timings and both position rules. Re-expand each set of sixteen successors and compare to direct parent consumption, E24, prices, signed urgency, bonds, position and margin. Include artificial corner, no urgency, zero position, open endpoint and strict failure tests. Never replace missing signed roots. Keep levels and individual outcomes private.",
+  "sources": [
+    "scripts/lc_evidence/live_arrival_verify.py",
+    "scripts/lc_evidence/live_cap_book.py",
+    "scripts/lc_evidence/live_credit_verify.py",
+    "scripts/lc_evidence/live_opening_verify.py",
+    "scripts/lc_evidence/live_timed_verify.py"
+  ]
+}

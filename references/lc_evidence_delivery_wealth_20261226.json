@@ -1,0 +1,24 @@
+{
+  "id": 505,
+  "parents": [
+    441,
+    504
+  ],
+  "question": "Does the wage bill at each recoverable #504 candidate imply a feasible worker bond face entering the predecessor?",
+  "scope": "Use only complete ordered accepted successor groups. Work within the #504 domain and keep its five signed, initialized and history variants. Do not use account levels from dated partial #489 or #495 groups, fill in a missing labor root, modify #504, infer unrestricted collateral, or claim an equilibrium exists. This registration predates the #505 controls and tests.",
+  "account": "Let X denote the common inherited state of the 16 successors, so X[11] is the worker face purchased at the predecessor. The face entering that predecessor is a separate state. Recover q by the #494 investment equation. Use the #504 interior worker Euler cW and positive candidate wage W, aggregate output Y, flexible sales S, spot P and predecessor production Q=X[4]. From the flexible-input and labor FOCs the battery revenue R=P S/alpha_s and its wage bill is labor_share R. Other output pays the residual Y-R as wages. Upstream labor earns W Q/al. Total payroll payroll=W Q/al+Y-(1-labor_share)R. E33 therefore implies B_W_old=cW+q X[11]-payroll. There is no worker futures settlement. Do not multiply the inherited old face by q or include the other households' payments.",
+  "cross_check": "Reconstruct cW independently from all successor worker consumption levels and the price q. Verify the candidate payroll against W*(W/(labor_weight*cW^gamma_W))^(1/labor_elasticity_power). Withhold the face classification when these reconstructions disagree beyond tolerance. Compare any supplied #504 result to a fresh reconstruction before accepting it.",
+  "one_step": "The inherited worker debt rule requires B_W_old>=floor_W, including exogenous initial balances within the tested domain. Do not impose a nonnegative old financial face on an arbitrary initialization. Positive financial wealth after futures settlement need not imply that prior face was nonnegative.",
+  "earlier_clearing": "Only with a further endogenous date, earlier financial collateral and a positive bond price imply B_F_old>=0 before settlement. Clearing with B_I_old>=floor_I and B_D_old>=floor_D implies B_W_old<=-floor_I-floor_D. Check this extra necessary bound on the signed histories, never on the three exogenous initialization cases. A surviving face interval is not sufficient to allocate the remaining wealth.",
+  "aggregation": "Compute the face even if another #504 inequality already fails, provided a full numeric market candidate exists. Record separate face_status on every candidate, clearing_status on histories only, and the joint branch status intersected with its own #504 result. The primary status is the union over negative_open, positive_open and initial using the one-step floor. history_status is the union of negative and positive with both bounds. A joint contradiction requires every corresponding branch to be contradicted. Keep a branch already excluded at #504 separate from incremental exclusions. No #504 candidate means no standalone face classification, even if the upstream stage itself excluded that branch.",
+  "tolerance": 1e-8,
+  "state_tolerance": 1e-11,
+  "boundaries": "Signed margins below minus tolerance contradict; margins within tolerance of a weak bound are ambiguous, including equality. Only strictly greater margins pass the numerical screen. A missing candidate or upstream ineligibility is never reported as a new exclusion.",
+  "controls": "Use both replicas of the four certified depth-five #441 designs. Keep one root and eight next dynamic parents per design. Compare the observed old face, payroll, expenditure, parent q and cW with the recovered values on the actual sign, and on its open equivalent where applicable. Independently verify the earlier ceiling against both corporate slacks and the actual inherited financial face at noninitial nodes. Preserve private outputs and report aggregate maxima, counts, and source fingerprints only. Use synthetic boundary tests for both violations, equality and near-bound ambiguity, alternative signs, stale inputs and missing candidates.",
+  "sources": [
+    "scripts/lc_evidence/live_quota_verify.py",
+    "scripts/lc_evidence/live_credit_verify.py",
+    "scripts/lc_evidence/live_cap_book.py",
+    "scripts/lc_evidence/live_deep_verify.py"
+  ]
+}

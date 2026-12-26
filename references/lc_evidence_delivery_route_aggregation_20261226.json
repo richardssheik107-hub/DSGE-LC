@@ -1,0 +1,14 @@
+{
+  "id": 521,
+  "parents": [489, 495, 508, 509, 516],
+  "stage": "Post-hoc diagnostic. Before computing the new bound, the #489 replay of #509 showed that relative output lay outside every monthly branch interval in all four designs on the ten dates. Even the envelope pooled across their dates and designs missed all ten. #516 tested alternative aggregation for total price and quantity. The separate route ratio after aggregation remains an open question. No #495 numerical results were used.",
+  "calendar": ["2024-08", "2025-06"],
+  "exclude": "2025-04",
+  "epsilon": 1e-8,
+  "precision": 40,
+  "policy": "Use the signed #489 or #495 ledgers separately, at full scale. Require all eight parent triples and eight physical children each and the validated collateral twins. Recover parent and child levels from the original controls, check the order, production totals and survey calendar. Retain missing dates and reasons. No policy changes, estimation, new solves or cross-date stitching.",
+  "target": "Within each date let one arbitrary nonnegative normalized path law weight the parent and child of every route. Sum route levels first, then form the spodumene to mica ratio and take its log change. Q is own plus toll. C is activated usable line space. Compare Q to rounded survey output and C to the two #508 statistical capacity domains. V=Q-C in log changes. The change in the ratio of sums need not equal the mean log change.",
+  "bound": "For positive parent A,B and child C,D on a path let f=log(A/B), b=log(D/B), g=log(C/D)-f. Tilt the path law by B. The desired log change is log E exp(f+b+g) minus log E exp(f) and log E exp(b) under that tilt. Pull g outside by its extrema. The remaining term is the integral over the unit square of the mixed partial of log E exp(s f+t b). That partial is a covariance, bounded in absolute value by range(f)*range(b)/4. Enlarge the extrema of g by that amount for a conservative outer interval. Use exact rational arithmetic around outward-enclosed natural logarithms of positive inputs. Evaluate the equal-weight aggregate as an internal witness.",
+  "decision": "Only separate for a proved gap larger than epsilon. Preserve uncertain boundary cases. For load use the outer difference of Q and C. Any separated marginal excludes simultaneous fit, but overlapping projections do not prove a joint law or a feasible history. Inputs are the saved binary model levels and original rational survey bounds. No numerical solver uncertainty outside those levels is quantified.",
+  "release": "Compare A and B on complete private records. Report aggregate counts on complete ten-month panels only. No dated values, estimated weights, numerical gaps or source charts in public output."
+}

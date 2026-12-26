@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-26　排产、持仓和前期资源
+
+[联立四项先决条件](docs/531_lc_delivery_history.md)并对照两个版本的逐月价量方向。另验固定库存起点、时间跨度和成本传递，记录[前期资源约束](docs/504_lc_delivery_prior_resource.md)仍排除全部已恢复候选的原因。
+
 ## 2026-12-26　逐月走势与连续路径
 
 [四期条件解](docs/489_lc_delivery_arrival.md)恢复首期创新，复核原始方程和上期最优条件。[同窗市场核验](docs/519_lc_delivery_mechanisms.md)分别检查价量变化方向、幅度、三个月连续走势以及分工艺调配。新增[回收口径](docs/511_lc_delivery_recycling.md)和[产线投产证据](docs/512_lc_delivery_events.md)。
