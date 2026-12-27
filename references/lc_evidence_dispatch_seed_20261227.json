@@ -1,0 +1,17 @@
+{
+  "id": 623,
+  "inputs": [
+    613,
+    618
+  ],
+  "arms": [
+    "identity",
+    "both"
+  ],
+  "pair": 0,
+  "rule": "i1_near",
+  "positions": 7,
+  "stage": "Exploratory numerical follow-up after observing the first #618 failures. All seven prior positions for both arms and the numerically first pair, regardless of failure or market fit.",
+  "design": "Solve the same eight successor trees at depth four from the original d4 controls, extending their terminal layer once using the standard start at the induced states. Never initialize from the d5 root solution. Preserve the same original d4 root, same economic conditions, shocks and audits. The old d5 tree remains a signed positive control in the audit only.",
+  "comparison": "Compare stages and peak absolute differences in the 32 first successor decisions, original and scaled renewed root rows. No tolerance change and no choice between branches based on the differences. Retain failed cases. Two starts are not a uniqueness test."
+}

@@ -1,0 +1,9 @@
+{
+  "id": 614,
+  "context": "Follow-up diagnostic after initial #608 pickup scores and a #612 quarter pilot. Use both data archives. Preserve all attempted denominators and do not change solver arms or labels.",
+  "law": "At each date separately, divide by prior output. Stock discrepancy D = (model Q - survey Q) - (model net exit - survey net exit) = U + V. Net exit is the accounting residual of production less the comparable inventory change, not a new measurement. With exclusions it includes the change of excluded stock.",
+  "decomposition": "Report mean D, U, V and the projections mean(U*D)/mean(D*D) and its centered counterpart. Complement V follows by identity. These are allocations including shared error, not causal or constrained shares. Paired archive consistency, leave-one-shared-opening-out and leave-one-run-out sensitivity. Summaries over all 22 and positive / negative survey stock changes only, never publish subgroup moments with fewer than six targets.",
+  "controls": "Fixed observed output is an arithmetic diagnostic. For physical comparisons, also allow zero model loss holding dispatch fixed. Require actual accumulation and a model draw before counting persistent draws. Direction dead band 1e-10 matches #588. Keep separate mean log direction and direction of average normalized volume.",
+  "title": "For the two source-matched pairs identity/title and both/joint_title, compare total stock versus excluding customers' processing and overdue holdings on each identical set of decisions, then reinitialized and re-solved holdings. Use per-branch log changes, averaged over all starting pairs before comparing. Report switches and the two orderings, without attributing observed title.",
+  "version": "Override only derived diagnostic counters of #608 and #612, never the original equation residuals or four-axis scores."
+}

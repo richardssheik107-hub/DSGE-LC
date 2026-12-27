@@ -1,0 +1,13 @@
+{
+  "id": 618,
+  "parent": 613,
+  "regime": "i1_near",
+  "arms": [
+    "identity",
+    "both"
+  ],
+  "design": "Same seven #613 target dates and all eight opening pairs per arm. Diagnostic at the opening decision, not the dated comparison layer. Primary d4 rolling policy stability check. No circular timing, market outcome or tuning.",
+  "rule": "Freeze each accepted depth-four root and its resulting eight reduced first-period child states. Re-solve four dynamic periods from each such state under its own arm and the same terminal convention. Initialize only with the corresponding child controls of the independently certified same-arm depth-five tree; no state taken from that longer tree, no transfer of controls across arms. A selected numerical continuation branch, not a proof of policy uniqueness. Never repair the frozen current controls or perform a second opening adjustment.",
+  "comparison": "For every successful eight-child panel, compare the original four-step root evaluated with the original continuation (positive control), and that identical root with renewed four-step continuations at the realized new states. A same-arm depth-five root with its own continuation is another positive control. Reconstruct both opening collateral signs and expand the sixteen-way transitions. Child residual and inequality failures distinct from time-consistency error at the root.",
+  "acceptance": "One original correct(4) call per child. Original raw/scaled cutoffs and inequality checks. Inspect every non-accepted attempt. An absent or failed d5 predecessor is unresolved. Report counts by arm; no extrapolation to a long-run solution. Path-specific opening certificates and warm starts private."
+}

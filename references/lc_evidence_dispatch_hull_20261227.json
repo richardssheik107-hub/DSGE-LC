@@ -1,0 +1,50 @@
+{
+  "id": 617,
+  "nested": "Before computing actual results, add a second bound: group each eight consecutive children and hold the target transition probabilities fixed, allowing only arbitrary parent weights. For layer two the parents are the entire one-step history. Compare both bounds with the same log metric.",
+  "stage": "Diagnostic added after #608 and the quarter cover checks. Retain every #571, #607 and #611 rule, arm and month. No changes to model shocks, estimated inputs or acceptance tolerances.",
+  "question": "Can any convex combination of realized model log vectors reproduce the reported targets? Free weights on the original 8 by 8^j rows within the same month and rule, common to every coordinate. An outer bound that deliberately discards the conditional kernel. No new equilibrium, history, parameter fit or empirical acceptance. A combination need not be one feasible path.",
+  "space": [
+    "log spot change",
+    "log output change",
+    "log survey-compatible stock change",
+    "level of log futures over spot"
+  ],
+  "groups": {
+    "pq": [
+      0,
+      1
+    ],
+    "qi": [
+      1,
+      2
+    ],
+    "pqi": [
+      0,
+      1,
+      2
+    ],
+    "pqf": [
+      0,
+      1,
+      3
+    ],
+    "pif": [
+      0,
+      2,
+      3
+    ],
+    "qif": [
+      1,
+      2,
+      3
+    ],
+    "all": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "singletons": "Test each marginal range and the closest single branch. Compare both production measurements separately on the same dates. Only after all signed pairs are present for a complete regime.",
+  "criterion": "Minimum maximum absolute error across unscaled log coordinates. Report counts within 1e-8 log units (numerical equality only) and 0.01 log unit (illustrative common absolute band). Keep unresolved primal/dual threshold cases distinct. Broad band never changes the numerical equilibrium gate. Separate marginal from joint exclusion. Report all 22 and the six earlier clock targets separately. No retuning weights or disclosing private vectors."
+}

@@ -1,0 +1,33 @@
+{
+  "id": 609,
+  "parent": 571,
+  "controls": [
+    "identity",
+    "both"
+  ],
+  "arms": {
+    "quarter": [
+      "identity",
+      0.25
+    ],
+    "half": [
+      "identity",
+      0.5
+    ],
+    "both_half": [
+      "both",
+      0.5
+    ]
+  },
+  "rules": [
+    "i1_near",
+    "i1_free",
+    "i3_near",
+    "i3_free"
+  ],
+  "definition": "An exogenous order-service rule requires inventory certification at close. B=rho (1-tau)(1-e) L_next / a inside unbilled seller stock. At next opening it is available for scheduled deliveries. It is not an additional early sale, extra tonne or extra storage cost. The seller takes orders and the requirement as given. No new guarantee market, fee, invoice or shock.",
+  "evidence": "Enterprise language supports setting goods aside but not a positive quantitative lower bound. rho values are counterfactual. The full share is retained only in the frozen-support screen because four original coverage states could not finance its physical opening. Other parameters and shock loadings remain unchanged.",
+  "terminal": "Same projected rule as #605 except projected end inventory is at least B, including the terminal layer. The terminal projection gap is not an economic shadow price. All intermediate and final residuals use original tolerances.",
+  "numerics": "Use #571 or signed #607 both witness, same 22 dates, all eight opening pairs. If the original decision is unchanged and accepted under new conditions count it separately. If a direct numerical attempt fails, warm-start once from the half change and try again at the target. Economics and numerical support separately reported; no replacing failed originals by a half change.",
+  "gating": "Only compare full means with 176/176 accepted. #607 both_half launch requires all the matching signed both inputs. A missing predecessor never receives a substitute solution."
+}

@@ -1,0 +1,51 @@
+{
+  "id": 605,
+  "baseline_commit": "b157a8674d106edb306e64bb02845b54bf717f38",
+  "source": 571,
+  "design": "Paired finite-horizon sensitivity. Freeze the 22 dated proposals, history, production, risk kernel, limits and 8 opening pairs from #571 per regime. Re-solve after a change at the root. No response-dependent fitting or sign selection.",
+  "rules": [
+    "i1_near",
+    "i1_free",
+    "i3_near",
+    "i3_free"
+  ],
+  "arms": {
+    "pickup": [
+      0.5,
+      0,
+      0
+    ],
+    "flex": [
+      0,
+      1,
+      0
+    ],
+    "both": [
+      0.5,
+      1,
+      0
+    ],
+    "title": [
+      0,
+      0,
+      1
+    ],
+    "joint_title": [
+      0.5,
+      1,
+      1
+    ]
+  },
+  "coordinates": [
+    "fraction of prepaid first instalment held until second date",
+    "one-sided receiving curvature relative to existing rush curvature",
+    "exclude customer toll reserves and post-due paid lots at both endpoints"
+  ],
+  "timing": "An already contracted first pickup can be rescheduled once at opening. Outstanding prior batch = common order anchor times r. This is a maintained opening mixture, not a reconstructed prehistory. No changes to processing dates or transfers. Held lots are paid, transfer to buyer at scheduled due date and survive one more period. Downstream bears loss and linear storage. Spot receipts above steady flexible volume use extra resources. Buyer holds no discretionary offsite stock.",
+  "terminal": "Common worker boundary #441 with annualization unchanged. At the leaf the queue shadow includes a terminal proxy beta*(a*r/late)*current marginal product in addition to the common projected shadow. No long-horizon claim.",
+  "gate": "Original #571 dynamic and terminal tolerances; all signs and layers; separate economic rejection. No failed pair dropped from the denominator. No full-window comparison without all 176 paired passes per rule.",
+  "clock": "Historical conditional comparison, not a prospective forecasting exercise. Preserve #567 conservative timing screen. New departures and inventory targets enter only after solving.",
+  "schedule": "Warm #571. Direct full step. If numerical residual fails, retry once from a half change then full. Never accept a halfway candidate. Any other continuation separately registered.",
+  "horizon": 4,
+  "lanes": 4
+}
