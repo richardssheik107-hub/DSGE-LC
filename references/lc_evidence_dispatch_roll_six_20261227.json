@@ -1,0 +1,17 @@
+{
+  "id": 628,
+  "source": [
+    627,
+    619
+  ],
+  "rank": 0,
+  "pair": 0,
+  "arms": [
+    "identity",
+    "both"
+  ],
+  "rule": "i1_near",
+  "stage": "Exploratory after the matched d4 and d5 renewals, before any d6 result. One fixed, high-cover case per arm, the largest cover among the seven anchors with ties resolved chronologically. Test a single renewal only at this depth.",
+  "design": "Require both corrected d6 trees on the high opening. Freeze their own first actions. Solve d6 independently at each of their eight new successor states from the corresponding d5 subtrees grown by one layer. All original probabilities, opening collateral siblings, positivity, residual and terminal tests. Alternate arms at each successor. Do not extrapolate from missing cases.",
+  "diagnostic": "Re-evaluate the initial d6 decision with fresh successor decisions. Compare raw and scaled 32-row peaks to d4 and d5 at the same initial state. Decreasing residuals do not establish convergence. No changes to eligibility or tuning using observed market responses."
+}
