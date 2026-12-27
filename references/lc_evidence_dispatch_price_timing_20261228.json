@@ -1,0 +1,12 @@
+{
+  "id": 642,
+  "source": [
+    608,
+    625,
+    641
+  ],
+  "question": "Do adjacent months support the timing explanation for the difference between the model and the actual price-output co-movement? Compare the date-to-date series of conditional means separately from the within-date initial-demand comparisons. No selected lags, no inferred shocks.",
+  "design": "Use the fixed #608 22 targets, both observed production definitions (primary and steel), all four original rule combinations and both #571 reference and #608 both. Compute Pearson and average-rank correlations of log changes in spot price and output contemporaneously and on the same complete three-month calendar windows for spot at t-1,t,t+1 against output at t. Use only dates present in the window; do not connect over April 2025. Also compare stock change and basis level within the same-date price-output sign groups as direction counts.",
+  "checks": "Check both private editions exactly. Count signs of Pearson coefficients deleting one central month and separately removing each calendar month anywhere in any selected triplet. Use a descriptive 1e-10 sign threshold. These are descriptive paired calendar statistics. Adjacent conditional forecasts restart from different information sets. There is no causal lag or out-of-sample prediction claim. Publish aggregate statistics only.",
+  "threshold": 1e-10
+}

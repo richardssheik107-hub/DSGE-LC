@@ -1,0 +1,15 @@
+{
+  "id": 643,
+  "source": [
+    571,
+    607,
+    608,
+    641,
+    642
+  ],
+  "question": "After #641 and #642, distinguish an innovation before the target from an innovation in the target month. Use both original #571 and #607 both, each of four frozen #608 rules and all 22 target months. No estimation, no change to the shock law, no economic use of a realized sign as ex ante information.",
+  "design": "At each date form the equal-weight 2 by 2 table of opening z_omega and final target z_omega signs. Average over the other primitive signs and any intervening steps in their original order. Compare mean log price, production, stock changes and contemporaneous log F/P. Take positive minus negative differences averaged over the other sign. Check the original unconditioned means. Calculate the date-to-date covariance of these means separately from the expected within-date covariance of the four sign cells, resolving the latter into opening, target and interaction. Do not equate the four-cell covariance to the full branch covariance.",
+  "decomposition": "Separately decompose the covariance across target dates of mean price and production log changes by parent and child levels within each original tree. Also use the two-term identity with price change and each output endpoint and its symmetric version. Retain all terms. No artificial chaining of restarted levels. No external cross-date unit comparisons.",
+  "scope": "Check ex-post support without deploying new weights. For each opening-only, target-only and joint sign hull, bound attainable cross-date covariance by taking independent maxima and minima of each pairwise difference product over the two date rectangles. Include a legal diagnostic witness by taking one equal-weight endpoint per month according to the observed contemporaneous steel price direction, with zeros at equal weight. Evaluate both orientations of the same diagnostic for the two single timings, and all four orientations for the joint timing. Witnesses are retrospective stress tests, not identification, a forecast, or fitted probabilities. A bound straddling zero alone is inconclusive. Count months with positive mean stock change possible at the vertices. Publish only aggregate counts and contrasts.",
+  "threshold": 1e-10
+}
