@@ -6,6 +6,8 @@
 
 ## 数据归档
 
+**2026 年 12 月 27 日**　[五类数据补采](data/catalog/20261227_supplement/README.md)涵盖 23 个月进出口、33 个月耗用、两套库存调查、现货报价和分路线产量。[逐条来源](data/catalog/20261227_supplement/sources.csv)保留口径差异及待核项。
+
 **2026 年 12 月 27 日**　[钢联正文复核](data/catalog/20261227/README.md)新增 50 条正文依据，88 个指标值与原表相符。正文筛选表现有 321 项，[两条待核记录](data/catalog/20261227/issues.csv)已单列。
 
 [中文数据字典](data/catalog/fields.md) · [按字段查单位、来源和覆盖](data/catalog/fields.csv) · [钢联专题统计期和披露时间](data/catalog/20261227/survey_coverage.csv)
