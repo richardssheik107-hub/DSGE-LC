@@ -6,7 +6,9 @@
 
 ## 数据归档
 
-[中文数据字典](data/catalog/fields.md) · [按字段查单位、来源和覆盖](data/catalog/fields.csv) · [钢联专题统计期和披露时间](data/catalog/survey_coverage.csv)
+**2026 年 12 月 27 日**　[钢联正文复核](data/catalog/20261227/README.md)新增 50 条正文依据，88 个指标值与原表相符。正文筛选表现有 321 项，[两条待核记录](data/catalog/20261227/issues.csv)已单列。
+
+[中文数据字典](data/catalog/fields.md) · [按字段查单位、来源和覆盖](data/catalog/fields.csv) · [钢联专题统计期和披露时间](data/catalog/20261227/survey_coverage.csv)
 
 [按研究用途查找数据](data/catalog/README.md) · [逐月覆盖与缺口](data/catalog/month_coverage.csv) · [仓库表清单](data/catalog/listed_files.csv) · [本地授权表指纹](data/catalog/private_tables.csv)
 
