@@ -25,7 +25,6 @@ $study=Join-Path $HOME 'Desktop/组会/碳酸锂DSGE论文工作稿'
 $base=Join-Path $study '交付与存量_20261226'
 $root=Join-Path $study '交付与货权_20261227'
 $archive=Join-Path $study 'Agent/公开数据补采_20261227'
-python -B -X utf8 -W error -m scripts.lc_evidence.dispatch_release --private "$root"
 ~~~
 
 需有签收的双版归档、前期载荷 571、载荷核查 572、市场 321、排产 359、钢联需求 351、时点与补采页、日行情和授权原始研报转录。#626 使用 D45–53 同一份九行提取表和 33 个新浪合约文件。若缺转录或商业值，公开凭证不提供还原这些输入的办法。授权核查先确认各源归档哈希。回执以及树内数组只在本地读取。
@@ -81,6 +80,18 @@ python -B -X utf8 -W error -m scripts.lc_evidence.dispatch_opening_review --base
 python -B -X utf8 -W error -m scripts.lc_evidence.dispatch_pool --root "$root" --out "$root/pool625.json"
 python -B -X utf8 -W error -m scripts.lc_evidence.dispatch_roll_review --root "$root" --out "$root/roll_review.json"
 python -B -X utf8 -W error -m scripts.lc_evidence.dispatch_renewal --base "$base" --root "$root" --out "$root/renewal622.json"
+~~~
+
+只有同时具备原发布运行目录和本工作树下五份授权核对记录（month_smm、month_steel、buffer、calendar、quote_clock）后，才执行原发布档核对。此命令严格比较整份聚合，包含中断前复用的 150 对。不要用全新运行代替原目录做逐项相等检验。
+
+~~~powershell
+python -B -X utf8 -W error -m scripts.lc_evidence.dispatch_release --private "$root"
+~~~
+
+新目录完成主体复算、五份本地核对记录也齐备后，另用下列命令比较。只允许四个规则的 both_half.reused 从原复用数变为零。其余字段均要求精确一致，浮点差异也会单列字段并返回失败。冷目录比较器有合成测试，本次未重新执行整套冷启动。
+
+~~~powershell
+python -B -X utf8 -W error -m scripts.lc_evidence.dispatch_cold --private "$fresh"
 ~~~
 
 ## 公开回执读法

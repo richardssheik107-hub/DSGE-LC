@@ -1,0 +1,16 @@
+{
+  "id": 630,
+  "source": [
+    629,
+    608
+  ],
+  "stage": "Exploratory adjacent-month conservation test after #629. No continuous model path claimed: re-express each normalized model net flow using actual preceding steel production, bridge only the incremental change in paid lots still at the plant. The baseline itself resets monthly.",
+  "arms": [
+    "pickup",
+    "both"
+  ],
+  "calendar": "All 22 original dates, split at every missing natural month. Match all 20 adjacent pairs, 18 consecutive triples and both whole runs. Pre-run correction: 8+14 months yield 18 accounting triples. #588 uses only 17 because its separate same-tree path test disallows a terminal score. No fabricated 2025-04 flow. Compare zero opening change in delayed pickups with an unrestricted carry-in as a sensitivity: only in this latter check discard the first equation of each window, retaining its end constraint. Do not constrain closing backlog to zero.",
+  "identity": "An extra unit already paid and held over adds one to current plant stock. Next month 0.99 is picked up and 0.01 is lost, so the prior unit exits once in total. Both paid and unbilled stock included. Natural common units given by successive observed output ratios. Incremental withholding of flexible sales adds one-for-one and does not become a contract.",
+  "allowance": "Permit both advances and delays within the original first prepaid lot [0,100%], i.e. incremental stock in [-Z,+Z]. Test optional reductions in flexible outflow in [0,F], then a symmetric change up to +/-F as an accounting stress only. No claim of feasible optimal trade or cash flows. Compare solved production with replacing only its normalized flow by actual steel output.",
+  "checks": "Use the declared #614 margin and exact ratio bounds on the binary float inputs. For the symmetric case compute a lower bound on the maximum share of flexible flow change over full consecutive periods. Enumerate every interval and verify feasibility at the bound by reachable-set recursion. No fitting, no numerical gate change."
+}

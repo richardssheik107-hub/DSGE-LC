@@ -1,0 +1,24 @@
+{
+  "id": 631,
+  "stage": "Exploratory conditional stock and order accounting after #630. No changes to solved policies, information clocks, data, likelihood or numerical acceptance.",
+  "source": [
+    608,
+    629,
+    630
+  ],
+  "arms": [
+    "pickup",
+    "both",
+    "joint_title"
+  ],
+  "vintages": [
+    "earliest",
+    "latest",
+    "envelope",
+    "unrestricted"
+  ],
+  "calendar": "All four original rules per arm, same two disjoint runs of 8 and 14 targets. Include both opening inventories and the final prepaid reserve. Do not connect across April 2025. Quantity and stock data are ex post. Each run uses units of its first preceding observed output.",
+  "construction": "From each signed #608 snapshot recover three implied contract quantities from the dated paid balances and total reserve. Each normalized model ratio is multiplied by preceding observed output. Compare all adjacent triples for overlapping cohorts after this rescaling. For each cohort use the first available snapshot, the last, any point in their full min/max range, or as a diagnostic any nonnegative amount. Every cohort has exactly one quantity throughout the run. These are snapshots of conditional means, not necessarily realized decisions or data vintages.",
+  "plant": "Use actual observed Q and stock levels and original survival a=.99. Include all held goods in pickup and both. For joint_title add post-due paid and customer share .5 of required reserve to observed stocks before physical balancing. Prepaid reserve .25 of next due divided by a. Include opening and closing. Paid held H is any share of prepaid first lot up to .1875 Cprev, including at opening. Surviving old H leaves once. Require nonnegative physical free stock and flexible receipts. No borrowing, payments, price, order optimality, input technology or new stochastic equilibrium inferred.",
+  "bounds": "First check feasibility with all flexible receipts released, record infeasibility. For feasible runs minimize the maximum relative difference in flexible receipts from the #608 path across months, separately absolute deviation, upward excess and downward shortfall. Positive last two optima exclude each one-sided adjustment. Compare fixed half-delay and adjustable delay on identical cohorts. Prove marginal monthly signs for adjustable envelope only by minimizing and maximizing each month's feasible flexible receipts conditional on feasibility elsewhere. No coefficient fitting. Use numerical LP primal/dual checks to 1e-8, require separation from zero or retain ambiguity."
+}

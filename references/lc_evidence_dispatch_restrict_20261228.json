@@ -1,0 +1,19 @@
+{
+  "id": 632,
+  "source": [
+    631,
+    608,
+    359,
+    321
+  ],
+  "arms": [
+    "pickup",
+    "both",
+    "joint_title"
+  ],
+  "stage": "Sensitivity after #631. Weak physical restrictions only. Test conditional feasible ranges under source rounding, current batch, one shared cohort across the omitted month. Same economic parameters, same calendar and scoring. No market estimation or structural fit.",
+  "groups": "Use one variable per calendar stock, output and contract. Explicit measured stock continuity and losses, arbitrary paid pickup share, two observation conventions as in #631. No flow or matching equation for April 2025. March's order can enter both the end-of-March reserve and the second May lot. Keep only one quantity per cohort and allow any point of the union hull of its available conditional snapshots, or allow all nonnegative orders. Do not treat later estimates as earlier public information.",
+  "checks": "All 22 transitions together. Include original nonnegative output after newly made batches (1-e)L_t + e L_{t+1}/a in strict variant. Also run without this requirement. Continuous receipts and stock are weakly nonnegative. Test whether any path keeps the same flexible receipts, or on which side it must differ. No marginal conditions, capacities, trade prices or credit tests.",
+  "rounding": "Use signed actual steel volume plus/minus published last-place half-step per monthly output and 0.5 tonne per stock level, with multipliers 0, 1, 4. One shared value per label. For positive multipliers impose a conservative relaxation: each order bound spans all high and low realizations of its originating Q and snapshots, reference flexible receipt varies with same period's prior Q. Normalize adjustment by the upper possible reference receipt. A strictly positive minimum is a lower bound conditional on those intervals, zero does not prove identification. Rounding does not cover revisions or survey definitions.",
+  "numerics": "Scale all quantities by initial prior reported Q, primal and dual residuals and gap <=1e-8. Require both objective and dual bound above 1e-8, or original feasible zero solution within 1e-10, else label uncertain. First test feasibility independently of flexible reference. Check nested restrictions and intervals. Record any unresolved case."
+}
