@@ -1,0 +1,12 @@
+{
+  "id": 653,
+  "source": [
+    625,
+    651,
+    652
+  ],
+  "scope": "After #651 established a difference between best-case support and probability of a compatible history. Use #652 physical plant stock, model production, same free-stock and fresh batch bounds, bidirectional cap 25% of original branch flexible shipments. No new solves. Hold all original decisions, signs and probabilities fixed. Check all 22 transitions and separately 11 actual builds. No ex post production intervention or title changes.",
+  "tests": "For every subset of spot log change, output log change and log futures/spot, compare (a) correct direction and (b) correct direction plus error at most the earlier #625 diagnostic 0.01 log unit, with and without a matched physical stock change on the same history. Report count of dates with any history and sum of equal-history probabilities. Never combine disjoint histories or fit a tolerance. The stock comparison remains normalized level change. Reconcile the full sign comparison against #652. Treat dropping each coordinate as descriptive screening only.",
+  "threshold": 1e-10,
+  "band": 0.01
+}

@@ -1,0 +1,11 @@
+{
+  "id": 650,
+  "source": [
+    644,
+    646
+  ],
+  "scope": "Exploratory one-month accounting after #646, no new equilibrium solve. Take all original histories for every one of the 11 steel stock build observations in the 22-month #608 sample. Preserve all eight specifications. Use same normalized changes, losses, actual contract pickups and stock classification interval as #646. Keep the solved output ratio, or in a separate diagnostic substitute the survey production ratio alone. Allow reductions only in flexible shipment, retained by seller. Ignore feedback, capacity, credit and cross-month continuity. No probabilities inferred.",
+  "conditions": "Unscreened, or require the SAME original branch to have the observed signs of spot growth, output growth and contemporaneous log futures/spot, even when using the observed quantity in the separate balance-sheet calculation. Reconcile each case to #646. Distinguish no sign match, too little even with no flexible delivery, already too much, or disjoint gaps. Never drop failures.",
+  "test": "Each branch can reach precisely the observed normalized inventory gain within tolerance iff its lower endpoint is low enough and its upper endpoint plus an allowed fraction of original nonnegative flexible shipment is high enough. Compute minimum per-date proportional cut over eligible branches; retain noncoverage. Report counts reachable at caps 0, 0.1, 0.25, 0.5 and 1, and worst required proportional cut only for complete coverage. Cross-check the closed form via endpoint enumeration and monotone bisection. Published values aggregated only.",
+  "threshold": 1e-10
+}

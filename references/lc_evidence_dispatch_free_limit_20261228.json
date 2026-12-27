@@ -1,0 +1,10 @@
+{
+  "id": 652,
+  "source": [
+    650,
+    651
+  ],
+  "scope": "Accounting only, after identifying that an unrestricted increase in #651 can use unavailable seller goods. No new solves or reweighting. Retain all original price, production and log futures/spot direction tests, fixed conventions plus variable range, and flexible delivery ±25% and the zero, cut and increase cases. Require nonnegative end-of-month free stock, excluding earmarked, customer and held goods, in addition to the survey interval. Rebuild and verify every #651 summary. Report 11 build dates and all 22 dates. Counts and sums of compatible fractions only.",
+  "test": "For each branch a reduction r in original flexible shipments raises end free stock and measured changes equally. Require r to be in the chosen cap interval, r ≥ -free - delta, and measured interval shifted by delta+r to include the observed amount. Here free is the solved end inventory, delta=0, or in a separate comparison delta=observed output ratio minus solved output ratio. Preserve the original signs in both. Apply production coverage of the nonreserved share of due goods and fresh replenishment. Check physical lower bound with the balance sheet independently. Tolerance 1e-10 on quantities. No enforcement of new prices, other market-clearing conditions, future history or credit.",
+  "threshold": 1e-10
+}
