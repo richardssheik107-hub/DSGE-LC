@@ -1,0 +1,14 @@
+{
+  "id": 644,
+  "source": [
+    608,
+    641,
+    642,
+    643
+  ],
+  "design": "Follow up the conditional mean and four-cell results with the entire target transition distribution from #571/#607, not only two demand messages. All original 22 dates, 4 rules and identity/both, primary and steel production, same initial and subsequent probability law. Each target has equal weight, all reduced histories within that target have equal weight at their native depth. No chain across resets, no change of shock amplitudes or weights. These are conditional backchecks, not real-time forecasts.",
+  "moments": "Use full log transitions in P, Q, plant stock and the log F/P level. Report the across-date covariance matrix of conditional means, the mean within-date covariance and the pooled covariance and correlation from their sum. Also report actual population moments and the expected empirical covariance with one hypothetical independent draw per date (between + 21/22 within). Separate this diagnostic from a realizable contiguous path. Do not average correlations.",
+  "inventory": "Count dates with positive stock moves in support, expected number of positive log stock movements across 22 date-specific marginals, and upper bound on the probability of at least the observed 11 with arbitrary interdate dependence. Use 1e-10 sign threshold. Sort the conditional probabilities descending and apply the first-moment inequality after omitting k=0 through 10 largest probabilities. Keep the minimum and one as upper limit. Retain flat separately.",
+  "score": "Report mean four-dimensional energy score with Euclidean log units and one-dimensional CRPS for each field, same equal masses and exact double sum including diagonal. Compare to own conditional mean as point forecast and the vector of three zero changes plus zero log F/P as a descriptive point reference. Use both actual production definitions and count strict wins by date without reporting any actual month or selecting preferred model. No parameter selection, significance or holdout claims.",
+  "threshold": 1e-10
+}
