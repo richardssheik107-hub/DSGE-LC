@@ -6,6 +6,8 @@
 
 [最新取舍](576_lc_delivery_worker.md) · [排产与交易日](355_lc_emp_steel_timing.md) · [长期配对核验](356_lc_emp_cross.md)
 
+[研究进展与下一阶段实验建议（2026 年 12 月 28 日）](lc_research_review_20261228.md) · 主模型取舍、历史条件模拟与补数优先级
+
 ## 按研究问题阅读
 
 | 想弄清的问题 | 推荐阅读顺序 |
