@@ -1,0 +1,39 @@
+{
+  "id": 657,
+  "parents": [
+    321,
+    359,
+    361,
+    449,
+    462,
+    608,
+    653,
+    656
+  ],
+  "full_calendar": {
+    "start": "2024-08",
+    "end": "2026-06",
+    "exclude": [
+      "2025-04"
+    ],
+    "count": 22
+  },
+  "smm_calendar": {
+    "start": "2024-08",
+    "end": "2025-09",
+    "exclude": [
+      "2025-04"
+    ],
+    "count": 13
+  },
+  "columns": [
+    "real_spot_log_change",
+    "mysteel_output_log_change",
+    "mysteel_stock_log_change",
+    "nominal_log_futures_spot"
+  ],
+  "quote": "Use the tenth trade day in each month and the tenth trade day in the preceding natural month. Preserve the next-calendar-month LC contract at the current close. Use the same published CPI deflator for both spot series and update current spot in both the price change and log basis. An identical quote is retained without jitter.",
+  "production": "Preserve steel actuals and the true previous-month denominator for both price panels. Separately return the SMM originally printed actual percent change and its half-step after converting both endpoints with log(1+x/100). Prior SMM actual and the target steel forecast must be dated strictly before day ten. Both current reported actuals must be dated strictly after day ten.",
+  "missing": "Do not substitute another trading day, interpolate a missing quote, relabel a contract, or retain an incomplete archive in the fixed panels. Report the missing input and stop rather than change support.",
+  "release": "Compare two signed archives with the same dates. No private prices, trade labels, plant stocks or production are exported. No choices of histories, solved trees or revised parameter settings."
+}
