@@ -1,0 +1,17 @@
+{
+  "id": 697,
+  "source": [
+    557,
+    571,
+    607,
+    695
+  ],
+  "windows": {
+    "all": 22,
+    "regular": 20,
+    "joint": 6
+  },
+  "scope": "Upper bound the population covariance between monthly conditional mean log schedule growth and prior log forward basis under every choice of the #571 local inherited deviations in each month's one-lag box. Free across dates, no common empirical fit or imposed sign. Keep only the registered derivative and center at the signed earlier solution. Distinguish from a nonlinear equilibrium feasibility bound.",
+  "method": "s=g+b, d=g-b. For any scalar c and centered vector z, 4*cov <= mean(max_vertex [(s-c)^2 -2*z*d + z^2]). Search a floating point witness and recenter z, recompute every inequality and actual covariance from original binary inputs with rational arithmetic, upper endpoint rounded upward. Require the control of the signed tangent response to be covered. A loose certificate is inconclusive.",
+  "extra": "For sensitivity only add independent axis-aligned errors bounded by the largest absolute discrepancy observed between the signed joint tangent and each of #571 or #607, computed globally across both coordinates and 22 months separately for each version. These are not caps on unknown nonlinear deviations. Report the measured points in or out of the relaxed image at the signed displacement."
+}
