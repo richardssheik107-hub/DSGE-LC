@@ -1,0 +1,413 @@
+{
+  "agreement": {
+    "no_entry": {
+      "daily": {
+        "both_up": 3,
+        "flat": 0,
+        "opposite": 2,
+        "same": 9
+      },
+      "n": 11,
+      "ratio": {
+        "both_up": 3,
+        "flat": 0,
+        "opposite": 1,
+        "same": 10
+      },
+      "tonnes": {
+        "both_up": 2,
+        "flat": 1,
+        "opposite": 4,
+        "same": 6
+      }
+    },
+    "overlap": {
+      "daily": {
+        "both_up": 3,
+        "flat": 0,
+        "opposite": 3,
+        "same": 10
+      },
+      "n": 13,
+      "ratio": {
+        "both_up": 4,
+        "flat": 0,
+        "opposite": 1,
+        "same": 12
+      },
+      "tonnes": {
+        "both_up": 3,
+        "flat": 1,
+        "opposite": 5,
+        "same": 7
+      }
+    },
+    "prior_window": {
+      "daily": {
+        "both_up": 3,
+        "flat": 0,
+        "opposite": 3,
+        "same": 9
+      },
+      "n": 12,
+      "ratio": {
+        "both_up": 4,
+        "flat": 0,
+        "opposite": 1,
+        "same": 11
+      },
+      "tonnes": {
+        "both_up": 3,
+        "flat": 1,
+        "opposite": 5,
+        "same": 6
+      }
+    }
+  },
+  "consensus": {
+    "daily+trailing3": {
+      "all_down": 1,
+      "n": 11
+    },
+    "daily+trailing3+prior3": {
+      "all_down": 1,
+      "n": 10
+    },
+    "daily+trailing3+prior3+use": {
+      "all_down": 1,
+      "n": 5
+    }
+  },
+  "monthly": {
+    "after_feb_2025": {
+      "coverage": {
+        "down": 4,
+        "median_pct": -54.691,
+        "up": 0
+      },
+      "daily_output": {
+        "down": 0,
+        "median_pct": 43.502,
+        "up": 4
+      },
+      "n": 4,
+      "stock": {
+        "down": 3,
+        "median_pct": -33.271,
+        "up": 1
+      }
+    },
+    "daily": {
+      "all": {
+        "down": 14,
+        "flat": 0,
+        "up": 8
+      },
+      "n": 22,
+      "when_tonnes_up": {
+        "down": 4,
+        "flat": 0,
+        "up": 7
+      }
+    },
+    "neither_endpoint": {
+      "n": 18,
+      "when_tonnes_up": {
+        "down": 1,
+        "flat": 0,
+        "up": 7
+      }
+    },
+    "no_entry": {
+      "n": 20,
+      "when_tonnes_up": {
+        "down": 2,
+        "flat": 0,
+        "up": 7
+      }
+    },
+    "old_base": {
+      "all": {
+        "down": 14,
+        "flat": 0,
+        "up": 8
+      },
+      "n": 22,
+      "when_tonnes_up": {
+        "down": 4,
+        "flat": 0,
+        "up": 7
+      }
+    },
+    "prior3": {
+      "all": {
+        "down": 11,
+        "flat": 0,
+        "up": 8
+      },
+      "n": 19,
+      "when_tonnes_up": {
+        "down": 2,
+        "flat": 0,
+        "up": 8
+      }
+    },
+    "ratio": {
+      "all": {
+        "down": 14,
+        "flat": 0,
+        "up": 8
+      },
+      "n": 22,
+      "when_tonnes_up": {
+        "down": 4,
+        "flat": 0,
+        "up": 7
+      }
+    },
+    "tonnes": {
+      "all": {
+        "down": 10,
+        "flat": 1,
+        "up": 11
+      },
+      "n": 22,
+      "when_tonnes_up": {
+        "down": 0,
+        "flat": 0,
+        "up": 11
+      }
+    },
+    "trailing3": {
+      "all": {
+        "down": 10,
+        "flat": 0,
+        "up": 10
+      },
+      "n": 20,
+      "when_tonnes_up": {
+        "down": 1,
+        "flat": 0,
+        "up": 10
+      }
+    },
+    "use": {
+      "all": {
+        "down": 7,
+        "flat": 0,
+        "up": 4
+      },
+      "n": 11,
+      "when_tonnes_up": {
+        "down": 1,
+        "flat": 0,
+        "up": 4
+      }
+    },
+    "year_on_year": {
+      "coverage": {
+        "down": 12,
+        "median_pct": -36.147,
+        "up": 0
+      },
+      "daily_output": {
+        "down": 0,
+        "median_pct": 38.429,
+        "up": 12
+      },
+      "n": 12,
+      "stock": {
+        "down": 8,
+        "median_pct": -15.534,
+        "up": 4
+      }
+    }
+  },
+  "scale_benchmark": {
+    "common": {
+      "daily": {
+        "leave_one_out_wins": 0,
+        "mae_flat": 0.164255,
+        "mae_scale": 0.175258,
+        "n": 19,
+        "ties": 0,
+        "wins": 7
+      },
+      "prior3": {
+        "leave_one_out_wins": 0,
+        "mae_flat": 0.164255,
+        "mae_scale": 0.167286,
+        "n": 19,
+        "ties": 0,
+        "wins": 9
+      },
+      "trailing3": {
+        "leave_one_out_wins": 1,
+        "mae_flat": 0.164255,
+        "mae_scale": 0.167154,
+        "n": 19,
+        "ties": 0,
+        "wins": 10
+      }
+    },
+    "core": {
+      "daily": {
+        "leave_one_out_wins": 0,
+        "mae_flat": 0.149502,
+        "mae_scale": 0.16497,
+        "n": 22,
+        "ties": 0,
+        "wins": 7
+      },
+      "prior3": {
+        "leave_one_out_wins": 0,
+        "mae_flat": 0.164255,
+        "mae_scale": 0.167286,
+        "n": 19,
+        "ties": 0,
+        "wins": 9
+      },
+      "trailing3": {
+        "leave_one_out_wins": 0,
+        "mae_flat": 0.157079,
+        "mae_scale": 0.161581,
+        "n": 20,
+        "ties": 0,
+        "wins": 10
+      }
+    },
+    "later": {
+      "daily": {
+        "leave_one_out_wins": 0,
+        "mae_flat": 0.202866,
+        "mae_scale": 0.253213,
+        "n": 5,
+        "ties": 0,
+        "wins": 0
+      },
+      "prior3": {
+        "leave_one_out_wins": 5,
+        "mae_flat": 0.202866,
+        "mae_scale": 0.189931,
+        "n": 5,
+        "ties": 0,
+        "wins": 4
+      },
+      "trailing3": {
+        "leave_one_out_wins": 3,
+        "mae_flat": 0.202866,
+        "mae_scale": 0.203925,
+        "n": 5,
+        "ties": 0,
+        "wins": 2
+      }
+    },
+    "later_days": {
+      "down": 3,
+      "flat": 0,
+      "up": 2
+    },
+    "later_tonnes": {
+      "down": 2,
+      "flat": 0,
+      "up": 3
+    }
+  },
+  "sha256_lf": {
+    "data/catalog/20261227_supplement/checks.json": "c1a34a575faaaa32edddb93e6748414306d35532cadddf0e9f25cef86b25141f",
+    "data/catalog/20261228_inventory/sources.csv": "2e5dc3db8be9b53aa09ab4efd6b3ca8ec19b1990e2886a73e0747da51d8a7e84",
+    "docs/validation/lc_evidence_emp_market_20261225.json": "29125e34b9d2f51aef9ed679544e91e7ccfec81cd55187785e0a24c63d0d1148",
+    "docs/validation/lc_evidence_live_plan_20261225.json": "8ba26e3414e0b790d7db1bcd58c6b48f110a8206f4645beeee76d839c8ffa0be",
+    "docs/validation/lc_evidence_survey_review_20261227.json": "1a3ea5c18362f4dadc45b24744bd8d04965c3d5ab032c5da52c181404b9805c3",
+    "references/lc_evidence_delivery_book_20261226.json": "880d476a4ad8f8c8392cfe9c02b40d0b94a12d71b5a14a77b53e2c4b7219eb81",
+    "scripts/lc_evidence/dispatch_round_inputs.py": "f009aa6d5bce8e18298f8acdcf33ce79eabcb2f5f5ab8f3d0c8b842efb0c3b2b",
+    "scripts/lc_evidence/dispatch_spring_calendar.py": "bcefa0e4acf109cfb67feb742802640c9ae916908647322132a9ab0232c9d466",
+    "scripts/lc_evidence/dispatch_week_pair.py": "15223559b0e6505bf4fdcdccb56f2a9948f560818786fae79448601ca152d74e",
+    "scripts/lc_evidence/inventory_vintages.py": "7581b7f6b805662512e0d765ae22fd223b6856dc6b8e351d3e9240f62ca12017"
+  },
+  "weekly_bridge": {
+    "dual_weeks": 6,
+    "mysteel_total_aug19_secondary_confirmed": true,
+    "ownership_to_may_range": [
+      2.22,
+      2.244
+    ],
+    "triple_weeks": 4,
+    "week_change_pct": {
+      "incorrect_splice": 114.902,
+      "may": -3.897,
+      "old": -1.64,
+      "ownership": -3.188
+    }
+  },
+  "weekly_comparison": {
+    "all": {
+      "n": 14,
+      "total_down": [
+        14,
+        14
+      ],
+      "upstream": {
+        "both_up": 3,
+        "flat": 0,
+        "opposite": 4,
+        "same": 10
+      },
+      "upstream_share": {
+        "both_up": 6,
+        "flat": 0,
+        "opposite": 5,
+        "same": 9
+      },
+      "upstream_up_while_total_down": [
+        6,
+        4
+      ]
+    },
+    "signs": {
+      "downstream": {
+        "flat": 0,
+        "opposite": 2,
+        "same": 12
+      },
+      "total": {
+        "flat": 0,
+        "opposite": 0,
+        "same": 14
+      },
+      "trade": {
+        "flat": 0,
+        "opposite": 5,
+        "same": 9
+      },
+      "upstream": {
+        "flat": 0,
+        "opposite": 4,
+        "same": 10
+      }
+    },
+    "without_index": {
+      "n": 12,
+      "total_down": [
+        12,
+        12
+      ],
+      "upstream": {
+        "both_up": 3,
+        "flat": 0,
+        "opposite": 4,
+        "same": 8
+      },
+      "upstream_share": {
+        "both_up": 6,
+        "flat": 0,
+        "opposite": 4,
+        "same": 8
+      },
+      "upstream_up_while_total_down": [
+        6,
+        4
+      ]
+    }
+  }
+}
