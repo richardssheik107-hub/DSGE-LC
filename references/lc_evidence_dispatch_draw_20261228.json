@@ -1,0 +1,20 @@
+{
+  "id": 684,
+  "source": [
+    644,
+    667,
+    672,
+    678
+  ],
+  "scope": "22 frozen market targets and all four arms. Draw complete signed rows preserving same-month prices, quantity, stocks and basis. Independent restart reference and shared calendar letters at all overlapping dates. One common draw schedule across arms. Reusing signs cannot turn distinct inherited states into one continuous equilibrium. Monte Carlo integration of conditional model probabilities only. No selection of best paths or updating the fixed score.",
+  "paths": 262144,
+  "seed": 202612280684,
+  "chunk": 2048,
+  "targets": [
+    "population covariance of log spot and log production changes",
+    "exceedances of both signed observed covariances, and positive outcomes",
+    "at least 11 stock increases, same direction as observed stock increases on all 11 dates, at least one jointly matched date under original direction and .01",
+    "conditional support of stock and covariance results, including every observed failure"
+  ],
+  "checks": "Exact independent moments and shared calendar mean. Under any coupling with nonoverlapping windows independent, bound the mean from cross terms via Cauchy. Also give the PSD mean bound without an independence assumption and explicit rank couplings by P,Q,P/sd(P)+Q/sd(Q),P/sd(P)-Q/sd(Q) to distinguish outer bounds from attainable signs. Report Monte Carlo standard errors and 5/50/95 percentiles, split into two equal halves."
+}

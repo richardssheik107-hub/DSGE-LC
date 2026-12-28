@@ -1,0 +1,13 @@
+{
+  "id": 682,
+  "source": [
+    676,
+    677,
+    679,
+    680
+  ],
+  "scope": "All 11 observed factory builds, all four policy arms at original calendar nodes. Test whether reoptimising free stocks at every remaining dynamic date can cure the signed positive carry gradients while retaining measured current P,Q,S sign/distance bands, original earlier stocks, orders and postponements, all future prices and production, reserves, producer consumption, shock law, and terminal free-stock endpoints. Future flexible shipments may adjust. Use only necessary scalar free-stock KKT inequalities from each original dynamic node. No actual market levels used to tune primitives or terminal prices.",
+  "proof": "Check k>0,b>0 and k > share*(1-share)*survival*u. With frozen other arguments, each future gradient is decreasing in neighbouring free stocks. At the largest positive free-stock deviation z the difference from the old solution is at least b*z by comparing all neighbours at z. Positive-stock gradient validity at 1e-8 makes this impossible for z larger than 2e-8/b and 2e-8. Thus with the same terminal stocks, the current positive displacement bounds all future ones from above. Insert this into the target gradient at minimal candidate stock and price and maximal output. Report a lower bound on the largest additional terminal-stock movement needed if terminal stocks are released. Compare direct frozen-stock bounds, rollovers and a new simultaneous solution of the conditional inventory equations. Upper bound is conditional on retaining these arguments and signed storage technology.",
+  "test": "Reconstruct all successor gradients including both 8-way and expanded 16-way expectations, original and off-policy. Check volume non-negativity after solving. Retain all failures. No private arrays outside authorised storage, no change to old archive or acceptance tolerance.",
+  "tol": 1e-8
+}

@@ -1,0 +1,19 @@
+{
+  "id": 687,
+  "source": [
+    682
+  ],
+  "scope": "Necessary price support given original quantity, orders, producer SDFs, terminal free stock and all subsequent nonprice inputs. Future stocks jointly adjust. Future spot prices allowed to differ at each node up to a common proportional upper bound relative to each signed spot level. No requirement that the perturbed prices constitute an equilibrium. Keep 11 builds, four arms, all addresses. Current P,Q,S bands unchanged.",
+  "test": "Upper corner all future prices scaled by 1+r. Resolve the free-stock subproblem. Prove admissible any-node perturbation bound with nonpositive net price coefficients by Schur elimination on connected positive stock deviations and exact urgency secants. Require k/d<=survival for every dynamic future date via pure adjustment recursion. Include worst boundary stock slack and residual slack. Neither new prices nor their envelopes enter main solver. Report necessary exclusions at registered radii, no sufficiency claim.",
+  "radii": [
+    0,
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1
+  ],
+  "tol": 1e-8
+}

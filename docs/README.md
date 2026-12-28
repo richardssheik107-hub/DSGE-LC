@@ -38,7 +38,7 @@
 
 <!-- research-index:start -->
 
-共 644 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 646 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -96,7 +96,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–680 | [历史约束和市场联合核验](#section-576) | 15 |
+| 576–688 | [历史约束和市场联合核验](#section-576) | 17 |
 
 <a name="section-1"></a>
 
@@ -1215,7 +1215,7 @@
 
 <a name="section-576"></a>
 
-### 576–680　历史约束和市场联合核验
+### 576–688　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1234,6 +1234,8 @@
 | 667 | [664–669、671　企业提前知道可以改期，会多接单还是少发货](667_lc_dispatch_notice.md) | [结果](validation/lc_evidence_dispatch_advance_20261228.json) |
 | 678 | [672–675、678、681　价量为什么反向，误差集中在哪一步](678_lc_dispatch_schedules.md) | [结果](validation/lc_evidence_dispatch_attribution_20261228.json) |
 | 680 | [676–677、679–680　为什么物量上可以累库，企业却不愿意持有](680_lc_dispatch_storage.md) | [结果](validation/lc_evidence_dispatch_carry_20261228.json) |
+| 682 | [682、687　后续库存可以调整时，企业愿意为下个月留货吗](682_lc_dispatch_carry_path.md) | [结果](validation/lc_evidence_dispatch_storage_path_20261228.json) |
+| 688 | [684–686、688　一个市场实际结果，能否落在排产和价量变化的范围里](688_lc_dispatch_production_range.md) | [结果](validation/lc_evidence_dispatch_draw_20261228.json) |
 
 [返回分主题目录](#分主题目录)
 
