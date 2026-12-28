@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 650 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 652 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–702 | [历史约束和市场联合核验](#section-576) | 21 |
+| 576–710 | [历史约束和市场联合核验](#section-576) | 23 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–702　历史约束和市场联合核验
+### 576–710　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1242,6 +1242,8 @@
 | 697 | [695、697　排产增幅和上期升贴水在哪一步反向](697_lc_dispatch_signal_ceiling.md) | [结果](validation/lc_evidence_dispatch_signal_20261228.json) |
 | 700 | [698–700　自然月天数、排产和发货的两种检验](700_lc_dispatch_calendar.md) | [结果](validation/lc_evidence_dispatch_quarter_20261228.json) |
 | 702 | [701–702　辉石与云母同时缺矿时，可转受托生产的上限](702_lc_dispatch_overlap.md) | [结果](validation/lc_evidence_dispatch_recourse_20261228.json) |
+| 709 | [707–709　产能开了多少，货能否照常发出](709_lc_dispatch_routes.md) | [结果](validation/lc_evidence_dispatch_native_20261228.json) |
+| 710 | [期货升贴水从哪里来](710_lc_dispatch_pricing.md) | [结果](validation/lc_evidence_dispatch_settlement_20261228.json) |
 
 [返回分主题目录](#分主题目录)
 
