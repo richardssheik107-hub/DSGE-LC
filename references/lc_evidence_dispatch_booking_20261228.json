@@ -1,0 +1,14 @@
+{
+  "id": 703,
+  "scope": "One preannounced appointment at target in the #607 D four-step tree, original endpoints and all 22 dates with eight openings each",
+  "rule": "i1_near",
+  "arm": "both",
+  "depth": 4,
+  "coefficient": "m.u (same slope as original one-sided receiving congestion, retained)",
+  "choice": "At parent j-1 choose one positive spot receiving appointment h before all target signs. No forecast observation. Child j bears .5*m.u*(ds-h)^2 in addition to original fees. Downstream pays, no transfer to producer.",
+  "row": "E[M_D * m.u*(h-ds_next)] = 0, divided by m.pref in scaled check; require positive effective price",
+  "tol": 1e-8,
+  "control": "D unmodified production schedule and original terminal rule; no fitted costs or paths",
+  "report": "Require full B replay; retain negative cases and forbid selected comparisons.",
+  "equations": "Finite dated sensitivity; no change to frozen D."
+}

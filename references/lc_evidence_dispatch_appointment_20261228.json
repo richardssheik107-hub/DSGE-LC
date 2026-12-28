@@ -1,0 +1,11 @@
+{
+  "id": 705,
+  "scope": "Fixed-target control for #703. No ex ante optimizing choice. h=m.c0.flexible, same original BOTH fee plus .5*m.u*(ds-h)^2 and all other dates unchanged. Identical 22-date roster, 8 paired openings, depth four.",
+  "rule": "i1_near",
+  "arm": "both",
+  "depth": 4,
+  "row": "m.u*(h-m.c0.flexible), divided by m.pref for scaled check. The auxiliary equation enforces the fixed quantity exactly at solution. No appointment FOC for fixed arm.",
+  "tol": 1e-8,
+  "initial": "Append fixed value to original control, rebuild. No warm start from booking results.",
+  "decision": "Compare to D and #703 only after full signed audits, retain failures."
+}

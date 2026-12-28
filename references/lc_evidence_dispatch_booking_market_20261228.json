@@ -1,0 +1,19 @@
+{
+  "id": 704,
+  "scope": "All #703 and original 607 D. One realization per month, matched month weights; no stitching.",
+  "targets": [
+    "spot",
+    "output",
+    "stock",
+    "basis"
+  ],
+  "distance": 0.01,
+  "direction": 1e-10,
+  "tests": [
+    "repeat #690 matched directions, joint distance and shared calendar",
+    "#694 same stock balance with rounding and both denominators",
+    "conditional dispersion across children: compare flex, actual gate, production, orders, stock flow, risks, and advance appointment gaps",
+    "count builds in actual rise months and compare minimum physical gaps at the same original 11 dates"
+  ],
+  "decision": "Record whether appointment reduces flexible offtake dispersion and reduces rising-month exit MAE simultaneously, require original four-market criteria separately; no empirical appointment series or optimization."
+}

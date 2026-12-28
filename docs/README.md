@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 652 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 656 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–710 | [历史约束和市场联合核验](#section-576) | 23 |
+| 576–712 | [历史约束和市场联合核验](#section-576) | 27 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–710　历史约束和市场联合核验
+### 576–712　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1234,6 +1234,7 @@
 | 656 | [656–658、660　产量、合同与实际出厂怎样衔接](656_lc_dispatch_joint.md) | [结果](validation/lc_evidence_dispatch_joint_trace_20261228.json) |
 | 661 | [659、661–663｜临时改期改变了谁的生产与发货](661_lc_dispatch_surprise.md) | [结果](validation/lc_evidence_dispatch_defer_20261228.json) |
 | 667 | [664–669、671　企业提前知道可以改期，会多接单还是少发货](667_lc_dispatch_notice.md) | [结果](validation/lc_evidence_dispatch_advance_20261228.json) |
+| 670 | [670、692–693、696　高库存解向前滚动一期后还成立吗](670_lc_dispatch_renew.md) | [结果](validation/lc_evidence_dispatch_nested_20261228.json) |
 | 678 | [672–675、678、681　价量为什么反向，误差集中在哪一步](678_lc_dispatch_schedules.md) | [结果](validation/lc_evidence_dispatch_attribution_20261228.json) |
 | 680 | [676–677、679–680　为什么物量上可以累库，企业却不愿意持有](680_lc_dispatch_storage.md) | [结果](validation/lc_evidence_dispatch_carry_20261228.json) |
 | 682 | [682、687　后续库存可以调整时，企业愿意为下个月留货吗](682_lc_dispatch_carry_path.md) | [结果](validation/lc_evidence_dispatch_storage_path_20261228.json) |
@@ -1242,8 +1243,11 @@
 | 697 | [695、697　排产增幅和上期升贴水在哪一步反向](697_lc_dispatch_signal_ceiling.md) | [结果](validation/lc_evidence_dispatch_signal_20261228.json) |
 | 700 | [698–700　自然月天数、排产和发货的两种检验](700_lc_dispatch_calendar.md) | [结果](validation/lc_evidence_dispatch_quarter_20261228.json) |
 | 702 | [701–702　辉石与云母同时缺矿时，可转受托生产的上限](702_lc_dispatch_overlap.md) | [结果](validation/lc_evidence_dispatch_recourse_20261228.json) |
+| 706 | [703–706　下游提前预约提货，能否解释厂库变化](706_lc_dispatch_appointments.md) | [结果](validation/lc_evidence_dispatch_booking_20261228.json) |
 | 709 | [707–709　产能开了多少，货能否照常发出](709_lc_dispatch_routes.md) | [结果](validation/lc_evidence_dispatch_native_20261228.json) |
 | 710 | [期货升贴水从哪里来](710_lc_dispatch_pricing.md) | [结果](validation/lc_evidence_dispatch_settlement_20261228.json) |
+| 711 | [为什么有闲置设备，产量仍然跟不上](711_lc_dispatch_utilization.md) | [结果](validation/lc_evidence_dispatch_utilization_20261228.json) |
+| 712 | [订单什么时候变成实际提货](712_lc_dispatch_linked.md) | [结果](validation/lc_evidence_dispatch_linked_20261228.json) |
 
 [返回分主题目录](#分主题目录)
 

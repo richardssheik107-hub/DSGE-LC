@@ -1,0 +1,24 @@
+{
+  "id": 713,
+  "scope": "Across all four #692 openings with abs(raw F)>0.1 somewhere, choose the original #693 first maximizer at depth five. Move back one, two, three levels, retain ALL descendants and original states at the new roots. Includes the same selected parent in each nested subproblem, not all six-step edges. Use original #670 local initialization before any solve or subsequent graft.",
+  "children": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "depths": [
+    2,
+    3,
+    4
+  ],
+  "directions": [
+    "original",
+    "log"
+  ],
+  "comparison": "Same initial arrays for original vs dynamic log-F search direction, no inheritance from smaller solutions. Original equations, merit, #422 terminal and native consumption and worker margins re-evaluated. Record every failure. Compare total residual to 1e-8 and separately internal <=1e-10. No full tree certification from localized solves.",
+  "iterations": 18,
+  "backtrack": 10,
+  "internal": 1e-10,
+  "tol": 1e-8
+}
