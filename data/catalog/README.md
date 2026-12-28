@@ -1,5 +1,7 @@
 # 碳酸锂研究数据归档
 
+**2026 年 12 月 28 日**　[春节停线、复工与价量偏差](20261228_spring/README.md) · [企业事件与周报](20261228_spring/sources.csv) · [复算结果](20261228_spring/summary.json)。核对计划与实际恢复日期，区分月长、停机和开工强度。
+
 **2026 年 12 月 28 日**　[锂盐厂排产、原料约束与计划兑现](20261228_scheduling/README.md) · [企业与月报](20261228_scheduling/sources.csv) · [研报页码](20261228_scheduling/reports.csv) · [同窗模型对照](20261228_scheduling/summary.json)。分开核对节前后开工、受托加工和锁价条件。
 
 **2026 年 12 月 28 日**　[SMM 与钢联库存口径及产业扩张检验](20261228_inventory/README.md) · [来源与指纹](20261228_inventory/sources.csv) · [复算汇总](20261228_inventory/summary.json)。对照周度三版库存，分开检验厂库吨数、生产覆盖和统计扩样。
