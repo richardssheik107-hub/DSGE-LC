@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 656 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 660 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–712 | [历史约束和市场联合核验](#section-576) | 27 |
+| 576–720 | [历史约束和市场联合核验](#section-576) | 31 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–712　历史约束和市场联合核验
+### 576–720　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1248,6 +1248,10 @@
 | 710 | [期货升贴水从哪里来](710_lc_dispatch_pricing.md) | [结果](validation/lc_evidence_dispatch_settlement_20261228.json) |
 | 711 | [为什么有闲置设备，产量仍然跟不上](711_lc_dispatch_utilization.md) | [结果](validation/lc_evidence_dispatch_utilization_20261228.json) |
 | 712 | [订单什么时候变成实际提货](712_lc_dispatch_linked.md) | [结果](validation/lc_evidence_dispatch_linked_20261228.json) |
+| 715 | [714–715　放宽持仓上限，能否改善期现定价和厂库表现](715_lc_dispatch_exposure.md) | [结果](validation/lc_evidence_dispatch_exposure_market_20261228.json) |
+| 716 | [716–718　局部区块通过后，为什么上一期又超差](716_lc_dispatch_ancestor.md) | [结果](validation/lc_evidence_dispatch_ancestor_20261228.json) |
+| 719 | [三方持仓同时满足限额后，整树能走多远](719_lc_dispatch_feasible.md) | [结果](validation/lc_evidence_dispatch_feasible_20261228.json) |
+| 720 | [新增五个交货月份的价格与公告时点](720_lc_dispatch_early.md) | [结果](validation/lc_evidence_dispatch_early_20261228.json) |
 
 [返回分主题目录](#分主题目录)
 
