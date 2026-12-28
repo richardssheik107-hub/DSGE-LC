@@ -38,7 +38,7 @@
 
 <!-- research-index:start -->
 
-共 647 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 648 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -96,7 +96,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–697 | [历史约束和市场联合核验](#section-576) | 18 |
+| 576–697 | [历史约束和市场联合核验](#section-576) | 19 |
 
 <a name="section-1"></a>
 
@@ -1236,6 +1236,7 @@
 | 680 | [676–677、679–680　为什么物量上可以累库，企业却不愿意持有](680_lc_dispatch_storage.md) | [结果](validation/lc_evidence_dispatch_carry_20261228.json) |
 | 682 | [682、687　后续库存可以调整时，企业愿意为下个月留货吗](682_lc_dispatch_carry_path.md) | [结果](validation/lc_evidence_dispatch_storage_path_20261228.json) |
 | 688 | [684–686、688　一个市场实际结果，能否落在排产和价量变化的范围里](688_lc_dispatch_production_range.md) | [结果](validation/lc_evidence_dispatch_draw_20261228.json) |
+| 694 | [689、690、694　预设两档排产后，增产的货去了哪里](694_lc_dispatch_contingent.md) | [结果](validation/lc_evidence_dispatch_contingent_20261228.json) |
 | 697 | [695、697　排产增幅和上期升贴水在哪一步反向](697_lc_dispatch_signal_ceiling.md) | [结果](validation/lc_evidence_dispatch_signal_20261228.json) |
 
 [返回分主题目录](#分主题目录)
