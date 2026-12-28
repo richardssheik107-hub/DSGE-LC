@@ -1,0 +1,14 @@
+{
+  "id": 662,
+  "source": [
+    607,
+    653,
+    659,
+    661
+  ],
+  "objective": "On both signed i1_near arms, can the same plant avoid drawing free inventory, meet survey stock increments or match price, output, stocks and futures basis by producing more while keeping actual dispatch fixed? Reconciliation test conditional on modeled dispatch. No equilibrium, no identified plant capability or empirical dispatch measurement.",
+  "scope": "All signed target addresses and sixteen immediate successors. Same 22 dates and equal-date weights. Break out the 11 observed accumulation dates ex post. Signed ledger required. Keep labor shifts, active equipment, deliveries, reserve cohorts and toll tons unchanged. Supplemental tons are own output into free stock. The non-mineralized salt-lake route is limited only by its operating slots in this physical bound. Do not call feed infinite in reality.",
+  "bound": "Starting from signed addresses add nonnegative production. Retain a fixed own increment on each route across next states; current and every next mining-route balance must be strictly positive at the original deliveries and next route production. Do not borrow toll slots, customer feed, or pool minerals. Future free stock rises by surviving additional output. No credit, costs, prices or KKT are reoptimized. Compute open suprema and treat negative slack within 1e-10 as numerical zero separately.",
+  "quantities": "Monthly tons are normalized by previous-month Q. Report (i) closure of activated own slots, (ii) with today's own feed, (iii) with every child's feed preserved, (iv) no ceiling as a mechanical outer bound. Distinguish no need to restore, positive replenishment attainable, and shortfall. For exact matching classify negative required addition separately. Explicit +/-1e-10 interval for numerical matching of survey changes. Solve the same-branch intersection of sign and 0.01 log bands, increasing output and stock together with price and basis fixed. u=0 is allowed. Net exit is invariant, not observed shipment.",
+  "eps": 1e-10
+}

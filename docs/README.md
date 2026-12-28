@@ -38,7 +38,7 @@
 
 <!-- research-index:start -->
 
-共 630 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 641 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -96,7 +96,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576 | [历史约束和市场联合核验](#section-576) | 1 |
+| 576–661 | [历史约束和市场联合核验](#section-576) | 12 |
 
 <a name="section-1"></a>
 
@@ -1215,11 +1215,22 @@
 
 <a name="section-576"></a>
 
-### 576　历史约束和市场联合核验
+### 576–661　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
 | 576 | [产量方向改善以后，为什么库存和价格仍然对不上](576_lc_delivery_worker.md) | [程序](../scripts/lc_evidence/delivery_lag_crosscheck.py) · [结果](validation/lc_evidence_delivery_memory_report_20261226.json) |
+| 615 | [把报告耗用、净进口和厂库放回同一张物量账](615_lc_dispatch_gap.md) | [结果](validation/lc_evidence_dispatch_gap_20261227.json) |
+| 625 | [605–626　交货、履约库存与期现价格的联合检验](625_lc_dispatch.md) | [程序](../scripts/lc_evidence/dispatch_split.py) · [结果](validation/lc_evidence_dispatch_review_20261227.json) |
+| 633 | [629–633　从厂库倒推交货，能分清长单与机动发货吗？](633_lc_dispatch_quantity.md) | [程序](../scripts/lc_evidence/dispatch_quantity_release.py) · [结果](validation/lc_evidence_dispatch_quantity_20261228.json) |
+| 635 | [627–628、634–635　六期条件均衡与高库存开端续期](635_lc_dispatch_renewal.md) | [程序](../scripts/lc_evidence/dispatch_renewal.py) · [结果](validation/lc_evidence_dispatch_six_20261228.json) |
+| 639 | [636–640、645、647–649　高库存起点的借款边界与随机均衡](639_lc_dispatch_terminal.md) | [结果](validation/lc_evidence_dispatch_high_20261228.json) |
+| 643 | [641–643　需求消息何时进入价格和产量](643_lc_dispatch_demand_timing.md) | [结果](validation/lc_evidence_dispatch_demand_panel_20261228.json) |
+| 646 | [644、646　对照实际累库月份，随机分支能解释多少](646_lc_dispatch_realized_stock.md) | [结果](validation/lc_evidence_dispatch_distribution_20261228.json) |
+| 650 | [650–651　机动发货能否同时解释实测厂库与市场方向](650_lc_dispatch_flex_support.md) | [结果](validation/lc_evidence_dispatch_flex_support_20261228.json) |
+| 655 | [654–655　高库存开端的六期条件树与终端借款约束](655_lc_dispatch_warm.md) | [结果](validation/lc_evidence_dispatch_warm_pool_20261228.json) |
+| 656 | [656–658、660　产量、合同与实际出厂怎样衔接](656_lc_dispatch_joint.md) | [结果](validation/lc_evidence_dispatch_joint_trace_20261228.json) |
+| 661 | [659、661–663｜临时改期改变了谁的生产与发货](661_lc_dispatch_surprise.md) | [结果](validation/lc_evidence_dispatch_defer_20261228.json) |
 
 [返回分主题目录](#分主题目录)
 

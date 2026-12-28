@@ -1,0 +1,20 @@
+{
+  "id": 659,
+  "parents": [
+    605,
+    607,
+    608,
+    656,
+    657,
+    658
+  ],
+  "experiment": "Conditional surprise once at the designated month in all 22 target months. Re-solve the full remaining horizon from every target state. The previous month is the original realized signed history, with no advance news. Do not enforce a new pre-news Euler equation. No change to shock support, weights, terminal date or parameters. Do not count this as a permanent regime.",
+  "economic": "Offer the buyer the right to defer any currently unmade part of the first installment until next month. This is a sensitivity experiment assuming acceptance by the producer, one-month delay, no fee, no deterioration of unmade orders and billing at the actual production date. Do not give a second right. Hold previously staged stock, paid pickup and prior invoices to their original terms. The toll share on new production is unchanged. Supply exposure, spot receiving cost, line allocation, raw use, stocks, bonds and prices all re-equilibrate.",
+  "rule": "i1_near",
+  "arm": "both",
+  "roots": 1856,
+  "days": 22,
+  "pairs": 8,
+  "settings": "The first registered #607 opening and position rule only. Zero incremental u seed in every root, no upper/lower classification by observations. Check all 16 successors and collateral extremes. Accept only original tolerances with independent raw and normalized KKT errors <=1e-8. Preserve failed trials and block any full-sample conclusion until all 176 paired trees are reconciled. The first chronological pair is for implementation testing only before sealing new source.",
+  "comparison": "Use original parent denominators on each history, 22 equally weighted dates, paired comparison against the same original tree. Compare Q, spot, basis, plant stock, contract pickups, flexible and total dispatch, and the next-period compensating delivery. Report sign and log-distance support using the unchanged 0.01 rule. Distinguish support from means and observed net removal from actual deliveries. No shipments series or order-level label inferred."
+}

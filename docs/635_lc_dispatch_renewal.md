@@ -69,7 +69,7 @@ foreach ($m in 'six_release','activation','row_support') {
 python -B -X utf8 scripts/check_repository.py
 ~~~
 
-[授权基础档](Dispatch_verification_20261227.md)须包含 #607、613、618、619、622、625、617 的签收、树和评分输入。以下第一条 Python 命令只打印 64 条命令。带 --execute 的命令在已有档案上重验，缺产物时会计算补写。需要从头重算时，在单独目录准备完整上游资料并令 $root 指向它，不复制 #627–630 的产物。#629–630 的物量检查独立列在命令序列末尾。
+[授权基础档](Dispatch_verification_20261227.md)须包含 #607、613、618、619、622、625、617 的签收、树和评分输入。以下第一条 Python 命令只打印 64 条命令。带 --execute 的命令在已有档案上重验，缺产物时会计算补写。需要从头重算时，在单独目录准备完整上游资料并令变量 `root` 指向它，不复制 #627–630 的产物。#629–630 的物量检查独立列在命令序列末尾。
 
 ~~~powershell
 $study=Join-Path $HOME 'Desktop/组会/碳酸锂DSGE论文工作稿'
