@@ -1,0 +1,12 @@
+{
+  "id": 676,
+  "source": [
+    622,
+    668,
+    671
+  ],
+  "scope": "Why does signed feasibility not produce realised inventories? D,S,A,A0 all 1,856 addresses, 22 equal months, original ~.01 log bands with sign. Close the original sign endpoints and strict lower bounds for an outer check. Use #671 booked, no adjustment to opening, client orders, prior collateral, held goods or fresh lots. Keep positive economic inventory or exact zero. Keep original branch discount factors, future prices, future hurry services and free stocks. Vary today's P,Q and physical S, recompute today's free stock, urgency and future adjustment base. This is a conditional accounting test only. The altered quantities do not induce reoptimised successor states or profit-maximising allocations.",
+  "tests": "First intersection of P,Q,S bands with production, physical and dispatch floors; then add necessary storage complementarity. Second variant fixes original numerical forward quote and also intersects the log F/P band. Never insert a target estimate into a solver. Quantify nonempty, accepted outer bounds, fixed terms yielding excessive marginal holding cost, insufficient cost, minimum absolute gradient shift in units of prior spot (conditional only on nonempty). Check 11 actual build months separately. Present month support, every-branch count and equal-month mass, no private panel.",
+  "equation": "Scale quantity by own previous Q and prices by own previous P. i=s-reserve-held. g=p+offset+slope*i-rush*max(q-s+shift,0). s>=reserve+held. g>=-gtol and (i<=itol or g<=gtol), using necessary residual restrictions at 1e-8 and dropping the product check in the outer bound. Independent LP on all four arms, both price tests at #671 prespecified addresses; retain all failures. Every original stock and gradient must reconcile first.",
+  "tol": 1e-8
+}

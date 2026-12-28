@@ -1,0 +1,9 @@
+{
+  "id": 680,
+  "source": [
+    676,
+    677
+  ],
+  "scope": "Same signed history and booked orders, no added staging. Preserve current empirical log bands (P,Q,S), signed future production levels, receipt schedules, futures-independent pricing, next spot and producer discount by branch. In contrast to #677 relax next-period free inventory separately on every branch with only the physical flexible delivery floor. Recompute associated urgency and the adjustment term exactly. Count only necessary exclusions in actual build dates. Keep alternative branches allowing zero next free stock or zero flexible shipments as closed limits.",
+  "objective": "Test two opposite explanations for excessive positive current carry gaps: continuation fixing future holdings near baseline, and the cost of accumulating inventory today. In each successor the storage payoff as a function of next inventory is convex. Its maximum in the interval from zero to Q_next + survival*I - batch_next is attained at an endpoint. Both endpoints are nonincreasing in today's I. Bound the lowest possible current inventory gradient under optimistic continuation at the lowest feasible free stock and spot and highest feasible Q. Separate a no-reversal ledger where the next inventory change matches the old change if physically possible. Report this exercise as a return bound with fixed discounted prices, not a policy or an equilibrium. No commercial details."
+}

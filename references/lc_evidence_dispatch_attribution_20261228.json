@@ -1,0 +1,12 @@
+{
+  "id": 678,
+  "source": [
+    672,
+    673,
+    674,
+    675
+  ],
+  "scope": "Same 22 dates. Separate prior log(F/P), the subsequent log(spot/Fprev), announced plan and execution. Compute ex-post calendar covariance pairs of the corresponding logs with equal month weights, not over simulated contemporaneous innovations. Keep the earlier actual issue clock flags in #674, future order policies using their correct parent, signs in #672, and subsequent stock build flags separate. Retain both steel and three-route primary targets.",
+  "tests": "Report signed MSE contribution ratios for plan vs execution and per-process native contribution. In full and outside two known production-expansion months, drop one and all pairs of months in turn and count weathering of strict majority (>0.5) and rank of spodumene and sign of the actual price/output covariance at 1e-10. Repeat at fixed old split of 13 and 9 months. Report full sample calendar decomposition within and across inventory build months; purely retrospective. These checks are sensitivity descriptions without data selection.",
+  "privacy": "Publish aggregated moments, signs and deletion counts only, no residuals or series."
+}

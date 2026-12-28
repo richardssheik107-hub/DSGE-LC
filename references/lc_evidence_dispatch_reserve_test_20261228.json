@@ -1,0 +1,10 @@
+{
+  "id": 679,
+  "source": [
+    676,
+    677
+  ],
+  "scope": "Only 11 actual build dates. Target signed P/Q/I market bands closed at the registered bounds (no need to require F). Retain the #676 earlier deliveries, postponement, original paid goods, date and prices of future branches, producer discount and future inventory terms. Relax today's extra new orders, not already due contracts, in favour of the hypothesis that additional staged goods explain builds. Recompute whole short-term reserve, toll batch, free stock, delivery floors, rush and inventory gradient. No change to ownership or earlier orders. No calibrated targets.",
+  "test": "Use x >= 0 in previous production units of additional staging, x=.25*.75/.99*dC. With unchanged final physical stock the additional reserve crowds out free stock one-for-one. At maximum quantity, minimum spot, minimum stock, bound from below the required x on branches with strictly positive lower gradient and positive free stock above tolerance. Check booked and unrestricted extra orders and compare required x with support from fresh production, present dedicated cells plus own activity, and mineral receipts. Endpoints closed. Report excesses and implied minimum change in scheduled orders relative to original and next monthly pickup commitments. Also compare original next-period physical capacity for incremental contract manufacture at zero further new orders.",
+  "audit": "Compute full same-history lower certificates and linear-program optima on fixed #671 control addresses within the 11 build dates for all arms. Keep unreachable cases. Markets and operating points remain unchanged. Bounds are conditional on original SDF and future marginal return arguments. Relaxations do not solve successor behavior, contract clearing or budgets."
+}
