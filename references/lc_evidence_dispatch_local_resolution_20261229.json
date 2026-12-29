@@ -1,0 +1,35 @@
+{
+  "id": 775,
+  "basis": [
+    567,
+    608,
+    656,
+    735,
+    746
+  ],
+  "parameters": [
+    "k",
+    "storage_linear",
+    "demand_rho"
+  ],
+  "steps": [
+    0.0005,
+    0.001
+  ],
+  "sets": [
+    "full",
+    "timed"
+  ],
+  "blocks": [
+    "Q",
+    "S",
+    "QS"
+  ],
+  "tolerance": 1e-8,
+  "aim": "Post hoc on the three directions shortlisted in #735. Can the symmetric linear response of physical growth rates to opposite log-parameter displacements fit inside the pairwise differences of two possible histories at the same published precision? Keep all directions, both step sizes and all dates. No parameter estimation, likelihood or new tree.",
+  "sources": "Use unstandardized total #735 derivatives, averaged across all eight pairs in each month, columns 1,3,5 and observables 1,2 (zero based). All 176 signed controls required. Use original #608 output and plant stock endpoints with their own half-steps, cross-check #656. The baseline printed issues are fixed. Link an endpoint only when month, number, precision and issue agree; fail on conflicts. Do not bridge an omitted month, replace an expansion-month value or infer extra precision from a published percentage.",
+  "clock": "Preserve the 22 targets from August 2024 to June 2026 excluding April 2025. In parallel keep exactly those #567 fit_status before the target tenth trading day with previous_stock also strictly before that day by conservative records. Same-day or label-only evidence does not qualify. Production and closing stocks remain retrospective labels. No selection by result. No interpretation of a subsample difference as timing causality.",
+  "program": "Use v on the six faces of the three-coordinate unit infinity box. For each measure k and distinct dated endpoint i let e_ki denote the gap of two latent log levels, |e_ki| <= lambda * log((level+half)/(level-half)). Require e_kt - e_k,t-1 = 2*h*J_kt v for every included edge with shared endpoints. Minimize lambda on each face, report the smallest and the three isolated-axis requirements. Primary result QS; Q and S isolate the two channels.",
+  "audit": "Check primal and dual feasibility, complementary slackness and objective gaps. Independently eliminate dated endpoints by all interval sums in each connected run and check the optimum by the centered L1 inradius of the convex hull of signed interval rows (zero when rank deficient). Archive only private witnesses; publish aggregates and hashes. Require identical summaries and witnesses for A and B. Both archives refer to the same signed tangents.",
+  "decision": "At lambda <= 1 one full-size direction is compatible with the difference of two rounded histories, without locating either model path in an observation box. Use a 1e-8 ambiguity band around one. A value above one alone gives no evidence of identification, fit, stability or forecast validity. Preserve the #735 switch caveat and #746 mismatch. No inference about price or basis, disclosure delays, sampling error, or the policy beyond this tangent."
+}

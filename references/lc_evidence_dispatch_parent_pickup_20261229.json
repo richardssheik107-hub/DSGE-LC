@@ -1,0 +1,23 @@
+{
+  "id": 776,
+  "parents": [
+    607,
+    750,
+    752,
+    762,
+    764,
+    765
+  ],
+  "status": "Exploratory reproduction after inspecting the frozen solution, preliminary bounds and failed windows. Not a prospective test or a new solution.",
+  "aim": "Can first-lot prepaid pickup timing, before the first scored month, generate the opening ratio required by #762? Hold output, orders, reserves, job assignments, flexible shipments and total initial stock fixed through its formation. Preserve the signed #762 intervals and #765 address order.",
+  "clock": "All 216 parents of 20 natural windows. Lag j=1 from the signed root except 2026-03 with j=2. Check the common 2025-12 root and intermediate month for 2026-02/03. Report original failures, rising stocks and windows excluding #750 expansion in either scored month, then also exclude expansion at the root or during formation.",
+  "physical": "a=.99. H_D=.09375 times prior orders, H=(1+u)H_D with -1<=u<=1. Only prepaid first lot can stay. L=.75 Cprev+.25 Cprevprev, R=.25 Lnext/a, B=.75 L+R, P=L-H+a Hold. R halves already include both owners. Toll flow .5 B never added to S=I+R+H. Original root order history is steady. A change in root held stock reduces root I one for one. Require nonnegative free stocks through formation, batches, pickups and Q-B. Replay both endpoints and the intervening month. Check that delta S_j=u_j H_Dj-a^j u_0 H_D0.",
+  "cases": [
+    "original",
+    "through",
+    "formation_only",
+    "separate"
+  ],
+  "bounds": "Through uses a single u from root through formation. Formation only keeps root and intermediate at D. Separate gives root and formation independent shares. Check each parent first. Then separately intersect the through and formation-only admissible u intervals across all parents or unions within each window. Report maximum parents and maximum windows with any matching parent separately, without requiring a match at other parents. Include the most favorable remaining ratio gaps.",
+  "limits": "Observation-only necessary bounds. Ignore credit, prices, Euler conditions, continuation physical feasibility, common policy and cross-window choices beyond the stated shared fraction. No claim that any survivor is attainable. No estimates of pickup dates, logistics or survey ownership. No new trees or commercial levels in public output."
+}

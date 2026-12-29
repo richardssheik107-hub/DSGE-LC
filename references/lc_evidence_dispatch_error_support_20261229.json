@@ -1,0 +1,14 @@
+{
+  "id": 781,
+  "parents": [656, 684, 733, 774],
+  "sample": "Original D BOTH i1_near, all 22 scored targets, including the longer 2026-03 address. Keep 2025-04 as an unscored natural month with its own innovation letter.",
+  "axes": ["spot", "output", "stock", "basis"],
+  "center": "For each target and coordinate, use the equal-row mean of all signed #656 addresses and reconcile to #733. Subtract it from the observed score vector and from every realized D address.",
+  "strict": "Compare negative, exactly zero and positive centered errors. Multipliers are independently arbitrary and strictly positive by month and coordinate, with one common address for all coordinates in a target. No fitted multipliers or selected predictions.",
+  "band": 0.01,
+  "relaxed": "For the closed target interval of radius 0.01 in score log units, allow every branch sign when zero is strictly inside, zero or the target sign when zero is an endpoint, and only the target sign when zero is outside. This is a necessary condition for matching within the original score tolerance, alone.",
+  "calendar": "Original #684 natural-month indexing. Ordinary rows use [target−1,target]; 2026-03 rows use [target−2,target−1,target]. Count full assignments from first target minus two months through last target, including unused leading or intervening letters. A matched month contributes one hit, irrespective of the number of rows.",
+  "primary": "Four coordinates jointly: number of independently supported months, exact maximum jointly supported months under one calendar sequence, and exact path-count histograms. Use integer dynamic programming and a short-calendar exhaustive check.",
+  "secondary": "All four singletons, six pairs and four triples. Count inclusion-minimal coordinate subsets with no matching row at a target and those that cause a calendar-wide loss of support, separating marginal failure from the extra calendar restriction.",
+  "release": "Require identical A/B signed inputs and outputs. Public figures contain only pooled counts and exact assignment histograms. Treat the result as retrospective mechanism support under restarted conditional trees, with no predictive significance, parameter update or continuous state path."
+}

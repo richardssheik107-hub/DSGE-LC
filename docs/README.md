@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 695 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 703 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–773 | [历史约束和市场联合核验](#section-576) | 66 |
+| 576–781 | [历史约束和市场联合核验](#section-576) | 74 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–773　历史约束和市场联合核验
+### 576–781　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1287,6 +1287,14 @@
 | 771 | [上月少接货时，正极厂能否动用旧库存](771_lc_dispatch_buffer_need.md) | [程序](../scripts/lc_evidence/dispatch_buffer_need.py) · [结果](validation/lc_evidence_dispatch_buffer_need_20261229.json) · [测试](../tests/test_lc_dispatch_buffer_need.py) |
 | 772 | [下游能否通过储藏原料把接货与投入分开](772_lc_dispatch_buffer_model.md) | [程序](../scripts/lc_evidence/dispatch_buffer_model.py) · [测试](../tests/test_lc_dispatch_buffer_linear.py) |
 | 773 | [允许买方提前备料，能否解释盐厂累库](773_lc_dispatch_buffer_solve.md) | [结果](validation/lc_evidence_dispatch_buffer_solve_20261229.json) |
+| 774 | [上月基差与随后现货意外如何区分](774_lc_dispatch_prior_spread.md) | [结果](validation/lc_evidence_dispatch_prior_spread_20261229.json) |
+| 775 | [产量与厂库的刊载精度能分开三个参数吗](775_lc_dispatch_local_resolution.md) | [程序](../scripts/lc_evidence/dispatch_local_resolution.py) · [结果](validation/lc_evidence_dispatch_local_resolution_20261229.json) · [测试](../tests/test_lc_dispatch_local_resolution.py) |
+| 776 | [上月多留已付货，能否形成所需厂库](776_lc_dispatch_parent_pickup.md) | [程序](../scripts/lc_evidence/dispatch_parent_pickup.py) · [结果](validation/lc_evidence_dispatch_parent_pickup_20261229.json) |
+| 777 | [提前预留的工位能否落在需要的工艺上](777_lc_dispatch_line_reserve.md) | [程序](../scripts/lc_evidence/dispatch_line_reserve.py) · [结果](validation/lc_evidence_dispatch_line_reserve_20261229.json) · [测试](../tests/test_lc_dispatch_line_reserve.py) |
+| 778 | [原开端有多依赖后来公布的排产](778_lc_dispatch_opening_rows.md) | [程序](../scripts/lc_evidence/dispatch_opening_rows.py) · [结果](validation/lc_evidence_dispatch_opening_rows_20261229.json) · [测试](../tests/test_lc_dispatch_opening_rows.py) |
+| 779 | [去掉事后公告后，哪几项判断可能改变](779_lc_dispatch_opening_effect.md) | [结果](validation/lc_evidence_dispatch_opening_effect_20261229.json) |
+| 780 | [只保留上月报价行，重解三个原案例](780_lc_dispatch_quote_open.md) | [结果](validation/lc_evidence_dispatch_quote_open_20261229.json) |
+| 781 | [原 D 的联合误差能靠放大扰动覆盖多少个月](781_lc_dispatch_error_support.md) | [结果](validation/lc_evidence_dispatch_error_support_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

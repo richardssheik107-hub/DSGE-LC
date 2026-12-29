@@ -1,0 +1,208 @@
+{
+  "id": 774,
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_dispatch_prior_spread_20261229.json": "e3584d6100ba186c2ac22f51bcbd49737353c0af24c68cfef05248a1eaeb7067",
+    "docs/validation/lc_evidence_dispatch_delivery_terminal_20261229.json": "d62738d1062ce26ee7b798b60f46e888f8b70df8bfc81c612031ae03d992ecd4",
+    "docs/validation/lc_evidence_dispatch_delivery_gap_20261229.json": "d3ea69d3516308192ebd26665e96b9c4369df4fa35f03760acc8dfa013ca3ef4",
+    "references/lc_evidence_dispatch_draw_20261228.json": "da7ca88ffb98a5253e9c255120919cbef0f026e4b0f9fef530248420f2a246ea",
+    "docs/validation/lc_evidence_dispatch_draw_20261228.json": "1f758f083699bbffb55000c67ab01e55462658c62884ad5bb8e632e77bb0c9f2",
+    "references/lc_evidence_dispatch_execution_clock_20261229.json": "98c3724ec22390e4c6260ac218ea1808f196c08a1b442d81d32c27c644e748af",
+    "docs/validation/lc_evidence_dispatch_execution_clock_20261229.json": "604b0c76991463abc5d27eb4b3f19aecf9d25efb2a09bc169f62a39e69247c54",
+    "references/lc_evidence_dispatch_opening_inputs_20261229.json": "29a9c669132084557c42352bc35735ec648089c9def342d0a5006a1f1e5a378f",
+    "docs/validation/lc_evidence_delivery_news_report_20261226.json": "f1a636729f5b0f84447c97cb659c5f58a4a6b4839ea78a082edfb6544e3fd421",
+    "references/lc_evidence_delivery_news_timing_20261226.json": "c765eed9a7cf86eb1b2fd26366e3765cc3f8cd6cf1804755ba73502f0f0b7b64",
+    "data/catalog/20261228_inventory/summary.json": "942eaa300c1bcefc47a8cc86b23ac462a3661814333177aadb54b0c5d730815e",
+    "scripts/lc_evidence/dispatch_delivery_terminal.py": "1686cc8a1c563ed8ae9b254d568035003ca935ff606d52921ce40a5ea84c648f",
+    "scripts/lc_evidence/dispatch_delivery_gap.py": "6bdc0778157d1b2f2d8614f167f64bb4ef6cb18f0f9a442d21dbdc297fa7ce91",
+    "scripts/lc_evidence/dispatch_draw_shared.py": "d067c5cd1d6d172a6a4401f2f73411e98ed0f6cf1db34b6f3227e61227439ab7",
+    "scripts/lc_evidence/dispatch_forecast_inputs.py": "f5e669205471647b2c713106581e336a6c41a8fe98168306727a5ad0371e7a98",
+    "scripts/lc_evidence/dispatch_intent_clock.py": "4c1637ffe229bb09ea3b1827ad9cad9c99b9cfddc6a77d03098832903f58ea64",
+    "scripts/lc_evidence/dispatch_opening_inputs.py": "6060986bd91603c8bc87ae3e834b86205d97c775e20408cde23b624ac5776579",
+    "scripts/lc_evidence/dispatch_prior_spread.py": "39f1cef4cc2ec228bbab4056d80c9cf284d862b048ca45659113c3db6178b552",
+    "tests/test_lc_dispatch_prior_spread.py": "c9a56692bb97f28d30326418d84da4c7bf889717867bf672db288418297eb34d"
+  },
+  "private_sha": "89f4d7a42705c69cdbfa6525f509e34d044bfeaa5c988d59351a8dfe48b368db",
+  "groups": {
+    "all": {
+      "n": 22,
+      "quote_gap": 0.036283442429011374,
+      "mean_components": {
+        "model_log_pricing": -0.0005381219544875864,
+        "model_market_basis_gap": 0.023214939314037997,
+        "realization": 0.013606625069460955
+      },
+      "covariance": {
+        "model_log_pricing": -0.02121567080722097,
+        "model_market_basis_gap": -11.12467652669737,
+        "realization": 16.62235233437704
+      },
+      "observed_growth_covariance": 18.09239261129155,
+      "expected_growth_covariance": 1.470040276914515,
+      "realization_correlation": 0.33129237380377313,
+      "residual_rmse": 0.14191450523476798,
+      "price_central80": 9,
+      "covariance_reference": {
+        "defined": 262144,
+        "quantile": [
+          -7.70347320846065,
+          0.001278466714543931,
+          7.66465739993232
+        ],
+        "absolute_exceedances": 16,
+        "exact_mean": 0.0,
+        "exact_sd": 4.661463410312679,
+        "mc_mean": -0.0026170894801297423,
+        "mc_sd": 4.665179439643374
+      },
+      "correlation_reference": {
+        "defined": 262144,
+        "quantile": [
+          -0.38858834756618704,
+          6.866210566816596e-05,
+          0.38554723505623745
+        ],
+        "absolute_exceedances": 43224
+      }
+    },
+    "early": {
+      "n": 8,
+      "quote_gap": 0.10899842536740348,
+      "mean_components": {
+        "model_log_pricing": -0.0005597849609739999,
+        "model_market_basis_gap": 0.030062447813256572,
+        "realization": 0.07949576251512092
+      },
+      "covariance": {
+        "model_log_pricing": -0.046197083192060645,
+        "model_market_basis_gap": -18.1772316645754,
+        "realization": 41.684327802326706
+      },
+      "observed_growth_covariance": 42.59660376899583,
+      "expected_growth_covariance": 0.9122759666691235,
+      "realization_correlation": 0.5348019913795772,
+      "residual_rmse": 0.1951089035307252,
+      "price_central80": 1,
+      "covariance_reference": {
+        "defined": 262144,
+        "quantile": [
+          -16.224342840002556,
+          -0.058730938478404035,
+          16.170435548447397
+        ],
+        "absolute_exceedances": 0,
+        "exact_mean": 0.0,
+        "exact_sd": 9.808506949226405,
+        "mc_mean": -0.007822940932169786,
+        "mc_sd": 9.80248470615586
+      },
+      "correlation_reference": {
+        "defined": 262144,
+        "quantile": [
+          -0.6575783357426266,
+          -0.002570182992519761,
+          0.6588249461949465
+        ],
+        "absolute_exceedances": 53622
+      }
+    },
+    "joint": {
+      "n": 6,
+      "quote_gap": 0.10884882084781161,
+      "mean_components": {
+        "model_log_pricing": -0.0006136237347077626,
+        "model_market_basis_gap": 0.033293926866143166,
+        "realization": 0.07616851771637623
+      },
+      "covariance": {
+        "model_log_pricing": -0.05909982356297048,
+        "model_market_basis_gap": -19.211011830411028,
+        "realization": 55.10972420278272
+      },
+      "observed_growth_covariance": 54.839766236906414,
+      "expected_growth_covariance": -0.26995796587630544,
+      "realization_correlation": 0.6148874485866788,
+      "residual_rmse": 0.21926930234292968,
+      "price_central80": 1,
+      "covariance_reference": {
+        "defined": 262144,
+        "quantile": [
+          -19.97084706759997,
+          -0.1925481204260801,
+          19.798855119065777
+        ],
+        "absolute_exceedances": 0,
+        "exact_mean": 0.0,
+        "exact_sd": 11.992755589277033,
+        "mc_mean": 0.004804282707495537,
+        "mc_sd": 12.00040710510891
+      },
+      "correlation_reference": {
+        "defined": 262144,
+        "quantile": [
+          -0.7991068360590645,
+          -0.008627689901429696,
+          0.7956032491938737
+        ],
+        "absolute_exceedances": 63427
+      }
+    }
+  },
+  "leave_one": {
+    "covariance": [
+      12.565232289939686,
+      20.930786983601713
+    ],
+    "correlation": [
+      0.28549225689025953,
+      0.4267738723688118
+    ]
+  },
+  "pricing": {
+    "log_growth": 0.017391697786518685,
+    "log_basis": 0.017929819741006273,
+    "jensen": 0.0014865516307564339,
+    "log_arithmetic_growth": 0.01887824941727512,
+    "log_arithmetic_premium": 0.0009484296762688506,
+    "log_geometric_gap": -0.0005381219544875862,
+    "level_growth_relative": 0.01945034893162335,
+    "level_basis_relative": 0.018484161357731968,
+    "level_premium_relative": 0.0009661875738913843,
+    "level_premium_native": 0.0005238466024832397
+  },
+  "market_clock": {
+    "plan_later_than_prior_quote": 22,
+    "cpi_after_target_quote": 22,
+    "cpi_log_change_mean": 0.00021971688121856227,
+    "nominal_log_growth_mean": 0.03121803973719821,
+    "real_log_growth_mean": 0.030998322855979643,
+    "nominal_quote_gap_mean": 0.03650315931022997,
+    "real_quote_gap_mean": 0.036283442429011374
+  },
+  "endpoints": {
+    "spot_coverage": 22,
+    "proxy_coverage": 13,
+    "both_scored": 11,
+    "official": 0,
+    "shift_mean": -0.009976237578743451,
+    "spot": {
+      "bias": -0.02975636282660591,
+      "mae": 0.08124673050884326,
+      "rmse": 0.09952713063863863
+    },
+    "proxy": {
+      "bias": -0.039732600405349365,
+      "mae": 0.06492872650758442,
+      "rmse": 0.0760915003926262
+    },
+    "mse_change_components": [
+      0.0014130878949396473,
+      -0.005528821196099253
+    ],
+    "compare_abs": [
+      9,
+      0,
+      4
+    ]
+  }
+}
