@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 710 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 712 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–788 | [历史约束和市场联合核验](#section-576) | 81 |
+| 576–791 | [历史约束和市场联合核验](#section-576) | 83 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–788　历史约束和市场联合核验
+### 576–791　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1302,6 +1302,8 @@
 | 786 | [2025 年 8 月，辉石线需要增加多少生产时间](786_lc_dispatch_spodumene_scope.md) | [程序](../scripts/lc_evidence/dispatch_spodumene_scope.py) · [结果](validation/lc_evidence_dispatch_spodumene_scope_20261229.json) · [测试](../tests/test_lc_dispatch_spodumene_scope.py) |
 | 787 | [正极库存减少能约束多少实际领用](787_lc_dispatch_buyer_scope.md) | [程序](../scripts/lc_evidence/dispatch_buyer_scope.py) · [结果](validation/lc_evidence_dispatch_buyer_scope_20261229.json) · [测试](../tests/test_lc_dispatch_buyer_scope.py) |
 | 788 | [固定未来现货路径，改变金融估值能解释多少基差](788_lc_dispatch_kernel_bound.md) | [结果](validation/lc_evidence_dispatch_kernel_bound_20261229.json) |
+| 790 | [789–790　既有订单下，卖方愿意留货、买方愿意签约吗](790_lc_dispatch_commit_balance.md) | [结果](validation/lc_evidence_dispatch_commit_balance_20261229.json) |
+| 791 | [其他市场情形下的发货也可以调整时](791_lc_dispatch_commit_flex.md) | [结果](validation/lc_evidence_dispatch_commit_flex_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

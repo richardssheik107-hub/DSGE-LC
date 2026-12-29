@@ -1,0 +1,35 @@
+{
+  "id": 789,
+  "basis": [
+    607,
+    758,
+    760,
+    768
+  ],
+  "rule": "i1_near",
+  "arm": "both",
+  "calendar": [
+    "2024-08",
+    "2026-06"
+  ],
+  "excluded": [
+    "2025-04"
+  ],
+  "delayed": "2026-03",
+  "checks": {
+    "roots": 160,
+    "windows": 20,
+    "parents": 216,
+    "first": 1728,
+    "second": 13824
+  },
+  "tolerance": 1e-8,
+  "euler_tolerance": "Use at most 1e-8 in raw and submitted scaled units, separately. E18 is the producer carry gradient from #760, with its original complementarity tolerances.",
+  "node": "P flex_price fee point advance charge F planned U C Cprev due due_next q_point q_advance picked batch reserve held Q flex free free_prev stock pb yb queue_shadow adjustment cons",
+  "constant": "adjustment_c beta gamma_I gamma_D loss late advance_share share pickup_r flex_star flex_k u k_stock storage_linear storage_quadratic alpha_c alpha_s tau qref pref spotref",
+  "dynamic": "M_D M_I prob E05 E20 E18",
+  "clock": "No suffix is the original D parent j-1, suffix 1 is target j, suffix 2 is target j+1. One row per archived parent with (pair,parent,lag) address. Node scalars add an eight-child axis for every successor step. cons has final axis W,I,D,F. M and prob add one forecast axis, only for j-1 and j. E05,E20,E18 are raw residuals or gradient with no forecast axis. Retained probabilities add the two equal native sign probabilities; price and quantity fields use unscaled model units.",
+  "support": "Intersect original #768 and #760 inputs with the ordered #758 consecutive target months. Use one original #607 D tree through both targets, never the second target's survey re-opening. #758 quantities use Q at the parent as denominator for cross-check only. Run A and B separately and require identical aligned fields.",
+  "procurement": "E05 and E20 audit the original downstream order and next-due shadow equations using the downstream SDF, separate point price and advance price, and the original two pickup cohorts. No extra terminal procurement equations. Preserve original commitment, coefficient 0.15, calendar and terminal projection when reading the archive.",
+  "scope": "Signed private model inputs only. No survey rows, changed order path, market closure experiment or new equilibrium solve. Source hashes and local file hashes are carried in the local manifest."
+}
