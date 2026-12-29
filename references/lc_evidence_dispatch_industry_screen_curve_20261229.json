@@ -1,0 +1,12 @@
+{
+  "id": 869,
+  "after": [
+    860,
+    866,
+    868
+  ],
+  "design": "Aggregate signed local responses only. Fixed 22/14/13/9 windows. No new model, parameter estimates, fitted linear combinations or scans. Same terminal condition and calendar signs. All #868 perturbations; .0005 primary, .001 comparison. All active-set switches and finite-arc residuals retained. First-order approximation only.",
+  "targets": "Population SD of common and shape repricing, P/Q/I/B, internal plan, log draws, log flexible sales, log fresh commitments. Use Cov(X,dX)/Var(X) from exact shared-letter integration (elasticity of SD), separately for fixed levels, controls and full implicit response. For both curve coordinates compare (a) original algebraic derivative and (b) central finite arcs of the tangent. Also report branch-weighted RMS derivative and response of the monthly mean. Verify projected SD values recover #860. Reject reporting finite level changes as accepted equilibrium.",
+  "gate": "A directional separation hint requires common absolute elasticity larger than shape in ALL four windows and both steps, same nonzero common sign throughout, no face changes anywhere at either h, relative Euclidean change in two pricing columns <=1%. Flag step sensitivity and any constraint switch regardless. Report all directions, no rank by fitted historical outcome. Compute shape/common singular values of the two independent directional rows, absolute inter-row cosine and normalized singular ratio; no claim of statistical identification.",
+  "scope": "Full model moment response is not the amount deployed in the market. Common target SD is severely under-represented by #866 while shape can be over-represented, so a change that merely scales all prices is not sufficient. #735 elements are held as quoted in #868; no refit and no enlarged parameter range. A/B signed rows reproduced, separate rollout control failures not excused."
+}
