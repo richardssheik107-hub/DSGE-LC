@@ -1,0 +1,24 @@
+{
+  "id": 867,
+  "after": [361, 825, 860],
+  "status": "Retrospective. The monthly event and earlier #860 results are already known. Freeze the decomposition before opening the intermediate market marks. No new score, fit, solve or causal event study.",
+  "notice": "2025-12-31 17:25",
+  "timezone": "Asia/Shanghai",
+  "contracts": ["LC2602", "LC2603"],
+  "days": ["2025-12-12", "2025-12-31", "2026-01-05", "2026-01-16"],
+  "calendar": "Use #825 original observed dates and #361 pricing definitions. December and January session ten are #860 endpoints; include December 31 in pre, January 5 is first observed session after publication. No substitute dates or imputation.",
+  "marks": ["close", "settle"],
+  "quality": "Preserve #361 and #825 signed quality counts. For each of the four dates and two codes retain missing, zero turnover, zero open interest and settlement out-of-range flags. Only active endpoints qualify and settlement must also be in range. Retain a failed segment as unavailable for that mark. No official intraday timestamp is assigned to a daily settlement.",
+  "segments": {"whole": [0,3], "pre": [0,1], "post": [1,3], "first": [1,2], "rest": [2,3]},
+  "measure": "Nominal log changes on the two fixed codes. Common = mean, shape = second minus first. Check whole against the signed #860 nominal legs. Verify pre + post = whole, first + rest = post, and shape from the ratio of calendar spreads. Public signs and signed fractions of whole (undefined if absolute denominator <= 1e-12). First is nested in post. No CPI, price levels or nominal returns in the public file.",
+  "interpretation": "Do not attribute pre movement to this publication. Later movement does not identify a surprise or a cause. Compare the same monthly survey plan and outcome at printed precision. Use weekly citations as one separate aggregate source only. Distinguish the separate named restart. No route downtime nor volume assigned to a specific maintenance episode.",
+  "frozen_private": {
+    "361": "6263e0bbbb905731ddfaec74b240a72e917ba027825e3f1909db82ed8875973c",
+    "825": "1624a9a7ff2df76998540243403590d50708c7a0daf044a269da88c7f16c897d",
+    "860": "d957392a8f41768ec38a34552ad8bbd25cf2511aa736b73fa636feeb2018e401",
+    "sources": "0fe719a63b30075a012d03bf872dd35f12e43131155496f8a2cbd4cb11d79991",
+    "quantities": "83e9fbeeaccfe66a744744219724d2e6f20f7d4484c84ed4eef68afa2a56ab6c",
+    "review": "42b9e5735e80285e8e6f904578edf447e77b5468b5b61b6c75b76b6b22969674",
+    "review_code": "8e7ca45eea59a6fafc5bed14cb1b54647fa10d7abe8896da8db4490e26e57aa9"
+  }
+}

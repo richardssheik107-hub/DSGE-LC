@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 783 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 788 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–862 | [历史约束和市场联合核验](#section-576) | 154 |
+| 576–867 | [历史约束和市场联合核验](#section-576) | 159 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–862　历史约束和市场联合核验
+### 576–867　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1375,6 +1375,11 @@
 | 860 | [两条期货腿同向时，模型少了多少共同波动](860_lc_dispatch_industry_curve_move.md) | [结果](validation/lc_evidence_dispatch_industry_curve_move_20261229.json) |
 | 861 | [把排产中心和厂库分散度分开核算](861_lc_dispatch_industry_marginal.md) | [结果](validation/lc_evidence_dispatch_industry_marginal_20261229.json) |
 | 862 | [主模型取舍与重解条件](862_lc_dispatch_industry_decision.md) | — |
+| 863 | [单条工艺停多少可用线时，才会触及原生产槽](863_lc_dispatch_industry_availability.md) | [程序](../scripts/lc_evidence/live_cap.py) · [结果](validation/lc_evidence_dispatch_industry_availability_20261229.json) |
+| 864 | [改变首月生产，能消掉两环实物缺口吗](864_lc_dispatch_industry_flow_cap.md) | [结果](validation/lc_evidence_dispatch_industry_flow_cap_20261229.json) |
+| 865 | [允许八支后继调整后，父节点的债券条件会怎样变化](865_lc_dispatch_industry_parent_step.md) | [程序](../scripts/lc_evidence/dispatch_industry_parent_step.py) · [结果](validation/lc_evidence_dispatch_industry_parent_step_20261229.json) |
+| 866 | [是否只是没有抽到足够大的共同波动](866_lc_dispatch_industry_reach.md) | [结果](validation/lc_evidence_dispatch_industry_reach_20261229.json) |
+| 867 | [辉石线检修预告发布时，两份合约的共同涨幅已走了多少](867_lc_dispatch_industry_notice.md) | [程序](../scripts/lc_evidence/dispatch_industry_notice.py) · [结果](validation/lc_evidence_dispatch_industry_notice_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
