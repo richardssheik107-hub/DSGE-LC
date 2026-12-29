@@ -1,0 +1,9 @@
+{
+  "id": 845,
+  "after": [
+    844
+  ],
+  "scope": "Post-hoc size and boundary stress test on all 4096 trajectories in each of the same two three-month episodes. Same printed and outer boxes for two-ring stocks, no regrouping or new solve. Sensitivity assumes an independent 0% to 1% aggregate loss at each step, even though the D factory account stays fixed.",
+  "objective": "Minimize the largest absolute tonne imbalance in any of the three monthly accounts divided by the fixed printed initial sum. Free constant conversion lambda >=0, no replenishment above initial stock except b=q-picked-flex. An optimum at zero conversion only supplies a relaxed bound, not a physical solution. Include separate one-sided shortfalls if all three imbalances must be one way. No claim that a relaxation is observed imports, off-take, or actual losses.",
+  "method": "For each prefix between arbitrary endpoints s<t, use no-loss upper and discounted lower reachable totals. Enforce every inequality at the same lambda and common slack. Minimize upper envelope of lines over the nonnegative half-line. Check attaining and separating constraints, replay intervals and full shared history. Numerical tolerance 1e-8. Keep positive-scale support separate. No replacement of original criteria."
+}

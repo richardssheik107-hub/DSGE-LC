@@ -1,0 +1,12 @@
+{
+  "id": 846,
+  "source_files": {"通惠单表.csv":"4f25618675eb77470f5ba5f8b540d2dd0ce6f34aa90bb12a088f4248688e351c","签收.json":"e3926447c27ebb0a3cc3bd8bd8ee3f5d398361c35cf1ae3d88a0e580565ace8c"},
+  "after": [
+    844,
+    845
+  ],
+  "status": "After seeing failure of fixed D net flows on two preselected histories. No use of external data to replace the original score, re-estimate demand or change the structure. All 4096 paths per episode and all endpoints. Historical counterfactual ledger conditions only.",
+  "quantities": "Single report 2026-08-28 original closed months, July–October 2025 and January–April 2026. Stock endpoints from #837 and direct sample totals checked in same report. Use primary three routes (sum of printed tonne boxes, not four) as conditional main scale reflecting D; also displayed total including recycling. Keep two external industry trade receipts #615 and report source separate. Qualify HS 283691 as product tonnes, not spodumene. No inferred customs arrival or actual end-use from balancing entries.",
+  "test": "Keep U=contract picked+flex from each signed D path, #844. Make conditional unit anchor with Q0 in its interval and q0 the model supply in that same month. Replace q_t with realized Q_t, hence lambda*(q_t-U_t)+(Q_t-lambda*q_t)=Q_t-lambda*U_t. Do not simultaneously credit original D production. Tt = r_t Tprev + Q_t - lambda U_t + n_t. Monthly survival can vary freely .99 to 1. Check no flow, trade fixed to reported net within printed boxes, permissive routing 0..gross imports, and all gross imports with any nonnegative leakage. No carry-in from outside the two reported rings. Test one fixed positive conversion for the entire history, report also free conversion without Q0, no pooling. Full exact interval method on aggregate only, no inference of ownership.",
+  "scope": "Use #838 printed sum and component intervals and for sensitivity outer prior stock boxes. For primary use ±0.5 tonne each route, total interval ±0.5 tonne. Treat printed trade tonnes ±0.5 only when integer, preserve #615 bands from original independent receipts. Do not blend across versions or remove October. Retain the month sign failure case even if now eligible. Report indicative fraction per episode and overlaps including all independent origins, not likelihood. All tests 1e-8 or better. Follow-on only if a distinct restriction survives or fails informatively."
+}

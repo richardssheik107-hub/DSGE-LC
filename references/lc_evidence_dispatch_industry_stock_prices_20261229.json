@@ -1,0 +1,14 @@
+{
+  "id": 843,
+  "after": [
+    821,
+    825,
+    837,
+    838
+  ],
+  "purpose": "Does lagged stock distribution improve on two-ring total growth when explaining the next price change or repricing the same contracts? Retrospective governance check. Do not join spot and futures histories, select dates, impute release availability, or use for formal identification.",
+  "outcomes": "Separate #821 real spot mean log change and #825 Shanghai-time tenth session fixed-code log repricing u=S_next−A at close and settlement. Stocks use #837 printed R,C only, X=Δlog(R+C) and Z=Δlog(R/C). Each is residual-free and dimensionless. Revisions in 2023-08 handled separately. No inferred dispatch.",
+  "clock": "Spot target t is last complete month of return. Use X,Z at t−2 vs t−3 for conservative calendar gap, previous real return t−1. Earliest target Aug 2021 through Sep 2025, fixed first 17 through Dec 2022 as initial history, next 19 through Jul 2024 then last 14. Also fit excluding all early multi-source stocks from initial window: first target Apr 2023 train through Jul 2024 test 14. Futures: 36 natural pairs in #825. At opening m use X,Z at m−2 vs m−3 and observable slope difference A−S. No averaging multiple marks or sessions. First 12 exits to Dec 2024 as history, then two 12-month blocks. Each new target uses all earlier target outcomes only. Retrospective monthly documents, no vintage-safe claims.",
+  "comparators": "No move, expanding historical mean, constant plus lagged market signal, market plus X, market plus Z, market plus X and Z, market plus Δlog R alone. Ordinary least squares. No tuning. Alternative rules that use only market information are held to the same date panel. Report contemporaneous calendar timing of two-endpoint reports separately. No implicit zero filling.",
+  "decision": "A two-variable stock description advances as a pricing predictor only if adding Z to market plus X and adding X to market plus Z wins against every benchmark for both RMSE and MAE in each forward block, both inventory versions, secondary restricted history when applicable and both futures marks. Retain paired differences dropping any one scored month without retraining. This is diagnostics, no p-values. Report failures and relative changes even if a single block looks promising."
+}

@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 761 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 770 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–840 | [历史约束和市场联合核验](#section-576) | 132 |
+| 576–849 | [历史约束和市场联合核验](#section-576) | 141 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–840　历史约束和市场联合核验
+### 576–849　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1353,6 +1353,15 @@
 | 838 | [冶炼厂累库时，是全链增加还是库存向厂内集中](838_lc_dispatch_industry_stock_balance.md) | [结果](validation/lc_evidence_dispatch_industry_stock_balance_20261229.json) |
 | 839 | [三条工艺的相对产量和开工率能否同时匹配](839_lc_dispatch_industry_loading.md) | [结果](validation/lc_evidence_dispatch_industry_loading_20261229.json) |
 | 840 | [两条线能否每月只给一条线新增项目](840_lc_dispatch_industry_exclusive.md) | [结果](validation/lc_evidence_dispatch_industry_exclusive_20261229.json) |
+| 841 | [为什么是五月，这个结论有多稳](841_lc_dispatch_industry_timing_bound.md) | [结果](validation/lc_evidence_dispatch_industry_timing_bound_20261229.json) |
+| 842 | [找得到正确的工艺顺序，给它多少概率](842_lc_dispatch_industry_ranking.md) | [结果](validation/lc_evidence_dispatch_industry_ranking_20261229.json) |
+| 843 | [库存的位置能帮助判断价格吗](843_lc_dispatch_industry_stock_prices.md) | [结果](validation/lc_evidence_dispatch_industry_stock_prices_20261229.json) |
+| 844 | [在同一条历史上核对两环物量](844_lc_dispatch_industry_rings_path.md) | [结果](validation/lc_evidence_dispatch_industry_rings_path_20261229.json) |
+| 845 | [损耗可变时仍缺多少物量](845_lc_dispatch_industry_retention.md) | [结果](validation/lc_evidence_dispatch_industry_retention_20261229.json) |
+| 846 | [代入实产和成品贸易，两环能否闭合](846_lc_dispatch_industry_external.md) | [结果](validation/lc_evidence_dispatch_industry_external_20261229.json) |
+| 847 | [更换调查范围会不会推翻两环判断](847_lc_dispatch_industry_ring_sources.md) | [结果](validation/lc_evidence_dispatch_industry_ring_sources_20261229.json) |
+| 848 | [合同实提不变时，机动发货和领用能否分开](848_lc_dispatch_industry_routing.md) | [结果](validation/lc_evidence_dispatch_industry_routing_20261229.json) |
+| 849 | [一条历史能否同时解释库存、现货和升贴水](849_lc_dispatch_industry_market_path.md) | [结果](validation/lc_evidence_dispatch_industry_market_path_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
