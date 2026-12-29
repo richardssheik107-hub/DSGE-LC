@@ -1,0 +1,73 @@
+{
+  "id": 749,
+  "parents": [
+    732,
+    738,
+    740,
+    742,
+    743
+  ],
+  "scope": "Buyer-only necessary bounds. Test the same cathode population with the original downstream use and same-month receipt of modeled shipments. Relative to D, E absorbs other supply, inventory loss, changes in actual use, transit timing and net transfers. No supplier-side inventory or flow data enter. A reported inventory level is physical sample stock, with no assumed claim of control, common coverage with steel-mill or national use data, or equality of opening and ending inventories.",
+  "selection": "Use every consecutive three-endpoint window in each of the four registered Wukuang page-5 cathode-stock historical blocks. Exclude all E columns, including E columns with printed stocks. Report each edition separately. In the pooled view, use the latest edition covering all three endpoints for each distinct target pair, with no stitching or duplication. Include April 2025 in this non-scoring stock audit. March-April 2026 is the previously registered example in #743.",
+  "survival": 0.99,
+  "radius_tonnes": [
+    0.5,
+    2
+  ],
+  "denominator": "All displayed percentages divide by the upper display endpoint of the same edition's opening cathode stock J0. It is a fixed common scale within each window, not a producer-stock or nationwide quantity denominator. Display rounding uses shared J0,J1,J2, and a robust positive bound must be strictly above zero.",
+  "conditions": {
+    "no_advance": "With E1=E2=0 and u>=0, lower bounds for initial gross old obligations B0 and end backlog K are obtained by eliminating u from both buyer balances, requiring B0,K>=0. Label any zero end-backlog case excluded under the same closure.",
+    "advance_allowed": "With E1=E2=0, allow both signs of u with the original sign-specific survival map. The optional early amount and physical supplier/inventory cap are not observed and are not imposed. Label any zero end-backlog case excluded even with this relaxation.",
+    "nonzero_e": "For C=.99B0, E_total >= lower(J2-J0)-C. Report the positive part of the bound when C=0 as the required positive net wedge. For no advance and K=0 report the required negative second-month E2 implied by a robust drawdown. Neither is measured source-specific. No report-specific E is estimated."
+  },
+  "focus": {
+    "start": "2026-03",
+    "end": "2026-04",
+    "edition": "2026-05-23",
+    "plan_release": "2026-03-01 21:58",
+    "opening_stock_release": "2026-03-04 15:58"
+  },
+  "archive_vintages_sha256": "e4bb4c65b07c144b4a781e7783e6dea10aae2980a61fa5d7a23093bf96a93736",
+  "reports": [
+    {
+      "cover": "2025-04-26",
+      "page": 5,
+      "first": "2024-04",
+      "last": "2025-02",
+      "forecasts": 2,
+      "extra_stock": 1,
+      "url": "https://www.minfutures.com/ueditor/jsp/upload/file/20250426/1745675067784067669.pdf#page=5",
+      "sha256": "a309d33b11790d336944fa6fdbc8219cbc35b0d699faba606ab98e2b94a8adcb"
+    },
+    {
+      "cover": "2025-09-20",
+      "page": 5,
+      "first": "2024-09",
+      "last": "2025-07",
+      "forecasts": 2,
+      "extra_stock": 1,
+      "url": "https://www.minfutures.com/ueditor/jsp/upload/file/20250920/1758362247538003528.pdf#page=5",
+      "sha256": "d96fe153fc775a1cc7c789b73166137f47942b92d74249e1261a7618b9c93e20"
+    },
+    {
+      "cover": "2026-02-23",
+      "page": 5,
+      "first": "2025-01",
+      "last": "2025-12",
+      "forecasts": 2,
+      "extra_stock": 0,
+      "url": "https://www.minfutures.com/ueditor/jsp/upload/file/20260223/1771846652184010593.pdf#page=5",
+      "sha256": "672d360bdb3701e84e302b5f46c27ad7335260511a343a2c76246729866b327c"
+    },
+    {
+      "cover": "2026-05-23",
+      "page": 5,
+      "first": "2025-01",
+      "last": "2026-04",
+      "forecasts": 3,
+      "extra_stock": 0,
+      "code": "F309",
+      "sha256": "fe7f685cfe652415abf10a79a91e876a02932240ff2d627c946f99368696afb8"
+    }
+  ]
+}

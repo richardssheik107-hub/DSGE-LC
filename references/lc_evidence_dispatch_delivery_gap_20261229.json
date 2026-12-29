@@ -1,0 +1,38 @@
+{
+  "id": 748,
+  "source": [
+    739,
+    710,
+    656
+  ],
+  "arm": "both_i1_near",
+  "sample": {
+    "rule": "Both endpoints in the original 22 scored months, one natural month apart, and a #739 reconstructed same-contract once-delivery benchmark. Use the original quote-month next-contract close throughout. No substitution of later contracts, missing values, OHLCV ranges, or expiry raw settlement.",
+    "full_months": 22,
+    "full_addresses": 1856,
+    "natural_links": 20,
+    "paired_overlap": 11,
+    "delivery_months": [
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09"
+    ]
+  },
+  "measure": {
+    "model": "At each #656 D address subtract current log spot from the stored conditional expectation of next log spot. Average addresses within month and then months equally. Compare the geometric and #710 log(arithmetic expectation) only on the matching all-22 population, verifying the same model basis. No branch or date reweighting.",
+    "realized": "Use signed #656 successor real spot log growth y_P. Define y_D=y_P+log(D116/P_E), applying the same ex-post CPI change to both terminal-price series. Keep nominal quote basis and realized nominal cash-relative log gaps in separate accounts.",
+    "primary": "Freeze the D expected log-spot change g at the original quote month. Define real log errors realized minus g. Report bias, MAE, RMSE, direction and paired absolute-error wins/losses/ties (negative delivery-minus-spot loss means lower delivery error). Decompose paired MSE change as mean(delta^2) + 2 mean(e_spot*delta), delta=log(D116/P_E). Report all leave-one MAE/RMSE differences. No refit or new structural forecast.",
+    "checks": "Verify the signed #739 crosswalk, #656 trace and #710 pricing scope. Read only the compressed #656 D addresses; exact E17 arithmetic expectation on the overlap is unavailable in that archive. The same CPI and the same quote denominator cancel in endpoint differences."
+  },
+  "limits": "This is retrospective sensitivity of the same forecast to the observed target, conditional on the model history and a reconstructed delivery proxy. No inference on actual official settlement, physical expected delivery wedge, conditional market expectations, or covariance of the delivery wedge with an SDF.",
+  "epsilon": 1e-12,
+  "max_trace_bytes": 8388608
+}
