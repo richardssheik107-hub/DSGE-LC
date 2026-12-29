@@ -1,0 +1,15 @@
+{
+  "id": 767,
+  "basis": [
+    752,
+    761,
+    762,
+    764,
+    765
+  ],
+  "question": "When a prior stock change cannot be avoided, can the preceding dispatch deviation reverse next month? Distinguish no reversal required, return to the old unconditional shipment mean, unweighted expected clearance (after loss), and actual clearance in every branch. Do not treat mean coverage as a policy. Check original and flexible conditional prices separately, retain all failures.",
+  "sample": "216 parents in #765. No realized branch is selected. Only classify the 116 that require movement conditional on the projected #762 opening interval, with 100 original controls kept separate. Preceding quantity, due stock, reservations, protected stock, inherited free stock, price, futures, buyer contracts and all 8 successor outputs and protected batches stay fixed. Changes in uncommitted dispatch can affect all 8 children. Retain 20 windows, six originally excluded and nine first-month rises. No re-estimation.",
+  "physical": "delta=x-I_D is minus the parent shipment change. Child f_j in [0, a*x+Qj-Bj] for every j. Use physical equal weights, never SDF weights to count tonnes. Bound(0): the change in mean child shipments is nonnegative for delta>0, nonpositive for delta<0. Bound(a): change >= a*delta for delta>0, <= a*delta for delta<0. Path(a): impose that same inequality on every child. Permit more than complete reversal. No downstream demand or later controls imposed. These are nested tests at the parent only.",
+  "pricing": "Original P_j (producer v) and relaxed positive conditional price closure given only the original producer short limit v in [0,F+eps]. Recompute U and U_j, use exact g of #765 with w and mass. Positive delta requires g<=gtol, negative delta requires g>=-gtol including x=0. One necessary side only; non-rejection is no proof. Keep gtol from 1e-8, include 1e-9 certification tolerance. Min of 512 affine planes for positive delta, hypograph for negative. Each combination uses its own feasible physical set; thresholds include directions and an explicit independent feasibility check. Report control totals and never turn candidates into economic successes.",
+  "decision": "If restoring mean or later clearance is excluded, a temporary one-month postponement or bringing forward alone at this production schedule and original pricing is insufficient. Do not claim there is no possible realized catch-up based on rejection of expected clearance. Further experimentation should test contemporaneous and persistent demand shifts, or joint price and quantity changes, not more deferral shares."
+}

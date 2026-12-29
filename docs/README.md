@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 689 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 693 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–766 | [历史约束和市场联合核验](#section-576) | 60 |
+| 576–771 | [历史约束和市场联合核验](#section-576) | 64 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–766　历史约束和市场联合核验
+### 576–771　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1281,6 +1281,10 @@
 | 763 | [两套厂库调查能否仅靠货权口径解释](763_lc_dispatch_common_title.md) | [结果](validation/lc_evidence_dispatch_common_title_20261229.json) |
 | 765 | [764–765　上月怎样形成需要的厂库](765_lc_dispatch_parent_stock.md) | [结果](validation/lc_evidence_dispatch_parent_stock_20261229.json) |
 | 766 | [同一份排产能覆盖多少个实现](766_lc_dispatch_plan_table.md) | [程序](../scripts/lc_evidence/dispatch_plan_table.py) · [结果](validation/lc_evidence_dispatch_plan_table_20261229.json) · [测试](../tests/test_lc_dispatch_plan_table.py) |
+| 767 | [上月少发的货，下月能否补回来](767_lc_dispatch_shipment_reversal.md) | [结果](validation/lc_evidence_dispatch_shipment_reversal_20261229.json) |
+| 769 | [768–769　减少盐厂发货后，下游还能按原来的方式生产吗](769_lc_dispatch_receiving_budget.md) | [结果](validation/lc_evidence_dispatch_receiving_budget_20261229.json) |
+| 770 | [买方不留原料是否仍是最优选择](770_lc_dispatch_buffer_branch.md) | [结果](validation/lc_evidence_dispatch_buffer_branch_20261229.json) |
+| 771 | [上月少接货时，正极厂能否动用旧库存](771_lc_dispatch_buffer_need.md) | [程序](../scripts/lc_evidence/dispatch_buffer_need.py) · [结果](validation/lc_evidence_dispatch_buffer_need_20261229.json) · [测试](../tests/test_lc_dispatch_buffer_need.py) |
 
 [返回分主题目录](#分主题目录)
 

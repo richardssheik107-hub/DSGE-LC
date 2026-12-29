@@ -1,0 +1,19 @@
+{
+  "id": 768,
+  "basis": [607, 710, 760, 764],
+  "rule": "i1_near",
+  "arm": "both",
+  "calendar": ["2024-08", "2026-06"],
+  "excluded": ["2025-04"],
+  "delayed": "2026-03",
+  "checks": {"months": 22, "parent": 232, "child": 1856, "pricing_next": 14848},
+  "tolerance": 1e-8,
+  "owners": ["I", "D", "F"],
+  "node": "capacity consumption bond old_bond debt_floor next_bond old_position old_F settlement P flex flex_star flex_k flex_price receiving held picked storage_linear held_fee dispatch_bill storage_advance Cprev C due due_next q_point q_advance charge tau share U u point advance net_spot net_fee fee invoice_point invoice_advance advance_U_slope adjustment Q batch reserve free free0 a A a0 ab fixed_factor phi alpha_n alpha_s alpha_c wage omega p0 pb yb nd output y0 epsilon F volume unit collateral_rate collateral_room fin_next_bond beta al chi eta gamma_W old_bond_W debt_floor_W next_bond_W consumption_W nw material storage_quadratic k_stock",
+  "owner": "position position_lo position_hi mass value wedge side gamma owner_consumption",
+  "kernel": "M weight p_next c_next",
+  "clock": "Each day has #764 parent order and its eight #760 child rows. Numeric suffix 2 adds the first-layer successor to the row address. For March 2026 both blocks retain the signed one-layer delay. Kernel arrays include a separate forecast axis of eight equiprobable retained addresses. Expand each retained entry into two collateral signs with 1/16 probability each.",
+  "contract": "E33 current point and advance invoices use the original dated batch quantities q_point and q_advance. Actual picked and held are physical legs. Keeping the original manufacturing allocation, toll volumes and marginal charge fixed, advance equals P+tau*charge-share*U+storage_linear. The advance invoice slope in U equals -q_advance*share. The processing fee net of urgency, prepaid custody, holding custody, and the flexible receiving charge are recorded separately and counted once.",
+  "finance": "M is the unnormalised SDF without physical probabilities, weight divides M by its within-owner sum. mass is E[M], value is the normalised future spot valuation, wedge is E[M*(P'-F)]. Position limits are the original market bounds. Collateral rate and slack are separate realised financing quantities.",
+  "scope": "Private unscaled node ledgers and pricing weights from two independently signed reads. No original data, output paths, market arrays or alternative outcomes are published. A conditional static or cash check does not solve a new tree."
+}

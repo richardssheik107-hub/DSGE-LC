@@ -1,0 +1,12 @@
+{
+  "id": 770,
+  "evidence": [607, 753, 768],
+  "decision": "Test the buyer's zero-stock boundary at the original flexible receipts and use, f=d>0. J is separate from contract pickup and stock, with no new service or utility. The candidate law is 0<=J_next<=a J+f-d, starting from J=0.",
+  "main": {"survival": 0.99, "charge": "Frozen model storage_linear"},
+  "upper_gain": {"survival": 1.0, "charge": 0.0},
+  "inequality": "g=P+flex_k*(f-f_ref)_+ + charge - a E[M_D*(P_next+flex_k*(f_next-f_ref)_+)] >= 0, using the original downstream consumption kernel and original branch probabilities.",
+  "sample": "Original BOTH i1_near, 22 months by 8 signed opening pairs, all four dynamic layers. Audit the 16 successor signs against the eight retained rows. Layer four is continuation input only; no stock boundary is evaluated on the leaves.",
+  "thresholds": {"raw": 1e-8, "spot_scaled": 1e-8},
+  "report": "Pool nodes, tree counts and extrema by absolute layer and relative to the dated target. Privately keep pair/parent/target order for #768 and tree-layer counts. Replicate #753 parent and target carry statistics. Run the two-tree pilot, then match A/B private gradients and aggregate results before publication.",
+  "scope": "A negative g rejects the zero-stock boundary at the frozen node. A nonnegative value satisfies this necessary boundary inequality only. There is no new solve, welfare result or parameter fit."
+}
