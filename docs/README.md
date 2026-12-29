@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 755 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 761 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–834 | [历史约束和市场联合核验](#section-576) | 126 |
+| 576–840 | [历史约束和市场联合核验](#section-576) | 132 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–834　历史约束和市场联合核验
+### 576–840　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1347,6 +1347,12 @@
 | 832 | [一个共同规模能否解释三工艺的调查分母](832_lc_dispatch_industry_scale.md) | [结果](validation/lc_evidence_dispatch_industry_scale_20261229.json) |
 | 833 | [加入在建和爬坡队列后，哪些产能路径仍可行](833_lc_dispatch_industry_cohorts.md) | [结果](validation/lc_evidence_dispatch_industry_cohorts_20261229.json) |
 | 834 | [从统计图直接读取两条产能层，复核建设路径](834_lc_dispatch_industry_direct.md) | [结果](validation/lc_evidence_dispatch_industry_direct_20261229.json) |
+| 835 | [允许不同的初始设备后，新增项目还能否按固定比例分配](835_lc_dispatch_industry_invest.md) | [结果](validation/lc_evidence_dispatch_industry_invest_20261229.json) |
+| 836 | [同一个月、同一条工艺，两种产能口径能否相容](836_lc_dispatch_industry_overlap.md) | [结果](validation/lc_evidence_dispatch_industry_overlap_20261229.json) |
+| 837 | [把冶炼厂和下游月末实物库存向前追溯](837_lc_dispatch_industry_stock_history.md) | [结果](validation/lc_evidence_dispatch_industry_stock_history_20261229.json) |
+| 838 | [冶炼厂累库时，是全链增加还是库存向厂内集中](838_lc_dispatch_industry_stock_balance.md) | [结果](validation/lc_evidence_dispatch_industry_stock_balance_20261229.json) |
+| 839 | [三条工艺的相对产量和开工率能否同时匹配](839_lc_dispatch_industry_loading.md) | [结果](validation/lc_evidence_dispatch_industry_loading_20261229.json) |
+| 840 | [两条线能否每月只给一条线新增项目](840_lc_dispatch_industry_exclusive.md) | [结果](validation/lc_evidence_dispatch_industry_exclusive_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

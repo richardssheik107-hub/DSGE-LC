@@ -1,0 +1,11 @@
+{
+  "id": 835,
+  "after": [
+    833,
+    834
+  ],
+  "purpose": "Do different initial cohorts suffice to account for the failure of proportional capacity levels? Allow independent pre-existing stocks and pipeline for spodumene and mica. From month 0, take any nonnegative project starts but with constant unknown route shares, including zero and one. A change in the ratio of installed capacity need not imply a change in the ratio of additions.",
+  "inputs": "Same signed inputs as #833 and #834. Report separately, without pooling, single29, early19, later11 and direct main21, full25. Monthly primary and /days sensitivity. Same nearest rounding boxes for Q/U and wider +/-5 t; same outer rectangles of the chart. Diagnostic, not plant histories. No extra factor from #832 mixed releases.",
+  "method": "Original rho, ramp and transitions as #833. Three nested cases: both J zero, fixed start shares, free by line. Min symmetric log discrepancy e, original e=0 support checked separately. Fixed via nonnegative scaling and linked common starts plus separate path feasibility to prevent vacuous zero-weight route. Verify raw reconstruction, separation at lower side, 1e-8 numerical, bracket width <=1e-6. Uncertified remains unresolved. Interpret composition only when independent passes at e=0. Only new cohorts that can affect sampled months are testable.",
+  "secondary": "Analytical necessary condition on increments after inherited cohorts mature (offset >=4), including independent impossibility. All pairs, common-horizon shares including endpoints. Independent pre-check does not replace LP. No parameter change, no branch or sample selection."
+}
