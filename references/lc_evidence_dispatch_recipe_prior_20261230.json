@@ -1,0 +1,66 @@
+{
+  "id": 924,
+  "origin": "Post-hoc on known #825 and #860 data and earlier quality counts. Frozen before computing the signal, its link to any outcome, or fitting forecasts. No new solution or tuning.",
+  "archives": {
+    "joint": "89b27063586db0e72ddc37628f0fb7cdbe7b2ef9c2026af871ba3babae53a346",
+    "finance": "1624a9a7ff2df76998540243403590d50708c7a0daf044a269da88c7f16c897d",
+    "curve": "d957392a8f41768ec38a34552ad8bbd25cf2511aa736b73fa636feeb2018e401",
+    "chain_lf": "6c0c6f50b13a306ff7eaeb2a8838ae97722b2531c4b4c092c70e3770000157ff"
+  },
+  "marks": [
+    "close",
+    "settle"
+  ],
+  "primary": "calendar/close/common",
+  "panels": {
+    "calendar": {
+      "dates": [
+        [
+          "2024-01",
+          "2026-12"
+        ]
+      ],
+      "train": 12,
+      "real": false
+    },
+    "matched": {
+      "dates": [
+        [
+          "2024-08",
+          "2025-03"
+        ],
+        [
+          "2025-05",
+          "2026-06"
+        ]
+      ],
+      "train": 8,
+      "real": true
+    },
+    "root": {
+      "dates": [
+        [
+          "2024-08",
+          "2025-03"
+        ],
+        [
+          "2025-05",
+          "2026-06"
+        ]
+      ],
+      "train": 8,
+      "real": true
+    }
+  },
+  "signal": "For each decision month take #825 sessions 1 through 9, fixed second and third delivery-month codes. Square each of the eight arithmetic means of two daily log changes and take the square root of their sum. No annualization, CPI, new prices, switching or imputation. Positive volume and interest on all marks, in-range settlements only. Missing on either leg removes this row from both competing forecasts, never moves the date split.",
+  "clock": "Signal ends on decision D9. Forecast after D10 close and publication of that day’s mark, not tradable at the mark. Decision month is the previous calendar month except for root which uses the archived opening month. 2026-02 and 2026-03 share 2026-01 information with exactly the same LC2603/LC2604 signal in root. Original one-month outcomes always use their own original D10 pair, never switch to two-month P&L. Also drop the whole shared origin in influence checks.",
+  "targets": [
+    "common",
+    "square",
+    "shape",
+    "spot"
+  ],
+  "outcome": "At consecutive D10s compare the same two #825 contract codes from second and third to first and second. Absolute mean log move, squared mean log move, absolute difference of log moves, and absolute real log change of Dongwu SMM battery grade. Calendar futures nominal, both 22-month panels subtract observed CPI changes from both legs as outcomes only. Use one battery quote source and original CPI chain. No extension after 2026-06. A training label must be observable by the forecast clock. Thus calendar real spot uses the first 12 calendar pairs but skips scoring 2025-01 because 2024-12 CPI was not yet published at its origin. No replacement or later update.",
+  "fit": "Per panel, mark and target, fixed ordinary least squares with intercept and the single unscaled signal versus the mean of the identical eligible training dates. No clipping of negative forecasts. Earlier 12/8 train, later 24/14 evaluation only. Report counts, slopes, MSE and MAE, ratio gains 1-model/base, leave one training observation out and refit, leave one evaluation observation out without refitting, and shared evaluation origin omitted together. Keep the selected dates fixed during deletions. Same-month labels and overlapping sources are not independent replications.",
+  "stop": "Do not embed if primary slope is nonpositive, primary predicts a negative magnitude, primary MSE is not lower, or either single deletion family overturns its MSE gain. Require positive MSE gain for calendar close squared common, calendar settlement common, and root real close common, also after jointly omitting the common Jan-2026 root for the latter. Shape and spot are diagnostics only. Passing is a reason for independent further study, not identification of a structural shock or permission to change D."
+}

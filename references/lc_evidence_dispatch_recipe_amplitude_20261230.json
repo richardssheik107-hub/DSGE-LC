@@ -1,0 +1,16 @@
+{
+  "id": 922,
+  "source": [860, 866, 868, 869, 873, 908],
+  "model": "Original #607 D, four transitions, original #860 dates and natural-month innovations",
+  "parameters": ["demand_sigma", "ore_sigma"],
+  "steps": [0.001, 0.0005],
+  "windows": ["all_22", "last_14", "through_2025_09", "after_2025_09"],
+  "marks": ["close", "settle"],
+  "amplitude": "Population standard deviation of the mean of two real same-expiry revaluations. One observation per month. Root of expected sample variance is a separate model statistic. The expectation is calculated for shared calendar and independent monthly addresses separately.",
+  "parameter_box": "One log increment per parameter shared by all months and native addresses, each coordinate bounded by the original matched step. Use the independent analytical valuation columns, with no substitutions from another step. All four corners certify convex upper bounds over the box. #908 is a separate information control and contributes no structural directions.",
+  "path_bound": "For each corner subtract the equal-month mean of conditional means, then bound every centered sample norm by the maximum root mean square around that fixed center. Maximize the squared norm on the original shared innovation calendar and independently by month. A second backward calendar recursion must agree. Retain feasible calendar witnesses privately. Retain the four original #869 windows.",
+  "necessary_radius": "For each observed mark bracket the first crossing of the shared-calendar outer bound using the same frozen tangent only. Use the same nonnegative proportional radius on both axes and keep a downward exclusion bound with 1e-12 amplitude guard. The bracket is not a sufficient or nonlinear radius. Check using a direct triangle bound as well.",
+  "qualification": "Report signed axis endpoint counts at the published step. A probe passes if no saved active face changes and the saved scaled residual and transition peak is at most 1e-8. Count positive, negative and paired results. Even a clean axial endpoint does not certify an interior or corner policy. No tree solve, estimation, or change of derivative step.",
+  "gate": "Only continue to slope or shape comparisons if the shared-calendar outer bound does not exclude observed common dispersion at a registered radius. Condition on quotation mark and matched window. No calendar pick or radius from observations enters the baseline or derivatives.",
+  "privacy": "Publicly release only aggregates and fingerprints. Native addresses, corner witnesses and result details stay in the authorized amplitude folder. A and B read independently and must produce identical results. No new solving."
+}

@@ -1,0 +1,24 @@
+{
+  "id": 919,
+  "start": "2026-12-30",
+  "trigger": 918,
+  "cases": [
+    "2026-01",
+    "2025-10"
+  ],
+  "pairs": 8,
+  "opening": 875,
+  "curvature": -1,
+  "maxlevels": 24,
+  "minstep": 0.015625,
+  "maxiter": 18,
+  "backtrack": 10,
+  "tol": 1e-8,
+  "target": 1e-10,
+  "maxhours": 2,
+  "eligibility": [
+    "结构进入判据：形式与#785、803、815、895不同。旧树回退全层通过1e-8，r=−1的正静态分配在所有原节点可定义；工资、劳动和两个投入边际与生产相容；固定旧控制不把新技术收入错用于旧订单边际；用同一树推完整切线，方程方向≤1e-8，两档步长0.001、0.0005，对照五点局部差商与零点解析式。小试限#875的2026年1月压力和2025年10月普通，各8对全部，不看结果筛分支。方向按增强互补即dr<0。至少存在一个月，U/YB（厂门投入/产品产出，不是U/Q）在月内完整分支间的对数离散下降，同时机动与新承诺有可测的均衡反应（绝对响应达到1e-5），且压力月厂库绝对误差、同码共同重估均方偏差或四项能量分至少一项局部朝改善方向，才实际解这个唯一结构对照；判据仅用于分配数值资源。若三个市场方向均错，止步。不能用未知同厂劳动值作历史输入。",
+    "实际非线性只取一个端点，回退仅作核对；不按结果调曲率或基准。先第一对再其余，预算2小时，单通道一核，最多4路。原始、缩放、双抵押、全部16支、信用、现金、互补和资源，任何一项不通过则保留失败，不删。预定晋级条件为两月四项平均能量分严格下降、压力月厂库误差下降、两标记的两腿共同重估分支均方误差不升、四项方向总命中不降、两月量库和两腿同址支持至少一处净增加，且单位用量离散下降。三月只作另列反例；过关才考虑22月同信息创新、原0.01和1e−8、概率对照、滚动、识别。"
+  ],
+  "specification": "One conditional pilot, same controls as starting values, retain all original signs. First 2026-01 pair 0 and independent replay. Only numerical continuation if required, half failed step and double passing step up to remaining distance. Old #803 convergence checks. No endpoint choice or new information. Full audit under both collateral signs, previous terminal target with revised static wages and credit. Score only complete numerical cases together. Separately check marginal valuation eligibility. Both marks for energy, pooled monthly mean of squared common changes by mark, sum four sign hits, at least one more same-address quantity, stock and two repricing mark witness than lost, mean SD of log U/Y down, original 0.01 joint gate retained. Direction of Q and stock required."
+}

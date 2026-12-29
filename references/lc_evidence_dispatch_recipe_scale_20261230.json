@@ -1,0 +1,39 @@
+{
+  "id": 928,
+  "after": [
+    344,
+    367,
+    384,
+    441,
+    607,
+    778,
+    821,
+    822,
+    823,
+    913,
+    917
+  ],
+  "windows": {
+    "train": [
+      "2020-01",
+      "2024-07"
+    ],
+    "holdout": [
+      "2024-08",
+      "2025-09"
+    ]
+  },
+  "lineage": "Original D uses the once-arriving material_622 equal-energy setting from #384 and the two-route composite cost scale from #344. Keep their signed empirical-RHO model, not the old small-scale or three-installment settings.",
+  "main": "Apply the signed D rho to each log proxy and its deterministic design, fit the design on the early 54 changes, and apply the frozen design to a separate 14-change holdout. Compare projection-adjusted discrete signed kernel, RMS, mean, centered RMS, symmetry and lag ratios. Centering by the holdout mean is attribution after the fact, not a forecast adjustment.",
+  "independence": "On the exact matched original daily SC6 and parity dates, split the monthly actual quote into log USD benchmark plus quotation-weighted FX minus the realized log CPI chain. Check their mean, centered variance, and separate covariance terms with the original SMM local battery-grade spot in nominal and real units and matched-day sensitivity. Uses the same frozen linear projector for all terms, with no regression on the carbonate quote.",
+  "scope": "Prices and material quantities here are historical industrial proxies. Common timing, currency and inflation do not establish statistical or structural independence. No firm-level transaction cost, unit utilization, start or completion may be called D10 available based on these archives.",
+  "prior": {
+    "main": "42d632ebf91d2b8f439a68b8c280d69efe31bfc750dfc1a1087fabe57c702023",
+    "drift": "995b8b0d70138f03b3483bc2a71c9a52813f6fc87725e6031fa256bcbf5ef615",
+    "plan": "758b5d2e3dfd809d21a385d89cfe3269b7b84a7e3b26f23b37e10a0a8a6c9a88",
+    "amendment": "0de25031d036aa38bc6694b694bc07799de0d4255b2eec369b676463429e3718",
+    "main_script": "83a7f1fdfe15e2a7c1073172d268172a30fc4963e7f7867d69191c6cbe78c253",
+    "drift_script": "10d99b75e13ab6fc358769367828440c29aac0f5db971c3d60daacd984ba539f",
+    "independence_plan": "87c09c79ec72a96fc02b7fdc19b179eb8b2f275a27eb545ad9ed53035762d8eb"
+  }
+}

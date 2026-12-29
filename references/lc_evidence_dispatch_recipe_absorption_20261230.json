@@ -1,0 +1,37 @@
+{
+  "id": 925,
+  "two_months": 20,
+  "dates": [
+    [
+      "2024-08",
+      "2025-03"
+    ],
+    [
+      "2025-05",
+      "2026-06"
+    ]
+  ],
+  "tree": 789,
+  "usage": 901,
+  "price": 873,
+  "alpha": [
+    0.15,
+    0.1,
+    0.6
+  ],
+  "elasticity": 1.5,
+  "band": 0.01,
+  "tons": 0.5,
+  "epsilon": 1e-10,
+  "points": [
+    0,
+    0.09375,
+    0.1875
+  ],
+  "rules": [
+    "Pre-score, following the prior #901 direction and volume evidence. Use all adjacent ordered original two-month paths. Do not insert measured stock, derive any gate flow from stock or attribute an error to any single factor. U is a separately printed monthly national observation with unverified statistical independence. The calendar, sampling, printed conflicts and end of month reporting limit interpretation.",
+    "Primary: D demand composite, freely scaled U and actual D10 real spot (one positive amount conversion and one positive price conversion per two-month path), fixed contractual pickup. Use shared 0.01 spot log change band and national use rounding, monotone bound. Also report if every pickup amount available by varying current postponement in the protected first lot is excluded. Never interpret relaxed passes as feasible equilibrium.",
+    "Secondary: use first month level of D and national U and D10 spot as conversion, check next change, retain minimum common deviation in log composite across all addresses and intersection of early range with later. Allow only current protected lot to move. Preserve strict dated pairs separate and all 20 flags. Consider growth per day instead of total and zero price tolerance only as labelled sensitivity checks, no selection.",
+    "Only if physical conversion remains possible consider any re-solve. No tree or model additions authorized by this calculation. Disagreement conditional on frozen contracted amounts, common units, wage and non-lithium output is an observation/structure limitation and is not evidence of demand shock size, firm deliveries or real-time identification. Keep actuals private."
+  ]
+}

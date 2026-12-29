@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 836 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 849 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–915 | [历史约束和市场联合核验](#section-576) | 207 |
+| 576–928 | [历史约束和市场联合核验](#section-576) | 220 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–915　历史约束和市场联合核验
+### 576–928　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1428,6 +1428,19 @@
 | 913 | [固定矿耗能否把两种矿价换算成制盐成本差](913_lc_dispatch_hours_recipes.md) | [程序](../scripts/lc_evidence/dispatch_hours_recipes.py) · [结果](validation/lc_evidence_dispatch_hours_recipes_20261230.json) · [测试](../tests/test_lc_dispatch_hours_recipes.py) |
 | 914 | [看到上月三档报价，能分清过去的状态和即将兑现的变化吗](914_lc_dispatch_hours_projection.md) | [程序](../scripts/lc_evidence/dispatch_hours_projection.py) · [结果](validation/lc_evidence_dispatch_hours_projection_20261230.json) |
 | 915 | [高库存下改动父决策后，第 3 支还能完整解出吗](915_lc_dispatch_hours_inherit.md) | [程序](../scripts/lc_evidence/dispatch_hours_inherit.py) · [结果](validation/lc_evidence_dispatch_hours_inherit_20261230.json) |
+| 916 | [接回第 3 支后，调整其余七支的贴现权重够不够](916_lc_dispatch_hours_weights.md) | [程序](../scripts/lc_evidence/dispatch_hours_weights.py) · [结果](validation/lc_evidence_dispatch_hours_weights_20261230.json) · [测试](../tests/test_lc_dispatch_hours_weights.py) |
+| 917 | [全国耗用与正极完工量能否服从同一套单耗](917_lc_dispatch_recipe_intensity.md) | [程序](../scripts/lc_evidence/dispatch_recipe_intensity.py) · [结果](validation/lc_evidence_dispatch_recipe_intensity_20261230.json) |
+| 918 | [锂盐投入和用工更难替代时，单位耗用怎样变化](918_lc_dispatch_recipe_screen.md) | [程序](../scripts/lc_evidence/dispatch_recipe.py) · [结果](validation/lc_evidence_dispatch_recipe_screen_20261230.json) |
+| 919 | [更强的材料与用工互补能否在原树上解出](919_lc_dispatch_recipe_solve.md) | [程序](../scripts/lc_evidence/dispatch_recipe_audit.py) · [结果](validation/lc_evidence_dispatch_recipe_solve_20261230.json) |
+| 920 | [单位投入更稳定，能否改善库存和期货重估](920_lc_dispatch_recipe_joint.md) | [程序](../scripts/lc_evidence/dispatch_recipe_joint.py) · [结果](validation/lc_evidence_dispatch_recipe_joint_20261230.json) |
+| 921 | [高库存开端下，七支政策响应能否修复父层条件](921_lc_dispatch_recipe_feedback.md) | [程序](../scripts/lc_evidence/dispatch_recipe_feedback.py) · [结果](validation/lc_evidence_dispatch_recipe_feedback_20261230.json) · [测试](../tests/test_lc_dispatch_recipe_feedback.py) |
+| 922 | [小幅调整未来需求和原料创新，够不够放大期货的共同波动](922_lc_dispatch_recipe_amplitude.md) | [程序](../scripts/lc_evidence/dispatch_recipe_amplitude.py) · [结果](validation/lc_evidence_dispatch_recipe_amplitude_20261230.json) |
+| 923 | [首月接下的合同会在后两个月挤满受托工位吗](923_lc_dispatch_recipe_routing.md) | [程序](../scripts/lc_evidence/contract_pool.py) · [结果](validation/lc_evidence_dispatch_recipe_routing_20261230.json) |
+| 924 | [开仓前两张合约的共同波动能预告下月振幅吗](924_lc_dispatch_recipe_prior.md) | [程序](../scripts/lc_evidence/dispatch_recipe_prior.py) · [结果](validation/lc_evidence_dispatch_recipe_prior_20261230.json) · [测试](../tests/test_lc_dispatch_recipe_prior.py) |
+| 925 | [只看实价和另刊耗用，买方能否支持两者一起变动](925_lc_dispatch_recipe_absorption.md) | [程序](../scripts/lc_evidence/dispatch_recipe_absorption.py) · [结果](validation/lc_evidence_dispatch_recipe_absorption_20261230.json) |
+| 926 | [从原 D 的需求、工资与产品量复核两月恒等式](926_lc_dispatch_recipe_identity.md) | [程序](../scripts/lc_evidence/dispatch_recipe_identity.py) · [结果](validation/lc_evidence_dispatch_recipe_absorption_20261230.json) · [测试](../tests/test_lc_dispatch_recipe_identity.py) |
+| 927 | [换算单位为什么可以让每一窗都有解，却不能同时解释这些月](927_lc_dispatch_recipe_numeraire.md) | [程序](../scripts/lc_evidence/dispatch_recipe_numeraire.py) · [结果](validation/lc_evidence_dispatch_recipe_numeraire_20261230.json) |
+| 928 | [用较长产业序列复核原 D 的创新量级](928_lc_dispatch_recipe_scale.md) | [程序](../scripts/lc_evidence/dispatch_recipe_scale.py) · [结果](validation/lc_evidence_dispatch_recipe_scale_20261230.json) |
 
 [返回分主题目录](#分主题目录)
 
