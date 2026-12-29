@@ -1,0 +1,10 @@
+{
+  "scope": "2020-01:2025-09, #319/#322, 69 signed historical levels, 68 consecutive changes. First 55 levels ending 2024-07, then nested 69 levels. 13 overlapping #733 targets (skip 2025-04 for that score only). Fixed long history retains April as an industrial observation and previous calendar month, no price backfill or prelisting futures. This is a historical diagnostic, no timing or out-of-sample claim.",
+  "calendar": "7dad93515e75478a28f92a05e6896fe597853b660ddaab2faaf25cc018067902",
+  "versions": [
+    "A",
+    "B"
+  ],
+  "id": 822,
+  "design": "13 common target months 2024-08 through 2025-09 excluding 2025-04. Always use preceding calendar month. Price: original Dongwu tenth trading day vs same-day SMM workbook vs same-workbook arithmetic monthly mean; deflate using common CPI, same-day Wind if #657 verified. Respect labels even if nominal provider is the same. Keep F date and code if checking quote denominator. Volume: original published Mysteel previous/current total vs SMM total vs SMM three primary, source and version differences combined; do not call residual recycling. Preserve published growth vs implicit old base; compare Tonghui three/four only with both same-report endpoints if available. Flag 2024-11 and 2025-02 expansions via #750 original cohort as isolated counterchecks, never splice old bases; 2025-05 rounded and conflicting. Release only coverage, sign disagreements and source-level hashes. Retain missing pairs, no scoring or modelling changes."
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "2020-01:2025-09, #319/#322, 69 signed historical levels, 68 consecutive changes. First 55 levels ending 2024-07, then nested 69 levels. 13 overlapping #733 targets (skip 2025-04 for that score only). Fixed long history retains April as an industrial observation and previous calendar month, no price backfill or prelisting futures. This is a historical diagnostic, no timing or out-of-sample claim.",
+  "calendar": "7dad93515e75478a28f92a05e6896fe597853b660ddaab2faaf25cc018067902",
+  "versions": [
+    "A",
+    "B"
+  ],
+  "id": 823,
+  "inputs": [
+    821,
+    822
+  ],
+  "lateness": "After #322 and #820. Before new regressions. Histories use revised ex-post monthly inputs; no forward-test claim. No DSGE fit, no tuning, report failures.",
+  "outcomes": [
+    "q",
+    "primary",
+    "sc",
+    "mica",
+    "salt",
+    "p",
+    "relative"
+  ],
+  "demand": [
+    "lfp",
+    "install"
+  ],
+  "mineral": "ore",
+  "scale": "Unit log growth. Divide physical flow levels by natural days (q,primary,sc,mica,salt,lfp,install). relative=sc/(mica+salt); real p and matched CNY ore each divided by chained CPI. Keep mismatched raw source differences and do not interpolate.",
+  "lags": [
+    1,
+    0,
+    2
+  ],
+  "specification": "Separately for each outcome and one demand proxy, at each lag h regress y(t) on base and the two log growths demand(t-h), ore(t-h). Base = intercept, linear month index, annual sine/cosine (month index Jan2020=0), delta log calendar days, delta log (official work/days) and delta(spring holiday/days), all three calendar changes at t,t-1,t-2, plus y(t-1), real p(t-1) unless y=p. Same dates t=3..54 and t=3..68 (52/66). These are growth rates on consecutive levels; the drift absorbs smooth growth-rate changes, not underlying physical capacity. Direction and partial correlations for each condition, both increments together. Nominal p/ore countercheck across both samples at lag 1. No sum of single-lag slopes. h=0 descriptive only, h=2 still controls previous outcome (not a two-month forecast).",
+  "numerics": "Full-rank OLS on scaled columns, minimum residual df 5, relative SVD cutoff 1e-10, no silent pseudo-inverse. Rank issues retained. Sign and loss tie slack 1e-10 in log growth units or squared units. No significance selection.",
+  "influence": "At h=1 on both original spans remove each source level separately and each calendar year as a block, also 2020Q1. Remove affected target t if ANY of t,t-1,t-2,t-3 touches an excluded level, never close gaps. Same design with expansion drift omitted in both windows as a stress, and use nominal p and ore together. Require same nonzero sign across these, both originals, and all single-level/block changes for a direction stability flag. Not an identification result.",
+  "transfer": "Fixed coefficients from 2020-04..2022-12, applied to 2023-01..2024-07 (19); then 2020-04..2024-07 to 2024-08..2025-09 (14). h=1, lagged values observed each month, no refit inside each scoring period. Forecast base, base+demand, base+ore, both, no day-adjusted growth. Report MAE, RMSE, wins, centered decomposition, deletion of one target loss at a time holding predictions fixed. A transferable individual increment requires direction stability and both model MAE and MSE lower than (i) base, (ii) zero and (iii) model omitting this signal in BOTH periods and all single score deletions. Report holdout results also when direction fails. Do not select by best stage or signal.",
+  "primary": "Primary LFP→primary and p, ore→relative, sc and p. Installation alternative, total, other routes fully reported. Ore sign must also be checked under #824. Use #820 dates only for context. A full positive flag warrants more evidence only, not causality."
+}

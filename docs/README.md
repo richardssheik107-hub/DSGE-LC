@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 741 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 746 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–820 | [历史约束和市场联合核验](#section-576) | 112 |
+| 576–825 | [历史约束和市场联合核验](#section-576) | 117 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–820　历史约束和市场联合核验
+### 576–825　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1333,6 +1333,11 @@
 | 818 | [同一仓位上限下，换到远月有没有边际好处](818_lc_dispatch_v2_strip.md) | [程序](../scripts/lc_evidence/dispatch_v2_strip.py) · [结果](validation/lc_evidence_dispatch_v2_strip_20261229.json) |
 | 819 | [扩到所有可开仓节点后，跨月报价能否改善对照](819_lc_dispatch_v2_calendar_book.md) | [程序](../scripts/lc_evidence/dispatch_v2_book_rows.py) · [结果](validation/lc_evidence_dispatch_v2_calendar_book_20261229.json) |
 | 820 | [八个超出实产范围的月份，排产和执行各差在哪里](820_lc_dispatch_v2_support.md) | [程序](../scripts/lc_evidence/dispatch_v2_support.py) · [结果](validation/lc_evidence_dispatch_v2_support_20261229.json) |
+| 821 | [长期产业、上市后报价和交付树各回答什么问题](821_lc_dispatch_industry_archive.md) | [程序](../scripts/lc_evidence/dispatch_industry_archive.py) · [结果](validation/lc_evidence_dispatch_industry_archive_20261229.json) |
+| 822 | [同一月份里，哪些方向差异来自取价时点和统计范围](822_lc_dispatch_industry_bridge.md) | [程序](../scripts/lc_evidence/dispatch_industry_bridge.py) · [结果](validation/lc_evidence_dispatch_industry_bridge_20261229.json) |
+| 823 | [上月需求和矿价能否帮助判断下月锂价和产量](823_lc_dispatch_industry_dynamics.md) | [程序](../scripts/lc_evidence/dispatch_industry_dynamics.py) · [结果](validation/lc_evidence_dispatch_industry_dynamics_20261229.json) |
+| 824 | [矿价是在辉石减产之前变化，还是与行业周期共同变化](824_lc_dispatch_industry_placebo.md) | [程序](../scripts/lc_evidence/dispatch_industry_placebo.py) · [结果](validation/lc_evidence_dispatch_industry_placebo_20261229.json) |
+| 825 | [下月跨月价差应当与哪两份合约比较](825_lc_dispatch_industry_futures.md) | [程序](../scripts/lc_evidence/dispatch_industry_strip.py) · [结果](validation/lc_evidence_dispatch_industry_futures_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

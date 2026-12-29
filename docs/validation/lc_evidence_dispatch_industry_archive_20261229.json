@@ -1,0 +1,136 @@
+{
+  "id": 821,
+  "calendar": {
+    "days": 2100,
+    "work": 1435,
+    "spring": 47
+  },
+  "source": {
+    "archive": "20261227.1",
+    "sha256": {
+      "calendar": "7dad93515e75478a28f92a05e6896fe597853b660ddaab2faaf25cc018067902",
+      "calendar319": "a6ed3153eaa54087fac39fbb2acb5ae5afe0a54d30d5b1a3bae10e3657289cb5",
+      "inputs322": "d9515dfa5f148de8d759fb9d57467408cd0b6571783992baf06a53395053187c",
+      "core_lf": "c32138d77bfe7f0785c62792a0ddb3df126fd6254d0017037685b3607cdaf10c",
+      "workbooks": {
+        "smm": "bba3670d63e55cc89c5980f47d8ffcfcffc61c01d487b6165debf9ad86b37dad",
+        "battery_new": "e00614c96c88d3426ffe89fe75de60124d3efcec8430de06ed8d011a62c7aff9",
+        "battery_old": "e5a5f9770721e2ac32c3fbbc1ed0e7847323dbc9d7f8ef2469db8e960785c325"
+      },
+      "cfets": {
+        "usd_cny_cfets_pbc_daily.csv": "ba75af0ee81db2d3322ed53168476cc7c497a4731c3bfa6562500eb7fa5cfd16",
+        "usd_cny_cfets_pbc_monthly.csv": "2955f1845bf19722787f431bf280db88b6e1499424d297885121722e6dbca075"
+      }
+    },
+    "cells_checked": {
+      "calendar319": 7566,
+      "inputs322": 2139
+    },
+    "coverage": {
+      "levels": 69,
+      "window": [
+        "2020-01",
+        "2025-09"
+      ],
+      "spot_days": 1396,
+      "sc6_days": 1396,
+      "matched_days": 1395,
+      "cost_months": 35,
+      "total_minus_primary": {
+        "positive": 46,
+        "zero": 22,
+        "negative": 1
+      },
+      "grade_discrepancies": 4
+    },
+    "unmatched_fx": [
+      "2020-05-09"
+    ],
+    "differing_route_vintage": [
+      "2024-06"
+    ],
+    "fields": {
+      "month": {
+        "field": "month",
+        "unit": "YYYY-MM",
+        "source": "#322",
+        "calculation": "natural month"
+      },
+      "days": {
+        "field": "days",
+        "unit": "days",
+        "source": "#322",
+        "calculation": "calendar days, including holidays"
+      },
+      "cpi": {
+        "field": "cpi",
+        "unit": "2020-01=1",
+        "source": "NBS monthly releases",
+        "calculation": "chain of CPI month-on-month rates"
+      },
+      "p": {
+        "field": "lc_spot_cny_t",
+        "unit": "CNY/t LC",
+        "source": "SMM 2025-10-16",
+        "calculation": "domestic battery grade 99.5%, nominal daily quote mean"
+      },
+      "q": {
+        "field": "lc_output_total_t",
+        "unit": "t LC",
+        "source": "SMM 2025-10-16",
+        "calculation": "published all-grade monthly total"
+      },
+      "primary": {
+        "field": "primary_t",
+        "unit": "t LC",
+        "source": "SMM 2025-10-16",
+        "calculation": "spodumene + lepidolite + brine, #322 analytical q"
+      },
+      "sc": {
+        "field": "lc_output_spodumene_t",
+        "unit": "t LC",
+        "source": "SMM 2025-10-16",
+        "calculation": "monthly spodumene route production"
+      },
+      "mica": {
+        "field": "lc_output_lepidolite_t",
+        "unit": "t LC",
+        "source": "SMM 2025-10-16",
+        "calculation": "monthly lepidolite route production"
+      },
+      "salt": {
+        "field": "lc_output_brine_t",
+        "unit": "t LC",
+        "source": "SMM 2025-10-16",
+        "calculation": "monthly brine route production"
+      },
+      "ore": {
+        "field": "sc6_cny_t",
+        "unit": "CNY/t concentrate",
+        "source": "SMM 2025-10-16 and CFETS",
+        "calculation": "mean of matched daily CIF China SC6 USD quotes times same-day CNY/USD central parity"
+      },
+      "lfp": {
+        "field": "lfp_t",
+        "unit": "t cathode",
+        "source": "SMM 2025-10-16",
+        "calculation": "monthly LFP production, physical tonnes, sheet column M"
+      },
+      "install": {
+        "field": "battery_install_gwh",
+        "unit": "GWh",
+        "source": "China power battery alliance 2026-03-23 and 2026-08-19",
+        "calculation": "domestic monthly installations across chemistries"
+      }
+    },
+    "timing": "Historical vintages only. No common first-release clock or gap filling.",
+    "limits": [
+      "Battery-grade prices and all-grade output have different scopes.",
+      "Keep #322 routes. Do not allocate the residual to recycling.",
+      "SC6 is a quote. LFP output and installations do not measure orders or use."
+    ]
+  },
+  "inputs": "a3dbf5db686ae157a913040e50a66be7a81d95211da042cc5e089bfe3164a855",
+  "holidays": "71ff477b4d49639b62f3bf0e7fc6a4bf51dc5bb6b7c731e66774dd4400b98e50",
+  "code": "2f1d54841f9571ed9ddfa2a094ce014605f2228e52e2c5460e89112561e3c52f"
+}

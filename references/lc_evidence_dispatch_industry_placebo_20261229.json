@@ -1,0 +1,14 @@
+{
+  "scope": "2020-01:2025-09, #319/#322, 69 signed historical levels, 68 consecutive changes. First 55 levels ending 2024-07, then nested 69 levels. 13 overlapping #733 targets (skip 2025-04 for that score only). Fixed long history retains April as an industrial observation and previous calendar month, no price backfill or prelisting futures. This is a historical diagnostic, no timing or out-of-sample claim.",
+  "calendar": "7dad93515e75478a28f92a05e6896fe597853b660ddaab2faaf25cc018067902",
+  "versions": [
+    "A",
+    "B"
+  ],
+  "id": 824,
+  "inputs": [
+    821,
+    823
+  ],
+  "design": "No refit of old #322. Joint same-support lead contrast. Target growth of sc/(mica+salt) and sc/salt at t=3..53 or 3..67 (51 and 65). Same base as #823 for route ratios incl p(t-1), plus all three calendar changes at t+1, demand(t-1) LFP primary, installation secondary. Include matched real SC6 growth(t-1) and SC6 growth(t+1) simultaneously. Nominal p and ore as contrast. Future ore as diagnostic only. Test whether earlier SC6 slope and partial correlation are negative, and each exceeds the future one's magnitude; if false in either sample report alternative timing or correlation, no cost claim. Check deleting 2020Q1 and each source year t−3..t+1, full rank required. Report original differences also for the simpler shared support without future ore. Same tolerance 1e-10. No forecasting using lead."
+}
