@@ -1,0 +1,15 @@
+{
+  "id": 761,
+  "parents": [
+    680,
+    682,
+    710,
+    755,
+    759,
+    760
+  ],
+  "purpose": "Can the installed-slot/flexible-shipment outer box of #759 be priced by the producer? Freeze only the original positive discount factors, contract paths, bookings and physical ledgers. Let future prices and flexible dispatch move. This is a rejection test on actual targets, not new equilibria. Keep all 20 starts (13,824 history pairs), and show the nine increasing first months and the two other increases without pairs separately. No fitting.",
+  "conditions": "Intersect the same survey-level and material bands with the closed directional log bands of #662 (.01, sign threshold 1e-10) on both Q and plant levels at both dates. Allow first P and log(F/P) anywhere in the closed market bands. Preserve original producer valuation inequality v<=F+1e-8 when distance to the long limit exceeds 1e-8, checked separately from the short side. Allow all future prices consistent with this one necessary condition. Keep next output plan as the weighted production mean in #759. Ignore second-month price FOCs, buyer FOCs and any additional dynamic requirements not inherited from #759.",
+  "bounds": "Original free stock at first date plus v1. If I<=min(1,qref)*1e-8 do not exclude via upper Euler inequality. Else use minimum P(1-a mass exp(basis)) and maximum current and following urgent-service benefit. K-a(1-d)u d>0 implies the most generous follow-up has zero non-realized flexible shipments. First evaluate the necessary condition with only realized second-month sales (and all other seven at the zero limit); then test the more restrictive requirement of maintaining at least the D producer-weighted mean flexible dispatch using the upper envelope U2<=U2(0)+u d f2. Include a necessary cut bound in original prior production units. Protect signs, actual modeled flows and capacities, common stock endpoints, initial stocks and continuation floors. No reweighting or plugging actual prices into dynamic decisions.",
+  "proof": "Use full physical paths and exact linear upper supports of the positive parts, including the zero-quantity branch. Keep losses, batch identity and paired collateral signs. Full pricing upper bound conditional on the original curve of the producer discount kernel, with the producer not long-constrained. If mean retention or even free shipment is excluded, do not present as an estimate of business loss. No conclusion on any policy changing the conditional pricing weights or long status. Verify both archives, synthetic controls and independent physical or dual checks. No new solve before decision."
+}

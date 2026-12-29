@@ -1,0 +1,50 @@
+{
+  "id": 758,
+  "basis": [
+    607,
+    685,
+    707,
+    709,
+    726,
+    755
+  ],
+  "rule": "i1_near",
+  "arm": "both",
+  "calendar": [
+    "2024-08",
+    "2026-06"
+  ],
+  "excluded": [
+    "2025-04"
+  ],
+  "delayed": "2026-03",
+  "checks": {
+    "roots": 176,
+    "windows": 20,
+    "parents": 216,
+    "first": 1728,
+    "second": 13824
+  },
+  "survival": 0.99,
+  "tolerance": 1e-10,
+  "fields": [
+    "w",
+    "q",
+    "flex",
+    "picked",
+    "batch",
+    "toll",
+    "free",
+    "stock",
+    "prev_stock",
+    "free_floor",
+    "own",
+    "slots",
+    "installed",
+    "ore",
+    "ore_floor"
+  ],
+  "units": "All quantities in both periods, including own ore equivalents, divided by the same first-period parent's output. Each eight-child weight vector is normalized from the producer SDF of its own parent. Children ordered as in #726, with the second child varying fastest. Self-operated line ceilings include existing own production.",
+  "support": "Read all original signed D trees on both input editions. Exclude first months with no next natural scored target. No reset to the second survey opening. For March 2026 take layers 2 and 3. The last allocated layer 4 participates only in future inventory and ore protection. Fixed downstream production and flows beyond each test layer.",
+  "verification": "Recover both announced internal plans, shared predecessors, all #726 ledger columns and #755 first-period bounds. Validate discounted free-stock minima and undiscounted own ore-equivalent minima recursively. No public commercial or address values. No fresh solutions."
+}

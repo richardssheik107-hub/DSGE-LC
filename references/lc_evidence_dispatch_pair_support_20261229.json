@@ -1,0 +1,14 @@
+{
+  "id": 759,
+  "prior": [
+    726,
+    755,
+    757,
+    758
+  ],
+  "question": "Do single-month necessary conditions on production, plans and required off-take survive the same predecessor and two consecutive physical histories?",
+  "dates": "Use the original 20 consecutive windows (Aug 2024 to Jun 2026 except Apr 2025 as a scored month), 216 parents, 1728 first branches and 13824 two-month paths in original order. Each window starts once. Do not connect states across different windows. Include breaks and original availability tags. All outcomes are retrospective.",
+  "constraints": "One joint printed vector for both months from #755 and #726, with common intermediate Q and R, p equal to the uncertain production preceding month one. Each realized inventory change within .01 of matched Q in production units. Weighted plan on eight original children each date, including realized output. Keep inherited forward contracts, fixed paid and protected stocks, initial conditions, own mineral arrivals and processing splits, toll slots. Two mineral ledgers in production-equivalent units. Alternative own limits: D active versus all installed. Compare original or unrestricted nonnegative flexible dispatch. Costs, prices, terminal control responses and demand are not solved.",
+  "continuation": "When altering dates one and two, do not freeze the first-date continuation floor on the selected first child. Enforce only its own current free and ore stocks. Transfer exactly .99 of the free-inventory deviation and 1 of mineral deviations to all eight successors. For each require inherited stock and ore available through the rest of the tree (including the terminal convention). For the other seven first-date outcomes retain original second-period and later commitments and production. One date-one decision shared by the eight children for each tested (s,t) realization, not a policy common to all alternative observed histories.",
+  "check": "Independent, explicit route-and-stock LP versus reduced projection. Require every path and all 4 cells, preserve infeasibilities and report addresses and equal-window coverage separately. Include overlap relative to re-initializing each month only as a contrast. No market gate relaxed and no structural estimation. Do not repeatedly change caps or use the hindsight support as a planning rule."
+}

@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 683 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 686 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–757 | [历史约束和市场联合核验](#section-576) | 54 |
+| 576–762 | [历史约束和市场联合核验](#section-576) | 57 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–757　历史约束和市场联合核验
+### 576–762　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1275,6 +1275,9 @@
 | 755 | [同一份计划和一次实产能否同时落在原有产线范围内](755_lc_dispatch_plan_support.md) | [程序](../scripts/lc_evidence/dispatch_plan_support.py) · [结果](validation/lc_evidence_dispatch_plan_support_20261229.json) · [测试](../tests/test_lc_dispatch_plan_support.py) |
 | 756 | [月末在途能否单独解释四月正极去库](756_lc_dispatch_transit_bound.md) | [结果](validation/lc_evidence_dispatch_transit_bound_20261229.json) |
 | 757 | [复产和发货需要一起调整吗](757_lc_dispatch_flow_support.md) | [结果](validation/lc_evidence_dispatch_flow_support_20261229.json) |
+| 759 | [758–759　让首月的发货和用矿真正传到次月](759_lc_dispatch_pair_support.md) | [结果](validation/lc_evidence_dispatch_pair_support_20261229.json) |
+| 761 | [760–761　给定排产和期货报价，生产商能否留货](761_lc_dispatch_carry_cap.md) | [结果](validation/lc_evidence_dispatch_carry_cap_20261229.json) |
+| 762 | [先区分库存起点差异和留货决策](762_lc_dispatch_opening_scale.md) | [结果](validation/lc_evidence_dispatch_opening_scale_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
