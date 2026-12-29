@@ -1,0 +1,29 @@
+{
+  "id": 788,
+  "parents": [
+    116,
+    607,
+    684,
+    710,
+    728,
+    733,
+    760,
+    774,
+    781,
+    783
+  ],
+  "sample": "Keep all 22 targets and 1,856 matched original D i1_near BOTH addresses. Recheck the published earlier support and price inputs independently. Equal month weight, all addresses within each. No new equilibrium, rate, parameter, extra volatility grid or optimization of a market fit. Previous diagnostics are known. Set before the new bounds.",
+  "question": "Can changing financial valuation alone price the observed contemporaneous next-month log basis on the frozen successor prices? If it cannot cover a month even at the original tolerance, stop treating risk appetite at fixed payoffs as sufficient. If the outer bound passes, check dispersion and original hedger directions. No claim these necessary conditions imply equilibrium.",
+  "steps": [
+    "Compute on each address S=P_next/P, p nonnegative with sum one (closure of strictly positive pricing weights). Hold P and P_next and original equal physical probabilities. Compare the given next-contract F/P with exp(observed log basis), then the entire band exp(b plus/minus .01). Do not substitute delivery proxies. In this finite setup any interior conditional tilt is permitted for the outer test. A zero state price is only a limit. Minimum required CV is the minimum L2 distance of 8p from one under equal probability with p.S in the target set. Compare to the actual financial CV at that address. Count those requiring zero weights at optimum. Verify both collateral signs before compressing. Do not renormalize by the debt-constrained D bond price.",
+    "Independent of the CV test, intersect with [vI/P,vD/P] using the two original capped hedge directions, then combine. Keep the original pricing counts. Also report same-address physical screens: P within .01 and same direction as actual; and simultaneous P Q S absolute log errors <=.01. This is a favorable partial test, not the original four-way scoring rule. Hold original addresses and compute maximum months with a shared calendar innovation string. Count matched reference months and give anonymous aggregates only.",
+    "Separately decompose inability to price into frozen successor extrema, financial weight dispersion and the original hedge signs. Permit a different kernel at every state. Report the best and worst gaps, and retain original six positive price and basis counterexamples. If a month fails the first screen even without requiring physical agreement, a different payoff path, measurement, or other economic wedge must enter before re-testing. Joint failures cannot be attributed exclusively to financial frictions."
+  ],
+  "tolerances": {
+    "basis": 0.01,
+    "ratio": 1e-11,
+    "numerical": 1e-8,
+    "cv": 1e-9
+  },
+  "boundary": "An address is a conditional shock history, not an observation. The score uses current same-day nominal basis and model future real spot proxy as before. Do not identify the actual exchange settlement, a physical delivery gain, or a trading opportunity. Re-marking one valuation need not preserve demand, positions or inherited states."
+}

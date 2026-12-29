@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 703 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 710 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–781 | [历史约束和市场联合核验](#section-576) | 74 |
+| 576–788 | [历史约束和市场联合核验](#section-576) | 81 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–781　历史约束和市场联合核验
+### 576–788　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1295,6 +1295,13 @@
 | 779 | [去掉事后公告后，哪几项判断可能改变](779_lc_dispatch_opening_effect.md) | [结果](validation/lc_evidence_dispatch_opening_effect_20261229.json) |
 | 780 | [只保留上月报价行，重解三个原案例](780_lc_dispatch_quote_open.md) | [结果](validation/lc_evidence_dispatch_quote_open_20261229.json) |
 | 781 | [原 D 的联合误差能靠放大扰动覆盖多少个月](781_lc_dispatch_error_support.md) | [结果](validation/lc_evidence_dispatch_error_support_20261229.json) |
+| 782 | [不动后继的继承状态，能否只调整父节点](782_lc_dispatch_inherited_price.md) | [程序](../scripts/lc_evidence/live_quota.py) · [结果](validation/lc_evidence_dispatch_inherited_price_20261229.json) · [测试](../tests/test_lc_dispatch_inherited_price.py) |
+| 783 | [现货涨幅和升贴水同时超出条件均值，哪些解释仍有可能](783_lc_dispatch_gap_review.md) | [结果](validation/lc_evidence_dispatch_gap_review_20261229.json) |
+| 784 | [同一工艺的自营与受托能否共用班次](784_lc_dispatch_share_slots.md) | [程序](../scripts/lc_evidence/dispatch_share_slots.py) · [结果](validation/lc_evidence_dispatch_share_slots_20261229.json) · [测试](../tests/test_lc_dispatch_share_slots.py) |
+| 785 | [同一份需求消息分两个月兑现，能改善期现定价吗](785_lc_dispatch_split_demand.md) | [程序](../scripts/lc_evidence/dispatch_split_demand.py) · [结果](validation/lc_evidence_dispatch_split_demand_20261229.json) |
+| 786 | [2025 年 8 月，辉石线需要增加多少生产时间](786_lc_dispatch_spodumene_scope.md) | [程序](../scripts/lc_evidence/dispatch_spodumene_scope.py) · [结果](validation/lc_evidence_dispatch_spodumene_scope_20261229.json) · [测试](../tests/test_lc_dispatch_spodumene_scope.py) |
+| 787 | [正极库存减少能约束多少实际领用](787_lc_dispatch_buyer_scope.md) | [程序](../scripts/lc_evidence/dispatch_buyer_scope.py) · [结果](validation/lc_evidence_dispatch_buyer_scope_20261229.json) · [测试](../tests/test_lc_dispatch_buyer_scope.py) |
+| 788 | [固定未来现货路径，改变金融估值能解释多少基差](788_lc_dispatch_kernel_bound.md) | [结果](validation/lc_evidence_dispatch_kernel_bound_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
