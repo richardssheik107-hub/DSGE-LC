@@ -1,0 +1,17 @@
+{
+  "sha256": {
+    "routes.csv": "4edab8cfcf3efa78adf10f6cef0e34eeb48ac033e3292ff00eb17fd8379a8473",
+    "single_th0828.csv": "2d7961a463630bebf5aa93dc05ed040b5cdc6c2ddc1c40f94cb3520572fe07a0",
+    "summary.json": "bf78651fd33e308cbd95d7d14e2e3f3aaa11a41bfc2402eded47800c700dce82"
+  },
+  "scope": "Reused industry history, not OOS. Main single th0828 report 2024-03..2026-07 (29 levels), first 19 to #322 cutoff, later 10 plus September base. Full 43 levels beginning January 2023 as historical contrast with known edition breaks, and both sides of unsupported 2023-09→10 split (9 and 34). Do not pool. Three published routes separately, no recycling ratio. Calendar month versus daily scale. Primary nearest rounding ±0.5 t and ±0.5 pp; sensitivity ±5 t, same rates. Point columns only for reference.",
+  "proxy": "Condition on published rates having the same numerator as reported route tonnes. Treat B=Q/U or Q/(days*U) only as conditional implied denominator, not measured investment or line time. Test if log(B_it) has form log(k_t)+log(c_i), with free positive route constants, much looser than imposing D shares. Errors are minimal added symmetric log points on each ratio after rounding; no gate change.",
+  "id": 833,
+  "after": [
+    832
+  ],
+  "objective": "Conditional on the #832 measurement assumption. How far can nonnegative starts explain the measured denominator paths without new rate assumptions? This is an outer set, not investment optimality.",
+  "dynamics": "M,B1,B2,Z1,Z2 nonnegative, next=(rho*(M+Z2),B2,J,B1,rho Z1), K=M+.45 Z1+.8 Z2, J>=0 and rho=.97. Unknown initial stocks including all pending, no terminal closure. New starts available only at t+3. No retirement beyond given depreciation. Per-window unknown positive conversion constants c_i, normalize first. No causal or common scale identification. Alternative independent stocks for each route subject to same transitions. Contrast with #832 floor and free.",
+  "method": "Let u>=0 be initial stocks and cohorts and K=G u. Solve LP feasibility exp(−e)*lambda_i*B_it^lo<=K_t<=exp(e)*lambda_i*B_it^hi with lambda_1=1. Find minimal symmetric log radius e by bisection or equivalent. Require explicit primal and separating dual bounds, scale checks, tolerance <=1e-8 for feasibility residuals. Report verified log-radius bracket with gap <=1e-6, retain numerical failures unresolved, no tiny threshold claim from rounded value. Classification at zero requires actual witness or strict separating certificate.",
+  "scope_extra": "Use 29/19/11 single report, 43 and split 9/34. Both month and natural day, primary and wide as #832. No deletions or central estimate needed at this step. Validate against lower bounds on every instance. Graph test is not a new score. Reuse same solver separately on #508 direct intervals if pre-registered."
+}

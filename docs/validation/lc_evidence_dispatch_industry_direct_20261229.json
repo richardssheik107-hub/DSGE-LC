@@ -1,0 +1,566 @@
+{
+  "id": 834,
+  "code": "8580a10312098a5ddc35e47637e78f0da753e11c5469ca4482885b45c4a30bee",
+  "private": "c07a1cffbb1ad9c767789cc717b0d15b5131ab9a998d2613f813fd97a72ca76b",
+  "source": {
+    "id": 834,
+    "sha256_lf": {
+      "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+      "references/lc_evidence_dispatch_industry_direct_20261229.json": "9f297f14db085db9b324cc90489727e442eb3b360a96ce919bd260467d1223ff",
+      "references/lc_evidence_sc_denominator_20261225.json": "2c3b86f9a8e694fac8d23a1a002ce2727a9f774d69dd5d73f3c4f5dc538957e1",
+      "docs/validation/lc_evidence_delivery_capacity_20261226.json": "827f57ac3e16a32bfd872a590f39f3b742442e08e098b558eb1866c2a96ecdfe",
+      "references/lc_evidence_delivery_capacity_20261226.json": "a1760978696cfdbad9298adc330341163a9e523c3865e3203e4e5dd9970eb22a",
+      "docs/validation/lc_evidence_sc_denominator_20261225.json": "97b12e5f7132c1544d851e4bcc8a045882c22eb949a45bf42fdb29cc697869ef",
+      "docs/validation/lc_evidence_emp_routes_20261225.json": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+      "scripts/lc_evidence/delivery_capacity.py": "aafa0f36fa585b25871a262ffb5d83b93f57159a7befb1630290205c686f427a",
+      "scripts/lc_evidence/dispatch_industry_direct.py": "642e7d207098d5a056d0b7181a563c4d5c91b9eda097dd42b246bc5c4e195bb9"
+    },
+    "stack_sha256": "81dabb62109a8b50caa21e9ba08f3ac95c402b5ab50e36eace2eac31830443b0",
+    "source_sha256": "2c433b497e2e9d53b1a84660b131dea883c40ecff43de7d721a5a91c7239f9c3",
+    "source_issue": "2025-07-10",
+    "panels": {
+      "full25": {
+        "shared_axis": {
+          "levels": 25,
+          "fixed_relative_capacity": false,
+          "adjacent": {
+            "rise": 2,
+            "fall": 0,
+            "undetermined": 22
+          },
+          "pairwise_disjoint": 206,
+          "leave_one_rejects_fixed": 25
+        },
+        "rectangle": {
+          "levels": 25,
+          "fixed_relative_capacity": false,
+          "adjacent": {
+            "rise": 1,
+            "fall": 0,
+            "undetermined": 23
+          },
+          "pairwise_disjoint": 195,
+          "leave_one_rejects_fixed": 25
+        }
+      },
+      "main21": {
+        "shared_axis": {
+          "levels": 21,
+          "fixed_relative_capacity": false,
+          "adjacent": {
+            "rise": 2,
+            "fall": 0,
+            "undetermined": 18
+          },
+          "pairwise_disjoint": 152,
+          "leave_one_rejects_fixed": 21
+        },
+        "rectangle": {
+          "levels": 21,
+          "fixed_relative_capacity": false,
+          "adjacent": {
+            "rise": 1,
+            "fall": 0,
+            "undetermined": 19
+          },
+          "pairwise_disjoint": 144,
+          "leave_one_rejects_fixed": 21
+        }
+      }
+    }
+  },
+  "spans": {
+    "full25": {
+      "month": {
+        "cycle": {
+          "free": {
+            "e": 0.16883782501794675,
+            "passes": false,
+            "error": 0.0,
+            "delete_min": 0.15930172113853258,
+            "delete_max": 0.16883782501794675,
+            "deleted_passes": 0,
+            "cycle": [
+              [
+                "sc",
+                "mica",
+                "2025-04",
+                "2025-04"
+              ],
+              [
+                "mica",
+                "sc",
+                "2023-12",
+                "2023-12"
+              ]
+            ]
+          },
+          "surviving": {
+            "e": 0.16883782501794675,
+            "passes": false,
+            "error": 0.0,
+            "delete_min": 0.15930172113853258,
+            "delete_max": 0.16883782501794675,
+            "deleted_passes": 0,
+            "cycle": [
+              [
+                "sc",
+                "mica",
+                "2025-04",
+                "2025-04"
+              ],
+              [
+                "mica",
+                "sc",
+                "2023-12",
+                "2023-12"
+              ]
+            ]
+          },
+          "sc": {
+            "e": 0.0,
+            "passes": true,
+            "error": 0.0,
+            "delete_min": 0.0,
+            "delete_max": 0.0,
+            "deleted_passes": 25,
+            "cycle": []
+          },
+          "mica": {
+            "e": 0.0,
+            "passes": true,
+            "error": 4.0939474033052647e-16,
+            "delete_min": 0.0,
+            "delete_max": 0.0,
+            "deleted_passes": 25,
+            "cycle": []
+          }
+        },
+        "cohorts": {
+          "common": {
+            "ok": true,
+            "months": 25,
+            "routes": 2,
+            "variables": 28,
+            "inequalities": 100,
+            "lp_calls": 25,
+            "zero_feasible": false,
+            "lower": 0.16883771494593902,
+            "upper": 0.16883786958939506,
+            "gap": 1.5464345604065954e-07,
+            "dual": 0.0,
+            "separation": 1.253250307527588e-07,
+            "primal": 9.992007221626409e-16,
+            "recursion": 2.220446049250313e-16,
+            "floor": 0.16883782501794675,
+            "uncertified_attempts": 0
+          },
+          "sc": {
+            "ok": true,
+            "months": 25,
+            "routes": 1,
+            "variables": 27,
+            "inequalities": 50,
+            "lp_calls": 1,
+            "zero_feasible": true,
+            "lower": 0.0,
+            "upper": 0.0,
+            "gap": 0.0,
+            "dual": 0.0,
+            "separation": null,
+            "primal": 6.661338147750939e-16,
+            "recursion": 6.661338147750939e-16,
+            "floor": 0.0,
+            "uncertified_attempts": 0
+          },
+          "mica": {
+            "ok": true,
+            "months": 25,
+            "routes": 1,
+            "variables": 27,
+            "inequalities": 50,
+            "lp_calls": 1,
+            "zero_feasible": true,
+            "lower": 0.0,
+            "upper": 0.0,
+            "gap": 0.0,
+            "dual": 0.0,
+            "separation": null,
+            "primal": 4.440892098500626e-16,
+            "recursion": 2.220446049250313e-16,
+            "floor": 0.0,
+            "uncertified_attempts": 0
+          }
+        }
+      },
+      "day": {
+        "cycle": {
+          "free": {
+            "e": 0.16883782501794697,
+            "passes": false,
+            "error": 0.0,
+            "delete_min": 0.15930172113853258,
+            "delete_max": 0.16883782501794697,
+            "deleted_passes": 0,
+            "cycle": [
+              [
+                "sc",
+                "mica",
+                "2025-04",
+                "2025-04"
+              ],
+              [
+                "mica",
+                "sc",
+                "2023-12",
+                "2023-12"
+              ]
+            ]
+          },
+          "surviving": {
+            "e": 0.1789463410219888,
+            "passes": false,
+            "error": 4.0939474033052647e-16,
+            "delete_min": 0.16883782501794697,
+            "delete_max": 0.1789463410219888,
+            "deleted_passes": 0,
+            "cycle": [
+              [
+                "sc",
+                "mica",
+                "2025-02",
+                "2025-03"
+              ],
+              [
+                "mica",
+                "sc",
+                "2023-12",
+                "2023-12"
+              ]
+            ]
+          },
+          "sc": {
+            "e": 0.0,
+            "passes": true,
+            "error": 4.0939474033052647e-16,
+            "delete_min": 0.0,
+            "delete_max": 0.0,
+            "deleted_passes": 25,
+            "cycle": []
+          },
+          "mica": {
+            "e": 0.0,
+            "passes": true,
+            "error": 4.0939474033052647e-16,
+            "delete_min": 0.0,
+            "delete_max": 0.0,
+            "deleted_passes": 25,
+            "cycle": []
+          }
+        },
+        "cohorts": {
+          "common": {
+            "ok": true,
+            "months": 25,
+            "routes": 2,
+            "variables": 28,
+            "inequalities": 100,
+            "lp_calls": 25,
+            "zero_feasible": false,
+            "lower": 0.17916325850612097,
+            "upper": 0.179163413149577,
+            "gap": 1.5464345604065954e-07,
+            "dual": 0.0,
+            "separation": 1.2965340591868774e-07,
+            "primal": 4.718447854656915e-16,
+            "recursion": 4.440892098500626e-16,
+            "floor": 0.1789463410219888,
+            "uncertified_attempts": 0
+          },
+          "sc": {
+            "ok": true,
+            "months": 25,
+            "routes": 1,
+            "variables": 27,
+            "inequalities": 50,
+            "lp_calls": 25,
+            "zero_feasible": false,
+            "lower": 0.010574210237503667,
+            "upper": 0.010574364880959712,
+            "gap": 1.5464345604586371e-07,
+            "dual": 0.0,
+            "separation": 2.0465675590476578e-07,
+            "primal": 1.2836953722228372e-15,
+            "recursion": 2.220446049250313e-16,
+            "floor": 0.0,
+            "uncertified_attempts": 0
+          },
+          "mica": {
+            "ok": true,
+            "months": 25,
+            "routes": 1,
+            "variables": 27,
+            "inequalities": 50,
+            "lp_calls": 1,
+            "zero_feasible": true,
+            "lower": 0.0,
+            "upper": 0.0,
+            "gap": 0.0,
+            "dual": 0.0,
+            "separation": null,
+            "primal": 2.220446049250313e-15,
+            "recursion": 4.440892098500626e-16,
+            "floor": 0.0,
+            "uncertified_attempts": 0
+          }
+        }
+      }
+    },
+    "main21": {
+      "month": {
+        "cycle": {
+          "free": {
+            "e": 0.16883782501794675,
+            "passes": false,
+            "error": 0.0,
+            "delete_min": 0.15263119550869497,
+            "delete_max": 0.16883782501794675,
+            "deleted_passes": 0,
+            "cycle": [
+              [
+                "sc",
+                "mica",
+                "2025-04",
+                "2025-04"
+              ],
+              [
+                "mica",
+                "sc",
+                "2023-12",
+                "2023-12"
+              ]
+            ]
+          },
+          "surviving": {
+            "e": 0.16883782501794675,
+            "passes": false,
+            "error": 0.0,
+            "delete_min": 0.15263119550869497,
+            "delete_max": 0.16883782501794675,
+            "deleted_passes": 0,
+            "cycle": [
+              [
+                "sc",
+                "mica",
+                "2025-04",
+                "2025-04"
+              ],
+              [
+                "mica",
+                "sc",
+                "2023-12",
+                "2023-12"
+              ]
+            ]
+          },
+          "sc": {
+            "e": 0.0,
+            "passes": true,
+            "error": 0.0,
+            "delete_min": 0.0,
+            "delete_max": 0.0,
+            "deleted_passes": 21,
+            "cycle": []
+          },
+          "mica": {
+            "e": 0.0,
+            "passes": true,
+            "error": 4.0939474033052647e-16,
+            "delete_min": 0.0,
+            "delete_max": 0.0,
+            "deleted_passes": 21,
+            "cycle": []
+          }
+        },
+        "cohorts": {
+          "common": {
+            "ok": true,
+            "months": 21,
+            "routes": 2,
+            "variables": 24,
+            "inequalities": 84,
+            "lp_calls": 24,
+            "zero_feasible": false,
+            "lower": 0.16883761766610608,
+            "upper": 0.1688378440728443,
+            "gap": 2.2640673821849866e-07,
+            "dual": 2.220446049250313e-16,
+            "separation": 1.8837540555771032e-07,
+            "primal": 3.0531133177191805e-16,
+            "recursion": 2.220446049250313e-16,
+            "floor": 0.16883782501794675,
+            "uncertified_attempts": 0
+          },
+          "sc": {
+            "ok": true,
+            "months": 21,
+            "routes": 1,
+            "variables": 23,
+            "inequalities": 42,
+            "lp_calls": 1,
+            "zero_feasible": true,
+            "lower": 0.0,
+            "upper": 0.0,
+            "gap": 0.0,
+            "dual": 0.0,
+            "separation": null,
+            "primal": 4.440892098500626e-16,
+            "recursion": 4.440892098500626e-16,
+            "floor": 0.0,
+            "uncertified_attempts": 0
+          },
+          "mica": {
+            "ok": true,
+            "months": 21,
+            "routes": 1,
+            "variables": 23,
+            "inequalities": 42,
+            "lp_calls": 1,
+            "zero_feasible": true,
+            "lower": 0.0,
+            "upper": 0.0,
+            "gap": 0.0,
+            "dual": 0.0,
+            "separation": null,
+            "primal": 4.440892098500626e-16,
+            "recursion": 4.440892098500626e-16,
+            "floor": 0.0,
+            "uncertified_attempts": 0
+          }
+        }
+      },
+      "day": {
+        "cycle": {
+          "free": {
+            "e": 0.16883782501794697,
+            "passes": false,
+            "error": 0.0,
+            "delete_min": 0.15263119550869475,
+            "delete_max": 0.16883782501794697,
+            "deleted_passes": 0,
+            "cycle": [
+              [
+                "sc",
+                "mica",
+                "2025-04",
+                "2025-04"
+              ],
+              [
+                "mica",
+                "sc",
+                "2023-12",
+                "2023-12"
+              ]
+            ]
+          },
+          "surviving": {
+            "e": 0.1789463410219888,
+            "passes": false,
+            "error": 4.0939474033052647e-16,
+            "delete_min": 0.16273971151273658,
+            "delete_max": 0.1789463410219888,
+            "deleted_passes": 0,
+            "cycle": [
+              [
+                "sc",
+                "mica",
+                "2025-02",
+                "2025-03"
+              ],
+              [
+                "mica",
+                "sc",
+                "2023-12",
+                "2023-12"
+              ]
+            ]
+          },
+          "sc": {
+            "e": 0.0,
+            "passes": true,
+            "error": 4.0939474033052647e-16,
+            "delete_min": 0.0,
+            "delete_max": 0.0,
+            "deleted_passes": 21,
+            "cycle": []
+          },
+          "mica": {
+            "e": 0.0,
+            "passes": true,
+            "error": 4.0939474033052647e-16,
+            "delete_min": 0.0,
+            "delete_max": 0.0,
+            "deleted_passes": 21,
+            "cycle": []
+          }
+        },
+        "cohorts": {
+          "common": {
+            "ok": true,
+            "months": 21,
+            "routes": 2,
+            "variables": 24,
+            "inequalities": 84,
+            "lp_calls": 24,
+            "zero_feasible": false,
+            "lower": 0.1791631937701335,
+            "upper": 0.1791634279945747,
+            "gap": 2.3422444117571217e-07,
+            "dual": 2.220446049250313e-16,
+            "separation": 1.664738158500941e-07,
+            "primal": 4.440892098500626e-16,
+            "recursion": 2.220446049250313e-16,
+            "floor": 0.1789463410219888,
+            "uncertified_attempts": 0
+          },
+          "sc": {
+            "ok": true,
+            "months": 21,
+            "routes": 1,
+            "variables": 23,
+            "inequalities": 42,
+            "lp_calls": 24,
+            "zero_feasible": false,
+            "lower": 0.010574296621411163,
+            "upper": 0.010574530845852342,
+            "gap": 2.3422444117918162e-07,
+            "dual": 0.0,
+            "separation": 4.657898275300666e-08,
+            "primal": 3.3306690738754696e-16,
+            "recursion": 3.3306690738754696e-16,
+            "floor": 0.0,
+            "uncertified_attempts": 0
+          },
+          "mica": {
+            "ok": true,
+            "months": 21,
+            "routes": 1,
+            "variables": 23,
+            "inequalities": 42,
+            "lp_calls": 1,
+            "zero_feasible": true,
+            "lower": 0.0,
+            "upper": 0.0,
+            "gap": 0.0,
+            "dual": 0.0,
+            "separation": null,
+            "primal": 6.661338147750937e-16,
+            "recursion": 4.440892098500626e-16,
+            "floor": 0.0,
+            "uncertified_attempts": 0
+          }
+        }
+      }
+    }
+  }
+}

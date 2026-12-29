@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 750 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 755 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–829 | [历史约束和市场联合核验](#section-576) | 121 |
+| 576–834 | [历史约束和市场联合核验](#section-576) | 126 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–829　历史约束和市场联合核验
+### 576–834　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1342,6 +1342,11 @@
 | 827 | [日历控制能解释多少留段误差](827_lc_dispatch_industry_projection.md) | [程序](../scripts/lc_evidence/dispatch_industry_projection.py) · [结果](validation/lc_evidence_dispatch_industry_projection_20261229.json) |
 | 828 | [同一对合约到了下个月，原持仓能否支持它们的定价](828_lc_dispatch_industry_third.md) | [程序](../scripts/lc_evidence/dispatch_industry_third.py) · [结果](validation/lc_evidence_dispatch_industry_third_20261229.json) |
 | 829 | [固定两份合约后，模型能解释下个月的价差重估吗](829_lc_dispatch_industry_reprice.md) | [程序](../scripts/lc_evidence/dispatch_industry_reprice.py) · [结果](validation/lc_evidence_dispatch_industry_reprice_20261229.json) |
+| 830 | [延伸十四个月，逐项检查能否进入原来的检验](830_lc_dispatch_industry_supplement.md) | [结果](validation/lc_evidence_dispatch_industry_supplement_20261229.json) |
+| 831 | [铁锂产量与实际价格同涨时，装车结构一定同步吗](831_lc_dispatch_industry_route_demand.md) | [结果](validation/lc_evidence_dispatch_industry_route_demand_20261229.json) |
+| 832 | [一个共同规模能否解释三工艺的调查分母](832_lc_dispatch_industry_scale.md) | [结果](validation/lc_evidence_dispatch_industry_scale_20261229.json) |
+| 833 | [加入在建和爬坡队列后，哪些产能路径仍可行](833_lc_dispatch_industry_cohorts.md) | [结果](validation/lc_evidence_dispatch_industry_cohorts_20261229.json) |
+| 834 | [从统计图直接读取两条产能层，复核建设路径](834_lc_dispatch_industry_direct.md) | [结果](validation/lc_evidence_dispatch_industry_direct_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

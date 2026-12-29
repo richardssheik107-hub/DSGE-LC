@@ -1,0 +1,16 @@
+{
+  "id": 832,
+  "after": [
+    821,
+    830
+  ],
+  "sha256": {
+    "routes.csv": "4edab8cfcf3efa78adf10f6cef0e34eeb48ac033e3292ff00eb17fd8379a8473",
+    "single_th0828.csv": "2d7961a463630bebf5aa93dc05ed040b5cdc6c2ddc1c40f94cb3520572fe07a0",
+    "summary.json": "bf78651fd33e308cbd95d7d14e2e3f3aaa11a41bfc2402eded47800c700dce82"
+  },
+  "scope": "Reused industry history, not OOS. Main single th0828 report 2024-03..2026-07 (29 levels), first 19 to #322 cutoff, later 10 plus September base. Full 43 levels beginning January 2023 as historical contrast with known edition breaks, and both sides of unsupported 2023-09→10 split (9 and 34). Do not pool. Three published routes separately, no recycling ratio. Calendar month versus daily scale. Primary nearest rounding ±0.5 t and ±0.5 pp; sensitivity ±5 t, same rates. Point columns only for reference.",
+  "proxy": "Condition on published rates having the same numerator as reported route tonnes. Treat B=Q/U or Q/(days*U) only as conditional implied denominator, not measured investment or line time. Test if log(B_it) has form log(k_t)+log(c_i), with free positive route constants, much looser than imposing D shares. Errors are minimal added symmetric log points on each ratio after rounding; no gate change.",
+  "criterion": "First allow arbitrary monthly common k_t. Then require only k_t>=rho*k_(t−1), rho=1−depreciation from D, necessary under nonnegative construction and ordered ramp weights. Report independent per-route lower bounds under this decline floor. Also remove each original level in turn holding elapsed time, never compress months. Necessary lower bound only; only if minimum <=1e−8 record rounding-compatible. Machine-check cycles and feasible witnesses within 1e−8. Retain all issuers, spans and dates; no change to model.",
+  "formula": "Let L_it,U_it be lower/upper log(B_it). For every s<=t allowed by the test (free: s=t), c_i−c_j in log terms >=L_is−U_jt+(t−s)log(rho)−2e. Directed cycles including self loops identify minimal e. Check witnesses in original inequalities. These are measurement hypotheses, not all implications of D, whose line use is endogenous."
+}
