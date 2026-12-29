@@ -1,0 +1,7 @@
+{
+  "id": 883,
+  "aim": "Did the realized third spot price itself fall outside #878 support? Distinguish same-code repricing before maturity and imperfect terminal definition. Retrospective only.",
+  "population": "All 20 #878 starts. #854 supplies terminal same-source spot, CPI, reconstructed VWAP by archived quality. Report 17 full dynamic #850 triples separately. Preserve April exclusion, delayed March and missing last observation.",
+  "method": "P3/P0 using D first opening and eight third prices at each realization. Sum 3 original spot sign and 0.01 bands. Separately P3/P2 using D own P2 and third spot change only. Label VWAP separately with magnitude-only 0.01 band on the third change. Check overlap with #878 close and settlement, per-window minimal gaps, stress 2025-12 and control 2025-10; A/B. No new solve or reinterpretation as official delivery.",
+  "decision": "If actual third spot misses every cumulative support in the stress window, weights alone leave a physical price discrepancy. If the final change fits but the level does not, distinguish earlier accumulated price moves."
+}

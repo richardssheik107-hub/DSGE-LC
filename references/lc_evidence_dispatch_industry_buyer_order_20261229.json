@@ -1,0 +1,7 @@
+{
+  "id": 886,
+  "scope": "Final test of the #885 alternative of allowing endogenous buyer pricing. Keep the same physical decisions, worker and inherited bonds, first two spot quotations and contract schedule at #801 points. Third spot, flows and downstream continuation kernel remain fixed; no new decision paths. All sets are retrospective upper bounds.",
+  "question": "After allowing a new first-to-second buyer SDF consistent with the first debt FOC, can the original first procurement quantity still be optimal, and first near valuation have its original direction? Check both the borrowing regime and interior, with no exclusion from a failed numerical optimizer.",
+  "method": "Recover unnormalized mass and consumption caps from worker price, E33.D, original possible next-bond interval and E38. Relax c1 downward, all later consumption upward. Require summed buyer mass at most q+tol, at the borrowing floor allow equality; above the binding region require equality to tolerance. Enforce lower bounds per child on mass using CRRA at capped consumption. Use the same mass in the reduced E05/E20 and price direction (unchanged non-short-bound direction). Allow full error on old and new second shadow. Keep both quotes and the same #878 sets, report uncertainty. A pass cannot certify household or equilibrium.",
+  "budget": "One analytical pair of mass feasibility screens per point, dual checks, preserve all failures, no new scans, structural solve or tuning. Stop screening #801 after this unless an independent boundary can overturn the selection."
+}

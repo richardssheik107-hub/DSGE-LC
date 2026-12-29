@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 803 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 807 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–882 | [历史约束和市场联合核验](#section-576) | 174 |
+| 576–886 | [历史约束和市场联合核验](#section-576) | 178 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–882　历史约束和市场联合核验
+### 576–886　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1395,6 +1395,10 @@
 | 880 | [联调父子决策后，偏差在哪一层最大](880_lc_dispatch_industry_parent_remainder.md) | [程序](../scripts/lc_evidence/dispatch_industry_parent_remainder.py) · [结果](validation/lc_evidence_dispatch_industry_parent_remainder_20261229.json) · [测试](../tests/test_lc_dispatch_industry_parent_remainder.py) |
 | 881 | [要有多少个库存水平偏离，才可能解释波动缺口](881_lc_dispatch_industry_stock_scale.md) | [结果](validation/lc_evidence_dispatch_industry_stock_scale_20261229.json) |
 | 882 | [只让高库存第 3 支后继响应继承状态](882_lc_dispatch_industry_child_transport.md) | [程序](../scripts/lc_evidence/dispatch_industry_child_transport.py) · [结果](validation/lc_evidence_dispatch_industry_child_transport_20261229.json) · [测试](../tests/test_lc_dispatch_industry_child_transport.py) |
+| 883 | [次月期货重估与第三个月实际现货](883_lc_dispatch_industry_external_terminal.md) | [结果](validation/lc_evidence_dispatch_industry_payoff_span_20261229.json) |
+| 884 | [厂商愿意留货时，工人和厂商能否接受同一债价](884_lc_dispatch_industry_joint_debt.md) | [结果](validation/lc_evidence_dispatch_industry_joint_debt_20261229.json) |
+| 885 | [按原来的消费比例，下游还有没有钱接货](885_lc_dispatch_industry_receipt_cash.md) | [结果](validation/lc_evidence_dispatch_industry_receipt_cash_20261229.json) |
+| 886 | [放开买方的贴现核后，原采购量还能保留吗](886_lc_dispatch_industry_buyer_order.md) | [程序](../scripts/lc_evidence/dispatch_model.py) · [结果](validation/lc_evidence_dispatch_industry_buyer_order_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
