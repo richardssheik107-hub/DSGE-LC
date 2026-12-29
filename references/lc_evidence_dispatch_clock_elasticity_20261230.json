@@ -1,0 +1,20 @@
+{
+  "id": 932,
+  "upstream": [925, 926, 927, 931],
+  "private_design": "Formal replay of the already run elasticity falsification and exact receipt checks, with registered conditional share floors added before recomputing #932.",
+  "calendar": "Original 20 adjacent D windows, 13,824 continuous addresses. Early 7, late 13. Strict date subsample 10, early 1 and late 9. All constructive comparisons retain a common coefficient vector across the retained windows. Native addresses can differ by window.",
+  "technology": "Fixed phi=.15, positive s,c,n with s+c+n=.85, and final-good epsilon in (0,1.5]. At epsilon=1 use the closed limit only for rejection. In coordinates (e,a,b)=(epsilon-1,e*s,e*c), D=1+phi*e+a+b. Conditional absolute marginal-price elasticity is D/(D-a); the weak bound 16a<=D is the original elasticity ceiling.",
+  "anchors": ["use_fixed", "use_hold", "production_outer_hold"],
+  "numerical": "Reuse original real-price log band .01 and half-ton rounding. Use EPS=1e-10 for pruning and verification. Whole-window feasibility may use one original paired path per window; no market least squares, parameter estimate, new equilibrium or unit selection. Maximum 8192 simplexes, depth 42. An unresolved search is not a rejection.",
+  "certificate": "For positive e use the exact monotonic receipt interval or the registered production-display outer interval. For negative e and fixed receipts use exact monotonic endpoints. For flexible pickup couple L and f=U-L, use concave sections separated by the marginal receiving-price kink, evaluate minima at their boundaries and maxima at actual endpoints or stationary points. Verify the algebraic optimum with an independent derivative bracket. Recheck every exclusion with that independent oracle and verify a same-coefficient interior witness by both endpoint algorithms.",
+  "share_floors": [0.28, 0.2864],
+  "share_scope": "0.28 is a conservative sensitivity. Apply 0.2864 only after common raw #931 same-day gross LFP quotes and archived D spot-use shares corroborate a weakly higher bound. This extra inequality is conditional on that product, gross revenue, and original quantity-mix mapping. No spot/contract/cash share is imposed as a statistical prior.",
+  "private_receipt_931": "fb89db4b2eab3edbf2764a25a0131441fcc0dafde57923da02148c0df881b499",
+  "screening_receipts": {
+    "registration": "9babb7ee3546d8665161a87b2da665f86a5532b4ca0a412876e0ce2f8846e94d",
+    "first": "001c01109bdd8b3a31da0f2e09f0e756a2130994d114db6982ab4f9e531854fc",
+    "second": "0911ca9971b08f76ca8496eba562823864cf78246679cabd75487ee94db0e7f1",
+    "exact": "230517ec461a309944df176dedce37c7cebcb217b4e978878a230b85646c946e"
+  },
+  "release": "Two independent original input editions and secondary algorithm checks. Public aggregates and receipts only. Baseline private screening may be read by digest for provenance. Neither licensed rows nor path addresses are published."
+}

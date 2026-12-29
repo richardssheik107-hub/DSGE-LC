@@ -1,0 +1,53 @@
+{
+  "id": 933,
+  "after": [
+    738,
+    741,
+    787,
+    837,
+    901,
+    925,
+    926,
+    927,
+    928,
+    930
+  ],
+  "prior": {
+    "receipt": "0ddd6d308e7eab426086ac4eef930cbd18d17be9e66939c109760fd433f7d5bc",
+    "plan": "946b72b73045ee81649d1130472f7f84a19aefa84cc30646d05b1d23d4371367",
+    "evidence": "8094d8f7770b50cf236b07c3d94b8d96cfc79759e966bebcba380d45789cee9e",
+    "comparison": "348cfdbd10d1500c9aff90339bcefd5676e981cbf16710bc88e23efdd7b0f31d"
+  },
+  "scope": "Retrospective replay of an earlier privately registered population check. The September-October counterexample and its directional tonnage gaps were seen before this extension. No equilibrium, path selection, use coefficient estimation or changes to #930.",
+  "windows": 10,
+  "radii": [
+    0.5,
+    2
+  ],
+  "retention": [
+    0.99,
+    1
+  ],
+  "editions": [
+    "A",
+    "B"
+  ],
+  "cases": [
+    "two",
+    "cathode",
+    "fixed",
+    "free"
+  ],
+  "design": "Both dates pass #901. Use a single original print covering the three inventory endpoints, using #930 priority. J is the whole assumed buyer group, not a cap. First require net receipts equal use; next allow their difference to be k times reported national use with a common arbitrary signed k per pair. Reuse the conservative monthwise interval screen with separate middle stock choices for k. Require three-endpoint compatibility for equal flows. Recheck historical inventory and commercial files only in private.",
+  "extension": {
+    "registered": "Before computing new share-movement and summed-transfer bounds, after viewing the previous counterexample. This fixed pair is a selected case, not a holdout.",
+    "dates": [
+      "2025-08",
+      "2025-09",
+      "2025-10"
+    ],
+    "edition": "F302",
+    "quantity": "For equal flows and for arbitrary signed k, lower-bound the minimum maximum absolute change in consecutive endpoint fractions of Other when there are no extra transfers. Also lower-bound the minimum sum of the two absolute signed unobserved net transfers if the fraction is constant. Changes and transfers are alternatives, not additive estimates.",
+    "method": "Use the positive lower September flow and negative upper October flow at fixed attribution. Give each adjacent fraction its own movement allowance. Eliminate k with the positive printed monthly use amounts. Take conservative extrema over all quantity and stock print intervals, with survival separately in [0.99,1]. Verify attainability via rational witnesses or report only the proven lower bound. Independently check denominator corners. Publish floors at whole tonnes and basis points of Other only, no raw monthly observations or private paths."
+  }
+}

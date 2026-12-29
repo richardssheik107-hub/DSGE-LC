@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 849 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 855 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–928 | [历史约束和市场联合核验](#section-576) | 220 |
+| 576–934 | [历史约束和市场联合核验](#section-576) | 226 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–928　历史约束和市场联合核验
+### 576–934　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1441,6 +1441,12 @@
 | 926 | [从原 D 的需求、工资与产品量复核两月恒等式](926_lc_dispatch_recipe_identity.md) | [程序](../scripts/lc_evidence/dispatch_recipe_identity.py) · [结果](validation/lc_evidence_dispatch_recipe_absorption_20261230.json) · [测试](../tests/test_lc_dispatch_recipe_identity.py) |
 | 927 | [换算单位为什么可以让每一窗都有解，却不能同时解释这些月](927_lc_dispatch_recipe_numeraire.md) | [程序](../scripts/lc_evidence/dispatch_recipe_numeraire.py) · [结果](validation/lc_evidence_dispatch_recipe_numeraire_20261230.json) |
 | 928 | [用较长产业序列复核原 D 的创新量级](928_lc_dispatch_recipe_scale.md) | [程序](../scripts/lc_evidence/dispatch_recipe_scale.py) · [结果](validation/lc_evidence_dispatch_recipe_scale_20261230.json) |
+| 929 | [机动货到厂后等一个月再用，能否改善量、库和同码重估](929_lc_dispatch_clock_screen.md) | [程序](../scripts/lc_evidence/dispatch_clock_model.py) · [结果](validation/lc_evidence_dispatch_clock_screen_20261230.json) |
+| 930 | [到厂后须等到下月领用的比例有多大](930_lc_dispatch_clock_coverage.md) | [程序](../scripts/lc_evidence/dispatch_clock_coverage.py) · [结果](validation/lc_evidence_dispatch_clock_coverage_20261230.json) |
+| 931 | [铁锂成品毛值与机动采购份额的相容性](931_lc_dispatch_clock_share.md) | [程序](../scripts/lc_evidence/dispatch_clock_share.py) · [结果](validation/lc_evidence_dispatch_clock_share_20261230.json) · [测试](../tests/test_lc_dispatch_clock_share.py) |
+| 932 | [同一个当期耗用弹性能否同时解释早段和后段](932_lc_dispatch_clock_elasticity.md) | [程序](../scripts/lc_evidence/dispatch_clock_elasticity.py) · [结果](validation/lc_evidence_dispatch_clock_elasticity_20261230.json) |
+| 933 | [同一组买方能否把全国耗用同时当作收货和投入](933_lc_dispatch_clock_scope.md) | [程序](../scripts/lc_evidence/dispatch_clock_scope.py) · [结果](validation/lc_evidence_dispatch_clock_scope_20261230.json) · [测试](../tests/test_lc_dispatch_clock_scope.py) |
+| 934 | [同一个七月报价能否解释前后两次变化](934_lc_dispatch_clock_prices.md) | [程序](../scripts/lc_evidence/dispatch_clock_prices.py) · [结果](validation/lc_evidence_dispatch_clock_prices_20261230.json) · [测试](../tests/test_lc_dispatch_clock_prices.py) |
 
 [返回分主题目录](#分主题目录)
 

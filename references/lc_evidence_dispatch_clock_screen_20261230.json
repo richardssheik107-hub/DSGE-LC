@@ -1,0 +1,48 @@
+{
+  "id": 929,
+  "prior": [
+    772,
+    773,
+    815,
+    875,
+    918,
+    919,
+    920,
+    925,
+    927
+  ],
+  "cases": [
+    "2026-01",
+    "2025-10"
+  ],
+  "labels": [
+    "close",
+    "settle"
+  ],
+  "pairs": 8,
+  "arms": [
+    "empty",
+    "stationary_entry"
+  ],
+  "band": 0.01,
+  "eps": 1e-8,
+  "step": [
+    0.001,
+    0.0005
+  ],
+  "hours": 1.5,
+  "rate": [
+    0,
+    1
+  ],
+  "dynamic": 4,
+  "controls": 33,
+  "states": 29,
+  "design": [
+    "Screen of one new mechanism. Fixed share of market-purchased material cannot be used until next month and must then be used net of loss. Storage and payment counted once. Contract receipts stay as in D. This is a compulsory one-period delay, not voluntary storage. Test the weaker new-technology-only version before changing rights or adding persistence. Four dynamic levels. No new lag at the last static node. Preserve originals, holders, history, closings, shocks, observation and numerical gates.",
+    "29 states include J and an exogenous stage counter. 33rd control is log(u/pi). At h=0 use exact old decisions and stage labels. Primary new rule starts at the opening with zero J, terminal payout in material rather than free money. Opposite entry convention starts with h*f_star, a sensitivity which does not fund the inherited stock or replace history. Keep both separate at every date.",
+    "Use the #875 opening and all directions on the same dates, 8 paired addresses each. Verify all node-equations raw and scaled, independent checks at reversion. At h=0 one analytic full-equilibrium tangent for both initial conditions: complex step and one-sided finite differences (.001,.0005) of fixed-state and output directions. Keep unconstrained derivative switch evidence. Open no new trees if timing not supported independently or the old lot and real balance reject a positive common share.",
+    "Score the optimistic local signed and unsigned support distances for Q, stock and both same-code moves on the very same addresses with h in [0,1], a deliberately generous envelope. Report separate 4-score gradients, activity, new commitments and material. A large optimistic gap is only evidence of a weak direction, not global rejection. Compare the tangent-vs-actual remainder in the prior #919 two-month pilot separately and never borrow it as a bound. No use of the observed outcomes to select h, opening or tolerance.",
+    "Full nonlinear work needs separate registration and data on timing. If both-mark simultaneous error cannot be reached even on the optimistic tangent, restrict to a single ordered pair per case for curvature only if there is independent evidence of a common dose and material enough to hold. To expand, require positive numerical results and physical support with quantity, stock and same expiries, no worse normal case and no worse energy or common error. Otherwise keep the prototype for diagnostics only."
+  ]
+}
