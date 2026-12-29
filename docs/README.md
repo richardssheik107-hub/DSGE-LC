@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 798 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 803 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–877 | [历史约束和市场联合核验](#section-576) | 169 |
+| 576–882 | [历史约束和市场联合核验](#section-576) | 174 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–877　历史约束和市场联合核验
+### 576–882　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1390,6 +1390,11 @@
 | 875 | [拿掉目标排产后，压力月同码重估是否恢复](875_lc_dispatch_industry_opening_clock.md) | [结果](validation/lc_evidence_dispatch_industry_opening_clock_20261229.json) |
 | 876 | [价库协方差是否只由一个月带来](876_lc_dispatch_industry_cov_bound.md) | [结果](validation/lc_evidence_dispatch_industry_cov_bound_20261229.json) |
 | 877 | [发货与现货调整后，次月期货还能否同时对上](877_lc_dispatch_industry_roll_support.md) | [结果](validation/lc_evidence_dispatch_industry_roll_support_20261229.json) |
+| 878 | [放开定价权重，未来现货范围够不够](878_lc_dispatch_industry_payoff_span.md) | [结果](validation/lc_evidence_dispatch_industry_payoff_span_20261229.json) |
+| 879 | [改动一个厂库读数，能否解释两项价库关系](879_lc_dispatch_industry_level_error.md) | [结果](validation/lc_evidence_dispatch_industry_level_error_20261229.json) |
+| 880 | [联调父子决策后，偏差在哪一层最大](880_lc_dispatch_industry_parent_remainder.md) | [程序](../scripts/lc_evidence/dispatch_industry_parent_remainder.py) · [结果](validation/lc_evidence_dispatch_industry_parent_remainder_20261229.json) · [测试](../tests/test_lc_dispatch_industry_parent_remainder.py) |
+| 881 | [要有多少个库存水平偏离，才可能解释波动缺口](881_lc_dispatch_industry_stock_scale.md) | [结果](validation/lc_evidence_dispatch_industry_stock_scale_20261229.json) |
+| 882 | [只让高库存第 3 支后继响应继承状态](882_lc_dispatch_industry_child_transport.md) | [程序](../scripts/lc_evidence/dispatch_industry_child_transport.py) · [结果](validation/lc_evidence_dispatch_industry_child_transport_20261229.json) · [测试](../tests/test_lc_dispatch_industry_child_transport.py) |
 
 [返回分主题目录](#分主题目录)
 

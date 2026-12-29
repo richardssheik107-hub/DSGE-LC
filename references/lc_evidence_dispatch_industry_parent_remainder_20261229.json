@@ -1,0 +1,6 @@
+{
+  "id": 880,
+  "scope": "Local nonlinear verification following #865 only. No new equilibrium or depth, no entry of #744/745. Reuse the same eight child controls, editions and collateral signs. Follow #865 joint direction at alpha=1 then 1/2 only. Check raw and projected with recomputed inherited states.",
+  "test": "Original and scaled conditions, parent E35, child E38 and grandchild (3,3) line 23; finite change, remainder and binding sets. Separate projection effects. Keep 1e-8. No line search.",
+  "decision": "If both steps fail to reduce the original peak or local remainder is as large as the propagated grandchild residual in both, stop. Otherwise consider a single inherited derivative for preselected child 3 only if it could falsify the direction. No depth extension. Never certify the global equilibrium from a local step."
+}

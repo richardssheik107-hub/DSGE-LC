@@ -1,0 +1,7 @@
+{
+  "id": 882,
+  "scope": "Single original #670 high inventory child index 3 implicated by #865/#880, no other case. No new levels, no #744/745 or full root or continuation solve. Test whether transporting its existing solved controls across the inherited states moves the bottleneck downstream or breaks feasibility.",
+  "rule": "One derivative sweep on the old child tree, inherited state response only, no Newton correction or residual minimization. Parent direction fixed at #865; alpha=1 and 0.5 in order. Recompute transitions, projected controls and actual original and scaled residuals, budget/physical feasibility at first child and successor, and globally across the existing child if feasible. Report parent feedback conditional on all other children as in #880 only if directly verified. Original cutoff 1e-8. Check both collateral signs and A/B identities. Distinguish level/base from transport failure and active-set change.",
+  "decision": "If resulting residual exceeds the pre-step abnormal peak 0.03468216 or feasibility fails, exclude the specific transported correction. If it stays above 1e-8 leave open. Below threshold within one child does not resolve other children or an equilibrium. Stop after this branch in all cases. Never start a nonlinear correction.",
+  "budget": "One existing 6-transition child's derivative sweep, use shared inputs between editions only with hashes, 40 min budget. No forced interruption, no more work if memory below safe requirement."
+}
