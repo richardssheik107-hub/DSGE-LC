@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 812 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 815 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–891 | [历史约束和市场联合核验](#section-576) | 183 |
+| 576–894 | [历史约束和市场联合核验](#section-576) | 186 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–891　历史约束和市场联合核验
+### 576–894　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1404,6 +1404,9 @@
 | 889 | [在模型自己的分支上，联合误差可能有多大](889_lc_dispatch_industry_score_support.md) | [结果](validation/lc_evidence_dispatch_industry_score_support_20261229.json) |
 | 890 | [异常月份集中在一小段时间，能解释联合偏差吗](890_lc_dispatch_industry_episode_bound.md) | [结果](validation/lc_evidence_dispatch_industry_episode_bound_20261229.json) |
 | 891 | [主模型取舍与下一次重解的条件](891_lc_dispatch_industry_model_gate.md) | — |
+| 892 | [早窗损失后的有效线时恢复限制](892_lc_dispatch_hours_recovery.md) | [结果](validation/lc_evidence_dispatch_hours_recovery_20261230.json) |
+| 893 | [合同和机动货各推迟一部分，能否同时解释两地库存](893_lc_dispatch_hours_pickup.md) | [程序](../scripts/lc_evidence/dispatch_hours_pickup.py) · [结果](validation/lc_evidence_dispatch_hours_pickup_20261230.json) · [测试](../tests/test_lc_dispatch_hours_pickup.py) |
+| 894 | [当期报关折量能覆盖多少矿石路线产出](894_lc_dispatch_hours_ore.md) | [结果](validation/lc_evidence_dispatch_hours_ore_20261230.json) |
 
 [返回分主题目录](#分主题目录)
 

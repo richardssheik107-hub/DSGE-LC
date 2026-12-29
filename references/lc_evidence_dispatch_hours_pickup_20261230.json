@@ -1,0 +1,32 @@
+{
+  "id": 893,
+  "design": "After #891. Private method and calendar fixed before testing. This public registration follows the private runs and includes a subsequent single-period seller cut. No refit, no treatment of overlapping windows or the second computation as extra observations.",
+  "basis": [
+    741,
+    752,
+    753,
+    754,
+    773,
+    789,
+    832,
+    837,
+    846,
+    856,
+    891
+  ],
+  "early_targets": 8,
+  "retention": 0.99,
+  "r_max": 0.1875,
+  "r_original": 0.09375,
+  "k_max": 1,
+  "stress": 0.01,
+  "units": "Normalize by prior printed output. One positive output conversion for the three dates. Original paid opening retained. No opening flexible backlog except inherited sensitivity.",
+  "stocks": "Five uses the latest complete #741 historical print with refinery and cathode. Earlier complete and cathode plus other are separate. Two uses #837 refinery and downstream, #832 total output and #615 main gross trade. Primary routes and check trade separately. Split print breaks out.",
+  "flow": "Keep reserve and production coverage. First-batch and spot deferrals retained once then delivered net of loss. No duplicate on-site and buyer inventories. Realized contract receipts used at once, flexible use fixed. Imports enter only buyer inventory, exports only seller, each capped by current gross print. No free outside flow.",
+  "test": "Existential within one two-month history. A common pair must meet every early window. Empty training set stops estimation. Remaining windows are separate stress tests. Independent outward rounding relaxation. Minimum common two-ledger band by path only, never a fitted parameter.",
+  "private": {
+    "plan": "4a563cba52b6418ef6b3db33dfd4d72273ebc14cc8628071725c67a4f9cc8e9d",
+    "summary": "da33e859eb23200c1965516523c78886f168c265b7e930a53326b0008c5ed0e4",
+    "certificates": "efb09ea6496718114e6b3bada951e36765999ac0455bd8d0e519f360c8003b0e"
+  }
+}

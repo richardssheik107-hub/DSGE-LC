@@ -1,0 +1,596 @@
+{
+  "id": 892,
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_dispatch_industry_direct_20261229.json": "9f297f14db085db9b324cc90489727e442eb3b360a96ce919bd260467d1223ff",
+    "references/lc_evidence_sc_denominator_20261225.json": "2c3b86f9a8e694fac8d23a1a002ce2727a9f774d69dd5d73f3c4f5dc538957e1",
+    "docs/validation/lc_evidence_delivery_capacity_20261226.json": "827f57ac3e16a32bfd872a590f39f3b742442e08e098b558eb1866c2a96ecdfe",
+    "references/lc_evidence_delivery_capacity_20261226.json": "a1760978696cfdbad9298adc330341163a9e523c3865e3203e4e5dd9970eb22a",
+    "docs/validation/lc_evidence_sc_denominator_20261225.json": "97b12e5f7132c1544d851e4bcc8a045882c22eb949a45bf42fdb29cc697869ef",
+    "docs/validation/lc_evidence_emp_routes_20261225.json": "d891086587339e06445317a2f8b5bd16fc66bb5547044946bf59a01787092b82",
+    "scripts/lc_evidence/delivery_capacity.py": "aafa0f36fa585b25871a262ffb5d83b93f57159a7befb1630290205c686f427a",
+    "scripts/lc_evidence/dispatch_industry_direct.py": "642e7d207098d5a056d0b7181a563c4d5c91b9eda097dd42b246bc5c4e195bb9",
+    "references/lc_evidence_dispatch_industry_scale_20261229.json": "bf52cadc080e542eb5a40531bd5a8d56881b14b797c6bf550ceb26040faf3e14",
+    "docs/validation/lc_evidence_emp_late_20261225.json": "7fa4454dfa104aadc1ffca42ab742d524fd87a94ba54fa227f75480dd1ed0b46",
+    "scripts/lc_evidence/dispatch_industry_routes.py": "4257bc64f9c6cb97f17889c33dea85a4565556f7d29ff6fcf063020de7acddc0",
+    "tests/test_lc_dispatch_industry_routes.py": "711a74e0461d28ae9af24885ca6201db778f1e4b5fe1880b9ddfe396a95eb5dd",
+    "docs/validation/lc_evidence_dispatch_industry_scale_20261229.json": "6df510769daa49694baeb1f9b8abbfbe89dc5070ca0d87f3ead91b10aabc7c53",
+    "references/lc_evidence_dispatch_hours_recovery_20261230.json": "067641b7d1d54037e666aeec5eb7eb9c6ff618fa38b81547a16b3f01b72d3eca",
+    "tests/test_lc_dispatch_hours_recovery.py": "6b43a4bb751faeb2a865b0057d39d8652b8aa542c229fb55e1a6e4871d95ceec",
+    "scripts/lc_evidence/dispatch_hours_recovery.py": "d1985b10eb1cc4f148a70dbc09a8e47e4daa26e22fd002aeba66c01c252b40ea"
+  },
+  "prior_registration": "2c4c7fe57dd3e45b11f1d34d628f18c0cbb77ab45432679647090bf06cc46dd6",
+  "source": {
+    "three_route_table": "2d7961a463630bebf5aa93dc05ed040b5cdc6c2ddc1c40f94cb3520572fe07a0",
+    "three_route_pdf": "284d0ada9edbbc8577c6308e8a1798364f1f9e9a16d909d5044e0d69277d518e",
+    "direct_stack": "81dabb62109a8b50caa21e9ba08f3ac95c402b5ab50e36eace2eac31830443b0",
+    "direct_pdf": "2c433b497e2e9d53b1a84660b131dea883c40ecff43de7d721a5a91c7239f9c3"
+  },
+  "verification": {
+    "fits": 30,
+    "max_fraction_diff": 2.0489096641540527e-08,
+    "max_amount_diff": 2.7558003466765513e-05
+  },
+  "aggregate": {
+    "single29:month:0.5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 0,
+            "mica": 1,
+            "salt": 1
+          },
+          "minimum_k_interval": [
+            0.090048,
+            0.09005
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 0,
+            "mica": 0,
+            "salt": 0
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 0,
+            "mica": 1,
+            "salt": 1
+          },
+          "minimum_k_interval": [
+            0.090048,
+            0.09005
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": true,
+        "smallest_training_setting_survives": true
+      }
+    },
+    "single29:month:5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 0,
+            "mica": 1,
+            "salt": 1
+          },
+          "minimum_k_interval": [
+            0.058147,
+            0.058149
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 0,
+            "mica": 0,
+            "salt": 0
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 0,
+            "mica": 1,
+            "salt": 1
+          },
+          "minimum_k_interval": [
+            0.058147,
+            0.058149
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": true,
+        "smallest_training_setting_survives": true
+      }
+    },
+    "single29:day30:0.5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 2,
+            "mica": 4,
+            "salt": 3
+          },
+          "minimum_k_interval": [
+            0.789891,
+            0.789893
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 3,
+            "mica": 4,
+            "salt": 2
+          },
+          "minimum_k_interval": null,
+          "minimum_addition_interval": [
+            1238.18,
+            1238.19
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 2
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 5,
+            "mica": 8,
+            "salt": 5
+          },
+          "minimum_k_interval": null,
+          "minimum_addition_interval": [
+            1238.18,
+            1238.19
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 2
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": false,
+        "smallest_training_setting_survives": false
+      }
+    },
+    "single29:day30:5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 2,
+            "mica": 4,
+            "salt": 3
+          },
+          "minimum_k_interval": [
+            0.786841,
+            0.786843
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 3,
+            "mica": 4,
+            "salt": 2
+          },
+          "minimum_k_interval": null,
+          "minimum_addition_interval": [
+            1226.18,
+            1226.19
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 2
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 5,
+            "mica": 8,
+            "salt": 5
+          },
+          "minimum_k_interval": null,
+          "minimum_addition_interval": [
+            1226.18,
+            1226.19
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 2
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": false,
+        "smallest_training_setting_survives": false
+      }
+    },
+    "chart16:month:0.5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 0,
+            "mica": 0
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 0,
+            "mica": 0
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 0,
+            "mica": 0
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": true,
+        "smallest_training_setting_survives": true
+      }
+    },
+    "chart16:day30:0.5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 0,
+            "mica": 0
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 1,
+            "mica": 1
+          },
+          "minimum_k_interval": [
+            0.048678,
+            0.04868
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 1,
+            "mica": 1
+          },
+          "minimum_k_interval": [
+            0.048678,
+            0.04868
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": true,
+        "smallest_training_setting_survives": false
+      }
+    },
+    "matching16:month:0.5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 0,
+            "mica": 1
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 0,
+            "mica": 0
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 0,
+            "mica": 1
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": true,
+        "smallest_training_setting_survives": true
+      }
+    },
+    "matching16:month:5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 0,
+            "mica": 1
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 0,
+            "mica": 0
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 0,
+            "mica": 1
+          },
+          "minimum_k_interval": [
+            0.0,
+            0.0
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": true,
+        "smallest_training_setting_survives": true
+      }
+    },
+    "matching16:day30:0.5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 0,
+            "mica": 2
+          },
+          "minimum_k_interval": [
+            0.645413,
+            0.645415
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 2,
+            "mica": 2
+          },
+          "minimum_k_interval": [
+            0.789891,
+            0.789893
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 2,
+            "mica": 4
+          },
+          "minimum_k_interval": [
+            0.789891,
+            0.789893
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 0
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": true,
+        "smallest_training_setting_survives": false
+      }
+    },
+    "matching16:day30:5": {
+      "windows": {
+        "train": {
+          "triggers": {
+            "sc": 0,
+            "mica": 2
+          },
+          "minimum_k_interval": [
+            0.629529,
+            0.629531
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 0
+        },
+        "holdout": {
+          "triggers": {
+            "sc": 2,
+            "mica": 2
+          },
+          "minimum_k_interval": [
+            0.786841,
+            0.786843
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": false,
+          "even_full_recovery_rejects": 0
+        },
+        "continuous": {
+          "triggers": {
+            "sc": 2,
+            "mica": 4
+          },
+          "minimum_k_interval": [
+            0.786841,
+            0.786843
+          ],
+          "minimum_addition_interval": [
+            0.0,
+            0.0
+          ],
+          "exact_no_further_loss_excluded": true,
+          "even_full_recovery_rejects": 0
+        }
+      },
+      "transfer": {
+        "any_training_setting_survives": true,
+        "smallest_training_setting_survives": false
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": 892,
+  "after": [832, 834, 835, 857, 891],
+  "private_registration_sha256": "2c4c7fe57dd3e45b11f1d34d628f18c0cbb77ab45432679647090bf06cc46dd6",
+  "scope": "Retrospective fixed-print time holdout. The private registration preceded the first run. This portable record was prepared after that run. No model solve, parameter calibration or price fit.",
+  "single29": {
+    "first": "2024-03",
+    "last": "2026-07",
+    "cutoff": "2025-09",
+    "routes": ["sc", "mica", "salt"],
+    "source_issue": "2026-08-28",
+    "printed_pages": [13, 14]
+  },
+  "overlap16": {
+    "first": "2024-03",
+    "last": "2025-06",
+    "cutoff": "2024-12",
+    "routes": ["sc", "mica"],
+    "sources": ["same-print survey", "direct chart outer rectangles, separately"]
+  },
+  "observation": "Use Q/U only conditional on a shared output numerator and a comparable published utilization denominator. Use ±0.5 or ±5 tonnes, both with ±0.5 percentage points. The chart uses its signed outer rectangles. Monthly is primary. Equivalent 30-day level divides by natural days then multiplies by 30.",
+  "hypothesis": "If the measured level fell strictly beyond its box between the preceding two months, then its next value cannot exceed the trough plus k times the preceding loss, k in [0,1]. This allows later losses and excludes additional availability beyond recovery under the null. It is not a lower bound on physical downtime, actual production, or capacity entry.",
+  "identification": "Keep one shared feasible path at each fixed k. Train restriction uses outcome months through the cut; holdout restriction uses subsequent outcomes. Report continuous and holdout-only feasibility, whether any train slope survives, and whether its minimum survives. A failed or uninformative holdout stays explicit. Rounding-tolerant comparisons are set-valued. Stronger no-further-loss ratio intervals yield only an outer bound. If k=1 fails, report the smallest uniform positive addition across triggered rows as a proxy amount.",
+  "audit": "A propagates coordinatewise maxima, B constructs an independent LP and re-reads the survey PDF. Read the two signed editions of the chart. Public results contain aggregates, k intervals, hashes and source lineage. Keep paths and monthly results outside the repository."
+}

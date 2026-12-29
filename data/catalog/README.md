@@ -64,7 +64,7 @@
 
 以上 181 条包括网页正文 98 条、登录核对 7 条、研报旁证 3 条、仅摘要 72 条和原文待核 1 条。按数量、分项或计划拆开后有 335 个数值项，其中首轮筛选保留 179 项。来源索引、排产兑现核算和核验提示不能再次作为新样本计入。各专题对口径和发布时间另有检查。
 
-本机可用 `python -B -X utf8 scripts/archive_lc_data.py --survey-archive "$study/数据归档_20261225/归档A"` 从 13 份已校验表复建专题覆盖，逐字节核对公开索引。
+本机可用 `python -B -X utf8 -m scripts.archive_lc_catalog --survey-archive "$study/数据归档_20261225/归档A"` 从 13 份已校验表复建专题覆盖，逐字节核对公开索引。
 
 ## 版本顺序
 
@@ -78,14 +78,14 @@
 
 ## 归档范围和复核
 
-- 仓库清单列出 44 份现行 CSV。6 份数据或派生表，6 份模板，3 份来源登记，26 份核验或诊断表，3 份模型模拟。模板内的示例行不计为市场样本。本索引、[以前的研究归档](../../archive/2026-11-26_pre_dsge/)和非 CSV 文件单独管理。[原始请求清单](../public_downloads/raw_manifest.json)及[质量报告](../public_downloads/quality.json)保留原路径。
+- 12 月 25 日原清单保留 44 份 CSV，另验 [12 月 27 日三份新增登记](20261227/source_registers.csv)，合计 47 份。原清单包括6 份数据或派生表，6 份模板，3 份来源登记，26 份核验或诊断表，3 份模型模拟。模板内的示例行不计为市场样本。本索引、[以前的研究归档](../../archive/2026-11-26_pre_dsge/)和非 CSV 文件单独管理。[原始请求清单](../public_downloads/raw_manifest.json)及[质量报告](../public_downloads/quality.json)保留原路径。
 - 本机快照按投入、供给、市场、预告、企业、价格、联合月历、调查和官方表分 9 组，共 51 份表。这里登记的是选定工作表，未把每个计算中间件作为独立数据。`first` 和 `last` 为相应日期列的端点，包括留空待核行。授权原件、商业序列、逐月实际值和路径文件不随本次更新上传。`sha256` 校验原始字节，`sha256_lf` 将 CRLF 转为 LF 后再校验。
-- 公开复核用 `python -B scripts/archive_lc_data.py` 和 `python -B -m unittest tests.test_lc_archive_data`。本机另用下方命令检查 341 个官方原始响应、钢联首轮清单、联合月历及各版来源指纹，复制到一个全新目录。缺件时立即停止。本机快照不修改原件。
+- 新旧两版统一复核用 `python -B -m scripts.archive_lc_catalog` 和 `python -B -m unittest tests.test_lc_archive_data`。本机另用下方命令检查 341 个官方原始响应、钢联首轮清单、联合月历及各版来源指纹，复制到一个全新目录。缺件时立即停止。本机快照不修改原件。
 
 ~~~powershell
 $study="$HOME/Desktop/组会/碳酸锂DSGE论文工作稿"
 $dest="$study/数据归档_20261225/复核_$([guid]::NewGuid())"
-python -B -X utf8 -W error scripts/archive_lc_data.py --study "$study" --destination "$dest"
+python -B -X utf8 -W error -m scripts.archive_lc_catalog --study "$study" --destination "$dest"
 ~~~
 
 新批次先核对单位、统计范围、时间戳和已有日期。补录、修订和不同来源单列。更新清单时保留旧版提交标识与私有原件，不从当前工作目录自动发布新抓取文件。

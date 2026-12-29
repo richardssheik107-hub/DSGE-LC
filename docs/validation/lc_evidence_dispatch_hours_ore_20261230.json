@@ -1,0 +1,191 @@
+{
+  "id": 894,
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_dispatch_hours_ore_20261230.json": "e00a4cab4adced26ff10313f8f3489d8e90e044a098e5a45000ce94913c61a5f",
+    "scripts/lc_evidence/dispatch_hours_ore.py": "624ce4f1ecd30a2ffc708aa510747721a88da9e41cf1c49256542b0b655917d7",
+    "tests/test_lc_dispatch_hours_ore.py": "0009600d79be63f15d679ec520bdfa9d14cd7cf7a472156deb84458e8cf0260f",
+    "docs/894_lc_dispatch_hours_ore.md": "71f68db9e95655efdf892aaf9b7eb08e329925fe7cbccfdf45c93ee689caeede",
+    "docs/validation/lc_evidence_emp_ore_20261225.json": "74880f3ae92a6fbbf8eee8032326d936b54622883f32c4c07d50579809c19fc3",
+    "docs/validation/lc_evidence_sc_feed_20261225.json": "b146d4f30420e6e16af6a8e1b0a2b3d9b3e6d7fab94b803ec967e69f9b8863bb",
+    "docs/validation/lc_evidence_emp_inputs_20261225.json": "138a605d30e7505f93f6e643c893eed7f0579f611f4796a32d0d58b18dd53a5e",
+    "docs/validation/lc_evidence_emp_late_20261225.json": "7fa4454dfa104aadc1ffca42ab742d524fd87a94ba54fa227f75480dd1ed0b46"
+  },
+  "prior": {
+    "registration": "527bed3bdc11671f0e013966241d7b1a76cabb17cb0e4cf6485ec7ca72364ab5",
+    "receipt": "9ba9efe54cc2c76e47c988184bc7e749d529885be262b81c3acf346200481ebb",
+    "replay": "4413d4e75be16432ccfe0be0fcf673edd23735137bf43e5fde139ed57df88afe"
+  },
+  "inputs": {
+    "trade": "c3522644186d779c58584cf9cca7fd7689c719dbde8748c11f37d0e781375200",
+    "lumps": "5a195259301880cb15c4d82561e202ef7b22bc9c17acd399abc11760ff3ab2ee",
+    "core": "d9515dfa5f148de8d759fb9d57467408cd0b6571783992baf06a53395053187c",
+    "hc": "455636cfe3f8dc3a3c6b0f2675eb5d8ba1248bffab8f0e6195cf747d051db411"
+  },
+  "editions": 2,
+  "aggregate": {
+    "windows": {
+      "early": {
+        "months": 8,
+        "blocks": 7,
+        "routes": {
+          "sc": {
+            "cap_percent": 100.0,
+            "short_blocks": 0
+          },
+          "ore": {
+            "cap_percent": 76.44,
+            "short_blocks": 4
+          }
+        }
+      },
+      "early_wide": {
+        "months": 11,
+        "blocks": 10,
+        "routes": {
+          "sc": {
+            "cap_percent": 100.0,
+            "short_blocks": 0
+          },
+          "ore": {
+            "cap_percent": 76.44,
+            "short_blocks": 4
+          }
+        }
+      },
+      "holdout": {
+        "months": 15,
+        "blocks": 15,
+        "routes": {
+          "sc": {
+            "cap_percent": 97.62,
+            "short_blocks": 1
+          },
+          "ore": {
+            "cap_percent": 78.82,
+            "short_blocks": 8
+          }
+        }
+      },
+      "hc_holdout": {
+        "months": 5,
+        "blocks": 5,
+        "routes": {
+          "sc": {
+            "cap_percent": 100.0,
+            "short_blocks": 0
+          },
+          "ore": {
+            "cap_percent": 86.59,
+            "short_blocks": 2
+          }
+        }
+      },
+      "early_other_source": {
+        "months": 8,
+        "blocks": 7,
+        "routes": {
+          "sc": {
+            "cap_percent": 100.0,
+            "short_blocks": 0
+          },
+          "ore": {
+            "cap_percent": 76.44,
+            "short_blocks": 4
+          }
+        }
+      },
+      "holdout_other_source": {
+        "months": 6,
+        "blocks": 6,
+        "routes": {
+          "sc": {
+            "cap_percent": 100.0,
+            "short_blocks": 0
+          },
+          "ore": {
+            "cap_percent": 78.82,
+            "short_blocks": 3
+          }
+        }
+      },
+      "early_pre_tax": {
+        "months": 5,
+        "blocks": 5,
+        "routes": {
+          "sc": {
+            "cap_percent": 100.0,
+            "short_blocks": 0
+          },
+          "ore": {
+            "cap_percent": 89.15,
+            "short_blocks": 3
+          }
+        }
+      },
+      "early_post_tax": {
+        "months": 3,
+        "blocks": 2,
+        "routes": {
+          "sc": {
+            "cap_percent": 100.0,
+            "short_blocks": 0
+          },
+          "ore": {
+            "cap_percent": 76.44,
+            "short_blocks": 1
+          }
+        }
+      }
+    },
+    "two_route_scale_cap_percent": {
+      "early": {
+        "0.85": 64.98,
+        "1.0": 76.44,
+        "1.1": 84.09
+      },
+      "holdout": {
+        "0.85": 67.0,
+        "1.0": 78.82,
+        "1.1": 86.71
+      }
+    },
+    "early_center_cap_percent": 75.62,
+    "early_at_least_one_block_needs_lce_t_floor100": {
+      "0.85": 21300,
+      "1.0": 14300,
+      "1.1": 9600
+    },
+    "holdout_rejects_early_ceiling_blocks": {
+      "holdout": 0,
+      "hc_holdout": 0
+    },
+    "clocks": {
+      "early": {
+        "plan": {
+          "available": 7,
+          "strict_prior": 0
+        },
+        "day10": {
+          "available": 7,
+          "strict_prior": 0
+        }
+      },
+      "holdout": {
+        "plan": {
+          "available": 15,
+          "strict_prior": 0
+        },
+        "day10": {
+          "available": 15,
+          "strict_prior": 0
+        }
+      }
+    },
+    "eligible_feed_substitution_share_interval": [
+      0,
+      1
+    ]
+  },
+  "aggregate_sha256": "10bfb2fafa9071adf5d5eacc566e355e29aacecc53f04524fca4e0fbc7c5dfe7"
+}

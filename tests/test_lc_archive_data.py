@@ -2,18 +2,32 @@
 from collections import Counter
 import unittest
 from scripts import archive_lc_data as a
+from scripts import archive_lc_catalog as catalog
 
 
 class DataArchive(unittest.TestCase):
     def test_public(self):
-        a.verify_public()
-        files = a.inventory()
+        catalog.verify()
+        files, additions = catalog.split(a.inventory())
+        self.assertEqual([v['records'] for v in additions], [55, 23, 16])
+        self.assertTrue(all(v['source'] == 'source_register' for v in additions))
         self.assertEqual(len(files),len({v['path'] for v in files}))
         c = Counter(v['source'] for v in files)
         self.assertEqual([c[k] for k in ('schema','source_register','audit_or_diagnostic','model_output')],
                          [6,3,26,3])
-        for v in files:
+        for v in files + additions:
             self.assertFalse(any(s in v['path'] for s in ('local_only','licensed','processed')))
+
+    def test_versions_fail_closed(self):
+        rows = a.inventory()
+        for suffix in ('_20261227.csv', '_20261216.csv'):
+            bad = [dict(v) for v in rows]
+            next(v for v in bad if v['path'].endswith(suffix))['sha256_lf'] = '0'*64
+            with self.assertRaises(ValueError):
+                catalog.split(bad)
+        for invalid in [rows[1:], rows + [rows[0]], rows + [dict(rows[0], path='unknown.csv')]]:
+            with self.assertRaises(ValueError):
+                catalog.split(invalid)
 
     def test_separation(self):
         rows = a.records(a.PUBLIC/'month_coverage.csv')
