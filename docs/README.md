@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 715 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 718 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–794 | [历史约束和市场联合核验](#section-576) | 86 |
+| 576–797 | [历史约束和市场联合核验](#section-576) | 89 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–794　历史约束和市场联合核验
+### 576–797　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1307,6 +1307,9 @@
 | 792 | [同一套发货安排，能否支持下一批采购决定](792_lc_dispatch_commit_inner.md) | [结果](validation/lc_evidence_dispatch_commit_inner_20261229.json) |
 | 793 | [发货量减少时，下游最终产出够不够](793_lc_dispatch_commit_floor.md) | [结果](validation/lc_evidence_dispatch_commit_floor_20261229.json) |
 | 794 | [两套调查能否描述同一条产量和厂库路径](794_lc_dispatch_measure_common.md) | [程序](../scripts/lc_evidence/dispatch_measure_common.py) · [结果](validation/lc_evidence_dispatch_measure_common_20261229.json) · [测试](../tests/test_lc_dispatch_measure_common.py) |
+| 795 | [实价上端能否缓解两期接货的资源约束](795_lc_dispatch_commit_reprice.md) | [结果](validation/lc_evidence_dispatch_commit_reprice_20261229.json) |
+| 796 | [现货重新定价后，首月期货能否与留货和采购相容](796_lc_dispatch_commit_valuation.md) | [结果](validation/lc_evidence_dispatch_commit_valuation_20261229.json) |
+| 797 | [同一组交货、留货和报价能否兑现](797_lc_dispatch_commit_profiler.md) | [结果](validation/lc_evidence_dispatch_commit_profiler_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

@@ -1,0 +1,19 @@
+{
+  "id": 795,
+  "date": "2026-12-29",
+  "question": "Do the realized shipments and the downstream final-good budget already conflict before the incentive conditions? Can actual price growth address this? Conditional accounting screen after #793. Do not use old price branches to decide whether a repriced branch can clear.",
+  "scope": "All 20 paired windows, all 13824 paths. Reuse #759 installed room, free dispatch and signed transitions, both survey aggregation and 0.01 physical log bands. Retain all #762 initial failures and all #791–793 negatives. No static or order repricing in the old tests. No cap sweep. Post hoc.",
+  "arms": [
+    "Freeze original spot path on the two realized months only.",
+    "Allow realized monthly spot log changes in the observed sign and ±0.01 closure from the original parent, hence use both upper endpoints cumulatively. Hold commercial terms, orders, physical batches, CES preferences and underlying technology fixed. No equilibrium or forecasting claim.",
+    "Within each price case apply the optimistic #793 labor-only lower bound to first only, second only and both simultaneously. Non-realized branches need only the older physical continuation and the same mass-weighted two plans. No seller, downstream order or risk conditions, no lower bound on nonworker consumption."
+  ],
+  "method": "A ex ante fixed 15-coordinate reduction. A and B use native primal and explicit dual, respectively. Check weight equivalence and the physical row count. A higher P raises net output at positive f. Use bracketing to get lower receipt bounds in both periods. If the upper price fails to support even the D receipt, use a larger search bracket, never discard. Keep failures separate by timing and source. No new calibrated parameter.",
+  "decision": "If observed spot prices are sufficient for an address, test the financial/holding constraints there before any costly new equilibrium. If physical real growth alone is impossible even under repricing, locate whether inventory classification or the implied receipt share is binding, with no quota tweaks. Never change acceptance bands. No attribution beyond the stated fixed shifters.",
+  "tolerance": {
+    "gate": 1e-8,
+    "lp": 1e-9,
+    "band": 0.01
+  },
+  "budget": "one pair of eight-lane passes, no search over ratios or economic parameters. Skip only logical subsets, keep the entire plan and physical control."
+}
