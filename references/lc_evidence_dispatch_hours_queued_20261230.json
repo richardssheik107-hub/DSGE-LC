@@ -1,0 +1,35 @@
+{
+  "id": 911,
+  "date": "2026-12-30",
+  "after": [
+    735,
+    778,
+    868,
+    908
+  ],
+  "origin": "Post-registration review of the #908 release candidate; first #908 direction file already exists. No nonlinear search, no full-cohort tangent recomputation, rank test, shape test or support LP.",
+  "pilot": {
+    "day": "2024-08",
+    "lane": 0,
+    "target_layer": 1,
+    "columns": [
+      "past_demand",
+      "past_cost",
+      "known_demand",
+      "known_cost"
+    ],
+    "state_width": 27,
+    "control_width": 32,
+    "levels": 5,
+    "active_rows": [
+      21,
+      22,
+      23
+    ],
+    "tolerance": 1e-8
+  },
+  "method": "Rebuild the single pilot with the existing D block state feedback (discard intercepts), a separately differentiated root and direct forward recursion. For known demand, shift x24 on the root instead of adding a new first-step intercept. For material cost, add a first-step intercept only. Compare full saved dx,dv, original raw and scaled equations and state links, first two dynamic activation Euler conditions on all 16 branches, and normalized parent strip derivatives.",
+  "timing": "Test additive news against shifting one normalized unit from inherited history to a next-period notice. A delay here removes the same radius from the inherited state and then adds it on the first transition. It never changes an innovation, variance or assigned probabilities. Distinguish queue representation, support of the existing D process and actual information availability.",
+  "audit": "All 176 pairs: compare the first two mean sensitivities of the five original observables with the #735 physical-unit means using the #778 radii. Require the #908 A/B paired release, per-address direction hashes, #868 links and opening signatures. Keep March 2026 at layer two. No weight by extra addresses. Pilot-only checks remain private until the entire roster can be audited.",
+  "disclosure": "Publish aggregate checks and hashes, not row observations or private paths."
+}

@@ -1,0 +1,39 @@
+{
+  "id": 913,
+  "origin": "Retrospective public audit. Prior receipts bind the original prespecified contemporaneous screen, its signed follow-up on separate elasticities and the private result, respectively. The paired lag comparison below was specified after those checks and before its execution.",
+  "private": [
+    "a4778b95aad1a58ce00e3ceacc073ee27c5bffb4837cfc9c873cc497a6f38fb4",
+    "21b2e509d3db3747f5257926457d2e30690acfd538651e69a5e2bb05e14a4d84",
+    "48ee9d9edefcc79fa31db716a356c5536e5e4e7150978e2ac415486ff0bec82a"
+  ],
+  "joint": "89b27063586db0e72ddc37628f0fb7cdbe7b2ef9c2026af871ba3babae53a346",
+  "blocks": {
+    "history": [
+      "2022-11",
+      "2024-07"
+    ],
+    "first": [
+      "2024-08",
+      "2025-03"
+    ],
+    "last": [
+      "2025-05",
+      "2026-06"
+    ]
+  },
+  "end": "2025-09",
+  "clocks": [
+    "month",
+    "before"
+  ],
+  "widths": [
+    1,
+    4
+  ],
+  "inputs": "Common days of SMM 2025-10-16 vintage SC6 CIF USD times same-day CFETS parity and CNY mica 2.0-2.5% plus both purchased-concentrate cost proxies. Intersect dates first. Use monthly means and, for covered original target months, last observation strictly before D10. No interpolation.",
+  "widths_rule": "Half-widths before multiplying by the sensitivity factor are 1 USD/t, 0.00005 CNY/USD and 1 CNY/t for each CNY quote or cost. Form the product interval before averaging. No error cancellation.",
+  "primary": "At all dates in a block, purchased-route cost difference equals constant plus SC6 and minus mica ore prices times nonnegative fixed effective tonnes. Allow an arbitrary common additive fee, subject to nonnegative nonore costs per route. Use the necessary upper bound min(cost upper / quote lower) per route. Check all pairwise differences jointly by independent linear elimination. Empty outer set rejects the quote equation only.",
+  "checks": "Log relative-cost versus log relative-price changes with a shared [0,1] coefficient, distinct fixed [0,1] coefficients and independent [0,1] coefficients per adjacent change. Compare to archived half-plane results. No selection by outcome.",
+  "timing": "Monthly only. Exclude each block's first level for both clocks. Compare current versus previous-month SC6 with current mica unchanged in the same fixed-tonnage test. Count strict opposite moves of SC6 and the purchased SC cost proxy on both clocks. Separately count target months whose pre-D10 SC cost proxy and last quote of the month have disjoint intervals. No April bridge, alternative lags, or calibration.",
+  "limit": "No firm receipts, monthly locked quantities, direct costs of own production, processing fee or salt-lake cost derived. The quote lag does not measure the conditional expectation of a model cost shock. Retain all original tests and grade, tax, timing and exposure limitations."
+}

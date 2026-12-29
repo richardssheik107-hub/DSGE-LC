@@ -1,0 +1,71 @@
+{
+  "id": 907,
+  "after": [
+    654,
+    670,
+    721,
+    722,
+    782,
+    805,
+    865,
+    880,
+    882
+  ],
+  "scope": "Retrospective necessary condition registered privately after the #722 discrepancy and before evaluating this bridge. No solution, derivative, new shock or change in depth. Compare #654's original first two transitions with #722's already signed child policies over those same two transitions. Retain the failed #722 parent.",
+  "case": {
+    "pair": 4,
+    "arm": "both",
+    "rule": "i1_near",
+    "signs": [
+      9,
+      8
+    ],
+    "editions": [
+      "A",
+      "B"
+    ],
+    "owners": [
+      "W",
+      "I",
+      "D",
+      "F"
+    ],
+    "e35": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "tolerance": 1e-8
+  },
+  "given": "Fixed inherited outer state, its four consumptions and bond price q, and each second-successor consumption. Expand both 16-way transition laws and also check the retained 8-by-8 representatives, with the model beta and agent-specific gamma. Interior E35 for W,I,F. D may be at its debt floor on either date.",
+  "relax": "Allow all strictly positive intermediate consumption and common positive intermediate bond prices to vary across histories; drop other equations, budget, collateral, transition and other inheritance restrictions in the impossibility test. Keep conditional probabilities and terminal-date consumption in the two-transition calculation. This treats even the two collateral twins separately if necessary.",
+  "test": "A_ij=beta^2 E_j[(C_i/C''_i)^gamma_i]. eps=1e-8 min(1,beta). Sum_j p_j A_ij/(q'_j+eps) lies below q+eps for all and above (1-2eps/L)(q-eps) for W,I,F, with L=min_j max_i p_j A_ij/(q+eps) on the full 16-way support. Compare all ordered pair ratios versus the relaxed upper/lower ratio with denominator W,I,F. Also certify a common convex combination for the three ratios to W or a separating linear inequality using I,F both signs and D upper only. Positive control uses actual original controls. Preserve numerical uncertainty. If strictly separated, report lower bounds on endpoint log-consumption movements at fixed q using the ratio separation and a conservative envelope for L. No test against all possible joint equilibria.",
+  "public": "Aggregates and signatures only. Full controls, direction labels per address, consumption arrays, diagnostic coefficients and private paths stay local.",
+  "prior": {
+    "registration": "fcaa1eed5bbacb2e5d20ca906ba3aab71cba77d3a06a46c525f5ddd557abd0b7",
+    "calculation": "834e572fd2e0fea560dd60dac7a7f50431efa1ab9ac063c318bbce02cd66d03a",
+    "replay": "81488bc975461e60d0e5c031e79b6bb6eef3420774cb7077b92a7747f2d39d49",
+    "short_plan": "db74b08ee7ab5dd4036203d57e8432b27ade035d38fac81ff65b12e93d7df07d",
+    "short_code": "d0fd72e5694f6560de1ab42dbc1c71732c13ce6bb4cd6df9cc828a4e98d624ce",
+    "short_replay": "2500085198a2e7f171b093c4ac758f3a71512131fd38547499bc4ea8a50cba8d"
+  },
+  "posthoc": {
+    "utility_gamma": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "beta": 0.99,
+    "weight_F_lower": [
+      21,
+      100
+    ],
+    "weight_D_upper": [
+      79,
+      100
+    ],
+    "note": "Public reconstruction after the private test. Round the discovered separator weights to hundredths and certify again using exact fractions. Keep q fixed. For endpoint consumption factors in [1/s,s], replace L by L/s^4, R_F by R_F*s^6 and R_D by R_D/s^6 for a lower bound. Report the strict side after 45 dyadic steps on [1,2], using 1-1/s <= log(s) and flooring to 1e-9. No inferred probability or economic calibration."
+  }
+}

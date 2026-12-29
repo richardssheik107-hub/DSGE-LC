@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 826 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 836 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–905 | [历史约束和市场联合核验](#section-576) | 197 |
+| 576–915 | [历史约束和市场联合核验](#section-576) | 207 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–905　历史约束和市场联合核验
+### 576–915　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1418,6 +1418,16 @@
 | 903 | [进出口跨期能否填上两地实物账的缺口](903_lc_dispatch_hours_customs.md) | [结果](validation/lc_evidence_dispatch_hours_customs_20261230.json) |
 | 904 | [计入其他库存，能解释合计用量比的缺口吗](904_lc_dispatch_hours_perimeter.md) | [程序](../scripts/lc_evidence/dispatch_hours_perimeter.py) · [结果](validation/lc_evidence_dispatch_hours_perimeter_20261230.json) · [测试](../tests/test_lc_dispatch_hours_perimeter.py) |
 | 905 | [另刊全国耗用能否与两环成品物量闭合](905_lc_dispatch_hours_meter.md) | [程序](../scripts/lc_evidence/dispatch_hours_meter.py) · [结果](validation/lc_evidence_dispatch_hours_meter_20261230.json) |
+| 906 | [高库存开端的父子层能否共同清算](906_lc_dispatch_hours_splice.md) | [程序](../scripts/lc_evidence/dispatch_hours_splice.py) · [结果](validation/lc_evidence_dispatch_hours_splice_20261230.json) |
+| 907 | [能否只调中间一期融资来修复高库存开端的债券条件](907_lc_dispatch_hours_bond_bridge.md) | [程序](../scripts/lc_evidence/dispatch_hours_bond_bridge.py) · [结果](validation/lc_evidence_dispatch_hours_bond_bridge_20261230.json) · [测试](../tests/test_lc_dispatch_hours_bond_bridge.py) |
+| 908 | [把已知的下月消息与上月状态分开](908_lc_dispatch_hours_strip.md) | [程序](../scripts/lc_evidence/dispatch_hours_strip.py) · [结果](validation/lc_evidence_dispatch_hours_strip_20261230.json) |
+| 909 | [二月和三月从同一个一月开端出发](909_lc_dispatch_hours_common.md) | [程序](../scripts/lc_evidence/dispatch_hours_common.py) · [结果](validation/lc_evidence_dispatch_hours_common_20261230.json) |
+| 910 | [报价单行开端的有限位移复核](910_lc_dispatch_hours_secant.md) | [结果](validation/lc_evidence_dispatch_hours_secant_20261230.json) |
+| 911 | [需求和材料预告能否直接放进原状态](911_lc_dispatch_hours_queued.md) | [程序](../scripts/lc_evidence/dispatch_hours_queued.py) · [测试](../tests/test_lc_dispatch_hours_queued.py) |
+| 912 | [同一个月末，延续和重置会留下怎样的物量差](912_lc_dispatch_hours_reset.md) | [程序](../scripts/lc_evidence/dispatch_hours_reset.py) · [结果](validation/lc_evidence_dispatch_hours_reset_20261230.json) |
+| 913 | [固定矿耗能否把两种矿价换算成制盐成本差](913_lc_dispatch_hours_recipes.md) | [程序](../scripts/lc_evidence/dispatch_hours_recipes.py) · [结果](validation/lc_evidence_dispatch_hours_recipes_20261230.json) · [测试](../tests/test_lc_dispatch_hours_recipes.py) |
+| 914 | [看到上月三档报价，能分清过去的状态和即将兑现的变化吗](914_lc_dispatch_hours_projection.md) | [程序](../scripts/lc_evidence/dispatch_hours_projection.py) · [结果](validation/lc_evidence_dispatch_hours_projection_20261230.json) |
+| 915 | [高库存下改动父决策后，第 3 支还能完整解出吗](915_lc_dispatch_hours_inherit.md) | [程序](../scripts/lc_evidence/dispatch_hours_inherit.py) · [结果](validation/lc_evidence_dispatch_hours_inherit_20261230.json) |
 
 [返回分主题目录](#分主题目录)
 

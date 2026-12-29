@@ -1,0 +1,21 @@
+{
+  "id": 909,
+  "date": "2026-12-30",
+  "status": "Retrospective comparison registered after observing unequal January demand roots and earlier #708/#776 findings, before this paired decomposition. No solver, fitted filter or change to D scores.",
+  "sources": [571, 607, 708, 733, 776, 778, 810, 816, 819, 828, 860, 873, 900],
+  "trees": ["2026-02", "2026-03"],
+  "roles": ["February opening, primary common history", "March opening, retrospective original March and algebraic February check only"],
+  "dates": ["2026-01", "2026-02", "2026-03"],
+  "layers": [0, 1, 2],
+  "counts_per_tree_group": [8, 64, 512],
+  "rule": "i1_near",
+  "arm": "both",
+  "observables": ["real_spot", "output", "plant_stock", "basis", "leg1", "leg2", "plan"],
+  "contracts": [["LC2603", "LC2604"], ["LC2604", "LC2605"]],
+  "target": "Signed #873 close and settle, log ratios. Match issue codes H,J to exit F,H. Test LC2604 telescoping at the same February H. The second March leg directly uses the fourth-layer spot.",
+  "hits": "Original #733 directions with dead zone 1e-10 plus absolute error <=0.01 per first four. Both same-code legs use absolute error <=0.01 only. Also count output, stock, their intersection and parent plan separately, raw absolute bands and signed-close; #810 plan display interval separately. February parent and branch repeat exactly eight times on March edges.",
+  "timing": "Both roots in January. Keep own February plan input and March retrospective input distinct. March announcement and February quote cannot update the January decision. No certification of a real-time rule.",
+  "audit": "A and B independently replay all 16 signed controls, both collateral signs, 16-way transitions and stored #816 checks, raw ore balances, #708 physical flows, #810 plan and #819/#828 marks. Reconcile original-month addresses with #733/#873. Use no cross-tree paths.",
+  "thresholds": {"residual": 1e-8, "comparison": 1e-10, "band": 0.01, "dead": 1e-10},
+  "public": "No commercial row values, no private paths. Aggregate hit counts, aggregate model-only movement and hashes."
+}
