@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 807 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 812 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–886 | [历史约束和市场联合核验](#section-576) | 178 |
+| 576–891 | [历史约束和市场联合核验](#section-576) | 183 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–886　历史约束和市场联合核验
+### 576–891　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1399,6 +1399,11 @@
 | 884 | [厂商愿意留货时，工人和厂商能否接受同一债价](884_lc_dispatch_industry_joint_debt.md) | [结果](validation/lc_evidence_dispatch_industry_joint_debt_20261229.json) |
 | 885 | [按原来的消费比例，下游还有没有钱接货](885_lc_dispatch_industry_receipt_cash.md) | [结果](validation/lc_evidence_dispatch_industry_receipt_cash_20261229.json) |
 | 886 | [放开买方的贴现核后，原采购量还能保留吗](886_lc_dispatch_industry_buyer_order.md) | [程序](../scripts/lc_evidence/dispatch_model.py) · [结果](validation/lc_evidence_dispatch_industry_buyer_order_20261229.json) |
+| 887 | [实际债价与一个月中债即期曲线的量级](887_lc_dispatch_industry_bond_scale.md) | [结果](validation/lc_evidence_dispatch_industry_bond_scale_20261229.json) |
+| 888 | [统一资金价格，能解释多少升贴水偏差](888_lc_dispatch_industry_funded_storage.md) | [结果](validation/lc_evidence_dispatch_industry_funded_storage_20261229.json) |
+| 889 | [在模型自己的分支上，联合误差可能有多大](889_lc_dispatch_industry_score_support.md) | [结果](validation/lc_evidence_dispatch_industry_score_support_20261229.json) |
+| 890 | [异常月份集中在一小段时间，能解释联合偏差吗](890_lc_dispatch_industry_episode_bound.md) | [结果](validation/lc_evidence_dispatch_industry_episode_bound_20261229.json) |
+| 891 | [主模型取舍与下一次重解的条件](891_lc_dispatch_industry_model_gate.md) | — |
 
 [返回分主题目录](#分主题目录)
 

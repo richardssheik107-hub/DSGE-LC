@@ -1,0 +1,7 @@
+{
+  "id": 890,
+  "question": "Could a single brief episode explain the excess score in #889? Determine the minimum number of affected outcomes required for each D marginal and raw joint score separately. This is one robustness check on the original 14 outcomes, not a new sample or event selection.",
+  "source": "Use sealed #889 D losses, all dates, first five columns, identical shared letters. Raw 14-month comparisons, and the same observations with a hypothetically favorable .01 error in every coordinate at every date. No additional alternative, no rescore of published work.",
+  "logic": "Give a proposed explanation full credit on each affected date so the contribution to observed minus synthetic score is exactly zero. Keep unaltered D outcomes elsewhere. Bound an unaffected outcome perturbation by .02 ES and .01 CRPS. Minimize remaining total excess across shared letters and every possible set of k affected dates. Also solve with k consecutive dates. Compare to a looser unconstrained per-month calculation; independently verify by exact enumeration of date masks. Count the earliest k not strictly positive using arithmetic guard of 1e-10 per original date. This is a lower bound on directly affected monthly outcomes, not shock events, bad records, persistence or causation.",
+  "budget": "One run of interval DP and a second method, no data selection or solve. No event labels or policy recommendation based on cherry-picked dates. Stop this diagnostic family after the check."
+}
