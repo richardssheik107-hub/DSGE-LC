@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 733 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 736 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–812 | [历史约束和市场联合核验](#section-576) | 104 |
+| 576–815 | [历史约束和市场联合核验](#section-576) | 107 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–812　历史约束和市场联合核验
+### 576–815　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1325,6 +1325,9 @@
 | 810 | [内部排产为何在月均上总低于实产](810_lc_dispatch_plan_tilt.md) | [结果](validation/lc_evidence_dispatch_plan_tilt_20261229.json) |
 | 811 | [把两个交货月接在一起，市场解释能否改善](811_lc_dispatch_dependence.md) | [结果](validation/lc_evidence_dispatch_dependence_20261229.json) |
 | 812 | [哪类冲击的跨月联系影响库存与升贴水评分](812_lc_dispatch_dependence_shocks.md) | [结果](validation/lc_evidence_dispatch_dependence_shocks_20261229.json) |
+| 813 | [外采锂辉石提前锁单，能否锁住次月到厂量](813_lc_dispatch_arrival_evidence.md) | — |
+| 814 | [自营锂辉石到货能否提前一期定量](814_lc_dispatch_arrival_probe.md) | [程序](../scripts/lc_evidence/dispatch_arrival_probe.py) · [结果](validation/lc_evidence_dispatch_arrival_probe_20261229.json) · [测试](../tests/test_lc_dispatch_arrival_probe.py) |
+| 815 | [提前确定自营辉石到货，能否改善排产、发货和厂库](815_lc_dispatch_arrival_trial.md) | [程序](../scripts/lc_evidence/dispatch_arrival_model.py) · [结果](validation/lc_evidence_dispatch_arrival_trial_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
