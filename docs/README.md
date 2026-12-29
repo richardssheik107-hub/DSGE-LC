@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 746 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 750 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–825 | [历史约束和市场联合核验](#section-576) | 117 |
+| 576–829 | [历史约束和市场联合核验](#section-576) | 121 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–825　历史约束和市场联合核验
+### 576–829　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1338,6 +1338,10 @@
 | 823 | [上月需求和矿价能否帮助判断下月锂价和产量](823_lc_dispatch_industry_dynamics.md) | [程序](../scripts/lc_evidence/dispatch_industry_dynamics.py) · [结果](validation/lc_evidence_dispatch_industry_dynamics_20261229.json) |
 | 824 | [矿价是在辉石减产之前变化，还是与行业周期共同变化](824_lc_dispatch_industry_placebo.md) | [程序](../scripts/lc_evidence/dispatch_industry_placebo.py) · [结果](validation/lc_evidence_dispatch_industry_placebo_20261229.json) |
 | 825 | [下月跨月价差应当与哪两份合约比较](825_lc_dispatch_industry_futures.md) | [程序](../scripts/lc_evidence/dispatch_industry_strip.py) · [结果](validation/lc_evidence_dispatch_industry_futures_20261229.json) |
+| 826 | [将同合约基准带回原来 22 个月](826_lc_dispatch_industry_match.md) | [程序](../scripts/lc_evidence/dispatch_industry_match.py) · [结果](validation/lc_evidence_dispatch_industry_match_20261229.json) |
+| 827 | [日历控制能解释多少留段误差](827_lc_dispatch_industry_projection.md) | [程序](../scripts/lc_evidence/dispatch_industry_projection.py) · [结果](validation/lc_evidence_dispatch_industry_projection_20261229.json) |
+| 828 | [同一对合约到了下个月，原持仓能否支持它们的定价](828_lc_dispatch_industry_third.md) | [程序](../scripts/lc_evidence/dispatch_industry_third.py) · [结果](validation/lc_evidence_dispatch_industry_third_20261229.json) |
+| 829 | [固定两份合约后，模型能解释下个月的价差重估吗](829_lc_dispatch_industry_reprice.md) | [程序](../scripts/lc_evidence/dispatch_industry_reprice.py) · [结果](validation/lc_evidence_dispatch_industry_reprice_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

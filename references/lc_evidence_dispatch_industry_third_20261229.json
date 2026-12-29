@@ -1,0 +1,13 @@
+{
+  "id": 828,
+  "after": [
+    816,
+    819,
+    825,
+    826
+  ],
+  "objective": "Test same-code repricing within the archived finite D, without projecting observed previous spreads onto the solved states. No new fit, branch selection, perpetual or currently tradable claim. Prior #819 and #826 failures stand.",
+  "design": "Preserve all old decisions; at layers 0 and 1 add one zero-supply, one-period futures position J exited next month at its then second quote H'. Total absolute holding in all three legs <= original L. Layer 2 has F,H; layer 3 F only. Cash settlements before new trades. Original collateral convention with slack at zero far holdings, no daily margin or credit spread. Pointwise marginal support only. No new parameter. Either corroborate all nodes or report unsupported candidate, no equilibrium inference if any original discrepancy or KKT failure.",
+  "identity": "At each parent and for each industrial/financial owner i calculate v_i(X)=E[M_i X]/E[M_i], with CRRA consumption ratios, J=v_F(H'), H=v_F(F'). Confirm original near and second values, old ledger and branch probability, six vertices, scaled and unscaled best gain, interior pricing, net zero new holdings and zero additional transfer and no change in budgets. No pooling SDF across parents. Preserve signed duplicate roots and folded eight versus 16 support. F/H/J are first/second/third here; codes move together. No arbitrary third quote at 2 or terminal.",
+  "gates": "Original raw and scaled 1e-8, algebraic 1e-10. Authenticate entire #816 and #819 at A/B, 176 cells x two signs x 9 parents = 3168 tests and 50688 expanded payments. Financing kernel identity E[M_F F' exp(u)]/E[M_F F']=1 and bracket min u<=0<=max u, u=log(H'/F')-log(J/H). Check E[u] from log ratios of mean levels to quotes plus differences of log Jensen terms at each parent. Constant H'/F' implies zero revaluation at all branches. Report unpriced, unsupported, or invalid states, do not replace them."
+}

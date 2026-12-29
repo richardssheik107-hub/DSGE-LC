@@ -1,0 +1,10 @@
+{
+  "id": 827,
+  "after": [
+    823,
+    824
+  ],
+  "purpose": "Explore fragility of high-dimensional calendar projection. Exactly one nested block removal; post hoc, does not replace #823. All outcomes, both proxy pairs, real and nominal h1, original dates, daily flow, no extra lag search. Keep linear drift, constant and lagged outcome and real price (if distinct), remove two harmonic plus nine official calendar terms as one block. No de-seasonal interpretation for reduced baseline. Original 19 then 14 with coefficients frozen; unchanged transfer criterion incl perturbation signs, full sample slope and omissions for reduced system.",
+  "verification": "For each fitted rule base, demand, ore, both, use training-only QR orthogonalization of the removed block W relative to reduced X. On each held row verify full prediction = reduced + delta using residualized W. Hat norm² (external leverage; can exceed 1) = reduced plus incremental. Verify predictions and scores from saved #823, controls, no interpolated levels. For each block report MSE_full-MSE_reduced=E[delta²]+2E[(reduced−y)delta], marked target of greatest external leverage, mean leverage, no test point treated as model selection. Retain zero as separate benchmark, expose unresolved failures. Same tolerances as #823; reconstruction differences <=1e−8.",
+  "decision": "Joint calendar conditioning is a material explanation only if reduced fit restores original transfer test in both periods and the full fit raises error in both; count these, separate improved numerical forecast without restoration. Lag directions without forecast dominance remain descriptive. No model change."
+}
