@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 678 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 683 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–753 | [历史约束和市场联合核验](#section-576) | 49 |
+| 576–757 | [历史约束和市场联合核验](#section-576) | 54 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–753　历史约束和市场联合核验
+### 576–757　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1252,6 +1252,7 @@
 | 716 | [716–718　局部区块通过后，为什么上一期又超差](716_lc_dispatch_ancestor.md) | [结果](validation/lc_evidence_dispatch_ancestor_20261228.json) |
 | 719 | [三方持仓同时满足限额后，整树能走多远](719_lc_dispatch_feasible.md) | [结果](validation/lc_evidence_dispatch_feasible_20261228.json) |
 | 720 | [新增五个交货月份的价格与公告时点](720_lc_dispatch_early.md) | [结果](validation/lc_evidence_dispatch_early_20261228.json) |
+| 722 | [721–722　八个高库存后继解出后能否接回原决策](722_lc_dispatch_rolling.md) | [结果](validation/lc_evidence_dispatch_rolling_review_20261229.json) |
 | 726 | [延后提货能否同时解释本月累库和下月出库](726_lc_dispatch_absorption.md) | [结果](validation/lc_evidence_dispatch_absorption_20261229.json) |
 | 728 | [金融部门净仓为零时，期货风险溢价从哪里来](728_lc_dispatch_financing.md) | [结果](validation/lc_evidence_dispatch_financing_ledger_20261229.json) |
 | 732 | [提前提货和跨月欠交能解释多少库存变化](732_lc_dispatch_backlog.md) | [结果](validation/lc_evidence_dispatch_backlog_20261229.json) |
@@ -1270,6 +1271,10 @@
 | 751 | [排产、执行和价格如何一起变化](751_lc_dispatch_execution_clock.md) | [结果](validation/lc_evidence_dispatch_execution_clock_20261229.json) |
 | 752 | [把已付款未提货和机动欠交放进同一条库存路径](752_lc_dispatch_pickup_rights.md) | [结果](validation/lc_evidence_dispatch_pickup_rights_20261229.json) |
 | 753 | [把下游接货与当期投入分开，足以解释厂库和正极库存吗](753_lc_dispatch_buyer_carry.md) | [结果](validation/lc_evidence_dispatch_buyer_carry_20261229.json) |
+| 754 | [产量来源和厂库来源分别改变了哪些判断](754_lc_dispatch_source_cross.md) | [结果](validation/lc_evidence_dispatch_source_cross_20261229.json) |
+| 755 | [同一份计划和一次实产能否同时落在原有产线范围内](755_lc_dispatch_plan_support.md) | [程序](../scripts/lc_evidence/dispatch_plan_support.py) · [结果](validation/lc_evidence_dispatch_plan_support_20261229.json) · [测试](../tests/test_lc_dispatch_plan_support.py) |
+| 756 | [月末在途能否单独解释四月正极去库](756_lc_dispatch_transit_bound.md) | [结果](validation/lc_evidence_dispatch_transit_bound_20261229.json) |
+| 757 | [复产和发货需要一起调整吗](757_lc_dispatch_flow_support.md) | [结果](validation/lc_evidence_dispatch_flow_support_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
