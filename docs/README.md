@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 793 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 798 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–872 | [历史约束和市场联合核验](#section-576) | 164 |
+| 576–877 | [历史约束和市场联合核验](#section-576) | 169 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–872　历史约束和市场联合核验
+### 576–877　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1385,6 +1385,11 @@
 | 870 | [提前交货的预期，在三月和四月合约之间留下了吗](870_lc_dispatch_industry_export_date.md) | [结果](validation/lc_evidence_dispatch_industry_export_date_20261229.json) |
 | 871 | [电池出口更集中在三月吗](871_lc_dispatch_industry_batteries.md) | [结果](validation/lc_evidence_dispatch_industry_batteries_20261229.json) |
 | 872 | [下一次求解要先排除什么](872_lc_dispatch_industry_decision_next.md) | — |
+| 873 | [两份期货的共同波动，多少随现货一起变动](873_lc_dispatch_industry_spot_leg.md) | [结果](validation/lc_evidence_dispatch_industry_spot_leg_20261229.json) |
+| 874 | [同一段行情里，两份厂库统计给出了不同的价库关系](874_lc_dispatch_industry_stock_moment.md) | [结果](validation/lc_evidence_dispatch_industry_stock_moment_20261229.json) |
+| 875 | [拿掉目标排产后，压力月同码重估是否恢复](875_lc_dispatch_industry_opening_clock.md) | [结果](validation/lc_evidence_dispatch_industry_opening_clock_20261229.json) |
+| 876 | [价库协方差是否只由一个月带来](876_lc_dispatch_industry_cov_bound.md) | [结果](validation/lc_evidence_dispatch_industry_cov_bound_20261229.json) |
+| 877 | [发货与现货调整后，次月期货还能否同时对上](877_lc_dispatch_industry_roll_support.md) | [结果](validation/lc_evidence_dispatch_industry_roll_support_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

@@ -1,0 +1,12 @@
+{
+  "id": 874,
+  "after": [
+    837,
+    838,
+    873
+  ],
+  "question": "Do the covariance gaps between real price changes and end-of-month inventory survive changes in measurement? Check whether the primary covariance is outside the maximum over shared letters in the frozen D support. Descriptive retrospective, not a target for fitting.",
+  "windows": "Fixed #860 four periods. Primary #733 Mysteel monthly plant tonnes. Separately compare #837 refinery, downstream, sum of the two and refinery share, both vintages matched. Retain same report pairs separately. One omission and every two omissions as influence checks, no selection. Keep gaps in calendar, original interventions unchanged.",
+  "targets": "Use log change on the original D10 real spot, both common real contract moves and price-relative movements. Check exactly additive covariance split log refinery = log subtotal + log refinery share. Also compare with Q per day and stocks divided by daily output, only for original matching output scope, never substitute plant stock for ownership.",
+  "test": "Screen D covariance upper bound using Cov(X,Y)=(Var(X+sY)-Var(X-sY))/(4s) with fixed s=1 in common log units. For any a,b, bound using max over shared calendar of mean((X-a)(Y-b)) plus bound for absolute product of mean deviations, and independently use Var(X+Y)<=mean square of centered sum, Var(X-Y)>=0. Retain a feasible path lower bound on maximum. No extra solve. Do not infer exclusion from a loose feasible lower bound."
+}
