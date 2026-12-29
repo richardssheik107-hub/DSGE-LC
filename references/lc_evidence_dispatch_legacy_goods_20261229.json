@@ -1,0 +1,15 @@
+{
+  "id": 742,
+  "source": [
+    726,
+    732,
+    738
+  ],
+  "cohort": "All consecutive pairs of frozen D, no target after first March 2025 or June 2026. Primary 20 windows, separately 9 where first reported factory stock rises. Four net overdraft counterexamples fixed as in 732 before calculation.",
+  "scope": "A necessary test only. Allow outstanding flexible orders physically secured exclusively in the original free stock just before the first month. No extra initial inventory, paid lots, contracts, imports, logistics, prices or production changes. Use matched production and the same two observation bands as #732. This is not a claim that these goods have real customer owners.",
+  "flow": "C = .99 B0 where 0<=B0<=initial seller free. F1,F2 original D flexible amounts. u=F1+C-f1. For u>=0 carry .99u. For u<0 use a portion of F2 in advance, never more than F2. f2=F2+.99 max(u,0)+min(u,0)-K; K is nonnegative and funded from remaining unassigned seller stock. Support is checked with and without early delivery and with terminal K=0 or allowed positive. Old and new quantities mix in a common queue; no promise to clear the oldest lot first. Initial inherited excess must be identified before the first shock if interpreted as a decision. Keep nonnegative physical volumes throughout. No borrow from month 3.",
+  "comparisons": "Match #732 at C=0; registered C range only. Central and joint half-step feasibility per path. For central matched observations also maximize supported paths with a single C per pre-month node and one u for each realized first-month history fixed across all eight second shocks. This is an ex post support envelope, not a decision rule or likelihood. Equal weights for dates and full address weights within each date. No merging across origins.",
+  "tolerance": 1e-9,
+  "band": 0.01,
+  "survival": 0.99
+}

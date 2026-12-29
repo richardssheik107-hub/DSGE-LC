@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 664 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 670 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–733 | [历史约束和市场联合核验](#section-576) | 35 |
+| 576–743 | [历史约束和市场联合核验](#section-576) | 41 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–733　历史约束和市场联合核验
+### 576–743　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1256,6 +1256,12 @@
 | 728 | [金融部门净仓为零时，期货风险溢价从哪里来](728_lc_dispatch_financing.md) | [结果](validation/lc_evidence_dispatch_financing_ledger_20261229.json) |
 | 732 | [提前提货和跨月欠交能解释多少库存变化](732_lc_dispatch_backlog.md) | [结果](validation/lc_evidence_dispatch_backlog_20261229.json) |
 | 733 | [733–734　公告排产、实际生产与联合概率基准](733_lc_dispatch_forecast.md) | [程序](../scripts/lc_evidence/dispatch_forecast_inputs.py) · [结果](validation/lc_evidence_dispatch_forecast_20261229.json) |
+| 738 | [耗用增加时，下游会补库还是去库](738_lc_dispatch_downstream.md) | [结果](validation/lc_evidence_dispatch_downstream_20261229.json) |
+| 739 | [期货报价、次月现货与交割终值](739_lc_dispatch_delivery_terminal.md) | [结果](validation/lc_evidence_dispatch_delivery_terminal_20261229.json) |
+| 740 | [补提旧货能挤掉多少次月新采购](740_lc_dispatch_displacement.md) | [结果](validation/lc_evidence_dispatch_displacement_20261229.json) |
+| 741 | [厂库减少的货能否在下游库存中全部找到](741_lc_dispatch_transfer.md) | [程序](../scripts/lc_evidence/dispatch_transfer_evidence.py) · [结果](validation/lc_evidence_dispatch_transfer_20261229.json) |
+| 742 | [期初真有货待交，能解释多少连续两月的厂库变化](742_lc_dispatch_legacy_goods.md) | [结果](validation/lc_evidence_dispatch_legacy_goods_20261229.json) |
+| 743 | [为什么 2026 年 3—4 月使用旧货仍不够](743_lc_dispatch_legacy_calendar.md) | [结果](validation/lc_evidence_dispatch_legacy_calendar_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
