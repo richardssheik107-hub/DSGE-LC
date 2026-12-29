@@ -1,0 +1,14 @@
+{
+  "id": 763,
+  "parents": [
+    646,
+    752,
+    754,
+    760,
+    762
+  ],
+  "aim": "Can a common free inventory combined with two different but stable ownership conventions explain simultaneous plant-stock changes? Post hoc. Single-month screens examined in exploratory review. Keep the #754 16 paired windows unaltered and disclose expansions and missing windows. Never infer which report is correct.",
+  "mechanism": "Given the D order ledger, common free inventory may take any nonnegative values. At each of three endpoints in each source, measured stock, up to an arbitrary fixed positive factor, is free + seller earmark + lambda*customer reserved + nu*paid pending. Independent lambda,nu from [0,1] for each source. Require the same decisions and same lambda and nu within both months. No supply, demand or price equations. Treat half-widths and prior output from each source separately, two dates share the middle observation. No cross-vintage linkage.",
+  "tests": "Original archived initial free inventory vs any nonnegative opening. Exact publication intervals vs intervals allowing a measurement error .01 of the largest corresponding output per change, including cumulative bound. Stock at the first observation has only its printed half-width. Allow the two reports separate proportional scales and separate movement errors. No new LP if infeasibility can be proved with a direct bound; otherwise primal/dual certificate. Require finite positive source scale via positive locked amount. Check independently with relaxed endpoints. No common branch across dates from different parent histories. Do not treat outer bounds as actual evidence of equal survey coverage or of ownership composition.",
+  "decision": "If any window empty in the most permissive case, reject changing inclusion of customer goods as a sole explanation on all windows with archived batches, retain both sources without averaging. Preserve 2024-11 and 2025-02 expansion as flags, original source windows mandatory. No estimation or new model solve."
+}

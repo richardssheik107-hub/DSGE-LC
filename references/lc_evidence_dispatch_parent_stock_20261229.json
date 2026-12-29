@@ -1,0 +1,17 @@
+{
+  "id": 765,
+  "parents": [
+    571,
+    607,
+    735,
+    759,
+    761,
+    762,
+    764
+  ],
+  "aim": "Determine whether the plant opening ratios needed for #762 are attainable by earlier spot dispatch, before choosing any of the next eight children. Post hoc rejection test. Keep the #762 pure observation interval in full (fixed D prices and production here are conditions on the producer, not a requirement to match all those observations with the witness). No historical state resets, no estimate or policy change.",
+  "universe": "All 216 parents of 20 windows. One value per parent, no picking the realized branch. Count openings, windows, first-date accumulation subset, and original failed windows. Separately check the most generous root rounding on covers with subsequent decisions held fixed: use both the raw ratio interval and the common production denominator with the already fixed early plan ratio. This upper bound ignores the second month joint history of shared anchors.",
+  "physical": "Keep parent output, all contractual flows, incoming inherited inventory, and job assignments. If x is the end-of-parent free quantity then f=f_D+I_D-x>=0, S=x+held+reserve. All decisions in the last step before observing the realization. Do not backward-splice later stocks or change the first recorded realization. Nonnegative free inventories only, zero sales as a closed outer bound.",
+  "price": "For a fixed original vector of eight successor production levels, batches and discount factors let all eight successor flexible shipments be anywhere between 0 and nonnegative terminal free inventory. Drop the buyer, all further descendants and general equilibrium conditions. Keep the parent spot fixed. First allow any positive successor prices in closure satisfying only the original producer position side and conditional futures projection (long distance>eps implies producer value <= F+eps, short distance>eps implies >=F-eps). Then use all original successor prices. Recompute current and successor urgency. At stocks above itol require the carry gradient interval to meet [-gtol,+gtol], on the near-zero face require only >=-gtol. These are outer conditions of the original tolerances including 1e-8, not sufficient. Freeze the parent price, discount kernel and stock adjustment technology, not consumption allocations as counterfactual outcomes. No claims about different price or quantity paths.",
+  "proof": "Verify k>a(1-d)ud, nonnegative opportunity slopes, full D control, realized projection and constrained inventories. Use monotone extrema, cross-check independently. Report the minimum parent shipment change from D in units of parent output required by the pure physical bound. Do not add synthetic prior data, cap variants or new trees. When excluded even with flexible conditional prices, stop this stand-alone route."
+}
