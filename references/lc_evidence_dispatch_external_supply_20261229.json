@@ -1,0 +1,48 @@
+{
+  "id": 806,
+  "stage": "Retrospective, after inspecting monthly signs and cumulative bounds. Measurement only, no refitting, publication of source levels or changes to market tests.",
+  "references": [
+    606,
+    615,
+    741,
+    787,
+    798,
+    803
+  ],
+  "sources": [
+    "2025-09-20",
+    "2026-02-23",
+    "2026-05-23"
+  ],
+  "selection": "Each #741 edition independently. All non-E consecutive intervals with an observed opening. Show 2025 May to December in both complete editions, the same end starting in June and August, August through November and the long post-July 2025 interval ending April 2026 in the latest edition. April 2025 as opening only in main case. No rolling restart.",
+  "windows": {
+    "main": [
+      "2025-05",
+      "2025-12"
+    ],
+    "skip_may": [
+      "2025-06",
+      "2025-12"
+    ],
+    "autumn": [
+      "2025-08",
+      "2025-11"
+    ],
+    "aug_dec": [
+      "2025-08",
+      "2025-12"
+    ],
+    "long": [
+      "2025-08",
+      "2026-04"
+    ]
+  },
+  "bound": "Reported battery lithium carbonate use B against all domestic Q plus opening refinery R, or separately opening total T with no closing reserve, no losses and all grades exchangeable. Maximum nonnegative prefix gap. Allow independent symmetric printed bands on B, Q, initial stock, and separately trade and total demand. Check full-trade cumulative availability against D and exports with observed totals only at entry. No claim of joint inventory fit.",
+  "radii_tonnes": [
+    0.5,
+    2
+  ],
+  "sensitivity": "Main case only, also expand monthly Q upper endpoints by one percent, and test most permissive cross-edition endpoints without stitching a history. Count signed complete-window exclusions per edition. Compare main gap to cumulative gross imports of the same balance sheet and the independent two-source reporting envelope of #615, retaining conflicts.",
+  "private": "external806",
+  "public": "Aggregate intervals in ppm, counts and signature only."
+}

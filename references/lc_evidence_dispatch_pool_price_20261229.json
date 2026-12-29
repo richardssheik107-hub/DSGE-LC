@@ -1,0 +1,21 @@
+{
+  "id": 804,
+  "parents": [
+    733,
+    739,
+    774,
+    788,
+    803
+  ],
+  "scope": "Only after the entire #803 numerical gate passes. Reuse both signed archives, 40 matched pairs and all successor addresses. No new equilibrium, parameter, branch draws or search. Four observed quantities and #803 promotion decision unchanged.",
+  "question": "In the same grade conditional pilot, how much does a change in the model basis reflect a changed current price, a changed expectation of the next spot, or a changed pricing kernel/portfolio interval? Distinguish the target-month quote from the prior contract used to predict that target. Ex-post diagnostic on the same pilot, not a market risk-premium estimate.",
+  "definitions": "At each parent and quote date b=log(F/P), m=E log(P'/P), g=log(E[P']/P), w=log(E[P']/F). Check b=m+(g-m)-w and dollar decomposition. Construct a crossed symmetric decomposition of log(F) into the effect of replacing successor prices under fixed normalized financier weights, cost of changing these weights under fixed prices, and residual log(F/v_F) due to binding portfolio/roundoff. Retain every position switch and all collateral signs; cross terms are accounting only, not equilibrium or causal. Compute errors of next spot from the preceding parent, separate from the same-date basis error.",
+  "aggregation": "Variable conditional variance is retained. Keep each D/candidate pair at same calendar address and same shock. Average moments within each date, dates equally. Report signs, absolute and RMS, and cancellation-resistant absolute component magnitudes. For basis loss change squared, attribute components by exact sum identity (model minus observed), using paired dates, with mean-error squared separate from branch-error squared. Do not infer an estimated premium from realized forecast errors.",
+  "terminal": "Use #739 exact crosswalk for the pilot overlap to compare realization using same-series spot vs reconstructed settlement. For each target preserve signed error difference and replace only the endpoint for both, if identical official contract support; if none mark missing. For partial coverage report eligible count and address conditions. No imputation.",
+  "tolerance": {
+    "raw": 1e-8,
+    "replay": 1e-10,
+    "zero": 1e-10
+  },
+  "confidentiality": "Only code and non-reconstructing aggregates. No actual levels, per-month outcomes or private input lines."
+}

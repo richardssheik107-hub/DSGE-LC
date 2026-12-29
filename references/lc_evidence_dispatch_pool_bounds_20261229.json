@@ -1,0 +1,35 @@
+{
+  "id": 802,
+  "parents": [
+    758,
+    789,
+    790,
+    793,
+    795,
+    798,
+    800
+  ],
+  "scope": "Retrospective after #800 was inspected. Register the additional lower bounds before evaluating them on the signed data. Same two-date D spot paths, charge spreads, buyer SDF and actual contract tranches. No re-solving or refitting.",
+  "roster": {
+    "windows": 20,
+    "parents": 216,
+    "branches": 72,
+    "addresses": 13824,
+    "growth": 6343
+  },
+  "breaks": [
+    "2024-11",
+    "2025-02"
+  ],
+  "groups": "Flag a window if either first or second target is an expansion month. Preserve all targets and #761 first-month accumulation membership. Also count rising windows outside expansion. The two months share an actual stock and an output; different windows may overlap.",
+  "units": "Use #789 levels. Both #758 stages divide production and inventory by the original pre-first output. Each production upper limit is the original toll amount plus installed self-operated capacity. Keep earlier commitments and original batches. No credit for prebuilt or held goods. Do not add paid pickup again.",
+  "limits": "Let x=aI0+Q1max-batch1 and y=a*x+Q2max-batch2. Bound V and U1 at x and V2 at y. Also use y-a*floor1 for the tightened bound, where floor1 is #800's optimistic physical resource bracket in original units. Report floor conflicts separately. Permit distinct favorable endpoint choices, and never force a positive floor on an unproved corner. Rebuild #800's 72 forced interiors per parent.",
+  "checks": "Compare direct free balances with differences from D and the two-stage queue equation with the change from original D. Keep the original #790 Euler tolerance. Count negative, within tolerance and positive residuals at unchanged D flow. Exclude if tight < -tol or lower_floor > tol. Separately count lower > tol before applying the floor. Equality stays unresolved. Do not interpret failure to exclude as an attainable Euler zero or a common decision.",
+  "intersection": "Join by first target, original parent and both successor indices. Keep prior growth exclusions explicitly. Original price comparison is #795 physical_logs frozen both versus #800 pool; new means pool without frozen. Report all, new and new surviving each order filter by address, distinct parent and window, not a success rate. No new LP. Require matching A and B private reconstructions before publishing aggregate counts only.",
+  "precision": {
+    "identity": 1e-10,
+    "euler": 1e-8,
+    "physical": 1e-9,
+    "log": 0.01
+  }
+}

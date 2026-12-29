@@ -1,0 +1,15 @@
+{
+  "id": 799,
+  "basis": [320, 322, 784, 786, 798],
+  "status": "Retrospective. The July to September 2025 contrast was selected after inspecting the data, trying other contrasts and solving the central three-month restriction. The anchor result and its conservative five-tonne test are known. Freeze this single contrast for all remaining checks. No out-of-sample inference.",
+  "anchor": ["2025-07", "2025-08", "2025-09"],
+  "levels": ["2020-01", "2025-09"],
+  "overlap": ["2023-01", "2025-09"],
+  "contrast": [1, -4, 3],
+  "half_tonnes": [0, 0.5, 5],
+  "panel": "d9515dfa5f148de8d759fb9d57467408cd0b6571783992baf06a53395053187c",
+  "check": "4b030343177eb80c63f25d7b5e68b0385564e28366aa998b9d20f2f8c96782df",
+  "inputs": "Only #322 inputs.csv in each edition. Use printed battery-grade output, total and the three primary routes in physical tonnes. Fourth category is the arithmetic remainder, never assigned to recycling. Check the industrial-grade complement only on exact partitions. #320 routes.csv only checks matched dates and levels, never fills cells.",
+  "scope": "Keep every consecutive triplet. Flag negative remainder or grade discrepancies separately. Report full exact partitions and the subset matching #320 in all three months. Overlapping dates are not replications. Use the same contrast on monthly levels, not growth rates.",
+  "test": "Fixed battery shares in [0,1] for each of the four categories. Check both signs, the 16 corners, supporting bounds for independent errors in five original columns including a single shared total, and the radius at which this contrast alone no longer separates. Check complement invariance and marginal bounds on the battery-grade spodumene intersection. Passing a projection need not yield a feasible monthly mapping. Never translate a route into saleable stock, contract performance or qualified receipts."
+}

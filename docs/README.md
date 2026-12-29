@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 718 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 727 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–797 | [历史约束和市场联合核验](#section-576) | 89 |
+| 576–806 | [历史约束和市场联合核验](#section-576) | 98 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–797　历史约束和市场联合核验
+### 576–806　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1310,6 +1310,15 @@
 | 795 | [实价上端能否缓解两期接货的资源约束](795_lc_dispatch_commit_reprice.md) | [结果](validation/lc_evidence_dispatch_commit_reprice_20261229.json) |
 | 796 | [现货重新定价后，首月期货能否与留货和采购相容](796_lc_dispatch_commit_valuation.md) | [结果](validation/lc_evidence_dispatch_commit_valuation_20261229.json) |
 | 797 | [同一组交货、留货和报价能否兑现](797_lc_dispatch_commit_profiler.md) | [结果](validation/lc_evidence_dispatch_commit_profiler_20261229.json) |
+| 798 | [同规格的合同到货和机动采购能否进入同一投入池](798_lc_dispatch_pool_evidence.md) | [程序](../scripts/lc_evidence/dispatch_model.py) |
+| 799 | [能从辉石增产推断电池级碳酸锂增供吗](799_lc_dispatch_grade_mapping.md) | [程序](../scripts/lc_evidence/dispatch_grade_mapping.py) · [结果](validation/lc_evidence_dispatch_grade_mapping_20261229.json) · [测试](../tests/test_lc_dispatch_grade_mapping.py) |
+| 800 | [合格实提和机动领用共池后的两期物量支持](800_lc_dispatch_pool_gate.md) | [程序](../scripts/lc_evidence/dispatch_pool_gate.py) · [结果](validation/lc_evidence_dispatch_pool_gate_20261229.json) |
+| 801 | [首月定价与发货方案能否离开误差带边缘](801_lc_dispatch_commit_interior.md) | [结果](validation/lc_evidence_dispatch_commit_interior_20261229.json) |
+| 802 | [共池签单的两侧必要界与同址比较](802_lc_dispatch_pool_bounds.md) | [程序](../scripts/lc_evidence/dispatch_pool_ceiling.py) · [结果](validation/lc_evidence_dispatch_pool_bounds_20261229.json) |
+| 803 | [同规格原料可以混用，生产商会多留货吗](803_lc_dispatch_pool_trial.md) | [结果](validation/lc_evidence_dispatch_pool_trial_20261229.json) |
+| 804 | [为什么改变采购方式后，平均升贴水只变了约三个基点](804_lc_dispatch_pool_price.md) | [结果](validation/lc_evidence_dispatch_pool_price_20261229.json) |
+| 805 | [修补继承报价和排产后，能否接回原高库存后继](805_lc_dispatch_roll_patch.md) | [结果](validation/lc_evidence_dispatch_roll_patch_20261229.json) |
+| 806 | [把期初库存全部用完，国产碳酸锂能否覆盖锂电耗用](806_lc_dispatch_external_supply.md) | [程序](../scripts/lc_evidence/dispatch_external_supply.py) · [结果](validation/lc_evidence_dispatch_external_supply_20261229.json) · [测试](../tests/test_lc_dispatch_external_supply.py) |
 
 [返回分主题目录](#分主题目录)
 
