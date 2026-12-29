@@ -1,0 +1,268 @@
+{
+  "id": 896,
+  "source": "7b877199216b2b0b8d9645fe7fb7bed36f5b508573ab94bc5e2ff3d483d7cf4e",
+  "private": "2df2e2466fe166530c598812e510beee402ccb4ed9fff7a640f7bc9131a16f29",
+  "counts": [
+    22,
+    1856,
+    2,
+    128
+  ],
+  "all": {
+    "close": {
+      "frozen_prior": {
+        "excluded": 5,
+        "min_directions": [
+          0,
+          0,
+          2,
+          11,
+          4,
+          0
+        ],
+        "price_only": 0,
+        "required": {
+          "spot": 12,
+          "basis": 11,
+          "slope": 0,
+          "output": 8,
+          "stock": 15
+        },
+        "anchor_veto": {
+          "over": 5,
+          "under": 0,
+          "mixed": 0
+        }
+      },
+      "observed_prior": {
+        "excluded": 0,
+        "min_directions": [
+          0,
+          0,
+          5,
+          16,
+          1,
+          0
+        ],
+        "price_only": 2,
+        "required": {
+          "spot": 9,
+          "basis": 6,
+          "slope": 0,
+          "output": 8,
+          "stock": 18
+        },
+        "anchor_veto": {
+          "over": 0,
+          "under": 0,
+          "mixed": 0
+        }
+      }
+    },
+    "settle": {
+      "frozen_prior": {
+        "excluded": 2,
+        "min_directions": [
+          0,
+          0,
+          4,
+          10,
+          6,
+          0
+        ],
+        "price_only": 0,
+        "required": {
+          "spot": 12,
+          "basis": 15,
+          "slope": 0,
+          "output": 10,
+          "stock": 17
+        },
+        "anchor_veto": {
+          "over": 2,
+          "under": 0,
+          "mixed": 0
+        }
+      },
+      "observed_prior": {
+        "excluded": 0,
+        "min_directions": [
+          0,
+          0,
+          6,
+          16,
+          0,
+          0
+        ],
+        "price_only": 2,
+        "required": {
+          "spot": 9,
+          "basis": 6,
+          "slope": 0,
+          "output": 8,
+          "stock": 18
+        },
+        "anchor_veto": {
+          "over": 0,
+          "under": 0,
+          "mixed": 0
+        }
+      }
+    }
+  },
+  "cases": {
+    "close": {
+      "pressure": {
+        "quote_only": {
+          "frozen_prior": {
+            "minimum": 3,
+            "required": {
+              "spot": "up",
+              "basis": "down",
+              "stock": "up"
+            }
+          },
+          "observed_prior": {
+            "minimum": 3,
+            "required": {
+              "spot": "up",
+              "basis": "down",
+              "stock": "up"
+            }
+          }
+        },
+        "historical": {
+          "frozen_prior": {
+            "minimum": 4,
+            "required": {
+              "spot": "up",
+              "basis": "down",
+              "stock": "up"
+            }
+          },
+          "observed_prior": {
+            "minimum": 3,
+            "required": {
+              "spot": "up",
+              "basis": "down",
+              "stock": "up"
+            }
+          }
+        }
+      },
+      "control": {
+        "quote_only": {
+          "frozen_prior": {
+            "minimum": 3,
+            "required": {
+              "basis": "up",
+              "output": "up",
+              "stock": "down"
+            }
+          },
+          "observed_prior": {
+            "minimum": 3,
+            "required": {
+              "output": "up",
+              "stock": "down"
+            }
+          }
+        },
+        "historical": {
+          "frozen_prior": {
+            "minimum": 3,
+            "required": {
+              "basis": "up",
+              "output": "up",
+              "stock": "down"
+            }
+          },
+          "observed_prior": {
+            "minimum": 3,
+            "required": {
+              "output": "up",
+              "stock": "down"
+            }
+          }
+        }
+      }
+    },
+    "settle": {
+      "pressure": {
+        "quote_only": {
+          "frozen_prior": {
+            "minimum": 3,
+            "required": {
+              "spot": "up",
+              "basis": "down",
+              "stock": "up"
+            }
+          },
+          "observed_prior": {
+            "minimum": 3,
+            "required": {
+              "spot": "up",
+              "basis": "down",
+              "stock": "up"
+            }
+          }
+        },
+        "historical": {
+          "frozen_prior": {
+            "minimum": 3,
+            "required": {
+              "spot": "up",
+              "basis": "down",
+              "stock": "up"
+            }
+          },
+          "observed_prior": {
+            "minimum": 3,
+            "required": {
+              "spot": "up",
+              "basis": "down",
+              "stock": "up"
+            }
+          }
+        }
+      },
+      "control": {
+        "quote_only": {
+          "frozen_prior": {
+            "minimum": 3,
+            "required": {
+              "basis": "up",
+              "output": "up",
+              "stock": "down"
+            }
+          },
+          "observed_prior": {
+            "minimum": 3,
+            "required": {
+              "output": "up",
+              "stock": "down"
+            }
+          }
+        },
+        "historical": {
+          "frozen_prior": {
+            "minimum": 3,
+            "required": {
+              "basis": "up",
+              "output": "up",
+              "stock": "down"
+            }
+          },
+          "observed_prior": {
+            "minimum": 3,
+            "required": {
+              "output": "up",
+              "stock": "down"
+            }
+          }
+        }
+      }
+    }
+  },
+  "model_solves": 0
+}

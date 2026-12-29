@@ -1,0 +1,154 @@
+{
+  "id": 901,
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_dispatch_hours_demand_20261230.json": "f5e1e1ae28f7bdcbd67f90fee154ee80d31b295dbfcaeb632c0d45f2454785a7",
+    "scripts/lc_evidence/dispatch_hours_demand.py": "b3d22ca98524175c9da3558cc8101d474efdb801e37d87f9124fb6f956a7738d",
+    "docs/901_lc_dispatch_hours_demand.md": "e8854513521659e4e943254bd7bf6bcc251b6ed9fa2c3ed976252b5d8677a544",
+    "tests/test_lc_dispatch_hours_demand.py": "fb5953c4d591140eb362b7e7a330537791f3ab02cd63efe7fdc2370c8fc3ff32",
+    "references/lc_evidence_dispatch_downstream_20261229.json": "8ab26dd8139ff4175db5228c4b2a04f1a88b6946627c933d7413f8557609094b",
+    "references/lc_evidence_dispatch_transfer_20261229.json": "16cc17bafe6e0d5489782716c61fa694803636feec4ddded3e2e5a2e874e8660",
+    "references/lc_evidence_dispatch_industry_route_demand_20261229.json": "5385660332c08a8b322cef25e15cbe168a08abaf53fc54e8b9d61ef9372c2f2c",
+    "scripts/lc_evidence/dispatch_downstream_evidence.py": "affd4b8ac80ec404d40bb99b4e9e09e4109537ad4b7e63eba7816e6ef00d960e",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5",
+    "docs/validation/lc_phase1_intake_20261216.json": "dd62d052dce69de00c12e926b08f55e83e7132fbccaae45c2480faddf2bdfcd7",
+    "references/core_panel_verification_20261210.json": "a827e69fb2d216a0d72a833666277b8d8f499b24ad42f1f715918e4547218971"
+  },
+  "prior": {
+    "registration": "41012d829c9440d34e0c678dbcc89c64d927b82c9a2a664c17698086de4a87ae",
+    "receipt": "041013273a93c89a1b08315ece4e9b46f47ee421d8b09debaa03b9cc2a5fc47b",
+    "sources": "cc9467dbdfff03f318276fe353337bf774b8f22d56b1eb807112e48b1bc7d793",
+    "replay": "e877d8fac539e0e4fda9635d8b29406e28cbc16e79e5a3cc0bf79389f576aab1"
+  },
+  "editions": 2,
+  "aggregate": {
+    "timing": {
+      "early": {
+        "months": 8,
+        "strict": 4,
+        "url_mismatch": 4,
+        "premature": 0,
+        "before": 0,
+        "next_observed": 4,
+        "before_next": 3
+      },
+      "late": {
+        "months": 14,
+        "strict": 10,
+        "url_mismatch": 3,
+        "premature": 1,
+        "before": 0,
+        "next_observed": 10,
+        "before_next": 7
+      }
+    },
+    "materials": {
+      "edition_months": 79,
+      "before": 0,
+      "distinct_total": 59,
+      "reported_total": 59
+    },
+    "primary": {
+      "early/t/strict": {
+        "levels": 4,
+        "changes": 1,
+        "triples": 0,
+        "matches": null,
+        "turns": null,
+        "matched_turns": null
+      },
+      "early/t/all": {
+        "levels": 8,
+        "changes": 7,
+        "triples": 6,
+        "matches": 6,
+        "turns": 2,
+        "matched_turns": 2
+      },
+      "early/t/d/strict": {
+        "levels": 4,
+        "changes": 1,
+        "triples": 0,
+        "matches": null,
+        "turns": null,
+        "matched_turns": null
+      },
+      "early/t/d/all": {
+        "levels": 8,
+        "changes": 7,
+        "triples": 6,
+        "matches": 5,
+        "turns": 2,
+        "matched_turns": 1
+      },
+      "late/t/strict": {
+        "levels": 10,
+        "changes": 9,
+        "triples": 8,
+        "matches": 8,
+        "turns": 1,
+        "matched_turns": 0
+      },
+      "late/t/all": {
+        "levels": 13,
+        "changes": 12,
+        "triples": 11,
+        "matches": 11,
+        "turns": 2,
+        "matched_turns": 1
+      },
+      "late/t/d/strict": {
+        "levels": 10,
+        "changes": 9,
+        "triples": 8,
+        "matches": 9,
+        "turns": 4,
+        "matched_turns": 4
+      },
+      "late/t/d/all": {
+        "levels": 13,
+        "changes": 12,
+        "triples": 11,
+        "matches": 12,
+        "turns": 4,
+        "matched_turns": 4
+      }
+    },
+    "common": {
+      "t": {
+        "pairs": 3,
+        "conflict": 0,
+        "first_matches": 2,
+        "second_matches": 2
+      },
+      "t/d": {
+        "pairs": 3,
+        "conflict": 1,
+        "first_matches": 3,
+        "second_matches": 2
+      }
+    },
+    "magnitude": {
+      "t": {
+        "min_total_change_gap_bp": 3185,
+        "zero_in_gap": 0
+      },
+      "t/d": {
+        "min_total_change_gap_bp": 2507,
+        "zero_in_gap": 0
+      }
+    },
+    "daily_sensitivity": {
+      "L": 9,
+      "LN": 9,
+      "LN6": 9,
+      "five": 9,
+      "six": 9,
+      "wide": 9
+    },
+    "negative_six": 3,
+    "smm_early_all_daily": 7
+  },
+  "aggregate_sha256": "6584d2de285aafeef45194341899afc40c4d7329fa27d1eeb8877199bbbe6d2c"
+}

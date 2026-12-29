@@ -1,0 +1,22 @@
+{
+  "id": 896,
+  "sources": [819, 825, 828, 859, 860, 873, 875],
+  "private_design": "The five-direction screen and source checks were registered in the authorized workspace before first calculation. This public record follows that private calculation.",
+  "sample": {
+    "original": "2024-08..2026-06, 22 target months; retain 2025-04 as the prior quotation for May, never a scored target",
+    "delayed": "2026-03, 512 target addresses using the immediate model parent at depth 1",
+    "pressure": "2026-01",
+    "control": "2025-10"
+  },
+  "marks": ["close", "settle"],
+  "band": 0.01,
+  "sign_tolerance": 1e-10,
+  "directions": ["spot", "basis", "slope", "output", "stock"],
+  "identities": [
+    "first = spot + basis - prior_log_H_over_spot",
+    "second = first + current_log_H_over_F - prior_log_J_over_H",
+    "rolling_first = log_prior_H_over_F + first"
+  ],
+  "method": "Enumerate all 32 subsets of current endpoint directions allowed to vary at the same archived address. Keep the four original signs and the six original absolute-error bands. This is a closed necessary relaxation. With prior quotes pinned, solve for the allowed first-leg revaluation and intersect the second-leg constraint when current slope is held. In B independently eliminate the current basis and constrain the allowed spot interval. Replacing the two prior anchors with their matched observations is a separate non-equilibrium diagnostic. No timing reassignment or solve.",
+  "privacy": "Publish full-window aggregate counts and categorical direction findings in the two pre-registered cases. Verify actual raw quotes, private branch addresses and tests under authorization, and do not publish them."
+}

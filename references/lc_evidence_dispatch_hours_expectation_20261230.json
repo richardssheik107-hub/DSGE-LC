@@ -1,0 +1,17 @@
+{
+  "id": 900,
+  "date": "2026-12-30",
+  "status": "Exploratory retrospective registration after inspecting decomposition and counterexamples. No new equilibrium, selection or scoring.",
+  "sources": [607, 613, 816, 819, 828, 829, 858, 873, 875],
+  "groups": {"D": [22, 232, 1856], "quote": [2, 16, 128]},
+  "quote": ["2026-01", "2025-10"],
+  "depth": [7, 896],
+  "clock": "One month mark from parent t to exit t+1. Exit layer 1 except 2026-03 layer 2. H->F' ends P[t+2], J->H' ends P[t+3]. Only the delayed second leg directly uses layer 4.",
+  "valuation": "Original physical weights 1/8 per compressed successor. Financial kernel 0.99*(C/C')^2 normalized separately at each step. Compare one normalization at maturity and matched five-step valuations for depth only.",
+  "components": ["mark", "log_mean", "mean_log", "jensen", "pricing", "minus_forward"],
+  "statistics": "Equal successor, parent then month weights for means in natural log units. Raw sign disagreements counted strictly by successor and conditional parent. Do not pool the two cohorts.",
+  "alternative": "Each parent separately. Keep first step uniform. Choose common interior mean for each maturity, or shift that mean by minus sign(mark) times one quarter of feasible intersection width. Conditional extrema at maturity two use the same first maturity weights. Preserve all financial edge state prices by changing physical probability and relaxing fixed CRRA. No global equilibrium claim.",
+  "quote_tolerance": 1e-9,
+  "identity_tolerance": 1e-12,
+  "release": "Full A/B equality including hash of recomputed arrays. Aggregate counts, moments, bounds and fingerprints only."
+}

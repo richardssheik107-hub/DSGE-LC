@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 815 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 826 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–894 | [历史约束和市场联合核验](#section-576) | 186 |
+| 576–905 | [历史约束和市场联合核验](#section-576) | 197 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–894　历史约束和市场联合核验
+### 576–905　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1407,6 +1407,17 @@
 | 892 | [早窗损失后的有效线时恢复限制](892_lc_dispatch_hours_recovery.md) | [结果](validation/lc_evidence_dispatch_hours_recovery_20261230.json) |
 | 893 | [合同和机动货各推迟一部分，能否同时解释两地库存](893_lc_dispatch_hours_pickup.md) | [程序](../scripts/lc_evidence/dispatch_hours_pickup.py) · [结果](validation/lc_evidence_dispatch_hours_pickup_20261230.json) · [测试](../tests/test_lc_dispatch_hours_pickup.py) |
 | 894 | [当期报关折量能覆盖多少矿石路线产出](894_lc_dispatch_hours_ore.md) | [结果](validation/lc_evidence_dispatch_hours_ore_20261230.json) |
+| 895 | [辉石线时损失能否把产量、厂库与期货重估同时推向实测值](895_lc_dispatch_hours.md) | [程序](../scripts/lc_evidence/dispatch_tangent.py) · [结果](validation/lc_evidence_dispatch_hours_20261230.json) |
+| 896 | [固定上月报价后，六项评分约束几个变动方向](896_lc_dispatch_hours_marks.md) | [结果](validation/lc_evidence_dispatch_hours_marks_20261230.json) |
+| 897 | [放开两地调货后，还要改变多少合计用料](897_lc_dispatch_hours_use.md) | [程序](../scripts/lc_evidence/dispatch_hours_use.py) · [结果](validation/lc_evidence_dispatch_hours_use_20261230.json) · [测试](../tests/test_lc_dispatch_hours_use.py) |
+| 898 | [已签批次下，辉石工位最多能少用多少时间](898_lc_dispatch_hours_slots.md) | [结果](validation/lc_evidence_dispatch_hours_slots_20261230.json) |
+| 899 | [辉石线时的一阶方向能否直接代入有限幅度方程](899_lc_dispatch_hours_faces.md) | [程序](../scripts/lc_evidence/dispatch_hours_faces.py) · [结果](validation/lc_evidence_dispatch_hours_faces_20261230.json) · [测试](../tests/test_lc_dispatch_hours_faces.py) |
+| 900 | [同一合约重估能否识别到期现货预期的修正](900_lc_dispatch_hours_expectation.md) | [程序](../scripts/lc_evidence/dispatch_hours_expectation.py) · [结果](validation/lc_evidence_dispatch_hours_expectation_20261230.json) |
+| 901 | [用正极完工量能解释全国碳酸锂耗用的转折吗](901_lc_dispatch_hours_demand.md) | [程序](../scripts/lc_evidence/dispatch_hours_demand.py) · [结果](validation/lc_evidence_dispatch_hours_demand_20261230.json) · [测试](../tests/test_lc_dispatch_hours_demand.py) |
+| 902 | [用量与产量之比能否排除换算基期的影响](902_lc_dispatch_hours_units.md) | [程序](../scripts/lc_evidence/dispatch_hours_units.py) · [结果](validation/lc_evidence_dispatch_hours_units_20261230.json) |
+| 903 | [进出口跨期能否填上两地实物账的缺口](903_lc_dispatch_hours_customs.md) | [结果](validation/lc_evidence_dispatch_hours_customs_20261230.json) |
+| 904 | [计入其他库存，能解释合计用量比的缺口吗](904_lc_dispatch_hours_perimeter.md) | [程序](../scripts/lc_evidence/dispatch_hours_perimeter.py) · [结果](validation/lc_evidence_dispatch_hours_perimeter_20261230.json) · [测试](../tests/test_lc_dispatch_hours_perimeter.py) |
+| 905 | [另刊全国耗用能否与两环成品物量闭合](905_lc_dispatch_hours_meter.md) | [程序](../scripts/lc_evidence/dispatch_hours_meter.py) · [结果](validation/lc_evidence_dispatch_hours_meter_20261230.json) |
 
 [返回分主题目录](#分主题目录)
 

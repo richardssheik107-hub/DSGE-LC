@@ -1,0 +1,48 @@
+{
+  "id": 903,
+  "after": [
+    503,
+    615,
+    741,
+    837,
+    864,
+    893,
+    894,
+    897
+  ],
+  "scope": "Retrospective release of a privately registered sensitivity. Read frozen #893 and #897 archives. These are measurement outer bounds, not inferred shipment, custody, or procurement and not a structural candidate.",
+  "prior_registration": "d7c16b38e0c4f8c427127f410339d5b30c9022bff55f2c9fa224e06635a51ddd",
+  "private_receipt": "169933a4aadbfe7f13cab19737177361bbedb465790fd2257b6fa381a5f133e4",
+  "private_replay": "efe2776ada31221f8165ae54213a11b0980c57127e525fe52b7cc943191ab382",
+  "samples": {
+    "five_early": {
+      "windows": 5,
+      "same_stock_print": 5
+    },
+    "five_late": {
+      "windows": 11,
+      "same_stock_print": 11
+    },
+    "two_early": {
+      "windows": 2,
+      "same_stock_print": 2
+    },
+    "two_late": {
+      "windows": 13,
+      "same_stock_print": 12
+    }
+  },
+  "scenarios": [
+    "baseline",
+    "within_import",
+    "within_export",
+    "within_both",
+    "adjacent_import",
+    "adjacent_export",
+    "adjacent_both"
+  ],
+  "sources": "Five uses the exact #741 historical print already selected in #893. Two uses #837 refinery and downstream stocks, #832 total output, and #615 main finished lithium carbonate trade. No filling an exterior month from another print or a different source. Preserve the original across-print flag.",
+  "conservation": "Only nonnegative gross cap changes. Allow the two reported months to share their combined gross total. In the wider envelope, the preceding outside month can enter the first target and the following outside month can enter the second target; the two still share at most the four reported monthly gross caps. Require both outside months from the same trade source, even in a one-sided sensitivity. Preserve one original address, the same display precision, original physical floors and one opening conversion. For #897 use monthly and discounted total necessary bounds with shared intermediary inventories.",
+  "unlimited": "Extra #893 diagnostic removes only gross upper bounds. Keep nonnegative realized flow, physical guards and two-month history. No trade intervention is inferred if a row survives any sensitivity.",
+  "public": "Publish coverage, scope, one-sided and shared-total counts, same-stock-print subsets and fingerprints. Exclude quoted tonnage, individual months, path coordinates, trade amounts, witness arrays and usernames."
+}
