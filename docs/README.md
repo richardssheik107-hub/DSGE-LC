@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 736 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 741 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–815 | [历史约束和市场联合核验](#section-576) | 107 |
+| 576–820 | [历史约束和市场联合核验](#section-576) | 112 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–815　历史约束和市场联合核验
+### 576–820　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1328,6 +1328,11 @@
 | 813 | [外采锂辉石提前锁单，能否锁住次月到厂量](813_lc_dispatch_arrival_evidence.md) | — |
 | 814 | [自营锂辉石到货能否提前一期定量](814_lc_dispatch_arrival_probe.md) | [程序](../scripts/lc_evidence/dispatch_arrival_probe.py) · [结果](validation/lc_evidence_dispatch_arrival_probe_20261229.json) · [测试](../tests/test_lc_dispatch_arrival_probe.py) |
 | 815 | [提前确定自营辉石到货，能否改善排产、发货和厂库](815_lc_dispatch_arrival_trial.md) | [程序](../scripts/lc_evidence/dispatch_arrival_model.py) · [结果](validation/lc_evidence_dispatch_arrival_trial_20261229.json) |
+| 816 | [V2.0 的基准解如何复算](816_lc_dispatch_v2_reference.md) | [程序](../scripts/lc_evidence/dispatch_v2_state.py) · [结果](validation/lc_evidence_dispatch_v2_reference_20261229.json) |
+| 817 | [排产公告会不会只是企业获得新信息后的更新](817_lc_dispatch_v2_signal.md) | [程序](../scripts/lc_evidence/dispatch_v2_signal.py) · [结果](validation/lc_evidence_dispatch_v2_signal_20261229.json) |
+| 818 | [同一仓位上限下，换到远月有没有边际好处](818_lc_dispatch_v2_strip.md) | [程序](../scripts/lc_evidence/dispatch_v2_strip.py) · [结果](validation/lc_evidence_dispatch_v2_strip_20261229.json) |
+| 819 | [扩到所有可开仓节点后，跨月报价能否改善对照](819_lc_dispatch_v2_calendar_book.md) | [程序](../scripts/lc_evidence/dispatch_v2_book_rows.py) · [结果](validation/lc_evidence_dispatch_v2_calendar_book_20261229.json) |
+| 820 | [八个超出实产范围的月份，排产和执行各差在哪里](820_lc_dispatch_v2_support.md) | [程序](../scripts/lc_evidence/dispatch_v2_support.py) · [结果](validation/lc_evidence_dispatch_v2_support_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

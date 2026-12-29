@@ -1,0 +1,22 @@
+{
+  "version": "V2.0 D replay and two independent necessary checks",
+  "baseline": "E01-E40 unchanged; #607 both i1_near. Frozen four dynamic dates with worker terminal. No new solve, shifts, or selection.",
+  "original": 607,
+  "rule": "i1_near",
+  "arm": "both",
+  "dates": 22,
+  "skip": "2025-04",
+  "delayed": "2026-03",
+  "pairs": 176,
+  "parents": 232,
+  "targets": 1856,
+  "root_signs": 352,
+  "edge_count": 3294720,
+  "tolerance": 1e-8,
+  "identity": 1e-10,
+  "id": 820,
+  "source": 817,
+  "stage": "Follow-up after observing #817 and the independent 7/7/8 marginal classification. Keep #817 gate. No interpolation in scoring.",
+  "design": "Separate exact signed production hits, gaps between siblings and out-of-range production. A parent has growth interval [min q,max q] and posted SDF-weighted h. Relax Y alone, then relax H and Y within the same parent using the same previous print interval for B. For each out-of-range month check whether original D posted h fits H, and separately whether normalized execution Y/H can fit [min q/h,max q/h]. Calendar day factors cancel from execution. If execution incompatible for every parent, even replacing the scale by the printed plan cannot repair it with old relative responses. The rescaling is only a diagnostic identity, not a feasible adjustment. Distinguish expansion dates and their lag from other months. Show actual month labels for failures, no proprietary levels. Quantify sharp log distance outside the support, and how much remains after aligning plans. Use observed boxes and original EPS 1e-10; larger precision margins cannot reclassify an address.",
+  "other": "Compare to #755 availability support at identical windows if possible; keep separate upper bounds and parent-specific evidence. Report whether differences are timing, scale, or realization. No new model search or trimming."
+}
