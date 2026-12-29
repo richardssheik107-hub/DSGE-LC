@@ -1,0 +1,17 @@
+{
+  "id": 733,
+  "scope": "Decision after the exploratory cross-check of 2026-12-29. Primary 607 BOTH i1_near, #608 and #656 signed history only. No optimization, new tree or likelihood. Retrospective evaluation with known preliminary results. Do not use to refit the solver or to claim an independent test.",
+  "order": [
+    "real_spot",
+    "steel_production",
+    "physical_inventory",
+    "log_basis"
+  ],
+  "fixed": 8,
+  "tail": 14,
+  "band": 0.01,
+  "solvertol": 1e-8,
+  "calendar": "2024-08..2025-03 are the eight reference outcomes. 2025-05..2026-06 are evaluation dates. Omit 2025-04 as before. Never compress calendar time across gaps. Preserve 22 original D scores.",
+  "rules": "w=(prior month next-contract log basis, announced plan log relative to matching last actual output, 0, 0). Model D full distribution, D point, w point and zero. Fixed errors use all eight intact vectors y_s-w_s, one per draw, equally weighted. Separately check dates of prior publication. Expand with complete rows at least two calendar months old and demonstrably released before the earlier of announcement and score cutoff. Report calendar-only and start-of-month sensitivity and any information exclusions. A missing history is not a zero forecast.",
+  "score": "Use #646 energy, unscaled four log coordinates. Also report four exact CRPS, binary positive-event Brier scores and mean forecast vs actual positive rates, central 80% coverage with empirical inverse CDF, RMSE, sign and 0.01 joint closeness of the means. Scale sensitivity uses each coordinate RMS of the initial 8 w-errors, fixed out of the evaluation window, and an unscaled leave-one-coordinate-out check. If a reference scale is zero report it and omit only its scaled comparison. Pair by evaluation month, report win/tie/loss, range of score differences after deleting one evaluation month. No significance claim."
+}

@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 663 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 664 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–732 | [历史约束和市场联合核验](#section-576) | 34 |
+| 576–733 | [历史约束和市场联合核验](#section-576) | 35 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–732　历史约束和市场联合核验
+### 576–733　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1255,6 +1255,7 @@
 | 726 | [延后提货能否同时解释本月累库和下月出库](726_lc_dispatch_absorption.md) | [结果](validation/lc_evidence_dispatch_absorption_20261229.json) |
 | 728 | [金融部门净仓为零时，期货风险溢价从哪里来](728_lc_dispatch_financing.md) | [结果](validation/lc_evidence_dispatch_financing_ledger_20261229.json) |
 | 732 | [提前提货和跨月欠交能解释多少库存变化](732_lc_dispatch_backlog.md) | [结果](validation/lc_evidence_dispatch_backlog_20261229.json) |
+| 733 | [733–734　公告排产、实际生产与联合概率基准](733_lc_dispatch_forecast.md) | [程序](../scripts/lc_evidence/dispatch_forecast_inputs.py) · [结果](validation/lc_evidence_dispatch_forecast_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

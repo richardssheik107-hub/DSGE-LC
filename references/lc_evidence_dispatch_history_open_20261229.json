@@ -1,0 +1,41 @@
+{
+  "id": 723,
+  "base": "64aafee66147db2663e41d76acb24cd9e26fc324",
+  "rule": {
+    "ix": 1,
+    "mode": "near",
+    "depth": 4,
+    "offset": 0,
+    "layer": 1,
+    "pairs": 8
+  },
+  "joint_hashes_sha256": "89b27063586db0e72ddc37628f0fb7cdbe7b2ef9c2026af871ba3babae53a346",
+  "control": "2024-08",
+  "primary": [
+    "2024-03",
+    "2024-04",
+    "2024-07"
+  ],
+  "sensitivity": {
+    "2024-05": "compare_old_scope_only",
+    "2024-06": "opening_crosses_expansion"
+  },
+  "information": [
+    "t-2 factory stock / t-2 actual",
+    "t-1 bulletin plan / t-2 actual",
+    "log(t plan / t-1 actual)",
+    "t-1 tenth-session log(next expiry close / spot)"
+  ],
+  "procedure": [
+    "Require signed #720 clock checks on both editions. Do not fit to realized target outcomes.",
+    "Solve neutral #480 offset 0 from the certified original base, steps at most 0.10. For #489 and #544, direct full scale then only on failure half and full retry. Keep failed attempts. Original independent checks of both signs, unchanged depth and gates.",
+    "Equal-weight #557 layer-one mean and Jacobian, then #571 one-lag box only. Same nearest control for all eight pairs. No new #571 or #607 solve in this stage.",
+    "Check August on all eight pairs against authenticated old #544 controls, old #557 moments and old #571 keys before accepting extensions. Original signed #489 seeds permitted on control. Reconstruct from B, replay signed scans and recompute projections.",
+    "March and April overlap historical position-limit reference. All extensions retrospective only. May and June separate. Preserve original calendar and April 2025 exclusion."
+  ],
+  "absolute_tolerance": {
+    "signals": 1e-11,
+    "states_controls": 1e-8,
+    "mean_J_delta": 1e-8
+  }
+}
