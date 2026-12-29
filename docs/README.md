@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 772 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 783 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–851 | [历史约束和市场联合核验](#section-576) | 143 |
+| 576–862 | [历史约束和市场联合核验](#section-576) | 154 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–851　历史约束和市场联合核验
+### 576–862　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1364,6 +1364,17 @@
 | 849 | [一条历史能否同时解释库存、现货和升贴水](849_lc_dispatch_industry_market_path.md) | [结果](validation/lc_evidence_dispatch_industry_market_path_20261229.json) |
 | 850 | [分开能找到，两项放在一起能否沿同一条历史走完](850_lc_dispatch_industry_sequence.md) | [结果](validation/lc_evidence_dispatch_industry_sequence_20261229.json) |
 | 851 | [允许现货报价任意偏移，还剩多少联合误差](851_lc_dispatch_industry_numeraire.md) | [结果](validation/lc_evidence_dispatch_industry_numeraire_20261229.json) |
+| 852 | [原来的期货报价由谁定价，可调整多少](852_lc_dispatch_industry_kernel.md) | [结果](validation/lc_evidence_dispatch_industry_kernel_20261229.json) |
+| 853 | [保留现货路径，只改风险权重能挽回多少失配](853_lc_dispatch_industry_envelope.md) | [结果](validation/lc_evidence_dispatch_industry_envelope_20261229.json) |
+| 854 | [能否把次月交割比较从 11 对扩至 20 对](854_lc_dispatch_industry_delivery.md) | [程序](../scripts/lc_evidence/dispatch_industry_delivery.py) · [结果](validation/lc_evidence_dispatch_industry_delivery_20261229.json) · [测试](../tests/test_lc_dispatch_industry_delivery.py) |
+| 855 | [滚动期货报价换一天，三月反证还剩多少](855_lc_dispatch_industry_mark_clock.md) | [结果](validation/lc_evidence_dispatch_industry_mark_clock_20261229.json) |
+| 856 | [合同先提后，哪些连续三个月还允许机动发货偏离当月领用](856_lc_dispatch_industry_dispatch_span.md) | [结果](validation/lc_evidence_dispatch_industry_dispatch_span_20261229.json) |
+| 857 | [固定比例建设下，需要多少转用或停线](857_lc_dispatch_industry_capacity_shift.md) | [结果](validation/lc_evidence_dispatch_industry_capacity_shift_20261229.json) |
+| 858 | [同一开端延长一期，第三个月的升贴水变了多少](858_lc_dispatch_industry_depth.md) | [程序](../scripts/lc_evidence/dispatch_industry_depth.py) · [结果](validation/lc_evidence_dispatch_industry_depth_20261229.json) |
+| 859 | [把期限换月和同一合约的重新定价分开](859_lc_dispatch_industry_roll_news.md) | [结果](validation/lc_evidence_dispatch_industry_roll_news_20261229.json) |
+| 860 | [两条期货腿同向时，模型少了多少共同波动](860_lc_dispatch_industry_curve_move.md) | [结果](validation/lc_evidence_dispatch_industry_curve_move_20261229.json) |
+| 861 | [把排产中心和厂库分散度分开核算](861_lc_dispatch_industry_marginal.md) | [结果](validation/lc_evidence_dispatch_industry_marginal_20261229.json) |
+| 862 | [主模型取舍与重解条件](862_lc_dispatch_industry_decision.md) | — |
 
 [返回分主题目录](#分主题目录)
 

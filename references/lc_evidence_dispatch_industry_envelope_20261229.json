@@ -1,0 +1,17 @@
+{
+  "id": 853,
+  "after": [
+    850,
+    851,
+    852
+  ],
+  "purpose": "Can any reweighting of the same one-period payoffs explain the three-month conflicts? Retain all #850 windows 22/20/17 and disjoint 8, include all addresses, count addresses and windows separately.",
+  "profiles": [
+    "unchanged financial D quotes",
+    "arbitrary node-level kernel bounded by actual same-node max/min financial weight",
+    "closed hull of conditional next spot incl. leaf (upper support only)",
+    "hull before terminal-dependent quote, last dynamic layer unrestricted"
+  ],
+  "conditions": "First keep stored spot levels and evaluate possible sign and sign plus 0.01 within each common path. Then relax signs and permit arbitrary changes to observed spots consistent across time as #851. Test arbitrary starting log spot, also fixed opening, keeping CPI and rolling next-month futures quotes unchanged. For each path minimize required absolute log band across all dates and allowed quote intervals via pairwise bounds. Independently check interval propagation and original #851, distinguish terminal and earlier constraints. No implication for re-solved equilibria. No calibration and no additional assignment of probability to selected paths.",
+  "decision": "Exclude explanations based solely on changing the kernel at fixed market mapping and conditional spot prices if a window remains excluded under the hull. Survival is not validation. Next inspect rolling mark to same-code change, maturity, settlement or actual production news rather than tuning the discount factor."
+}

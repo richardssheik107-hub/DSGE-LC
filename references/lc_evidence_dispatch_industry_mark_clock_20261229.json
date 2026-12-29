@@ -1,0 +1,44 @@
+{
+  "window": "All and only the 17 chronological three-month windows of #850/#851. Preserve every frozen D address and original layer. No re-solving, no additional windows.",
+  "primary": {
+    "rank": 10,
+    "mark": "close",
+    "band": 0.01,
+    "minimize_over_paths": true
+  },
+  "sensitivity": {
+    "ranks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "marks": [
+      "close",
+      "settle"
+    ],
+    "quality": "Use the #825 same-session date and original activity, missing, volume, interest and out-of-range flags. Each of three rolling F1 marks must be valid. Never replace an invalid day or leg. Ancillary decomposition uses same validity for the old F2 required on each consecutive edge; a missing F2 does not discard a valid F1 test."
+  },
+  "condition": "For each branch, require |log(D F_t / D F_s) - [log(F1_t / F1_s) - log(CPI_t/CPI_s)]| <= (t-s+2)*0.01 for all three pairs. Minimum of the maximum normalized error over the same histories. Preserve inclusive hit at equality. Only a necessary test for the original spot/futures magnitude score, with spot free and directions omitted, exactly as #851.",
+  "decomposition": "On each edge use known tenor log(F2_s/F1_s), later repricing of exactly the same code log(F1_t/F2_s), and negative CPI log growth, whose sum is the rolling real futures quotation change. For the endpoints sum edge terms. Record a fixed CPI sensitivity on the same D paths purely as a measurement counterfactual. No pooling of sessions, no #829 forecast score or spot replumbing.",
+  "comparisons": "Reproduce #851 full-free per-window minimum at rank ten close and all 17 classifications. Across protocol cells report reject, possibly feasible, and unavailable separately. Compare with the 9 original rejects by window, including strict all-protocol and all-available intersections and any protocol-specific reversals. Rank and mark remain sensitivities.",
+  "quotes": {
+    "825_levels_private_sha256": "1624a9a7ff2df76998540243403590d50708c7a0daf044a269da88c7f16c897d",
+    "source": "finance A/B with original contract bars and #361 date cross-check"
+  },
+  "paths": {
+    "850_levels_sha256": "6661e41e4b790fb3e0ef22f25a91aef31aceafa1725b9e3ac163a635ac18168f",
+    "850_index_sha256": "9f00471ea438fcefca33a604e8fc8c8385f8b84d70c8d77f9f8c011cfc332708",
+    "851_budget_sha256": "665a8347bdbdd75dea0a305cb8c375016af19c1844fba88d14aa8261588d2277"
+  },
+  "price_level": "Use the exact signed #733 #723 CPI levels, reconstruct rank 10 close against archive original contract/date and #851 realized p+b; different marks use that fixed month-level CPI.",
+  "outputs": "Private per-window minima, address counts and flags, signed aggregate coverage summary. No publicly redistributed commercial series.",
+  "id": 855,
+  "private_preregistration_sha256": "9681581df4b05f09e8d897317a62abb32a990723acdd321288069ea7df5624bf"
+}

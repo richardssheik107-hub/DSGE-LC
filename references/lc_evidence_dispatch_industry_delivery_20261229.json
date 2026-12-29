@@ -1,0 +1,169 @@
+{
+  "id": 854,
+  "after": [
+    116,
+    739,
+    748,
+    825
+  ],
+  "stage": "Retrospective data extension only. Registered after inspecting availability including a missing five-minute day. No changes to the D policy, dates or official score. No independent samples from duplicated fields or A/B.",
+  "first_plan_sha256": "09c6d2842a35ab3853cd1437ae47b47d0f02b8d294a1ab0b71ccff52c3134eda",
+  "window": "36 adjacent pairs from 2023-12 through 2026-12, #825 rank 10. Original #739 subsets 22 issue, 22 target and 20 natural linked. Preserve original Apr 2025 exclusion and Jul 2026 spot gap. Freeze #748 overlap separately.",
+  "mapping": "Quote F = active next-month close on domestic LC session 10. Same code at expiry E = next month session 10. L = session 13 when observed in the calendar, not an actual receipt. Check original #116 and #739 dates and fields. Same-source spot only. Monthly log deflator changes where available. Raw settlement and last traded price are diagnostic fields.",
+  "terminal": "One-shot proxy only. Sum native turnover / sum native lots over first ten delivery sessions. Positive native count required for every day. A complete native tape must agree with positive daily volumes, daily range and closing marks. Missing daily data alone never prove zero. Dual requires five-minute volume and turnover and active close for every traded session. Missing five-minute volume for a traded day is a distinct tape-only tier. No daily-close, settlement, floor or adjacent-filling of missing turnover. For contracts with no delivery-month tape retain #739 daily high/low bounds only if complete.",
+  "cash": "One tonne, nominal RMB. Distinguish terminal minus F, dated spot minus F and delivered value minus applicable premium minus F minus cost. Do not assume delivery grade, location, timing, fees, rolling or EFP, or identify a risk premium.",
+  "validation": "Check frozen #116, #739, #748 and #825 receipts. A native replay with signed contract_target and B independent native aggregation. Match daily and contract results. Publish only method, aggregate coverage and hashes, no market rows. No new empirical policy comparison.",
+  "official": false,
+  "registered": {
+    "116": "36b12b2debf9b0d3774f8b71e80f4251784e659688c58704dd21bbeebbbe496b",
+    "739": "d62738d1062ce26ee7b798b60f46e888f8b70df8bfc81c612031ae03d992ecd4",
+    "748": "d3ea69d3516308192ebd26665e96b9c4369df4fa35f03760acc8dfa013ca3ef4",
+    "825": "f4e042c5ebec9f0eea736e6b2edf00a6e9395197b447a498a12b6b1e1e36e159"
+  },
+  "sha256": {
+    "LC2401": {
+      "tick": "969e8517624cc9f14b24a2b5bf6e4035a4138321d9b6d1e8d769ac649f49eb72",
+      "5min": "6983bb690c1dd896f1aecd88f062f18adaa0b6858fab7d7982d60286a20ab196"
+    },
+    "LC2402": {
+      "tick": "2e086358d7832598256e3f299040617ab952b1cd2ab8be25ccfc5c5e7d70bf7a",
+      "5min": "4557e706b6916c982016149be63741588cd9a9b5522625f18d504ffe1199b676"
+    },
+    "LC2403": {
+      "tick": "f841558f6919890bc18084fbd8c7de99b484bbaf41fe4870feb02809dd8a7172",
+      "5min": "82622e0d9833d8d128a7e7de450754a620a892a997645033206dd2fe46fefffa"
+    },
+    "LC2404": {
+      "tick": "8816120bb39438be1c6cf384389ae82056c075b3a717a4956d4b8505aa82fdc1",
+      "5min": "d550546de410d7ac7addae2a65e6976229bf656d6ce147c4fb6c013309c01ea2"
+    },
+    "LC2405": {
+      "tick": "777149b436cdce39eb1ce564a63fda936dcaa1aa4f4907eddf9d63ae44a984fd",
+      "5min": "10c13d408ac287ce83d9cb3b03083b8ae916d09b2e630ced26216981b243c6d6"
+    },
+    "LC2406": {
+      "tick": "de94e0dba22846165f6e959d99dd3e703463b7e0f6192b6e0ff85ba095e53320",
+      "5min": "a88de856ae47dcbe518f0c57f9829bb429db15b37d8c91d6c1b17475d91d78e1"
+    },
+    "LC2407": {
+      "tick": "d6742f8f483eb8bc94d682a50c4db89b10de6d7bdd6998e43e8f7ef2f1cca116",
+      "5min": "e46eb7734e1932f938df133f739e7178e551bbeee0663052b448fce68f412007"
+    },
+    "LC2408": {
+      "tick": "fd16a4b90d7882533555349a0a1e0e011c508598aa566b46ac6f9bc472f0d81b",
+      "5min": "d639ce6313a209371e6351697703713282caae7297fc21f9db473a388f71d549"
+    },
+    "LC2409": {
+      "tick": "c5f03082b14420a7453ec862e9eb6ff1fdca2759539ab2d8de4a87d0e5206d52",
+      "5min": "f16db6338dc5777e90d8d072bdb0b2213176638390deaa529a727bb2d036c71e"
+    },
+    "LC2410": {
+      "tick": "dbdeba17c8af9aa72e25713ae56e28ba1c47749f8cb7d91676cd89d587619dae",
+      "5min": "efcc625cf47f75d84369a1e61f01189b3104ffc64d776e0478ead58a49e6dc37"
+    },
+    "LC2411": {
+      "tick": "9415b2ec6d660a6851d03a74084f156cff764a172a4356d67be68a61309b85ff",
+      "5min": "90b9a6eee2b25642de0a88a328f7da92b281015f3a5257c4614837a4bbd27da6"
+    },
+    "LC2412": {
+      "tick": "e637945705afda632c1f99ec01579a548672f162a21db5c6ee04fcaefd1f0bd9",
+      "5min": "b0c5c199eaea920f557abc17c5b7a422db574ba9e9a7531eaa4f6673c60ddab1"
+    },
+    "LC2501": {
+      "tick": "56a2f545eee2258ba1ddbf15d240ed0b7fabaaef1953d409b16c31ac33eb48dd",
+      "5min": "ef54d3cdacd35a4641586aa4fbd9bb2f8485315ab627b86b337051f1817bc9b9"
+    },
+    "LC2502": {
+      "tick": "13bfc98d5e7fe0aa91b44699400c9fb86c67bb85419bc2838c14815905e0ed74",
+      "5min": "c366419d308e8cb2b3fce861be5e7fafc5d24518a78ea68c83e578a065220f9e"
+    },
+    "LC2503": {
+      "tick": "9e972c755a0cf9f81bf4c4009a2e9e126b80cae1bdbbd17b72f547b067a9ff10",
+      "5min": "c577251434f30b7f38667eb4d9016c73aa9f4d0d5866ee170e957cd95a0df96a"
+    },
+    "LC2504": {
+      "tick": "fc50c91cddd4256cc4380c774c4b6ac28f1c35e67a5c1f7dfaee884479841b46",
+      "5min": "0dc1238e7a4a46e7a71082995c402f3a2594dd7a0dcc6de872fcbf1f9b49f1f8"
+    },
+    "LC2505": {
+      "tick": "3cad7d37f24c94d34f4866edd98ab0c94a584b6f69d2f29942d82de814c0bb0d",
+      "5min": "6f7b65f2052e18531874558cdc3f0f0720f11bcbd48841607055f2f225023d8d"
+    },
+    "LC2506": {
+      "tick": "f53b9ab8d2b2beb6735cd60da4775b574195693c42acc4798c842d4dd2a17f48",
+      "5min": "aef5499d01a744186bf75f52dea0b1c6e919d3371bb39211301433abb1302ac9"
+    },
+    "LC2507": {
+      "tick": "7d42d33f1dfca9ce800d922c593ba0ff88c3436a4bf690556a0ca34aebd0a385",
+      "5min": "75bd9b38fb1b1af6fa140f39fa6259b837e717dc4e944154c426ed3147f73ccf"
+    },
+    "LC2508": {
+      "tick": "5d4a0e29e9485faf42441f52b8a366a9864b434004babb300f9648fbfd7888c3",
+      "5min": "64f651e68f8060b0ea1c6ad3f09a13afbfd775f95e002f71c0f01e99190d1b81"
+    },
+    "LC2509": {
+      "tick": "a21da1687844cbd140e97bb2bf460f05920c444ba90f01ce85bee25fe0f0c996",
+      "5min": "382137a7b53d7f62bff5278977ac3c660e6dd8128cfd8f48f7376fd2fa0e8a85"
+    },
+    "LC2510": {
+      "tick": "5f7c07a5f55c8f661de32f57f57c3c0d2485962c9cb9c1049c5e2404bf787479",
+      "5min": "f7d825a50167493552672ff23d8d1329dc307217a0c0ac82673d10338f833ebe"
+    },
+    "LC2511": {
+      "tick": "95921b5dda75f79dbd0fd305e5f42bd5ad7980747ed30fa6a08bbf440417e336",
+      "5min": "2c960008c5f9cd8d4a7b920e0d581e89812cb38adc18e542e3e45d2e00b68ab1"
+    },
+    "LC2512": {
+      "tick": "73f617546fe36621e1717695bda44022b07143ba64eb077fa042e046f98e2476",
+      "5min": "d172b7b5b23a500d5c2439996279194455e1692869c5122953a778a2302a6645"
+    },
+    "LC2601": {
+      "tick": "ff265726c6704f6dc3bb32134b71c936ec5867c143924a5781c6f24764a24f6b",
+      "5min": "6a95efbccdb272f2d25662d83059655885ebca8c020642efa758878edefa8ccb"
+    },
+    "LC2602": {
+      "tick": "cdeb37aabe4584cb783f9fbf67101f0bb32a581217962768e7c4eae2ac747bcf",
+      "5min": "3ea4208adb41c4b85dad4e73af74d65661a46859e70f8be4a69925e70fc2335b"
+    },
+    "LC2603": {
+      "tick": "f4c2350f23e8035f5599dba2a961c157aa40474c3b0f6458ba403efbba8de702",
+      "5min": "e34a6767255f3277069ebb015d2815e3830c57bb966083de26bdf7da0991048a"
+    },
+    "LC2604": {
+      "tick": "64217c0b18f125807e4fde7fefbc1c87f143b9428c04de51c25c881ab2c5c18a",
+      "5min": "e8e5e9f4ca57501226e71cfd4d78f0545ebdc0d9a58084464665f985d89d0c59"
+    },
+    "LC2605": {
+      "tick": "3b0c955bf3089d4925c204da0f104fde09ee26d69a89c676e70c7b78fc5c5f89",
+      "5min": "bebf0c2a1ac628c88be5a359d231094f9968285a93e6041ffb6c4dfc84190c8c"
+    },
+    "LC2606": {
+      "tick": "f41f1b51ca7cdc2c3064582251c1b2a977c5158a1ab36a6ab0925a2519bb7334",
+      "5min": "d159e3be7043faad3d83bbf1e34cb0fea46a949a52803f53c2a2a781ac364468"
+    },
+    "LC2607": {
+      "tick": "7de7d5e50deeae0814612fd36a0f05ff27ea8e1f98e187a5f6436256dfab95cc",
+      "5min": "c51916cda954339795cf448ea4141d660a6dfa8e7975c3d7a99532d800bfe9d1"
+    },
+    "LC2608": {
+      "tick": "4b8d17255e4d8558852e0476bc25eb939f723fe49e414c4d815b6975b3b53e10",
+      "5min": "f1eea4fc35693830c4683ee71f3d079348dd5f1d73ba223c93bb0be532de5072"
+    },
+    "LC2609": {
+      "tick": "39149ecd23ca2a12c33291d9c48e9c4992aee44a1415969e8ba0f55a341a2963",
+      "5min": "dab0a0ffec7ef4d9a3db812672b12bf84ffe5749577289721e630c8ae113c7fe"
+    },
+    "LC2610": {
+      "tick": "3d6ecefdff4ad36277dbb91294e61b8da9d54251479ee6c0db1296125bc44ea5",
+      "5min": "e06f9e8c190cff1b7ad5d39672036558cedf5fb4cf9e9aeb72bbb193ac0bd422"
+    },
+    "LC2611": {
+      "tick": "e082c1e5fb82dba6507dfd6d2bf2fc32dc8c830e7c24321c859c8282733e6124",
+      "5min": "7779319fee36809c3556923b292e9aceddb3fad2e223bbbf917e768456280c17"
+    },
+    "LC2612": {
+      "tick": "d6c4136925a3d3a8de48ea2e449bed3e759cd9974076cb6e71b460bd31641d82",
+      "5min": "1094d990f56d15c293441ef157a2cb6c791c9a96499731ab70276d4a09cd0e28"
+    }
+  }
+}

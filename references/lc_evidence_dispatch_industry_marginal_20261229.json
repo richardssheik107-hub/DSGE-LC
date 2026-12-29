@@ -1,0 +1,14 @@
+{
+  "id": 861,
+  "after": [
+    733,
+    734,
+    778,
+    850,
+    859
+  ],
+  "intent": "Post hoc screen prompted by independent evidence on broad four-coordinate residuals. Conditional distributions only. Keep original D rows (including joint weights and ordering). Do not back-feed scores to policy, tune weights, or use this as a claim of data availability. Separate the contribution of the stock dispersion and internal plan location. No changes in the equilibrium.",
+  "design": "2x2 using D, Q centre shifted by published plan minus mean internal plan (leaving execution and dispersion unchanged), or plant inventory marginal alone replaced by centred historical stock movements plus D mean. Assign empirical values by exact quantile overlap with D stock rank. Treat ties symmetrically. All other marginals fixed. No random resampling. Preserve original Q/I/P/B order P,Q,I,B. Repeat with direct announcement as Q mean, and two historical reference baselines. Scores separately by dimension, unscaled joint energy and sensitivities divided by initial 8-month population SD; paired wins and leave-one-scored-month worst cases. Retain physical and signed results separately.",
+  "clocks": "Fixed 8 to 14, same fixed on the 7 strict targets, then historical archive available at least two natural months in advance with strict #733 four-coordinate clocks, no replacement for missing. Also mark current plan documented before scoring and before target month. Retain months with no observed history as missing. Score variation and interactions diagnostic only. If late signs differ or fewer than two training values, avoid interpreting as a calibrated variance.",
+  "screen": "Separate marginal vs joint changes. Strict improvement requires lower raw and scaled energy and lower own CRPS for both training options over common target months while retaining differences after dropping any single scored month. Scores do not license model entry or substitute for solving."
+}
