@@ -1,0 +1,12 @@
+{
+  "id": 794,
+  "basis": [741, 749, 750, 753, 754],
+  "status": "Retrospective measurement check. The non-overlap of output ratios and inventory increments was seen before registration. This is not a new holdout or a proposal to change any tolerance.",
+  "source": "1533e7f616fff10f617c8af5170dac33fe8dd77e5cb76c46cff6ccc4ec1b0d13",
+  "windows": {"main": 16, "appendix": 2, "missing": 2, "expansion": 4},
+  "production": "Use all three reported output endpoints in each #754 window. Permit one unknown positive S/T multiplier constant across the three months. Existing display boxes remain. Measure the smallest extra symmetric relative error e on each admissible printed level of each source (multiply by any factor in [1-e,1+e]). Recheck by ordered cross-products and interval search. This is a lower bound if an identical absolute scale is required.",
+  "stocks": "Compare SS and ST, using the same S output boxes and common S prior output normalization. Each reporting system permits a difference of b times current S output from one common stock increment per month. Both month-end increments must use the same intermediate endpoint within each source. Compute the smallest total b per source, and excess above 0.01 separately. The upper S output endpoints minimize the necessary tolerance. Recheck via propagation of differences of inventory intervals. No model or survey inventory level resets.",
+  "stock_band": 0.01,
+  "check_tolerance": 1e-10,
+  "aggregation": "Keep #754 main and older appendix separate. Also show the main subset not crossing a marked expansion. Equal window weights. Report rounded percentage summaries only. No monthly levels or paths. All tests use original halfwidths. Require the two signed receipts and all four unit bridges to agree."
+}

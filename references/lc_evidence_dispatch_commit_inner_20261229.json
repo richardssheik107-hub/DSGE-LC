@@ -1,0 +1,47 @@
+{
+  "id": 792,
+  "date": "2026-12-29",
+  "parents": [
+    758,
+    759,
+    761,
+    789,
+    790,
+    791
+  ],
+  "question": "Can nonzero flexible receipts, the exact seller margins and the parent order condition coexist in the #791 outer survivors in the nine first-accumulation windows? Can the same shipment choices support the eight orders made after the first realization? Selection is retrospective. No parameter adjustment, new equilibrium, forecast or holdout claim.",
+  "hold": "All #791 physical rows, prices, charges, original discount factors including 2 to 3, subsequent material flows (not terminal controls), original nominations, pickup and plans. Date three inventory inherits a times the date two change. Relax continuation optimality and budgets. Keep original expansion months. A receipt at or below 1e-8 in model units cannot certify strict interior. Inventory sign closure remains literal. Zero inventory can satisfy complementarity. Certify the first-node inventory lower bound from the gradient before using an equality tangent for all nine positive stocks.",
+  "roster": "Pilot first open pair (s,t) lexicographic for each date, parent i and each growth setting among the original 9-window group only. Report no-support cases in the original denominator. Record a parent-only test and a nested child-order test. A strict child-order witness also certifies the parent case. If any pilot witness passes or a later order eliminates any parent outer support, enumerate the rest of this 9-window group under the same rules. Else stop with remaining unknown. Never resample, expand shock laws, add dates or replace a failed trial. Address decisions are separate, no common policy claim.",
+  "method": "Add eight necessary rows in both directions to the #791 linear hull. Child tolerances are t5+(1-late)t20+2 late sum(w1)t20 for H, allowing old and new E20 at date two. Use exact postchecks with #789 and #758 raw balances, independent child cashflows, original E18 complementarity and eliminated parent Xi. Distinguish linear exclusions with certificates from search failures. Search only for constructive witnesses. Maximize common positive receipt in model units on each applicable hull. Start from that point and seek simultaneous zeros by piecewise analytic, sequential linear minimax steps on original physical inequalities. Hold receipts >= 2e-8 only during witness search. Retain every nonconvergence as unknown. No market controls other than #791. No tuning to recover more addresses.",
+  "tolerance": {
+    "gate": 1e-8,
+    "lp": 1e-9,
+    "band": 0.01,
+    "replay": 1e-9
+  },
+  "budget": {
+    "lanes": 8,
+    "editions": [
+      "A",
+      "B"
+    ],
+    "steps": 20,
+    "backtrack": [
+      1,
+      0.5,
+      0.25,
+      0.125,
+      0.0625,
+      0.03125,
+      0.015625
+    ],
+    "step_radii": [
+      0.4,
+      0.1,
+      0.025
+    ],
+    "target": 1e-10,
+    "resolve": "A and B use independent archived matrices, with the same deterministic witness search from a common start where possible. Compare original inputs and exclusion decisions, independently cross-check any strict witness on the opposite edition. Disclose disagreement and one-sided discoveries. No requirement to stop unknowns by repeated optimization."
+  },
+  "decision": "Counterexample only if a strict feasible witness for the covered conditions is verified. No claim of household clearing, price fit or optimal production. If requirements for later orders refute all dates, no larger shipment-only trial. Otherwise test a binding budget or conditional stock/line implication before any new equilibrium proposal."
+}
