@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 727 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 733 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–806 | [历史约束和市场联合核验](#section-576) | 98 |
+| 576–812 | [历史约束和市场联合核验](#section-576) | 104 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–806　历史约束和市场联合核验
+### 576–812　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1319,6 +1319,12 @@
 | 804 | [为什么改变采购方式后，平均升贴水只变了约三个基点](804_lc_dispatch_pool_price.md) | [结果](validation/lc_evidence_dispatch_pool_price_20261229.json) |
 | 805 | [修补继承报价和排产后，能否接回原高库存后继](805_lc_dispatch_roll_patch.md) | [结果](validation/lc_evidence_dispatch_roll_patch_20261229.json) |
 | 806 | [把期初库存全部用完，国产碳酸锂能否覆盖锂电耗用](806_lc_dispatch_external_supply.md) | [程序](../scripts/lc_evidence/dispatch_external_supply.py) · [结果](validation/lc_evidence_dispatch_external_supply_20261229.json) · [测试](../tests/test_lc_dispatch_external_supply.py) |
+| 807 | [全额计入进口后，每个月末的总库存能否对上](807_lc_dispatch_stock_bridge.md) | [程序](../scripts/lc_evidence/dispatch_stock_bridge.py) · [结果](validation/lc_evidence_dispatch_stock_bridge_20261229.json) · [测试](../tests/test_lc_dispatch_stock_bridge.py) |
+| 808 | [国产厂门出库可以代表哪一部分锂电耗用](808_lc_dispatch_supply_scope.md) | [程序](../scripts/lc_evidence/dispatch_supply_scope.py) · [结果](validation/lc_evidence_dispatch_supply_scope_20261229.json) · [测试](../tests/test_lc_dispatch_supply_scope.py) |
+| 809 | [固定报价日后，30 天期限能否解释原基差误差](809_lc_dispatch_tenor.md) | [程序](../scripts/lc_evidence/dispatch_tenor.py) · [结果](validation/lc_evidence_dispatch_tenor_20261229.json) · [测试](../tests/test_lc_dispatch_tenor.py) |
+| 810 | [内部排产为何在月均上总低于实产](810_lc_dispatch_plan_tilt.md) | [结果](validation/lc_evidence_dispatch_plan_tilt_20261229.json) |
+| 811 | [把两个交货月接在一起，市场解释能否改善](811_lc_dispatch_dependence.md) | [结果](validation/lc_evidence_dispatch_dependence_20261229.json) |
+| 812 | [哪类冲击的跨月联系影响库存与升贴水评分](812_lc_dispatch_dependence_shocks.md) | [结果](validation/lc_evidence_dispatch_dependence_shocks_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

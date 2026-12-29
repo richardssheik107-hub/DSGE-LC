@@ -1,0 +1,27 @@
+{
+  "id": 809,
+  "basis": [
+    361,
+    710,
+    733,
+    739,
+    781,
+    788,
+    804
+  ],
+  "scope": "Retrospective observation-window test on frozen original #607 BOTH i1_near. Keep original 22 scored months, exclude 2025-04, and keep each original signed branch, its weight, actual spot change, output and factory inventories. Only replace the fourth actual coordinate under the alternative. No selection of quote date, weight, expiry, or model after seeing scores.",
+  "clock": {
+    "session": 10,
+    "natural_days": 30,
+    "near": 1,
+    "far": 2,
+    "primary_quote": "close",
+    "secondary_quote": "settle",
+    "two_active_legs": true
+  },
+  "construction": "Count days from the original scoring day to each contract's scheduled expiry session 10. Where active bracketing futures exist, use log linear interpolation between the observed closes at 30 days and the same original spot. Both legs require positive volume and end-of-day open interest, even if one interpolation weight is zero. An exact 30-day near quote is used as itself with degenerate endpoint range. Where near is longer than 30 days, separately permit an assumed zero-tenor spot anchor and interpolate to the near future. Keep this separate from true two-future brackets. No extrapolation and no quote imputation. Settle sensitivity uses the same target schedule and only range-valid prices.",
+  "primary": "On equal months in the true two-future bracket, compare the squared loss of D's signed monthly mean log basis to the zero-basis forecast. Same-month loss difference D minus zero is b_D^2-2 b_D b_30. Compare to original near basis on exactly the same dates. Separately minimize/maximize this contrast over the observed log endpoint envelope, degenerating to the same contract on an exact maturity. If even the most favorable bound exceeds zero, the registered non-overshooting observation bridge cannot overturn D's loss against zero. No implication for tradability or structural risk premium.",
+  "secondary": "Under the registered alternate outcome, report four-variable energy and mean forecast loss using the original equal-date and conditional address weights, original 0.01 bands, and original simple forecast. Preserve the original realized near basis and report same-sample results. Report the full mixed projection and separately the spot-bridge-only group. No claim the mixed fourth coordinate replaces original scoring. Other coordinates and branch support fixed.",
+  "provenance": "Verify #733 and #739 public receipts and signed A/B existing market paths. Independently calculate both editions from signed #733 forecasts, signed #739 clocks and original archived same-day bars. Check both input source manifests and matching outputs. Only aggregates in public report. No trade prices, branch inputs, per-month scores or settlement histories. Day-level volume/interest and range only indicate archived activity, not simultaneity, order-book fill, settlement attainability or absence of slippage.",
+  "tolerance": 1e-10
+}

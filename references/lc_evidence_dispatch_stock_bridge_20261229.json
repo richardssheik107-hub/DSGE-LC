@@ -1,0 +1,28 @@
+{
+  "id": 807,
+  "stage": "Retrospective after inspection. The two existing private exploration files remain separate. No structural inference or change to the equilibrium or scoring window.",
+  "parents": [
+    621,
+    741,
+    787,
+    806
+  ],
+  "vintages": [
+    "2025-09-20",
+    "2026-02-23",
+    "2026-05-23"
+  ],
+  "scope": "Historical columns before E from the three #741 tables. Test the literal supply-demand difference, Q+M-X-D and total stock changes in every complete adjacent pair. In the two complete 2025 editions use only April as an opening and May through December flows. Do not rebase within a window.",
+  "window": [
+    "2025-04",
+    "2025-12"
+  ],
+  "bands_tonnes": [
+    0.5,
+    2
+  ],
+  "primary": "Full production, imports, exports and total demand, independent half widths per printed flow and inventory endpoint. No other net flows or losses. W is a nonnegative balancing stock outside the three measured components. Compute minimum initial and minimum capacity, binding intervals, monthly and cumulative signs, and whether observed T closes the full account with W zero. Preserve the #806 comparison with unrestricted terminal inventory.",
+  "checks": "Remove constant industrial uses only as a counterfactual. Contrast full demand against literal reported balance with its own display error. Keep separate vintages and verify that the changes are due to the battery-use row. Test only direct contemporaneous backsolving. No inferred physical inventory or causal claim.",
+  "replay": "Half-tonne integer steps with segment extrema and independent feasibility bisection. Keep one common endpoint witness at the simultaneous minima. Ratios against each edition's printed full-window total demand in outward ppm. Public counts and binding endpoints only.",
+  "folder": "bridge_supply"
+}

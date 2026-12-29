@@ -1,0 +1,15 @@
+{
+  "id": 808,
+  "stage": "Retrospective after reviewing both tables, gate shares and the monthly import comparison. A counterexample for material accounting only. No new market score, optimization, inference about historical destinations or calibrated subgroup size.",
+  "parents": [606, 741, 787, 794, 806],
+  "editions": ["2026-02-23", "2026-05-23"],
+  "window": ["2025-05", "2025-12"],
+  "opening": "2025-04",
+  "radius_tonnes": [0, 0.5, 2],
+  "units": "Carbonate tonnes from the same report, history only. Independent display boxes. The refinery stock at a shared endpoint is used once. Do not splice surveys.",
+  "survival": [99, 100],
+  "seller_share": [9, 10],
+  "scope": "G = Q + 0.99 Rprev - R. Compare G with B, not total demand. A fixed example seller share multiplies all output and refinery stocks. Battery use from that subgroup is the scaled G, not a fixed fraction of B. Check room for industrial demand and exports in the rest of the domestic gate. Test a constant positive order with free prehistory and the D lot ledger. Separately test two fixed proportions of Q/R and B using the intersection of the outer ranges G/B.",
+  "import_test": "Different extreme: all G enters battery use. No outside carry for that use, unobserved transfers or losses after the gate. Require 0 <= B-G <= gross M each month. Industry and exports excluded from this favorable test. Classify robust pass, short, excess and unresolved. Check all corners and monotone bounds.",
+  "public": "Aggregate outer ratios in ppm, status counts and failure dates. No monthly levels, shares or order size."
+}

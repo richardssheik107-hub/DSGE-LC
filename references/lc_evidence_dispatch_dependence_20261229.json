@@ -1,0 +1,22 @@
+{
+  "id": 811,
+  "parents": [
+    607,
+    708,
+    733,
+    751
+  ],
+  "question": "Is carrying the first outcome into next month's price and production more useful than combining the same single-date distributions independently within the same parent? Retrospective paired distribution diagnostic only. No refitting, no independent out-of-sample claim.",
+  "sample": "D BOTH i1_near. All twenty natural pairs on the original calendar. Retain 2025-04 gap, dated plant survey changes and March 2026 delayed start. First month from its own signed tree; continue exactly one month from each first-month realization. Check against #733 and #708 before scoring. Preserve the 0.01 joint gate and 1e-8 economic tolerance separately.",
+  "counts": {
+    "windows": 20,
+    "months": 22,
+    "parents": 216,
+    "paths": 13824,
+    "products": 110592
+  },
+  "primary": "Cumulative log real spot and log production from one common base (P1,Q1,P2,Q2). At each parent take the original 64 first and second histories. Compare against 8 x 64 equiprobable pairs of one first outcome and an independent draw of the cumulative next endpoint within that parent. Do not randomize parent, quote day, unit, branch ordering or marginal distributions. Mix parents at window level before scoring. No resampling.",
+  "score": "Exact Euclidean energy score with diagonal terms. Pair mass is defined by the original equal shocks. Retain distance-to-observation and half-dispersion components, joint minus product, ties within 1e-12. Equal windows. Require negative average and negative under deleting any target month and both its adjoining windows. This is an influence check, not inference. Separately report influence when also dropping a window for which this month supplies the base. Keep both regimes and all failed cases.",
+  "diagnostics": "Also report the eight dimensions including cumulative plant stock and log quote spread at each date; no cumulation of the spread. One-dimensional cross-date dependency statistics per variable, plus blocks P,Q and P,Q,S,b. For each block give the expected cross-date distance loss (variogram, order 1, sum of squared deviations across cross-time coordinate pairs). Mixed product is a scoring comparator, not a new feasible policy. Compare with no-change spot, Q, S and zero quote spread for scale. No selection by score.",
+  "verification": "Compare direct blocked Euclidean distances with additive squared distances in the two dated blocks, max absolute deviation 1e-10, branch identity, all four original directional and close hit counts, same A/B signatures and source before publication. No individual histories released."
+}

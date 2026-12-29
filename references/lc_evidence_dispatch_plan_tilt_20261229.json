@@ -1,0 +1,49 @@
+{
+  "id": 810,
+  "basis": [
+    607,
+    633,
+    656,
+    733,
+    734,
+    750,
+    751,
+    755,
+    778,
+    779,
+    780
+  ],
+  "rule": "i1_near",
+  "arm": "both",
+  "months": 22,
+  "pairs": 176,
+  "parents": 232,
+  "branches": 1856,
+  "delayed": "2026-03",
+  "omitted": "2025-04",
+  "comparison": {
+    "dates": [
+      "2024-10",
+      "2025-05",
+      "2026-03"
+    ],
+    "pairs": 24,
+    "parents": 80,
+    "branches": 640,
+    "arms": [
+      "D",
+      "quote"
+    ]
+  },
+  "thresholds": {
+    "original": 1e-8,
+    "audit": 1e-10,
+    "sign": 1e-12,
+    "interval": 1e-10
+  },
+  "scope": "Retrospective mechanism audit registered after #733 and #780. No selection based on #810. The three comparison dates are the full pre-existing #780 cohort. No new tree, forecast score, model intervention, date window or coherent historical path. Keep original printed production vintages; diagnose the same month, not a one-month shift.",
+  "timing": "At calendar target t use the preceding parent control planned (the target inherits state coordinate 17, zero-based), its own Q0 (inherited state coordinate 4), and the realized child Q. The parent dynamic residual at row 18, zero-based, is the production plan FOC. It is distinct from the #789 field E18. Preserve all eight physical successors and the delayed layer.",
+  "method": "For each parent compute the original normalized producer-SDF level plan H, the unweighted expected level Qbar and mean log child output. Divide all levels by the parent's own Q0. Decompose the original physical mean log execution as log(Qbar/H) minus [log(Qbar)-E log Q]. Using Qbar as the alternative reporting quantity changes the execution comparator to the negative Jensen gap, with production and the physical probability unchanged. A and B reconstruct producer weights and the accounting identity by different formulas and reconcile with the signed support and #733/#780 branch addresses.",
+  "observation": "Compare equal-parent monthly means of log(H/Q0) and log(Qbar/Q0) to the same displayed steel-plan growth interval, using the reported half-steps for the announced plan and corresponding prior output. Distance is zero inside the interval and nearest-end distance otherwise. Report coverage and classifications of the difference in distance. Equal-parent inside each month, equal months in published aggregates. Do not replace the structural plan or the reported production forecast.",
+  "disclosure": "Public aggregate counts and moments only. Only the predetermined comparison dates are named, without their underlying observations or model branch levels. Full private records and source receipts outside the repository."
+}

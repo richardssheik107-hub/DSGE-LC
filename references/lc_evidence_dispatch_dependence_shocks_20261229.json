@@ -1,0 +1,16 @@
+{
+  "id": 812,
+  "parents": [
+    708,
+    811
+  ],
+  "design": "Ex post diagnostic motivated by #811. Preserve each of its intact signed positions, market dates, all 216 parents, 13824 pairs of outcomes, standard energy score, and the two marginal distributions conditional on parent. No new shock, fitted coefficient, draw, policy, or formal statistical inference.",
+  "axes": [
+    "z_omega",
+    "z_m",
+    "z_pj"
+  ],
+  "paired": "z_kappa signs remain paired as in #708. An axis is retained if and only if its first-month sign is required to coincide in both endpoint draws. For the others take independent signs. The second innovation remains uniform. These composite pairs are diagnostic measures only.",
+  "rule": "Decompose the exact energy difference tree minus independent, all #811 blocks, by the arithmetic mean marginal contributions over the six orders of making signs common, before averaging each of the 20 equally weighted windows. Positive = worsening. Also show share-negative windows, leave-out-neighbouring-month range. Inspect a component only if mean contribution is positive even after excluding all windows containing a chosen month, for both the four-item and inventory blocks. Score size is neither causality nor statistical share.",
+  "verification": "At both endpoints reproduce each signed #811 score component and all moment masks. Verify sign order and original state innovations. Compare exact weight projections by the six permutations and subset formula. Cross-check energies of the six intermediate distributions directly by evaluation on the second authenticated edition. Tolerance 1e-10 for verification, 1e-12 tie. No change to #608 controls, tolerances or evaluation."
+}
