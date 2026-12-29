@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 693 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 695 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–771 | [历史约束和市场联合核验](#section-576) | 64 |
+| 576–773 | [历史约束和市场联合核验](#section-576) | 66 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–771　历史约束和市场联合核验
+### 576–773　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1285,6 +1285,8 @@
 | 769 | [768–769　减少盐厂发货后，下游还能按原来的方式生产吗](769_lc_dispatch_receiving_budget.md) | [结果](validation/lc_evidence_dispatch_receiving_budget_20261229.json) |
 | 770 | [买方不留原料是否仍是最优选择](770_lc_dispatch_buffer_branch.md) | [结果](validation/lc_evidence_dispatch_buffer_branch_20261229.json) |
 | 771 | [上月少接货时，正极厂能否动用旧库存](771_lc_dispatch_buffer_need.md) | [程序](../scripts/lc_evidence/dispatch_buffer_need.py) · [结果](validation/lc_evidence_dispatch_buffer_need_20261229.json) · [测试](../tests/test_lc_dispatch_buffer_need.py) |
+| 772 | [下游能否通过储藏原料把接货与投入分开](772_lc_dispatch_buffer_model.md) | [程序](../scripts/lc_evidence/dispatch_buffer_model.py) · [测试](../tests/test_lc_dispatch_buffer_linear.py) |
+| 773 | [允许买方提前备料，能否解释盐厂累库](773_lc_dispatch_buffer_solve.md) | [结果](validation/lc_evidence_dispatch_buffer_solve_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 
