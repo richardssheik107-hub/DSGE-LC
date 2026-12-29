@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 770 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 772 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–849 | [历史约束和市场联合核验](#section-576) | 141 |
+| 576–851 | [历史约束和市场联合核验](#section-576) | 143 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–849　历史约束和市场联合核验
+### 576–851　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1362,6 +1362,8 @@
 | 847 | [更换调查范围会不会推翻两环判断](847_lc_dispatch_industry_ring_sources.md) | [结果](validation/lc_evidence_dispatch_industry_ring_sources_20261229.json) |
 | 848 | [合同实提不变时，机动发货和领用能否分开](848_lc_dispatch_industry_routing.md) | [结果](validation/lc_evidence_dispatch_industry_routing_20261229.json) |
 | 849 | [一条历史能否同时解释库存、现货和升贴水](849_lc_dispatch_industry_market_path.md) | [结果](validation/lc_evidence_dispatch_industry_market_path_20261229.json) |
+| 850 | [分开能找到，两项放在一起能否沿同一条历史走完](850_lc_dispatch_industry_sequence.md) | [结果](validation/lc_evidence_dispatch_industry_sequence_20261229.json) |
+| 851 | [允许现货报价任意偏移，还剩多少联合误差](851_lc_dispatch_industry_numeraire.md) | [结果](validation/lc_evidence_dispatch_industry_numeraire_20261229.json) |
 
 [返回分主题目录](#分主题目录)
 

@@ -1,0 +1,10 @@
+{
+  "id": 851,
+  "after": [
+    850,
+    748
+  ],
+  "question": "Can arbitrary errors in spot, entering both the real return and the quoted futures basis, suffice mechanically to explain the failure to fit their magnitudes?",
+  "domains": "Exactly #850 windows (22,20,17) plus disjoint triples. Keep the same D history, rolling next-contract quote and CPI. At every date, including starting date, allow an arbitrary shared log spot adjustment e. Then measured p becomes p+e[t]-e[t-1] and b becomes b-e[t]. No sign restrictions for this necessary test. Never count adjusted results as passes or changes to observations. Keep original directional score independently.",
+  "tests": "Fixed absolute band 0.01 for each coordinate. Compare no adjustment, unrestricted with initial fixed at zero and all dates unrestricted. Include invariant w=p[t]+b[t]-b[t-1] for t>=2: necessary error <=3 times 0.01. Sharper bound for all pairs s<t: discrepancy sum(p[s+1:t])+b[t]-b[s] <=(t-s+2)*.01 in absolute value. Prove sharpness with interval propagation and check each address. Report window counts and minimum unavoidable uniform per-coordinate log discrepancy by horizon, across-window min median max. No expiration return, parameter identification or model revision. Bound is diagnostic and cannot raise or lower original thresholds."
+}
