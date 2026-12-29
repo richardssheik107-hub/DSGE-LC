@@ -1,0 +1,19 @@
+{
+  "id": 736,
+  "reference": [607,735],
+  "day": "2024-08",
+  "pair": 0,
+  "rule": "i1_near",
+  "arm": "both",
+  "parameters": ["adjustment_q","k","chi","storage_linear","pickup_r","demand_rho","ore_sigma","gamma_F"],
+  "steps": [0.001,0.0005],
+  "signs": [1,-1],
+  "depth": 4,
+  "iterations": 18,
+  "backtrack": 10,
+  "internal": 1e-10,
+  "tol": 1e-8,
+  "scope": "One signed pilot only. Each of 32 direct Newton runs starts from the same #607 controls, reconstructing states under the shifted parameter and inherited history of #735. Do not borrow neighboring solves, fit parameters, change priors, or substitute an implicit prediction for a failed solve. Record all accepted steps including the seed and retain failures. A separate positive adjustment_q 0.001 smoke run is never counted.",
+  "audit": "Keep original raw and scaled equations including terminal conditions, exact opening, transition replay and positive arguments. Archive B reconstructs the seed and evaluates stored final arrays independently. Check both inherited signs separately with the signed dispatch audit. Numerical acceptance alone is not an economic certificate.",
+  "comparison": "Pair signed steps only within a parameter and step size. Compare the five #735 mean log responses with the mean branchwise nonlinear central quotient. Record component differences, infinity norm and relative Euclidean error against the implicit vector with floor 1e-8. Report observed and predicted changes of constraint faces. Do not drop failures or use this one pilot to establish identification."
+}

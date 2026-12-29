@@ -1,0 +1,17 @@
+{
+  "id": 753,
+  "decision": "Screen one buyer decision only. Buy flexible receipts f separately from use d. Store J after leaving the seller, with J>=0 and no resale. J is separate from first-lot held goods and toll. No contract, activation, limit, output-rule or survey edit. Storage law J_t=a J_prev+f_t-d_t. Nested at J=0. No buffer service, target or fitted adjustment cost.",
+  "evidence": [
+    607,
+    625,
+    726,
+    738,
+    749,
+    751,
+    752
+  ],
+  "budget": "Read signed D history only; one paired A/B local Euler calculation, no new tree, no data scraping or calibration. All 22 months, every dynamic target with actual dynamic child, and each preceding parent. Test the five historical starts 2024-11, 2025-03, 2025-08, 2025-10, 2026-03 separately. Paths use survey flow targets only after the original choices.",
+  "physical": "Original normalized opening, reserve, paid, actual pickup and contracted production held fixed. Match survey production and net change band .01 Q, flexible f free nonnegative with no ceiling on new business. Hold D flexible use fixed. Allow unlimited opening J, lossless. Compare implied J changes to signs of the whole-window latest cathode inventory observations (monthly and cumulative, half tonne, uncertain ignored, weak signed constraints). No claim of matching sectors. Known counterpart gaps retained. Joint display allowance on seller measurements as secondary screen. Test minimum absolute outside contribution to buyer ledger when sign restrictions fail. Do not assign it to actual consumption.",
+  "economic": "With J=0 and original consumption, portfolios, flows and contracts fixed, marginal carry gain = a E[M_D (P'+flex_k*(f'-f*)_+)] - (P+flex_k*(f-f*)_+) - charge. Check a=.99 and same linear unit charge as original paid stock. Lossless free as upper sensitivity only. No terminal estimate. Report raw risks, denominator current spot, check all 16 vs 8 signs. Positive >1e-8 opens a local deviation under original prices; no active history or equilibrium inferred.",
+  "decision_gate": "Reject smoothing alone at the fixed flows if any covered survey window has no path even with favorable rounding and unbounded initial J under buyer scope and sign restrictions. Do not initiate a full solve of a pure carry candidate on such evidence, or if no profitable local carry at the tested nodes. Distinguish measurement mismatch and joint responses. A positive test cannot certify the mechanism. Continue no more than one differentiated follow-up subject to mechanism evidence."
+}

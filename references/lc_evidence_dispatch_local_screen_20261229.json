@@ -1,0 +1,37 @@
+{
+  "id": 735,
+  "stress": "Add two zero-forcing opening coordinate directions e0+e23, e1. Orthogonally remove their span from the primary standardized Jacobian as a nuisance stress only. Compare free monthly directions with a common direction at the shared February/March 2026 start. No implication that the original bound allows such movement. Report a joint omission of both dates in addition to single dates.",
+  "reference": [
+    607,
+    608,
+    656,
+    733,
+    734
+  ],
+  "names": [
+    "adjustment_q",
+    "k",
+    "chi",
+    "storage_linear",
+    "pickup_r",
+    "demand_rho",
+    "ore_sigma",
+    "gamma_F"
+  ],
+  "step": [
+    0.001,
+    0.0005
+  ],
+  "scope": "Screen only. No parameter estimation or claim of identification from synthetic values. #607 BOTH i1_near. Use the original 22 months, 8 root pairs each and original physical trees. Condition on the original delta and inherited histories. Forward events have original signs, with changed ore scale only after opening. Perturb parameters at all subsequent dates incl. terminal balances; freeze reference targets, units, commitment and the old terminal approximant. With pickup_r only, reclassify opening paid lots against seller inventory to preserve gross tons. Report changes of title separately.",
+  "timing": "Established D instances. Pilot before release to panel: first paired opening at 2024-08 (first), 2025-08 (ore event), 2025-11 (stock denominator), 2026-03 (longer address). Do not pick parameter or months by direction. Record every failure. Original evaluation is preserved. No revised prediction exercise.",
+  "bounds": "Baseline strictly positive, real central log steps and half steps. Continuous costs for changing q, deviation from schedule, active capacity, storage; no binary start cost added. Pickup 0<r<.1875, persistence <1. Ore and demand parameters change only future innovations and persistence. Other positive costs, aversion and standard deviations stay interior. Real perturbations to residuals at frozen x,v and old weights; independently differentiate actual frozen controls with successor states moved, then solve the full linearized implicit system including leaf, every state transition and fixed-total initial composition.",
+  "observables": [
+    "log real spot change",
+    "log output change",
+    "log physical stock change",
+    "log futures basis",
+    "internal log plan change"
+  ],
+  "comparison": "Keep individual branches coupled. Local matrix rows are monthly conditional means, branch-averaged within each month across all pairs. Primary block is first four. Plan column is an auxiliary five-variable comparison (announcement distinct from internal decision). Column perturbation per log parameter; report unscaled and standardized by observed monthly sample SD, normalized by sqrt(months). Inspect directional norms, all singular values and weakest vector, normalized column cosines, leave-one-month stability. Do not count addresses as separate market observations.",
+  "limits": "Log step .001, .0005. Raw original acceptance remains 1e-8; linearized check max 1e-8. Log-direction response compare both step sizes, predicted active faces at +/- each step and actual residual of first order extrapolation. Flag relative column drift above .01 (floor 1e-8), absolute column cosine above .98, singular ratios below .001 as weak diagnostics only. On any switches report base-face derivative and direction-specific changes, no assertion across the switch. Compare with explicit nonlinear resolved central steps on the first pilot. No ranking by desired market fit."
+}

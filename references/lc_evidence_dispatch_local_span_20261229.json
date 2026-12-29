@@ -1,0 +1,21 @@
+{
+  "id": 746,
+  "parent": 735,
+  "design": "Exploratory stress prompted by an incomplete-lane counterexample. No data or parameter revisions. Require 176 valid base-face derivatives and full #735. Original 22 market vectors and sign/accuracy tests unchanged.",
+  "parameters": [
+    "adjustment_q",
+    "k",
+    "chi",
+    "storage_linear",
+    "pickup_r",
+    "demand_rho",
+    "ore_sigma",
+    "gamma_F"
+  ],
+  "steps": [
+    0.0005,
+    0.001
+  ],
+  "score": "First four columns. Scale each by observed ddof=1 SD and sqrt(n). Compare same matrix before and after removing the basis constant only. Full, all one and two deletions, no Q1, no Feb+Mar 2026. Use subset SD and fixed full SD. Report extreme conditioning, weakest gamma loading, gamma energy from basis and mean, ratios below .001; no favorable exclusions.",
+  "geometry": "For each step examine full 22 and no Q1. Project monthly errors onto unrestricted common tangent span with and without constant basis projected from both y and J. Compare full, cutoff s/s_max >= .001, production only, inventory only, and all but gamma. Leave unconstrained span as optimistic illustration. No estimated parameter, policy or fit. Rowwise optimistic first-order envelopes with all eight abs(log movement) <= h, joint .01 all coordinates, inventory increases, output error vs announcement. Not a nonlinear bound. No estimate from switch rows."
+}
