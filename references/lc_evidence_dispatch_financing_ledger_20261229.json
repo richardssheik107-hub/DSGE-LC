@@ -1,0 +1,10 @@
+{
+  "id": 728,
+  "source": [607, 710, 714, 715],
+  "scope": "Read certified BOTH dynamic targets and their sixteen signed successors. No policy changes, new parameters, shocks, calibration or model selection. Check owner-specific positive symmetric limits supplied separately. Never interpret those scenarios as firm limits.",
+  "pricing": "All premium and margin terms are divided by current spot P. With x=Pnext-E[Pnext], G=qnext*bFnextnext, g=G-E[G] and positive CRRA secant a=-Delta M_F/Delta c_F from mean next consumption, (E[Pnext]-F)/P = (h_F E[a x^2] - E[a x g])/(E[M_F] P) + (v_F-F)/P. Use the derivative at coincident endpoints. Recheck E33, E35, position optimality, clearing and strict collateral slack. No attribution to a causal shock.",
+  "split": "Center each midpoint product separately. Price term is (qnext-E[qnext])*(bFnextnext+E[bFnextnext])/2 and quantity term is (bFnextnext-E[bFnextnext])*(qnext+E[qnext])/2. Their centered sum equals g. Each contribution uses the same negative weighted product with a*x.",
+  "diagnostics": "Ordered means v_I < v_F < v_D with both current spot-normalized gaps above tol. Tied means any two normalized values within tol. Screen max(h_D,0) against B=(1-e)*[(1-late)*C+late*Cprev], the next due amount not yet invoiced. This hypothetical eligibility screen never constrains decisions. Count breaches and boundary indicators at tol in model units.",
+  "aggregation": "One row per target address. Equal probability over 16 signs within a row. Means give equal weight to addresses within each month and then equal weight to months. Extrema and counts are over addresses without month reweighting.",
+  "tol": 1e-8
+}
