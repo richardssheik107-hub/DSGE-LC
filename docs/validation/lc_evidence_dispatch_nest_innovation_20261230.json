@@ -1,0 +1,538 @@
+{
+  "id": 953,
+  "editions": 2,
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_dispatch_nest_innovation_20261230.json": "a9cc882d9a17b9d3a892cfbc8c1d171f59e7ec4aa0a4561bb68c92ee4c017353",
+    "docs/953_lc_dispatch_nest_innovation.md": "de60e2a157c977f2b6aa643ac3169c17efaf1a9746856b6001a4e8948b6f4e2e",
+    "scripts/lc_evidence/dispatch_nest_innovation.py": "a94a709d88b753dac1a6c430900cac336e9a7ed0188df68c277826a7937f8933",
+    "tests/test_lc_dispatch_nest_innovation.py": "ae65c0e50c392a52742449269217cbb59e51cb38e79dc92037c7d1d75f05cff5",
+    "docs/validation/lc_evidence_dispatch_nest_horizons_20261230.json": "615fa1408ec38314816c6d258fa6a46ce71079ff775c58dad404727a62deccef",
+    "references/lc_evidence_dispatch_nest_horizons_20261230.json": "81db213a69fc6458f121a78a62cf837b77e914d3b2be991c9deb5c65b9e79d61",
+    "docs/validation/lc_evidence_dispatch_industry_spot_leg_20261229.json": "52f0ed0d3baaedd3aa146ed519eb62467e9bfd31bc80cbd1230f3159a434850a",
+    "docs/validation/lc_evidence_dispatch_industry_opening_clock_20261229.json": "eba52ab6862dc0a0cb34beb27120e2ffe7e1421292b3d05d9ebae2466c715025",
+    "docs/validation/lc_evidence_dispatch_v2_calendar_book_20261229.json": "cc4279155480397c143607c8df7babc69164b1b8cb2101df9d25b81cf018ea21",
+    "docs/validation/lc_evidence_dispatch_industry_third_20261229.json": "ad3e3430580fc46f59ebf560f8e738452068556ad646a9db121dfd75bc694f91",
+    "scripts/lc_evidence/dispatch_nest_horizons.py": "2902757f076ee16e7fed1d4c156c4725d87e2558da557cb7f8ce0812cb157505",
+    "scripts/lc_evidence/dispatch_industry_mark_clock.py": "063a9677593b212a559db9e9e2d536e98a7c90eaa47ad36eb1b468dafe99d17e",
+    "scripts/lc_evidence/dispatch_industry_spot_leg.py": "3d3285b24e4acad626d394eb0487772e63324e2047c495fd22ef868dd8a4f308",
+    "scripts/lc_evidence/dispatch_industry_curve_move.py": "db76c85e999d9bf04bbe87524e6ee01d8b56b47ad71e0a5860e6a2c621564103",
+    "scripts/lc_evidence/dispatch_v2_calendar_book.py": "9637964b3b8388f79419e2fade8449afb8f130ac204aec9231da1c7c18a7201b",
+    "scripts/lc_evidence/dispatch_industry_issue.py": "ac713593420e67f896e6a9681c7d1e7c8eabc1508734e9ee344560c710f5e2de",
+    "scripts/lc_evidence/dispatch_industry_opening_review.py": "618ac08aa879485807e6682c3763e3aae8c77554a4c74cf9845d5aab95c8ee27",
+    "scripts/lc_evidence/dispatch_industry_opening_clock.py": "36d1a030f1da85d4d40808b57a942332fc5f508595792602b8a8d3d51c9ee527"
+  },
+  "proof": {
+    "market": "cb6ed4cfb807ca7ef2d8aad246898cbebfa905f28ceb63766607b4f8f779a0e8",
+    "addresses": "999a98f45b0a47b556e272dd5bdd18d97de5f58d2a4864f2d1f80f0066118316",
+    "quote": "a79a606ca4875ac88829067e854570b4f531fc2c5ed13043b54bbbedda9a69f3",
+    "calendar": "5cab7728dc3926bfbc86de7597a94bb5e5e69c3d9f9eeaec41de9117711a3153",
+    "third": "e9e5c398d40ddd51570d2285a8a1a2c4c6c5bd187174c9212ff01a2de7a2609c",
+    "exploratory": "eaa19b2781f82c646eb4040f3e6720bbda154dd4ee0dafe9b48e2053f5adef64"
+  },
+  "aggregate": {
+    "close": {
+      "groups": {
+        "full": {
+          "n": 20,
+          "rmse": {
+            "spot": 17.79773846146438,
+            "hybrid": 17.783743027310333,
+            "common": 17.78455674499587,
+            "new": 17.284626915337903,
+            "optimistic": 20.236999635615124
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.49797828127958654,
+            "common": 0.46903572671029997,
+            "new": 18.001166740264985,
+            "optimistic": -92.77665990919829
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 12,
+            "common": 12,
+            "new": 13,
+            "optimistic": 11
+          },
+          "rms_delta": [
+            0.03990967027092372,
+            0.05815257551251377
+          ],
+          "support": {
+            "real": {
+              "hit": 9,
+              "inside": 12,
+              "hull_band": 13
+            },
+            "nominal": {
+              "hit": 8,
+              "inside": 11,
+              "hull_band": 13
+            }
+          }
+        },
+        "without_jan": {
+          "n": 16,
+          "rmse": {
+            "spot": 11.320364789419106,
+            "hybrid": 11.312854788739076,
+            "common": 11.313312061165686,
+            "new": 11.395656319578338,
+            "optimistic": 10.501370096110506
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.16997549442324733,
+            "common": 0.15962917220291176,
+            "new": -1.7103239884258556,
+            "optimistic": 17.871885070035898
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 9,
+            "common": 9,
+            "new": 9,
+            "optimistic": 10
+          },
+          "rms_delta": [
+            0.04055778821514237,
+            0.059128253112171805
+          ],
+          "support": {
+            "real": {
+              "hit": 7,
+              "inside": 11,
+              "hull_band": 11
+            },
+            "nominal": {
+              "hit": 7,
+              "inside": 10,
+              "hull_band": 11
+            }
+          }
+        },
+        "new875": {
+          "n": 2,
+          "rmse": {
+            "spot": 14.388578273657398,
+            "hybrid": 14.369845710550347,
+            "common": 14.372787798838258,
+            "new": 12.1171875184906,
+            "optimistic": 30.989218063935013
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.5387189921434548,
+            "common": 0.4541556267317617,
+            "new": 60.20495137890133,
+            "optimistic": -753.3004514769506
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 1,
+            "common": 1,
+            "new": 2,
+            "optimistic": 1
+          },
+          "rms_delta": [
+            0.038060985730485525,
+            0.05546610557984102
+          ],
+          "support": {
+            "real": {
+              "hit": 1,
+              "inside": 1,
+              "hull_band": 1
+            },
+            "nominal": {
+              "hit": 1,
+              "inside": 1,
+              "hull_band": 1
+            }
+          }
+        },
+        "old875": {
+          "n": 3,
+          "rmse": {
+            "spot": 7.102131639758232,
+            "hybrid": 7.066777576059742,
+            "common": 7.070153480681866,
+            "new": 10.802190750173024,
+            "optimistic": 7.764788563738104
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.500928518954146,
+            "common": 0.4532035880570386,
+            "new": -66.24705117466868,
+            "optimistic": -9.851667611103109
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 2,
+            "common": 2,
+            "new": 0,
+            "optimistic": 1
+          },
+          "rms_delta": [
+            0.047419152484800435,
+            0.06884800865617943
+          ],
+          "support": {
+            "real": {
+              "hit": 2,
+              "inside": 2,
+              "hull_band": 2
+            },
+            "nominal": {
+              "hit": 2,
+              "inside": 2,
+              "hull_band": 2
+            }
+          }
+        },
+        "new875_quote": {
+          "n": 2,
+          "rmse": {
+            "spot": 14.388578273657398,
+            "hybrid": 14.367807375516712,
+            "common": 14.370554305700923,
+            "new": 12.1171875184906,
+            "optimistic": 31.059027582743237
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.5972959572132552,
+            "common": 0.5183536840663265,
+            "new": 60.20495137890133,
+            "optimistic": -757.6320096484396
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 1,
+            "common": 1,
+            "new": 2,
+            "optimistic": 1
+          },
+          "rms_delta": [
+            0.03517195467616814,
+            0.05121271592654343
+          ],
+          "support": {
+            "real": {
+              "hit": 1,
+              "inside": 1,
+              "hull_band": 1
+            },
+            "nominal": {
+              "hit": 1,
+              "inside": 1,
+              "hull_band": 1
+            }
+          }
+        },
+        "old875_quote": {
+          "n": 3,
+          "rmse": {
+            "spot": 7.102131639758232,
+            "hybrid": 7.067559857626146,
+            "common": 7.071020411107344,
+            "new": 10.802190750173024,
+            "optimistic": 7.733355235126457
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.4898714873264402,
+            "common": 0.44094417415828896,
+            "new": -66.24705117466868,
+            "optimistic": -9.36450936420283
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 2,
+            "common": 2,
+            "new": 0,
+            "optimistic": 1
+          },
+          "rms_delta": [
+            0.04650259319382361,
+            0.0671559144488089
+          ],
+          "support": {
+            "real": {
+              "hit": 2,
+              "inside": 2,
+              "hull_band": 2
+            },
+            "nominal": {
+              "hit": 2,
+              "inside": 2,
+              "hull_band": 2
+            }
+          }
+        }
+      },
+      "sensitivity": {
+        "wide_rmse": 19.641158649478616,
+        "leave_one_excess": [
+          17.476556492753247,
+          106.57231527223206
+        ]
+      }
+    },
+    "settle": {
+      "groups": {
+        "full": {
+          "n": 20,
+          "rmse": {
+            "spot": 17.783016451322688,
+            "hybrid": 17.76870665673431,
+            "common": 17.769537455942142,
+            "new": 17.06597142357277,
+            "optimistic": 20.144238631716437
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.508737854939195,
+            "common": 0.47921270988268316,
+            "new": 24.988293477811062,
+            "optimistic": -89.55467594352358
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 12,
+            "common": 12,
+            "new": 13,
+            "optimistic": 12
+          },
+          "rms_delta": [
+            0.03990967027092372,
+            0.05815257551251377
+          ],
+          "support": {
+            "real": {
+              "hit": 7,
+              "inside": 10,
+              "hull_band": 12
+            },
+            "nominal": {
+              "hit": 6,
+              "inside": 10,
+              "hull_band": 12
+            }
+          }
+        },
+        "without_jan": {
+          "n": 16,
+          "rmse": {
+            "spot": 11.305669947711447,
+            "hybrid": 11.297507505234863,
+            "common": 11.298002834782455,
+            "new": 11.394904791226205,
+            "optimistic": 10.621799671401815
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.18449713574767657,
+            "common": 0.17330491183334829,
+            "new": -2.025682234524141,
+            "optimistic": 14.995544707194044
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 9,
+            "common": 9,
+            "new": 9,
+            "optimistic": 11
+          },
+          "rms_delta": [
+            0.04055778821514237,
+            0.059128253112171805
+          ],
+          "support": {
+            "real": {
+              "hit": 5,
+              "inside": 9,
+              "hull_band": 10
+            },
+            "nominal": {
+              "hit": 5,
+              "inside": 9,
+              "hull_band": 10
+            }
+          }
+        },
+        "new875": {
+          "n": 2,
+          "rmse": {
+            "spot": 14.352274357666836,
+            "hybrid": 14.333329725500839,
+            "common": 14.336243695027767,
+            "new": 12.213877017962405,
+            "optimistic": 29.810623154560595
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.5434382178150301,
+            "common": 0.4598959545175987,
+            "new": 56.80898742783078,
+            "optimistic": -682.6854736254834
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 1,
+            "common": 1,
+            "new": 2,
+            "optimistic": 1
+          },
+          "rms_delta": [
+            0.038060985730485525,
+            0.05546610557984102
+          ],
+          "support": {
+            "real": {
+              "hit": 1,
+              "inside": 1,
+              "hull_band": 1
+            },
+            "nominal": {
+              "hit": 1,
+              "inside": 1,
+              "hull_band": 1
+            }
+          }
+        },
+        "old875": {
+          "n": 3,
+          "rmse": {
+            "spot": 7.264956208266332,
+            "hybrid": 7.228770305249348,
+            "common": 7.232138206955896,
+            "new": 9.20325201016501,
+            "optimistic": 8.711243072664635
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.524468581972768,
+            "common": 0.4757656635162822,
+            "new": -31.920258854578766,
+            "optimistic": -23.106167163020046
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 2,
+            "common": 2,
+            "new": 1,
+            "optimistic": 1
+          },
+          "rms_delta": [
+            0.047419152484800435,
+            0.06884800865617943
+          ],
+          "support": {
+            "real": {
+              "hit": 2,
+              "inside": 2,
+              "hull_band": 2
+            },
+            "nominal": {
+              "hit": 2,
+              "inside": 2,
+              "hull_band": 2
+            }
+          }
+        },
+        "new875_quote": {
+          "n": 2,
+          "rmse": {
+            "spot": 14.352274357666836,
+            "hybrid": 14.331309521950097,
+            "common": 14.334033354436782,
+            "new": 12.213877017962405,
+            "optimistic": 29.876888161835407
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.601346623803483,
+            "common": 0.5232670316347701,
+            "new": 56.80898742783078,
+            "optimistic": -686.6406669970796
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 1,
+            "common": 1,
+            "new": 2,
+            "optimistic": 1
+          },
+          "rms_delta": [
+            0.03517195467616814,
+            0.05121271592654343
+          ],
+          "support": {
+            "real": {
+              "hit": 1,
+              "inside": 1,
+              "hull_band": 1
+            },
+            "nominal": {
+              "hit": 0,
+              "inside": 1,
+              "hull_band": 1
+            }
+          }
+        },
+        "old875_quote": {
+          "n": 3,
+          "rmse": {
+            "spot": 7.264956208266332,
+            "hybrid": 7.229622858992155,
+            "common": 7.23307589704013,
+            "new": 9.20325201016501,
+            "optimistic": 8.693194288015505
+          },
+          "gain": {
+            "spot": 0.0,
+            "hybrid": 0.5121420247656303,
+            "common": 0.462201775684654,
+            "new": -31.920258854578766,
+            "optimistic": -22.792038221157878
+          },
+          "count": {
+            "spot": 0,
+            "hybrid": 2,
+            "common": 2,
+            "new": 1,
+            "optimistic": 1
+          },
+          "rms_delta": [
+            0.04650259319382361,
+            0.0671559144488089
+          ],
+          "support": {
+            "real": {
+              "hit": 2,
+              "inside": 2,
+              "hull_band": 2
+            },
+            "nominal": {
+              "hit": 2,
+              "inside": 2,
+              "hull_band": 2
+            }
+          }
+        }
+      },
+      "sensitivity": {
+        "wide_rmse": 19.54807696819828,
+        "leave_one_excess": [
+          21.836339882377928,
+          103.20052788986915
+        ]
+      }
+    }
+  },
+  "hash": "b542bd722aaa99d53ce2c9f47d6a7998dcc396725db8caa2383e1aef262877b5"
+}

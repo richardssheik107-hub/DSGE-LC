@@ -1,0 +1,84 @@
+{
+  "id": 947,
+  "role": "Retrospective release of the already completed and sealed private two-maturity comparison. No parameter fitting, coding of shocks, probabilities, or equilibrium solve.",
+  "registered": "2026-12-30 after the sealed preliminary replay",
+  "sources": [
+    723,
+    825,
+    854,
+    860,
+    873
+  ],
+  "prior": {
+    "plan_sha256": "3ea858270bbf925c6137d7eab2356187c7b4ad2697622e38f089881d8109c2d9",
+    "replay_sha256": "cb6ed4cfb807ca7ef2d8aad246898cbebfa905f28ceb63766607b4f8f779a0e8"
+  },
+  "clock": {
+    "rank": 10,
+    "marks": [
+      "close",
+      "settle"
+    ],
+    "units": "Natural logs of nominal CNY/t from the same documented date convention. Compare score improvement as baseline loss less candidate loss, scaled by 10,000 in squared log units.",
+    "origination": "Use the observed quotes at the update date t, and the previous-date quotes t−1. Carry t−1 H and J to t F and H with exact same contracts; endpoints t+1 and t+2 used only for scoring.",
+    "actual_terminals": "Same-source SMM battery-grade spot on each maturity month's tenth market session. Both same-code delivery-period VWAP proxies must be available in each alternative tier. Actual exchange delivery settlement unavailable.",
+    "prices_at_t": "SMM quote and both dated futures fields labelled at the same date. No assumptions about intraday ordering or executable joint quotes. Nominal as available that day. Matched ex-post terminal CPI cancels and is never a forecasting input."
+  },
+  "roster": {
+    "original": 22,
+    "joint": 20,
+    "coverage_missing": [
+      "2026-05",
+      "2026-06"
+    ],
+    "excluded_from_original_update": [
+      "2025-04"
+    ],
+    "extension": [
+      "2024-02",
+      "2026-04",
+      27
+    ],
+    "early_last": "2025-09",
+    "influence_level": "2026-01",
+    "influence_affected": 4,
+    "subset_boundaries": "Primary requires the original update-month roster and both terminal observations; alternative full vintage does not change primary. Influence analysis drops all rows where one chosen calendar level enters any of the four positions. Repeated endpoints and the two pricing marks are not independent observations."
+  },
+  "rules": [
+    "old",
+    "same_spot_gap",
+    "common",
+    "full",
+    "flat_spot"
+  ],
+  "comparisons": [
+    "spot_gap_minus_old",
+    "common_minus_spot_gap",
+    "full_minus_common",
+    "full_minus_old",
+    "full_minus_flat_spot"
+  ],
+  "sensitivity": {
+    "groups": [
+      "full",
+      "extension",
+      "early",
+      "late",
+      "all_target_months_in_D",
+      "stress_removed_level"
+    ],
+    "terminal_tiers": [
+      "tape",
+      "strict",
+      "clean"
+    ],
+    "proxy_pair_counts": [
+      20,
+      18,
+      1
+    ],
+    "disclosure": "Withhold any one-row score, every monthly data row and the identity of extreme deletion effects. Only aggregated endpoints, gains, wins and deletion extrema may be published."
+  },
+  "boundary": "Observed forecast gaps and relative scoring do not separately identify spot shocks, expectations, risk compensation, intraday execution, or actual delivery settlements.",
+  "reproduction": "Compute both A and B from signed raw market inputs and match exploratory aggregates before releasing. Public no-argument verification only verifies the five-piece release and source fingerprint chain."
+}

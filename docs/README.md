@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 864 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 880 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–943 | [历史约束和市场联合核验](#section-576) | 235 |
+| 576–959 | [历史约束和市场联合核验](#section-576) | 251 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–943　历史约束和市场联合核验
+### 576–959　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1456,6 +1456,22 @@
 | 941 | [固定配方能解释压力月的累库，不能同时解释两个月的量价](941_lc_dispatch_formula_warm.md) | [程序](../scripts/lc_evidence/dispatch_warm_start.py) · [结果](validation/lc_evidence_dispatch_formula_warm_20261230.json) · [测试](../tests/test_lc_dispatch_formula_warm.py) |
 | 942 | [两个缺报价月份能否另找正极材料对价](942_lc_dispatch_formula_quotes.md) | [程序](../scripts/lc_evidence/dispatch_formula_quotes.py) · [结果](validation/lc_evidence_dispatch_formula_quotes_20261230.json) · [测试](../tests/test_lc_dispatch_formula_quotes.py) |
 | 943 | [用两个试点的另一版同日报价核对材料份额](943_lc_dispatch_formula_external.md) | [程序](../scripts/lc_evidence/dispatch_formula_external.py) · [结果](validation/lc_evidence_dispatch_formula_external_20261230.json) · [测试](../tests/test_lc_dispatch_formula_external.py) |
+| 944 | [固定配方试点中，重定基准和开端各能解释多少](944_lc_dispatch_formula_rebase.md) | [程序](../scripts/lc_evidence/dispatch_formula_rebase.py) · [结果](validation/lc_evidence_dispatch_formula_rebase_20261230.json) · [测试](../tests/test_lc_dispatch_formula_rebase.py) |
+| 945 | [铁锂报价随锂盐价格变动，扣除锂盐后的价差又如何变化](945_lc_dispatch_nest_conversion.md) | [程序](../scripts/lc_evidence/dispatch_nest_conversion.py) · [结果](validation/lc_evidence_dispatch_nest_conversion_20261230.json) · [测试](../tests/test_lc_dispatch_nest_conversion.py) |
+| 946 | [把固定投料放到中间环节，保留后续组装](946_lc_dispatch_nest_screen.md) | [程序](../scripts/lc_evidence/dispatch_nest_local.py) · [结果](validation/lc_evidence_dispatch_nest_screen_20261230.json) · [测试](../tests/test_lc_dispatch_nest_screen.py) |
+| 947 | [同码两腿的更新能否改善随后两个实际现货终点的预测](947_lc_dispatch_nest_horizons.md) | [程序](../scripts/lc_evidence/dispatch_nest_horizons.py) · [结果](validation/lc_evidence_dispatch_nest_horizons_20261230.json) · [测试](../tests/test_lc_dispatch_nest_horizons.py) |
+| 948 | [扣除碳酸锂和磷酸铁后，每吨铁锂的剩余对价能否固定](948_lc_dispatch_nest_phosphate.md) | [程序](../scripts/lc_evidence/dispatch_nest_phosphate.py) · [结果](validation/lc_evidence_dispatch_nest_phosphate_20261230.json) · [测试](../tests/test_lc_dispatch_nest_phosphate.py) |
+| 949 | [排产与实绩披露前后，固定交割月期价和现货的变化](949_lc_dispatch_nest_release.md) | [程序](../scripts/lc_evidence/dispatch_nest_release.py) · [结果](validation/lc_evidence_dispatch_nest_release_20261230.json) · [测试](../tests/test_lc_dispatch_nest_release.py) |
+| 950 | [方形铁锂电芯报价能否支持组装端的固定材料份额](950_lc_dispatch_nest_cell.md) | [程序](../scripts/lc_evidence/dispatch_nest_cell.py) · [结果](validation/lc_evidence_dispatch_nest_cell_20261230.json) · [测试](../tests/test_lc_dispatch_nest_cell.py) |
+| 951 | [分开中间加工和最终组装后，两个试点能否完成清算](951_lc_dispatch_nest_pilot.md) | [程序](../scripts/lc_evidence/dispatch_nest_audit.py) · [结果](validation/lc_evidence_dispatch_nest_pilot_20261230.json) · [测试](../tests/test_lc_dispatch_nest_pilot.py) |
+| 952 | [加工与组装分开后，两组期货重估和厂库仍不能同时解释](952_lc_dispatch_nest_gate.md) | [程序](../scripts/lc_evidence/dispatch_nest_gate.py) · [结果](validation/lc_evidence_dispatch_nest_gate_20261230.json) · [测试](../tests/test_lc_dispatch_nest_gate.py) |
+| 953 | [从同一组旧报价出发，原 D 的更新幅度能否追上现货平移](953_lc_dispatch_nest_innovation.md) | [程序](../scripts/lc_evidence/dispatch_nest_innovation.py) · [结果](validation/lc_evidence_dispatch_nest_innovation_20261230.json) · [测试](../tests/test_lc_dispatch_nest_innovation.py) |
+| 954 | [12 月 30 日上午的主模型取舍](954_lc_dispatch_model_choice.md) | [结果](validation/lc_evidence_dispatch_recipe_joint_20261230.json) |
+| 955 | [高库存开端的投资条件与融资条件能否给出同一个债价](955_lc_dispatch_bridge_debt.md) | [程序](../scripts/lc_evidence/dispatch_bridge_debt.py) · [结果](validation/lc_evidence_dispatch_bridge_debt_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_debt.py) |
+| 956 | [沿用上月决策，能否修复下一月的市场偏差](956_lc_dispatch_bridge_paths.md) | [程序](../scripts/lc_evidence/dispatch_bridge_paths.py) · [结果](validation/lc_evidence_dispatch_bridge_paths_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_paths.py) |
+| 957 | [延续和重置能否在同一个报价日使用相同的资料](957_lc_dispatch_bridge_clock.md) | [程序](../scripts/lc_evidence/dispatch_bridge_clock.py) · [结果](validation/lc_evidence_dispatch_bridge_clock_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_clock.py) |
+| 958 | [换算成吨后，怎样避免把重置造成的库存跳跃当成累库](958_lc_dispatch_bridge_scale.md) | [程序](../scripts/lc_evidence/dispatch_bridge_scale.py) · [结果](validation/lc_evidence_dispatch_bridge_scale_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_scale.py) |
+| 959 | [固定进入报价，一条新消息需要同时移动哪几项价格](959_lc_dispatch_bridge_curve.md) | [程序](../scripts/lc_evidence/dispatch_bridge_curve.py) · [结果](validation/lc_evidence_dispatch_bridge_curve_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_curve.py) |
 
 [返回分主题目录](#分主题目录)
 

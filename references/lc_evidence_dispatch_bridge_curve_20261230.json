@@ -1,0 +1,35 @@
+{
+  "id": 959,
+  "registered": "2026-12-30 10:16 +08:00",
+  "source": [
+    873,
+    875,
+    900,
+    914,
+    922,
+    953,
+    956,
+    957
+  ],
+  "scope": "Historical outer test on frozen openings. Prior evidence on missing spot volatility and incomplete shared history is known. Do not call these tests out of sample.",
+  "band": 0.01,
+  "causal": false,
+  "dates": {
+    "D": 22,
+    "quote": 5,
+    "carry": 19
+  },
+  "marks": [
+    "close",
+    "settle"
+  ],
+  "pilot": [
+    "2026-01",
+    "2025-10"
+  ],
+  "restriction": "Freeze entering prices. Let next spot change by a, first fixed-code revaluation by b, second by rho*b. Then current log basis changes by b-a. Allow arbitrary separate a and b for every address. One common real rho in [0,1] within each scope; report unions including endpoints, maximum simultaneous date count and both pilot eligibility. Also relax last leg freely. This is not a structural shock or estimation.",
+  "tests": [
+    "Project first futures change into spot-plus-basis band; same-address, no sign filters on price or physical for an optimistic outer test. Independently verify required changes to the inherited premium by projection and error identity. Check both-leg interval endpoint calculation versus scalar direct membership for every address at predefined values. Count physical availability separately. Do not patch or replace original data.",
+    "Relax both legs independently before concluding persistence is responsible. A miss at fixed entry prioritizes a re-solved change in parent as well as child. Retain no persistence parameter choice from this inverse calculation, no change to 0.01, 1e-8, original failures or market gates."
+  ]
+}

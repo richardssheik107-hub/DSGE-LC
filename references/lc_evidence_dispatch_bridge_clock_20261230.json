@@ -1,0 +1,17 @@
+{
+  "id": 957,
+  "registered": "2026-12-30 10:06 +08:00",
+  "status": "Retrospective archive audit after inspecting #912 clocks and branches. No new solves or scoring.",
+  "prior": [607, 733, 778, 819, 828, 859, 873, 875, 900, 909, 912],
+  "arm": "both",
+  "rule": "i1_near",
+  "windows": 20,
+  "terminal": 4,
+  "tolerance": 1e-10,
+  "marks": ["close", "settle"],
+  "address": "Join original 22 targets only at calendar adjacency. Match every common innovation month through the second exit, never equalize endogenous states. Fold collateral twins once. Distinguish repeated and unique reset addresses.",
+  "support": "At exit depth d, leg r needs spot at d+r. Layer 4 is settlement only. Never borrow from another tree. Keep a missing leg out of its own denominator.",
+  "clock": "Track safe source dates strictly before each root and the common D10 entry and exit. Late evidence dominates missing; a release on the day is not earlier. Keep nominal quotations, vintage cutoff, printed labels and CPI separate.",
+  "contrast": "For #875 and its #780 replays remove only target announcement, leave root data and input quote intact. Report timing coverage only. No substitution of a quote-only history into a two-row tree.",
+  "publication": "Aggregate counts, source stamps and comparison errors only. No dated commercial inputs or node-level observations."
+}

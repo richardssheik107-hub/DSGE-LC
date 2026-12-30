@@ -1,0 +1,2404 @@
+{
+  "id": 947,
+  "editions": 2,
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_dispatch_nest_horizons_20261230.json": "81db213a69fc6458f121a78a62cf837b77e914d3b2be991c9deb5c65b9e79d61",
+    "docs/947_lc_dispatch_nest_horizons.md": "ca5c3863077ce635e0f803c07bc73cf679ce04b9d627c14eb74701ff5d8aa53a",
+    "scripts/lc_evidence/dispatch_nest_horizons.py": "2902757f076ee16e7fed1d4c156c4725d87e2558da557cb7f8ce0812cb157505",
+    "tests/test_lc_dispatch_nest_horizons.py": "0c70f230ecce9a2d392d3f9205c12286f4d25e5fd06970afb014c226bc134f51",
+    "docs/validation/lc_evidence_dispatch_industry_spot_leg_20261229.json": "52f0ed0d3baaedd3aa146ed519eb62467e9bfd31bc80cbd1230f3159a434850a",
+    "docs/validation/lc_evidence_dispatch_industry_curve_move_20261229.json": "e6872d75f693d28454cf831a46d3866c182b548dc732b2f63d4a682640551fb8",
+    "references/lc_evidence_dispatch_industry_mark_clock_20261229.json": "c2a3094bc98ee6ff861301193ac7a039a0c68036767a6433b38960726a758070",
+    "docs/validation/lc_evidence_dispatch_industry_futures_20261229.json": "f4e042c5ebec9f0eea736e6b2edf00a6e9395197b447a498a12b6b1e1e36e159",
+    "docs/validation/lc_evidence_dispatch_industry_delivery_20261229.json": "a5a84d091d2772d58a0609e469b1993a49b508418c46cc0461320fa295e7238b",
+    "scripts/lc_evidence/dispatch_industry_spot_leg.py": "3d3285b24e4acad626d394eb0487772e63324e2047c495fd22ef868dd8a4f308",
+    "scripts/lc_evidence/dispatch_industry_mark_clock.py": "063a9677593b212a559db9e9e2d536e98a7c90eaa47ad36eb1b468dafe99d17e",
+    "scripts/lc_evidence/dispatch_industry_delivery.py": "947083a460df9f13e93bcbc33b9651710885b5275d82de86b95cdee726f7f207"
+  },
+  "proof": {
+    "finance": "1624a9a7ff2df76998540243403590d50708c7a0daf044a269da88c7f16c897d",
+    "spot_leg": "999a98f45b0a47b556e272dd5bdd18d97de5f58d2a4864f2d1f80f0066118316",
+    "delivery": "c8613bcd9fab4129ac6066972f6f4778f8a413e88d6de3dd2656c5562355b3fb",
+    "opening": "cb6ed4cfb807ca7ef2d8aad246898cbebfa905f28ceb63766607b4f8f779a0e8"
+  },
+  "coverage": {
+    "close": {
+      "original_scored": 20,
+      "extension": [
+        "2024-02",
+        "2026-04",
+        27
+      ],
+      "missing_horizons": {
+        "2026-05": 1,
+        "2026-06": 2
+      },
+      "quality_omissions": 0
+    },
+    "settle": {
+      "original_scored": 20,
+      "extension": [
+        "2024-02",
+        "2026-04",
+        27
+      ],
+      "missing_horizons": {
+        "2026-05": 1,
+        "2026-06": 2
+      },
+      "quality_omissions": 0
+    }
+  },
+  "aggregate": {
+    "close": {
+      "full": {
+        "n": 20,
+        "methods": {
+          "old": {
+            "pair_mse": 557.9315094682315,
+            "common_mse": 503.73922169848083,
+            "shape_mse": 216.76915107900243,
+            "near_mse": 418.9077704522619,
+            "far_mse": 696.9552484842011,
+            "pair_rmse_log_pp": 23.620573859841585,
+            "average_error_log_pp": [
+              8.056322481692009,
+              12.038739719765728
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 316.75949434268847,
+            "common_mse": 262.56720657293795,
+            "shape_mse": 216.76915107900243,
+            "near_mse": 214.42169143589268,
+            "far_mse": 419.09729724948426,
+            "pair_rmse_log_pp": 17.79773846146438,
+            "average_error_log_pp": [
+              4.344943357566127,
+              8.327360595639846
+            ]
+          },
+          "common": {
+            "pair_mse": 297.0985998635389,
+            "common_mse": 242.90631209378807,
+            "shape_mse": 216.76915107900334,
+            "near_mse": 192.1045457326835,
+            "far_mse": 402.0926539943942,
+            "pair_rmse_log_pp": 17.236548374414724,
+            "average_error_log_pp": [
+              5.1922312662638515,
+              9.17464850433757
+            ]
+          },
+          "full": {
+            "pair_mse": 298.7583276024235,
+            "common_mse": 242.90631209378816,
+            "shape_mse": 223.40806203454133,
+            "near_mse": 194.60869645197909,
+            "far_mse": 402.9079587528679,
+            "pair_rmse_log_pp": 17.284626915337903,
+            "average_error_log_pp": [
+              5.291489018765638,
+              9.075390751835766
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 315.7187825549035,
+            "common_mse": 260.74060885373234,
+            "shape_mse": 219.9126948046843,
+            "near_mse": 211.32767565338156,
+            "far_mse": 420.10988945642526,
+            "pair_rmse_log_pp": 17.76847721542011,
+            "average_error_log_pp": [
+              4.975053078226663,
+              9.385880790932566
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 241.17201512554303,
+            "wins": 12,
+            "loss": 8,
+            "ties": 0,
+            "leave_level_range": [
+              61.74668541277796,
+              302.38362866182337
+            ]
+          },
+          "common_minus_spot_gap": {
+            "gain": 19.660894479149636,
+            "wins": 13,
+            "loss": 7,
+            "ties": 0,
+            "leave_level_range": [
+              -1.5062321946402324,
+              30.031869346644463
+            ]
+          },
+          "full_minus_common": {
+            "gain": -1.6597277388846445,
+            "wins": 11,
+            "loss": 9,
+            "ties": 0,
+            "leave_level_range": [
+              -2.4090578215179237,
+              -0.32597280519354427
+            ]
+          },
+          "full_minus_old": {
+            "gain": 259.1731818658079,
+            "wins": 14,
+            "loss": 6,
+            "ties": 0,
+            "leave_level_range": [
+              58.06901012383916,
+              328.28941587666867
+            ]
+          },
+          "full_minus_flat_spot": {
+            "gain": 16.96045495247991,
+            "wins": 9,
+            "loss": 11,
+            "ties": 0,
+            "leave_level_range": [
+              -7.59480142340307,
+              27.11271764205119
+            ]
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 14.21015594211996,
+          "relative_rms_log_pp": 0.8509233770762797,
+          "common_rms_log_pp": 14.47534097091773,
+          "common_less_u_rms_log_pp": 3.9443973318290673,
+          "corr_common_u": 0.9624486759347148
+        }
+      },
+      "extension": {
+        "n": 27,
+        "methods": {
+          "old": {
+            "pair_mse": 502.9733120519539,
+            "common_mse": 457.8328880053985,
+            "shape_mse": 180.56169618622175,
+            "near_mse": 372.2988519389376,
+            "far_mse": 633.6477721649701,
+            "pair_rmse_log_pp": 22.427066505719242,
+            "average_error_log_pp": [
+              4.362350386853779,
+              5.3011245769536375
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 290.5824885009885,
+            "common_mse": 245.44206445443314,
+            "shape_mse": 180.56169618622175,
+            "near_mse": 191.7833305546754,
+            "far_mse": 389.3816464473018,
+            "pair_rmse_log_pp": 17.046480237896283,
+            "average_error_log_pp": [
+              1.728057014683007,
+              2.666831204782864
+            ]
+          },
+          "common": {
+            "pair_mse": 266.6029707558326,
+            "common_mse": 221.46254670927704,
+            "shape_mse": 180.56169618622224,
+            "near_mse": 170.9546239988889,
+            "far_mse": 362.2513175127764,
+            "pair_rmse_log_pp": 16.327981221076676,
+            "average_error_log_pp": [
+              3.0379733639978266,
+              3.97674755409769
+            ]
+          },
+          "full": {
+            "pair_mse": 267.9566460016195,
+            "common_mse": 221.462546709277,
+            "shape_mse": 185.97639716937016,
+            "near_mse": 171.50778293609102,
+            "far_mse": 364.40550906714793,
+            "pair_rmse_log_pp": 16.369381356716556,
+            "average_error_log_pp": [
+              3.1088886022269797,
+              3.9058323158685235
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 283.2359368063428,
+            "common_mse": 238.49897697911985,
+            "shape_mse": 178.94783930889176,
+            "near_mse": 184.8454606375913,
+            "far_mse": 381.6264129750941,
+            "pair_rmse_log_pp": 16.82961487397566,
+            "average_error_log_pp": [
+              2.4537843224040006,
+              4.0019575450010665
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 212.39082355096534,
+            "wins": 17,
+            "loss": 10,
+            "ties": 0,
+            "leave_level_range": [
+              82.56777825955002,
+              249.9673909545382
+            ]
+          },
+          "common_minus_spot_gap": {
+            "gain": 23.979517745155945,
+            "wins": 19,
+            "loss": 8,
+            "ties": 0,
+            "leave_level_range": [
+              10.005624974868445,
+              31.94517387315345
+            ]
+          },
+          "full_minus_common": {
+            "gain": -1.3536752457868884,
+            "wins": 13,
+            "loss": 14,
+            "ties": 0,
+            "leave_level_range": [
+              -1.82172182621043,
+              -0.3889983729311302
+            ]
+          },
+          "full_minus_old": {
+            "gain": 235.01666605033435,
+            "wins": 20,
+            "loss": 7,
+            "ties": 0,
+            "leave_level_range": [
+              90.91697860975195,
+              278.8963913073725
+            ]
+          },
+          "full_minus_flat_spot": {
+            "gain": 15.27929080472323,
+            "wins": 14,
+            "loss": 13,
+            "ties": 0,
+            "leave_level_range": [
+              -2.0950030476747914,
+              22.04935804133687
+            ]
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 12.894251295013792,
+          "relative_rms_log_pp": 0.8013022304389914,
+          "common_rms_log_pp": 13.128775470252869,
+          "common_less_u_rms_log_pp": 3.682012526863507,
+          "corr_common_u": 0.9646746883695805
+        }
+      },
+      "early": {
+        "n": 13,
+        "methods": {
+          "old": {
+            "pair_mse": 169.54052812013148,
+            "common_mse": 147.62420081824905,
+            "shape_mse": 87.66530920752976,
+            "near_mse": 154.62583853507547,
+            "far_mse": 184.4552177051875,
+            "pair_rmse_log_pp": 13.020772946339687,
+            "average_error_log_pp": [
+              -0.8298842992822131,
+              -0.0040742458192829425
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 111.73339314118542,
+            "common_mse": 89.81706583930298,
+            "shape_mse": 87.66530920752976,
+            "near_mse": 76.6415091871011,
+            "far_mse": 146.82527709526974,
+            "pair_rmse_log_pp": 10.570401749280176,
+            "average_error_log_pp": [
+              -0.18837527252109418,
+              0.6374347809418359
+            ]
+          },
+          "common": {
+            "pair_mse": 114.16243319461276,
+            "common_mse": 92.24610589273034,
+            "shape_mse": 87.6653092075297,
+            "near_mse": 78.61387589578013,
+            "far_mse": 149.7109904934454,
+            "pair_rmse_log_pp": 10.684682175648126,
+            "average_error_log_pp": [
+              1.1628616327030135,
+              1.9886716861659164
+            ]
+          },
+          "full": {
+            "pair_mse": 116.58043377278726,
+            "common_mse": 92.2461058927305,
+            "shape_mse": 97.33731152022705,
+            "near_mse": 78.84379453865888,
+            "far_mse": 154.31707300691565,
+            "pair_rmse_log_pp": 10.79724195212774,
+            "average_error_log_pp": [
+              1.223913424566502,
+              1.9276198943024008
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 104.13605281132934,
+            "common_mse": 81.5068663318616,
+            "shape_mse": 90.51674591787089,
+            "near_mse": 69.34722877400795,
+            "far_mse": 138.92487684865074,
+            "pair_rmse_log_pp": 10.20470738489494,
+            "average_error_log_pp": [
+              0.5797157651355971,
+              2.0246746337994828
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 57.80713497894607,
+            "wins": 6,
+            "loss": 7,
+            "ties": 0
+          },
+          "common_minus_spot_gap": {
+            "gain": -2.429040053427344,
+            "wins": 7,
+            "loss": 6,
+            "ties": 0
+          },
+          "full_minus_common": {
+            "gain": -2.418000578174501,
+            "wins": 7,
+            "loss": 6,
+            "ties": 0
+          },
+          "full_minus_old": {
+            "gain": 52.96009434734423,
+            "wins": 8,
+            "loss": 5,
+            "ties": 0
+          },
+          "full_minus_flat_spot": {
+            "gain": -12.444380961457933,
+            "wins": 3,
+            "loss": 10,
+            "ties": 0
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 9.972222219404326,
+          "relative_rms_log_pp": 1.000348426802294,
+          "common_rms_log_pp": 12.625251941698066,
+          "common_less_u_rms_log_pp": 3.5999624882741297,
+          "corr_common_u": 0.980629230857415
+        }
+      },
+      "late": {
+        "n": 7,
+        "methods": {
+          "old": {
+            "pair_mse": 1279.2290462575597,
+            "common_mse": 1165.095689047483,
+            "shape_mse": 456.53342884030883,
+            "near_mse": 909.7170725841796,
+            "far_mse": 1648.7410199309406,
+            "pair_rmse_log_pp": 35.766311611033636,
+            "average_error_log_pp": [
+              24.559277932072707,
+              34.403965655852176
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 697.5222537169086,
+            "common_mse": 583.3888965068313,
+            "shape_mse": 456.53342884030883,
+            "near_mse": 470.2991727550771,
+            "far_mse": 924.7453346787397,
+            "pair_rmse_log_pp": 26.410646597857248,
+            "average_error_log_pp": [
+              12.763963670585252,
+              22.60865139436472
+            ]
+          },
+          "common": {
+            "pair_mse": 636.8371951058302,
+            "common_mse": 522.7038378957524,
+            "shape_mse": 456.53342884031156,
+            "near_mse": 402.87293257264696,
+            "far_mse": 870.8014576390133,
+            "pair_rmse_log_pp": 25.23563343975796,
+            "average_error_log_pp": [
+              12.675346300019694,
+              22.520034023799212
+            ]
+          },
+          "full": {
+            "pair_mse": 637.0887018574621,
+            "common_mse": 522.7038378957524,
+            "shape_mse": 457.53945584683925,
+            "near_mse": 409.60065714814516,
+            "far_mse": 864.5767465667793,
+            "pair_rmse_log_pp": 25.240616114854685,
+            "average_error_log_pp": [
+              12.845557979421176,
+              22.34982234439773
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 708.6581377929695,
+            "common_mse": 593.6032735372066,
+            "shape_mse": 460.21945702305214,
+            "near_mse": 475.005648429361,
+            "far_mse": 942.3106271565783,
+            "pair_rmse_log_pp": 26.620633685037806,
+            "average_error_log_pp": [
+              13.137822373967214,
+              23.05669222560829
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 581.7067925406516,
+            "wins": 6,
+            "loss": 1,
+            "ties": 0
+          },
+          "common_minus_spot_gap": {
+            "gain": 60.685058611078304,
+            "wins": 6,
+            "loss": 1,
+            "ties": 0
+          },
+          "full_minus_common": {
+            "gain": -0.25150675163205305,
+            "wins": 4,
+            "loss": 3,
+            "ties": 0
+          },
+          "full_minus_old": {
+            "gain": 642.1403444000978,
+            "wins": 6,
+            "loss": 1,
+            "ties": 0
+          },
+          "full_minus_flat_spot": {
+            "gain": 71.56943593550733,
+            "wins": 6,
+            "loss": 1,
+            "ties": 0
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 19.805420722894404,
+          "relative_rms_log_pp": 0.45862390412161874,
+          "common_rms_log_pp": 17.396835093114042,
+          "common_less_u_rms_log_pp": 4.514878851500008,
+          "corr_common_u": 0.9750020672687414
+        }
+      },
+      "all_target_months_in_D": {
+        "n": 18,
+        "methods": {
+          "old": {
+            "pair_mse": 604.7349320136186,
+            "common_mse": 547.2809631158868,
+            "shape_mse": 229.81587559092708,
+            "near_mse": 461.9531835661784,
+            "far_mse": 747.5166804610589,
+            "pair_rmse_log_pp": 24.591358889122386,
+            "average_error_log_pp": [
+              9.539606326075598,
+              15.04598179510108
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 337.6901306739039,
+            "common_mse": 280.23616177617214,
+            "shape_mse": 229.81587559092708,
+            "near_mse": 235.13502510190503,
+            "far_mse": 440.2452362459028,
+            "pair_rmse_log_pp": 18.37634704379257,
+            "average_error_log_pp": [
+              5.344833610495946,
+              10.851209079521427
+            ]
+          },
+          "common": {
+            "pair_mse": 319.8063877521363,
+            "common_mse": 262.3524188544043,
+            "shape_mse": 229.8158755909281,
+            "near_mse": 211.97287151788262,
+            "far_mse": 427.6399039863899,
+            "pair_rmse_log_pp": 17.883131374346505,
+            "average_error_log_pp": [
+              6.043085532952416,
+              11.549461001977896
+            ]
+          },
+          "full": {
+            "pair_mse": 321.7246920399824,
+            "common_mse": 262.35241885440433,
+            "shape_mse": 237.4890927423124,
+            "near_mse": 214.76701941064115,
+            "far_mse": 428.68236466932376,
+            "pair_rmse_log_pp": 17.936685648134173,
+            "average_error_log_pp": [
+              6.163963289332615,
+              11.428583245597688
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 341.84583807946615,
+            "common_mse": 282.9170740033288,
+            "shape_mse": 235.7150563045493,
+            "near_mse": 233.51432553593557,
+            "far_mse": 450.17735062299664,
+            "pair_rmse_log_pp": 18.48907347812394,
+            "average_error_log_pp": [
+              5.873995494355801,
+              11.671034887848581
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 267.0448013397147,
+            "wins": 11,
+            "loss": 7,
+            "ties": 0
+          },
+          "common_minus_spot_gap": {
+            "gain": 17.883742921767634,
+            "wins": 11,
+            "loss": 7,
+            "ties": 0
+          },
+          "full_minus_common": {
+            "gain": -1.9183042878462007,
+            "wins": 10,
+            "loss": 8,
+            "ties": 0
+          },
+          "full_minus_old": {
+            "gain": 283.01023997363615,
+            "wins": 12,
+            "loss": 6,
+            "ties": 0
+          },
+          "full_minus_flat_spot": {
+            "gain": 20.121146039483605,
+            "wins": 9,
+            "loss": 9,
+            "ties": 0
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 14.975724807682928,
+          "relative_rms_log_pp": 0.8916205754738405,
+          "common_rms_log_pp": 15.226755603489478,
+          "common_less_u_rms_log_pp": 4.09287647489277,
+          "corr_common_u": 0.9622929344769943
+        }
+      },
+      "stress_removed_level": {
+        "n": 16,
+        "methods": {
+          "old": {
+            "pair_mse": 203.26191495457084,
+            "common_mse": 179.4978771398603,
+            "shape_mse": 95.05615125884242,
+            "near_mse": 173.96280299256733,
+            "far_mse": 232.5610269165744,
+            "pair_rmse_log_pp": 14.256995298960115,
+            "average_error_log_pp": [
+              2.0916877873930595,
+              3.7245707268989126
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 128.15065896551988,
+            "common_mse": 104.38662115080929,
+            "shape_mse": 95.05615125884242,
+            "near_mse": 86.26289378138502,
+            "far_mse": 170.03842414965476,
+            "pair_rmse_log_pp": 11.320364789419106,
+            "average_error_log_pp": [
+              1.640381556711834,
+              3.273264496217687
+            ]
+          },
+          "common": {
+            "pair_mse": 127.69656202179276,
+            "common_mse": 103.93252420708215,
+            "shape_mse": 95.05615125884239,
+            "near_mse": 81.37016342640295,
+            "far_mse": 174.02296061718258,
+            "pair_rmse_log_pp": 11.300290351216324,
+            "average_error_log_pp": [
+              2.7031273297011826,
+              4.336010269207014
+            ]
+          },
+          "full": {
+            "pair_mse": 129.86098295394572,
+            "common_mse": 103.93252420708237,
+            "shape_mse": 103.71383498745352,
+            "near_mse": 81.99019933558463,
+            "far_mse": 177.73176657230684,
+            "pair_rmse_log_pp": 11.395656319578338,
+            "average_error_log_pp": [
+              2.769182778343471,
+              4.269954820564714
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 124.46829866103882,
+            "common_mse": 99.89228986716198,
+            "shape_mse": 98.30403517550728,
+            "near_mse": 81.0886672511319,
+            "far_mse": 167.84793007094575,
+            "pair_rmse_log_pp": 11.15653614080279,
+            "average_error_log_pp": [
+              2.355187435794137,
+              4.519313900657673
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 75.11125598905097,
+            "wins": 9,
+            "loss": 7,
+            "ties": 0
+          },
+          "common_minus_spot_gap": {
+            "gain": 0.45409694372714815,
+            "wins": 9,
+            "loss": 7,
+            "ties": 0
+          },
+          "full_minus_common": {
+            "gain": -2.164420932152998,
+            "wins": 8,
+            "loss": 8,
+            "ties": 0
+          },
+          "full_minus_old": {
+            "gain": 73.40093200062515,
+            "wins": 10,
+            "loss": 6,
+            "ties": 0
+          },
+          "full_minus_flat_spot": {
+            "gain": -5.3926842929069325,
+            "wins": 5,
+            "loss": 11,
+            "ties": 0
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 9.269674022131943,
+          "relative_rms_log_pp": 0.9143123814515026,
+          "common_rms_log_pp": 11.74606337068333,
+          "common_less_u_rms_log_pp": 3.6352615482541624,
+          "corr_common_u": 0.9724802538456678
+        }
+      },
+      "tape": {
+        "proxy": {
+          "n": 20,
+          "methods": {
+            "old": {
+              "pair_mse": 438.6230454012495,
+              "common_mse": 406.6431064479782,
+              "shape_mse": 127.91975581308499,
+              "near_mse": 312.7156220700483,
+              "far_mse": 564.5304687324506,
+              "pair_rmse_log_pp": 20.943329377184742,
+              "average_error_log_pp": [
+                6.315338426431527,
+                10.313917324690198
+              ]
+            },
+            "same_spot_gap": {
+              "pair_mse": 206.36240426051924,
+              "common_mse": 174.38246530724794,
+              "shape_mse": 127.91975581308499,
+              "near_mse": 112.04086359497983,
+              "far_mse": 300.6839449260586,
+              "pair_rmse_log_pp": 14.365319497335214,
+              "average_error_log_pp": [
+                2.603959302305645,
+                6.602538200564316
+              ]
+            },
+            "common": {
+              "pair_mse": 190.693500223468,
+              "common_mse": 158.71356127019655,
+              "shape_mse": 127.91975581308557,
+              "near_mse": 90.6093449960834,
+              "far_mse": 290.7776554508526,
+              "pair_rmse_log_pp": 13.809181736202474,
+              "average_error_log_pp": [
+                3.45124721100337,
+                7.449826109262041
+              ]
+            },
+            "full": {
+              "pair_mse": 191.3112543253746,
+              "common_mse": 158.7135612701967,
+              "shape_mse": 130.39077222071157,
+              "near_mse": 92.1023629143752,
+              "far_mse": 290.52014573637405,
+              "pair_rmse_log_pp": 13.831531163445883,
+              "average_error_log_pp": [
+                3.550504963505156,
+                7.350568356760237
+              ]
+            },
+            "flat_spot": {
+              "pair_mse": 203.8538950257901,
+              "common_mse": 171.46378205711903,
+              "shape_mse": 129.5604518746842,
+              "near_mse": 109.2874378648385,
+              "far_mse": 298.4203521867417,
+              "pair_rmse_log_pp": 14.277741243830906,
+              "average_error_log_pp": [
+                3.2340690229661817,
+                7.6610583958570375
+              ]
+            }
+          },
+          "comparisons": {
+            "spot_gap_minus_old": {
+              "gain": 232.26064114073026,
+              "wins": 15,
+              "loss": 5,
+              "ties": 0,
+              "leave_level_range": [
+                68.85490098283616,
+                291.1844154089353
+              ]
+            },
+            "common_minus_spot_gap": {
+              "gain": 15.668904037051224,
+              "wins": 14,
+              "loss": 6,
+              "ties": 0,
+              "leave_level_range": [
+                -0.6059109727839154,
+                24.55131939104707
+              ]
+            },
+            "full_minus_common": {
+              "gain": -0.6177541019066383,
+              "wins": 11,
+              "loss": 9,
+              "ties": 0,
+              "leave_level_range": [
+                -1.2638372288221542,
+                0.2903139105570402
+              ]
+            },
+            "full_minus_old": {
+              "gain": 247.31179107587485,
+              "wins": 14,
+              "loss": 6,
+              "ties": 0,
+              "leave_level_range": [
+                66.98515278123007,
+                311.25381609522395
+              ]
+            },
+            "full_minus_flat_spot": {
+              "gain": 12.542640700415474,
+              "wins": 10,
+              "loss": 10,
+              "ties": 0,
+              "leave_level_range": [
+                -6.882417005909982,
+                20.46040135873252
+              ]
+            }
+          },
+          "updates": {
+            "u_rms_log_pp": 14.21015594211996,
+            "relative_rms_log_pp": 0.8509233770762797,
+            "common_rms_log_pp": 14.47534097091773,
+            "common_less_u_rms_log_pp": 3.9443973318290673,
+            "corr_common_u": 0.9624486759347148
+          }
+        },
+        "spot": {
+          "n": 20,
+          "methods": {
+            "old": {
+              "pair_mse": 557.9315094682315,
+              "common_mse": 503.73922169848083,
+              "shape_mse": 216.76915107900243,
+              "near_mse": 418.9077704522619,
+              "far_mse": 696.9552484842011,
+              "pair_rmse_log_pp": 23.620573859841585,
+              "average_error_log_pp": [
+                8.056322481692009,
+                12.038739719765728
+              ]
+            },
+            "same_spot_gap": {
+              "pair_mse": 316.75949434268847,
+              "common_mse": 262.56720657293795,
+              "shape_mse": 216.76915107900243,
+              "near_mse": 214.42169143589268,
+              "far_mse": 419.09729724948426,
+              "pair_rmse_log_pp": 17.79773846146438,
+              "average_error_log_pp": [
+                4.344943357566127,
+                8.327360595639846
+              ]
+            },
+            "common": {
+              "pair_mse": 297.0985998635389,
+              "common_mse": 242.90631209378807,
+              "shape_mse": 216.76915107900334,
+              "near_mse": 192.1045457326835,
+              "far_mse": 402.0926539943942,
+              "pair_rmse_log_pp": 17.236548374414724,
+              "average_error_log_pp": [
+                5.1922312662638515,
+                9.17464850433757
+              ]
+            },
+            "full": {
+              "pair_mse": 298.7583276024235,
+              "common_mse": 242.90631209378816,
+              "shape_mse": 223.40806203454133,
+              "near_mse": 194.60869645197909,
+              "far_mse": 402.9079587528679,
+              "pair_rmse_log_pp": 17.284626915337903,
+              "average_error_log_pp": [
+                5.291489018765638,
+                9.075390751835766
+              ]
+            },
+            "flat_spot": {
+              "pair_mse": 315.7187825549035,
+              "common_mse": 260.74060885373234,
+              "shape_mse": 219.9126948046843,
+              "near_mse": 211.32767565338156,
+              "far_mse": 420.10988945642526,
+              "pair_rmse_log_pp": 17.76847721542011,
+              "average_error_log_pp": [
+                4.975053078226663,
+                9.385880790932566
+              ]
+            }
+          },
+          "comparisons": {
+            "spot_gap_minus_old": {
+              "gain": 241.17201512554303,
+              "wins": 12,
+              "loss": 8,
+              "ties": 0,
+              "leave_level_range": [
+                61.74668541277796,
+                302.38362866182337
+              ]
+            },
+            "common_minus_spot_gap": {
+              "gain": 19.660894479149636,
+              "wins": 13,
+              "loss": 7,
+              "ties": 0,
+              "leave_level_range": [
+                -1.5062321946402324,
+                30.031869346644463
+              ]
+            },
+            "full_minus_common": {
+              "gain": -1.6597277388846445,
+              "wins": 11,
+              "loss": 9,
+              "ties": 0,
+              "leave_level_range": [
+                -2.4090578215179237,
+                -0.32597280519354427
+              ]
+            },
+            "full_minus_old": {
+              "gain": 259.1731818658079,
+              "wins": 14,
+              "loss": 6,
+              "ties": 0,
+              "leave_level_range": [
+                58.06901012383916,
+                328.28941587666867
+              ]
+            },
+            "full_minus_flat_spot": {
+              "gain": 16.96045495247991,
+              "wins": 9,
+              "loss": 11,
+              "ties": 0,
+              "leave_level_range": [
+                -7.59480142340307,
+                27.11271764205119
+              ]
+            }
+          },
+          "updates": {
+            "u_rms_log_pp": 14.21015594211996,
+            "relative_rms_log_pp": 0.8509233770762797,
+            "common_rms_log_pp": 14.47534097091773,
+            "common_less_u_rms_log_pp": 3.9443973318290673,
+            "corr_common_u": 0.9624486759347148
+          }
+        }
+      },
+      "strict": {
+        "proxy": {
+          "n": 18,
+          "methods": {
+            "old": {
+              "pair_mse": 280.9511533731288,
+              "common_mse": 261.8886321110204,
+              "shape_mse": 76.25008504843372,
+              "near_mse": 232.91022529108272,
+              "far_mse": 328.992081455175,
+              "pair_rmse_log_pp": 16.76159757818833,
+              "average_error_log_pp": [
+                3.6374144894000455,
+                5.705167840660449
+              ]
+            },
+            "same_spot_gap": {
+              "pair_mse": 96.08237077008019,
+              "common_mse": 77.01984950797176,
+              "shape_mse": 76.25008504843372,
+              "near_mse": 59.81911426871062,
+              "far_mse": 132.34562727144976,
+              "pair_rmse_log_pp": 9.802161535604286,
+              "average_error_log_pp": [
+                0.5338620715997482,
+                2.6016154228601507
+              ]
+            },
+            "common": {
+              "pair_mse": 91.40784619092781,
+              "common_mse": 72.3453249288194,
+              "shape_mse": 76.25008504843373,
+              "near_mse": 44.031405656345775,
+              "far_mse": 138.78428672550984,
+              "pair_rmse_log_pp": 9.560745064634231,
+              "average_error_log_pp": [
+                1.684569977716964,
+                3.752323328977357
+              ]
+            },
+            "full": {
+              "pair_mse": 92.38556116282469,
+              "common_mse": 72.34532492881954,
+              "shape_mse": 80.16094493602057,
+              "near_mse": 44.363286573397424,
+              "far_mse": 140.40783575225194,
+              "pair_rmse_log_pp": 9.611740797734024,
+              "average_error_log_pp": [
+                1.7713040727658422,
+                3.6655892339284595
+              ]
+            },
+            "flat_spot": {
+              "pair_mse": 92.16196557469497,
+              "common_mse": 72.60017137390305,
+              "shape_mse": 78.24717680316766,
+              "near_mse": 55.74345887611235,
+              "far_mse": 128.58047227327762,
+              "pair_rmse_log_pp": 9.600102373136183,
+              "average_error_log_pp": [
+                1.2034089636920677,
+                3.7634026707455623
+              ]
+            }
+          },
+          "comparisons": {
+            "spot_gap_minus_old": {
+              "gain": 184.86878260304866,
+              "wins": 13,
+              "loss": 5,
+              "ties": 0,
+              "leave_level_range": [
+                68.85490098283616,
+                238.6697078988025
+              ]
+            },
+            "common_minus_spot_gap": {
+              "gain": 4.674524579152368,
+              "wins": 12,
+              "loss": 6,
+              "ties": 0,
+              "leave_level_range": [
+                -0.6059109727839154,
+                11.684605138605091
+              ]
+            },
+            "full_minus_common": {
+              "gain": -0.9777149718968606,
+              "wins": 9,
+              "loss": 9,
+              "ties": 0,
+              "leave_level_range": [
+                -1.4833092196943547,
+                -0.04276892050700604
+              ]
+            },
+            "full_minus_old": {
+              "gain": 188.56559221030417,
+              "wins": 12,
+              "loss": 6,
+              "ties": 0,
+              "leave_level_range": [
+                66.98515278123007,
+                244.85756398511145
+              ]
+            },
+            "full_minus_flat_spot": {
+              "gain": -0.2235955881296895,
+              "wins": 8,
+              "loss": 10,
+              "ties": 0,
+              "leave_level_range": [
+                -6.882417005909982,
+                5.177777653219746
+              ]
+            }
+          },
+          "updates": {
+            "u_rms_log_pp": 14.657655616984359,
+            "relative_rms_log_pp": 0.879487170069123,
+            "common_rms_log_pp": 14.799012532952988,
+            "common_less_u_rms_log_pp": 4.1096333179094655,
+            "corr_common_u": 0.9632484671826355
+          }
+        },
+        "spot": {
+          "n": 18,
+          "methods": {
+            "old": {
+              "pair_mse": 298.10624972311643,
+              "common_mse": 275.66391024393863,
+              "shape_mse": 89.76935791671106,
+              "near_mse": 247.31923406967135,
+              "far_mse": 348.8932653765615,
+              "pair_rmse_log_pp": 17.265753667972806,
+              "average_error_log_pp": [
+                4.527505468636099,
+                6.605763431528662
+              ]
+            },
+            "same_spot_gap": {
+              "pair_mse": 122.2855760631517,
+              "common_mse": 99.84323658397393,
+              "shape_mse": 89.76935791671106,
+              "near_mse": 86.80069558214618,
+              "far_mse": 157.77045654415724,
+              "pair_rmse_log_pp": 11.058280881907082,
+              "average_error_log_pp": [
+                1.4239530508358023,
+                3.502211013728365
+              ]
+            },
+            "common": {
+              "pair_mse": 117.06109535814254,
+              "common_mse": 94.61875587896475,
+              "shape_mse": 89.76935791671106,
+              "near_mse": 73.59123584499523,
+              "far_mse": 160.5309548712898,
+              "pair_rmse_log_pp": 10.819477591739009,
+              "average_error_log_pp": [
+                2.5746609569530183,
+                4.652918919845571
+              ]
+            },
+            "full": {
+              "pair_mse": 118.86518172233046,
+              "common_mse": 94.6187558789649,
+              "shape_mse": 96.98570337346233,
+              "near_mse": 74.28300556124893,
+              "far_mse": 163.44735788341205,
+              "pair_rmse_log_pp": 10.902530977820263,
+              "average_error_log_pp": [
+                2.6613950520018963,
+                4.566184824796673
+              ]
+            },
+            "flat_spot": {
+              "pair_mse": 119.36727552266017,
+              "common_mse": 96.2144397806225,
+              "shape_mse": 92.61134296815061,
+              "near_mse": 82.00537995390516,
+              "far_mse": 156.7291710914152,
+              "pair_rmse_log_pp": 10.925533191687267,
+              "average_error_log_pp": [
+                2.093499942928122,
+                4.663998261613776
+              ]
+            }
+          },
+          "comparisons": {
+            "spot_gap_minus_old": {
+              "gain": 175.8206736599647,
+              "wins": 10,
+              "loss": 8,
+              "ties": 0,
+              "leave_level_range": [
+                61.74668541277796,
+                227.10499156840564
+              ]
+            },
+            "common_minus_spot_gap": {
+              "gain": 5.224480705009201,
+              "wins": 11,
+              "loss": 7,
+              "ties": 0,
+              "leave_level_range": [
+                -1.5062321946402324,
+                12.952333760963178
+              ]
+            },
+            "full_minus_common": {
+              "gain": -1.8040863641879767,
+              "wins": 10,
+              "loss": 8,
+              "ties": 0,
+              "leave_level_range": [
+                -2.4999432774387835,
+                -0.32136916439872965
+              ]
+            },
+            "full_minus_old": {
+              "gain": 179.24106800078596,
+              "wins": 12,
+              "loss": 6,
+              "ties": 0,
+              "leave_level_range": [
+                58.06901012383916,
+                235.39330290890618
+              ]
+            },
+            "full_minus_flat_spot": {
+              "gain": 0.5020938003296935,
+              "wins": 7,
+              "loss": 11,
+              "ties": 0,
+              "leave_level_range": [
+                -7.59480142340307,
+                7.402290830653954
+              ]
+            }
+          },
+          "updates": {
+            "u_rms_log_pp": 14.657655616984359,
+            "relative_rms_log_pp": 0.879487170069123,
+            "common_rms_log_pp": 14.799012532952988,
+            "common_less_u_rms_log_pp": 4.1096333179094655,
+            "corr_common_u": 0.9632484671826355
+          }
+        }
+      },
+      "clean": {
+        "proxy": {
+          "n": 1
+        },
+        "spot": {
+          "n": 1
+        }
+      }
+    },
+    "settle": {
+      "full": {
+        "n": 20,
+        "methods": {
+          "old": {
+            "pair_mse": 552.3050438969398,
+            "common_mse": 498.2101173181471,
+            "shape_mse": 216.37970631517004,
+            "near_mse": 410.6198951424166,
+            "far_mse": 693.9901926514626,
+            "pair_rmse_log_pp": 23.5011711175622,
+            "average_error_log_pp": [
+              7.4054965492050515,
+              11.460294239024948
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 316.2356741080134,
+            "common_mse": 262.1407475292209,
+            "shape_mse": 216.37970631517004,
+            "near_mse": 213.7441702582287,
+            "far_mse": 418.72717795779795,
+            "pair_rmse_log_pp": 17.78301645132269,
+            "average_error_log_pp": [
+              4.411136219854956,
+              8.465933909674854
+            ]
+          },
+          "common": {
+            "pair_mse": 289.67582960281726,
+            "common_mse": 235.58090302402468,
+            "shape_mse": 216.37970631517067,
+            "near_mse": 185.40735945028948,
+            "far_mse": 393.9442997553452,
+            "pair_rmse_log_pp": 17.019865733983252,
+            "average_error_log_pp": [
+              4.475150795076299,
+              8.529948484896215
+            ]
+          },
+          "full": {
+            "pair_mse": 291.24738063020226,
+            "common_mse": 235.5809030240245,
+            "shape_mse": 222.6659104247111,
+            "near_mse": 187.95671806448914,
+            "far_mse": 394.5380431959154,
+            "pair_rmse_log_pp": 17.065971423572766,
+            "average_error_log_pp": [
+              4.577977221188867,
+              8.427122058783638
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 315.7187825549035,
+            "common_mse": 260.74060885373234,
+            "shape_mse": 219.9126948046843,
+            "near_mse": 211.32767565338156,
+            "far_mse": 420.10988945642526,
+            "pair_rmse_log_pp": 17.76847721542011,
+            "average_error_log_pp": [
+              4.975053078226663,
+              9.385880790932566
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 236.06936978892637,
+            "wins": 13,
+            "loss": 7,
+            "ties": 0,
+            "leave_level_range": [
+              62.61704801141665,
+              293.2735884172514
+            ]
+          },
+          "common_minus_spot_gap": {
+            "gain": 26.55984450519604,
+            "wins": 14,
+            "loss": 6,
+            "ties": 0,
+            "leave_level_range": [
+              -3.3367167061708467,
+              38.99141525895363
+            ]
+          },
+          "full_minus_common": {
+            "gain": -1.5715510273849833,
+            "wins": 9,
+            "loss": 11,
+            "ties": 0,
+            "leave_level_range": [
+              -2.4894970356981356,
+              -0.08343609565113559
+            ]
+          },
+          "full_minus_old": {
+            "gain": 261.05766326673734,
+            "wins": 13,
+            "loss": 7,
+            "ties": 0,
+            "leave_level_range": [
+              57.28064673904052,
+              330.24393375188595
+            ]
+          },
+          "full_minus_flat_spot": {
+            "gain": 24.471401924701087,
+            "wins": 9,
+            "loss": 11,
+            "ties": 0,
+            "leave_level_range": [
+              -8.596633490475071,
+              38.90247324956491
+            ]
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 14.000593919826112,
+          "relative_rms_log_pp": 0.9592547166320192,
+          "common_rms_log_pp": 14.861795637039538,
+          "common_less_u_rms_log_pp": 3.0152852419902167,
+          "corr_common_u": 0.9791997864033662
+        }
+      },
+      "extension": {
+        "n": 27,
+        "methods": {
+          "old": {
+            "pair_mse": 502.7999672614037,
+            "common_mse": 457.6657841754953,
+            "shape_mse": 180.5367323436338,
+            "near_mse": 368.4367175160664,
+            "far_mse": 637.163217006741,
+            "pair_rmse_log_pp": 22.42320153906225,
+            "average_error_log_pp": [
+              3.716686455789109,
+              4.710444376789505
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 290.57168356014455,
+            "common_mse": 245.43750047423615,
+            "shape_mse": 180.5367323436338,
+            "near_mse": 190.99008480095975,
+            "far_mse": 390.1532823193295,
+            "pair_rmse_log_pp": 17.046163309089366,
+            "average_error_log_pp": [
+              1.7630400347139097,
+              2.7567979557143065
+            ]
+          },
+          "common": {
+            "pair_mse": 262.9265879451134,
+            "common_mse": 217.7924048592048,
+            "shape_mse": 180.53673234363436,
+            "near_mse": 166.39979245131127,
+            "far_mse": 359.45338343891547,
+            "pair_rmse_log_pp": 16.215011191643175,
+            "average_error_log_pp": [
+              2.3528865772557976,
+              3.3466444982562007
+            ]
+          },
+          "full": {
+            "pair_mse": 264.1563490839282,
+            "common_mse": 217.79240485920485,
+            "shape_mse": 185.45577689889322,
+            "near_mse": 167.3647932929566,
+            "far_mse": 360.94790487489985,
+            "pair_rmse_log_pp": 16.252887407594017,
+            "average_error_log_pp": [
+              2.423322162303225,
+              3.2762089132087677
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 283.2359368063428,
+            "common_mse": 238.49897697911985,
+            "shape_mse": 178.94783930889176,
+            "near_mse": 184.8454606375913,
+            "far_mse": 381.6264129750941,
+            "pair_rmse_log_pp": 16.82961487397566,
+            "average_error_log_pp": [
+              2.4537843224040006,
+              4.0019575450010665
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 212.22828370125907,
+            "wins": 19,
+            "loss": 8,
+            "ties": 0,
+            "leave_level_range": [
+              87.41952314513645,
+              247.8762469057171
+            ]
+          },
+          "common_minus_spot_gap": {
+            "gain": 27.64509561503118,
+            "wins": 20,
+            "loss": 7,
+            "ties": 0,
+            "leave_level_range": [
+              7.03622713926902,
+              36.48188415848605
+            ]
+          },
+          "full_minus_common": {
+            "gain": -1.2297611388148284,
+            "wins": 10,
+            "loss": 17,
+            "ties": 0,
+            "leave_level_range": [
+              -1.808890555281342,
+              -0.1350849447772481
+            ]
+          },
+          "full_minus_old": {
+            "gain": 238.64361817747553,
+            "wins": 19,
+            "loss": 8,
+            "ties": 0,
+            "leave_level_range": [
+              92.98759883833654,
+              282.8751028472725
+            ]
+          },
+          "full_minus_flat_spot": {
+            "gain": 19.07958772241453,
+            "wins": 12,
+            "loss": 15,
+            "ties": 0,
+            "leave_level_range": [
+              -4.861969818975248,
+              28.18088704366127
+            ]
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 12.737169660353118,
+          "relative_rms_log_pp": 0.8554347006121964,
+          "common_rms_log_pp": 13.605856156550455,
+          "common_less_u_rms_log_pp": 2.8332725669395358,
+          "corr_common_u": 0.9801177896179964
+        }
+      },
+      "early": {
+        "n": 13,
+        "methods": {
+          "old": {
+            "pair_mse": 174.41257380584827,
+            "common_mse": 152.45399038905273,
+            "shape_mse": 87.83433366718194,
+            "near_mse": 160.91096376718514,
+            "far_mse": 187.91418384451134,
+            "pair_rmse_log_pp": 13.206535268792049,
+            "average_error_log_pp": [
+              -1.357817686487564,
+              -0.5218107879375685
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 112.01823071554041,
+            "common_mse": 90.05964729874492,
+            "shape_mse": 87.83433366718194,
+            "near_mse": 77.55753712813424,
+            "far_mse": 146.47892430294658,
+            "pair_rmse_log_pp": 10.583866529559998,
+            "average_error_log_pp": [
+              0.005767637731966492,
+              0.8417745362819619
+            ]
+          },
+          "common": {
+            "pair_mse": 118.08747740974172,
+            "common_mse": 96.128893992946,
+            "shape_mse": 87.83433366718293,
+            "near_mse": 80.61219955998382,
+            "far_mse": 155.56275525949962,
+            "pair_rmse_log_pp": 10.866806219388552,
+            "average_error_log_pp": [
+              0.552751468875839,
+              1.3887583674258344
+            ]
+          },
+          "full": {
+            "pair_mse": 120.7409159232201,
+            "common_mse": 96.12889399294639,
+            "shape_mse": 98.44808772109485,
+            "near_mse": 80.56558108761668,
+            "far_mse": 160.9162507588235,
+            "pair_rmse_log_pp": 10.988217140338104,
+            "average_error_log_pp": [
+              0.530458322494809,
+              1.4110515138068647
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 104.13605281132934,
+            "common_mse": 81.5068663318616,
+            "shape_mse": 90.51674591787089,
+            "near_mse": 69.34722877400795,
+            "far_mse": 138.92487684865074,
+            "pair_rmse_log_pp": 10.20470738489494,
+            "average_error_log_pp": [
+              0.5797157651355971,
+              2.0246746337994828
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 62.39434309030784,
+            "wins": 7,
+            "loss": 6,
+            "ties": 0
+          },
+          "common_minus_spot_gap": {
+            "gain": -6.0692466942013095,
+            "wins": 8,
+            "loss": 5,
+            "ties": 0
+          },
+          "full_minus_common": {
+            "gain": -2.653438513478381,
+            "wins": 5,
+            "loss": 8,
+            "ties": 0
+          },
+          "full_minus_old": {
+            "gain": 53.67165788262814,
+            "wins": 7,
+            "loss": 6,
+            "ties": 0
+          },
+          "full_minus_flat_spot": {
+            "gain": -16.604863111890776,
+            "wins": 3,
+            "loss": 10,
+            "ties": 0
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 10.096616128098939,
+          "relative_rms_log_pp": 1.02163843103373,
+          "common_rms_log_pp": 12.636313978461578,
+          "common_less_u_rms_log_pp": 3.0990854116861315,
+          "corr_common_u": 0.9875148988040823
+        }
+      },
+      "late": {
+        "n": 7,
+        "methods": {
+          "old": {
+            "pair_mse": 1254.105345494681,
+            "common_mse": 1140.328638757894,
+            "shape_mse": 455.1068269471479,
+            "near_mse": 874.3650534107038,
+            "far_mse": 1633.8456375786575,
+            "pair_rmse_log_pp": 35.41334982029631,
+            "average_error_log_pp": [
+              23.680222986919905,
+              33.71277500338391
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 695.4966404083203,
+            "common_mse": 581.7199336715332,
+            "shape_mse": 455.1068269471479,
+            "near_mse": 466.66220321411845,
+            "far_mse": 924.331077602522,
+            "pair_rmse_log_pp": 26.37227029302408,
+            "average_error_log_pp": [
+              12.592535015226222,
+              22.625087031690224
+            ]
+          },
+          "common": {
+            "pair_mse": 608.3399122471005,
+            "common_mse": 494.56320551031365,
+            "shape_mse": 455.10682694714797,
+            "near_mse": 380.02694210371425,
+            "far_mse": 836.652882390487,
+            "pair_rmse_log_pp": 24.664547679758908,
+            "average_error_log_pp": [
+              11.75960668659144,
+              21.79215870305549
+            ]
+          },
+          "full": {
+            "pair_mse": 607.902243657455,
+            "common_mse": 494.5632055103125,
+            "shape_mse": 453.3561525885699,
+            "near_mse": 387.39740102153803,
+            "far_mse": 828.4070862933719,
+            "pair_rmse_log_pp": 24.655673660588853,
+            "average_error_log_pp": [
+              12.09479803304926,
+              21.456967356597648
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 708.6581377929695,
+            "common_mse": 593.6032735372066,
+            "shape_mse": 460.21945702305214,
+            "near_mse": 475.005648429361,
+            "far_mse": 942.3106271565783,
+            "pair_rmse_log_pp": 26.620633685037806,
+            "average_error_log_pp": [
+              13.137822373967214,
+              23.05669222560829
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 558.6087050863606,
+            "wins": 6,
+            "loss": 1,
+            "ties": 0
+          },
+          "common_minus_spot_gap": {
+            "gain": 87.15672816121969,
+            "wins": 6,
+            "loss": 1,
+            "ties": 0
+          },
+          "full_minus_common": {
+            "gain": 0.4376685896456114,
+            "wins": 4,
+            "loss": 3,
+            "ties": 0
+          },
+          "full_minus_old": {
+            "gain": 646.2031018372257,
+            "wins": 6,
+            "loss": 1,
+            "ties": 0
+          },
+          "full_minus_flat_spot": {
+            "gain": 100.75589413551455,
+            "wins": 6,
+            "loss": 1,
+            "ties": 0
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 19.254279888084987,
+          "relative_rms_log_pp": 0.8310669681344844,
+          "common_rms_log_pp": 18.289988630134424,
+          "common_less_u_rms_log_pp": 2.85313378473677,
+          "corr_common_u": 0.9909534833604532
+        }
+      },
+      "all_target_months_in_D": {
+        "n": 18,
+        "methods": {
+          "old": {
+            "pair_mse": 598.2174841049467,
+            "common_mse": 540.8500935617263,
+            "shape_mse": 229.46956217288115,
+            "near_mse": 452.56801605694875,
+            "far_mse": 743.8669521529445,
+            "pair_rmse_log_pp": 24.458484910250405,
+            "average_error_log_pp": [
+              8.830878235606152,
+              14.411957432723435
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 337.1489997968522,
+            "common_mse": 279.781609253632,
+            "shape_mse": 229.46956217288115,
+            "near_mse": 234.37103387592973,
+            "far_mse": 439.92696571777475,
+            "pair_rmse_log_pp": 18.361617570270116,
+            "average_error_log_pp": [
+              5.418133766553565,
+              10.999212963670848
+            ]
+          },
+          "common": {
+            "pair_mse": 311.2306942007171,
+            "common_mse": 253.86330365749657,
+            "shape_mse": 229.46956217288175,
+            "near_mse": 204.40245524645255,
+            "far_mse": 418.0589331549816,
+            "pair_rmse_log_pp": 17.641731610040924,
+            "average_error_log_pp": [
+              5.271200060250091,
+              10.852279257367403
+            ]
+          },
+          "full": {
+            "pair_mse": 313.01653326377556,
+            "common_mse": 253.8633036574965,
+            "shape_mse": 236.61291842511648,
+            "near_mse": 207.25117154297763,
+            "far_mse": 418.78189498457357,
+            "pair_rmse_log_pp": 17.69227326444444,
+            "average_error_log_pp": [
+              5.391862143334395,
+              10.731617174283087
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 341.84583807946615,
+            "common_mse": 282.9170740033288,
+            "shape_mse": 235.7150563045493,
+            "near_mse": 233.51432553593557,
+            "far_mse": 450.17735062299664,
+            "pair_rmse_log_pp": 18.48907347812394,
+            "average_error_log_pp": [
+              5.873995494355801,
+              11.671034887848581
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 261.0684843080944,
+            "wins": 11,
+            "loss": 7,
+            "ties": 0
+          },
+          "common_minus_spot_gap": {
+            "gain": 25.918305596135237,
+            "wins": 12,
+            "loss": 6,
+            "ties": 0
+          },
+          "full_minus_common": {
+            "gain": -1.7858390630585532,
+            "wins": 8,
+            "loss": 10,
+            "ties": 0
+          },
+          "full_minus_old": {
+            "gain": 285.2009508411711,
+            "wins": 11,
+            "loss": 7,
+            "ties": 0
+          },
+          "full_minus_flat_spot": {
+            "gain": 28.829304815690474,
+            "wins": 9,
+            "loss": 9,
+            "ties": 0
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 14.754216082034505,
+          "relative_rms_log_pp": 1.0087559979163587,
+          "common_rms_log_pp": 15.637084343481236,
+          "common_less_u_rms_log_pp": 3.10996472511833,
+          "corr_common_u": 0.9796645456092689
+        }
+      },
+      "stress_removed_level": {
+        "n": 16,
+        "methods": {
+          "old": {
+            "pair_mse": 207.5187693118523,
+            "common_mse": 183.82305741347977,
+            "shape_mse": 94.78284759348993,
+            "near_mse": 174.23877150247665,
+            "far_mse": 240.7987671212279,
+            "pair_rmse_log_pp": 14.405511768481269,
+            "average_error_log_pp": [
+              1.627802435892134,
+              3.363384577550199
+            ]
+          },
+          "same_spot_gap": {
+            "pair_mse": 127.81817296658578,
+            "common_mse": 104.12246106821325,
+            "shape_mse": 94.78284759348993,
+            "near_mse": 85.39122425920257,
+            "far_mse": 170.24512167396892,
+            "pair_rmse_log_pp": 11.305669947711449,
+            "average_error_log_pp": [
+              1.726947557660763,
+              3.462529699318828
+            ]
+          },
+          "common": {
+            "pair_mse": 127.8761164678424,
+            "common_mse": 104.18040456946977,
+            "shape_mse": 94.78284759349056,
+            "near_mse": 81.193097360992,
+            "far_mse": 174.5591355746928,
+            "pair_rmse_log_pp": 11.308232243274913,
+            "average_error_log_pp": [
+              2.0270633159750306,
+              3.762645457633107
+            ]
+          },
+          "full": {
+            "pair_mse": 129.84385520110987,
+            "common_mse": 104.18040456947008,
+            "shape_mse": 102.6538025265592,
+            "near_mse": 82.61882156883482,
+            "far_mse": 177.06888883338496,
+            "pair_rmse_log_pp": 11.394904791226203,
+            "average_error_log_pp": [
+              2.0982819334870007,
+              3.691426840121137
+            ]
+          },
+          "flat_spot": {
+            "pair_mse": 124.46829866103882,
+            "common_mse": 99.89228986716198,
+            "shape_mse": 98.30403517550728,
+            "near_mse": 81.0886672511319,
+            "far_mse": 167.84793007094575,
+            "pair_rmse_log_pp": 11.15653614080279,
+            "average_error_log_pp": [
+              2.355187435794137,
+              4.519313900657673
+            ]
+          }
+        },
+        "comparisons": {
+          "spot_gap_minus_old": {
+            "gain": 79.70059634526655,
+            "wins": 10,
+            "loss": 6,
+            "ties": 0
+          },
+          "common_minus_spot_gap": {
+            "gain": -0.05794350125665052,
+            "wins": 10,
+            "loss": 6,
+            "ties": 0
+          },
+          "full_minus_common": {
+            "gain": -1.9677387332674872,
+            "wins": 7,
+            "loss": 9,
+            "ties": 0
+          },
+          "full_minus_old": {
+            "gain": 77.6749141107424,
+            "wins": 10,
+            "loss": 6,
+            "ties": 0
+          },
+          "full_minus_flat_spot": {
+            "gain": -5.37555654007108,
+            "wins": 5,
+            "loss": 11,
+            "ties": 0
+          }
+        },
+        "updates": {
+          "u_rms_log_pp": 9.417122604845908,
+          "relative_rms_log_pp": 1.0353769892456595,
+          "common_rms_log_pp": 11.704656256332209,
+          "common_less_u_rms_log_pp": 2.9882230813367507,
+          "corr_common_u": 0.98349884683887
+        }
+      },
+      "tape": {
+        "proxy": {
+          "n": 20,
+          "methods": {
+            "old": {
+              "pair_mse": 433.26552534700204,
+              "common_mse": 401.54025217954126,
+              "shape_mse": 126.90109266984301,
+              "near_mse": 302.9031569778301,
+              "far_mse": 563.627893716174,
+              "pair_rmse_log_pp": 20.81503123579213,
+              "average_error_log_pp": [
+                5.664512493944569,
+                9.73547184394942
+              ]
+            },
+            "same_spot_gap": {
+              "pair_mse": 205.36515242970523,
+              "common_mse": 173.63987926224448,
+              "shape_mse": 126.90109266984301,
+              "near_mse": 110.14238993680776,
+              "far_mse": 300.58791492260275,
+              "pair_rmse_log_pp": 14.330567065880723,
+              "average_error_log_pp": [
+                2.670152164594475,
+                6.741111514599325
+              ]
+            },
+            "common": {
+              "pair_mse": 184.66390151390578,
+              "common_mse": 152.93862834644494,
+              "shape_mse": 126.90109266984332,
+              "near_mse": 87.81734850135165,
+              "far_mse": 281.51045452645997,
+              "pair_rmse_log_pp": 13.589109665975391,
+              "average_error_log_pp": [
+                2.7341667398158176,
+                6.805126089820686
+              ]
+            },
+            "full": {
+              "pair_mse": 185.1474526324535,
+              "common_mse": 152.9386283464449,
+              "shape_mse": 128.8352971440347,
+              "near_mse": 89.78960504154524,
+              "far_mse": 280.50530022336187,
+              "pair_rmse_log_pp": 13.606889895654096,
+              "average_error_log_pp": [
+                2.8369931659283854,
+                6.702299663708108
+              ]
+            },
+            "flat_spot": {
+              "pair_mse": 203.8538950257901,
+              "common_mse": 171.46378205711903,
+              "shape_mse": 129.5604518746842,
+              "near_mse": 109.2874378648385,
+              "far_mse": 298.4203521867417,
+              "pair_rmse_log_pp": 14.277741243830906,
+              "average_error_log_pp": [
+                3.2340690229661817,
+                7.6610583958570375
+              ]
+            }
+          },
+          "comparisons": {
+            "spot_gap_minus_old": {
+              "gain": 227.9003729172968,
+              "wins": 15,
+              "loss": 5,
+              "ties": 0,
+              "leave_level_range": [
+                71.47315426116906,
+                281.6216920609216
+              ]
+            },
+            "common_minus_spot_gap": {
+              "gain": 20.701250915799452,
+              "wins": 12,
+              "loss": 8,
+              "ties": 0,
+              "leave_level_range": [
+                -3.0286737928690544,
+                31.25754441070263
+              ]
+            },
+            "full_minus_common": {
+              "gain": -0.4835511185477582,
+              "wins": 11,
+              "loss": 9,
+              "ties": 0,
+              "leave_level_range": [
+                -1.54236880339003,
+                0.5370809134257514
+              ]
+            },
+            "full_minus_old": {
+              "gain": 248.1180727145485,
+              "wins": 13,
+              "loss": 7,
+              "ties": 0,
+              "leave_level_range": [
+                67.468060085509,
+                311.76223795540915
+              ]
+            },
+            "full_minus_flat_spot": {
+              "gain": 18.70644239333656,
+              "wins": 10,
+              "loss": 10,
+              "ties": 0,
+              "leave_level_range": [
+                -7.77076178031678,
+                31.401983950351056
+              ]
+            }
+          },
+          "updates": {
+            "u_rms_log_pp": 14.000593919826112,
+            "relative_rms_log_pp": 0.9592547166320192,
+            "common_rms_log_pp": 14.861795637039538,
+            "common_less_u_rms_log_pp": 3.0152852419902167,
+            "corr_common_u": 0.9791997864033662
+          }
+        },
+        "spot": {
+          "n": 20,
+          "methods": {
+            "old": {
+              "pair_mse": 552.3050438969398,
+              "common_mse": 498.2101173181471,
+              "shape_mse": 216.37970631517004,
+              "near_mse": 410.6198951424166,
+              "far_mse": 693.9901926514626,
+              "pair_rmse_log_pp": 23.5011711175622,
+              "average_error_log_pp": [
+                7.4054965492050515,
+                11.460294239024948
+              ]
+            },
+            "same_spot_gap": {
+              "pair_mse": 316.2356741080134,
+              "common_mse": 262.1407475292209,
+              "shape_mse": 216.37970631517004,
+              "near_mse": 213.7441702582287,
+              "far_mse": 418.72717795779795,
+              "pair_rmse_log_pp": 17.78301645132269,
+              "average_error_log_pp": [
+                4.411136219854956,
+                8.465933909674854
+              ]
+            },
+            "common": {
+              "pair_mse": 289.67582960281726,
+              "common_mse": 235.58090302402468,
+              "shape_mse": 216.37970631517067,
+              "near_mse": 185.40735945028948,
+              "far_mse": 393.9442997553452,
+              "pair_rmse_log_pp": 17.019865733983252,
+              "average_error_log_pp": [
+                4.475150795076299,
+                8.529948484896215
+              ]
+            },
+            "full": {
+              "pair_mse": 291.24738063020226,
+              "common_mse": 235.5809030240245,
+              "shape_mse": 222.6659104247111,
+              "near_mse": 187.95671806448914,
+              "far_mse": 394.5380431959154,
+              "pair_rmse_log_pp": 17.065971423572766,
+              "average_error_log_pp": [
+                4.577977221188867,
+                8.427122058783638
+              ]
+            },
+            "flat_spot": {
+              "pair_mse": 315.7187825549035,
+              "common_mse": 260.74060885373234,
+              "shape_mse": 219.9126948046843,
+              "near_mse": 211.32767565338156,
+              "far_mse": 420.10988945642526,
+              "pair_rmse_log_pp": 17.76847721542011,
+              "average_error_log_pp": [
+                4.975053078226663,
+                9.385880790932566
+              ]
+            }
+          },
+          "comparisons": {
+            "spot_gap_minus_old": {
+              "gain": 236.06936978892637,
+              "wins": 13,
+              "loss": 7,
+              "ties": 0,
+              "leave_level_range": [
+                62.61704801141665,
+                293.2735884172514
+              ]
+            },
+            "common_minus_spot_gap": {
+              "gain": 26.55984450519604,
+              "wins": 14,
+              "loss": 6,
+              "ties": 0,
+              "leave_level_range": [
+                -3.3367167061708467,
+                38.99141525895363
+              ]
+            },
+            "full_minus_common": {
+              "gain": -1.5715510273849833,
+              "wins": 9,
+              "loss": 11,
+              "ties": 0,
+              "leave_level_range": [
+                -2.4894970356981356,
+                -0.08343609565113559
+              ]
+            },
+            "full_minus_old": {
+              "gain": 261.05766326673734,
+              "wins": 13,
+              "loss": 7,
+              "ties": 0,
+              "leave_level_range": [
+                57.28064673904052,
+                330.24393375188595
+              ]
+            },
+            "full_minus_flat_spot": {
+              "gain": 24.471401924701087,
+              "wins": 9,
+              "loss": 11,
+              "ties": 0,
+              "leave_level_range": [
+                -8.596633490475071,
+                38.90247324956491
+              ]
+            }
+          },
+          "updates": {
+            "u_rms_log_pp": 14.000593919826112,
+            "relative_rms_log_pp": 0.9592547166320192,
+            "common_rms_log_pp": 14.861795637039538,
+            "common_less_u_rms_log_pp": 3.0152852419902167,
+            "corr_common_u": 0.9791997864033662
+          }
+        }
+      },
+      "strict": {
+        "proxy": {
+          "n": 18,
+          "methods": {
+            "old": {
+              "pair_mse": 272.9211924926072,
+              "common_mse": 254.13522674581904,
+              "shape_mse": 75.14386298715249,
+              "near_mse": 220.78488519469545,
+              "far_mse": 325.05749979051893,
+              "pair_rmse_log_pp": 16.52032664606264,
+              "average_error_log_pp": [
+                2.8855462360137807,
+                5.035008609373559
+              ]
+            },
+            "same_spot_gap": {
+              "pair_mse": 94.86153361217941,
+              "common_mse": 76.0755678653913,
+              "shape_mse": 75.14386298715249,
+              "near_mse": 57.40822645125608,
+              "far_mse": 132.31484077310276,
+              "pair_rmse_log_pp": 9.739688578808842,
+              "average_error_log_pp": [
+                0.6069722679737094,
+                2.7564346413334877
+              ]
+            },
+            "common": {
+              "pair_mse": 92.31405646378445,
+              "common_mse": 73.52809071699626,
+              "shape_mse": 75.14386298715279,
+              "near_mse": 47.38287463547335,
+              "far_mse": 137.24523829209556,
+              "pair_rmse_log_pp": 9.608020423780564,
+              "average_error_log_pp": [
+                0.996712496020042,
+                3.14617486937984
+              ]
+            },
+            "full": {
+              "pair_mse": 92.97787007702618,
+              "common_mse": 73.5280907169965,
+              "shape_mse": 77.79911744011866,
+              "near_mse": 48.75850419670734,
+              "far_mse": 137.197235957345,
+              "pair_rmse_log_pp": 9.642503309671518,
+              "average_error_log_pp": [
+                1.0971178490591114,
+                3.0457695163407705
+              ]
+            },
+            "flat_spot": {
+              "pair_mse": 92.16196557469497,
+              "common_mse": 72.60017137390305,
+              "shape_mse": 78.24717680316766,
+              "near_mse": 55.74345887611235,
+              "far_mse": 128.58047227327762,
+              "pair_rmse_log_pp": 9.600102373136183,
+              "average_error_log_pp": [
+                1.2034089636920677,
+                3.7634026707455623
+              ]
+            }
+          },
+          "comparisons": {
+            "spot_gap_minus_old": {
+              "gain": 178.05965888042778,
+              "wins": 13,
+              "loss": 5,
+              "ties": 0,
+              "leave_level_range": [
+                71.47315426116906,
+                225.2152481768935
+              ]
+            },
+            "common_minus_spot_gap": {
+              "gain": 2.54747714839496,
+              "wins": 10,
+              "loss": 8,
+              "ties": 0,
+              "leave_level_range": [
+                -3.0286737928690544,
+                9.425020066168734
+              ]
+            },
+            "full_minus_common": {
+              "gain": -0.6638136132417131,
+              "wins": 10,
+              "loss": 8,
+              "ties": 0,
+              "leave_level_range": [
+                -1.6382226247575513,
+                0.45111942481545353
+              ]
+            },
+            "full_minus_old": {
+              "gain": 179.943322415581,
+              "wins": 11,
+              "loss": 7,
+              "ties": 0,
+              "leave_level_range": [
+                67.468060085509,
+                233.20101117685962
+              ]
+            },
+            "full_minus_flat_spot": {
+              "gain": -0.8159045023311711,
+              "wins": 8,
+              "loss": 10,
+              "ties": 0,
+              "leave_level_range": [
+                -8.051496124802853,
+                8.115472449780336
+              ]
+            }
+          },
+          "updates": {
+            "u_rms_log_pp": 14.410009304296562,
+            "relative_rms_log_pp": 1.0041175156463034,
+            "common_rms_log_pp": 15.117817598452152,
+            "common_less_u_rms_log_pp": 3.0172351881321915,
+            "corr_common_u": 0.9804192105523765
+          }
+        },
+        "spot": {
+          "n": 18,
+          "methods": {
+            "old": {
+              "pair_mse": 289.23799992668023,
+              "common_mse": 266.90927305793144,
+              "shape_mse": 89.31490747499498,
+              "near_mse": 236.82725870753805,
+              "far_mse": 341.6487411458224,
+              "pair_rmse_log_pp": 17.006998557261074,
+              "average_error_log_pp": [
+                3.775637215249835,
+                5.935604200241773
+              ]
+            },
+            "same_spot_gap": {
+              "pair_mse": 121.58573641533533,
+              "common_mse": 99.25700954658659,
+              "shape_mse": 89.31490747499498,
+              "near_mse": 85.51311898611179,
+              "far_mse": 157.65835384455886,
+              "pair_rmse_log_pp": 11.026592239460719,
+              "average_error_log_pp": [
+                1.4970632472097634,
+                3.6570302322017016
+              ]
+            },
+            "common": {
+              "pair_mse": 118.41152662139183,
+              "common_mse": 96.0827997526429,
+              "shape_mse": 89.3149074749957,
+              "near_mse": 76.57482459784858,
+              "far_mse": 160.2482286449351,
+              "pair_rmse_log_pp": 10.881706052884898,
+              "average_error_log_pp": [
+                1.886803475256096,
+                4.046770460248053
+              ]
+            },
+            "full": {
+              "pair_mse": 120.0170944987996,
+              "common_mse": 96.08279975264318,
+              "shape_mse": 95.73717898462557,
+              "near_mse": 78.0714458186913,
+              "far_mse": 161.96274317890786,
+              "pair_rmse_log_pp": 10.955231375867859,
+              "average_error_log_pp": [
+                1.9872088282951654,
+                3.946365107208985
+              ]
+            },
+            "flat_spot": {
+              "pair_mse": 119.36727552266017,
+              "common_mse": 96.2144397806225,
+              "shape_mse": 92.61134296815061,
+              "near_mse": 82.00537995390516,
+              "far_mse": 156.7291710914152,
+              "pair_rmse_log_pp": 10.925533191687267,
+              "average_error_log_pp": [
+                2.093499942928122,
+                4.663998261613776
+              ]
+            }
+          },
+          "comparisons": {
+            "spot_gap_minus_old": {
+              "gain": 167.6522635113449,
+              "wins": 11,
+              "loss": 7,
+              "ties": 0,
+              "leave_level_range": [
+                62.61704801141665,
+                213.48076872155033
+              ]
+            },
+            "common_minus_spot_gap": {
+              "gain": 3.1742097939435023,
+              "wins": 12,
+              "loss": 6,
+              "ties": 0,
+              "leave_level_range": [
+                -3.3367167061708467,
+                10.700109309308592
+              ]
+            },
+            "full_minus_common": {
+              "gain": -1.605567877407749,
+              "wins": 9,
+              "loss": 9,
+              "ties": 0,
+              "leave_level_range": [
+                -2.6446300398842992,
+                0.07415900855272536
+              ]
+            },
+            "full_minus_old": {
+              "gain": 169.22090542788067,
+              "wins": 11,
+              "loss": 7,
+              "ties": 0,
+              "leave_level_range": [
+                57.28064673904052,
+                222.05185517123425
+              ]
+            },
+            "full_minus_flat_spot": {
+              "gain": -0.6498189761394024,
+              "wins": 7,
+              "loss": 11,
+              "ties": 0,
+              "leave_level_range": [
+                -8.596633490475071,
+                8.665342280607685
+              ]
+            }
+          },
+          "updates": {
+            "u_rms_log_pp": 14.410009304296562,
+            "relative_rms_log_pp": 1.0041175156463034,
+            "common_rms_log_pp": 15.117817598452152,
+            "common_less_u_rms_log_pp": 3.0172351881321915,
+            "corr_common_u": 0.9804192105523765
+          }
+        }
+      },
+      "clean": {
+        "proxy": {
+          "n": 1
+        },
+        "spot": {
+          "n": 1
+        }
+      }
+    }
+  },
+  "hash": "8e3fb235675e7e1c5bea7a73e3a579ce37e1919a4732aeb884b3bfde8cb7e319"
+}

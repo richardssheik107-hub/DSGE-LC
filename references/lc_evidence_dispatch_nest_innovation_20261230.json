@@ -1,0 +1,27 @@
+{
+  "id": 953,
+  "role": "Retrospective release of one local experiment after its preliminary results, 2026-12-30. No structural estimation, data fitting, re-solve or change to earlier gates.",
+  "sources": [819, 825, 828, 860, 873, 875, 947],
+  "prior": {
+    "plan_sha256": "4ab68988dd37dc084c04e2f8874317d706c0d7c1d3c4b59e2899a4ad052aae67",
+    "replay_sha256": "eaa19b2781f82c646eb4040f3e6720bbda154dd4ee0dafe9b48e2053f5adef64"
+  },
+  "clock": {
+    "rank": 10,
+    "marks": ["close", "settle"],
+    "window": [-1, 0, 1, 2],
+    "units": "Log nominal CNY/t. Same maturity codes H,J at t-1 and F,H at t. F at t-1 expires in t. Both targets are same-source spot on session ten, not delivery settlement. Only the ex-post envelope and support checks reconcile real and nominal with CPI from t-1 to t.",
+    "missing": ["2026-05", "2026-06"],
+    "hole": "2025-04",
+    "delayed": "2026-03"
+  },
+  "groups": {"full": 20, "without_jan": 16, "new875": 2, "old875": 3, "new875_quote": 2, "old875_quote": 3},
+  "influence_level": "2026-01",
+  "band": 0.01,
+  "criterion": "Loss equals the average of both log errors squared, multiplied by 10000. Months receive equal weight. A positive excess of the relaxed loss floor over spot translation excludes all updates inside these componentwise ranges on observed old quotes. A nonpositive excess is inconclusive.",
+  "rules": ["spot", "hybrid", "common", "new", "optimistic"],
+  "bounds": "Per month, form separate ranges for each real log update across all frozen addresses. Distance to the rectangle after deflation uses the actual future endpoints exclusively to bound loss. No selected forecasts or paths. Extra width 0.01 and deletion of one update at a time were ex-post diagnostics.",
+  "information": "Market translation adds the observed nominal current spot gap to both old quotes. The hybrid additionally adds the original equal-address mean of D updates less the corresponding D gap. This is extra information, not an equilibrium conditional forecast. Neither rule uses realized CPI, future spot or ex-post branch selection.",
+  "influence": "Remove all four rows touching the January level for sensitivity only. Original 22 openings unchanged. Quote-only #875 arms are overlapping cases. No new training or expanded sample.",
+  "disclosure": "No monthly records, contract prices, firm observations, addresses or single month scores. Aggregate summaries and fingerprints only."
+}

@@ -1,0 +1,28 @@
+{
+  "id": 945,
+  "registered": "2026-12-30 02:40 +08:00",
+  "role": "Retrospective mechanism screening. Quote levels and engineering range previously examined in 935. No conditional equilibrium or independent out of sample.",
+  "previous": 935,
+  "months": [
+    "2020-01",
+    "2025-09"
+  ],
+  "calibration_end": "2024-04",
+  "middle": [
+    "2024-05",
+    "2024-07"
+  ],
+  "comparison": [
+    "2024-08",
+    "2025-09"
+  ],
+  "price": "same-quote-day SMM monthly means in CNY/t deflated by #821 CPI, including observation-only April 2025",
+  "shares": "frozen 935 median share and engineering mid-dose; report lower and upper separately",
+  "checks": [
+    "Compare real LFP arithmetic changes to previous quote (zero), engineering dose times real salt change (last conversion component carried), and fixed 935 gross share. Evaluate log changes only if positive levels.",
+    "Report zero-intercept and intercept slopes with leave-one-out, RMSE, MAE, signs, level residual spread and real non-salt carry vs early constant; CPI treatment as registered. No dates dropped.",
+    "Do not infer a payroll or markup series; compare residual as gross processing room, not measured wages."
+  ],
+  "gate": "Consider one nested tangent only if mid-dose reduces arithmetic RMSE against both zero and fixed-share in the 51 early and 14 later changes. Require robustness at both engineering ends before a joint solve, and a separate mechanism/derivative gate.",
+  "prohibitions": "No input calibration on later months, causal claim, interpolation of failures, updating frozen D, or unconditional equality of end product and cathode."
+}

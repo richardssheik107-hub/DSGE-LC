@@ -1,0 +1,45 @@
+{
+  "id": 946,
+  "registered": "2026-12-30 02:43 +08:00",
+  "prior": [
+    803,
+    875,
+    918,
+    935,
+    941,
+    944,
+    945
+  ],
+  "cases": [
+    "2026-01",
+    "2025-10"
+  ],
+  "pairs": 8,
+  "inputs": [
+    "joint",
+    "pool",
+    "processing"
+  ],
+  "steps": [
+    0.001,
+    0.0005
+  ],
+  "bounds": [
+    0,
+    1
+  ],
+  "threshold": 1e-8,
+  "band": 0.01,
+  "material": 0.5848255649663064,
+  "requires": "945 robust at both engineering limits. No downstream cell mapping assumed, no time-varying coefficient from targets.",
+  "increment": [
+    "Restore D final good at original scale including pickup loss, processing labor fixed per intermediate, remaining labor for assembly, original fixed factor. Normalized M=f^.6 L^.4 fades to pooled U/U0 in logs. b=c for unique continuation, partials only at zero.",
+    "a=.25+c*(.25/material-.25), n=.85-a. X costs lX conversion labor with l=(a-.25)*N0/.60. Y/Y0=X^a*(Nassembly/(N0*n/.60))^n. Original demand basket, unchanged cash rules, debt, innovations and D opening.",
+    "Endpoint price per unit of salt includes flex premium and w*l/U0. Gross conversion room does not measure wages. Level held at the reference for a diagnostic only."
+  ],
+  "validation": [
+    "Use signed 875 in order. Store local derivatives with inherited decisions, finite differences and A/B replay, exact reversion, primal checks, optimistic and common-address gaps as 929. Budget 16 tangent pairs, at most two nonlinear pilot pairs.",
+    "Pilot only if the Q, stock and two-leg optimistic gap shrinks by >=0.01 from no movement for both marks on at least one date, AND mean stock or output error in absolute value or common repricing MSE declines locally with both marks then. New processing component must move at least one Q, stock or repricing address by >=0.01. Otherwise stop.",
+    "If eligible use only lane 0, both dates and D terminal. To expand require numerical validity, energy and absolute mean stock errors not worse on either date, pressure common repricing MSE lower on both marks and at least one joint Q, S and both legs hit. No change of prior thresholds. Local screens never establish global failures."
+  ]
+}
