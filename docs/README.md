@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 927 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 928 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–1006 | [历史约束和市场联合核验](#section-576) | 298 |
+| 576–1007 | [历史约束和市场联合核验](#section-576) | 299 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–1006　历史约束和市场联合核验
+### 576–1007　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1519,6 +1519,7 @@
 | 1004 | [二月少生产，三月再补回来，原有下游投料还能维持吗](1004_lc_dispatch_common_retiming.md) | [程序](../scripts/lc_evidence/dispatch_common_retiming.py) · [结果](validation/lc_evidence_dispatch_common_retiming_20261230.json) |
 | 1005 | [让下游自由调整产量，二月能否同时满足实价、厂库和消费条件](1005_lc_dispatch_common_worker.md) | [程序](../scripts/lc_evidence/dispatch_common_worker.py) · [结果](validation/lc_evidence_dispatch_common_worker_20261230.json) |
 | 1006 | [新增自购料能有多少直接补进合同用途](1006_lc_dispatch_marginal_rights.md) | [程序](../scripts/lc_evidence/dispatch_marginal_rights.py) · [结果](validation/lc_evidence_dispatch_marginal_rights_20261230.json) |
+| 1007 | [把现货评分日和原料计价期分开，二月的判断会变吗](1007_lc_dispatch_input_quote_bridge.md) | [程序](../scripts/lc_evidence/dispatch_input_quote_bridge.py) · [结果](validation/lc_evidence_dispatch_input_quote_bridge_20261230.json) |
 
 [返回分主题目录](#分主题目录)
 
