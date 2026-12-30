@@ -1,0 +1,40 @@
+{
+  "id": 998,
+  "prior": 997,
+  "arms": [
+    "dedicated",
+    "authorized_pool"
+  ],
+  "samples": [
+    "2026-01",
+    "2025-10",
+    "2026-02",
+    "2026-03"
+  ],
+  "pair": 0,
+  "opening": [
+    0,
+    0
+  ],
+  "terminal": [
+    0,
+    0
+  ],
+  "band": 0.01,
+  "identity": 1e-10,
+  "tolerance": 1e-8,
+  "internal": 1e-12,
+  "maxiter": 32,
+  "backtrack": 16,
+  "plan": [
+    "Different question from #803 and #997. Four verified conditional policies only. No new general-equilibrium candidate, no expansion, no market scoring of partial-equilibrium counterfactuals.",
+    "Downstream buyer faces wages, output prices, delivered contract quantities, exogenous spot prices and financing rates from the same policy. Preserve contract commitments, futures positions, history, rights payments, paid pickups, order fees and the terminal asset choice. Allow changes in usage timing, labor and arm's-length spot buying. External prices are taken as given. No new loss waiver, charge, privilege or demand shock.",
+    "Compare restricted use to free exchange of uses without changing settlement or performance rights. Eliminate labor analytically. In a perfect pool d:T=.6 and x:T=.4 can be chosen, profile purchases with f=0 allowed. Solve for nonnegative total stocks at every dynamic node by convex optimization. Audit material, primal-dual inequalities, weighted stationarity, terminal and common-parent constraints. Report frozen-policy welfare upper bound from marginal utility and a lower bound from feasible consumption adjustments, separating purely static from dynamic gains. Test stationary no-deviation at the restricted solution within the registered choices.",
+    "Separate actual input obligation accounting. Show no-loss-recognition one-for-one linked purchases vs matched loss/write-down or recognition at use. State the balance gap, not a legal default. Distinguish use of old stock from an inventory carried into another month.",
+    "Audit #991-compatible price constraints for the two retrospective roots separately. Do not reopen sweeps that only change current finance weights. Use inherited prices to test a necessary bound before discussing any model change."
+  ],
+  "certificate": [
+    "Prices and orders fixed. Use CRRA gamma=2. Adjust positive consumption multipliers backwards so sum(children) <= q times current even away from exact E35. Include borrowing slack and Fenchel loss and optimize production, purchases, storage by dual separability. The original budget counterpart is fixed, including contract and holding charges. Terminal bonds per leaf fixed at verified value. Terminal consumption may absorb cash only for the finite private choice test, not as an equilibrium replacement.",
+    "Compute lower bound at fixed debt, price-taking purchase, labor and timing choices. Additionally optimize intermediate debt with fixed leaf debt for a tighter private bracket and label separately. No branch-dependent data, discount factors, or exogenous terminal values. Keep every signed pilot failure. Do not promote rights on an individual objective gain."
+  ]
+}

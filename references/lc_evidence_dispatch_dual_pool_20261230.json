@@ -1,0 +1,24 @@
+{
+  "id": 1001,
+  "baseline": 803,
+  "fee_source": 997,
+  "controls": "original",
+  "survival": 0.99,
+  "linear": 0.02,
+  "quadratic": 0.05,
+  "tolerance": 1e-8,
+  "identity": 1e-10,
+  "arms": 40,
+  "levels": [
+    1,
+    8,
+    64,
+    512
+  ],
+  "rules": [
+    "Retrospective fixed old #803 full cohort. Reuse 40 existing equilibria and controls only, including original terminal. Do not launch new trees, change pricing, sample or scoring, or continue #997.",
+    "Test whether zero downstream inventory can be sustained with the same old controls if fully interchangeable, jointly authorized inputs can be held across months at the cost and survival used in #997. Verify the common marginal value from usage and flex purchases, including the terminal. At each parent, today mu + .02 - .99 times conditional buyer discounted child marginal value must be >= -1e-8. Check native and scaled conditions, original eligibility. All children inherit one nonnegative balance. Count violations, first layer, affected years/months, and the exact minimum linear carrying charge for the frozen decisions, not a calibration.",
+    "If an archived candidate has violated storage stationarity, certify a profitable feasible deviation at frozen prices, no new invoice, no change to order, debt or settlement. That case cannot be a zero-storage extension. If none, zero inventory for the old choices is KKT-compatible, without asserting uniqueness or improvement. Distinguish an unchanged old equilibrium candidate from dated market validity and a new solved policy.",
+    "Keep the original commercial files and branch-level findings private. Independent check on authenticated originals. No broad grid."
+  ]
+}

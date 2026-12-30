@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 918 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 925 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–997 | [历史约束和市场联合核验](#section-576) | 289 |
+| 576–1004 | [历史约束和市场联合核验](#section-576) | 296 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–997　历史约束和市场联合核验
+### 576–1004　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1510,6 +1510,13 @@
 | 995 | [如果新到的合同料先入库，二月的买方账会怎样](995_lc_dispatch_support_composition.md) | [程序](../scripts/lc_evidence/dispatch_support_composition.py) · [结果](validation/lc_evidence_dispatch_support_composition_20261230.json) · [测试](../tests/test_lc_dispatch_support_composition.py) |
 | 996 | [两种到厂原料如果能自由调配，分账还管用吗](996_lc_dispatch_support_exchange.md) | [程序](../scripts/lc_evidence/dispatch_support_exchange.py) · [结果](validation/lc_evidence_dispatch_support_exchange_20261230.json) · [测试](../tests/test_lc_dispatch_support_exchange.py) |
 | 997 | [合同原料能留到下月，能否同时解释厂库与期货重估](997_lc_dispatch_dual_model.md) | [程序](../scripts/lc_evidence/dispatch_dual_model.py) · [结果](validation/lc_evidence_dispatch_dual_model_20261230.json) |
+| 998 | [下游能否通过换料获益](998_lc_dispatch_dual_rights.md) | [程序](../scripts/lc_evidence/dispatch_dual_rights.py) · [结果](validation/lc_evidence_dispatch_dual_rights_20261230.json) |
+| 999 | [两份同码合约能否由一组后继价格支持](999_lc_dispatch_dual_support.md) | [程序](../scripts/lc_evidence/dispatch_dual_support.py) · [结果](validation/lc_evidence_dispatch_dual_support_20261230.json) |
+| 1000 | [两类原料能调多少，替用后交给谁](1000_lc_dispatch_dual_permission.md) | [程序](../scripts/lc_evidence/dispatch_dual_permission.py) · [结果](validation/lc_evidence_dispatch_dual_permission_20261230.json) |
+| 1001 | [允许跨月持料后，原混料模型的零结余是否仍成立](1001_lc_dispatch_dual_pool.md) | [程序](../scripts/lc_evidence/dispatch_dual_pool.py) · [结果](validation/lc_evidence_dispatch_dual_pool_20261230.json) |
+| 1002 | [可替用的下游原料能否在跨月后改善期现联检](1002_lc_dispatch_common_trial.md) | [程序](../scripts/lc_evidence/dispatch_common_model.py) · [结果](validation/lc_evidence_dispatch_common_trial_20261230.json) |
+| 1003 | [固定产量会把三月的发货调整方向判反](1003_lc_dispatch_common_gate.md) | [程序](../scripts/lc_evidence/dispatch_common_gate.py) · [结果](validation/lc_evidence_dispatch_common_gate_20261230.json) |
+| 1004 | [二月少生产，三月再补回来，原有下游投料还能维持吗](1004_lc_dispatch_common_retiming.md) | [程序](../scripts/lc_evidence/dispatch_common_retiming.py) · [结果](validation/lc_evidence_dispatch_common_retiming_20261230.json) |
 
 [返回分主题目录](#分主题目录)
 
