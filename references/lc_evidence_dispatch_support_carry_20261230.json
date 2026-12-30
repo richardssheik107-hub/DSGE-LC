@@ -1,0 +1,19 @@
+{
+  "id": 976,
+  "registered": "2026-12-30 11:48 +08:00",
+  "context": "Retrospective screening after #975, the four strong dates and one conflicting date are known. Only the constraints have been seen, not their ordering by the original two eligible quotes. This is neither a fitted response nor a new equilibrium.",
+  "source": [
+    825,
+    850,
+    972,
+    974,
+    975
+  ],
+  "question": "Can a single nonincreasing correction of gate quantities relative to X+u f be supported by the deferred-delivery spread known before the target month? A high F2/F1 at t-1 raises the quoted reward of selling a month later than t, for otherwise equal deliverable and costs. Do not interpret as a frictionless forecast, receipt or identified channel.",
+  "input": "Same public #825 entry session 10 at t-1. Actual nominal F2/F1, fixed delivery months t+1/t, close and settlement separately. No other day or variable. No actual target month prices in the signal. Use all date-compatible D dynamic origins, independently by month. Original physical threshold 0.01, no direction. Steel with print allowance and both centers separately.",
+  "set": "At each physical address let u=q*/q, L<=q*<=U. Holding X fixed, allow any additional gate displacement d=(G* - X - u f)/Qprev. G* must leave S*/Sprev in its band under original retention, with G*>=X. Compute exact attainable interval, union over addresses, and a wider convex interval per date. No price reordering, no averaging of histories. Values at equal signals must coincide.",
+  "test": "For the full 22 and then the same dates outside Q1, check the necessary nonincreasing sign ranking and existence on the entire interval union, separately for both price marks. Report the smallest additive relaxation of normalized displacement needed to remove the worst convex-hull pair reversal. Also retain first 8 vs later 14 ranking conflicts, and check one rule shared by both stock measures as a clearly stronger sensitivity only. Use two implementations for existence and bounds. A rejection on both stock measures and both marks is evidence against this one-signal correction only. If not robust, flag as unidentified and stop. No additional mechanism search, weights, date selection, or parameter fit.",
+  "threshold": 0.01,
+  "survival": 0.99,
+  "clock": 10
+}

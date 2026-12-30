@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 894 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 899 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–975 | [历史约束和市场联合核验](#section-576) | 265 |
+| 576–978 | [历史约束和市场联合核验](#section-576) | 270 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–975　历史约束和市场联合核验
+### 576–978　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1477,15 +1477,20 @@
 | 962 | [父决策与八支继承一起调整后，哪一层仍不满足条件](962_lc_dispatch_timing_parent.md) | [程序](../scripts/lc_evidence/dispatch_timing_parent.py) · [结果](validation/lc_evidence_dispatch_timing_parent_20261230.json) · [测试](../tests/test_lc_dispatch_timing_parent.py) |
 | 963 | [延后部分需求兑现，库存水平和库存环比怎样变化](963_lc_dispatch_timing_gate.md) | [程序](../scripts/lc_evidence/dispatch_timing_gate.py) · [结果](validation/lc_evidence_dispatch_timing_gate_20261230.json) · [测试](../tests/test_lc_dispatch_timing_gate.py) |
 | 964 | [半数需求推迟一个月后，切线能否预告换面与定价结果](964_lc_dispatch_timing_exception.md) | [程序](../scripts/lc_evidence/dispatch_timing_exception_trial.py) · [结果](validation/lc_evidence_dispatch_timing_exception_20261230.json) · [测试](../tests/test_lc_dispatch_timing_exception.py) |
+| 965 | [固定高库存父决策后，八个六期后继能否分别求解](965_lc_dispatch_timing_continuation.md) | [程序](../scripts/lc_evidence/dispatch_timing_continuation.py) · [结果](validation/lc_evidence_dispatch_timing_continuation_20261230.json) · [测试](../tests/test_lc_dispatch_timing_continuation.py) |
 | 966 | [工作主模型与四十组经济关系的取舍](966_lc_dispatch_timing_decision.md) | [程序](../scripts/lc_evidence/dispatch_v2_residuals.py) |
 | 967 | [原 D 已解参数邻域的多期限持仓复核](967_lc_dispatch_support_pilot.md) | [程序](../scripts/lc_evidence/dispatch_support_pilot.py) · [结果](validation/lc_evidence_dispatch_support_pilot_20261230.json) · [测试](../tests/test_lc_dispatch_support_pilot.py) |
 | 968 | [原 D 的近月持仓在多大范围内有报价支持](968_lc_dispatch_support_neighborhood.md) | [程序](../scripts/lc_evidence/dispatch_support_neighborhood.py) · [结果](validation/lc_evidence_dispatch_support_neighborhood_20261230.json) · [测试](../tests/test_lc_dispatch_support_neighborhood.py) |
 | 969 | [持仓优势的线性预测能否复现已解端点](969_lc_dispatch_support_alignment.md) | [程序](../scripts/lc_evidence/dispatch_support_alignment.py) · [结果](validation/lc_evidence_dispatch_support_neighborhood_20261230.json) · [测试](../tests/test_lc_dispatch_support_alignment.py) |
+| 970 | [同一继承状态下，生产端和金融端能否接受同一债价](970_lc_dispatch_support_bonds.md) | [程序](../scripts/lc_evidence/dispatch_support_bonds.py) · [测试](../tests/test_lc_dispatch_support_bonds.py) |
 | 971 | [看不见真实冲击分支时，期货报价能否分开三个参数](971_lc_dispatch_support_mixture.md) | [程序](../scripts/lc_evidence/dispatch_support_mixture.py) · [结果](validation/lc_evidence_dispatch_support_mixture_20261230.json) · [测试](../tests/test_lc_dispatch_support_mixture.py) |
 | 972 | [同一个月末库存能否同时解释前后两个月](972_lc_dispatch_support_endpoints.md) | [程序](../scripts/lc_evidence/dispatch_support_endpoints.py) · [结果](validation/lc_evidence_dispatch_support_endpoints_20261230.json) · [测试](../tests/test_lc_dispatch_support_endpoints.py) |
 | 973 | [混合弱方向在原树上的可行域复核](973_lc_dispatch_support_domain.md) | [程序](../scripts/lc_evidence/dispatch_support_domain.py) · [结果](validation/lc_evidence_dispatch_support_domain_20261230.json) · [测试](../tests/test_lc_dispatch_support_domain.py) |
 | 974 | [连续量库失败，先卡在单月还是跨月](974_lc_dispatch_support_separation.md) | [程序](../scripts/lc_evidence/dispatch_support_separation.py) · [结果](validation/lc_evidence_dispatch_support_separation_20261230.json) · [测试](../tests/test_lc_dispatch_support_separation.py) |
 | 975 | [生产恢复时，出厂量按同样比例变化够不够](975_lc_dispatch_support_throughput.md) | [程序](../scripts/lc_evidence/dispatch_support_throughput.py) · [结果](validation/lc_evidence_dispatch_support_throughput_20261230.json) · [测试](../tests/test_lc_dispatch_support_throughput.py) |
+| 976 | [上月两份合约的报价能否解释机动出厂的调整方向](976_lc_dispatch_support_carry.md) | [程序](../scripts/lc_evidence/dispatch_support_carry.py) · [结果](validation/lc_evidence_dispatch_support_carry_20261230.json) · [测试](../tests/test_lc_dispatch_support_carry.py) |
+| 977 | [高库存末支的末三层联合校正](977_lc_dispatch_support_families.md) | [程序](../scripts/lc_evidence/dispatch_support_families.py) · [结果](validation/lc_evidence_dispatch_support_families_20261230.json) · [测试](../tests/test_lc_dispatch_support_families.py) |
+| 978 | [高库存第十八个方向为何未获接受](978_lc_dispatch_support_rejection.md) | [程序](../scripts/lc_evidence/live_quota.py) · [结果](validation/lc_evidence_dispatch_support_rejection_20261230.json) · [测试](../tests/test_lc_dispatch_support_rejection.py) |
 
 [返回分主题目录](#分主题目录)
 
