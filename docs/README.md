@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 917 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 918 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–996 | [历史约束和市场联合核验](#section-576) | 288 |
+| 576–997 | [历史约束和市场联合核验](#section-576) | 289 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–996　历史约束和市场联合核验
+### 576–997　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1509,6 +1509,7 @@
 | 994 | [同一个一月起点，能否同时产生期货报价和足够低的二月需求](994_lc_dispatch_support_preferences.md) | [程序](../scripts/lc_evidence/dispatch_support_preferences.py) · [结果](validation/lc_evidence_dispatch_support_preferences_20261230.json) · [测试](../tests/test_lc_dispatch_support_preferences.py) |
 | 995 | [如果新到的合同料先入库，二月的买方账会怎样](995_lc_dispatch_support_composition.md) | [程序](../scripts/lc_evidence/dispatch_support_composition.py) · [结果](validation/lc_evidence_dispatch_support_composition_20261230.json) · [测试](../tests/test_lc_dispatch_support_composition.py) |
 | 996 | [两种到厂原料如果能自由调配，分账还管用吗](996_lc_dispatch_support_exchange.md) | [程序](../scripts/lc_evidence/dispatch_support_exchange.py) · [结果](validation/lc_evidence_dispatch_support_exchange_20261230.json) · [测试](../tests/test_lc_dispatch_support_exchange.py) |
+| 997 | [合同原料能留到下月，能否同时解释厂库与期货重估](997_lc_dispatch_dual_model.md) | [程序](../scripts/lc_evidence/dispatch_dual_model.py) · [结果](validation/lc_evidence_dispatch_dual_model_20261230.json) |
 
 [返回分主题目录](#分主题目录)
 
