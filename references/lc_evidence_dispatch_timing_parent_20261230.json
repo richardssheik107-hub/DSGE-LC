@@ -1,0 +1,13 @@
+{
+  "id": 962,
+  "registered": "2026-12-30 10:26 +08:00",
+  "status": "Retrospective. Prior #955 linear direction and fixed-state rejection known. No nonlinear moving-parent results inspected before registration.",
+  "case": {"pair": 4, "arm": "both", "rule": "i1_near", "signs": [9,8], "editions": ["A","B"], "children": 8, "innovations": 16},
+  "prior": [721, 722, 782, 882, 906, 915, 916, 921, 955],
+  "origin": "Original #722 parent, inherited child states and eight signed child root controls. No #906 or #915 intercept. Reuse the #882 and #921 root derivatives, never regenerate a subtree.",
+  "direction": "6ecabfa876fade0c6d2b748dee8ebf4b98922c87d058a514b578f32de13bc706",
+  "bounds": {"raw": 1e-8, "scaled": 1e-8, "transition": 1e-11, "check": 1e-10, "steps": 8, "halvings": 10},
+  "trial": "Use #955 private origin.scaled.dv as step one. Recompute exact T(v) and w0+H(T(v)-T(v0)) at every trial. Cross-check both linear systems and retained signs. Further steps use the complex-step derivative of the 32 scaled parent rows with the same H. Strict descent in max(raw,scaled), full step then at most ten halvings. Keep every rejected trial and stop at tolerance, singularity, exhausted descent or budget.",
+  "screen": "No clipping. Reject invalid domains, strict margins, inequality violations outside prior thresholds or parent/observed-child face changes. Track child static, capacity and E33/E38 errors separately from the parent merit. These errors reject a proposed joint policy, even if the reduced parent converges. No static repair or extrapolated universal remainder.",
+  "audit": "Both signed roots, native 16 and reduced eight. Original and scaled parent rows, E16, E35, pricing, transfers, child static rows and capacity, cash, resources, physical balances, bounds, inherited J, bonds, F and plans. Reuse #955 current investment and bond bounds at zero radius. No recalibration or full child solve, no inference of rolling acceptance."
+}

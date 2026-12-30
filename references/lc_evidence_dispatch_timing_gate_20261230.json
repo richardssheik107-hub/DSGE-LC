@@ -1,0 +1,19 @@
+{
+  "id": 963,
+  "registered": "2026-12-30, retrospective diagnosis after the #961 rejection, no decision changes",
+  "source": [605, 668, 875, 956, 960, 961],
+  "sample": ["2026-01", "2025-10"],
+  "parents_each": 8,
+  "theta": 0.5,
+  "survival": 0.99,
+  "advance": 0.25,
+  "late": 0.25,
+  "held": 0.09375,
+  "direction": "First saved #961 direction only. One originally contemporaneous demand sign is split over its arrival and the next transition. Neither an extra order nor a second impulse. Check every saved transition through layer 4. No direction recomputation, equilibrium solve, or recalibration.",
+  "units": "Linear change theta times the derivative. Levels in percent of each original parent's baseline output, denominator fixed on every descendant. Log changes times 100 reported separately with moving denominators. No commercial levels.",
+  "time": "Parent is layer 0. Score 1, 2, 3 along its own descendants, never reset and never interpret the terminal state 4 as a decision. For each j verify S_j = survival*S_previous + Q_j - gate_j and gate_j = flexible_j + picked_j in levels and derivatives.",
+  "contrasts": "At each of 8 parents per date, average over other signs and later children. Take one half the positive-minus-negative response for the first demand sign. Report all-branch mean separately. Split variance within versus across parents using population weights. Same-date contract pickup is predetermined across siblings but may change with parent decisions. Check cumulative net inflows and moving denominators by address before aggregation.",
+  "guard": "Reproduce first-date #961 log gauges and their derivative, original signed #875 tree, #956 first two physical layers and #961 proof hashes. Read both A and B, common direction and baseline files only once per replay. No scores, no branch selection, no terminal extension.",
+  "tolerance": 1e-10,
+  "disclosure": "Aggregate signed half contrasts, means and diagnostics only. No commercial observations or branch arrays."
+}

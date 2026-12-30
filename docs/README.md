@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 880 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 886 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–959 | [历史约束和市场联合核验](#section-576) | 251 |
+| 576–966 | [历史约束和市场联合核验](#section-576) | 257 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–959　历史约束和市场联合核验
+### 576–966　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1472,6 +1472,12 @@
 | 957 | [延续和重置能否在同一个报价日使用相同的资料](957_lc_dispatch_bridge_clock.md) | [程序](../scripts/lc_evidence/dispatch_bridge_clock.py) · [结果](validation/lc_evidence_dispatch_bridge_clock_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_clock.py) |
 | 958 | [换算成吨后，怎样避免把重置造成的库存跳跃当成累库](958_lc_dispatch_bridge_scale.md) | [程序](../scripts/lc_evidence/dispatch_bridge_scale.py) · [结果](validation/lc_evidence_dispatch_bridge_scale_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_scale.py) |
 | 959 | [固定进入报价，一条新消息需要同时移动哪几项价格](959_lc_dispatch_bridge_curve.md) | [程序](../scripts/lc_evidence/dispatch_bridge_curve.py) · [结果](validation/lc_evidence_dispatch_bridge_curve_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_curve.py) |
+| 960 | [需求消息和原料成本分别怎样改变报价与出厂量](960_lc_dispatch_bridge_signals.md) | [程序](../scripts/lc_evidence/dispatch_bridge_signals.py) · [结果](validation/lc_evidence_dispatch_bridge_signals_20261230.json) · [测试](../tests/test_lc_dispatch_bridge_signals.py) |
+| 961 | [把当期一半需求消息延后一个月兑现，能否同时改善实物和重估](961_lc_dispatch_timing_signal.md) | [程序](../scripts/lc_evidence/dispatch_timing_signal.py) · [结果](validation/lc_evidence_dispatch_timing_signal_20261230.json) · [测试](../tests/test_lc_dispatch_timing_signal.py) |
+| 962 | [父决策与八支继承一起调整后，哪一层仍不满足条件](962_lc_dispatch_timing_parent.md) | [程序](../scripts/lc_evidence/dispatch_timing_parent.py) · [结果](validation/lc_evidence_dispatch_timing_parent_20261230.json) · [测试](../tests/test_lc_dispatch_timing_parent.py) |
+| 963 | [延后部分需求兑现，库存水平和库存环比怎样变化](963_lc_dispatch_timing_gate.md) | [程序](../scripts/lc_evidence/dispatch_timing_gate.py) · [结果](validation/lc_evidence_dispatch_timing_gate_20261230.json) · [测试](../tests/test_lc_dispatch_timing_gate.py) |
+| 964 | [半数需求推迟一个月后，切线能否预告换面与定价结果](964_lc_dispatch_timing_exception.md) | [程序](../scripts/lc_evidence/dispatch_timing_exception_trial.py) · [结果](validation/lc_evidence_dispatch_timing_exception_20261230.json) · [测试](../tests/test_lc_dispatch_timing_exception.py) |
+| 966 | [工作主模型与四十组经济关系的取舍](966_lc_dispatch_timing_decision.md) | [程序](../scripts/lc_evidence/dispatch_v2_residuals.py) |
 
 [返回分主题目录](#分主题目录)
 

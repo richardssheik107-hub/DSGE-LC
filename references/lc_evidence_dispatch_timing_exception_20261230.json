@@ -1,0 +1,38 @@
+{
+  "id": 964,
+  "registered": "2026-12-30 10:33 +08:00",
+  "role": "Numerical falsification exception after observing the signed #961 derivative and switch. No expansion, parameter estimation, selection or new historical prediction.",
+  "prior": 961,
+  "signal": "50eb813cb4f3e06b4a4d4e3e5b19e8149a324e217ccb4214d67e9f52d12e8be5",
+  "day": "2025-10",
+  "pair": 0,
+  "signs": [
+    1,
+    0
+  ],
+  "editions": [
+    "A",
+    "B"
+  ],
+  "depth": 4,
+  "theta": 0.5,
+  "arm": "both",
+  "rule": "i1_near",
+  "closure": "worker",
+  "trigger": "Delay direction only, one leaf_flex switch at +0.001, none at +0.0005. #961 expansion denied.",
+  "change": "Keep the entire #875 quote-only opening. Reduce just the first arrival in state 0 by theta times the original signed innovation u. On the next edge restore theta*u in states 0 and 23 for each child of that first arrival. No change to the next draw, denominator, full sigma, near holdings limits, probabilities, status 24 or terminal rule. Reprice the root and all descendants.",
+  "budget": {
+    "processes": 1,
+    "threads": 1,
+    "seconds": 600,
+    "maxiter": 18,
+    "backtrack": 10,
+    "target": 1e-10,
+    "tol": 1e-8,
+    "attempts": 1
+  },
+  "stop": "One direct A correction from stored D controls at theta=0.5 and propagated states. No ramp or rerun. Stop for elapsed correction budget, no descent, numerical failure, iteration limit or internal target. Retain final controls, trace and rejected trials. No scoring on failed audit.",
+  "verify": "Zero endpoint must give D. Both A and B independently rebuild states and validate both root signs with the full 16-innovation support, original raw and scaled tolerances and stricter cash, physical, timing and asset gates. Audit the parent and both same-code legs including the third opening quote. Preserve any failure and original #961 stop.",
+  "metrics": "Compare all eight physical addresses and all 21 columns in #961 order to D and D+0.5*delay. Report aggregate remainders, signs of changes, full control and state deviations, active faces including the originally flagged leaf, and both marks with energy, absolute stock bias and common repricing loss. No empirical inference from this single address.",
+  "band": 0.01
+}
