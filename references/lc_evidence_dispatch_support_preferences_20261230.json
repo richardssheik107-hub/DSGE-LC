@@ -1,0 +1,22 @@
+{
+  "id": 994,
+  "registered": "2026-12-30 16:19 +08:00",
+  "question": "Can the original span of February preference weights and flexible wages repair the #993 resource shortfall? Purely retrospective support test. No estimation or structural changes.",
+  "threshold": 1e-8,
+  "identity": 1e-10,
+  "band": 0.01,
+  "boundary_pad": 1e-7,
+  "scope": "Same 64 February nodes per tree. Keep both surveys, spot alone and both quote marks. Use only the widest quantity relaxation, no limits on the existing flexible business or February reserve, maximum #988 downstream release without buyer loss. Same marginal purchasing rule. Original CES, wage and labor demand jointly calculated.",
+  "steps": [
+    "workers",
+    "materials",
+    "prior_bond"
+  ],
+  "sets": [
+    "parent",
+    "tree"
+  ],
+  "boundary": "For each node allow every logit weight between its parent's extrema, then between all its own tree's February extrema. Keep market identity and date separate. Upper-bound resources over each interval using the CES root enclosure. If even the low weight is excluded, bracket the first downward reach of the optimistic resource bound in log odds using 1e-7 padding. Do not extrapolate above the tree maximum, or treat the endpoint as a recovered shock.",
+  "scale": "Unit = half span of February log odds at the same parent. Cross-check across all 8 parent nodes. Report a lower distance in those units, never percentages of orders. Do not pool histories or change the prior.",
+  "stop": "Do not fit date-specific demand shocks. Stop when reachability of the interval has been established or log any inconclusive case. No repeated tree solves."
+}

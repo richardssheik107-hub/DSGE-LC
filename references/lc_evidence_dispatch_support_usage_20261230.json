@@ -1,0 +1,25 @@
+{
+  "id": 987,
+  "registered": "2026-12-30 07:02:27 UTC",
+  "prior": "Retrospective follow-up to #983-986. The February resource conflict and the signs of monthly movements in the two downstream surveys are known. Prior buffer solve #773 remains stopped. No equilibrium expansion, shock or change to the original score.",
+  "question": "When a positive flexible receipt need not immediately be used, how much earlier raw material is necessary in February? Can one proportional map from each published downstream inventory series supply the conditional minimum use at all three consecutive dates on the same lot ledger?",
+  "groups": [
+    64,
+    91,
+    256,
+    320
+  ],
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04"
+  ],
+  "activity": "Use actual D node weight, technology, exogenous raw unit cost and labor supply from each original tree and address. Maximum branch-specific real price from January and accumulated 0.01 bands. Per month independently allow maximum actual flexible receipt for its marginal price, minimum contract input, maximum Q for labor and minimum Q for materials. All physical extrema from #984 or the compounded Q bands. Compute minimum actual flexible input under positive receipts and the buyer input FOC of #772. Gross worker resources and worker plus material are separate bounds. No other net receipts, current contract input unchanged in concept. Freeze stock survival at .99.",
+  "mapping": "C is the #749 F309 cathode salt stock through April as of 2026-05-23. D is the #837 two-link downstream salt stock in the common June issue. Analyze each series separately. Test center and radius 2 tonnes for C, 5 for D. No stitching or direct addition. J_t = theta times the selected level divided by its printed January value, in units of the respective D January production. Theta nonnegative, fixed through April within each path. A different theta across addresses is an optimistic relaxation. Require use = flexible delivery + .99 J_prev - J_now. Same month-end at the two adjacent transitions. No estimation or forward prediction.",
+  "procedure": "First calculate the minimum extra February use above maximum receipts at each eligible address. Form all consecutive subinterval inequalities for the common scale. Apply to optimistic separate receipt maxima and then intersect with the original common physical LP. Preserve original dated commitments, unchanged aggregate flexible business, all February-April growth bands and inherited goods. For each inventory series and width compare constraints through February, through March and through April. Reject only by a strictly separated necessary condition. A retained address is not proof of simultaneous optimality. Keep both archives, known failures, monthly private values, roots and certificates locally.",
+  "threshold": 1e-8,
+  "identity": 1e-10,
+  "survival": 0.99,
+  "budget": "One round of single-variable roots and bounded physical LP certificates. No stochastic re-solve. No sensitivity grid or cherry-picking months."
+}

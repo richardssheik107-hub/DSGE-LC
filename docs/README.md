@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 904 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 917 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–983 | [历史约束和市场联合核验](#section-576) | 275 |
+| 576–996 | [历史约束和市场联合核验](#section-576) | 288 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–983　历史约束和市场联合核验
+### 576–996　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1496,6 +1496,19 @@
 | 981 | [把原有机动业务跨月改期，能否满足连续量库变化](981_lc_dispatch_support_routing.md) | [程序](../scripts/lc_evidence/dispatch_support_lots.py) · [结果](validation/lc_evidence_dispatch_support_routing_20261230.json) · [测试](../tests/test_lc_dispatch_support_routing.py) |
 | 982 | [给定实价和厂库，下游还能保持原来的需求、工资与非锂产出吗](982_lc_dispatch_support_buyer.md) | [程序](../scripts/lc_evidence/dispatch_support_buyer.py) · [结果](validation/lc_evidence_dispatch_support_buyer_20261230.json) · [测试](../tests/test_lc_dispatch_support_buyer.py) |
 | 983 | [二月是否共同调整，怎样改变三四月的物量判断](983_lc_dispatch_support_february.md) | [程序](../scripts/lc_evidence/dispatch_support_february.py) · [结果](validation/lc_evidence_dispatch_support_february_20261230.json) · [测试](../tests/test_lc_dispatch_support_february.py) |
+| 984 | [二月末必须留下什么货，哪一个月的价格最先出现冲突](984_lc_dispatch_support_balance.md) | [程序](../scripts/lc_evidence/dispatch_support_balance.py) · [结果](validation/lc_evidence_dispatch_support_balance_20261230.json) · [测试](../tests/test_lc_dispatch_support_balance.py) |
+| 985 | [放开需求权重，能否单独解释二月的价格和货流](985_lc_dispatch_support_weight.md) | [程序](../scripts/lc_evidence/dispatch_support_weight.py) · [结果](validation/lc_evidence_dispatch_support_weight_20261230.json) · [测试](../tests/test_lc_dispatch_support_weight.py) |
+| 986 | [让工资和非锂产出一起调整，二月的最终品够分吗](986_lc_dispatch_support_activity.md) | [程序](../scripts/lc_evidence/dispatch_support_activity.py) · [结果](validation/lc_evidence_dispatch_support_activity_20261230.json) · [测试](../tests/test_lc_dispatch_support_activity.py) |
+| 987 | [当期收货和领用分开以后，二月的去库能否接上三月的补库](987_lc_dispatch_support_usage.md) | [程序](../scripts/lc_evidence/dispatch_support_usage.py) · [结果](validation/lc_evidence_dispatch_support_usage_20261230.json) · [测试](../tests/test_lc_dispatch_support_usage.py) |
+| 988 | [按一月实产换算后，下游库存能覆盖二月的最低领用吗](988_lc_dispatch_support_coverage.md) | [程序](../scripts/lc_evidence/dispatch_round_inputs.py) · [结果](validation/lc_evidence_dispatch_support_coverage_20261230.json) · [测试](../tests/test_lc_dispatch_support_coverage.py) |
+| 989 | [把同一份实产放回生产账，二月还能剩多少最终品](989_lc_dispatch_support_expenses.md) | [程序](../scripts/lc_evidence/dispatch_support_expenses.py) · [结果](validation/lc_evidence_dispatch_support_expenses_20261230.json) · [测试](../tests/test_lc_dispatch_support_expenses.py) |
+| 990 | [二月剩下的最终品，能否接上一月的消费和债价](990_lc_dispatch_support_parent.md) | [程序](../scripts/lc_evidence/dispatch_support_parent.py) · [结果](validation/lc_evidence_dispatch_support_parent_20261230.json) · [测试](../tests/test_lc_dispatch_support_parent.py) |
+| 991 | [按同一交割月追踪，两笔期货允许多大的二月现货变动](991_lc_dispatch_support_repricing.md) | [程序](../scripts/lc_evidence/dispatch_support_repricing.py) · [结果](validation/lc_evidence_dispatch_support_repricing_20261230.json) · [测试](../tests/test_lc_dispatch_support_repricing.py) |
+| 992 | [能对上结算价的起点，为什么无法只改交货日期](992_lc_dispatch_support_intersection.md) | [程序](../scripts/lc_evidence/dispatch_support_intersection.py) · [结果](validation/lc_evidence_dispatch_support_intersection_20261230.json) · [测试](../tests/test_lc_dispatch_support_intersection.py) |
+| 993 | [把二月机动发货量完全放开，产销和价格能相容吗](993_lc_dispatch_support_release.md) | [程序](../scripts/lc_evidence/dispatch_support_release.py) · [结果](validation/lc_evidence_dispatch_support_release_20261230.json) · [测试](../tests/test_lc_dispatch_support_release.py) |
+| 994 | [同一个一月起点，能否同时产生期货报价和足够低的二月需求](994_lc_dispatch_support_preferences.md) | [程序](../scripts/lc_evidence/dispatch_support_preferences.py) · [结果](validation/lc_evidence_dispatch_support_preferences_20261230.json) · [测试](../tests/test_lc_dispatch_support_preferences.py) |
+| 995 | [如果新到的合同料先入库，二月的买方账会怎样](995_lc_dispatch_support_composition.md) | [程序](../scripts/lc_evidence/dispatch_support_composition.py) · [结果](validation/lc_evidence_dispatch_support_composition_20261230.json) · [测试](../tests/test_lc_dispatch_support_composition.py) |
+| 996 | [两种到厂原料如果能自由调配，分账还管用吗](996_lc_dispatch_support_exchange.md) | [程序](../scripts/lc_evidence/dispatch_support_exchange.py) · [结果](validation/lc_evidence_dispatch_support_exchange_20261230.json) · [测试](../tests/test_lc_dispatch_support_exchange.py) |
 
 [返回分主题目录](#分主题目录)
 
