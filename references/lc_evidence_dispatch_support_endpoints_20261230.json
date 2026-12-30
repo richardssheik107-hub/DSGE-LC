@@ -1,0 +1,17 @@
+{
+  "id": 972,
+  "registered": "2026-12-30 11:02 +08:00",
+  "status": "Retrospective. Preliminary central-value counts and radii inspected before this specification. No prediction, new solve, change in data or model selection.",
+  "prior": [775, 837, 850, 873, 956, 957, 958],
+  "arm": "both",
+  "rule": "i1_near",
+  "band": 0.01,
+  "align": 1e-10,
+  "counts": [[2, 20, 13824], [3, 17, 69632]],
+  "clock": "All consecutive #850 dynamic targets without 2025-04. March 2026 starts one layer deeper. One common sequence of calendar innovations per window. Native growth uses only the current tree's own previous endpoint.",
+  "methods": ["carry", "reset", "mixed", "hull", "wide"],
+  "nested": "Always carry and always reset are distinct subsets of all binary reset schedules. Then relax to separate coordinate intervals by month, first within those schedules and then across every eligible frozen dynamic origin. No return to an abandoned tree in any discrete schedule.",
+  "measurement": "Steel Q with steel physical stock and, separately, #837 refinery stock. Central values and a separate steel display interval sensitivity based on #775 signed half-steps. No survey pooling. Keep all cases, mark separately windows without the two production expansion targets whose #837 successive pairs each have a shared print.",
+  "tests": "Keep original direction and band at central values. For lower bounds drop signs. One level displacement per survey endpoint per window. Find the minimum extra symmetric log radius beyond display by all contiguous sums. Independently verify by forward interval propagation and narrowing. Require common addresses for Q and stock before minimizing the joint radius. No finite conditional stock result if Q cannot fit.",
+  "publication": "Anonymous aggregates and fingerprints only. No monthly inputs or branch witnesses."
+}

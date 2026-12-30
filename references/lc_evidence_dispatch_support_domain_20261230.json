@@ -1,0 +1,15 @@
+{
+  "id": 973,
+  "registered": "2026-12-30 +08:00",
+  "origin": [607, 775, 868, 971],
+  "sample": {"months": 22, "openings": 176, "pairs_per_month": 8, "layers": 5, "target_march_2026": 2},
+  "axes": ["k", "storage_linear", "demand_rho"],
+  "log_steps": [0.0005, 0.001],
+  "signs": [1, -1],
+  "direction": "Exactly the signed #971 normal from the #775 full QS supporting_normal at each size, first nonzero coordinate positive, L-infinity one. Sum the three #868 state/control directions at the matching step size. Freeze the original state x0; use that supplied full five-layer perturbation for evaluation. Do not propagate or correct it.",
+  "parameters": "Simultaneously set the three log parameter displacements sign times step times normal in the original BOTH model. Preserve stored linear policy, terminal rule, other coefficients, opening, innovations, limits, and denominators. Restore all changed fields after a single finite evaluation.",
+  "probes": "Evaluate exactly one submitted tree per opening, signed endpoint and size. Compare signed A/B historical arrays and both #868 manifests before each read. Record per-layer raw and scaled peaks, transition discrepancies, original face flags and exact switched addresses. Replay the six #971 observations on the prescribed address at the native target layer. Benchmark against the sealed #971 linear construction for the same direction; distinguish parent layer zero, layer one and the whole tree. Keep finite evaluation results even when original bounds fail. Stop on source or domain inconsistency that precludes trustworthy arithmetic and preserve failing endpoint identity.",
+  "limits": {"equations": 1e-8, "transition": 1e-11, "matching": 1e-10, "peak_working_set_bytes": 500000000},
+  "conditional": "Only if every signed endpoint in a prespecified #971 window passes raw, scaled and state transition tolerances, produces finite observations, and retains all original endpoint faces, compare the actual submitted observations using the original same-coordinate hidden-branch energy discriminator and bounded shared-calendar count. No real-market model selection, no selection among retained addresses or alternative steps, no claim of exact equilibrium. Otherwise keep the prior decision and skip that window's indicator.",
+  "budget": "One process and one numerical thread. No new directions, scan, restart, optimization or recalibration. Preserve all attempts privately and publish aggregate bounds only. Read archives one opening at a time. Verify peak working set before recording success."
+}

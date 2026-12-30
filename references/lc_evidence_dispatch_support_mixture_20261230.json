@@ -1,0 +1,61 @@
+{
+  "id": 971,
+  "registered": "2026-12-30 11:00 +08:00",
+  "base": [
+    775,
+    816,
+    868,
+    869,
+    873,
+    889
+  ],
+  "question": "Once the branch is hidden, can the original energy score discriminate the two ends of the full-sample Q and S weak contrast? Does adding repricing help? Retrospective local diagnostic only. No estimation or fresh policy.",
+  "axes": [
+    "k",
+    "storage_linear",
+    "demand_rho"
+  ],
+  "h": [
+    0.0005,
+    0.001
+  ],
+  "contrast": "For each h freeze the archived #775 full QS supporting_normal, normalized to infinity norm 1 with first nonzero positive. Apply that same vector to total implicit #868 per-address derivatives. Do not re-select it by mark, sample or score. Branch law by date unchanged. Keep every archived face switch as a caveat.",
+  "windows": {
+    "full": 22,
+    "late": 14,
+    "timed": 4
+  },
+  "sets": {
+    "four": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "plus_second": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "both": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "marks": [
+    "close",
+    "settle"
+  ],
+  "score": "Equal months. Energy score ES(+) minus ES(-) in original units, realized outcomes from +, - or #873. Include independent diagonal draws. Keep the shared calendar with missing months present and March 2026 at depth two. Check self-score, D vs real, and two-sided realized difference ranges. Check if the actual signed gap can belong to either satellite's range, also under #775 printed half-unit uncertainty on physical levels (outer bound). Include an absolute energy score support check to avoid declaring model success from relative ranking.",
+  "bounds": "Outwardly bound the error of selecting the wrong endpoint including ties, by rounding each month's score gap to a common integer lattice and accumulating worst-case absolute rounding. 65536 total span bins minimum. Preserve shared calendar and masks. Report both directions separately. Independent check by exact meet-in-the-middle on last 14 or shorter exact histories and alternate floating formulas. No labels in prediction.",
+  "bins": 65536,
+  "guard": 1e-12,
+  "screen": 0.1,
+  "decision": "Stop three-parameter promotion if either directional error is not bounded at 10 percent for both steps on full and information-timed sets, or if real score levels lie outside endpoint support allowing physical print precision. Later 14 are a diagnostic. Only call the curve increment stable if both directions improve with both maturities and with second alone across steps and principal windows. Better discrimination would only warrant future nonlinear recovery tests, never estimation today. No precision or mechanism updates."
+}
