@@ -1,0 +1,47 @@
+{
+  "id": 936,
+  "prior": [
+    803,
+    875,
+    918,
+    929,
+    931,
+    935
+  ],
+  "cases": [
+    "2026-01",
+    "2025-10"
+  ],
+  "pairs": 8,
+  "anchor": 0.5848255649663064,
+  "inputs": [
+    "full",
+    "substitution",
+    "units"
+  ],
+  "shocks": "same D",
+  "bounds": [
+    0,
+    1
+  ],
+  "steps": [
+    0.001,
+    0.0005
+  ],
+  "eps": 1e-8,
+  "band": 0.01,
+  "components": [
+    "energy",
+    "distance",
+    "half_spread",
+    "crps",
+    "abs_mean",
+    "common_mse"
+  ],
+  "design": [
+    "Keep D as the exact start. Use X=(f/f0)^.6(L/L0)^.4 and U=(f+L)/(f0+L0). Set log M=(1-b)log X+b log U. Value added B=(N/N*)^.8. Use normalized CES between M and B with exponent -b/(1-b). The b=1 endpoint enforces one physical input per output at the anchored intensity. Contract and spot cash remain separate. No energy or temperature index or new innovation.",
+    "Let c interpolate log labor and product units from the D references to the gross-price anchors in #935. a=(1-c).25+c times the training share. b=c in the only economic continuation. At zero, separately partial b and c to identify normalization and substitution contributions to the same total direction. No nonlinear variants.",
+    "At the two #875 opening histories, all 8 initial address pairs and two marks. Require zero reversion, all local columns checked, both archives equal and all failed results retained. Natural local distances and signed closures as in #929. Also compare physical input share v=P(f+L)/R and material per output, never impose actual prices on the original equilibrium. No matching monthly SMM fit in these two months, so the share check uses only the frozen early median. Report over-unit share and endpoint variation.",
+    "If the own technical and economic constraints are met, use the first pair on each date for a finite-dose curvature check only. Never choose a smaller endpoint from realized scores. To expand require smaller mean absolute gross share miss from the training reference in both, smaller joint common curve MSE or smaller mean absolute Q or stock miss under both marks in the stress month, no worsening of either energy or stock across cases, full numerical gates. Do not use the preliminary share check to claim correctness of the sector definition. No 22-month run without the subsequent 16-pair test."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": 937,
+  "trigger": 936,
+  "dates": [
+    "2026-01",
+    "2025-10"
+  ],
+  "opening": 875,
+  "pair": 0,
+  "endpoint": 1,
+  "levels": 24,
+  "minimum": 0.015625,
+  "target": 1e-10,
+  "tolerance": 1e-8,
+  "maxiter": 18,
+  "backtrack": 10,
+  "prices": [
+    "close",
+    "settle"
+  ],
+  "budget": "part of #935 three hours, including review and local screen",
+  "plan": [
+    "One full four-transition tree per date with both collateral signs and all native children checked. Keep initial D states, original steady units and opening beliefs. Never replace a failed endpoint with an intermediate level. The new production level was normalized separately with the 52-month gross ratio. This does not make it an empirical product-month match.",
+    "Both original policies must reverify. For each available new endpoint apply independent audit to original and scaled rows, budget, order, production, positions, market strip and economic books. Record any missing endpoint, no single-date inference.",
+    "Expansion only if both numerical and financial checks pass, both dates reduce mean absolute share deviation from the early reference, pressure date improves Q or stock absolute mean error or common curve MSE on both marks, and each date has no increase in either energy or stock absolute mean error. Retain D regardless. Do not ignore the joint 0.01 condition in a final test. No escalation without a further review."
+  ]
+}

@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 855 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 864 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–934 | [历史约束和市场联合核验](#section-576) | 226 |
+| 576–943 | [历史约束和市场联合核验](#section-576) | 235 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–934　历史约束和市场联合核验
+### 576–943　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1447,6 +1447,15 @@
 | 932 | [同一个当期耗用弹性能否同时解释早段和后段](932_lc_dispatch_clock_elasticity.md) | [程序](../scripts/lc_evidence/dispatch_clock_elasticity.py) · [结果](validation/lc_evidence_dispatch_clock_elasticity_20261230.json) |
 | 933 | [同一组买方能否把全国耗用同时当作收货和投入](933_lc_dispatch_clock_scope.md) | [程序](../scripts/lc_evidence/dispatch_clock_scope.py) · [结果](validation/lc_evidence_dispatch_clock_scope_20261230.json) · [测试](../tests/test_lc_dispatch_clock_scope.py) |
 | 934 | [同一个七月报价能否解释前后两次变化](934_lc_dispatch_clock_prices.md) | [程序](../scripts/lc_evidence/dispatch_clock_prices.py) · [结果](validation/lc_evidence_dispatch_clock_prices_20261230.json) · [测试](../tests/test_lc_dispatch_clock_prices.py) |
+| 935 | [动力铁锂报价中的碳酸锂价值份额](935_lc_dispatch_formula_anchor.md) | [程序](../scripts/lc_evidence/dispatch_formula_anchor.py) · [结果](validation/lc_evidence_dispatch_formula_anchor_20261230.json) · [测试](../tests/test_lc_dispatch_formula_anchor.py) |
+| 936 | [固定物料配方，允许成本份额随价格变化](936_lc_dispatch_formula_screen.md) | [程序](../scripts/lc_evidence/dispatch_formula_model.py) · [结果](validation/lc_evidence_dispatch_formula_screen_20261230.json) |
+| 937 | [固定配方下的两次完整联立求解](937_lc_dispatch_formula_pilot.md) | [程序](../scripts/lc_evidence/dispatch_formula_pilot.py) · [结果](validation/lc_evidence_dispatch_formula_pilot_20261230.json) · [测试](../tests/test_lc_dispatch_formula_pilot.py) |
+| 938 | [方形铁锂电芯报价与原 D 的等价碳酸锂单耗](938_lc_dispatch_formula_cell.md) | [程序](../scripts/lc_evidence/dispatch_formula_cell.py) · [结果](validation/lc_evidence_dispatch_formula_cell_20261230.json) · [测试](../tests/test_lc_dispatch_formula_cell.py) |
+| 939 | [失败地址均在工人末期借款约束](939_lc_dispatch_formula_gate.md) | [程序](../scripts/lc_evidence/dispatch_formula_gate.py) · [结果](validation/lc_evidence_dispatch_formula_gate_20261230.json) · [测试](../tests/test_lc_dispatch_formula_gate.py) |
+| 940 | [允许工人末期借款触限，直接迭代能否接上](940_lc_dispatch_formula_boundary.md) | [程序](../scripts/lc_evidence/dispatch_formula_boundary.py) · [结果](validation/lc_evidence_dispatch_formula_boundary_20261230.json) · [测试](../tests/test_lc_dispatch_formula_boundary.py) |
+| 941 | [固定配方能解释压力月的累库，不能同时解释两个月的量价](941_lc_dispatch_formula_warm.md) | [程序](../scripts/lc_evidence/dispatch_warm_start.py) · [结果](validation/lc_evidence_dispatch_formula_warm_20261230.json) · [测试](../tests/test_lc_dispatch_formula_warm.py) |
+| 942 | [两个缺报价月份能否另找正极材料对价](942_lc_dispatch_formula_quotes.md) | [程序](../scripts/lc_evidence/dispatch_formula_quotes.py) · [结果](validation/lc_evidence_dispatch_formula_quotes_20261230.json) · [测试](../tests/test_lc_dispatch_formula_quotes.py) |
+| 943 | [用两个试点的另一版同日报价核对材料份额](943_lc_dispatch_formula_external.md) | [程序](../scripts/lc_evidence/dispatch_formula_external.py) · [结果](validation/lc_evidence_dispatch_formula_external_20261230.json) · [测试](../tests/test_lc_dispatch_formula_external.py) |
 
 [返回分主题目录](#分主题目录)
 

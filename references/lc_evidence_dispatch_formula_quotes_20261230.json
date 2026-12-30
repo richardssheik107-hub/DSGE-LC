@@ -1,0 +1,97 @@
+{
+  "id": 942,
+  "as_of": "2026-12-30",
+  "status": "Retrospective auxiliary check after a local inspection of the prices. The investigator did not read #941 outcomes. Prices alone cannot validate the policy.",
+  "depends_on": [
+    367,
+    723,
+    825,
+    935
+  ],
+  "cases": [
+    "2026-01",
+    "2025-10"
+  ],
+  "coverage": [
+    "2025-07",
+    "2026-01"
+  ],
+  "preserve": [
+    "52 training months and 13 months with original quotes",
+    "original scoring dates, definitions, missing #935 market ratios in the two cases",
+    "engineering limits and median calibration unchanged"
+  ],
+  "sources": {
+    "smm": "Signed #367, 2025-10-16 edition, SMM B date, C battery carbonate, Q power LFP, O and P for #367 common rows. CNY/t.",
+    "dw": "Signed #367 workbook dated 2026-06-12. 正极材料 A/B (generic SMM LFP) and 锂 A/F (SMM battery carbonate), both scaled by 10000 to CNY/t. Workbook does not specify the battery use for LFP.",
+    "p216": "F domestic LFP from news, B Wind battery carbonate, E Antaike battery carbonate. Check both files and calendar. Never substitute them.",
+    "p216_sha256": [
+      "eff4d8f6e38f0fda554c2f740acea4e2357aed618dda544437bfed828ebb2f65",
+      "b7085d2b9d4db9929aa65c3de7ee562c116a4c8c4b4a6fc08179d30670a1ff0c"
+    ],
+    "calendar_sha256": "7dad93515e75478a28f92a05e6896fe597853b660ddaab2faaf25cc018067902",
+    "reports_index_sha256": "84a3284d49c6e2a2a842a499e11b3515335e60a1630ebe416687171aaa67219c",
+    "reports": [
+      {
+        "id": "F044",
+        "issuer": "招商期货",
+        "title": "招期新能源ESG碳酸锂周报",
+        "date": "2025-10-12",
+        "pdf_page": 6,
+        "sha256": "9f5db68e5ebccaad51846bfeb4dd116246ea71e561c627f899511cdf10319b67",
+        "scope": "power LFP and battery carbonate, printed prices only"
+      },
+      {
+        "id": "F046",
+        "issuer": "招商期货",
+        "title": "招期新能源ESG碳酸锂周报",
+        "date": "2025-10-26",
+        "pdf_page": 5,
+        "sha256": "d639f660f85fac8c86d22450118caae38be4d2abd8a279a2f7efcf1effb54c63",
+        "scope": "power LFP and battery carbonate, printed prices only"
+      },
+      {
+        "id": "F089",
+        "issuer": "东证期货",
+        "title": "碳酸锂周度报告",
+        "date": "2026-01-11",
+        "pdf_page": 4,
+        "sha256": "3d883e662149c6600e5cea48e2109673db1dcaf5a956425a317822d7c6448001",
+        "scope": "power LFP and battery carbonate, printed prices only"
+      },
+      {
+        "id": "F178",
+        "issuer": "招商期货",
+        "title": "新能源ESG碳酸锂周报",
+        "date": "2026-01-25",
+        "pdf_page": 5,
+        "sha256": "77bdaafdd423b35f8a1557957eefca9471cb3b80d81f6c9535bc62fdac2f364e",
+        "scope": "power LFP and battery carbonate, printed prices only"
+      },
+      {
+        "id": "F182",
+        "issuer": "中辉期货",
+        "title": "碳酸锂月报",
+        "date": "2026-01-29",
+        "pdf_page": 3,
+        "sha256": "5a46205788bf9d7174df62471179db64495a67976843ed4e2ff5976b637df50e",
+        "scope": "separate source, grade incomplete"
+      },
+      {
+        "id": "F201",
+        "issuer": "招商期货",
+        "title": "新能源ESG碳酸锂周报",
+        "date": "2026-02-08",
+        "pdf_page": 5,
+        "sha256": "1c2f35b72c4d4061e2caf41a829d078270fb6d77029e5f528ce117eac49813b7",
+        "scope": "power LFP and battery carbonate, printed prices only"
+      }
+    ]
+  },
+  "method": [
+    "Use original #825 LC sessions and #723 tenth dates, no replacement. Form ratio of two means, independently compare to the ratio of sums. Also retain all positive workbook pairs including holiday repeats. D10 quotes are a separate check, not a full monthly information set.",
+    "Check daily agreement with the SMM edition for 2020-01 onward, 2025H1, 2025Q3 and the last two dates; retain disagreement. Check dates independently printed in six reports, record source exceptions separately. No report supplies or replaces a monthly point.",
+    "Validate exact private sources in A and B against the prior audit. Only coverage, pooled checks and digests are portable. Ratios and individual prices are private. No change to fitting or primary evaluation."
+  ],
+  "private_check_sha256": "05475de589de9d00205e1d8661ac8c5b63c9c384377b96b1264b9c8282c9feb9"
+}

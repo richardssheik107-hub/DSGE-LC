@@ -1,0 +1,51 @@
+{
+  "id": 935,
+  "prior": [
+    367,
+    798,
+    803,
+    873,
+    875,
+    918,
+    920,
+    925,
+    926,
+    928,
+    929,
+    930,
+    931
+  ],
+  "cases": [
+    "2026-01",
+    "2025-10"
+  ],
+  "train": [
+    "2020-01",
+    "2024-04"
+  ],
+  "assessment": [
+    "2024-08",
+    "2025-09"
+  ],
+  "epsilon": 1.5,
+  "nu": 0.8,
+  "old": [
+    0.15,
+    0.1,
+    0.6,
+    0.15
+  ],
+  "margin": 0.01,
+  "raw": 1e-8,
+  "scaled": 1e-8,
+  "allocation": "B is a proxy for cathode shipments. Keep this conditional on like-grade products. Not a new claim about industry composition.",
+  "plan": [
+    "Make a single recipe candidate. Only the calibration data are pre-target. This design follows observation of #931 and all retrospective targets. No fitted demand residual or sample reweighting. Electricity cell denominators are a separate scope test.",
+    "Average daily quotes within source and month. Use the median of 52 monthly mean salt/mean power-grade LFP ratios times the midpoint of two registered engineering limits. Verify alternative input boundaries without choosing coefficients on the last 13 months. One unit of purchased salt includes no contract kept at a seller.",
+    "At full recipe use both types of unrestricted input. At the old anchor use the same firm output price. Reference revenue is anchor marginal price times (f+L) divided by the calibration fraction. Choose effective labor at that point from wage and the value-added block, and product quantity from revenue. No stock revaluation in cash. The interpolation returns to the old D at zero. No change to the seller, financial sector, order rights, shocks or recovery gates.",
+    "Gate before nonlinear work: verify positive room for nonmaterial inputs at the median and assess every early and later month separately. Preserve stress observations even if cost exceeds product price. Compare pooled use and the ratio of material to revenue against the old D. At full recipe, check that wage bill, input margin, real cash and product equilibrium are possible. Gross quote conflict does not imply D represents a single LFP firm.",
+    "Compute joint equilibrium directions at zero, and separate the normalization component from input substitution at the same tangent. Save parent and child pricing, Q, two inventory measures and demand decisions. Preserve common-address gap, energy and two marks. Require numerical and independent audit of reversion and endpoint identities. No nonlinear expansion on a change in score alone.",
+    "Allow at most one previously fixed address in each month to examine curvature only if the data support a fixed dosing interval with a positive, observed material share and the terminal technology has a changed independent implication. Require the endpoint to reduce the unconditional gross-share miss in each month, reduce at least one material/price failure in the pressure case under both marks and not worsen joint energy or inventory error in either case for 16 pairs. Then retain earlier gates for full 22 months. Keep failures and all switches. No new deep tree, time-grid, shock or estimation.",
+    "Budget three hours for the necessary checks, local derivative, two curvature points and review. Reuse all prior solves and safety gates. Distinguish improvements from priors and calibration. No selection of a step or endpoint based on a realized fit."
+  ]
+}

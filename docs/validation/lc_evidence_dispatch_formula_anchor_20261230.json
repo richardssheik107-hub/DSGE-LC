@@ -1,0 +1,284 @@
+{
+  "id": 935,
+  "sha256_lf": {
+    "scripts/lc_evidence/record.py": "e815c158950e05fbc0a6c243d75268f38cd7e8da562376b0cb218fece571b83d",
+    "references/lc_evidence_dispatch_formula_anchor_20261230.json": "bdc77024c9a7bcca1dcbf089b7df5c9d63c5cd29411e94bb5b67fde9fb4c41bc",
+    "scripts/lc_evidence/dispatch_formula_anchor.py": "2a4694e97dcf03d475b322468f71cec209b45a16a4feb8b7d7f3eaeaf4b58fcd",
+    "tests/test_lc_dispatch_formula_anchor.py": "452ce2118b97048b12550baee0cf55eb139d2d468aedece7410cc13c52e6d5de",
+    "docs/validation/lc_evidence_live_demand_20261225.json": "535d8cb896f94b53a7b5346ff62bc40df75f5e041ce9880699c72310ef52cd5a",
+    "references/lc_evidence_live_demand_20261225.json": "b7f6e2bfa2f644be130067f0111c58d21ec17906133b97e2e4891ec721405d58",
+    "references/core_panel_verification_20261210.json": "a827e69fb2d216a0d72a833666277b8d8f499b24ad42f1f715918e4547218971",
+    "docs/validation/lc_evidence_dispatch_recipe_identity_20261230.json": "253845fe20400af6acc713e8f01e1fd4f173c004dddd42b8ddc31f9bc975df45",
+    "scripts/lc_evidence/dispatch_recipe_identity.py": "31479318b17ad5eb7fcc6c0ca9eba8f257660cf2bdce623f0f3635d4e1d2fd7a",
+    "scripts/lc_evidence/live_demand.py": "f10045b4616b905ea939aa307208dd0ec4f4781ff4df20ab6d91a89ccb2f27f1",
+    "scripts/lc_evidence/dispatch_industry_archive.py": "b89a99a4a6a5cf4fa0c8c9b0d14600687bd95194eaf896296e8ee1a6d6b6f3e2",
+    "scripts/lc_evidence/usage.py": "e84697bf3d06de9ecbaf583a2919930856a3b8e839076c39bc9e6f290fb73a56",
+    "references/lc_evidence_inputs_20261216.json": "9f335b99ee9bed1bba4f9247c419b7eb483953c21a1fb76f2840b734cdcfccb5"
+  },
+  "prior": "fb89db4b2eab3edbf2764a25a0131441fcc0dafde57923da02148c0df881b499",
+  "inputs": "d0182918cbde19080c0fff88a4a340d77ea67a54cbdab9e3860630222dd4ccbf",
+  "anchor": {
+    "share": 0.5848255649663064,
+    "lower": 0.24256805699045225,
+    "upper": 0.24804946658882226,
+    "share_lower": 0.5782916188451168,
+    "share_upper": 0.5913595110874962
+  },
+  "periods": {
+    "training": {
+      "months": 52,
+      "low": {
+        "gross": [
+          0.27019319035400025,
+          0.5782916188451168,
+          0.7913186771362184
+        ],
+        "room": [
+          0.2086813228637816,
+          0.4217083811548831,
+          0.7298068096459998
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 39
+      },
+      "mid": {
+        "gross": [
+          0.27324602337207343,
+          0.5848255649663066,
+          0.8002595530413972
+        ],
+        "room": [
+          0.19974044695860282,
+          0.41517443503369345,
+          0.7267539766279265
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 39
+      },
+      "high": {
+        "gross": [
+          0.2762988563901467,
+          0.5913595110874962,
+          0.809200428946576
+        ],
+        "room": [
+          0.19079957105342404,
+          0.4086404889125038,
+          0.7237011436098533
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 40
+      },
+      "equal_shadow": 0
+    },
+    "gap": {
+      "months": 3,
+      "low": {
+        "gross": [
+          0.5482547328131857,
+          0.5758319162344703,
+          0.6126389831432052
+        ],
+        "room": [
+          0.3873610168567948,
+          0.4241680837655297,
+          0.4517452671868143
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 3
+      },
+      "mid": {
+        "gross": [
+          0.554449301034739,
+          0.582338070902683,
+          0.6195610099842517
+        ],
+        "room": [
+          0.3804389900157483,
+          0.41766192909731703,
+          0.445550698965261
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 3
+      },
+      "high": {
+        "gross": [
+          0.5606438692562924,
+          0.5888442255708957,
+          0.6264830368252982
+        ],
+        "room": [
+          0.37351696317470184,
+          0.41115577442910434,
+          0.4393561307437076
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 3
+      },
+      "equal_shadow": 0
+    },
+    "assessment": {
+      "months": 14,
+      "low": {
+        "gross": [
+          0.48289880669416063,
+          0.5400417080946103,
+          0.5521252747386712
+        ],
+        "room": [
+          0.44787472526132877,
+          0.45995829190538967,
+          0.5171011933058394
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 14
+      },
+      "mid": {
+        "gross": [
+          0.4883549376186026,
+          0.5461434797767458,
+          0.5583635750697292
+        ],
+        "room": [
+          0.4416364249302708,
+          0.4538565202232542,
+          0.5116450623813974
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 14
+      },
+      "high": {
+        "gross": [
+          0.4938110685430445,
+          0.5522452514588814,
+          0.5646018754007871
+        ],
+        "room": [
+          0.4353981245992129,
+          0.4477547485411187,
+          0.5061889314569554
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 14
+      },
+      "equal_shadow": 0
+    },
+    "matched": {
+      "months": 13,
+      "low": {
+        "gross": [
+          0.48289880669416063,
+          0.5433866114775298,
+          0.5521252747386712
+        ],
+        "room": [
+          0.44787472526132877,
+          0.45661338852247024,
+          0.5171011933058394
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 13
+      },
+      "mid": {
+        "gross": [
+          0.4883549376186026,
+          0.549526176234599,
+          0.5583635750697292
+        ],
+        "room": [
+          0.4416364249302708,
+          0.450473823765401,
+          0.5116450623813974
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 13
+      },
+      "high": {
+        "gross": [
+          0.4938110685430445,
+          0.5556657409916683,
+          0.5646018754007871
+        ],
+        "room": [
+          0.4353981245992129,
+          0.4443342590083317,
+          0.5061889314569554
+        ],
+        "no_room": 0,
+        "not_covering_old_labor": 13
+      },
+      "equal_shadow": 0
+    }
+  },
+  "original": {
+    "addresses": 1280,
+    "months": 13,
+    "fallback": 1,
+    "compatible": 0,
+    "relaxed": 0,
+    "closer": 1280,
+    "reference_support": 0,
+    "min_s": 0.28729639903031856,
+    "min_s_relaxed": 0.2864337618272246,
+    "theta": {
+      "extrema": [
+        0.5882986459452149,
+        0.6291486131233944
+      ],
+      "month_medians": [
+        0.6051842513093839,
+        0.607992334305328,
+        0.6109004332147235
+      ]
+    },
+    "old_spot": {
+      "extrema": [
+        0.23407303632844928,
+        0.2549602262876425
+      ],
+      "month_medians": [
+        0.24216124214991705,
+        0.24409099825965402,
+        0.24676902393952757
+      ]
+    },
+    "pooled": {
+      "extrema": [
+        0.23841743726546308,
+        0.25497253994014585
+      ],
+      "month_medians": [
+        0.24554498326671642,
+        0.24672505598558614,
+        0.24786065110379193
+      ]
+    },
+    "old_gap": {
+      "extrema": [
+        0.2307730534699443,
+        0.3170423474926425
+      ],
+      "month_medians": [
+        0.24007278312266866,
+        0.2975361206809639,
+        0.30886626881823454
+      ]
+    },
+    "reference_gap": {
+      "extrema": [
+        0.000519092561248935,
+        0.09101449642326193
+      ],
+      "month_medians": [
+        0.010975094853814149,
+        0.02915982397463812,
+        0.08089081047876912
+      ]
+    }
+  },
+  "unavailable": [
+    "2026-01",
+    "2025-10"
+  ],
+  "hash": "6180faa4697cfc2744bf5d441e87b748dcc1ec63929b5fec7e53b056844a9b3c"
+}

@@ -1,0 +1,24 @@
+{
+  "id": 941,
+  "prior": [
+    422,
+    654,
+    655,
+    937,
+    939,
+    940
+  ],
+  "fixed": [
+    "2026-01",
+    "2025-10"
+  ],
+  "pair": 0,
+  "step": "reuse #654 initialization exactly, followed by one #940 joint correction per case from initialized leaves",
+  "history": "The existing direct #940 solve failed to descend for both starts. Keep both attempts, check the exact same equations and original D reversion; previous failure cannot be replaced.",
+  "tol": 1e-8,
+  "internal": 1e-10,
+  "iter": 18,
+  "backtrack": 10,
+  "minutes": 30,
+  "rule": "Only pursue a full endpoint after every leaf in warm start is below the existing initialization tolerance. Retain unconverged cases, if any. Rebuild the warm start in another process, and re-evaluate all decisions under identical prices, shocks, histories, cap and original constraints. Score only verified endpoints. No expansion."
+}
