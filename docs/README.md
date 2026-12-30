@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 899 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 904 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–978 | [历史约束和市场联合核验](#section-576) | 270 |
+| 576–983 | [历史约束和市场联合核验](#section-576) | 275 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–978　历史约束和市场联合核验
+### 576–983　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1491,6 +1491,11 @@
 | 976 | [上月两份合约的报价能否解释机动出厂的调整方向](976_lc_dispatch_support_carry.md) | [程序](../scripts/lc_evidence/dispatch_support_carry.py) · [结果](validation/lc_evidence_dispatch_support_carry_20261230.json) · [测试](../tests/test_lc_dispatch_support_carry.py) |
 | 977 | [高库存末支的末三层联合校正](977_lc_dispatch_support_families.md) | [程序](../scripts/lc_evidence/dispatch_support_families.py) · [结果](validation/lc_evidence_dispatch_support_families_20261230.json) · [测试](../tests/test_lc_dispatch_support_families.py) |
 | 978 | [高库存第十八个方向为何未获接受](978_lc_dispatch_support_rejection.md) | [程序](../scripts/lc_evidence/live_quota.py) · [结果](validation/lc_evidence_dispatch_support_rejection_20261230.json) · [测试](../tests/test_lc_dispatch_support_rejection.py) |
+| 979 | [固定控制下的精确状态前推](979_lc_dispatch_support_transport.md) | [程序](../scripts/lc_evidence/dispatch_local_audit.py) · [结果](validation/lc_evidence_dispatch_support_transport_20261230.json) · [测试](../tests/test_lc_dispatch_support_transport.py) |
+| 980 | [调整合同提货日期后，还需改变多少机动出厂量](980_lc_dispatch_support_pickup.md) | [程序](../scripts/lc_evidence/dispatch_support_pickup.py) · [结果](validation/lc_evidence_dispatch_support_pickup_20261230.json) · [测试](../tests/test_lc_dispatch_support_pickup.py) |
+| 981 | [把原有机动业务跨月改期，能否满足连续量库变化](981_lc_dispatch_support_routing.md) | [程序](../scripts/lc_evidence/dispatch_support_lots.py) · [结果](validation/lc_evidence_dispatch_support_routing_20261230.json) · [测试](../tests/test_lc_dispatch_support_routing.py) |
+| 982 | [给定实价和厂库，下游还能保持原来的需求、工资与非锂产出吗](982_lc_dispatch_support_buyer.md) | [程序](../scripts/lc_evidence/dispatch_support_buyer.py) · [结果](validation/lc_evidence_dispatch_support_buyer_20261230.json) · [测试](../tests/test_lc_dispatch_support_buyer.py) |
+| 983 | [二月是否共同调整，怎样改变三四月的物量判断](983_lc_dispatch_support_february.md) | [程序](../scripts/lc_evidence/dispatch_support_february.py) · [结果](validation/lc_evidence_dispatch_support_february_20261230.json) · [测试](../tests/test_lc_dispatch_support_february.py) |
 
 [返回分主题目录](#分主题目录)
 

@@ -1,0 +1,40 @@
+{
+  "id": 981,
+  "registered": "2026-12-30 14:14 +08:00",
+  "known": "Retrospective after #752 and #980. Prior two-month findings and both March cases are known. This audit does not start a model, score a forecast, alter the frozen policy, change an economic parameter or give more information to a decision maker.",
+  "goal": "Can the same physical forward history meet consecutive observed output and plant-stock growth rates by rearranging existing flexible dispatches inside that horizon, while honoring prepaid and reserved goods? Distinguish positive added quantities from reductions. Do not equate issuance of new contracts to any extra model flexible units.",
+  "inputs": "Both original #816 signed archives read through #980, validate ordered addresses, all #974 eligible windows starting from their own tree. Each prefix commitment and next inventory carry forward at the same scale. 2025-04 gap, 2026-03 second-layer origin unchanged, dynamic controls only. No terminal forecast. Same copy hash required for each matrix input before sharing solves.",
+  "windows": {
+    "2": [
+      20,
+      13824
+    ],
+    "3": [
+      17,
+      69632
+    ]
+  },
+  "observations": [
+    "display",
+    "hybrid"
+  ],
+  "bands": "For each month join actual candidate levels through adjacent #974 growth bands with 0.01 and waived signs. Steel rounding allowance on both, or the smaller stock survey center with the same steel production allowance. Independent endpoints within the bands can widen rounding uncertainty. No independent rescaling by month.",
+  "firm": "Frozen #980 initial physical, unassigned and held goods; existing order dates and new orders fixed. Every intervening D first-lot paid amount may vary in [0,2 W]. Q must cover fresh production and reserved lots. The unused physical account follows its own balance. All quantities in units of the opening month's model output; 0.99 is physical retention.",
+  "assignment": "For each original flexible lot F_i (i=1..T), divide the quantity in original due units among delivery dates 1..T, an undelivered final balance or cancellation. Early deliveries leave at full size. For j>i the amount still present and delivered is multiplied by 0.99^(j-i); protect it in unassigned physical stocks after i until actual pickup. Opening old flexible commitments can be assigned up to I0 and lose physical units to their delivery date. No borrowing beyond horizon. Uncommitted supplementary flexible units depart immediately. Terminal outstanding is allowed and protected in the main relaxation. All selection by address, no nonanticipation imposed except the fixed initial ledger.",
+  "variants": [
+    "open",
+    "no_old",
+    "restored"
+  ],
+  "variant_notes": "Full path LP for open. No_old forbids old flexible commitments. Restored removes extra end flexible balance and sets terminal W back to baseline, but preserves physical variation. Sensitivities only at two prespecified 2026-02 and 2026-03 two-month windows and 2026-01 and 2026-02 three-month windows. Do not change terminal rules of the DSGE solver.",
+  "targets": [
+    "gross",
+    "add",
+    "cut"
+  ],
+  "target_notes": "Minimum gross added plus reduced units by path, and one-sided minimum added or reduced quantities with the other side unrestricted. If gross zero, one-sided minima zero by containment. Never add minima obtained from different witnesses. Report real infeasibility separately from signed positive minima; no successful path interpolation. A lower bound only conditions on these origins and D baseline lots. No reported independent orders or realized shipments.",
+  "cut": 1e-8,
+  "check": 1e-8,
+  "review": "Check all finite solutions against both free and total physical identities, bounds, earlier-later lot availability and independent LP primal-dual checks. Retain full private row IDs incl. infeasibilities and failures. Check two archived sets before reusing duplicate inputs. Any unresolved LP or unverified comparison blocks full conclusions. Reject sufficiency of timing within the window if every address has verified positive minimum or physical impossibility. No new solve triggered by a positive result.",
+  "budget": "One bounded full panel, split across at most eight workers. Reuse identical inputs and zero-component solutions. Finish all new diagnostics and private review by original 17:30 cutoff; never present partial rows as group results."
+}

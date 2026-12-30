@@ -1,0 +1,36 @@
+{
+  "id": 982,
+  "registered": "2026-12-30 14:21 +08:00",
+  "status": "Retrospective after #925-926, #959-960, #974-980 and independent advice on CES invariants. Knows past price exclusions, both March volume failures and preliminary March-April re-timing evidence, not the result of the joint screens below. No optimization of structural coefficients.",
+  "base": [
+    816,
+    926,
+    956,
+    959,
+    974,
+    980
+  ],
+  "conditions": "All original 22 D targets / eight openings, dynamic observations, same tree, old arrivals and previous stock and paid lot frozen. March 2026 layer two. Allow only contemporaneous paid claim to vary within the prepaid first lot [0,2 W]. Flexible delivery equals current use. Current and both earlier order sizes, reserve, technology and prior quote stay fixed. Require current production covering assigned jobs, positive flexible delivery and nonnegative free stock.",
+  "physical": [
+    "display",
+    "hybrid"
+  ],
+  "prices": [
+    "spot",
+    "close",
+    "settle"
+  ],
+  "pricing": "Original real spot change tolerance 0.01. Add real fixed-code first repricing and contemporaneous log premium each at 0.01; previous second contract and previous spot unchanged. Waive signs, allow unrestricted quote movement today consistent with that log identity. Keep settlement and close separate. Do not infer validity of the second leg or forward KKT.",
+  "tests": [
+    "entry",
+    "ledger",
+    "parent_span",
+    "index",
+    "ces"
+  ],
+  "buyer": "Use #926 exact identity. First bound the buyer index Z compatible with ledger and prices. Test intersection with the conditional range on the same eight physical siblings, then the original branch point. The hull is a deliberate relaxation, not interpolation to accept a month. Strong test freezes all three components (demand weight, wage and nonlithium output) and imposes the CES price normalization, labor and flexible input FOCs and technology. Do not freeze worker consumption or total labor, evaluate whole-economy optimality or assert equality to true purchases.",
+  "diagnosis": "Return all 22, the original 8/14 split, contributions from the price identity vs the additional conditional requirements, and two retrospective March cases. Reject preservation of this downstream block on a month only if no original address is admitted. Distinguish an impossible quoted entry from a required Z change. Do not move a signal, change the timing of an observation, fit a coefficient or start any new tree.",
+  "tol": 1e-10,
+  "band": 0.01,
+  "check": "Independent A/B reading, #926 likelihood-free identity at original positive levels, dynamic address counts, compare fixed-entry price obstruction with #959, analytical and numerical scalar inversion, verify all retained stronger witnesses against physical and effective-price conditions. The screen is a necessary condition, not a measured residual or formal parameter bound."
+}

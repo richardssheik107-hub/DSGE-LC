@@ -1,0 +1,35 @@
+{
+  "id": 983,
+  "registered": "2026-12-30 14:29 +08:00",
+  "intent": "Follow up the #981 conflict between February–April and March–April 2026. Both #981 results, #909 history differences, #982 buyer conflicts and the counts of the former zero-adjustment paths are known. Single retrospective counterexample, not a new panel or a forecast.",
+  "base": [
+    909,
+    980,
+    981,
+    982
+  ],
+  "trees": [
+    "2026-02",
+    "2026-03"
+  ],
+  "paths": 4096,
+  "physical": [
+    "display",
+    "hybrid"
+  ],
+  "cases": [
+    "pair",
+    "triple",
+    "firewall",
+    "fixed_paid",
+    "same_feb_output",
+    "same_feb_stock",
+    "buyer_spot"
+  ],
+  "decision": "Can the discrepancy be removed by simply using the other January root? Keep both roots and physical addresses separate. For each compare the two-month restriction with the original February terminal quantities inherited on that tree and the full three-month program allowing February quantities and stock to meet the same measurement bands. Reuse #981 exact panels on the two original combinations.",
+  "restrictions": "For each triple with zero new and cancelled flexible quantity, check separately if (i) old and February flexible deliveries cannot be shifted across the Feb/Mar boundary in either direction, including no new flexible February backlog (firewall), (ii) February paid lot is fixed to the original, (iii) incumbent February production is fixed to the original, (iv) original February gross inventory is fixed. Retain the February bands, so a failed condition can be tautological if that signed address missed February already. Explicitly count February original single hits. No splicing. Not a decomposition of causes.",
+  "buyer": "Additional necessary screen for a zero-change triple with fixed contemporaneous branch demand weight, wage and nonlithium output. Impose real spot changes compounded from original January, allow 0.01 error in each monthly change and signs free. For each of the three dates use the interval of flexible input and corresponding paid pickup implied by the conditional CES invariants in #982. Intersect monthly outer level ranges separately, keeping the same physical address and batches. This deliberately drops price paths' within-interval dependence and joint nonlinear equality. No change to futures or consumption timing, no claim of sufficient price clearing.",
+  "inference": "Changes by calendar geometry and opening are attributed only at the level of necessary physical support. Original D quantities are modeled, not observed dispatches. No changing the scoring day, coefficient, dual-sided pricing, or gates. No re-solve or calibration follows automatically. Preserve all successful and failed LP results. Reuse certified duplicates; two original archives must agree. At most 6 workers; continuous review limited to the original 17:30 deadline.",
+  "tol": 1e-8,
+  "identity": 1e-10
+}

@@ -1,0 +1,43 @@
+{
+  "id": 980,
+  "registered": "2026-12-30 14:08 +08:00",
+  "scope": "Retrospective physical necessity check only. After #974-976 and a preliminary independent wide-band calculation for both March examples (March 2026 expected to exclude a change in contract dates only). No new signal or fitted parameter. Same D policy and archived #816 inputs, same outcome bands and expiry windows, no new solves, no formal estimation.",
+  "base": [
+    752,
+    816,
+    850,
+    956,
+    972,
+    974,
+    975
+  ],
+  "constant": {
+    "keep": 0.99,
+    "late": 0.25,
+    "reserve": 0.25,
+    "held": 0.09375,
+    "band": 0.01
+  },
+  "clock": "Use #974 all 85,312 dynamic addresses, honor delayed March 2026 second layer and April 2025 gap. Preserve launch and position. Compare original 1,856 main addresses separately. Freeze both prior orders and today's order, job-specific prebuilds and paid shares. Keep previous production at each address. Reassign paid lots within [0, .1875 times their dated order] only. Nonnegative flexible departures, available production above designated lots and unassigned physical stocks required. Consider every feasible current production inside its observed interval. Do not freely reuse paid stock.",
+  "observations": [
+    "display",
+    "center",
+    "alternate",
+    "hybrid"
+  ],
+  "observation_notes": "#974 steel survey with published half-unit plus .01 and its separate center. Small survey center with steel output center or with steel output half-unit (hybrid). Both log rates widened by original .01, waive direction. Distinct observational assumptions, no pooling.",
+  "cases": [
+    "fixed",
+    "retitle",
+    "carry"
+  ],
+  "case_notes": "Current paid lot adjustable. Fixed previous paid and all opening quantities, or allow previous paid deviation with unchanged opening total compensated by free inventory, or retain previous free amount and change initial total and the stock denominator consistently. All cases keep the same two cohorts. The latter two are single-period outer relaxations without prior optimization.",
+  "decision": "Report per-survey dates where every address requires nonzero change to flexible flow, its minimum absolute departure and sign. Also count months allowing original contractual pickup if flexible flow is unrestricted subject to stock/production feasibility. No addition of marginal minima, no claim of surveyed flows or structural elasticities. Stock identity alone does not verify equilibrium. A joint failure on either March rejects reliance on these timing rights alone at that opening. An admissible point cannot establish the solution.",
+  "checks": "Use direct #816 states for dated lots and #850 physical flows, #956 under corresponding layers, double editions. Verify interval endpoints using free-stock and total-stock identities independently. Compare selected extremes and closest feasible changes to a linear program per case and month. No dropping counterexamples. Keep private dates, paths and input hashes off Git.",
+  "tolerance": {
+    "book": 1e-10,
+    "comparison": 1e-10,
+    "lp": 1e-8
+  },
+  "time": "One series of two-archive calculations and fresh re-verification within the existing work deadline. No mechanism iteration."
+}
