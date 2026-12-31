@@ -1,0 +1,67 @@
+{
+  "id": 1015,
+  "parent": 1011,
+  "clock": 1012,
+  "root": "2026-03",
+  "arm": "original",
+  "pair": 0,
+  "nodes": [
+    8,
+    64
+  ],
+  "february": [
+    20,
+    28
+  ],
+  "march": 31,
+  "reference": 30,
+  "days_map": [
+    [
+      1,
+      0.5
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      -0.5
+    ]
+  ],
+  "slots": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "march_toll_shift": [
+    0.01,
+    0,
+    -0.01
+  ],
+  "steps": [
+    0.1,
+    0.01,
+    0.001,
+    0.0001
+  ],
+  "identity": 1e-10,
+  "tolerance": 1e-8,
+  "internal": 1e-11,
+  "rank_tol": 1e-10,
+  "band": 0.01,
+  "observations": [
+    "log February total / January total",
+    "log March total / February total",
+    "log growth contrast spodumene minus brine",
+    "log growth contrast mica minus brine"
+  ],
+  "scaling": "One day for each time contrast, one percentage point of the March toll order for the transfer. Equal weights on natural log rows. Observability only, no statistical precision claim.",
+  "limits": [
+    "Retrospective local synthetic test. No data fitting or new equilibrium, no price or evaluation change. Frozen D producer controls as in 1011. February hours affect both own and toll time. March shifts order weights only, with total toll, dedicated capacity, shares and physical time fixed.",
+    "One path at a time. Also report the eight conditional means and a single physical mean of log observables. These are alternatives, not added moments. Original probability weights for E08 remain unchanged.",
+    "At 28 centered differences are a smooth mathematical extension. Verify second-order inward derivatives along (-0.5,+1,0), (-0.5,-1,0) and (0,0,1). No inference across faces.",
+    "Test two time columns then include the order nuisance. Compare two, three and four rows without tuning weights. Report reduced rank explicitly. For weak directions also profile one percentage point of order shift against time columns.",
+    "Kinks, failed convergence, infeasible controls or failure to match 1011 stop publication. Keep original conditional tolerances. No extra market score or recommendation to estimate."
+  ]
+}

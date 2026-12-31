@@ -1,0 +1,38 @@
+{
+  "id": 1009,
+  "design": "Retrospective accounting after observing #909, #956, #1003, #1004 and the individual February and March errors. No new solver, estimation, branch selection or replacement of the registered score.",
+  "sources": [
+    909,
+    956,
+    1003,
+    1004
+  ],
+  "calendar": [
+    "2025-02",
+    "2026-02",
+    "2026-03"
+  ],
+  "model": "D/both/i1_near",
+  "roots": 8,
+  "children": 8,
+  "days": [
+    31,
+    28,
+    31
+  ],
+  "band": 0.01,
+  "tolerance": 1e-10,
+  "classification": [
+    "display",
+    "center_band",
+    "display_band",
+    "compound"
+  ],
+  "definitions": [
+    "Use January output as each tree's own numeraire. Count 64 February parents once and 512 March continuations in address order. Report low, within, high. Both January-rooted 2026 trees remain separate. Inspect pair zero of the March tree to reconcile #1003. Check that the eight children of each February node inherit one common March plan. Count the March plan level, its change, and the announced-plan signal once per parent (64 decisions), with 512 realizations reserved for March output and path identities.",
+    "Display means the published half-steps on both levels. The center band gives log tolerance 0.01 per comparison. The display band adds 0.01 to the print range. Compound adds 0.01 for each month since the base. Total production uses the common January level and a single February print across both changes as in #1004.",
+    "Reconcile plans, realization and previous output within each address. Check the sign and broad share of changes in plan and execution errors for the March opening only. Daily signs use the calendar length of each month. These identities do not identify causal effects.",
+    "For 2025 use the original sample for January-February output and March plan, and separate expanded February-March comparisons only. Do not construct old-sample March actual output, a mixed January-March chain, or a two-month total for 2025. Check source precision and keep the same labor and timing caveats."
+  ],
+  "release": "Only counts, directions, two retrospective decomposition flags, code and aggregate fingerprints. No monthly levels, ratios, daily magnitudes, path records or fingerprints of small input vectors. Locally authenticate the source files and require exact agreement of both input editions before classification."
+}

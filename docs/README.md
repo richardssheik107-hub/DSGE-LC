@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 928 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 937 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–1007 | [历史约束和市场联合核验](#section-576) | 299 |
+| 576–1016 | [历史约束和市场联合核验](#section-576) | 308 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–1007　历史约束和市场联合核验
+### 576–1016　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1520,6 +1520,15 @@
 | 1005 | [让下游自由调整产量，二月能否同时满足实价、厂库和消费条件](1005_lc_dispatch_common_worker.md) | [程序](../scripts/lc_evidence/dispatch_common_worker.py) · [结果](validation/lc_evidence_dispatch_common_worker_20261230.json) |
 | 1006 | [新增自购料能有多少直接补进合同用途](1006_lc_dispatch_marginal_rights.md) | [程序](../scripts/lc_evidence/dispatch_marginal_rights.py) · [结果](validation/lc_evidence_dispatch_marginal_rights_20261230.json) |
 | 1007 | [把现货评分日和原料计价期分开，二月的判断会变吗](1007_lc_dispatch_input_quote_bridge.md) | [程序](../scripts/lc_evidence/dispatch_input_quote_bridge.py) · [结果](validation/lc_evidence_dispatch_input_quote_bridge_20261230.json) |
+| 1008 | [产能有余，为什么没有按三月的幅度复产](1008_lc_dispatch_restart_supply.md) | [程序](../scripts/lc_evidence/dispatch_restart_supply.py) · [结果](validation/lc_evidence_dispatch_restart_supply_20261231.json) · [测试](../tests/test_lc_dispatch_restart_supply.py) |
+| 1009 | [二月基数与三月复产怎样影响反弹幅度](1009_lc_dispatch_restart_base.md) | [程序](../scripts/lc_evidence/dispatch_restart_base.py) · [结果](validation/lc_evidence_dispatch_restart_base_20261231.json) · [测试](../tests/test_lc_dispatch_restart_base.py) |
+| 1010 | [只改二月预期，能否解释四月合约的两段重估](1010_lc_dispatch_matched_revision.md) | [程序](../scripts/lc_evidence/dispatch_matched_revision.py) · [结果](validation/lc_evidence_dispatch_matched_revision_20261231.json) · [测试](../tests/test_lc_dispatch_matched_revision.py) |
+| 1011 | [让二月排产、当月生产和三月复产共同调整](1011_lc_dispatch_restart_joint.md) | [程序](../scripts/lc_evidence/dispatch_restart_joint.py) · [结果](validation/lc_evidence_dispatch_restart_joint_20261231.json) · [测试](../tests/test_lc_dispatch_restart_joint.py) |
+| 1012 | [共同复产时间能否同时解释总产量与工艺构成](1012_lc_dispatch_restart_hours.md) | [程序](../scripts/lc_evidence/dispatch_restart_hours.py) · [结果](validation/lc_evidence_dispatch_restart_hours_20261231.json) · [测试](../tests/test_lc_dispatch_restart_hours.py) |
+| 1013 | [同一个复产安排，放到八组开端还成立吗](1013_lc_dispatch_restart_openings.md) | [程序](../scripts/lc_evidence/dispatch_restart_openings.py) · [结果](validation/lc_evidence_dispatch_restart_openings_20261231.json) · [测试](../tests/test_lc_dispatch_restart_openings.py) |
+| 1014 | [固定工位时，受托批次的工艺分配能否改变增长方向](1014_lc_dispatch_restart_assignment.md) | [程序](../scripts/lc_evidence/dispatch_restart_assignment.py) · [结果](validation/lc_evidence_dispatch_restart_assignment_20261231.json) · [测试](../tests/test_lc_dispatch_restart_assignment.py) |
+| 1015 | [把生产时间与受托订单的分配一起考虑，能分辨哪个在起作用吗](1015_lc_dispatch_restart_rank.md) | [程序](../scripts/lc_evidence/dispatch_restart_rank.py) · [结果](validation/lc_evidence_dispatch_restart_rank_20261231.json) · [测试](../tests/test_lc_dispatch_restart_rank.py) |
+| 1016 | [2026 年末实验交接](1016_lc_year_end_handoff.md) | — |
 
 [返回分主题目录](#分主题目录)
 
