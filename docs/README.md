@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 951 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 952 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–1030 | [历史约束和市场联合核验](#section-576) | 322 |
+| 576–1031 | [历史约束和市场联合核验](#section-576) | 323 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–1030　历史约束和市场联合核验
+### 576–1031　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1543,6 +1543,7 @@
 | 1028 | [提前释放爬坡能力与两期开端的融资检验](1028_lc_ramp_continuation.md) | [程序](../scripts/lc_evidence/linked_history.py) · [测试](../tests/test_lc_linked_history.py) |
 | 1029 | [如何同时处理正价、零领用和零库存](1029_lc_positive_market.md) | [程序](../scripts/lc_evidence/positive_market.py) · [测试](../tests/test_lc_linked_history.py) |
 | 1030 | [补回一个月后，今天的排产和报价是否仍成立](1030_lc_continuation_grid.md) | [程序](../scripts/lc_evidence/continuation_grid.py) · [测试](../tests/test_lc_linked_history.py) |
+| 1031 | [后继触底造成多大误差，期限结构的改善又来自哪里](1031_lc_continuation_and_scores.md) | [程序](../scripts/lc_evidence/continuation_audit.py) · [测试](../tests/test_lc_continuation_audit.py) |
 
 [返回分主题目录](#分主题目录)
 
