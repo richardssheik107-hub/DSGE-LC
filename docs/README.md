@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 956 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 957 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–1035 | [历史约束和市场联合核验](#section-576) | 327 |
+| 576–1036 | [历史约束和市场联合核验](#section-576) | 328 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–1035　历史约束和市场联合核验
+### 576–1036　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1548,6 +1548,7 @@
 | 1033 | [什么时候能把追加一吨的计价和第十日现货分开](1033_lc_joint_reference.md) | [程序](../scripts/lc_evidence/dispatch_joint_reference.py) · [测试](../tests/test_lc_dispatch_joint_reference.py) |
 | 1034 | [少签合同能否同时解释采购和期货持仓](1034_lc_order_support.md) | [程序](../scripts/lc_evidence/dispatch_order_support.py) · [测试](../tests/test_lc_dispatch_order_support.py) |
 | 1035 | [盐厂为何一边留货，一边卖出期货](1035_lc_seller_carry.md) | [程序](../scripts/lc_evidence/dispatch_seller_carry.py) · [测试](../tests/test_lc_dispatch_seller_carry.py) |
+| 1036 | [少签之后，二月的实物流能否支持一月的期货和债券价格](1036_lc_worker_bound.md) | [程序](../scripts/lc_evidence/dispatch_worker_bound.py) · [测试](../tests/test_lc_dispatch_worker_bound.py) |
 
 [返回分主题目录](#分主题目录)
 
