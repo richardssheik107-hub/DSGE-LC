@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 947 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 951 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–1026 | [历史约束和市场联合核验](#section-576) | 318 |
+| 576–1030 | [历史约束和市场联合核验](#section-576) | 322 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–1026　历史约束和市场联合核验
+### 576–1030　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1539,6 +1539,10 @@
 | 1024 | [两份期货合约共同交易后，原生产决策能否延续](1024_lc_one_date_market.md) | [程序](../scripts/lc_evidence/one_date_market.py) · [测试](../tests/test_lc_one_date_market.py) |
 | 1025 | [现货路径不变时，两份同码合约的重估能走多远](1025_lc_pricing_and_paths.md) | [程序](../scripts/lc_evidence/paired_exit_support.py) · [测试](../tests/test_lc_joint_prices.py) |
 | 1026 | [价量波动能否与正价格、正领用量共存](1026_lc_demand_calibration.md) | [程序](../scripts/lc_evidence/demand_envelope.py) · [测试](../tests/test_lc_joint_prices.py) |
+| 1027 | [同一条生产和交付历史能否贯穿两个月](1027_lc_linked_history.md) | [程序](../scripts/lc_evidence/flow_bounds.py) · [测试](../tests/test_lc_linked_history.py) |
+| 1028 | [提前释放爬坡能力与两期开端的融资检验](1028_lc_ramp_continuation.md) | [程序](../scripts/lc_evidence/linked_history.py) · [测试](../tests/test_lc_linked_history.py) |
+| 1029 | [如何同时处理正价、零领用和零库存](1029_lc_positive_market.md) | [程序](../scripts/lc_evidence/positive_market.py) · [测试](../tests/test_lc_linked_history.py) |
+| 1030 | [补回一个月后，今天的排产和报价是否仍成立](1030_lc_continuation_grid.md) | [程序](../scripts/lc_evidence/continuation_grid.py) · [测试](../tests/test_lc_linked_history.py) |
 
 [返回分主题目录](#分主题目录)
 
