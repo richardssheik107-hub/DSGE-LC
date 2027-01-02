@@ -40,7 +40,7 @@
 
 <!-- research-index:start -->
 
-共 938 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
+共 940 篇，分为 55 组。可在本页搜索编号或关键词，或从下表跳转。
 
 | 编号 | 研究主题 | 篇数 |
 | --- | --- | ---: |
@@ -98,7 +98,7 @@
 | 531 | [上期决策与库存起点](#section-531) | 1 |
 | 549 | [调查月和实报排产](#section-549) | 1 |
 | 570 | [公告后的条件重解](#section-570) | 1 |
-| 576–1017 | [历史约束和市场联合核验](#section-576) | 309 |
+| 576–1019 | [历史约束和市场联合核验](#section-576) | 311 |
 
 <a name="section-1"></a>
 
@@ -1217,7 +1217,7 @@
 
 <a name="section-576"></a>
 
-### 576–1017　历史约束和市场联合核验
+### 576–1019　历史约束和市场联合核验
 
 | 编号 | 原文 | 复核入口 |
 | --- | --- | --- |
@@ -1530,6 +1530,8 @@
 | 1015 | [把生产时间与受托订单的分配一起考虑，能分辨哪个在起作用吗](1015_lc_dispatch_restart_rank.md) | [程序](../scripts/lc_evidence/dispatch_restart_rank.py) · [结果](validation/lc_evidence_dispatch_restart_rank_20261231.json) · [测试](../tests/test_lc_dispatch_restart_rank.py) |
 | 1016 | [2026 年末实验交接](1016_lc_year_end_handoff.md) | — |
 | 1017 | [同一合约跨月重估对参数和市场路径的约束](1017_lc_term_support.md) | [程序](../scripts/lc_evidence/term_support.py) · [结果](validation/term_support_20270102.json) · [测试](../tests/test_lc_term_support.py) |
+| 1018 | [持续需求、预告信息与排产成本](1018_lc_persistent_news.md) | [程序](../scripts/lc_evidence/compact_market.py) |
+| 1019 | [条件树与跨期政策的区别](1019_lc_continuation_checks.md) | [程序](../scripts/lc_evidence/continuation_bridge.py) · [测试](../tests/test_lc_continuation_bridge.py) |
 
 [返回分主题目录](#分主题目录)
 
